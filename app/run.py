@@ -43,8 +43,11 @@ def main():
     provider = os.environ.get("SUMMARY_PROVIDER", "gemini").lower()
     if not args.no_summary and provider != "none":
         from .summarize import summarize
-        pending = [it for it in items if not it.get("ai")][:60]
-        summarize(pending, provider)
+        pending = [it for it in items if not it.get("ai")]
+        pending.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
+        ai_report = summarize(pending, provider)
+        ai_report["pending_after"] = sum(1 for it in items if not it.get("ai"))
+        status["_ai"] = {**ai_report, "at": now_iso()}
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
     items = [it for it in items if it.get("relevant", True) and it["first_seen"] >= cutoff]

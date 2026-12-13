@@ -5,3 +5,4 @@ lxml>=5.0
 requests>=2.32
 pyyaml>=6.0
 google-genai>=3.9
+pypdf>=5.0
