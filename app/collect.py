@@ -87,17 +87,24 @@ def fetch_scrape(src: dict) -> list[dict]:
     main = soup.find("main") or soup.find(id=re.compile("content|main", re.I)) or soup.body or soup
     pat = re.compile(src["link_pattern"])
     host = urlparse(src["url"]).netloc
+    anchors = [a for a in main.find_all("a", href=True) if pat.search(urljoin(src["url"], a["href"]))]
+    if not anchors:  # nội dung không nằm trong <main>: tìm trong cả trang
+        anchors = soup.find_all("a", href=True)
     seen, out = set(), []
-    for a in main.find_all("a", href=True):
+    for a in anchors:
         href = urljoin(src["url"], a["href"])
         text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
         if not pat.search(href) or href in seen:
             continue
         if len(text) < 12 or GENERIC.match(text):
             # link kiểu "Visit Page", "Xem thêm": lấy tiêu đề của khối chứa link
-            box = a.find_parent(["article", "li", "tr", "div"])
-            h = box.find(["h1", "h2", "h3", "h4", "h5", "strong"]) if box else None
-            text = re.sub(r"\s+", " ", h.get_text(" ", strip=True)) if h else ""
+            text, box = "", a
+            for _ in range(4):  # đi ngược lên tối đa 4 tầng để tìm tiêu đề của thẻ
+                box = box.find_parent(["article", "li", "tr", "div", "section"])
+                h = box.find(["h1", "h2", "h3", "h4", "h5", "strong"]) if box else None
+                if h:
+                    text = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
+                    break
             if len(text) < 6:
                 continue
         if href.rstrip("/") == src["url"].rstrip("/"):

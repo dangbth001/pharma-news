@@ -19,7 +19,9 @@ BATCH = 10
 NEWS_PER_RUN = int(os.environ.get("NEWS_PER_RUN", 50))
 DETAIL_PER_RUN = int(os.environ.get("DETAIL_PER_RUN", 15))
 PAGE_CHARS = 4000
-DOC_CHARS = 60000  # khoảng 15 nghìn token, đủ cho phần lớn guideline (phần đầu + các mục chính)
+DOC_CHARS = 60000
+# ^ khoảng 15 nghìn token, đủ cho phần lớn guideline (phần đầu + các mục chính)
+TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", 14 * 60))  # giây; dừng sớm để lượt chạy luôn kịp lưu kết quả
 
 CATEGORIES = [
     "Guideline/Guidance mới", "Dự thảo lấy ý kiến", "Phê duyệt thuốc mới",
@@ -105,7 +107,7 @@ def fetch_text(url: str, limit: int, want_document: bool = False) -> tuple[str, 
     if "news.google.com" in url:  # link chuyển hướng của Google News: không đọc được nội dung
         return "", url
     try:
-        r = get(url, retries=1, timeout=40)
+        r = get(url, retries=0, timeout=25)
     except Exception:
         return "", url
     ctype = r.headers.get("content-type", "")
@@ -124,7 +126,7 @@ def fetch_text(url: str, limit: int, want_document: bool = False) -> tuple[str, 
             href = urljoin(url, a["href"])
             if PDF_LINK.search(href):
                 try:
-                    d = get(href, retries=1, timeout=60)
+                    d = get(href, retries=0, timeout=40)
                     if "pdf" in d.headers.get("content-type", "") or d.content[:4] == b"%PDF":
                         doc = _pdf_text(d.content, limit - 3000)
                         if len(doc) > 1000:
@@ -193,7 +195,7 @@ def _gemini(system: str, prompt: str, schema: dict) -> dict | None:
     from google import genai
     from google.genai import errors, types
     if _gemini_client is None:
-        _gemini_client = genai.Client(http_options=types.HttpOptions(api_version="v1beta"))
+        _gemini_client = genai.Client(http_options=types.HttpOptions(api_version="v1beta", timeout=120_000))
         _gemini_models = _pick_gemini_models(_gemini_client)
     config = types.GenerateContentConfig(
         system_instruction=system,
@@ -202,14 +204,14 @@ def _gemini(system: str, prompt: str, schema: dict) -> dict | None:
     )
     last = None
     for model in list(_gemini_models):
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 resp = _gemini_client.models.generate_content(model=model, contents=prompt, config=config)
                 return json.loads(resp.text or "{}")
             except errors.APIError as e:
                 last = e
-                if e.code == 429 and "PerDay" not in str(e) and attempt < 2:
-                    time.sleep(45)  # vượt hạn mức theo phút: chờ rồi thử lại
+                if e.code == 429 and "PerDay" not in str(e) and attempt < 1:
+                    time.sleep(30)  # vượt hạn mức theo phút: chờ rồi thử lại
                     continue
                 print(f"Gemini {model} lỗi {e.code}: {str(e)[:200]}")
                 if e.code in (404, 400) or "PerDay" in str(e):
@@ -252,12 +254,17 @@ def summarize(items: list[dict], provider: str = "gemini") -> dict:
         print(f"Thiếu {key_env}, bỏ qua tóm tắt AI")
         return report
     pause = 6 if provider == "gemini" else 0  # giữ dưới hạn mức số yêu cầu/phút của bản miễn phí
+    deadline = time.time() + TIME_BUDGET
 
     detail = [it for it in items if it.get("category") in DETAIL_CATEGORIES and it["agency"] != "Tổng hợp"][:DETAIL_PER_RUN]
     detail_ids = {it["id"] for it in detail}
     news = [it for it in items if it["id"] not in detail_ids][:NEWS_PER_RUN]
 
     for it in detail:
+        if time.time() > deadline:
+            report["errors"].append("Hết thời gian của lượt, phần còn lại để lượt sau")
+            break
+        t0 = time.time()
         text, doc_url = fetch_text(it["url"], DOC_CHARS, want_document=True)
         payload = {"id": it["id"], "agency": it["agency"], "source": it["source_name"], "title": it["title"],
                    "date": it.get("published"), "url": it["url"], "feed_excerpt": it.get("excerpt", ""),
@@ -273,9 +280,13 @@ def summarize(items: list[dict], provider: str = "gemini") -> dict:
         except Exception as e:
             report["errors"].append(str(e)[:200])
             print(f"Lỗi AI (chi tiết) {it['id']}: {str(e)[:200]}")
+        print(f"  chi tiết {it['id']}: {len(text)} ký tự, {time.time() - t0:.0f}s", flush=True)
         time.sleep(pause)
 
     for i in range(0, len(news), BATCH):
+        if time.time() > deadline:
+            report["errors"].append("Hết thời gian của lượt, phần còn lại để lượt sau")
+            break
         batch = news[i:i + BATCH]
         payload = []
         for it in batch:
@@ -294,7 +305,7 @@ def summarize(items: list[dict], provider: str = "gemini") -> dict:
         results = {r.get("id"): r for r in (data or {}).get("items", []) if isinstance(r, dict)}
         n = sum(_apply(it, results.get(it["id"])) for it in batch)
         report["done"] += n
-        print(f"Đã tóm tắt lô {i // BATCH + 1}: {n}/{len(batch)} tin")
+        print(f"Đã tóm tắt lô {i // BATCH + 1}: {n}/{len(batch)} tin", flush=True)
         time.sleep(pause)
     report["errors"] = report["errors"][:5]
     return report
