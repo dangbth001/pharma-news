@@ -22,6 +22,10 @@ def probe(url: str) -> None:
         print(r.text[:1500])
         return
     soup = BeautifulSoup(r.text, "lxml")
+    for link in soup.find_all("link", rel="alternate"):
+        print("  [alternate]", link.get("type"), link.get("href"))
+    for tag in soup(["nav", "header", "footer", "script", "style", "noscript"]):
+        tag.decompose()
     seen = set()
     for a in soup.find_all("a", href=True):
         href = urljoin(r.url, a["href"])
@@ -30,10 +34,8 @@ def probe(url: str) -> None:
             continue
         seen.add(href)
         print(f"  {href}  |  {text}")
-        if len(seen) > 120:
+        if len(seen) > 150:
             break
-    for link in soup.find_all("link", rel="alternate"):
-        print("  [alternate]", link.get("type"), link.get("href"))
 
 
 if __name__ == "__main__":

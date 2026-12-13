@@ -49,6 +49,13 @@
   .orig { font-size: 12.5px; color: var(--muted); margin: 0 0 6px; }
   .sum { margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; cursor: pointer; }
   .sum.open { -webkit-line-clamp: unset; }
+  .sum.en { color: var(--muted); margin-top: 4px; }
+  .lg { font-size: 10px; font-weight: 700; border: 1px solid var(--line); border-radius: 3px; padding: 0 3px; margin-right: 2px; vertical-align: 1px; }
+  details.points { margin-top: 6px; font-size: 14px; }
+  details.points summary { cursor: pointer; color: var(--accent); }
+  details.points ul { margin: 4px 0 6px; padding-left: 20px; }
+  .kp b { font-size: 12px; color: var(--muted); }
+  .tag.detail { border-color: var(--accent); color: var(--accent); }
   .also { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .also a { color: var(--accent); }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
@@ -77,6 +84,11 @@
     <option value="90">90 ngày</option>
     <option value="3650">Tất cả</option>
   </select>
+  <select id="lang">
+    <option value="both">Song ngữ</option>
+    <option value="vi">Tiếng Việt</option>
+    <option value="en">English</option>
+  </select>
   <input type="search" id="q" placeholder="Tìm: E6(R3), nitrosamine, GMP…">
 </div></div>
 <main>
@@ -85,7 +97,7 @@
 </main>
 <script>
 const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "DAV", "Tổng hợp"];
-const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "" };
+const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "", lang: localStorage.getItem("lang") || "both" };
 let DATA = { meta: {}, items: [] };
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -111,7 +123,35 @@ function buildControls() {
   sel.onchange = e => { state.cat = e.target.value; render(); };
   document.getElementById("imp").onchange = e => { state.imp = +e.target.value; render(); };
   document.getElementById("range").onchange = e => { state.range = +e.target.value; render(); };
+  const lang = document.getElementById("lang");
+  lang.value = state.lang;
+  lang.onchange = e => { state.lang = e.target.value; localStorage.setItem("lang", state.lang); render(); };
   document.getElementById("q").oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
+}
+
+function body(it) {
+  const L = state.lang;
+  const tVi = it.title_vi || it.title, tEn = it.title_en || it.title;
+  const title = L === "en" ? tEn : tVi;
+  const sub = L === "both" && it.title_en ? it.title_en : (L === "vi" && it.title_vi ? it.title : "");
+  const link = `<h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(title)}</a></h3>`
+    + (sub && sub !== title ? `<p class="orig">${esc(sub)}</p>` : "");
+  if (!it.ai) return link + `<p class="sum">${esc(it.excerpt || "")}</p>`;
+  const sumVi = it.summary_vi ? `<p class="sum"><span class="lg">VI</span> ${esc(it.summary_vi)}</p>` : "";
+  const sumEn = it.summary_en ? `<p class="sum en"><span class="lg">EN</span> ${esc(it.summary_en)}</p>` : "";
+  let html = link + (L === "en" ? sumEn : L === "vi" ? sumVi : sumVi + sumEn);
+  const kv = it.key_points_vi || [], ke = it.key_points_en || [];
+  if (kv.length || ke.length) {
+    const list = arr => `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const inner = L === "en" ? list(ke) : L === "vi" ? list(kv)
+      : `<div class="kp"><b>Tiếng Việt</b>${list(kv)}</div><div class="kp"><b>English</b>${list(ke)}</div>`;
+    html += `<details class="points"${it.detailed ? " open" : ""}><summary>${L === "en" ? "Key points" : "Điểm chính"} (${Math.max(kv.length, ke.length)})</summary>${inner}</details>`;
+  }
+  const extra = [];
+  if (it.deadline) extra.push(`${L === "en" ? "Deadline / effective" : "Hạn góp ý / hiệu lực"}: <b>${esc(fmtDay(it.deadline))}</b>`);
+  if (it.doc_url) extra.push(`<a href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${L === "en" ? "Full document (PDF)" : "Văn bản gốc (PDF)"}</a>`);
+  if (extra.length) html += `<div class="also">${extra.join(" · ")}</div>`;
+  return html;
 }
 
 function render() {
@@ -125,7 +165,7 @@ function render() {
     if (state.cat && it.category !== state.cat) return false;
     if ((it.importance ?? 1) < state.imp) return false;
     if (state.q) {
-      const hay = [it.title, it.title_vi, it.summary_vi, (it.guideline_codes || []).join(" ")].join(" ").toLowerCase();
+      const hay = [it.title, it.title_vi, it.title_en, it.summary_vi, it.summary_en, ...(it.key_points_vi || []), ...(it.key_points_en || []), (it.guideline_codes || []).join(" ")].join(" ").toLowerCase();
       if (!hay.includes(state.q)) return false;
     }
     return true;
@@ -145,10 +185,9 @@ function render() {
         ${it.category ? `<span class="tag">${esc(it.category)}</span>` : ""}
         ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}
         ${codes}
+        ${it.detailed ? '<span class="tag detail">Tóm tắt chi tiết</span>' : ""}
       </div>
-      <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title_vi || it.title)}</a></h3>
-      ${it.title_vi ? `<p class="orig">${esc(it.title)}</p>` : ""}
-      <p class="sum">${esc(it.summary_vi || it.excerpt || "")}</p>
+      ${body(it)}
       ${others.length ? `<div class="also">Cũng đăng tại: ${others.map(o =>
         `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} (${fmtDay(dayOf(o))})</a>`).join(", ")}</div>` : ""}
     </article>`;
@@ -168,6 +207,9 @@ function renderStatus() {
       : `<span class="err">Lỗi</span> · ${esc(st.error)}`;
     return `<tr><td>${esc(s.agency)}</td><td><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${cell}</td></tr>`;
   });
+  const ai = (m.status || {})._ai;
+  if (ai) rows.unshift(`<tr><td>AI</td><td>Tóm tắt (${esc(ai.provider)})</td><td>${ai.errors && ai.errors.length && !ai.done
+    ? `<span class="err">Lỗi</span> · ${esc(ai.errors[0])}` : `<span class="ok">OK</span>`} · ${ai.done} tin đã tóm tắt lượt này (${ai.detailed} chi tiết), còn ${ai.pending_after} tin chờ</td></tr>`);
   document.getElementById("status").innerHTML = rows.join("");
 }
 
