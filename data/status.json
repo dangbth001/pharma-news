@@ -2,86 +2,86 @@
  "fda-newly-added-guidance": {
   "ok": true,
   "found": 57,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:56+00:00"
  },
  "fda-search-guidance": {
   "ok": true,
   "found": 3,
-  "new": 3,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:56+00:00"
  },
  "fda-rss-drugs": {
   "ok": true,
   "found": 20,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:56+00:00"
  },
  "fda-rss-biologics": {
   "ok": true,
   "found": 20,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:56+00:00"
  },
  "fda-press": {
   "ok": true,
   "found": 20,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:56+00:00"
  },
  "fda-medwatch": {
   "ok": true,
   "found": 20,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "federal-register": {
   "ok": true,
   "found": 18,
-  "new": 15,
-  "at": "2026-12-13T15:22:01+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-scientific-guidelines": {
   "ok": true,
   "found": 14,
-  "new": 14,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-regulatory-procedural": {
   "ok": true,
   "found": 7,
-  "new": 7,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-public-consultations": {
   "ok": true,
   "found": 14,
-  "new": 14,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-news": {
   "ok": true,
   "found": 11,
-  "new": 11,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-whats-new": {
   "ok": true,
   "found": 27,
-  "new": 15,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-new-medicines": {
   "ok": true,
   "found": 17,
-  "new": 15,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:57+00:00"
  },
  "ema-inspections": {
   "ok": true,
   "found": 6,
-  "new": 6,
-  "at": "2026-12-13T15:22:02+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:30:58+00:00"
  },
  "ich-recent-updates": {
   "ok": false,
@@ -115,48 +115,87 @@
  "who-pq-news": {
   "ok": true,
   "found": 10,
-  "new": 10,
-  "at": "2026-12-13T15:22:09+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:31:02+00:00"
  },
  "who-norms-standards": {
   "ok": true,
   "found": 2,
-  "new": 2,
-  "at": "2026-12-13T15:22:10+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:31:02+00:00"
  },
  "who-trs": {
   "ok": true,
   "found": 54,
-  "new": 15,
-  "at": "2026-12-13T15:22:11+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:31:03+00:00"
  },
  "who-drug-information": {
   "ok": true,
   "found": 85,
-  "new": 15,
-  "at": "2026-12-13T15:22:11+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:31:04+00:00"
  },
  "who-product-alerts": {
   "ok": true,
   "found": 89,
-  "new": 15,
-  "at": "2026-12-13T15:22:11+00:00"
+  "new": 0,
+  "at": "2026-12-13T16:31:04+00:00"
  },
  "dav": {
-  "ok": false,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='dav.gov.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='dav.gov.vn', port=443) at 0x77bbde596d80>, 'Connection to dav.g",
-  "at": "2026-12-13T15:25:28+00:00"
+  "ok": true,
+  "found": 100,
+  "new": 15,
+  "at": "2026-12-13T16:31:04+00:00"
  },
  "raps": {
   "ok": true,
-  "found": 0,
-  "new": 0,
-  "at": "2026-12-13T15:25:30+00:00"
+  "found": 9,
+  "new": 9,
+  "at": "2026-12-13T16:31:09+00:00"
  },
  "eca-gmp-news": {
   "ok": true,
+  "found": 100,
+  "new": 100,
+  "at": "2026-12-13T16:31:09+00:00"
+ },
+ "_ai": {
+  "provider": "gemini",
+  "done": 65,
+  "detailed": 15,
+  "errors": [],
+  "pending_after": 346,
+  "at": "2026-12-13T16:56:18+00:00"
+ },
+ "ich-news": {
+  "ok": true,
+  "found": 10,
+  "new": 10,
+  "at": "2026-12-13T16:30:59+00:00"
+ },
+ "ich-public-consultations": {
+  "ok": true,
   "found": 0,
   "new": 0,
-  "at": "2026-12-13T15:25:31+00:00"
+  "at": "2026-12-13T16:30:59+00:00"
+ },
+ "ich-guidelines-in-process": {
+  "ok": true,
+  "found": 24,
+  "new": 15,
+  "at": "2026-12-13T16:30:59+00:00"
+ },
+ "ich-harmonised-guidelines": {
+  "ok": true,
+  "found": 24,
+  "new": 15,
+  "at": "2026-12-13T16:31:01+00:00"
+ },
+ "dav-press": {
+  "ok": true,
+  "found": 100,
+  "new": 15,
+  "at": "2026-12-13T16:31:08+00:00"
  }
 }
