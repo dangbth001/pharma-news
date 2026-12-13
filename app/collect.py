@@ -1,0 +1,143 @@
+"""Thu thập tin mới từ RSS, Federal Register API và các trang phải cào HTML."""
+import re
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urljoin, urlparse
+
+import feedparser
+from bs4 import BeautifulSoup
+
+from .common import get, item_id, now_iso
+
+MAX_PER_SOURCE_FIRST_RUN = 15
+
+
+def _clean(text: str, limit: int = 1500) -> str:
+    text = BeautifulSoup(text or "", "lxml").get_text(" ", strip=True)
+    return re.sub(r"\s+", " ", text)[:limit]
+
+
+def _date(entry) -> str | None:
+    for key in ("published_parsed", "updated_parsed"):
+        t = entry.get(key)
+        if t:
+            return datetime(*t[:6], tzinfo=timezone.utc).date().isoformat()
+    return None
+
+
+def _keep(title: str, src: dict) -> bool:
+    kws = src.get("keywords")
+    if not kws:
+        return True
+    t = title.lower()
+    return any(k.lower() in t for k in kws)
+
+
+def fetch_rss(src: dict) -> list[dict]:
+    r = get(src["url"], retries=src.get("retries", 2))
+    feed = feedparser.parse(r.content)
+    out = []
+    for e in feed.entries:
+        link = e.get("link")
+        title = _clean(e.get("title", ""), 400)
+        if not link or not title or not _keep(title, src):
+            continue
+        out.append({
+            "url": link,
+            "title": title,
+            "published": _date(e),
+            "excerpt": _clean(e.get("summary", "")),
+        })
+    return out
+
+
+def fetch_fedreg(src: dict) -> list[dict]:
+    since = (datetime.now(timezone.utc) - timedelta(days=10)).date().isoformat()
+    params = {
+        "conditions[agencies][]": "food-and-drug-administration",
+        "conditions[publication_date][gte]": since,
+        "per_page": 100,
+        "order": "newest",
+        "fields[]": ["title", "html_url", "publication_date", "abstract", "type"],
+    }
+    r = get(src["url"], params=params)
+    out = []
+    for d in r.json().get("results", []):
+        title = d.get("title") or ""
+        # chỉ giữ thông báo về guidance, rule, lấy ý kiến; bỏ các thông báo hành chính khác
+        if d.get("type") == "Notice" and not re.search(
+            r"guidance|guideline|draft|comment|regulation|requirement|ICH|good manufacturing|labeling",
+            title, re.I,
+        ):
+            continue
+        out.append({
+            "url": d["html_url"],
+            "title": f"[{d.get('type', '')}] {title}".strip(),
+            "published": d.get("publication_date"),
+            "excerpt": (d.get("abstract") or "")[:1500],
+        })
+    return out
+
+
+def fetch_scrape(src: dict) -> list[dict]:
+    r = get(src["url"], retries=src.get("retries", 2))
+    r.encoding = r.encoding or r.apparent_encoding
+    soup = BeautifulSoup(r.text, "lxml")
+    for tag in soup(["nav", "header", "footer", "script", "style", "noscript"]):
+        tag.decompose()
+    main = soup.find("main") or soup.find(id=re.compile("content|main", re.I)) or soup.body or soup
+    pat = re.compile(src["link_pattern"])
+    host = urlparse(src["url"]).netloc
+    seen, out = set(), []
+    for a in main.find_all("a", href=True):
+        href = urljoin(src["url"], a["href"])
+        text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        if not pat.search(href) or len(text) < 12 or href in seen:
+            continue
+        if href.rstrip("/") == src["url"].rstrip("/"):
+            continue
+        seen.add(href)
+        # ngữ cảnh xung quanh link (dòng bảng, mục danh sách) giúp tóm tắt chính xác hơn
+        ctx = a.find_parent(["tr", "li", "article", "div"])
+        excerpt = _clean(str(ctx), 800) if ctx else ""
+        if excerpt == text:
+            excerpt = ""
+        out.append({"url": href, "title": text[:400], "published": None, "excerpt": excerpt,
+                    "_internal": urlparse(href).netloc == host})
+    return out
+
+
+FETCHERS = {"rss": fetch_rss, "fedreg": fetch_fedreg, "scrape": fetch_scrape}
+
+
+def collect(sources: list[dict], state: dict, known_ids: set[str]) -> tuple[list[dict], dict]:
+    """Trả về (danh sách tin mới, báo cáo tình trạng từng nguồn)."""
+    new_items, report = [], {}
+    seen_by_source = state.setdefault("seen", {})
+    for src in sources:
+        sid = src["id"]
+        try:
+            raw = FETCHERS[src["type"]](src)
+        except Exception as e:  # một nguồn lỗi không làm hỏng cả lượt chạy
+            report[sid] = {"ok": False, "error": f"{type(e).__name__}: {str(e)[:200]}", "at": now_iso()}
+            print(f"[{sid}] LỖI: {e}")
+            continue
+        seen = set(seen_by_source.get(sid, []))
+        first_run = sid not in seen_by_source
+        fresh = []
+        for it in raw:
+            iid = item_id(it["url"])
+            if iid in seen or iid in known_ids:
+                seen.add(iid)
+                continue
+            seen.add(iid)
+            it.pop("_internal", None)
+            fresh.append({"id": iid, "source_id": sid, "agency": src["agency"],
+                          "source_name": src["name"], "first_seen": now_iso(), **it})
+        if first_run:
+            # lần chạy đầu: chỉ lấy vài mục đầu trang làm mốc, tránh tóm tắt hàng trăm tin cũ
+            fresh = fresh[:MAX_PER_SOURCE_FIRST_RUN]
+        seen_by_source[sid] = sorted(seen)[-5000:]
+        new_items.extend(fresh)
+        report[sid] = {"ok": True, "found": len(raw), "new": len(fresh), "at": now_iso()}
+        print(f"[{sid}] {len(raw)} mục, {len(fresh)} mới")
+    return new_items, report

@@ -1,0 +1,182 @@
+# Danh sách nguồn. type: rss | fedreg | scrape
+# scrape: lấy các link trong trang có href khớp link_pattern (regex), so với lần trước để tìm mục mới.
+# keywords (tùy chọn): chỉ giữ tin có tiêu đề chứa một trong các từ khóa (không phân biệt hoa thường).
+
+- id: fda-newly-added-guidance
+  agency: FDA
+  name: FDA Newly Added Guidance Documents
+  type: scrape
+  url: https://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents
+  link_pattern: '/(media/\d+/download|regulatory-information/search-fda-guidance-documents/)'
+
+- id: fda-search-guidance
+  agency: FDA
+  name: FDA Search Guidance Documents
+  type: scrape
+  url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents
+  link_pattern: '/regulatory-information/search-fda-guidance-documents/[a-z0-9-]+'
+
+- id: fda-rss-drugs
+  agency: FDA
+  name: "FDA What's New: Drugs"
+  type: rss
+  url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml
+
+- id: fda-rss-biologics
+  agency: FDA
+  name: "FDA What's New: Biologics"
+  type: rss
+  url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml
+
+- id: fda-press
+  agency: FDA
+  name: FDA Press Releases
+  type: rss
+  url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml
+
+- id: fda-medwatch
+  agency: FDA
+  name: FDA MedWatch Safety Alerts
+  type: rss
+  url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml
+
+- id: federal-register
+  agency: FDA
+  name: Federal Register (FDA)
+  type: fedreg
+  url: https://www.federalregister.gov/api/v1/documents.json
+
+- id: ema-scientific-guidelines
+  agency: EMA
+  name: EMA Scientific guidelines
+  type: rss
+  url: https://www.ema.europa.eu/en/scientific-guidelines.xml
+
+- id: ema-regulatory-procedural
+  agency: EMA
+  name: EMA Regulatory & procedural guidelines
+  type: rss
+  url: https://www.ema.europa.eu/en/regulatory-and-procedural-guideline.xml
+
+- id: ema-public-consultations
+  agency: EMA
+  name: EMA Public consultations
+  type: rss
+  url: https://www.ema.europa.eu/en/public-consultations.xml
+
+- id: ema-news
+  agency: EMA
+  name: EMA News & press releases
+  type: rss
+  url: https://www.ema.europa.eu/en/news.xml
+
+- id: ema-whats-new
+  agency: EMA
+  name: "EMA What's new"
+  type: rss
+  url: https://www.ema.europa.eu/en/whats-new.xml
+  # nhiều nhiễu: chỉ giữ mục liên quan quy định
+  keywords: [guideline, guidance, consultation, reflection paper, Q&A, questions and answers, GMP, GDP, GVP, GCP, regulation, procedural, ICH]
+
+- id: ema-new-medicines
+  agency: EMA
+  name: EMA New human medicines / EPAR
+  type: rss
+  url: https://www.ema.europa.eu/en/new-human-medicine-new.xml
+
+- id: ema-inspections
+  agency: EMA
+  name: EMA Inspections (GMP/GCP/GVP)
+  type: rss
+  url: https://www.ema.europa.eu/en/inspections.xml
+
+- id: ich-recent-updates
+  agency: ICH
+  name: ICH Recent Updates
+  type: scrape
+  url: https://www.ich.org/page/recent-updates
+  link_pattern: '(/news/|/page/|database\.ich\.org/.+\.pdf)'
+
+- id: ich-quality
+  agency: ICH
+  name: ICH Quality Guidelines
+  type: scrape
+  url: https://www.ich.org/page/quality-guidelines
+  link_pattern: 'database\.ich\.org/.+\.pdf'
+
+- id: ich-safety
+  agency: ICH
+  name: ICH Safety Guidelines
+  type: scrape
+  url: https://www.ich.org/page/safety-guidelines
+  link_pattern: 'database\.ich\.org/.+\.pdf'
+
+- id: ich-efficacy
+  agency: ICH
+  name: ICH Efficacy Guidelines
+  type: scrape
+  url: https://www.ich.org/page/efficacy-guidelines
+  link_pattern: 'database\.ich\.org/.+\.pdf'
+
+- id: ich-multidisciplinary
+  agency: ICH
+  name: ICH Multidisciplinary Guidelines
+  type: scrape
+  url: https://www.ich.org/page/multidisciplinary-guidelines
+  link_pattern: 'database\.ich\.org/.+\.pdf'
+
+- id: who-pq-news
+  agency: WHO
+  name: WHO Prequalification news
+  type: rss
+  url: https://extranet.who.int/prequal/rss.xml
+
+- id: who-norms-standards
+  agency: WHO
+  name: WHO Norms & standards for pharmaceuticals
+  type: scrape
+  url: https://www.who.int/teams/health-product-and-policy-standards/standards-and-specifications/norms-and-standards-for-pharmaceuticals/
+  link_pattern: '(/publications/|/docs/default-source/|\.pdf)'
+
+- id: who-trs
+  agency: WHO
+  name: WHO Technical Report Series (ECSPP)
+  type: scrape
+  url: https://extranet.who.int/pqweb/medicines/who-technical-report-series
+  link_pattern: '(trs|TRS|technical-report|\.pdf)'
+
+- id: who-drug-information
+  agency: WHO
+  name: WHO Drug Information
+  type: scrape
+  url: https://www.who.int/our-work/access-to-medicines-and-health-products/who-drug-information
+  link_pattern: '/publications/'
+
+- id: who-product-alerts
+  agency: WHO
+  name: WHO Medical Product Alerts
+  type: scrape
+  url: https://www.who.int/teams/regulation-prequalification/incidents-and-SF/full-list-of-who-medical-product-alerts
+  link_pattern: '/news/item/'
+
+- id: dav
+  agency: DAV
+  name: Cục Quản lý Dược (dav.gov.vn)
+  type: scrape
+  url: https://dav.gov.vn
+  link_pattern: '\.(html|htm)$|/(tin-tuc|van-ban|thong-bao)'
+  retries: 4
+
+- id: raps
+  agency: Tổng hợp
+  name: RAPS Regulatory Focus
+  type: scrape
+  url: https://www.raps.org/news-and-articles/news-articles
+  link_pattern: '/news-and-articles/news-articles/\d{4}/'
+
+- id: eca-gmp-news
+  agency: Tổng hợp
+  name: ECA GMP News
+  type: scrape
+  url: https://www.gmp-compliance.org/gmp-news
+  link_pattern: '/gmp-news/[a-z0-9-]{10,}'

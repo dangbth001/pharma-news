@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản tin quy định dược</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1d2330; --muted: #5d6677; --line: #e3e6eb;
+    --accent: #1b5e8a; --hi: #b4361f; --mid: #a66a00;
+    --FDA: #1f5fa8; --EMA: #2c7a4b; --ICH: #6a3fa0; --WHO: #0a7ea4; --DAV: #b4361f; --other: #5d6677;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171c; --card: #1c2027; --text: #e6e8ec; --muted: #9aa3b2; --line: #2c323c; --accent: #6fb3e0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 20px 16px 8px; max-width: 920px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .controls-inner { max-width: 920px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 4px 12px; cursor: pointer; font-size: 13px; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  select, input[type=search] { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+  input[type=search] { flex: 1; min-width: 180px; }
+  main { max-width: 920px; margin: 0 auto; padding: 8px 16px 60px; }
+  h2.day { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 22px 0 8px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+  article.imp3 { border-left: 4px solid var(--hi); }
+  article.imp2 { border-left: 4px solid var(--mid); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .badge { color: #fff; border-radius: 4px; padding: 1px 6px; font-weight: 600; font-size: 11px; }
+  .tag { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .tag.draft { border-color: var(--mid); color: var(--mid); }
+  h3 { font-size: 16px; margin: 2px 0; }
+  h3 a { color: var(--text); text-decoration: none; }
+  h3 a:hover { text-decoration: underline; }
+  .orig { font-size: 12.5px; color: var(--muted); margin: 0 0 6px; }
+  .sum { margin: 0; }
+  .also { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  .also a { color: var(--accent); }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  details.status { margin-top: 30px; font-size: 13px; color: var(--muted); }
+  details.status table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  details.status td { border-top: 1px solid var(--line); padding: 4px 6px; vertical-align: top; }
+  .ok { color: #2c7a4b; } .err { color: var(--hi); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bản tin quy định dược</h1>
+  <div class="sub" id="updated">Đang tải…</div>
+</header>
+<div class="controls"><div class="controls-inner" id="controls">
+  <span id="agencies"></span>
+  <select id="cat"><option value="">Tất cả loại tin</option></select>
+  <select id="imp">
+    <option value="1">Mọi mức độ</option>
+    <option value="2">Từ đáng chú ý</option>
+    <option value="3">Chỉ quan trọng</option>
+  </select>
+  <select id="range">
+    <option value="7">7 ngày</option>
+    <option value="30" selected>30 ngày</option>
+    <option value="90">90 ngày</option>
+    <option value="3650">Tất cả</option>
+  </select>
+  <input type="search" id="q" placeholder="Tìm: E6(R3), nitrosamine, GMP…">
+</div></div>
+<main>
+  <div id="list"></div>
+  <details class="status"><summary>Tình trạng nguồn</summary><table id="status"></table></details>
+</main>
+<script>
+const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "DAV", "Tổng hợp"];
+const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "" };
+let DATA = { meta: {}, items: [] };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const color = a => `var(--${["FDA","EMA","ICH","WHO","DAV"].includes(a) ? a : "other"})`;
+const dayOf = it => (it.published || it.first_seen || "").slice(0, 10);
+const fmtDay = d => { const [y, m, dd] = d.split("-"); return `${dd}/${m}/${y}`; };
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
+
+function buildControls() {
+  const box = document.getElementById("agencies");
+  for (const a of AGENCIES) {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = a; b.setAttribute("aria-pressed", "false");
+    b.onclick = () => {
+      state.agencies.has(a) ? state.agencies.delete(a) : state.agencies.add(a);
+      b.setAttribute("aria-pressed", state.agencies.has(a)); render();
+    };
+    box.appendChild(b); box.append(" ");
+  }
+  const cats = [...new Set(DATA.items.map(i => i.category).filter(Boolean))].sort();
+  const sel = document.getElementById("cat");
+  for (const c of cats) sel.add(new Option(c, c));
+  sel.onchange = e => { state.cat = e.target.value; render(); };
+  document.getElementById("imp").onchange = e => { state.imp = +e.target.value; render(); };
+  document.getElementById("range").onchange = e => { state.range = +e.target.value; render(); };
+  document.getElementById("q").oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
+}
+
+function render() {
+  const since = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10);
+  const byCluster = {};
+  for (const it of DATA.items) (byCluster[it.cluster_id] ??= []).push(it);
+  const shown = DATA.items.filter(it => {
+    if (!it.is_primary) return false;
+    if (dayOf(it) < since) return false;
+    if (state.agencies.size && !byCluster[it.cluster_id].some(m => state.agencies.has(m.agency))) return false;
+    if (state.cat && it.category !== state.cat) return false;
+    if ((it.importance ?? 1) < state.imp) return false;
+    if (state.q) {
+      const hay = [it.title, it.title_vi, it.summary_vi, (it.guideline_codes || []).join(" ")].join(" ").toLowerCase();
+      if (!hay.includes(state.q)) return false;
+    }
+    return true;
+  });
+  const list = document.getElementById("list");
+  if (!shown.length) { list.innerHTML = '<p class="empty">Không có tin phù hợp bộ lọc.</p>'; return; }
+  let html = "", lastDay = "";
+  for (const it of shown) {
+    const d = dayOf(it);
+    if (d !== lastDay) { html += `<h2 class="day">${fmtDay(d)}</h2>`; lastDay = d; }
+    const others = byCluster[it.cluster_id].filter(m => m.id !== it.id);
+    const codes = (it.guideline_codes || []).map(c => `<span class="tag">${esc(c)}</span>`).join("");
+    html += `<article class="imp${it.importance ?? 1}">
+      <div class="meta">
+        <span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
+        <span>${esc(it.source_name)}</span>
+        ${it.category ? `<span class="tag">${esc(it.category)}</span>` : ""}
+        ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}
+        ${codes}
+      </div>
+      <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title_vi || it.title)}</a></h3>
+      ${it.title_vi ? `<p class="orig">${esc(it.title)}</p>` : ""}
+      <p class="sum">${esc(it.summary_vi || it.excerpt || "")}</p>
+      ${others.length ? `<div class="also">Cũng đăng tại: ${others.map(o =>
+        `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} (${fmtDay(dayOf(o))})</a>`).join(", ")}</div>` : ""}
+    </article>`;
+  }
+  list.innerHTML = html;
+}
+
+function renderStatus() {
+  const m = DATA.meta;
+  const t = m.updated_at ? new Date(m.updated_at).toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" }) : "?";
+  document.getElementById("updated").textContent =
+    `Cập nhật lúc ${t} (giờ Việt Nam) · ${m.new_this_run ?? 0} tin mới ở lượt gần nhất · ${m.total ?? 0} tin lưu trữ`;
+  const rows = Object.entries(m.sources || {}).map(([id, s]) => {
+    const st = (m.status || {})[id];
+    const cell = !st ? "chưa chạy" : st.ok ? `<span class="ok">OK</span> · ${st.found} mục, ${st.new} mới`
+      : `<span class="err">Lỗi</span> · ${esc(st.error)}`;
+    return `<tr><td>${esc(s.agency)}</td><td><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${cell}</td></tr>`;
+  });
+  document.getElementById("status").innerHTML = rows.join("");
+}
+
+fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  DATA = d; buildControls(); renderStatus(); render();
+}).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
+</script>
+</body>
+</html>
