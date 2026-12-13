@@ -12,6 +12,7 @@ from datetime import datetime, timedelta, timezone
 import yaml
 
 from .collect import collect
+from .enrich import enrich_dates
 from .common import DATA, DOCS, ROOT, load_json, now_iso, save_json
 from .dedupe import assign_clusters
 from .classify import classify
@@ -26,6 +27,7 @@ def main():
     args = ap.parse_args()
 
     sources = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))
+    sources_all = list(sources)
     if args.only:
         wanted = set(args.only.split(","))
         sources = [s for s in sources if s["id"] in wanted]
@@ -36,6 +38,11 @@ def main():
 
     new, report = collect(sources, state, {it["id"] for it in items})
     items.extend(new)
+
+    # Ngày đăng / cập nhật trên trang gốc (cho tin cào HTML không có ngày)
+    from . import enrich
+    enrich.SCRAPED = {s["id"] for s in sources_all if s["type"] == "scrape"}
+    enrich_dates(items)
 
     # Phân loại bằng từ khóa cho mọi tin mới (miễn phí). Nếu có cấu hình AI thì AI ghi đè bằng bản tóm tắt tiếng Việt.
     for it in new:

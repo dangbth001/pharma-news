@@ -6,6 +6,7 @@ from urllib.parse import urljoin, urlparse
 import feedparser
 from bs4 import BeautifulSoup
 
+from . import dates
 from .common import get, item_id, now_iso
 
 MAX_PER_SOURCE_FIRST_RUN = 15
@@ -14,6 +15,11 @@ MAX_PER_SOURCE_FIRST_RUN = 15
 def _clean(text: str, limit: int = 1500) -> str:
     text = BeautifulSoup(text or "", "lxml").get_text(" ", strip=True)
     return re.sub(r"\s+", " ", text)[:limit]
+
+
+def _updated(entry) -> str | None:
+    t = entry.get("updated_parsed")
+    return datetime(*t[:6], tzinfo=timezone.utc).date().isoformat() if t else None
 
 
 def _date(entry) -> str | None:
@@ -45,6 +51,7 @@ def fetch_rss(src: dict) -> list[dict]:
             "url": link,
             "title": title,
             "published": _date(e),
+            "updated": _updated(e),
             "excerpt": _clean(e.get("summary", "")),
         })
     return out
@@ -115,7 +122,9 @@ def fetch_scrape(src: dict) -> list[dict]:
         excerpt = _clean(str(ctx), 800) if ctx else ""
         if excerpt == text:
             excerpt = ""
-        out.append({"url": href, "title": text[:400], "published": None, "excerpt": excerpt,
+        us = src.get("agency") == "FDA"
+        published = dates.from_url(href) or dates.from_text(excerpt or text, us=us)
+        out.append({"url": href, "title": text[:400], "published": published, "excerpt": excerpt,
                     "_internal": urlparse(href).netloc == host})
     return out
 

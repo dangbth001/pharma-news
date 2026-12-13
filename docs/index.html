@@ -41,6 +41,7 @@
   article.imp2 { border-left: 4px solid var(--mid); }
   .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
   .badge { color: #fff; border-radius: 4px; padding: 1px 6px; font-weight: 600; font-size: 11px; }
+  .date { font-size: 12px; color: var(--muted); margin: -2px 0 2px; }
   .tag { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
   .tag.draft { border-color: var(--mid); color: var(--mid); }
   h3 { font-size: 16px; margin: 2px 0; }
@@ -129,6 +130,15 @@ function buildControls() {
   document.getElementById("q").oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
 }
 
+function dateLine(it) {
+  const en = state.lang === "en";
+  const parts = [];
+  if (it.published) parts.push(`${en ? "Published" : "Đăng"} ${fmtDay(it.published)}`);
+  if (it.updated && it.updated !== it.published) parts.push(`${en ? "updated" : "cập nhật"} ${fmtDay(it.updated)}`);
+  if (!parts.length) parts.push(`${en ? "Fetched" : "Lấy về"} ${fmtDay(it.first_seen.slice(0, 10))}`);
+  return `<div class="date">${parts.join(" · ")}</div>`;
+}
+
 function body(it) {
   const L = state.lang;
   const tVi = it.title_vi || it.title, tEn = it.title_en || it.title;
@@ -187,6 +197,7 @@ function render() {
         ${codes}
         ${it.detailed ? '<span class="tag detail">Tóm tắt chi tiết</span>' : ""}
       </div>
+      ${dateLine(it)}
       ${body(it)}
       ${others.length ? `<div class="also">Cũng đăng tại: ${others.map(o =>
         `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} (${fmtDay(dayOf(o))})</a>`).join(", ")}</div>` : ""}
