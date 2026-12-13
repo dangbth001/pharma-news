@@ -90,40 +90,32 @@
   type: rss
   url: https://www.ema.europa.eu/en/inspections.xml
 
-- id: ich-recent-updates
+- id: ich-news
   agency: ICH
-  name: ICH Recent Updates
-  type: scrape
-  url: https://www.ich.org/page/recent-updates
-  link_pattern: '(/news/|/page/|database\.ich\.org/.+\.pdf)'
+  name: ICH News (guideline Step 2/4, Assembly)
+  type: rss
+  url: https://ich.org/feed/
 
-- id: ich-quality
+- id: ich-public-consultations
   agency: ICH
-  name: ICH Quality Guidelines
+  name: ICH Public Consultations (Step 2)
   type: scrape
-  url: https://www.ich.org/page/quality-guidelines
-  link_pattern: 'database\.ich\.org/.+\.pdf'
+  url: https://ich.org/guidelines-products/public-consultations/
+  link_pattern: 'ich\.org/public-consultations/[a-z0-9-]+/?$'
 
-- id: ich-safety
+- id: ich-guidelines-in-process
   agency: ICH
-  name: ICH Safety Guidelines
+  name: ICH Guidelines in Process
   type: scrape
-  url: https://www.ich.org/page/safety-guidelines
-  link_pattern: 'database\.ich\.org/.+\.pdf'
+  url: https://ich.org/guidelines-products/guidelines-products-search-results-page/?_post_type=draft_guideline
+  link_pattern: 'ich\.org/guidelines-under-development/[a-z0-9-]+/?$'
 
-- id: ich-efficacy
+- id: ich-harmonised-guidelines
   agency: ICH
-  name: ICH Efficacy Guidelines
+  name: ICH Harmonised Guidelines (Q/S/E/M)
   type: scrape
-  url: https://www.ich.org/page/efficacy-guidelines
-  link_pattern: 'database\.ich\.org/.+\.pdf'
-
-- id: ich-multidisciplinary
-  agency: ICH
-  name: ICH Multidisciplinary Guidelines
-  type: scrape
-  url: https://www.ich.org/page/multidisciplinary-guidelines
-  link_pattern: 'database\.ich\.org/.+\.pdf'
+  url: https://ich.org/guidelines-products/guidelines-products-search-results-page/?_post_type=guideline
+  link_pattern: 'ich\.org/guidelines/[a-z0-9-]+/?$'
 
 - id: who-pq-news
   agency: WHO
@@ -159,24 +151,33 @@
   url: https://www.who.int/teams/regulation-prequalification/incidents-and-SF/full-list-of-who-medical-product-alerts
   link_pattern: '/news/item/'
 
+# dav.gov.vn chặn truy cập từ máy chủ nước ngoài (GitHub đặt ở Mỹ), nên lấy qua Google News.
 - id: dav
   agency: DAV
   name: Cục Quản lý Dược (dav.gov.vn)
-  type: scrape
+  type: gnews
   url: https://dav.gov.vn
-  link_pattern: '\.(html|htm)$|/(tin-tuc|van-ban|thong-bao)'
-  retries: 4
+  query: site:dav.gov.vn
+
+- id: dav-press
+  agency: DAV
+  name: Tin báo chí về Cục Quản lý Dược
+  type: gnews
+  url: https://dav.gov.vn
+  query: '"Cục Quản lý Dược" (thu hồi OR "công văn" OR "thông tư" OR "đình chỉ" OR "cấp phép" OR "số đăng ký" OR "hướng dẫn")'
 
 - id: raps
   agency: Tổng hợp
   name: RAPS Regulatory Focus
   type: scrape
-  url: https://www.raps.org/news-and-articles/news-articles
-  link_pattern: '/news-and-articles/news-articles/\d{4}/'
+  url: https://www.raps.org/news-insights/regulatory-focus.html
+  link_pattern: 'raps\.org/resource/[a-z0-9-]{15,}\.html$'
 
+# trang tin ECA dựng bằng JavaScript nên không cào trực tiếp được; lấy qua Google News
 - id: eca-gmp-news
   agency: Tổng hợp
   name: ECA GMP News
-  type: scrape
+  type: gnews
   url: https://www.gmp-compliance.org/gmp-news
-  link_pattern: '/gmp-news/[a-z0-9-]{10,}'
+  query: site:gmp-compliance.org
+  lang: en

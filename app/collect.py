@@ -91,8 +91,15 @@ def fetch_scrape(src: dict) -> list[dict]:
     for a in main.find_all("a", href=True):
         href = urljoin(src["url"], a["href"])
         text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
-        if not pat.search(href) or len(text) < 12 or href in seen:
+        if not pat.search(href) or href in seen:
             continue
+        if len(text) < 12 or GENERIC.match(text):
+            # link kiểu "Visit Page", "Xem thêm": lấy tiêu đề của khối chứa link
+            box = a.find_parent(["article", "li", "tr", "div"])
+            h = box.find(["h1", "h2", "h3", "h4", "h5", "strong"]) if box else None
+            text = re.sub(r"\s+", " ", h.get_text(" ", strip=True)) if h else ""
+            if len(text) < 6:
+                continue
         if href.rstrip("/") == src["url"].rstrip("/"):
             continue
         seen.add(href)
@@ -106,7 +113,32 @@ def fetch_scrape(src: dict) -> list[dict]:
     return out
 
 
-FETCHERS = {"rss": fetch_rss, "fedreg": fetch_fedreg, "scrape": fetch_scrape}
+GENERIC = re.compile(r"^(visit page|read more|more|learn more|details|xem thêm|chi tiết|download)$", re.I)
+
+GNEWS_EXCLUDE = re.compile(r"thuvienphapluat|vbpl\.vn", re.I)
+
+
+def fetch_gnews(src: dict) -> list[dict]:
+    """Google News RSS: dùng cho trang chặn truy cập từ nước ngoài (ví dụ dav.gov.vn)."""
+    if src.get("lang") == "en":
+        params = {"q": src["query"], "hl": "en-US", "gl": "US", "ceid": "US:en"}
+    else:
+        params = {"q": src["query"], "hl": "vi", "gl": "VN", "ceid": "VN:vi"}
+    r = get("https://news.google.com/rss/search", params=params)
+    feed = feedparser.parse(r.content)
+    out = []
+    for e in feed.entries:
+        title = _clean(e.get("title", ""), 400)
+        src_href = (e.get("source") or {}).get("href", "")
+        if not e.get("link") or not title or GNEWS_EXCLUDE.search(src_href + title):
+            continue
+        title = re.sub(r"\s+-\s+[^-]+$", "", title)  # bỏ hậu tố " - tên báo"
+        out.append({"url": e["link"], "title": title, "published": _date(e),
+                    "excerpt": f"Nguồn: {src_href}" if src_href else ""})
+    return out
+
+
+FETCHERS = {"gnews": fetch_gnews, "rss": fetch_rss, "fedreg": fetch_fedreg, "scrape": fetch_scrape}
 
 
 def collect(sources: list[dict], state: dict, known_ids: set[str]) -> tuple[list[dict], dict]:

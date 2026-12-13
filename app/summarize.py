@@ -102,6 +102,8 @@ PDF_LINK = re.compile(r"\.pdf($|\?)|/media/\d+/download|/documents/[^\"']+_en\.p
 
 def fetch_text(url: str, limit: int, want_document: bool = False) -> tuple[str, str]:
     """Trả về (nội dung chữ, url văn bản đã đọc). Với guideline thì đi tiếp vào file PDF nếu trang có link."""
+    if "news.google.com" in url:  # link chuyển hướng của Google News: không đọc được nội dung
+        return "", url
     try:
         r = get(url, retries=1, timeout=40)
     except Exception:
