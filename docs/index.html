@@ -2,7 +2,15 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17548c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tin Dược">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon.png">
 <title>Bản tin quy định dược</title>
 <style>
   :root {
@@ -15,16 +23,18 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
-  header { padding: 20px 16px 8px; max-width: 920px; margin: 0 auto; }
+  body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  header { padding: calc(20px + env(safe-area-inset-top)) 16px 8px; max-width: 920px; margin: 0 auto; }
   h1 { font-size: 22px; margin: 0 0 4px; }
   .sub { color: var(--muted); font-size: 13px; }
   .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
   .controls-inner { max-width: 920px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  @media (max-width: 600px) { #agencies { display: flex; gap: 6px; overflow-x: auto; width: 100%; scrollbar-width: none; } #agencies::-webkit-scrollbar { display: none; } .controls { position: static; } .chip { flex: none; } }
   .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 4px 12px; cursor: pointer; font-size: 13px; }
   .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
   select, input[type=search] { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
   input[type=search] { flex: 1; min-width: 180px; }
-  main { max-width: 920px; margin: 0 auto; padding: 8px 16px 60px; }
+  main { max-width: 920px; margin: 0 auto; padding: 8px 16px calc(60px + env(safe-area-inset-bottom)); }
   h2.day { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 22px 0 8px; }
   article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
   article.imp3 { border-left: 4px solid var(--hi); }
@@ -37,7 +47,8 @@
   h3 a { color: var(--text); text-decoration: none; }
   h3 a:hover { text-decoration: underline; }
   .orig { font-size: 12.5px; color: var(--muted); margin: 0 0 6px; }
-  .sum { margin: 0; }
+  .sum { margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; cursor: pointer; }
+  .sum.open { -webkit-line-clamp: unset; }
   .also { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .also a { color: var(--accent); }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
@@ -143,6 +154,7 @@ function render() {
     </article>`;
   }
   list.innerHTML = html;
+  list.querySelectorAll('.sum').forEach(p => p.onclick = () => p.classList.toggle('open'));
 }
 
 function renderStatus() {
@@ -162,6 +174,7 @@ function renderStatus() {
 fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   DATA = d; buildControls(); renderStatus(); render();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
 </html>
