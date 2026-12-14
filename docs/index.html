@@ -64,6 +64,29 @@
   details.status table { border-collapse: collapse; width: 100%; margin-top: 8px; }
   details.status td { border-top: 1px solid var(--line); padding: 4px 6px; vertical-align: top; }
   .ok { color: #2c7a4b; } .err { color: var(--hi); }
+  article.card { cursor: pointer; transition: background .15s; }
+  article.card:active { background: var(--line); }
+  article.card h3 { font-size: 16px; margin: 2px 0 4px; }
+  .sum.short { -webkit-line-clamp: 3; color: var(--text); }
+  .more { font-size: 12.5px; color: var(--accent); margin-top: 6px; }
+  body.noscroll { overflow: hidden; }
+  #detail { position: fixed; inset: 0; z-index: 10; background: var(--bg); overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: 0 16px calc(40px + env(safe-area-inset-bottom)); }
+  #detail[hidden] { display: none; }
+  .dbar { position: sticky; top: 0; background: var(--bg); padding: calc(10px + env(safe-area-inset-top)) 0 8px; border-bottom: 1px solid var(--line); margin: 0 -16px 12px; padding-left: 12px; }
+  #back { border: 0; background: none; color: var(--accent); font-size: 17px; padding: 6px 4px; cursor: pointer; }
+  #detail-body { max-width: 760px; margin: 0 auto; }
+  h2.dt { font-size: 20px; line-height: 1.35; margin: 6px 0 4px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); margin: 8px 0; }
+  .deadline { background: var(--card); border: 1px solid var(--mid); border-radius: 8px; padding: 8px 10px; font-size: 14px; }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+  section.lang h4 { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  section.lang h5 { margin: 10px 0 2px; font-size: 14px; }
+  section.lang ul { margin: 4px 0; padding-left: 20px; }
+  section.lang li { margin: 4px 0; }
+  .note { color: var(--muted); font-size: 13px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -92,6 +115,10 @@
   </select>
   <input type="search" id="q" placeholder="Tìm: E6(R3), nitrosamine, GMP…">
 </div></div>
+<div id="detail" hidden>
+  <div class="dbar"><button id="back" type="button">‹ Quay lại</button></div>
+  <div id="detail-body"></div>
+</div>
 <main>
   <div id="list"></div>
   <details class="status"><summary>Tình trạng nguồn</summary><table id="status"></table></details>
@@ -139,35 +166,81 @@ function dateLine(it) {
   return `<div class="date">${parts.join(" · ")}</div>`;
 }
 
-function body(it) {
-  const L = state.lang;
-  const tVi = it.title_vi || it.title, tEn = it.title_en || it.title;
-  const title = L === "en" ? tEn : tVi;
-  const sub = L === "both" && it.title_en ? it.title_en : (L === "vi" && it.title_vi ? it.title : "");
-  const link = `<h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(title)}</a></h3>`
-    + (sub && sub !== title ? `<p class="orig">${esc(sub)}</p>` : "");
-  if (!it.ai) return link + `<p class="sum">${esc(it.excerpt || "")}</p>`;
-  const sumVi = it.summary_vi ? `<p class="sum"><span class="lg">VI</span> ${esc(it.summary_vi)}</p>` : "";
-  const sumEn = it.summary_en ? `<p class="sum en"><span class="lg">EN</span> ${esc(it.summary_en)}</p>` : "";
-  let html = link + (L === "en" ? sumEn : L === "vi" ? sumVi : sumVi + sumEn);
-  const kv = it.key_points_vi || [], ke = it.key_points_en || [];
-  if (kv.length || ke.length) {
-    const list = arr => `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
-    const inner = L === "en" ? list(ke) : L === "vi" ? list(kv)
-      : `<div class="kp"><b>Tiếng Việt</b>${list(kv)}</div><div class="kp"><b>English</b>${list(ke)}</div>`;
-    html += `<details class="points"${it.detailed ? " open" : ""}><summary>${L === "en" ? "Key points" : "Điểm chính"} (${Math.max(kv.length, ke.length)})</summary>${inner}</details>`;
-  }
-  const extra = [];
-  if (it.deadline) extra.push(`${L === "en" ? "Deadline / effective" : "Hạn góp ý / hiệu lực"}: <b>${esc(fmtDay(it.deadline))}</b>`);
-  if (it.doc_url) extra.push(`<a href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${L === "en" ? "Full document (PDF)" : "Văn bản gốc (PDF)"}</a>`);
-  if (extra.length) html += `<div class="also">${extra.join(" · ")}</div>`;
-  return html;
+const titleOf = it => state.lang === "en" ? (it.title_en || it.title) : (it.title_vi || it.title);
+const shortSum = it => !it.ai ? (it.excerpt || "")
+  : state.lang === "en" ? (it.summary_en || it.summary_vi) : (it.summary_vi || it.summary_en);
+const byId = {}, byCluster = {};
+
+function tags(it) {
+  const codes = (it.guideline_codes || []).map(c => `<span class="tag">${esc(c)}</span>`).join("");
+  return `${it.category ? `<span class="tag">${esc(it.category)}</span>` : ""}
+    ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}${codes}
+    ${it.detailed ? '<span class="tag detail">Tóm tắt chi tiết</span>' : ""}`;
 }
+
+function card(it) {
+  const n = (it.key_points_vi || it.key_points_en || []).length;
+  return `<article class="card imp${it.importance ?? 1}" data-id="${esc(it.id)}" tabindex="0" role="button">
+    <div class="meta">
+      <span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
+      <span>${esc(it.source_name)}</span>
+      ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}
+      ${(it.guideline_codes || []).map(c => `<span class="tag">${esc(c)}</span>`).join("")}
+    </div>
+    ${dateLine(it)}
+    <h3>${esc(titleOf(it))}</h3>
+    <p class="sum short">${esc(shortSum(it))}</p>
+    <div class="more">${n ? `${n} ${state.lang === "en" ? "key points" : "điểm chính"} · ` : ""}${state.lang === "en" ? "Read more" : "Xem chi tiết"} ›</div>
+  </article>`;
+}
+
+function detail(it) {
+  const L = state.lang, en = L === "en";
+  const list = arr => `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  let h = `<div class="meta"><span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
+      <span>${esc(it.source_name)}</span></div>${dateLine(it)}
+    <h2 class="dt">${esc(titleOf(it))}</h2>`;
+  const other = L === "en" ? (it.title_vi || "") : (it.title_en || (it.title_vi ? it.title : ""));
+  if (other && other !== titleOf(it)) h += `<p class="orig">${esc(other)}</p>`;
+  h += `<div class="tags">${tags(it)}</div>`;
+  if (it.deadline) h += `<p class="deadline">${en ? "Comment deadline / effective date" : "Hạn góp ý / ngày hiệu lực"}: <b>${esc(fmtDay(it.deadline))}</b></p>`;
+  if (!it.ai) {
+    h += `<p class="note">${en ? "Not summarized yet. Original excerpt:" : "Chưa có bản tóm tắt AI. Đoạn trích gốc:"}</p><p>${esc(it.excerpt || "")}</p>`;
+  } else {
+    const kv = it.key_points_vi || [], ke = it.key_points_en || [];
+    const sec = (label, sum, kp) => `<section class="lang"><h4>${label}</h4><p>${esc(sum || "")}</p>${kp.length
+      ? `<h5>${label === "English" ? "Key points" : "Điểm chính"}</h5>${list(kp)}` : ""}</section>`;
+    if (L !== "en") h += sec("Tiếng Việt", it.summary_vi, kv);
+    if (L !== "vi") h += sec("English", it.summary_en, ke);
+  }
+  h += `<div class="actions"><a class="btn" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${en ? "Open original page" : "Mở trang gốc"} ↗</a>`;
+  if (it.doc_url) h += `<a class="btn" href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${en ? "Full document (PDF)" : "Văn bản gốc (PDF)"} ↗</a>`;
+  h += `</div>`;
+  const others = (byCluster[it.cluster_id] || []).filter(m => m.id !== it.id);
+  if (others.length) h += `<div class="also">${en ? "Also published by" : "Cũng đăng tại"}: ${others.map(o =>
+    `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} – ${esc(o.source_name)} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
+  return h;
+}
+
+function showDetail() {
+  const m = location.hash.match(/^#tin\/(.+)$/);
+  const box = document.getElementById("detail");
+  const it = m && byId[decodeURIComponent(m[1])];
+  if (!it) { box.hidden = true; document.body.classList.remove("noscroll"); return; }
+  document.getElementById("detail-body").innerHTML = detail(it);
+  document.getElementById("back").textContent = state.lang === "en" ? "‹ Back" : "‹ Quay lại";
+  box.hidden = false; box.scrollTop = 0; document.body.classList.add("noscroll");
+}
+let openedFromList = false;
+function openItem(id) { openedFromList = true; location.hash = "tin/" + encodeURIComponent(id); }
+function closeDetail() {
+  if (openedFromList) { openedFromList = false; history.back(); }
+  else { history.replaceState(null, "", location.pathname); showDetail(); }
+}
+window.addEventListener("hashchange", showDetail);
 
 function render() {
   const since = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10);
-  const byCluster = {};
-  for (const it of DATA.items) (byCluster[it.cluster_id] ??= []).push(it);
   const shown = DATA.items.filter(it => {
     if (!it.is_primary) return false;
     if (dayOf(it) < since) return false;
@@ -186,25 +259,14 @@ function render() {
   for (const it of shown) {
     const d = dayOf(it);
     if (d !== lastDay) { html += `<h2 class="day">${fmtDay(d)}</h2>`; lastDay = d; }
-    const others = byCluster[it.cluster_id].filter(m => m.id !== it.id);
-    const codes = (it.guideline_codes || []).map(c => `<span class="tag">${esc(c)}</span>`).join("");
-    html += `<article class="imp${it.importance ?? 1}">
-      <div class="meta">
-        <span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
-        <span>${esc(it.source_name)}</span>
-        ${it.category ? `<span class="tag">${esc(it.category)}</span>` : ""}
-        ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}
-        ${codes}
-        ${it.detailed ? '<span class="tag detail">Tóm tắt chi tiết</span>' : ""}
-      </div>
-      ${dateLine(it)}
-      ${body(it)}
-      ${others.length ? `<div class="also">Cũng đăng tại: ${others.map(o =>
-        `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} (${fmtDay(dayOf(o))})</a>`).join(", ")}</div>` : ""}
-    </article>`;
+    html += card(it);
   }
   list.innerHTML = html;
-  list.querySelectorAll('.sum').forEach(p => p.onclick = () => p.classList.toggle('open'));
+  list.querySelectorAll(".card").forEach(c => {
+    c.onclick = () => openItem(c.dataset.id);
+    c.onkeydown = e => { if (e.key === "Enter") openItem(c.dataset.id); };
+  });
+  if (!document.getElementById("detail").hidden) showDetail();
 }
 
 function renderStatus() {
@@ -225,8 +287,11 @@ function renderStatus() {
 }
 
 fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  DATA = d; buildControls(); renderStatus(); render();
+  DATA = d;
+  for (const it of d.items) { byId[it.id] = it; (byCluster[it.cluster_id] ??= []).push(it); }
+  buildControls(); renderStatus(); render(); showDetail();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
+document.getElementById("back").onclick = closeDetail;
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>

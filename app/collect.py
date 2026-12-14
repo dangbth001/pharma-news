@@ -112,7 +112,7 @@ def fetch_scrape(src: dict) -> list[dict]:
                 if h:
                     text = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
                     break
-            if len(text) < 6:
+            if len(text) < 12:
                 continue
         if href.rstrip("/") == src["url"].rstrip("/"):
             continue
@@ -129,7 +129,7 @@ def fetch_scrape(src: dict) -> list[dict]:
     return out
 
 
-GENERIC = re.compile(r"^(visit page|read more|more|learn more|details|xem thêm|chi tiết|download)$", re.I)
+GENERIC = re.compile(r"^(visit page|read more|more|learn more|details|view all\W*|see all\W*|xem thêm|chi tiết|download)$", re.I)
 
 GNEWS_EXCLUDE = re.compile(r"thuvienphapluat|vbpl\.vn", re.I)
 

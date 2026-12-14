@@ -5,6 +5,7 @@
     python -m app.run --only dav,raps # chỉ chạy một số nguồn
 """
 import argparse
+import re
 import os
 import shutil
 from datetime import datetime, timedelta, timezone
@@ -57,7 +58,8 @@ def main():
         status["_ai"] = {**ai_report, "at": now_iso()}
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
-    items = [it for it in items if it.get("relevant", True) and it["first_seen"] >= cutoff]
+    items = [it for it in items if it.get("relevant", True) and it["first_seen"] >= cutoff
+             and len(it["title"]) >= 12 and not re.match(r"(?i)^(documents|view all)", it["title"])]
     assign_clusters(items)
     items.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
 
