@@ -5,7 +5,7 @@ Mỗi sáng 7:00 (giờ VN) GitHub Actions chạy `python -m app.run`:
 1. **Thu thập** từ 27 nguồn trong `sources.yaml` (RSS, Federal Register API, cào HTML).
 2. **Phân loại** bằng từ khóa (luôn chạy), rồi **tóm tắt tiếng Việt** bằng Gemini (bản miễn phí của Google), tối đa 60 tin mỗi lượt. Nếu Gemini lỗi hoặc hết hạn mức, tin vẫn hiện với đoạn trích gốc và sẽ được tóm tắt ở lượt sau.
 3. **Gộp trùng** theo URL, tiêu đề và mã guideline ICH (ví dụ E6(R3) đăng ở ICH, EMA, FDA chỉ hiện 1 lần, kèm link "Cũng đăng tại").
-4. **Xuất** `docs/data.json`; trang `docs/index.html` hiển thị, lọc theo cơ quan, loại tin, mức độ, từ khóa.
+4. **Xuất** `docs/data.json` (thẻ tóm tắt) và `docs/details/<id>.json` (bài chi tiết: bối cảnh, nội dung, đối tượng, mốc thời gian, lưu ý cho doanh nghiệp VN, trích văn bản gốc; mỗi lượt viết tối đa `DEEP_PER_RUN`=30 bài); trang `docs/index.html` hiển thị, lọc theo cơ quan, loại tin, mức độ, từ khóa.
 
 ## Cài đặt
 - Repo để **public** thì Actions và Pages miễn phí, không giới hạn phút.

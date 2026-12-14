@@ -21,6 +21,28 @@ from .classify import classify
 KEEP_DAYS = 365
 
 
+def export_details(items: list[dict]) -> list[dict]:
+    """Ghi bài chi tiết của từng tin ra docs/details/<id>.json (tải khi mở tin), data.json chỉ giữ cờ has_deep."""
+    out_dir = DOCS / "details"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    keep, slim = set(), []
+    for it in items:
+        it = dict(it)
+        deep = it.pop("deep", None)
+        it.pop("deep_tried", None)
+        if deep:
+            path = out_dir / f"{it['id']}.json"
+            if load_json(path, None) != deep:
+                save_json(path, deep)
+            keep.add(path.name)
+            it["has_deep"] = True
+        slim.append(it)
+    for f in out_dir.glob("*.json"):
+        if f.name not in keep:
+            f.unlink()
+    return slim
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-summary", action="store_true")
@@ -53,7 +75,13 @@ def main():
         from .summarize import summarize
         pending = [it for it in items if not it.get("ai")]
         pending.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
-        ai_report = summarize(pending, provider)
+        # Bài chi tiết: ưu tiên tin trong 60 ngày gần nhất, quan trọng trước, mới trước.
+        recent = (datetime.now(timezone.utc) - timedelta(days=60)).date().isoformat()
+        deep_q = [it for it in items if it.get("ai") and not it.get("deep") and it.get("deep_tried", 0) < 2
+                  and it.get("relevant", True) and (it.get("published") or it["first_seen"][:10]) >= recent]
+        deep_q.sort(key=lambda x: (x.get("published") or x["first_seen"][:10]), reverse=True)
+        deep_q.sort(key=lambda x: x.get("importance") or 1, reverse=True)
+        ai_report = summarize(pending, provider, deep_q)
         ai_report["pending_after"] = sum(1 for it in items if not it.get("ai"))
         status["_ai"] = {**ai_report, "at": now_iso()}
 
@@ -74,7 +102,7 @@ def main():
     save_json(DATA / "items.json", items)
     save_json(DATA / "state.json", state)
     save_json(DATA / "status.json", status)
-    save_json(DOCS / "data.json", {"meta": meta, "items": items})
+    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(items)})
     print(f"Xong: {len(new)} tin mới, tổng {len(items)} tin")
 
 

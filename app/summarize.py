@@ -1,8 +1,10 @@
 """Tóm tắt song ngữ Việt - Anh bằng AI (mặc định Gemini miễn phí; tùy chọn Claude).
 
-Hai chế độ:
-- Tin thường: gửi theo lô, mỗi tin tóm tắt 2-4 câu mỗi ngôn ngữ.
-- Guideline/dự thảo: đọc cả văn bản (PDF hoặc trang web), tóm tắt chi tiết + các điểm chính.
+Ba bước:
+- Guideline/dự thảo: đọc cả văn bản (PDF hoặc trang web), tóm tắt chi tiết + bài phân tích đầy đủ (deep).
+- Tin thường: gửi theo lô, mỗi tin tóm tắt 2-4 câu mỗi ngôn ngữ (cho thẻ ngoài bảng tin).
+- Bài chi tiết (deep): đọc kỹ trang gốc từng tin, viết bài có cấu trúc cho trang chi tiết.
+  Lưu riêng ở docs/details/<id>.json để data.json vẫn nhẹ.
 """
 import io
 import json
@@ -18,10 +20,13 @@ from .common import get
 BATCH = 10
 NEWS_PER_RUN = int(os.environ.get("NEWS_PER_RUN", 50))
 DETAIL_PER_RUN = int(os.environ.get("DETAIL_PER_RUN", 15))
+DEEP_PER_RUN = int(os.environ.get("DEEP_PER_RUN", 30))
 PAGE_CHARS = 4000
+DEEP_CHARS = 20000   # trang tin: đọc nhiều hơn khi viết bài chi tiết
+EXCERPT_CHARS = 2500  # đoạn trích văn bản gốc hiển thị ở trang chi tiết
 DOC_CHARS = 60000
 # ^ khoảng 15 nghìn token, đủ cho phần lớn guideline (phần đầu + các mục chính)
-TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", 14 * 60))  # giây; dừng sớm để lượt chạy luôn kịp lưu kết quả
+TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", 22 * 60))  # giây; dừng sớm để lượt chạy luôn kịp lưu kết quả
 
 CATEGORIES = [
     "Guideline/Guidance mới", "Dự thảo lấy ý kiến", "Phê duyệt thuốc mới",
@@ -40,6 +45,15 @@ Quy tắc chung:
 - guideline_codes: mã guideline ICH nếu có (ví dụ "E6(R3)", "Q1", "M4Q(R2)"), không có thì [].
 - relevant: false nếu không liên quan đến quy định/an toàn/chất lượng thuốc, sinh phẩm, vaccine (ví dụ thực phẩm, thuốc lá, thiết bị y tế thuần túy, tuyển dụng, sự kiện nội bộ)."""
 
+DEEP_RULES = """
+Trường deep là bài chi tiết cho trang đọc tin, viết đầy đủ hơn hẳn phần tóm tắt, song ngữ, mỗi trường _vi và _en tương ứng nội dung:
+- background_vi/en: bối cảnh, 2-4 câu (vấn đề gì, vì sao văn bản/tin này ra đời, liên quan văn bản/sự kiện trước nếu dữ liệu có nói).
+- details_vi/en: 4-12 đoạn ngắn, mỗi đoạn 1-3 câu, trình bày nội dung chính theo trình tự: cái gì thay đổi/được quyết định, yêu cầu cụ thể, số liệu, tiêu chí, phạm vi sản phẩm, ngoại lệ. Càng cụ thể càng tốt.
+- affected_vi/en: đối tượng chịu tác động (doanh nghiệp, loại sản phẩm, hồ sơ, bệnh nhân...), 1-3 câu; không rõ thì "".
+- timeline: các mốc thời gian có trong dữ liệu [{date: "YYYY-MM-DD" hoặc "YYYY-MM" hoặc "", event_vi, event_en}], không có thì [].
+- implications_vi/en: 2-5 gợi ý ngắn cho người làm đăng ký thuốc/chất lượng tại Việt Nam (cần rà soát gì, theo dõi gì, DAV thường tham chiếu ra sao). Chỉ nêu điều suy ra hợp lý từ nội dung, không khẳng định quy định Việt Nam nếu dữ liệu không nói; không có gì đáng nêu thì [].
+Nếu dữ liệu quá ít (chỉ có tiêu đề/đoạn trích ngắn), viết ngắn gọn những gì có, details có thể 1-2 đoạn, không bịa thêm."""
+
 NEWS_SYSTEM = COMMON_RULES + """
 Với mỗi tin viết title_vi (tiêu đề tiếng Việt ngắn gọn), title_en (tiêu đề tiếng Anh rõ nghĩa; nếu tin gốc tiếng Việt thì dịch sang tiếng Anh),
 summary_vi và summary_en (2-4 câu: tin/văn bản là gì, áp dụng cho ai, điểm chính, mốc thời gian nếu có),
@@ -51,7 +65,23 @@ Bạn nhận MỘT văn bản hướng dẫn (guideline/guidance, có thể là 
 - summary_vi, summary_en: 4-7 câu: mục đích, phạm vi áp dụng (loại sản phẩm, giai đoạn), thay đổi so với bản trước nếu văn bản có nói, tình trạng (dự thảo/chính thức), hạn góp ý/ngày hiệu lực.
 - key_points_vi, key_points_en: 5-10 điểm nội dung chính, mỗi điểm 1-2 câu, cụ thể (yêu cầu gì, dữ liệu nào cần nộp, tiêu chí, mốc thời gian). Hai danh sách tương ứng từng ý.
 - deadline: hạn góp ý hoặc ngày hiệu lực dạng YYYY-MM-DD nếu có, không có thì "".
-Nếu chỉ có một phần văn bản, tóm tắt phần có được và không suy diễn phần còn thiếu."""
+- deep: bài chi tiết theo hướng dẫn bên dưới; với guideline, details nên đi theo từng chương/mục chính của văn bản.
+Nếu chỉ có một phần văn bản, tóm tắt phần có được và không suy diễn phần còn thiếu.""" + DEEP_RULES
+
+TL_ITEM = {"type": "object", "properties": {"date": {"type": "string"}, "event_vi": {"type": "string"}, "event_en": {"type": "string"}},
+           "required": ["date", "event_vi", "event_en"], "additionalProperties": False}
+STR_LIST = {"type": "array", "items": {"type": "string"}}
+DEEP_PROPS = {
+    "background_vi": {"type": "string"}, "background_en": {"type": "string"},
+    "details_vi": STR_LIST, "details_en": STR_LIST,
+    "affected_vi": {"type": "string"}, "affected_en": {"type": "string"},
+    "timeline": {"type": "array", "items": TL_ITEM},
+    "implications_vi": STR_LIST, "implications_en": STR_LIST,
+}
+DEEP_SCHEMA = {"type": "object", "properties": DEEP_PROPS, "required": list(DEEP_PROPS), "additionalProperties": False}
+
+DEEP_SYSTEM = COMMON_RULES + """
+Bạn nhận MỘT tin/văn bản kèm nội dung trang gốc. Phần tóm tắt ngắn đã có; nhiệm vụ của bạn là viết bài chi tiết (deep) cho trang đọc tin.""" + DEEP_RULES
 
 ITEM_PROPS = {
     "id": {"type": "string"},
@@ -69,6 +99,8 @@ ITEM_PROPS = {
     "relevant": {"type": "boolean"},
 }
 ITEM_SCHEMA = {"type": "object", "properties": ITEM_PROPS, "required": list(ITEM_PROPS), "additionalProperties": False}
+DETAIL_SCHEMA = {"type": "object", "properties": {**ITEM_PROPS, "deep": DEEP_SCHEMA},
+                 "required": list(ITEM_PROPS) + ["deep"], "additionalProperties": False}
 BATCH_SCHEMA = {
     "type": "object",
     "properties": {"items": {"type": "array", "items": ITEM_SCHEMA}},
@@ -226,11 +258,26 @@ def _gemini(system: str, prompt: str, schema: dict) -> dict | None:
 PROVIDERS = {"claude": ("ANTHROPIC_API_KEY", _claude), "gemini": ("GEMINI_API_KEY", _gemini)}
 
 
+def _valid_deep(d) -> bool:
+    return isinstance(d, dict) and bool(d.get("details_vi") or d.get("background_vi"))
+
+
+def _excerpt(text: str) -> str:
+    text = text.split("=== VĂN BẢN ===")[-1].strip()
+    if len(text) <= EXCERPT_CHARS:
+        return text
+    cut = text[:EXCERPT_CHARS]
+    return cut[:cut.rfind(" ")] + " …"
+
+
 def _apply(it: dict, r: dict) -> bool:
     if not r or not r.get("summary_vi"):
         return False
     r = dict(r)
     r.pop("id", None)
+    deep = r.pop("deep", None)
+    if _valid_deep(deep):
+        it["deep"] = deep
     if r.get("category") not in CATEGORIES:
         r.pop("category", None)
     if r.get("importance") not in (1, 2, 3):
@@ -240,10 +287,10 @@ def _apply(it: dict, r: dict) -> bool:
     return True
 
 
-def summarize(items: list[dict], provider: str = "gemini") -> dict:
+def summarize(items: list[dict], provider: str = "gemini", deep_items: list[dict] | None = None) -> dict:
     """Điền bản tóm tắt vào từng item. Trả về báo cáo cho bảng tình trạng. Lỗi thì giữ nguyên, lượt sau thử lại."""
-    report = {"provider": provider, "done": 0, "detailed": 0, "errors": []}
-    if not items:
+    report = {"provider": provider, "done": 0, "detailed": 0, "deep": 0, "errors": []}
+    if not items and not deep_items:
         return report
     if provider not in PROVIDERS:
         report["errors"].append(f"Chưa hỗ trợ SUMMARY_PROVIDER={provider}")
@@ -270,8 +317,10 @@ def summarize(items: list[dict], provider: str = "gemini") -> dict:
                    "date": it.get("published"), "url": it["url"], "feed_excerpt": it.get("excerpt", ""),
                    "document_text": text}
         try:
-            r = call(DETAIL_SYSTEM, "Tóm tắt chi tiết văn bản sau (dữ liệu JSON):\n" + json.dumps(payload, ensure_ascii=False), ITEM_SCHEMA)
+            r = call(DETAIL_SYSTEM, "Tóm tắt chi tiết văn bản sau (dữ liệu JSON):\n" + json.dumps(payload, ensure_ascii=False), DETAIL_SCHEMA)
             if _apply(it, r):
+                if it.get("deep") and len(text) > 300:
+                    it["deep"]["source_excerpt"] = _excerpt(text)
                 it["detailed"] = len(text) > 1500
                 if doc_url != it["url"]:
                     it["doc_url"] = doc_url
@@ -306,6 +355,38 @@ def summarize(items: list[dict], provider: str = "gemini") -> dict:
         n = sum(_apply(it, results.get(it["id"])) for it in batch)
         report["done"] += n
         print(f"Đã tóm tắt lô {i // BATCH + 1}: {n}/{len(batch)} tin", flush=True)
+        time.sleep(pause)
+    # Bài chi tiết cho các tin đã có tóm tắt ngắn nhưng chưa có deep (tin mới trước, tin quan trọng trước).
+    queue = [it for it in items + (deep_items or []) if it.get("ai") and not it.get("deep") and it.get("deep_tried", 0) < 2]
+    seen = set()
+    queue = [it for it in queue if not (it["id"] in seen or seen.add(it["id"]))][:DEEP_PER_RUN]
+    for it in queue:
+        if time.time() > deadline:
+            report["errors"].append("Hết thời gian của lượt, bài chi tiết còn lại để lượt sau")
+            break
+        guide = it.get("category") in DETAIL_CATEGORIES
+        text, _ = fetch_text(it["url"], DOC_CHARS if guide else DEEP_CHARS, want_document=guide)
+        if len(text) + len(it.get("excerpt", "")) < 400:
+            it["deep_tried"] = it.get("deep_tried", 0) + 1  # không đọc được trang gốc (vd. link Google News): không đủ dữ liệu để viết thêm
+            continue
+        payload = {"id": it["id"], "agency": it["agency"], "source": it["source_name"], "title": it["title"],
+                   "date": it.get("published"), "url": it["url"], "feed_excerpt": it.get("excerpt", ""),
+                   "short_summary_vi": it.get("summary_vi", ""), "page_text": text}
+        try:
+            d = call(DEEP_SYSTEM, "Viết bài chi tiết cho tin sau (dữ liệu JSON):\n" + json.dumps(payload, ensure_ascii=False), DEEP_SCHEMA)
+        except Exception as e:
+            report["errors"].append(str(e)[:200])
+            print(f"Lỗi AI (bài chi tiết) {it['id']}: {str(e)[:200]}")
+            if "không trả kết quả" in str(e) and provider == "gemini" and not _gemini_models:
+                break
+            continue
+        it["deep_tried"] = it.get("deep_tried", 0) + 1  # thử tối đa 2 lượt mỗi tin, tránh tốn hạn mức
+        if _valid_deep(d):
+            if len(text) > 300:
+                d["source_excerpt"] = _excerpt(text)
+            it["deep"] = d
+            report["deep"] += 1
+        print(f"  bài chi tiết {it['id']}: {len(text)} ký tự", flush=True)
         time.sleep(pause)
     report["errors"] = report["errors"][:5]
     return report
