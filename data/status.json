@@ -3,199 +3,170 @@
   "ok": true,
   "found": 57,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:35+00:00"
  },
  "fda-search-guidance": {
   "ok": true,
   "found": 3,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "fda-rss-drugs": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "fda-rss-biologics": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "fda-press": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "fda-medwatch": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "federal-register": {
   "ok": true,
   "found": 16,
   "new": 0,
-  "at": "2026-12-14T00:09:20+00:00"
+  "at": "2026-12-14T01:24:36+00:00"
  },
  "ema-scientific-guidelines": {
   "ok": true,
   "found": 14,
   "new": 0,
-  "at": "2026-12-14T00:09:21+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-regulatory-procedural": {
   "ok": true,
   "found": 7,
   "new": 0,
-  "at": "2026-12-14T00:09:21+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-public-consultations": {
   "ok": true,
   "found": 14,
   "new": 0,
-  "at": "2026-12-14T00:09:21+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-news": {
   "ok": true,
   "found": 11,
   "new": 0,
-  "at": "2026-12-14T00:09:21+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-whats-new": {
   "ok": true,
   "found": 27,
   "new": 0,
-  "at": "2026-12-14T00:09:22+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-new-medicines": {
   "ok": true,
   "found": 17,
   "new": 0,
-  "at": "2026-12-14T00:09:22+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "ema-inspections": {
   "ok": true,
   "found": 6,
   "new": 0,
-  "at": "2026-12-14T00:09:22+00:00"
- },
- "ich-recent-updates": {
-  "ok": false,
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://ich.org/page/recent-updates",
-  "at": "2026-12-13T15:22:04+00:00"
- },
- "ich-quality": {
-  "ok": true,
-  "found": 0,
-  "new": 0,
-  "at": "2026-12-13T15:22:05+00:00"
- },
- "ich-safety": {
-  "ok": true,
-  "found": 0,
-  "new": 0,
-  "at": "2026-12-13T15:22:06+00:00"
- },
- "ich-efficacy": {
-  "ok": true,
-  "found": 0,
-  "new": 0,
-  "at": "2026-12-13T15:22:07+00:00"
- },
- "ich-multidisciplinary": {
-  "ok": true,
-  "found": 0,
-  "new": 0,
-  "at": "2026-12-13T15:22:08+00:00"
+  "at": "2026-12-14T01:24:37+00:00"
  },
  "who-pq-news": {
   "ok": true,
   "found": 10,
   "new": 0,
-  "at": "2026-12-14T00:09:24+00:00"
+  "at": "2026-12-14T01:24:40+00:00"
  },
  "who-norms-standards": {
   "ok": true,
-  "found": 4,
-  "new": 2,
-  "at": "2026-12-14T00:09:24+00:00"
+  "found": 3,
+  "new": 0,
+  "at": "2026-12-14T01:24:42+00:00"
  },
  "who-trs": {
   "ok": true,
   "found": 55,
   "new": 0,
-  "at": "2026-12-14T00:09:25+00:00"
+  "at": "2026-12-14T01:24:43+00:00"
  },
  "who-drug-information": {
   "ok": true,
   "found": 85,
   "new": 0,
-  "at": "2026-12-14T00:09:25+00:00"
+  "at": "2026-12-14T01:24:43+00:00"
  },
  "who-product-alerts": {
   "ok": true,
   "found": 89,
   "new": 0,
-  "at": "2026-12-14T00:09:25+00:00"
+  "at": "2026-12-14T01:24:43+00:00"
  },
  "dav": {
   "ok": true,
   "found": 100,
-  "new": 2,
-  "at": "2026-12-14T00:09:26+00:00"
+  "new": 0,
+  "at": "2026-12-14T01:24:44+00:00"
  },
  "raps": {
   "ok": true,
   "found": 9,
   "new": 0,
-  "at": "2026-12-14T00:09:27+00:00"
+  "at": "2026-12-14T01:24:45+00:00"
  },
  "eca-gmp-news": {
   "ok": true,
   "found": 100,
-  "new": 1,
-  "at": "2026-12-14T00:09:27+00:00"
+  "new": 0,
+  "at": "2026-12-14T01:24:46+00:00"
  },
  "_ai": {
   "provider": "gemini",
-  "done": 58,
+  "done": 49,
   "detailed": 15,
   "errors": [],
-  "pending_after": 301,
-  "at": "2026-12-14T00:16:08+00:00"
+  "pending_after": 252,
+  "at": "2026-12-14T01:30:50+00:00"
  },
  "ich-news": {
   "ok": true,
   "found": 10,
   "new": 0,
-  "at": "2026-12-14T00:09:22+00:00"
+  "at": "2026-12-14T01:24:38+00:00"
  },
  "ich-public-consultations": {
   "ok": true,
   "found": 4,
-  "new": 4,
-  "at": "2026-12-14T00:09:23+00:00"
+  "new": 0,
+  "at": "2026-12-14T01:24:39+00:00"
  },
  "ich-guidelines-in-process": {
   "ok": true,
   "found": 24,
   "new": 0,
-  "at": "2026-12-14T00:09:23+00:00"
+  "at": "2026-12-14T01:24:39+00:00"
  },
  "ich-harmonised-guidelines": {
   "ok": true,
   "found": 24,
   "new": 0,
-  "at": "2026-12-14T00:09:23+00:00"
+  "at": "2026-12-14T01:24:39+00:00"
  },
  "dav-press": {
   "ok": true,
   "found": 100,
-  "new": 4,
-  "at": "2026-12-14T00:09:26+00:00"
+  "new": 0,
+  "at": "2026-12-14T01:24:44+00:00"
  }
 }
