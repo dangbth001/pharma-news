@@ -87,6 +87,20 @@
   .note { color: var(--muted); font-size: 13px; }
   .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
   .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 14px; }
+  .sw { position: relative; margin-bottom: 10px; border-radius: 10px; overflow: hidden; background: #c0392b; transition: height .22s ease, margin .22s ease; }
+  .sw.restore { background: #2c7a4b; }
+  .sw .swlbl { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: #fff; font-weight: 600; font-size: 14px; opacity: 0; }
+  .sw article.card { margin: 0; touch-action: pan-y; will-change: transform; position: relative; }
+  .sw article.card.anim { transition: transform .22s ease; }
+  #toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 20;
+    background: #262b33; color: #fff; border-radius: 10px; padding: 10px 14px; font-size: 14px; display: flex; gap: 16px; align-items: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,.25); max-width: calc(100vw - 24px); }
+  #toast[hidden] { display: none; }
+  #toast button { border: 0; background: none; color: #8cc8f0; font-weight: 700; font-size: 14px; cursor: pointer; padding: 2px 4px; }
+  .hidbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin: 12px 0 4px; }
+  .hidbar button, .btn2 { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+  .chip.hid[aria-pressed="true"] { background: var(--muted); border-color: var(--muted); }
+  .tip { font-size: 12px; color: var(--muted); text-align: center; margin: 4px 0 0; }
 </style>
 </head>
 <body>
@@ -114,6 +128,7 @@
     <option value="en">English</option>
   </select>
   <input type="search" id="q" placeholder="Tìm: E6(R3), nitrosamine, GMP…">
+  <button class="chip hid" id="hidbtn" aria-pressed="false" type="button">Đã ẩn</button>
 </div></div>
 <div id="detail" hidden>
   <div class="dbar"><button id="back" type="button">‹ Quay lại</button></div>
@@ -121,12 +136,17 @@
 </div>
 <main>
   <div id="list"></div>
+  <div id="toast" hidden><span id="toast-msg"></span><button id="toast-undo" type="button">Hoàn tác</button></div>
   <details class="status"><summary>Tình trạng nguồn</summary><table id="status"></table></details>
 </main>
 <script>
 const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "DAV", "Tổng hợp"];
 const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "", lang: localStorage.getItem("lang") || "both" };
 let DATA = { meta: {}, items: [] };
+// Tin đã ẩn (vuốt trái), lưu trên máy này.
+let HIDDEN = new Set(JSON.parse(localStorage.getItem("hidden") || "[]"));
+let viewHidden = false;
+const saveHidden = () => localStorage.setItem("hidden", JSON.stringify([...HIDDEN]));
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const color = a => `var(--${["FDA","EMA","ICH","WHO","DAV"].includes(a) ? a : "other"})`;
@@ -180,7 +200,7 @@ function tags(it) {
 
 function card(it) {
   const n = (it.key_points_vi || it.key_points_en || []).length;
-  return `<article class="card imp${it.importance ?? 1}" data-id="${esc(it.id)}" tabindex="0" role="button">
+  return `<div class="sw${viewHidden ? " restore" : ""}"><span class="swlbl">${viewHidden ? "Bỏ ẩn" : "Ẩn"}</span><article class="card imp${it.importance ?? 1}" data-id="${esc(it.id)}" tabindex="0" role="button">
     <div class="meta">
       <span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
       <span>${esc(it.source_name)}</span>
@@ -191,7 +211,7 @@ function card(it) {
     <h3>${esc(titleOf(it))}</h3>
     <p class="sum short">${esc(shortSum(it))}</p>
     <div class="more">${n ? `${n} ${state.lang === "en" ? "key points" : "điểm chính"} · ` : ""}${state.lang === "en" ? "Read more" : "Xem chi tiết"} ›</div>
-  </article>`;
+  </article></div>`;
 }
 
 function detail(it) {
@@ -215,7 +235,7 @@ function detail(it) {
   }
   h += `<div class="actions"><a class="btn" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${en ? "Open original page" : "Mở trang gốc"} ↗</a>`;
   if (it.doc_url) h += `<a class="btn" href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${en ? "Full document (PDF)" : "Văn bản gốc (PDF)"} ↗</a>`;
-  h += `</div>`;
+  h += `<button class="btn2" type="button" id="dhide">${HIDDEN.has(it.id) ? (en ? "Unhide" : "Bỏ ẩn tin này") : (en ? "Hide this item" : "Ẩn tin này")}</button></div>`;
   const others = (byCluster[it.cluster_id] || []).filter(m => m.id !== it.id);
   if (others.length) h += `<div class="also">${en ? "Also published by" : "Cũng đăng tại"}: ${others.map(o =>
     `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} – ${esc(o.source_name)} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
@@ -230,6 +250,7 @@ function showDetail() {
   document.getElementById("detail-body").innerHTML = detail(it);
   document.getElementById("back").textContent = state.lang === "en" ? "‹ Back" : "‹ Quay lại";
   box.hidden = false; box.scrollTop = 0; document.body.classList.add("noscroll");
+  document.getElementById("dhide").onclick = () => { const was = HIDDEN.has(it.id); closeDetail(); toggleHidden(it.id, !was); };
 }
 let openedFromList = false;
 function openItem(id) { openedFromList = true; location.hash = "tin/" + encodeURIComponent(id); }
@@ -243,6 +264,7 @@ function render() {
   const since = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10);
   const shown = DATA.items.filter(it => {
     if (!it.is_primary) return false;
+    if (HIDDEN.has(it.id) !== viewHidden) return false;
     if (dayOf(it) < since) return false;
     if (state.agencies.size && !byCluster[it.cluster_id].some(m => state.agencies.has(m.agency))) return false;
     if (state.cat && it.category !== state.cat) return false;
@@ -254,19 +276,99 @@ function render() {
     return true;
   });
   const list = document.getElementById("list");
-  if (!shown.length) { list.innerHTML = '<p class="empty">Không có tin phù hợp bộ lọc.</p>'; return; }
-  let html = "", lastDay = "";
+  const hb = document.getElementById("hidbtn");
+  hb.textContent = `Đã ẩn${HIDDEN.size ? ` (${HIDDEN.size})` : ""}`; hb.setAttribute("aria-pressed", viewHidden);
+  let html = viewHidden ? `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>` : "";
+  let lastDay = "";
+  if (!shown.length) {
+    list.innerHTML = html + `<p class="empty">${viewHidden ? "Chưa ẩn tin nào." : "Không có tin phù hợp bộ lọc."}</p>`;
+    bindHidBar(); return;
+  }
   for (const it of shown) {
     const d = dayOf(it);
     if (d !== lastDay) { html += `<h2 class="day">${fmtDay(d)}</h2>`; lastDay = d; }
     html += card(it);
   }
+  if (!viewHidden && !localStorage.getItem("swipeTip")) html += '<p class="tip">Mẹo: vuốt một tin sang trái để ẩn tin không quan tâm.</p>';
   list.innerHTML = html;
+  bindHidBar();
   list.querySelectorAll(".card").forEach(c => {
-    c.onclick = () => openItem(c.dataset.id);
-    c.onkeydown = e => { if (e.key === "Enter") openItem(c.dataset.id); };
+    c.onclick = () => { if (!c.dataset.swiped) openItem(c.dataset.id); };
+    c.onkeydown = e => { if (e.key === "Enter") openItem(c.dataset.id); if (e.key === "Delete" || e.key === "Backspace") swipeOut(c); };
+    attachSwipe(c);
   });
   if (!document.getElementById("detail").hidden) showDetail();
+}
+
+function bindHidBar() {
+  const b = document.getElementById("unhideall");
+  if (b) b.onclick = () => {
+    const ids = [...HIDDEN]; HIDDEN.clear(); saveHidden(); render();
+    toast(`Đã bỏ ẩn ${ids.length} tin`, () => { ids.forEach(i => HIDDEN.add(i)); saveHidden(); render(); });
+  };
+}
+
+function toggleHidden(id, hide) {
+  hide ? HIDDEN.add(id) : HIDDEN.delete(id);
+  saveHidden(); render();
+  toast(hide ? "Đã ẩn 1 tin" : "Đã bỏ ẩn 1 tin", () => { hide ? HIDDEN.delete(id) : HIDDEN.add(id); saveHidden(); render(); });
+}
+
+let toastTimer;
+function toast(msg, undo) {
+  const t = document.getElementById("toast");
+  document.getElementById("toast-msg").textContent = msg;
+  document.getElementById("toast-undo").onclick = () => { clearTimeout(toastTimer); t.hidden = true; undo(); };
+  t.hidden = false; clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 5000);
+}
+
+// Trượt thẻ ra khỏi màn hình rồi ẩn (hoặc bỏ ẩn khi đang xem mục "Đã ẩn").
+function swipeOut(card) {
+  const wrap = card.parentElement, id = card.dataset.id;
+  localStorage.setItem("swipeTip", "1");
+  card.classList.add("anim");
+  card.style.transform = `translateX(${-wrap.offsetWidth - 20}px)`;
+  setTimeout(() => {
+    wrap.style.height = wrap.offsetHeight + "px"; void wrap.offsetHeight;
+    wrap.style.height = "0px"; wrap.style.marginBottom = "0px";
+    setTimeout(() => toggleHidden(id, !viewHidden), 220);
+  }, 200);
+}
+
+function attachSwipe(card) {
+  const lbl = card.parentElement.querySelector(".swlbl");
+  let x0 = 0, y0 = 0, dx = 0, t0 = 0, mode = null, pid = null;
+  const reset = () => { card.classList.add("anim"); card.style.transform = ""; lbl.style.opacity = 0; };
+  card.addEventListener("pointerdown", e => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    // Bỏ qua chạm sát mép màn hình để không tranh cử chỉ "quay lại" của hệ điều hành.
+    if (e.clientX < 24 || e.clientX > innerWidth - 24) return;
+    x0 = e.clientX; y0 = e.clientY; dx = 0; t0 = Date.now(); mode = "?"; pid = e.pointerId;
+    delete card.dataset.swiped; card.classList.remove("anim");
+  });
+  card.addEventListener("pointermove", e => {
+    if (e.pointerId !== pid || !mode) return;
+    const mx = e.clientX - x0, my = e.clientY - y0;
+    if (mode === "?") {
+      if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
+      if (Math.abs(mx) > Math.abs(my) * 1.2 && mx < 0) { mode = "x"; card.setPointerCapture(pid); }
+      else { mode = null; return; }
+    }
+    dx = Math.min(0, mx);
+    card.style.transform = `translateX(${dx}px)`;
+    lbl.style.opacity = Math.min(1, -dx / 80);
+  });
+  const end = e => {
+    if (e.pointerId !== pid) return;
+    const was = mode; mode = null; pid = null;
+    if (was !== "x") return;
+    card.dataset.swiped = "1"; setTimeout(() => delete card.dataset.swiped, 50);
+    const fast = -dx / Math.max(1, Date.now() - t0) > 0.6 && dx < -40;
+    if (e.type !== "pointercancel" && (dx < -card.offsetWidth * 0.35 || fast)) swipeOut(card); else reset();
+  };
+  card.addEventListener("pointerup", end);
+  card.addEventListener("pointercancel", end);
 }
 
 function renderStatus() {
@@ -292,6 +394,7 @@ fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   buildControls(); renderStatus(); render(); showDetail();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
 document.getElementById("back").onclick = closeDetail;
+document.getElementById("hidbtn").onclick = () => { viewHidden = !viewHidden; render(); scrollTo(0, 0); };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
