@@ -62,6 +62,8 @@ def main():
     items.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
 
     status.update(report)
+    ids = {x["id"] for x in sources_all}
+    status = {k: v for k, v in status.items() if k in ids or k == "_ai"}  # bỏ nguồn đã xóa
     meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(items),
             "sources": {s["id"]: {"name": s["name"], "agency": s["agency"], "url": s["url"]}
                         for s in yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))},
