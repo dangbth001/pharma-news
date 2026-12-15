@@ -1,0 +1,61 @@
+{
+ "background_vi": "Danh mục các thuật ngữ VeDDRA có tầm quan trọng y tế (MIT) trước đây là một Phụ lục thuộc Hướng dẫn thực hành cảnh giác dược thú y (VGVP) Module Quản lý Tín hiệu (EMA/522332/2021). Do nhu cầu cập nhật thường xuyên và cần sự linh hoạt cao hơn, EMA đã tách danh mục này thành một tài liệu hướng dẫn riêng biệt để tiến hành lấy ý kiến công khai.",
+ "background_en": "The list of medically important (MI) VeDDRA terms was previously an Appendix to the Guideline on veterinary good pharmacovigilance practices (VGVP) Module: Signal Management (EMA/522332/2021). Due to the need for frequent updates and greater flexibility, EMA has separated this list into a standalone guideline document for public consultation.",
+ "details_vi": [
+  "Văn bản đưa ra định nghĩa về Danh mục MIT bao gồm các Thuật ngữ Ưa thích (PT) của VeDDRA tương ứng với các tình trạng y tế thường gặp hoặc có tầm quan trọng độc lập đối với sức khỏe động vật, con người, an toàn người dùng hoặc môi trường.",
+  "Tài liệu loại bỏ việc gộp chung MIT vào phụ lục cũ và công bố danh mục chi tiết kèm theo phân loại thay đổi cho từng loài động vật (Equine, Camelid, Ruminant, Cat, Dog, Bird, Fish, v.v.).",
+  "Hướng dẫn cách diễn giải và áp dụng danh mục MIT làm công cụ ưu tiên để phát hiện tín hiệu, yêu cầu đánh giá tăng cường và theo dõi quản lý quy định kịp thời.",
+  "Đối với động vật thực phẩm (food-producing animals), các MIT bao gồm cả các PT liên quan đến hậu quả nghiêm trọng ở cấp độ đàn hoặc bầy như tổn thất năng suất, suy giảm sinh sản hoặc tăng tỷ lệ tử vong.",
+  "Mọi sự cố xảy ra ở người đều được định mức là MIT và phải được xử lý như vậy nhằm ưu tiên quản lý tín hiệu không phân biệt mức độ nghiêm trọng.",
+  "Các sự kiện báo cáo thể 'mẹ - con' (parent-offspring), đặc biệt là các dị tật bẩm sinh, đều được xếp loại có tầm quan trọng y tế.",
+  "Khối lượng nội dung bảng chi tiết liệt kê hàng trăm thuật ngữ VeDDRA PT cùng các ký hiệu thay đổi cụ thể so với bản cũ (N: không đổi, T: thuật ngữ và loài mới, S: đổi loài, D: xóa bỏ).",
+  "Các tín hiệu phát hiện chứa MIT cần được ưu tiên đặc biệt khi đáp ứng tiêu chí SDR trong kho dữ liệu (DWH), tăng tần suất báo cáo bất thường hoặc tăng mức độ nghiêm trọng/tử vong so với tờ hướng dẫn sử dụng."
+ ],
+ "details_en": [
+  "The document defines the MIT list as comprising VeDDRA Preferred Terms (PTs) corresponding to medical conditions commonly involved in adverse events or considered medically important independently of causality due to impact on animal health, public health, user safety, or the environment.",
+  "The document separates MIT from the previous module appendix and presents a detailed list categorized by species including Equine, Camelid, Ruminant, Cat, Dog, Bird, Fish, and others with marked changes.",
+  "It details how to interpret and apply the MIT list as a prioritisation tool in signal detection, requiring enhanced attention and timely regulatory follow-up.",
+  "For food-producing animals, MITs include PTs associated with significant herd- or flock-level consequences such as substantial productivity losses, reproductive impairment, or increased mortality.",
+  "All adverse events reported in humans are classified as medically important and must be handled accordingly for prioritisation, regardless of clinical term or outcome.",
+  "All parent-offspring events, especially congenital conditions, must be considered medically important.",
+  "The core table lists hundreds of VeDDRA PTs with specific change indicators against the previous version (N: no change, T: new term and species, S: species changes, D: deleted).",
+  "Detected signals involving MITs must be prioritised in situations fulfilling SDR criteria in DWH, unexpected increases in reporting frequency, or increases in severity/fatal cases compared to product information."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất và đăng ký thuốc thú y, các cơ quan quản lý dược thú y, các nhà nghiên cứu và thực hành công tác cảnh giác dược thú y tại Liên minh Châu Âu.",
+ "affected_en": "Veterinary pharmaceutical marketing authorization holders, regulatory authorities, researchers, and professionals involved in veterinary pharmacovigilance within the European Union.",
+ "timeline": [
+  {
+   "date": "2026-09",
+   "event_vi": "Dự thảo được đồng thuận bởi PhVWP-V",
+   "event_en": "Draft agreed by the PhVWP-V"
+  },
+  {
+   "date": "2026-11-05",
+   "event_vi": "Được CVMP thông qua để phát hành lấy ý kiến",
+   "event_en": "Adopted by CVMP for release for consultation"
+  },
+  {
+   "date": "2026-11-13",
+   "event_vi": "Bắt đầu thời gian tham vấn công khai",
+   "event_en": "Start of public consultation"
+  },
+  {
+   "date": "2027-01-31",
+   "event_vi": "Hạn chót nhận ý kiến góp ý cho dự thảo",
+   "event_en": "End of consultation (deadline for comments)"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc thú y cần cập nhật danh mục thuật ngữ MIT mới này vào hệ thống cảnh giác dược nội bộ để rà soát tín hiệu an toàn.",
+  "Cần theo dõi các thay đổi được đánh dấu (như các thuật ngữ mới T, thay đổi loài S) để chuẩn bị cho việc giám sát dữ liệu bất lợi đúng quy định EMA.",
+  "Xem xét tác động của các thuật ngữ mới đối với động vật thực phẩm và các báo cáo liên quan đến con người khi chuẩn bị hồ sơ định kỳ PSUR hoặc quản lý tín hiệu.",
+  "Có thể tham khảo cách phân loại và ưu tiên tín hiệu này khi xây dựng quy trình cảnh giác dược cho các sản phẩm xuất khẩu hoặc tham chiếu tiêu chuẩn châu Âu."
+ ],
+ "implications_en": [
+  "Veterinary marketing authorization holders should update their internal pharmacovigilance systems with this new MIT list for safety signal review.",
+  "Monitor the marked changes (such as new terms T and species changes S) to prepare for adverse event data monitoring compliant with EMA regulations.",
+  "Evaluate the impact of new terms regarding food-producing animals and human reports when preparing periodic safety update reports (PSURs) or signal management.",
+  "Consider adopting similar classification and signal prioritisation approaches when establishing pharmacovigilance procedures for export products or referencing European standards."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 13 November 2026 1 EMA/CVMP/PhVWP/220641/2026 2 Committee for Veterinary Medicinal Products (CVMP) 3 Guideline on veterinary good pharmacovigilance practices 4 (VGVP) – List of medically important (MI) VeDDRA terms 5 Draft 6 7 Draft agreed by the PhVWP-V September 2026 Adopted by CVMP for release for consultation 05 November 2026 Start of public consultation 13 November 2026 End of consultation (deadline for comments) 31 January 2027 Agreed by <Working Party(ies)> <Month YYYY> Adopted by CVMP <DD Month YYYY> Date of coming into effect <DD Month YYYY> 8 This guideline replaces the Guideline on veterinary good pharmacovigilance practices (VGVP) Module: 9 Signal Management Appendix 1. Medically Important (MI) VeDDRA terms list (EMA/522332/2021). 10 11 Comments should be provided using this template. The completed comments form should be sent to vet-guidelines@ema.europa.eu 12 Keywords Veterinary pharmacovigilance, VGVP, medically important terms, MIT, signal management process, Union pharmacovigilance database 13 Guideline on veterinary good pharmacovigilance practices (VGVP) – List of medically important terms (MIT) EMA/CVMP/PhVWP/220641/2026 Page 2/12 Guideline on veterinary good pharmacovigilance practices 14 (VGVP) – List of medically important terms (MIT) 15 Table of contents 16 1. Introduction ............................................................................................ 3 17 How to interpret and apply the MIT list in signal management: ......................................... 3 18 2. Medically Important Terms (MITs) .......................................................... 4 19 20 21 22 23 24 Guideline on veterinary good pharmacovigilance practices (VGVP) – List of medically important terms (MIT) EMA/CVMP/PhVWP/220641/2026 Page 3/12 1. Introduction 25 The MIT list comprises VeDDRA PTs that correspond to medical conditions which are commonly 26 involved in suspected adverse events across different pharmacological or therapeutic classes, or which 27 are considered medically important independently of any established causal association with a 28 veterinary medicinal product, due …"
+}

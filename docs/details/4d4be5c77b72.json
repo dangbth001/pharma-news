@@ -1,0 +1,41 @@
+{
+ "background_vi": "MedDRA (Từ điển Thuật ngữ Hoạt động Quản lý Y tế) là một công cụ thiết yếu do ICH phát triển và duy trì nhằm phục vụ cho việc đăng ký, lập tài liệu và giám sát an toàn dược phẩm, vaccine và sản phẩm kết hợp thuốc - thiết bị. Hệ thống này được cập nhật hai lần mỗi năm để đảm bảo tính chuẩn hóa và cập nhật trong quản lý dữ liệu an toàn thuốc.",
+ "background_en": "MedDRA (Medical Dictionary for Regulatory Activities) is an essential tool developed and maintained by the ICH for the registration, documentation, and safety monitoring of pharmaceuticals, vaccines, and drug-device combination products. The system is updated twice a year to ensure standardization and up-to-date safety data management.",
+ "details_vi": [
+  "MedDRA Phiên bản 29.1 chính thức được phát hành bản tiếng Anh vào ngày 01 tháng 9 năm 2026.",
+  "Toàn bộ 26 bản dịch ngôn ngữ khác sẽ được cung cấp đầy đủ vào ngày 15 tháng 9 năm 2026.",
+  "Phạm vi áp dụng của MedDRA bao gồm dược phẩm, vaccine và các sản phẩm kết hợp thuốc - thiết bị trong cả giai đoạn trước và sau khi được cấp phép lưu hành.",
+  "Việc duy trì, phát triển và phân phối MedDRA do Tổ chức Dịch vụ Hỗ trợ và Bảo trì MedDRA của ICH (MSSO) đảm nhiệm thông qua chu kỳ cập nhật hai lần mỗi năm."
+ ],
+ "details_en": [
+  "MedDRA Version 29.1 was officially released in English on September 1, 2026.",
+  "All 26 language translations will be made fully available on September 15, 2026.",
+  "The scope of MedDRA covers pharmaceuticals, vaccines, and drug-device combination products across both pre- and post-authorization stages.",
+  "The maintenance, development, and distribution of MedDRA are handled by the ICH MedDRA Maintenance and Support Services Organisation (MSSO) through a twice-yearly update cycle."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất vaccine, nhà phát triển sản phẩm kết hợp thuốc - thiết bị, cùng các cơ quan quản lý dược và tổ chức thực hiện giám sát an toàn thuốc (pharmacovigilance).",
+ "affected_en": "Pharmaceutical companies, vaccine manufacturers, developers of drug-device combination products, regulatory authorities, and organizations conducting pharmacovigilance activities.",
+ "timeline": [
+  {
+   "date": "2026-09-01",
+   "event_vi": "Phát hành chính thức MedDRA Phiên bản 29.1 bằng tiếng Anh.",
+   "event_en": "Official release of MedDRA Version 29.1 in English."
+  },
+  {
+   "date": "2026-09-15",
+   "event_vi": "Tất cả 26 bản dịch ngôn ngữ của phiên bản 29.1 chính thức có sẵn.",
+   "event_en": "All 26 language translations of Version 29.1 become available."
+  }
+ ],
+ "implications_vi": [
+  "Đội ngũ đăng ký thuốc và cảnh giác dược (pharmacovigilance) tại các công ty dược cần cập nhật và áp dụng phiên bản MedDRA 29.1 cho việc mã hóa dữ liệu bất lợi và chuẩn bị hồ sơ.",
+  "Theo dõi thông báo từ cơ quan quản lý dược tại Việt Nam về lộ trình áp dụng các phiên bản MedDRA mới trong công tác báo cáo ADR và nộp hồ sơ đăng ký thuốc.",
+  "Kiểm tra trang web chính thức của MedDRA để tải về các tài liệu hướng dẫn và cập nhật chi tiết trong phiên bản 29.1."
+ ],
+ "implications_en": [
+  "Regulatory affairs and pharmacovigilance teams should update and implement MedDRA Version 29.1 for adverse event coding and dossier preparation.",
+  "Monitor announcements from regulatory authorities regarding the roadmap for adopting new MedDRA versions in ADR reporting and drug registration submissions.",
+  "Check the official MedDRA website to download update documentation and review specific changes introduced in Version 29.1."
+ ],
+ "source_excerpt": "MedDRA Version 29.1 Released in English 1 September 2026 News MedDRA Version 29.1 was released today in English. All 26 language translations will be available on 15 September 2026. MedDRA is a powerful tool used for registration, documentation and safety monitoring of medical products before and after a product has been authorised for use. Products covered by the scope of MedDRA include pharmaceuticals, vaccines and drug-device combination products. An ICH product, MedDRA is updated twice per year in 27 languages by the ICH MedDRA Maintenance and Support Services Organisation (MSSO), which maintains, develops and distributes MedDRA. >> Find more information and download links for users in the announcement on the MedDRA website . >> Read the September 2026 issue of the MedDRA Messenger to learn more about the latest developments and upcoming events for users. >> Learn more about MedDRA governance on the ICH website. Related links Related news No results found. News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more"
+}

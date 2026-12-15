@@ -1,0 +1,57 @@
+{
+ "background_vi": "Trong hai thập kỷ kể từ lần soạn thảo đầu tiên, các thử nghiệm lâm sàng đã trở nên phức tạp hơn đáng kể về thiết kế, việc ứng dụng công nghệ, khối lượng dữ liệu thu thập và sự tham gia của các cơ sở xét nghiệm trung tâm. Phiên bản sửa đổi ICH E6(R3) ra đời nhằm đáp ứng các thách thức trong bối cảnh quản 1 lý toàn cầu hiện nay, đồng thời xây dựng dựa trên các khái niệm cốt lõi từ hướng dẫn ICH E8(R1).",
+ "background_en": "In the two decades since the Guideline was first drafted, clinical trials have become significantly more complex regarding trial design, use of technology, quantity of data collected, and involvement of central testing facilities. The revised ICH E6(R3) was developed to address complexities in the current global regulatory climate while building on core concepts outlined in ICH E8(R1).",
+ "details_vi": [
+  "Hội đồng Quốc tế về Hài hòa hóa (ICH) đã hoàn tất việc sửa đổi hướng dẫn Thực hành Lâm sàng Tốt (GCP) thông qua việc chính thức thông qua Phụ lục 2 của ICH E6(R3) vào ngày 03/06/2026.",
+  "Toàn bộ hướng dẫn ICH E6(R3) bao gồm phần Nguyên tắc, Phụ lục 1 và Phụ lục 2 đã được hợp nhất thành một văn bản thống nhất duy nhất.",
+  "Phần Nguyên tắc và Phụ lục 1 được thông qua trước đó vào ngày 06/01/2025, thiết lập một khung pháp lý linh hoạt và dựa trên rủi ro cho các thử nghiệm lâm sàng can thiệp.",
+  "Phụ lục 2 cung cấp các quy định bổ sung về GCP phù hợp với bối cảnh thử nghiệm lâm sàng hiện đại, bao gồm các yếu tố thử nghiệm phi tập trung, yếu tố thực tế và việc khai thác dữ liệu thế giới thực (real-world data).",
+  "Do một số Cơ quan Quản lý Quốc gia (NRA) đã tiến hành triển khai các nội dung của Nguyên tắc và Phụ lục 1 từ trước, ICH duy trì việc phát hành Phụ lục 2 dưới dạng văn bản riêng lẻ cho đến hết tháng 12/2026 để hỗ trợ quá trình chuyển đổi.",
+  "ICH E6 là một trong ba hướng dẫn Cấp độ 1 nền tảng của ICH, đóng vai trò là yêu cầu bắt buộc để thực thi đối với bất kỳ cơ quan quản lý nào mong muốn trở thành thành viên của ICH.",
+  "Mục tiêu xuyên suốt của tiêu chuẩn này là bảo vệ quyền lợi, sự an toàn và sức khỏe của đối tượng tham gia thử nghiệm, đồng thời đảm bảo độ tin cậy của dữ liệu lâm sàng phục vụ công tác đánh giá và phê duyệt thuốc."
+ ],
+ "details_en": [
+  "The International Council for Harmonisation (ICH) completed the revision of the Good Clinical Practice (GCP) guideline by officially adopting Annex 2 of ICH E6(R3) on June 3, 2026.",
+  "The entire ICH E6(R3) guideline, comprising the Principles, Annex 1, and Annex 2, has been consolidated into a single unified document.",
+  "The Principles and Annex 1 were previously adopted on January 6, 2025, establishing a flexible and risk-based framework for interventional clinical trials.",
+  "Annex 2 provides additional GCP considerations tailored to the modern clinical trial landscape, covering decentralised trial elements, pragmatic elements, and the use of real-world data.",
+  "Because some National Regulatory Authorities (NRAs) had already begun implementing the Principles and Annex 1 earlier, ICH will temporarily make Annex 2 available as a separate document until the end of December 2026 to facilitate the transition.",
+  "ICH E6 is one of ICH's three foundational Tier 1 Guidelines and serves as a mandatory implementation requirement for any regulatory authority seeking ICH membership.",
+  "The overarching objective of this standard is to protect the rights, safety, and well-being of clinical trial participants while ensuring the reliability of clinical data utilized for drug evaluation and approval."
+ ],
+ "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia, các tổ chức nghiên cứu hợp đồng (CRO), các nhà tài trợ thử nghiệm lâm sàng và các công ty dược phẩm tiến hành thử nghiệm lâm sàng trên người có áp dụng tiêu chuẩn GCP.",
+ "affected_en": "National regulatory authorities, contract research organizations (CROs), clinical trial sponsors, and pharmaceutical companies conducting human clinical trials under GCP standards.",
+ "timeline": [
+  {
+   "date": "2025-01-06",
+   "event_vi": "Phần Nguyên tắc và Phụ lục 1 của ICH E6(R3) chính thức được thông qua.",
+   "event_en": "Principles and Annex 1 of ICH E6(R3) were officially adopted."
+  },
+  {
+   "date": "2026-06-03",
+   "event_vi": "Phụ lục 2 của ICH E6(R3) chính thức được thông qua, kết thúc quá trình sửa đổi.",
+   "event_en": "Annex 2 of ICH E6(R3) was officially adopted, concluding the revision."
+  },
+  {
+   "date": "2026-07-10",
+   "event_vi": "Thông tin về việc thông qua và công bố Phụ lục 2 của ICH E6(R3) được công bố chính thức.",
+   "event_en": "Official announcement regarding the adoption and publication of Annex 2 of ICH E6(R3)."
+  },
+  {
+   "date": "2026-12-31",
+   "event_vi": "Hạn chót duy trì Phụ lục 2 như một tài liệu riêng biệt trước khi hoàn toàn tích hợp vào bản hướng dẫn chung.",
+   "event_en": "Deadline for maintaining Annex 2 as a separate standalone document before full integration into the consolidated guideline."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp dược phẩm và các tổ chức tiến hành thử nghiệm lâm sàng cần cập nhật các quy trình thao tác chuẩn (SOP) để tuân thủ các quy định mới về thử nghiệm phi tập trung và dữ liệu thế giới thực trong ICH E6(R3).",
+  "Cần rà soát các thiết kế nghiên cứu lâm sàng hiện tại nhằm đảm bảo tính tương thích với khung pháp lý dựa trên rủi ro được quy định tại Nguyên tắc và Phụ lục 1.",
+  "Theo dõi sát sao các bước áp dụng và tham chiếu tiêu chuẩn ICH E6(R3) từ các cơ quan quản lý quốc tế lớn cũng như cơ quan quản lý sở tại."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies and clinical research organizations should update their Standard Operating Procedures (SOPs) to comply with new provisions on decentralised trials and real-world data under ICH E6(R3).",
+  "Current clinical trial designs should be reviewed to ensure alignment with the risk-based regulatory framework outlined in the Principles and Annex 1.",
+  "Closely monitor the implementation and referencing of the ICH E6(R3) standard by major international regulatory agencies as well as local authorities."
+ ],
+ "source_excerpt": "ICH E6(R3): Good Clinical Practice Annex 2 Adopted and Published 10 July 2026 News The International Council for Harmonisation (ICH) has adopted Annex 2 of ICH E6(R3): Good Clinical Practice, concluding the revision of this essential ICH Guideline. ICH E6: Good Clinical Practice (GCP) is an internationally recognised, ethical, scientific and quality standard for the conduct of clinical trials that involve human participants. Clinical trials conducted in accordance with this standard help to ensure that the rights, safety and well-being of trial participants are protected and that the clinical trial results are reliable. ICH E6 is one of ICH’s three foundational Tier 1 Guidelines and therefore an implementation requirement for any regulatory authority wishing to become an ICH member. In the two decades since the Guideline was first drafted, clinical trials have become more complex with respect to trial design, use of technology, quantity of data collected and involvement of central testing facilities or other service providers. The latest revision, ICH E6(R3), addresses the complexities of clinical trials in the current global regulatory climate and builds on key concepts outlined in ICH E8(R1): General Considerations for Clinical Studies. ICH E6(R3), comprising the Principles, Annex 1 and Annex 2, was adopted in two stages. The Principles and Annex 1 were adopted on 6 January 2025, introducing a flexible, risk-based framework for interventional clinical trials that accommodates a modern approach to the design and conduct of clinical trials. Annex 2 was subsequently adopted on 3 June 2026, providing additional GCP considerations tailored to the evolving clinical trial landscape, covering decentralised elements, pragmatic elements and the use of real-world data. Because Annex 2 builds on the foundations established in the Principles and Annex 1 and is not intended to be read in isolation, all three have been consolidated into a single unified ICH E6(R3) guideline. Although Annex 2 is not intended to be read as a standalone document, given that some National Regulatory Authorities had begun implementation of the Principles and Annex 1 prior to the publication of Annex 2, ICH will temporarily also make Annex 2 available as a separate document until the end of 2026. >> Find the ICH E6(R3): GCP consolidated Guideline here >> Find ICH E6(R3): GCP Annex 2 here (available as a separate document only until December 2026) >> Find the ICH E6(R3): GCP Step 4 Overview …"
+}

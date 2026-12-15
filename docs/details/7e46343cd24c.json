@@ -1,0 +1,44 @@
+{
+ "background_vi": "Tài liệu ICH E14/S7B Q&As (R1) được ban hành nhằm cập nhật và làm rõ các khía cạnh kỹ thuật trong việc đánh giá nguy cơ kéo dài khoảng QT/QTc và nguy cơ loạn nhịp tim đối với dược phẩm mới. Tài liệu này thay thế phiên bản kết hợp ban hành năm 2022 để đáp ứng các tiến bộ khoa học và câu hỏi thực tế từ quá trình triển khai toàn cầu. Sự ra đời của bộ Q&A nhằm mục đích hỗ trợ hài hòa hóa các tiêu chuẩn đánh giá giữa các cơ quan quản lý và ngành công nghiệp dược.",
+ "background_en": "The ICH E14/S7B Q&As (R1) document was issued to update and clarify technical aspects regarding the assessment of QT/QTc prolongation and proarrhythmic risk for new pharmaceuticals. It replaces the previous combined version published in 2022 to address scientific advancements and practical questions arising from global implementation. This Q&A set aims to harmonize evaluation standards between regulatory authorities and the pharmaceutical industry.",
+ "details_vi": [
+  "ICH đã chính thức công bố tài liệu Hỏi & Đáp kết hợp và cập nhật ICH E14/S7B (R1) vào ngày 18 tháng 9 năm 2026.",
+  "Tài liệu này thay thế hoàn toàn phiên bản Q&A kết hợp trước đó đã được phát hành vào năm 2022.",
+  "Văn bản cung cấp các giải thích chuyên sâu về phương pháp luận điện tâm đồ và thiết kế nghiên cứu dùng trong đánh giá lâm sàng.",
+  "Làm rõ việc áp dụng mô hình nồng độ-đáp ứng (concentration-response modeling) trong phân tích dữ liệu lâm sàng.",
+  "Đưa ra các phương pháp và thực hành tốt nhất đối với các nghiên cứu phi lâm sàng dạng in vitro và in vivo.",
+  "Các tài liệu Q&A hoạt động như văn bản bổ trợ, cần được sử dụng kết hợp đồng thời với các hướng dẫn chuẩn hóa ICH E14 và ICH S7B.",
+  "Mục tiêu cốt lõi là hỗ trợ đánh giá khoa học về nguy cơ trên tim mạch, qua đó nâng cao mức độ bảo vệ bệnh nhân trước tác dụng phụ của thuốc mới.",
+  "Việc áp dụng các tiêu chuẩn hài hòa này giúp thúc đẩy quá trình phát triển thuốc và đánh giá quản lý dược phẩm diễn ra hiệu quả hơn trên phạm vi toàn cầu."
+ ],
+ "details_en": [
+  "ICH officially published the combined and updated ICH E14/S7B Questions & Answers (R1) on 18 September 2026.",
+  "This document completely replaces the previous combined Q&A version released in 2022.",
+  "The text provides in-depth explanations regarding electrocardiogram methodology and clinical study designs used in assessments.",
+  "It clarifies the application of concentration-response modeling in clinical data analysis.",
+  "It outlines optimal methods and best practices for both in vitro and in vivo non-clinical studies.",
+  "The Q&A documents act as companion texts and must be used simultaneously alongside the harmonized ICH E14 and ICH S7B guidelines.",
+  "The core objective is to support the scientific evaluation of cardiac risks, thereby enhancing patient protection against adverse effects from new drugs.",
+  "The application of these harmonized standards helps streamline drug development and regulatory assessment processes globally."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm phát triển thuốc mới, các tổ chức nghiên cứu lâm sàng và phi lâm sàng, cùng các cơ quan quản lý dược phẩm toàn cầu thực hiện đánh giá hồ sơ đăng ký thuốc.",
+ "affected_en": "Pharmaceutical companies developing new drugs, clinical and non-clinical research organizations, and global regulatory authorities reviewing drug marketing applications.",
+ "timeline": [
+  {
+   "date": "2026-09-18",
+   "event_vi": "ICH công bố tài liệu ICH E14/S7B Q&As (R1) chính thức.",
+   "event_en": "ICH published the official ICH E14/S7B Q&As (R1) document."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà phát triển thuốc và đơn vị nộp hồ sơ cần cập nhật các tiêu chuẩn mới vào quy trình thiết kế nghiên cứu tiền lâm sàng và lâm sàng liên quan đến an toàn tim mạch.",
+  "Rà soát lại các phương pháp đo lường điện tâm đồ và mô hình nồng độ-đáp ứng hiện tại để đảm bảo phù hợp với phiên bản R1 mới nhất.",
+  "Cơ quan quản lý và các nhóm đánh giá hồ sơ tại Việt Nam có thể tham khảo các tiêu chuẩn quốc tế này khi xem xét dữ liệu an toàn tim mạch của thuốc mới."
+ ],
+ "implications_en": [
+  "Drug developers and applicants should incorporate the updated standards into their preclinical and clinical study design protocols regarding cardiac safety.",
+  "Review current electrocardiogram measurement methodologies and concentration-response modeling to ensure compliance with the latest R1 version.",
+  "Regulatory authorities and review teams can reference these international standards when evaluating cardiovascular safety data for new medicines."
+ ],
+ "source_excerpt": "Revised Q&As for ICH E14 and ICH S7B Provide Updated Implementation Support 18 September 2026 News ICH has published the combined and updated ICH E14/S7B Questions & Answers (R1) to provide clarifications related to the clinical and nonclinical assessment of QT/QTc prolongation and proarrhythmic risk. The new document represents an updated set of questions and answers that replaces the last combined version published in 2022. This Q&A document complements the ICH E14 and ICH S7B guidelines with clarifications related to several areas, including electrocardiogram methodology, study design, use of concentration response-modeling, best practices for in vitro and in vivo non-clinical studies, and others. ICH Q&As are companion documents, produced as needed to clarify guidelines and respond to practical implementation questions. While they are separate from the guideline text, they are intended to be used together with the harmonised guidelines. ICH Q&As help to harmonise global implementation by regulatory authorities and industry. The ICH E14 and ICH S7B guidelines and the newly updated ICH E14/S7B Q&As (R1) support the scientific evaluation of QT/QTc prolongation and proarrhythmic risk, improving patient protection from cardiac adverse effects of new medicines. All ICH guidelines facilitate the efficient development and regulatory assessment of medicines through globally harmonised standards. >> Find ICH E14/S7B Q&As (R1) here >> Find harmonised guideline ICH E14 here >> Find harmonised guideline ICH S7B here Related links Related news No results found. News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more"
+}

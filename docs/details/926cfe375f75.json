@@ -1,0 +1,40 @@
+{
+ "background_vi": "EMA ban hành phiên bản 1.13 của Chương 2 thuộc Hướng dẫn thực thi EU (Vet EU IG) về dữ liệu thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh (UPD). Tài liệu này cung cấp các quy định chi tiết, ví dụ và quy tắc nghiệp vụ nhằm tuân thủ Quy định (EU) 2019/6 về việc nộp và duy trì thông tin định dạng điện tử đối với sản phẩm thuốc thú y. Phiên bản này cập nhật dựa trên phản hồi thực tế từ người dùng nhằm làm rõ các yêu cầu kỹ thuật và vận hành.",
+ "background_en": "EMA has published version 1.13 of Chapter 2 of the EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database (UPD). This document provides detailed rules, examples, and business logic to comply with Regulation (EU) 2019/6 regarding the electronic submission and maintenance of veterinary medicinal product information. This version is updated based on user feedback to clarify technical and operational requirements.",
+ "details_vi": [
+  "Cập nhật hướng dẫn gồm hai bước tại mục 1.2 về quy trình hủy kích hoạt (nullify) đối với các sản phẩm theo thủ tục MRP, DCP, SRP và MRPh.",
+  "Bổ sung quy định tại mục 1.10.1, yêu cầu tên QPPV không được chứa các tiền tố học hàm/học vị hoặc chức danh như 'Dr' hoặc 'DVM'.",
+  "Thêm quy định tại mục 1.11.3 yêu cầu đối với thuốc homeopathic thú y đã đăng ký phải đính kèm tối thiểu tờ hướng dẫn sử dụng (package leaflet), hoặc kết hợp cả nhãn và tờ hướng dẫn, hoặc một tệp gộp chung tất cả các tài liệu.",
+  "Cập nhật tại mục 2.4 quy định mã định danh vị trí mặc định (LOC-ID) cho cơ quan có thẩm quyền quốc gia (NCA), đồng thời làm rõ việc không được chọn EMA hoặc EC làm chủ sở hữu sản phẩm hoặc cơ quan có thẩm quyền khi tạo hoặc cập nhật sản phẩm DCP/SRP/MRP.",
+  "Sửa đổi các quy tắc xác thực tại Phụ lục 1, theo đó loại bỏ yêu cầu bắt buộc phải điền toàn bộ dữ liệu QPPV và PSMF quốc gia cho tất cả các nước CMS khi thực hiện cập nhật dữ liệu chung (common data)."
+ ],
+ "details_en": [
+  "Updated two-step guidance in section 1.2 regarding the procedure to 'nullify' products under MRP, DCP, SRP, and MRPh procedures.",
+  "Added clarification in section 1.10.1 specifying that QPPV names must not include titles or prefixes such as 'Dr' or 'DVM'.",
+  "Added a clarification in section 1.11.3 specifying that for registered homeopathic veterinary products, at least the package leaflet, or package leaflet and labelling, or a combined file of all documents is required.",
+  "Updated section 2.4 regarding the default location identifier (LOC-ID) assignment for National Competent Authorities (NCAs), and clarified that EMA or EC cannot be selected as Product Owner or Responsible Authority during the creation or update of DCP/SRP/MRP products.",
+  "Modified validation rules in Annex 1 by removing the requirement that all national QPPV/PSMF data must be filled for all CMSs when performing a common data update."
+ ],
+ "affected_vi": "Các doanh nghiệp dược thú y giữ giấy phép lưu hành (MAH), cơ quan có thẩm quyền quốc gia (NCA) và người nộp hồ sơ thực hiện việc quản lý dữ liệu sản phẩm thuốc thú y trên hệ thống UPD của Liên minh Châu Âu.",
+ "affected_en": "Veterinary Marketing Authorisation Holders (MAHs), National Competent Authorities (NCAs), and applicants managing veterinary medicinal product data within the European Union's UPD system.",
+ "timeline": [
+  {
+   "date": "2026-11-27",
+   "event_vi": "Ban hành Hướng dẫn thực thi Vet EU IG Chương 2 Phiên bản 1.13.",
+   "event_en": "Publication of the Vet EU IG Chapter 2 Version 1.13."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có sản phẩm thú y lưu hành tại thị trường EU cần rà soát lại định dạng dữ liệu nộp lên hệ thống UPD theo các quy định mới tại phiên bản 1.13.",
+  "Đặc biệt lưu ý chuẩn hóa tên của nhânي sự chịu trách nhiệm về cảnh giác dược (QPPV) không bao gồm các từ như Dr hay DVM.",
+  "Đảm bảo tuân thủ đúng quy trình hai bước khi cần hủy (nullify) hồ sơ sản phẩm theo thủ tục MRP/DCP/SRP.",
+  "Theo dõi sát các thay đổi kỹ thuật liên quan đến chuẩn định dạng FHIR và hệ thống quản lý danh mục SPOR RMS/OMS."
+ ],
+ "implications_en": [
+  "Companies with veterinary products marketed in the EU must review their data submission formats in the UPD system in accordance with version 1.13.",
+  "Pay special attention to standardizing QPPV names to exclude titles like Dr or DVM.",
+  "Ensure strict compliance with the two-step process when nullifying product records under MRP/DCP/SRP procedures.",
+  "Closely monitor technical changes related to FHIR formatting standards and the SPOR RMS/OMS referentials management systems."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 27 November 2026 EMA/772581/2022 Veterinary Medicines Division EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database Implementation of the requirements of Regulation (EU) 2019/6 for the Union database on veterinary medicinal products in the European Economic Area Chapter 2: Format for the electronic submission of veterinary medicinal product information Version 1.13 EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database EMA/772581/2022 Page 2/115 Overview of changes: Based on user experience gained and feedback received so far, the chapter has been revised to provide additional guidance, clarification, examples and helpful tips. Some of the key changes are listed below, but users are advised to read and consult the whole document: • In section 1.2 Product record status, an important note and two-steps guidance as to how MRP/DCP/SRP/MRPh products should be ‘nullified’ have been added. • In section 1.10.1 QPPV name, additional clarification and not suitable examples have been included. • In section 1.11.3 Attached document type, a new clarification is added to specify that for registered homeopathic products, at least package leaflet or package leaflet and labelling or combined file of all documents is required. • In section 2.4 Responsible authority(organisation), a new clarification is added to specify that the default LOC-ID of NCAs per country is going to be assigned. For countries with more than one Competent authority, the assignment will be to the default NCA defined by the country. • In section 2.8 Product owner (organisation), a user guide clarification is added to inform NCA users that during create or update of DCP/SRP/MRP products, the EMA or EC cannot be selected as Product owner. • In Annex 1 Common/European and national data set, a note is added to clarify that for QPPV and PSMF data are not validated within CMS product when doing a common data update. For full, complete list of changes made compared to version 1.12 please see the table on page 5 of this document. EU Implementation Guide …"
+}

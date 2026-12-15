@@ -1,0 +1,49 @@
+{
+ "background_vi": "Một nghiên cứu thực tế (real-world evidence) mới từ mạng lưới DARWIN EU vừa công bố kết quả phân tích về xu hướng sử dụng các thuốc chủ vận thụ thể GLP-1 trong thập kỷ qua. Nghiên cứu được thực hiện trong bối cảnh nhu cầu đối với nhóm thuốc này tăng cao và tình trạng khan hiếm thuốc đã ảnh hưởng đến nhiều quốc gia EU kể từ năm 2022. Ban đầu chỉ được cấp phép cho bệnh đái tháo đường týp 2, sự thay đổi mục đích sử dụng sang quản lý cân nặng đã tạo ra áp lực lớn lên thực hành lâm sàng và chuỗi cung ứng.",
+ "background_en": "A new European real-world evidence study conducted by the DARWIN EU network has published findings on the utilization trends of GLP-1 receptor agonist medicines over the past decade. The study was carried out amidst surging demand and shortages affecting several EU countries since 2022. Originally authorized exclusively for type 2 diabetes, the shift in utilization toward weight management has significantly impacted clinical practice and supply chains.",
+ "details_vi": [
+  "Nghiên cứu DARWIN EU đã xem xét dữ liệu của hơn 1,6 triệu người bắt đầu điều trị bằng thuốc GLP-1 trong giai đoạn từ năm 2015 đến 2025.",
+  "Dữ liệu được thu thập từ 12 cơ sở dữ liệu y tế thuộc 10 quốc gia châu Âu, phản ánh đơn thuốc được ghi nhận trong thực tế lâm sàng.",
+  "Các hoạt chất được đánh giá bao gồm dulaglutide, exenatide, lixisenatide (chỉ định đái tháo đường týp 2) và liraglutide, semaglutide, tirzepatide (chỉ định đái tháo đường týp 2 và quản lý cân nặng).",
+  "Từ năm 2022, béo phì đã trở thành chỉ định phổ biến nhất được ghi nhận để bắt đầu điều trị tại một số quần thể nghiên cứu được khảo sát.",
+  "Sự thay đổi này chủ yếu được thúc đẩy bởi việc tiếp nhận nhanh chóng các thuốc mới chứa semaglutide và tirzepatide, cùng với sự sẵn có ngày càng tăng của các thuốc GLP-1 được cấp phép kiểm soát cân nặng.",
+  "Độ tuổi trung vị của người bắt đầu điều trị dao động từ 52 đến 63 tuổi, và hơn một nửa số bệnh nhân là nữ ở 9 trong số 12 cơ sở dữ liệu.",
+  "Các yếu tố nguy cơ tim mạch và các bệnh lý kèm theo như rối loạn lipid máu rất phổ biến ở nhóm đối tượng khởi đầu điều trị bằng GLP-1.",
+  "Các mẫu hình điều trị rất khác nhau giữa các loại thuốc và quốc gia; trong khi thông thường thuốc được khởi đầu ở liều thấp và tăng dần, thực tế ghi nhận có sự dao động như tăng liều, giảm liều rồi tăng lại, hoặc chuyển đổi giữa các loại thuốc GLP-1 khác nhau."
+ ],
+ "details_en": [
+  "The DARWIN EU study examined data from more than 1.6 million people who started treatment with a GLP-1 medicine between 2015 and 2025.",
+  "Data was gathered from 12 healthcare databases across ten European countries, capturing prescriptions recorded in routine clinical practice.",
+  "Active substances evaluated included dulaglutide, exenatide, and lixisenatide (approved for type 2 diabetes) alongside liraglutide, semaglutide, and tirzepatide (approved for both type 2 diabetes and weight management).",
+  "Starting from 2022, obesity became the most commonly recorded indication for initiating treatment across several of the study populations examined.",
+  "This shift was largely driven by the rapid uptake of newer medicines containing semaglutide and tirzepatide, alongside the increasing availability of GLP-1s authorized for weight management.",
+  "The median age of individuals starting treatment ranged from 52 to 63 years, and more than half of the patients were women in 9 out of the 12 databases.",
+  "Cardiovascular risk factors and other comorbidities such as hyperlipidemia were common among patients initiating GLP-1 therapy.",
+  "Treatment patterns varied considerably between medicines and countries; while typically initiated at a low dose and increased gradually, real-world practice showed variable patterns including dose escalations, reductions, re-escalations, and switching between different GLP-1 agents."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm phát triển và phân phối nhóm thuốc GLP-1, cơ quan quản lý dược phẩm các nước, các cơ sở khám chữa bệnh và bệnh nhân đái tháo đường týp 2 hoặc thừa cân/béo phì tại châu Âu.",
+ "affected_en": "Pharmaceutical companies developing and distributing GLP-1 medicines, regulatory authorities, healthcare institutions, and patients with type 2 diabetes or overweight/obesity in Europe.",
+ "timeline": [
+  {
+   "date": "2022",
+   "event_vi": "Năm bắt đầu ghi nhận béo phì trở thành chỉ định phổ biến nhất để khởi đầu điều trị GLP-1 và cũng là thời điểm tình trạng khan hiếm thuốc bắt đầu ảnh hưởng tại nhiều nước EU.",
+   "event_en": "The year obesity became the most common recorded indication for initiating GLP-1 treatment and when drug shortages began affecting several EU countries."
+  },
+  {
+   "date": "2026-11-27",
+   "event_vi": "EMA công bố kết quả nghiên cứu thực tế DARWIN EU về sự thay đổi xu hướng sử dụng thuốc GLP-1 sang điều trị béo phì.",
+   "event_en": "EMA published the DARWIN EU real-world study results regarding the shift in GLP-1 medicine usage toward obesity treatment."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát các xu hướng kê đơn và sử dụng thực tế (RWE) đối với nhóm thuốc GLP-1 khi đánh giá hồ sơ đăng ký lưu hành hoặc mở rộng chỉ định.",
+  "Lưu ý các thách thức về nguồn cung và quản lý chuỗi cung ứng khi các chỉ định điều trị béo phì ngày càng gia tăng đối với nhóm hoạt chất semaglutide và tirzepatide.",
+  "Xem xét các dữ liệu an toàn và mẫu hình sử dụng thực tế tại châu Âu làm tài liệu tham khảo khi xem xét đánh giá lợi ích - nguy cơ cho các thuốc tương tự tại thị trường nội địa."
+ ],
+ "implications_en": [
+  "Monitor real-world evidence (RWE) utilization trends for GLP-1 medicines when evaluating marketing authorization applications or line extensions.",
+  "Take note of supply chain management and availability challenges as weight management indications expand for semaglutide and tirzepatide active substances.",
+  "Consider European real-world safety data and treatment patterns as useful benchmarks when assessing benefit-risk profiles for related products locally."
+ ],
+ "source_excerpt": "Image credit: Atlas | stock.adobe.com Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows 27 November 2026 The DARWIN EU study examined how GLP-1 medicines have been used over the past ten years, and who is being treated with them News Human Medicines A large European real-world evidence study has shown that the use of GLP-1 medicines has changed substantially over the past decade. Originally authorised for type 2 diabetes, four of these medicines are now also authorised for weight management in people living with obesity or overweight with related co-morbidities. From 2022, obesity became the most commonly recorded indication for starting treatment in several of the populations studied. The study includes data from more than 1.6 million people who started treatment with a GLP-1 medicine between 2015 and 2025. The data comes from 12 healthcare databases in ten European countries. It captures prescriptions recorded in the participating healthcare databases and does not necessarily reflect all GLP-1 use in these countries, as some healthcare settings may not be covered. The study was carried out in the context of growing demand for GLP-1 medicines and shortages affecting several EU countries since 2022. It provides a picture of how these medicines are being used in routine clinical practice. It offers insights into the characteristics of people starting treatment and treatment patterns over time, including the most frequently used active substances, changes in dosage and switching between medicines. GLP-1 medicines mimic the action of the naturally occurring hormone GLP-1, helping to lower blood sugar and regulate appetite. Initially developed and authorised for the treatment of type 2 diabetes, GLP-1 medicines were subsequently investigated for their effects on body weight, leading to specific authorisations for weight management and the treatment of obesity. GLP-1 medicines are based on different active substances. Researchers assessed medicines containing dulaglutide, exenatide or lixisenatide, which were approved for the treatment of type 2 diabetes, as well as medicines containing liraglutide, semaglutide or tirzepatide, which were approved for type 2 diabetes as well as weight management in people living with obesity or overweight with related co-morbidities. They found that medicines containing semaglutide were the most used, although patterns varied across countries and over time. Who is being treated Across the …"
+}

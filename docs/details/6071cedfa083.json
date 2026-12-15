@@ -1,0 +1,58 @@
+{
+ "background_vi": "Ủy ban các sản phẩm thuốc vì sử dụng con người (CHMP) thuộc Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã đưa ra ý kiến tích cực, khuyến nghị cấp phép lưu hành cho sản phẩm Ruxolitinib Krka. Đây là thuốc generic của sản phẩm tham chiếu Jakavi, được phát triển bởi công ty KRKA d.d. Novo mesto để điều trị các bệnh lý huyết học và miễn dịch.",
+ "background_en": "The Committee for Medicinal Products for Human Use (CHMP) of the European Medicines Agency (EMA) has adopted a positive opinion recommending the granting of a marketing authorisation for Ruxolitinib Krka. This product is a generic version of the reference medicine Jakavi, developed by KRKA d.d. Novo mesto for the treatment of haematological and immunological conditions.",
+ "details_vi": [
+  "Ngày 12 tháng 11 năm 2026, CHMP đã thông qua ý kiến tích cực, đề nghị cấp phép lưu hành cho Ruxolitinib Krka dưới dạng thuốc generic.",
+  "Hoạt chất chính của thuốc là ruxolitinib (dưới dạng ruxolitinib hydrochloride), thuộc nhóm thuốc ức chế protein kinase với mã ATC L01EJ01.",
+  "Thuốc được bào chế dưới dạng viên nén với các hàm lượng 5 mg, 10 mg, 15 mg và 20 mg.",
+  "Các nghiên cứu đã chứng minh chất lượng đạt yêu cầu của Ruxolitinib Krka cũng như tính tương đương sinh học (bioequivalence) so với thuốc tham chiếu Jakavi đã được phê duyệt tại EU từ ngày 23 tháng 8 năm 2012.",
+  "Chỉ định điều trị bao gồm xơ tủy (Myelofibrosis - MF) ở người lớn bị lách to do bệnh hoặc có triệu chứng, bao gồm xơ tủy nguyên phát, xơ tủy sau bệnh đa hồng cầu hoặc sau tăng tiểu cầu nguyên phát.",
+  "Thuốc cũng chỉ định cho bệnh đa hồng cầu nguyên phát (Polycythaemia vera - PV) ở người lớn kháng hoặc không dung nạp với hydroxyurea.",
+  "Đối với bệnh ghép chống chủ (Graft-versus-host disease - GvHD) cấp tính, thuốc dùng cho người lớn và trẻ em từ 28 ngày tuổi trở lên có đáp ứng không đầy đủ với corticosteroid hoặc liệu pháp toàn thân khác.",
+  "Đối với GvHD mạn tính, thuốc dùng cho người lớn và trẻ em từ 6 tháng tuổi trở lên có đáp ứng không đầy đủ với corticosteroid hoặc các liệu pháp toàn thân khác.",
+  "Việc điều trị bằng Ruxolitinib Krka chỉ được khởi đầu bởi bác sĩ có kinh nghiệm trong việc quản lý các sản phẩm thuốc chống ung thư.",
+  "Các khuyến nghị chi tiết về cách sử dụng thuốc sẽ được công bố trong Tóm tắt đặc tính sản phẩm (SmPC) trên trang web của EMA sau khi Ủy ban Châu Âu (European Commission) ban hành quyết định cấp phép chính thức."
+ ],
+ "details_en": [
+  "On 12 November 2026, the CHMP adopted a positive opinion recommending a marketing authorisation for Ruxolitinib Krka as a generic medicine.",
+  "The active substance is ruxolitinib (as ruxolitinib hydrochloride), a protein kinase inhibitor with ATC code L01EJ01.",
+  "The medicine will be available as tablets in strengths of 5 mg, 10 mg, 15 mg, and 20 mg.",
+  "Studies have demonstrated the satisfactory quality of Ruxolitinib Krka and its bioequivalence to the reference product Jakavi, which has been authorized in the EU since 23 August 2012.",
+  "Indications include myelofibrosis (MF) for the treatment of disease-related splenomegaly or symptoms in adult patients with primary myelofibrosis, post-polycythaemia vera myelofibrosis, or post-essential thrombocythaemia myelofibrosis.",
+  "It is also indicated for polycythaemia vera (PV) in adult patients who are resistant to or intolerant of hydroxyurea.",
+  "For acute graft-versus-host disease (GvHD), it is indicated for adults and paediatric patients aged 28 days and older with inadequate response to corticosteroids or other systemic therapies.",
+  "For chronic GvHD, it is indicated for adults and paediatric patients aged 6 months and older with inadequate response to corticosteroids or other systemic therapies.",
+  "Treatment with Ruxolitinib Krka must only be initiated by a physician experienced in administering anticancer medicinal products.",
+  "Detailed recommendations for use will be described in the summary of product characteristics (SmPC) published on the EMA website after the European Commission grants the marketing authorisation."
+ ],
+ "affected_vi": "Nhà sản xuất KRKA d.d. Novo mesto, các doanh nghiệp dược phẩm theo đuổi hồ sơ đăng ký thuốc generic chứa ruxolitinib, cùng các bác sĩ và bệnh nhân điều trị xơ tủy, bệnh đa hồng cầu và bệnh ghép chống chủ tại Liên minh Châu Âu.",
+ "affected_en": "The manufacturer KRKA d.d. Novo mesto, pharmaceutical companies pursuing generic drug applications containing ruxolitinib, as well as physicians and patients treating myelofibrosis, polycythaemia vera, and graft-versus-host disease in the European Union.",
+ "timeline": [
+  {
+   "date": "2012-08-23",
+   "event_vi": "Thuốc tham chiếu Jakavi được cấp phép tại EU.",
+   "event_en": "Reference medicine Jakavi authorized in the EU."
+  },
+  {
+   "date": "2026-11-12",
+   "event_vi": "CHMP thông qua ý kiến tích cực, khuyến nghị cấp phép cho Ruxolitinib Krka.",
+   "event_en": "CHMP adopted a positive opinion recommending authorisation for Ruxolitinib Krka."
+  },
+  {
+   "date": "2026-11-13",
+   "event_vi": "EMA công bố thông tin ý kiến tích cực của CHMP.",
+   "event_en": "EMA published the CHMP positive opinion highlights."
+  }
+ ],
+ "implications_vi": [
+  "Cán bộ đăng ký thuốc có thể tham khảo dữ liệu đánh giá EPAR của EMA đối với thuốc generic ruxolitinib khi xây dựng hồ sơ tương đương sinh học và tiêu chuẩn chất lượng cho các sản phẩm generic tương tự.",
+  "Theo dõi quyết định phê duyệt chính thức tiếp theo từ Ủy ban Châu Âu (European Commission) để cập nhật thông tin về Tóm tắt đặc tính sản phẩm (SmPC).",
+  "Lưu ý các yêu cầu về chỉ định lâm sàng khắt khe và điều kiện khởi trị chuyên khoa đối với nhóm hoạt chất ức chế JAK."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals can reference the EMA's EPAR evaluation data for generic ruxolitinib when preparing bioequivalence dossiers and quality specifications for similar generic products.",
+  "Monitor the subsequent official marketing authorization decision from the European Commission to update product labeling and SmPC details.",
+  "Take note of the strict clinical indications and specialized initiation requirements for the JAK inhibitor active substance class."
+ ],
+ "source_excerpt": "Ruxolitinib Krka RSS Opinion EMA has issued an opinion on this medicine ruxolitinib Medicine Human Opinion Application under evaluation CHMP opinion European Commission decision Overview On 12 November 2026, the Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion, recommending the granting of a marketing authorisation for the medicinal product Ruxolitinib Krka, intended for the treatment of myelofibrosis, polycythaemia vera and graft-versus-host disease. The applicant for this medicinal product is KRKA, d.d., Novo mesto. Ruxolitinib Krka will be available as 5 mg, 10 mg, 15 mg and 20 mg tablets. The active substance of Ruxolitinib Krka is ruxolitinib, a protein kinase inhibitor (ATC code: L01EJ01). The antineoplastic activity of ruxolitinib is linked to the selective inhibition of the Janus-associated kinases (JAKs), which are involved in the signalling pathways of several cytokines and growth factors important for haematopoiesis and immune function. Ruxolitinib Krka is a generic of Jakavi, which has been authorised in the EU since 23 August 2012. Studies have demonstrated the satisfactory quality of Ruxolitinib KrKa, and its bioequivalence to the reference product Jakavi. The full indication is: Myelofibrosis (MF) Ruxolitinib KrKa is indicated for the treatment of disease-related splenomegaly or symptoms in adult patients with primary myelofibrosis (also known as chronic idiopathic myelofibrosis), post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis. Polycythaemia vera (PV) Ruxolitinib KrKa is indicated for the treatment of adult patients with polycythaemia vera who are resistant to or intolerant of hydroxyurea. Graft versus host disease (GvHD) Acute GvHD Ruxolitinib KrKa is indicated for the treatment of adults and paediatric patients aged 28 days and older with acute graft-versus-host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1). Chronic GvHD Ruxolitinib KrKa is indicated for the treatment of adults and paediatric patients aged 6 months and older with chronic graft-versus-host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1). Ruxolitinib Krka treatment should only be initiated by a physician experienced in the administration of anticancer medicinal products. Detailed recommendations for the use of this product will be described in the summary of product characteristics (SmPC), which …"
+}

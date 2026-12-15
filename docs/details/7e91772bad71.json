@@ -1,0 +1,47 @@
+{
+ "background_vi": "FDA vừa chính thức phê duyệt Wilserdly (giredestrant) cho bệnh nhân ung thư vú giai đoạn đầu, đánh dấu bước ngoặt mới sau hơn 20 năm trong liệu pháp hormone cho phân nhóm này. Đây là kết quả từ thử nghiệm lâm sàng giai đoạn III lidERA nhằm mục tiêu giảm thiểu rủi ro tái phát cho bệnh nhân có nguy cơ từ trung bình đến cao sau phẫu thuật.",
+ "background_en": "The FDA has officially approved Wilserdly (giredestrant) for early-stage breast cancer patients, marking a significant milestone in hormone therapy for this subtype after more than 20 years. This approval follows the phase III lidERA clinical trial, aimed at reducing recurrence risk for patients at intermediate to high risk following surgery.",
+ "details_vi": [
+  "Wilserdly (giredestrant) là thuốc đối kháng thụ thể estrogen đường uống, được dùng dưới dạng viên nang mỗi ngày một lần sau phẫu thuật.",
+  "Thuốc được chỉ định cho người lớn mắc ung thư vú giai đoạn I, II hoặc III có thụ thể estrogen dương tính (ER+), HER2 âm tính (HER2-) với nguy cơ tái phát từ trung bình đến cao.",
+  "Cơ chế hoạt động của thuốc là gắn kết và phân hủy các thụ thể estrogen trên tế bào ung thư, từ đó ngăn chặn sự phát triển của khối u.",
+  "Kết quả từ thử nghiệm lidERA (NCT04961996) trên 4.170 bệnh nhân cho thấy Wilserdly giảm 30% nguy cơ tái phát ung thư xâm lấn hoặc tử vong so với liệu pháp hormone tiêu chuẩn (tamoxifen hoặc thuốc ức chế aromatase).",
+  "Sau 3 năm theo dõi, tỷ lệ bệnh nhân sống sót và không có ung thư xâm lấn là 92,4% ở nhóm dùng Wilserdly so với 89,6% ở nhóm đối chứng.",
+  "Các tác dụng phụ phổ biến bao gồm đau cơ khớp, bốc hỏa, mệt mỏi, đau đầu, buồn nôn và nhịp tim chậm. Ngoài ra, thuốc có thể gây hại cho thai nhi.",
+  "Trước đó vào ngày 16/11/2026, thuốc này cũng đã được FDA phê duyệt kết hợp với everolimus cho ung thư vú tiến triển hoặc di căn có đột biến ESR1."
+ ],
+ "details_en": [
+  "Wilserdly (giredestrant) is an oral estrogen receptor antagonist administered as a once-daily capsule following surgery.",
+  "It is indicated for adults with stage I, II, or III estrogen receptor-positive (ER+), HER2-negative (HER2-) breast cancer who are at intermediate to high risk of recurrence.",
+  "The drug functions by binding to and degrading estrogen receptors on cancer cells, thereby blocking a primary driver of tumor growth.",
+  "Results from the lidERA trial (NCT04961996) involving 4,170 patients demonstrated that Wilserdly reduced the risk of invasive breast cancer recurrence or death by 30% compared to standard endocrine therapy (tamoxifen or aromatase inhibitors).",
+  "After 3 years, 92.4% of patients on Wilserdly were alive and free of invasive breast cancer, compared to 89.6% in the standard-of-care group.",
+  "Common side effects include musculoskeletal pain, hot flashes, fatigue, headache, nausea, and bradycardia; the drug may cause fetal harm.",
+  "Previously, on November 16, 2026, Wilserdly was also approved in combination with everolimus for ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer."
+ ],
+ "affected_vi": "Các công ty dược phẩm đang phát triển liệu pháp điều trị ung thư, các bác sĩ chuyên khoa ung bướu và bệnh nhân mắc ung thư vú giai đoạn sớm thuộc phân nhóm ER+/HER2-.",
+ "affected_en": "Pharmaceutical companies developing oncology therapies, oncologists, and patients diagnosed with early-stage ER+/HER2- breast cancer.",
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "event_vi": "FDA phê duyệt Wilserdly kết hợp với everolimus cho ung thư vú tiến triển/di căn.",
+   "event_en": "FDA approved Wilserdly in combination with everolimus for advanced/metastatic breast cancer."
+  },
+  {
+   "date": "2026-11-23",
+   "event_vi": "FDA phê duyệt Wilserdly cho ung thư vú giai đoạn đầu sau phẫu thuật.",
+   "event_en": "FDA approved Wilserdly for early-stage breast cancer following surgery."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược phẩm cần theo dõi tiến độ cấp phép tại Việt Nam dựa trên dữ liệu lâm sàng từ thử nghiệm lidERA.",
+  "Cập nhật thông tin về nhóm thuốc đối kháng thụ thể estrogen đường uống (SERD) mới trong phác đồ điều trị ung thư vú.",
+  "Chú ý các cam kết hậu mãi về dữ liệu sống còn (overall survival) mà nhà sản xuất đã thỏa thuận với FDA."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies should monitor the registration status of this new therapy in Vietnam, leveraging data from the lidERA trial.",
+  "Stay updated on the clinical role of new oral selective estrogen receptor degraders (SERDs) in breast cancer protocols.",
+  "Monitor the post-marketing commitment results regarding overall survival data submitted to the FDA."
+ ],
+ "source_excerpt": "For Immediate Release: November 23, 2026 The U.S. Food and Drug Administration today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. A once-daily oral capsule, Wilserdly is the first new hormone therapy for early-stage breast cancer in more than 20 years. Wilserdly belongs to a class of medicines called oral estrogen receptor antagonists. In estrogen receptor–positive breast cancer, estrogen binds to receptors (proteins) on cancer cells and signals them to grow. Estrogen receptor antagonists like Wilserdly block this process and break down the receptors, cutting off a key driver of tumor growth. “Like many Americans, I have seen breast cancer affect my own family. That experience makes the work we do at FDA deeply personal,” said Acting FDA Commissioner Kyle Diamantas, J.D. “Even as we recognize how far treatment has come for early-stage breast cancer, the Trump administration knows that patients and their families are counting on us to keep building on that progress, and that’s what we’ve done with today’s approval.” The approval covers adults with estrogen receptor–positive, HER2-negative, stage I, II, or III disease with an intermediate to high risk of recurrence following surgery. Breast cancer is the second most common cancer among women in the United States. An estimated 321,910 new cases are expected in women and 2,670 in men in 2026, approximately 70% of which are estrogen receptor–positive and HER2-negative. “For patients with early-stage hormone-driven breast cancer, the goal after surgery is to keep the cancer from coming back,” said Angelo de Claro, M.D., director of the FDA’s Oncology Center of Excellence . “Our review focused on whether Wilserdly could reduce that risk more effectively than the hormone therapies patients already receive. The evidence showed that it could, supporting today’s approval of a new option for patients at intermediate to high risk of recurrence.” In the randomized, multicenter lidERA Breast Cancer trial ( NCT04961996 ), 4,170 adults with this subtype at intermediate to high risk of recurrence were assigned to receive Wilserdly or standard of care hormone therapy — tamoxifen or an aromatase inhibitor (anastrozole, letrozole, or exemestane) for up to 5 years. Wilserdly reduced the risk of invasive breast cancer recurrence or death by 30% compared with standard hormone therapy (140 versus 196 …"
+}

@@ -1,0 +1,46 @@
+{
+ "background_vi": "Nhóm công tác thực hiện ICH M8 về eCTD liên tục duy trì và phát triển các tài liệu kỹ thuật nhằm hỗ trợ việc áp dụng định dạng eCTD v4.0 trên phạm vi toàn cầu. Việc cập nhật các gói tài liệu hỗ trợ giúp các cơ quan quản lý và doanh nghiệp dược phẩm nắm bắt các tiêu chuẩn kỹ thuật số mới nhất trong quá trình nộp hồ sơ đăng ký thuốc.",
+ "background_en": "The ICH M8 eCTD Implementation Working Group continually maintains and develops technical documents to support the global adoption of the eCTD v4.0 format. Updating these support packages assists regulatory authorities and pharmaceutical companies in adopting the latest digital technical standards during drug submission processes.",
+ "details_vi": [
+  "Nhóm công tác thực hiện ICH M8 (eCTD) đã chính thức công bố các bản cập nhật cho các tài liệu hỗ trợ phiên bản eCTD v4.0 vào ngày 30 tháng 7 năm 2026.",
+  "Gói tài liệu đầu tiên được cập nhật là Gói Hướng dẫn Thực hiện (Implementation Guide Package), cung cấp các chỉ dẫn chi tiết về cấu trúc và quy cách nộp hồ sơ.",
+  "Gói tài liệu thứ hai là Gói Từ vựng Có kiểm soát (Controlled Vocabulary Package), giúp chuẩn hóa các thuật ngữ và mã hóa dữ liệu trong hệ thống eCTD.",
+  "Tài liệu thứ ba được làm mới là tài liệu Hỏi đáp (Q&A document), giải quyết các tình huống kỹ thuật phổ biến phát sinh trong quá trình triển khai thực tế.",
+  "eCTD được định nghĩa là định dạng điện tử tiêu chuẩn hóa toàn cầu được thỏa thuận chung, dùng để nộp thông tin sản phẩm dược phẩm cho cơ quan quản lý dược phẩm nhằm xem xét và phê duyệt.",
+  "Hệ thống eCTD giúp tổ chức toàn bộ các tài liệu khoa học, lâm sàng, chất lượng và hành chính thành một định dạng số hóa hài hòa.",
+  "Định dạng này có thể được sử dụng thống nhất ở nhiều quốc gia và khu vực khác nhau, giúp việc nộp hồ sơ và cập nhật trở nên dễ dàng quản lý và thẩm định hơn.",
+  "Toàn bộ các gói thông tin và tài liệu cập nhật của eCTD v4.0 hiện đã sẵn sàng cho các bên quan tâm tải xuống từ nguồn chính thức của ICH."
+ ],
+ "details_en": [
+  "The ICH M8 eCTD Implementation Working Group officially published updates to support materials for the eCTD v4.0 version on July 30, 2026.",
+  "The first updated package is the Implementation Guide Package, providing detailed instructions on the structure and specifications for dossier submissions.",
+  "The second package is the Controlled Vocabulary Package, which helps standardize terminology and data coding within the eCTD system.",
+  "The third refreshed document is the Q&A document, addressing common technical scenarios arising during practical implementation.",
+  "eCTD is defined as a globally agreed-upon standardized electronic format used to submit pharmaceutical product information to regulatory authorities for review and approval.",
+  "The eCTD system organizes all scientific, clinical, quality, and administrative documents into a harmonized digital format.",
+  "This format can be used consistently across different countries and regions, making submissions and updates easier to manage and review.",
+  "All information packages and updated documents for eCTD v4.0 are now available for interested parties to download from the official ICH source."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, công ty đăng ký thuốc thực hiện nộp hồ sơ theo định dạng điện tử, cùng các cơ quan quản lý dược phẩm áp dụng tiêu chuẩn ICH M8 eCTD v4.0.",
+ "affected_en": "Pharmaceutical companies, regulatory affairs applicants submitting dossiers in electronic format, and regulatory authorities adopting the ICH M8 eCTD v4.0 standards.",
+ "timeline": [
+  {
+   "date": "2026-07-30",
+   "event_vi": "Nhóm công tác thực hiện ICH M8 công bố các bản cập nhật tài liệu hỗ trợ eCTD v4.0.",
+   "event_en": "The ICH M8 Implementation Working Group published updates to eCTD v4.0 support materials."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược phẩm đang chuẩn bị nộp hồ sơ hoặc cập nhật hệ thống CNTT theo chuẩn eCTD v4.0 cần tải về và nghiên cứu các gói tài liệu mới nhất.",
+  "Cần rà soát Gói Hướng dẫn Thực hiện và Gói Từ vựng Có kiểm soát để đảm bảo tính tương thích kỹ thuật của cấu trúc hồ sơ điện tử.",
+  "Theo dõi sát sao lộ trình áp dụng chuẩn eCTD tại các cơ quan quản lý quốc tế và khả năng tiếp thu chuẩn này tại Việt Nam trong tương lai.",
+  "Sử dụng tài liệu Hỏi đáp (Q&A) mới để xử lý các vướng mắc kỹ thuật phát sinh trong quá trình chuẩn bị dữ liệu nộp."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies preparing submissions or updating IT systems to the eCTD v4.0 standard should download and review the latest support packages.",
+  "Review the Implementation Guide Package and Controlled Vocabulary Package to ensure technical compatibility of the electronic dossier structure.",
+  "Closely monitor the roadmap for eCTD standard adoption by international regulatory authorities and potential future adoption in Vietnam.",
+  "Utilize the new Q&A document to resolve technical obstacles arising during submission data preparation."
+ ],
+ "source_excerpt": "Updated Support Package Published for ICH M8: Electronic Common Technical Document (eCTD) 30 July 2026 News The ICH M8: Electronic Common Technical Document (eCTD) Implementation Working Group has issued updates to multiple support materials for eCTD v4.0 which are available for download: The Implementation Guide Package, The Controlled Vocabulary Package, and the Q&A document. The eCTD is a globally agreed upon standardised electronic format used to submit pharmaceutical product information to regulatory authorities for review and approval. The eCTD organises all the scientific, clinical, quality and administrative documents in a harmonised digital format that can be used across different countries and regions, making submissions and updates easier to manage and review. >> Find eCTD v4.0 information and update packages for download here . Related links Related news No results found. News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more News Title Lorem ipsum dolor sit amet, consectetur adipiscing elit adipiscing elitus brum gra... Read more"
+}

@@ -1,0 +1,54 @@
+{
+ "background_vi": "FDA công bố Chương trình Công bố Minh bạch dựa trên Thừa nhận Toàn cầu (GRDP) nhằm thay đổi cách các quyết định phê duyệt thuốc và sinh phẩm của FDA được các cơ quan quản lý y tế trên toàn thế giới sử dụng. Sáng kiến này hướng tới việc thu hẹp khoảng cách thời gian giữa thời điểm phê duyệt tại các quốc gia có năng lực quản lý cao và khả năng tiếp cận thuốc của bệnh nhân tại các khu vực khác.",
+ "background_en": "The FDA announced the Global Reliance Disclosure Program (GRDP) to fundamentally transform how FDA drug and biologic approval decisions are leveraged by health authorities worldwide. This initiative aims to bridge the time gap between regulatory approval in high-capacity countries and patient access in other regions.",
+ "details_vi": [
+  "Chương trình GRDP cho phép FDA chia sẻ hiệu quả các gói hồ sơ phê duyệt đã được che bớt tối thiểu thông tin nhạy cảm, bao gồm các đánh giá khoa học và quy định chi tiết của FDA.",
+  "Các công ty dược phẩm sẽ nhận các tài liệu này và trực tiếp chia sẻ với các cơ quan quản lý ngoài Hoa Kỳ, giúp các cơ quan này dựa trên các quyết định đánh giá khoa học khắt khe của FDA thay vì tự tiến hành đánh giá lặp lại.",
+  "Chương trình chính thức khởi động vào ngày 30/10 với việc phê duyệt tạm thời theo chương trình PEPFAR cho lenacapavir, một loại thuốc chỉ định phòng ngừa và điều trị HIV.",
+  "Hiện tại, GRDP áp dụng cho các sản phẩm được phê duyệt tạm thời theo PEPFAR, ngoại trừ các sản phẩm nộp theo hồ sơ thuốc generic rút gọn (ANDA).",
+  "FDA dự kiến mở rộng GRDP vào tháng 1/2027 cho tất cả các loại thuốc mới và sinh phẩm mới bao gồm Đơn đăng ký thuốc mới chứa phân tử mới (NME NDA) và Đơn xin cấp phép sinh phẩm theo mục 351(a) (BLA).",
+  "Vào đầu năm 2027, cơ quan này cũng dự định triển khai một lộ trình đẩy nhanh khả năng yêu cầu nhận gói hành động đã được che bớt tối thiểu thông tin đối với các thuốc và sinh phẩm đã được phê duyệt và cấp phép.",
+  "Để nhận gói hồ sơ phê duyệt theo GRDP, người nộp đơn phải yêu cầu tham gia trong vòng 10 ngày dương lịch kể từ ngày phê duyệt và xác nhận gói hồ sơ đang được nộp cho cơ quan quản lý nước ngoài để xin cấp phép lưu hành.",
+  "Các yêu cầu nhận gói hồ sơ phê duyệt với mục đích khác sẽ không được xử lý qua GRDP mà phải nộp thông qua Đạo luật Tự do Thông tin (FOIA)."
+ ],
+ "details_en": [
+  "The GRDP enables the FDA to efficiently share minimally redacted approval packages, including detailed scientific and regulatory assessments.",
+  "Companies receive these packages and can share them directly with regulatory authorities outside the United States, empowering those authorities to rely on FDA's rigorous scientific review decisions instead of conducting duplicative evaluations.",
+  "The program launched on October 30 with a PEPFAR tentative approval for lenacapavir, a drug indicated for HIV prevention and treatment.",
+  "The GRDP is currently available for PEPFAR tentative approvals, excluding tentatively approved abbreviated new drug application (ANDA) products.",
+  "The FDA intends to expand the GRDP in January 2027 to all novel drugs and biologics, including New Molecular Entity NDAs and 351(a) BLAs.",
+  "In early 2027, the FDA also intends to launch a pathway to expedite requests for minimally redacted action packages for approved and licensed drugs and biologics.",
+  "To receive a minimally redacted approval package under GRDP, applicants must request participation within 10 calendar days of approval and confirm submission to a foreign regulatory authority for marketing authorization.",
+  "Requests for minimally redacted approval packages for other purposes will not be processed under GRDP and must be submitted via the Freedom of Information Act (FOIA)."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà phát triển thuốc mới và sinh phẩm, cùng các cơ quan quản lý y tế quốc tế muốn tận dụng đánh giá khoa học của FDA để thúc đẩy phê duyệt nhanh chóng tại các thị trường ngoài Hoa Kỳ.",
+ "affected_en": "Pharmaceutical companies, developers of novel drugs and biologics, and international health authorities seeking to leverage FDA's scientific assessments to facilitate faster approvals in markets outside the United States.",
+ "timeline": [
+  {
+   "date": "2026-10-30",
+   "event_vi": "Chính thức khởi động chương trình GRDP với sản phẩm lenacapavir được phê duyệt tạm thời theo PEPFAR.",
+   "event_en": "Official launch of the GRDP program with the PEPFAR tentative approval of lenacapavir."
+  },
+  {
+   "date": "2027-01",
+   "event_vi": "FDA dự kiến mở rộng GRDP cho tất cả các thuốc mới và sinh phẩm mới (NME NDA và 351(a) BLA).",
+   "event_en": "FDA intends to expand GRDP to all novel drugs and biologics (NME NDAs and 351(a) BLAs)."
+  },
+  {
+   "date": "2027",
+   "event_vi": "FDA dự kiến ra mắt lộ trình đẩy nhanh yêu cầu nhận gói hành động cho các thuốc và sinh phẩm đã được phê duyệt/cấp phép.",
+   "event_en": "FDA intends to launch a pathway to expedite requests for action packages for approved and licensed drugs and biologics."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát sao việc mở rộng phạm vi áp dụng GRDP vào tháng 1/2027 đối với các hồ sơ thuốc mới và sinh phẩm mới.",
+  "Lưu ý mốc thời hạn 10 ngày dương lịch kể từ ngày được FDA phê duyệt để nộp yêu cầu nhận gói hồ sơ đánh giá rút gọn nếu có nhu cầu sử dụng cho việc nộp hồ sơ tại nước ngoài.",
+  "Xem xét khả năng tận dụng các đánh giá khoa học và quy định của FDA được chia sẻ qua chương trình này khi thực hiện các thủ tục đăng ký thuốc có tham chiếu kết quả từ cơ quan quản lý nghiêm ngặt."
+ ],
+ "implications_en": [
+  "Closely monitor the expansion of the GRDP scope in January 2027 regarding novel drug and biologic applications.",
+  "Note the 10-calendar-day deadline from the FDA approval date to submit a request for the minimally redacted evaluation package if intended for foreign regulatory submissions.",
+  "Consider the potential to leverage FDA scientific and regulatory assessments shared through this program when preparing marketing authorization applications referencing stringent regulatory agency decisions."
+ ],
+ "source_excerpt": "For Immediate Release: November 17, 2026 The U.S. Food and Drug Administration today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world. The GRDP marks a major step forward in the FDA's global leadership and may accelerate patient access to innovative therapies throughout the world. The GRDP enables the FDA to more efficiently share minimally redacted approval packages, including the FDA's detailed scientific and regulatory assessments, directly with companies who can then share them with regulatory authorities outside of the United States, empowering those authorities to rely on the FDA's rigorous, science-based review decisions rather than conducting duplicative and time-consuming product evaluations of their own, while maintaining sovereignty over their regulatory decision. \"The GRDP is a prime example of America First policies improving public health worldwide,\" said Grace Graham, FDA Deputy Commissioner for Policy, Legislation, and International Affairs . \"The FDA is the global gold standard and making it easier for applicants to leverage our detailed scientific assessments to facilitate faster access for patients everywhere is an example of America’s continued interest in advancing global health under the Trump Administration.\" The GRDP launched on Oct. 30, with a President's Emergency Plan for AIDS Relief (PEPFAR) tentative approval for lenacapavir , a drug indicated for both HIV prevention and treatment. This is an especially meaningful starting point given PEPFAR's life-saving mission to combat HIV/AIDS in some of the world's most vulnerable populations. The GRDP is currently available to PEPFAR tentative approvals, excluding tentatively approved abbreviated new drug application products. However, the FDA intends to expand the GRDP in January 2027 to all novel drug and biologics (New Molecular Entity New Drug Applications and 351(a) Biologics License Applications), dramatically broadening the program's reach and impact. The FDA also intends to launch a pathway in early 2027 to expedite an applicant’s ability to request their minimally redacted action packages for approved and licensed drugs and biologics, accelerating global access to medicines that are already on the market in the United States and have been found to be safe and effective by the FDA. To receive a …"
+}

@@ -1,0 +1,61 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành khuyến nghị cập nhật của Nhóm công tác về sinh phẩm (BWP) thuộc Ủy ban Thuốc dùng cho người (CHMP) về thành phần chủng virus cho vaccine cúm mùa trong mùa cúm 2026/2027. Văn bản này được xây dựng dựa trên dữ liệu giám sát quốc tế về cúm của Tổ chức Y tế Thế giới (WHO). Các cập nhật bao gồm chủng cho vaccine nuôi cấy trên trứng, tế bào, vaccine sống giảm độc lực (LAIV) và vaccine công nghệ mRNA.",
+ "background_en": "The European Medicines Agency (EMA) has issued updated recommendations by the Biologics Working Party (BWP) vaccines quality operational expert group (BV-OEG) regarding the strain composition for seasonal influenza vaccines for the 2026/2027 season. This document is based on international influenza surveillance data from the World Health Organization (WHO). Updates cover strains for egg-based, cell-based, live attenuated influenza vaccines (LAIV), and mRNA-based vaccines.",
+ "details_vi": [
+  "Đối với vaccine sản xuất trên trứng hoặc vaccine sống giảm độc lực (LAIV), khuyến nghị sử dụng chủng loại A/Missouri/11/2025 (H1N1)pdm09, chủng loại A/Darwin/1454/2025 (H3N2) và chủng loại B/Tokyo/EIS13-175/2025 (dòng B/Victoria).",
+  "Đối với vaccine sản xuất trên tế bào hoặc vaccine dựa trên axit nucleic (mRNA), khuyến nghị bao gồm chủng loại A/Missouri/11/2025 (H1N1)pdm09, chủng loại A/Darwin/1415/2025 (H3N2) và chủng loại B/Pennsylvania/14/2025 (dòng B/Victoria).",
+  "Các chủng virus tái tổ hợp hoặc virus hoang dã được chấp nhận cho sản xuất vaccine trứng bao gồm IVR-278 hoặc IVR-279 (H1N1); SAN-049A hoặc IVR-285 (H3N2); và B/Perth/115/2025 hoặc B/Tokyo/EIS13-175/2025 (B/Victoria).",
+  "Đối với vaccine tế bào, các chủng được chấp nhận gồm CVR-351 (H1N1); CVR-400 hoặc CVR-388 (H3N2); và B/Arizona/21/2025 (B/Victoria). Đối với LAIV, các chủng virus được chấp nhận gồm MEDI 400592 (H1N1), MEDI 406666 (H3N2) và MEDI 407730 (B/Victoria).",
+  "Đối với vaccine dựa trên axit nucleic (mRNA), trình tự protein được yêu cầu phải khớp chặt chẽ với các trình tự của A/Missouri/11/2025 (cho H1N1), A/Darwin/1415/2025 (cho H3N2) và B/Pennsylvania/14/2025 (cho B/Victoria) thu từ tế bào MDCK SIAT hoặc MDCK.",
+  "Do WHO kết luận rằng việc đưa kháng thể dòng B/Yamagata vào vaccine cúm mùa không còn được bảo đảm và WHO không còn cập nhật khuyến nghị này, EU không đưa ra khuyến nghị chính thức cho chủng B/Yamagata trong mùa 2026/2027.",
+  "Trường hợp vẫn yêu cầu vaccine tứ価 (quadrivalent) ở các khu vực chưa chuyển đổi hoàn toàn sang vaccine tam giá, nhà sản xuất có thể cân nhắc sử dụng chủng B/Phuket/3073/2013 (dòng B/Yamagata) dựa theo khuyến nghị của các năm trước.",
+  "Các thuốc thử tiêu chuẩn hóa vaccine có sẵn hoặc sẽ có sẵn từ các Phòng thí nghiệm Quản lý Thiết yếu của WHO như MHRA (Anh), TGA (Úc) và CBER/FDA (Mỹ) theo Phụ lục I của hướng dẫn."
+ ],
+ "details_en": [
+  "For egg-based or live attenuated influenza vaccines (LAIV), the recommended strains are an A/Missouri/11/2025 (H1N1)pdm09-like virus, an A/Darwin/1454/2025 (H3N2)-like virus, and a B/Tokyo/EIS13-175/2025 (B/Victoria lineage)-like virus.",
+  "For cell-based or nucleic acid-based (mRNA) vaccines, the recommended strains are an A/Missouri/11/2025 (H1N1)pdm09-like virus, an A/Darwin/1415/2025 (H3N2)-like virus, and a B/Pennsylvania/14/2025 (B/Victoria lineage)-like virus.",
+  "Accepted reassortant or wild-type viruses for egg-derived manufacturing include IVR-278 or IVR-279 (H1N1); SAN-049A or IVR-285 (H3N2); and B/Perth/115/2025 or B/Tokyo/EIS13-175/2025 (B/Victoria).",
+  "For cell-derived vaccines, accepted strains include CVR-351 (H1N1); CVR-400 or CVR-388 (H3N2); and B/Arizona/21/2025 (B/Victoria). For LAIV, accepted virus strains include MEDI 400592 (H1N1), MEDI 406666 (H3N2), and MEDI 407730 (B/Victoria).",
+  "For nucleic acid (mRNA) vaccines, protein sequences must closely match those derived from MDCK SIAT or MDCK cells for A/Missouri/11/2025 (H1N1), A/Darwin/1415/2025 (H3N2), and B/Pennsylvania/14/2025 (B/Victoria).",
+  "Since WHO concluded that inclusion of a B/Yamagata lineage antigen is no longer warranted and stopped updating its recommendation, there is no official EU recommendation for a B/Yamagata strain in the 2026/2027 season.",
+  "In case quadrivalent vaccines are still required in regions where transition to trivalent vaccines is incomplete, manufacturers may consider using a B/Phuket/3073/2013 (B/Yamagata lineage)-like virus following previous years' recommendations.",
+  "Reagents for vaccine standardization are or will be available from WHO Essential Regulatory Laboratories such as MHRA (UK), TGA (Australia), and CBER/FDA (USA) as specified in Annex I."
+ ],
+ "affected_vi": "Các nhà sản xuất vaccine cúm mùa phân phối tại thị trường Liên minh Châu Âu (EU), bao gồm các nhà sản xuất vaccine nuôi cấy trên trứng, nuôi cấy trên tế bào, vaccine sống giảm độc lực và vaccine công nghệ mRNA.",
+ "affected_en": "Seasonal influenza vaccine manufacturers distributing products within the European Union (EU), including manufacturers utilizing egg-based, cell-based, live attenuated, and mRNA technology platforms.",
+ "timeline": [
+  {
+   "date": "2026-05-04",
+   "event_vi": "Bản sửa đổi bổ sung khuyến nghị về chủng virus B-Victoria cho vaccine trứng và chủng H1N1, H3N2 cho LAIV, đồng thời cập nhật Phụ lục I.",
+   "event_en": "Amended to include recommendations for a suitable B-Victoria lineage virus for seasonal egg-derived vaccines and suitable H1N1 and H3N2 viruses for seasonal live attenuated influenza vaccines, along with Annex I updates."
+  },
+  {
+   "date": "2026-05-21",
+   "event_vi": "Bản sửa đổi tiếp theo bổ sung khuyến nghị chủng A/H3N2 cho vaccine tế bào và chủng dòng B cho LAIV, cập nhật Phụ lục I.",
+   "event_en": "Amended again to include recommendations for a suitable A/H3N2 virus for seasonal cell-derived vaccines and a suitable B-lineage virus for seasonal live attenuated influenza vaccines, along with Annex I updates."
+  },
+  {
+   "date": "2026-11-05",
+   "event_vi": "Bản sửa đổi bổ sung các khuyến nghị cho vaccine cúm công nghệ mRNA và cập nhật Phụ lục I.",
+   "event_en": "Amended again to include recommendations for mRNA Influenza vaccines and update Annex I."
+  },
+  {
+   "date": "2026-11-12",
+   "event_vi": "Tài liệu hướng dẫn tổng hợp chính thức của CHMP/BWP/BV-OEG về thành phần vaccine cúm mùa 2026/2027 được ban hành.",
+   "event_en": "The official CHMP/BWP/BV-OEG guidance document on the seasonal influenza vaccine composition for the 2026/2027 season was issued."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà sản xuất vaccine cúm cung cấp sản phẩm vào thị trường EU cần nhanh chóng cập nhật chủng virus và chuẩn bị nguyên liệu theo đúng danh mục chủng năm 2026/2027.",
+  "Cần lưu ý việc chuyển dịch sang vaccine cúm tam giá (trivalent) do thành phần B/Yamagata không còn nằm trong khuyến nghị chính thức của EU.",
+  "Theo dõi nguồn cung cấp thuốc thử tiêu chuẩn hóa từ các phòng thí nghiệm quốc tế như MHRA, TGA, CBER để đảm bảo tiến độ kiểm định lô vaccine.",
+  "Bộ phận Đăng ký thuốc tại Việt Nam có thể tham chiếu các cập nhật chủng cúm mùa quốc tế này khi đánh giá hồ sơ thay đổi, bổ sung hoặc phê duyệt các loại vaccine cúm lưu hành tại Việt Nam."
+ ],
+ "implications_en": [
+  "Influenza vaccine manufacturers supplying the EU market must promptly update their viral strains and prepare materials according to the 2026/2027 strain composition lists.",
+  "Manufacturers should note the transition towards trivalent influenza vaccines as the B/Yamagata component is no longer part of the official EU recommendations.",
+  "Monitor the availability of standardization reagents from international regulatory laboratories such as MHRA, TGA, and CBER to ensure timely batch release testing.",
+  "Regulatory affairs professionals in Vietnam may reference these international seasonal influenza strain updates when reviewing variations or approvals for influenza vaccines marketed in Vietnam."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 12 November 2026 EMA/CHMP/BWP/62405/2026 Committee for Medicinal Products for Human Use (CHMP) BWP Vaccines Quality Operational Expert Group (BV-OEG) Influenza Meeting Amended1 EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027 The meeting of the Biologics Working Party (BWP) vaccines quality operational expert group (BV-OEG) influenza meeting was convened in order to recommend the virus strains/ sequences for the manufacture of seasonal influenza vaccine for 2026/2027. Having considered the information on international surveillance by WHO presented by the representative of the WHO Collaborating Centre for Reference and Research on Influenza at the Francis Crick Institute (UK), the BV-OEG influenza meeting, consisting of experts on influenza from the Member States, considered that the WHO recommendation on the composition of vaccines for 2026/2027 should be followed. The following is recommended: Egg-based or Live attenuated Vaccines 1 Amended 04 May 2026 to include recommendations for a suitable B-Victoria lineage virus for seasonal egg-derived vaccines and suitable H1N1 and H3N2 viruses for seasonal live attenuated influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. Amended again on 21 May to include recommendations for a suitable A/H3N2 virus for seasonal cell-derived vaccines and a suitable B-lineage virus for seasonal live attenuated influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. Amended again on 05 November 2026 to include recommendations for mRNA Influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027 Page 2/6 • an A/Missouri/11/2025 (H1N1)pdm09-like virus; • an A/Darwin/1454/2025 (H3N2)-like virus; and • a B/Tokyo/EIS13-175/2025 (B/Victoria lineage)-like virus. Cell-derived or nucleic acid-based vaccines • an A/Missouri/11/2025 (H1N1)pdm09-like virus; • an A/Darwin/1415/2025 (H3N2)-like virus; and • a B/Pennsylvania/14/2025 (B/Victoria …"
+}

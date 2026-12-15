@@ -1,0 +1,55 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã thông qua và công bố dự thảo sửa đổi lần 2 (Revision 2) của hướng dẫn VICH GL49 về phương pháp thẩm định phân tích dư lượng thuốc thú y trong thực phẩm. Tài liệu này cung cấp các tiêu chí thống nhất giữa các khu vực VICH nhằm đánh giá quá trình chuyển hóa và động học dư lượng thuốc thú y ở động vật lấy thịt, sữa, trứng hoặc mật ong. Dự thảo hiện đang được mở để lấy ý kiến đóng góp từ các bên liên quan trước khi hoàn thiện.",
+ "background_en": "The European Medicines Agency (EMA) has adopted and published the draft Revision 2 of the VICH GL49 guideline on the validation of analytical methods used in veterinary drug residue depletion studies in food-producing animals. This document provides harmonized criteria across VICH regions for evaluating the metabolism and residue kinetics of veterinary drugs in edible tissues, milk, eggs, or honey. The draft is currently open for public consultation from interested parties prior to finalization.",
+ "details_vi": [
+  "Hướng dẫn VICH GL49 (Revision 2) tập trung mô tả quy trình thẩm định các phương pháp phân tích áp dụng trong các nghiên cứu suy giảm dư lượng (residue depletion studies) để xác định nồng độ dư lượng trong thực phẩm nguồn gốc động vật.",
+  "Tài liệu quy định chi tiết các đặc tính hiệu năng cần đánh giá bao gồm: tính tuyến tính (linearity), độ đúng (accuracy), độ lặp lại và độ chụm trung gian (precision), giới hạn phát hiện (LOD), giới hạn định lượng (LOQ), tính chọn lọc (selectivity), độ ổn định trong mẫu nền (stability in matrix), độ ổn định của mẫu đã qua xử lý (processed sample stability), và tính kháng (robustness).",
+  "Về độ đúng và độ chụm, hướng dẫn đưa ra các khoảng chấp nhận cụ thể tùy thuộc vào nồng độ chất phân tích, ví dụ nồng độ dưới 1 µg/kg yêu cầu độ đúng từ -50% đến +20% và độ lặp lại %CV 30%, trong khi nồng độ từ 100 µg/kg trở lên yêu cầu độ đúng từ -20% đến +10% và độ lặp lại %CV 10%.",
+  "Về tính chọn lọc, phản hồi từ mẫu trắng hoặc mẫu đối chứng phải không được vượt quá 20% mức phản hồi tại giới hạn định lượng (LOQ).",
+  "Tài liệu cũng bổ sung các Phụ lục hướng dẫn cụ thể về phương pháp xác định LOD và LOQ, bao gồm định nghĩa theo IUPAC, phương pháp điều chỉnh của Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA) qua 2 bước, và quy trình thực hiện nghiên cứu thẩm định tích hợp trong một nghiên cứu duy nhất.",
+  "Phụ lục cũng cung cấp các ví dụ thực tế về việc xử lý dữ liệu không đồng nhất phương sai (heteroscedasticity) bằng hồi quy có trọng số (weighted regression) và cách xác định giới hạn quyết định, giới hạn định lượng từ các khoảng dự đoán (prediction intervals)."
+ ],
+ "details_en": [
+  "The VICH GL49 (Revision 2) guideline focuses on describing procedures for validating analytical methods developed for analyzing tissue and food product samples obtained in veterinary drug residue depletion studies.",
+  "The document specifies key performance characteristics to be evaluated, including linearity, accuracy, within-run and between-run precision, limit of detection (LOD), limit of quantitation (LOQ), selectivity, stability in matrix, processed sample stability, and robustness.",
+  "Regarding accuracy and precision, acceptable ranges are defined based on analyte concentration; for instance, concentrations below 1 µg/kg require an accuracy range of -50% to +20% and repeatability of 30% CV, while concentrations of 100 µg/kg and above require -20% to +10% accuracy and 10% CV repeatability.",
+  "For selectivity, the response of blank or control samples must be no more than 20% of the response at the limit of quantitation (LOQ).",
+  "The guideline includes detailed Annexes providing methodologies for determining LOD and LOQ, such as the IUPAC approach, a modified 2-step U.S. EPA method, and an integrated protocol to determine accuracy, precision, selectivity, LOD, and LOQ in a single study.",
+  "The Annexes also provide practical examples for handling heteroscedasticity using weighted regression and deriving decision and quantitation limits from prediction intervals."
+ ],
+ "affected_vi": "Các nhà phát triển thuốc thú y, các công ty dược phẩm sinh học thú y, các phòng thí nghiệm thử nghiệm phân tích dư lượng, và các cơ quan quản lý thực hiện đánh giá hồ sơ giới hạn dư lượng tối đa (MRL) và thời gian ngưng thuốc (withdrawal periods).",
+ "affected_en": "Veterinary drug developers, veterinary biopharmaceutical companies, analytical testing laboratories for drug residues, and regulatory authorities evaluating maximum residue limit (MRL) dossiers and withdrawal periods.",
+ "timeline": [
+  {
+   "date": "2026-10",
+   "event_vi": "Dự thảo được thông qua bởi Ủy ban Điều hành VICH (VICH Steering Committee).",
+   "event_en": "Draft agreed by the VICH Steering Committee."
+  },
+  {
+   "date": "2026-11-05",
+   "event_vi": "Ủy ban Sản phẩm Thuốc thú y (CVMP) thông qua dự thảo để tiến hành lấy ý kiến.",
+   "event_en": "Adoption by CVMP for release for consultation."
+  },
+  {
+   "date": "2026-11-13",
+   "event_vi": "Chính thức gửi tài liệu đến các bên liên quan để lấy ý kiến đóng góp.",
+   "event_en": "Transmission to interested parties."
+  },
+  {
+   "date": "2027-04-30",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp cho dự thảo hướng dẫn.",
+   "event_en": "End of consultation (deadline for comments)."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp và phòng thí nghiệm có liên quan đến nghiên cứu dư lượng thuốc thú y nên rà soát lại các quy trình thẩm định phương pháp phân tích hiện hành để đảm bảo tuân thủ các tiêu chuẩn kỹ thuật mới của VICH.",
+  "Cần chú ý đến các phương pháp thống kê nâng cao được giới thiệu trong phụ lục, như hồi quy có trọng số khi dữ liệu có hiện tượng phương sai thay đổi (heteroscedasticity).",
+  "Theo dõi sát sao phản hồi và bản thông qua chính thức để cập nhật tiêu chuẩn kỹ thuật khi nộp hồ sơ đăng ký thuốc thú y liên quan đến giới hạn dư lượng tối đa (MRL)."
+ ],
+ "implications_en": [
+  "Companies and testing laboratories involved in veterinary drug residue studies should review their current analytical method validation protocols to ensure alignment with the updated VICH technical standards.",
+  "Attention should be paid to advanced statistical methods introduced in the annexes, such as weighted regression for handling heteroscedasticity.",
+  "Monitor official updates and final adoption to ensure compliance with technical requirements when submitting veterinary drug applications related to maximum residue limits (MRLs)."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 13 November 2026 1 EMA/CVMP/VICH/463202/2009 2 Committee for Veterinary Medicinal Products (CVMP) 3 VICH GL49: Studies to evaluate the metabolism and 4 residue kinetics of veterinary drugs in food producing 5 animals: validation of analytical methods used in residue 6 depletion studies (revision 2) 7 8 Draft agreed by VICH Steering Committee October 2026 Adoption by CVMP for release for consultation 5 November 2026 Transmission to interested parties 13 November 2026 End of consultation (deadline for comments) 30 April 2027 9 10 11 Comments should be provided using this template. The completed comments form should be sent 12 to vet-guidelines@ema.europa.eu 13 14 15 16 17 18 19 Page 2 of 22 20 21 VICH GL 49 (R2) (MRK) – METHOD USED IN RESIDUE DEPLETION STUDIES 22 October 2026 23 Revision at Step 9 24 For consultation at Step 4 25 26 27 28 29 STUDIES TO EVALUATE THE METABOLISM 30 AND RESIDUE KINETICS OF VETERINARY 31 DRUGS IN FOOD PRODUCING ANIMALS: 32 VALIDATION OF ANALYTICAL METHODS 33 USED IN RESIDUE DEPLETION STUDIES 34 35 36 37 Revision at step 9 38 39 Recommended for Consultation at Step 4 of the VICH Process 40 in October 2026 41 by the VICH Steering Committee 42 . 43 44 This Guideline has been developed and revised by the appropriate VICH Expert Working Group and is 45 subject to consultation by the parties, in accordance with the VICH Process. At Step 7 of the Process 46 the final draft will be recommended for adoption to the regulatory bodies of the European Union, Japan 47 and USA. 48 49 50 51 Secretariat: c/o HealthforAnimals, Rue d’Idalie 9-13, Box 5, B - 1050 Brussels (Belgium) 52 e-mail : sec@vichsec.org - Website : http://www.vichsec.org 53 Page 3 of 22 1. INTRODUCTION ............................................................................................................... 4 54 1.1. Objective of the guidance ................................................................................................ 4 55 1.2. Background ................................................................................................................... 4 56 2. GUIDANCE …"
+}

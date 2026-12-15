@@ -1,0 +1,43 @@
+{
+ "background_vi": "WHO PQT chuyển đổi sang eCTD để hòa hợp với các tiêu chuẩn quốc tế, giúp quá trình nộp và đánh giá hồ sơ tiền thẩm định trở nên hiệu quả hơn. Thay đổi này phản ánh xu hướng số hóa toàn cầu trong quản lý dược phẩm.",
+ "background_en": "WHO PQT is transitioning to eCTD to align with international standards, aiming for more efficient dossier submission and assessment processes. This move reflects the global digital trend in pharmaceutical regulation.",
+ "details_vi": [
+  "Hệ thống ePQS hiện đã cập nhật tính năng tiếp nhận hồ sơ định dạng eCTD.",
+  "Việc áp dụng eCTD sẽ thay thế các định dạng nộp hồ sơ truyền thống, hỗ trợ tốt hơn cho việc quản lý vòng đời sản phẩm.",
+  "Lộ trình chuyển đổi được chia thành hai giai đoạn rõ rệt: tự nguyện (từ 01/10/2026) và bắt buộc (từ 30/09/2027).",
+  "Tất cả các hồ sơ đăng ký mới nộp sau thời hạn bắt buộc phải tuân thủ định dạng eCTD.",
+  "WHO đã cung cấp đầy đủ các tài liệu hướng dẫn kỹ thuật để đảm bảo doanh nghiệp có thời gian chuẩn bị và đào tạo nhân sự."
+ ],
+ "details_en": [
+  "The ePQS portal has been updated to accept regulatory submissions in eCTD format.",
+  "Adopting eCTD is intended to replace legacy submission formats, facilitating superior dossier lifecycle management.",
+  "The transition roadmap consists of two phases: a voluntary period (effective 01 October 2026) and a mandatory period (starting 30 September 2027).",
+  "All new applications submitted after the mandatory deadline must strictly adhere to the eCTD format.",
+  "WHO has released comprehensive technical guidance and training materials to ensure applicants have sufficient preparation time."
+ ],
+ "affected_vi": "Các đơn vị đăng ký thuốc đang hoặc dự định nộp hồ sơ Tiền thẩm định (Prequalification) của WHO.",
+ "affected_en": "Applicants seeking WHO Prequalification for pharmaceutical products.",
+ "timeline": [
+  {
+   "date": "2026-10-01",
+   "event_vi": "Bắt đầu giai đoạn nộp hồ sơ eCTD tự nguyện.",
+   "event_en": "Start of voluntary eCTD submission phase."
+  },
+  {
+   "date": "2027-09-30",
+   "event_vi": "Thời hạn bắt buộc nộp hồ sơ eCTD cho các hồ sơ đăng ký mới.",
+   "event_en": "Mandatory deadline for eCTD submissions for new applications."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp cần rà soát lại năng lực hệ thống IT và nhân sự để sẵn sàng cho định dạng eCTD.",
+  "Cần tận dụng giai đoạn tự nguyện để thử nghiệm nộp hồ sơ và làm quen với hệ thống ePQS.",
+  "Theo dõi các cập nhật kỹ thuật từ trang web của WHO PQT để đảm bảo tuân thủ các thông số kỹ thuật mới nhất."
+ ],
+ "implications_en": [
+  "Applicants should assess internal IT capabilities and personnel readiness for eCTD submissions.",
+  "Utilize the voluntary phase to conduct pilot submissions and familiarize staff with the ePQS portal.",
+  "Monitor WHO PQT website for technical updates to ensure ongoing compliance with the latest specifications."
+ ],
+ "source_excerpt": "WHO PQT launches eCTD submissions through the ePQS Portal News 1 October, 2026 - 08:00 (CEST) Announcement ID IVD IS MD M V VCP The WHO Prequalification Unit (PQT) has launched eCTD submission capability through the ePQS Portal. The eCTD is a globally harmonized format for electronic regulatory submissions that will improve dossier lifecycle management and streamline the assessment process. PQT is implementing the transition in phases, with voluntary adoption currently underway and mandatory eCTD submission for all new applications starting on 30 September 2027 . Guidance documents, technical specifications, FAQs, and training materials are available to support applicants in the transition to eCTD."
+}

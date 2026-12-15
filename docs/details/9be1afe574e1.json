@@ -1,0 +1,45 @@
+{
+ "background_vi": "Intersurgical Inc. đã phát hành thông báo thu hồi một số mã sản phẩm ống thở và hệ thống đường thở Smoothbore 22mm trên toàn quốc theo khuyến nghị của FDA. Nguyên nhân là do các đầu nối mềm của thiết bị có thể bị lỏng hoặc rơi ra trong quá trình sử dụng do lỗi dán dính từ quá trình sản xuất.",
+ "background_en": "Intersurgical Inc. has issued a nationwide recall for certain 22mm Smoothbore breathing tubes and systems following FDA's alert. The recall was prompted because the soft connectors of the devices may detach or disconnect during use due to a bonding issue during manufacturing.",
+ "details_vi": [
+  "Các sản phẩm bị thu hồi bao gồm nhiều mã REF khác nhau của ống thở và hệ thống đường thở Smoothbore 22mm như 5018000, 5025000, 5025310, 5026000, 5183000, 5191000, 5191850, 5194850, 5804000, 5805000, và 5805030 với các số lô (lot numbers) cụ thể tương ứng.",
+  "Nguyên nhân kỹ thuật được xác định là do trong quá trình sản xuất, dung môi Tetrahydrofuran (THF) được sử dụng để dán các đầu nối mềm vào ống Smoothbore, nhưng một số sản phẩm được sản xuất với lượng dung môi quá ít để đảm bảo kết nối chắc chắn.",
+  "Kết quả là đầu nối có thể bị tách rời khỏi ống trong quá trình sử dụng, dẫn đến mất hoặc giảm thông khí và làm giảm độ bão hòa oxy của bệnh nhân trừ khi được can thiệp thủ công kịp thời.",
+  "Sự cố mất thông khí kéo dài có thể gây ra suy tạng, tổn thương não hoặc tử vong do thiếu oxy tùy thuộc vào tình trạng bệnh nhân và thời gian tái thiết lập thông khí.",
+  "Tính đến ngày 03/11/2026, chưa có báo cáo nào về thương tích nghiêm trọng hoặc tử vong liên quan đến vấn đề này.",
+  "FDA đã phân loại đây là đợt thu hồi mức độ nghiêm trọng nhất, yêu cầu các cơ sở y tế ngay lập tức ngừng sử dụng và cách ly các lô sản phẩm bị ảnh hưởng, đồng thời hoàn trả lại cho nhà sản xuất Intersurgical."
+ ],
+ "details_en": [
+  "Affected products include various REF codes of 22mm Smoothbore breathing tubes and systems such as 5018000, 5025000, 5025310, 5026000, 5183000, 5191000, 5191850, 5194850, 5804000, 5805000, and 5805030 along with their specific corresponding lot numbers.",
+  "The technical root cause was identified as the use of Tetrahydrofuran (THF) solvent during manufacturing to bond soft connectors to the Smoothbore tube; however, some units were manufactured with too little solvent to ensure a secure connection.",
+  "Consequently, the connector may disconnect from the tube during use, resulting in a loss or compromise of ventilation and patient desaturation until ventilation is manually re-initiated.",
+  "Prolonged loss of ventilation could potentially lead to organ failure, brain damage, or death caused by hypoxia depending on the individual patient and time to re-initiate ventilation.",
+  "As of November 3, 2026, Intersurgical has reported no serious injuries or deaths associated with this issue.",
+  "The FDA has identified this recall as the most serious type, requiring healthcare facilities to immediately discontinue use, quarantine affected lots, and return the products to Intersurgical."
+ ],
+ "affected_vi": "Các cơ sở y tế, nhà phân phối và bệnh nhân sử dụng các hệ thống đường thở và ống thở 22mm Smoothbore thuộc các số lô bị ảnh hưởng của hãng Intersurgical Inc.",
+ "affected_en": "Healthcare facilities, distributors, and patients utilizing the 22mm Smoothbore breathing tubes and systems from affected lots manufactured by Intersurgical Inc.",
+ "timeline": [
+  {
+   "date": "2026-11-03",
+   "event_vi": "Intersurgical gửi thư cho khách hàng khuyến nghị ngừng sử dụng, cách ly và thu hồi các lô sản phẩm bị ảnh hưởng.",
+   "event_en": "Intersurgical sent a letter to affected customers recommending discontinuation of use, quarantining, and returning affected product lots."
+  },
+  {
+   "date": "2026-11-25",
+   "event_vi": "FDA phát hành thông báo thu hồi thiết bị y tế (Medical Device Recall) đối với các hệ thống đường thở của Intersurgical.",
+   "event_en": "FDA issued a medical device recall notice for Intersurgical's breathing systems."
+  }
+ ],
+ "implications_vi": [
+  "Rà soát lại kho hàng và các trang thiết bị y tế tại cơ sở xem có sử dụng các mã sản phẩm và số lô ống thở Smoothbore 22mm của Intersurgical hay không.",
+  "Thực hiện ngay việc cách ly và ngừng sử dụng các lô bị ảnh hưởng nếu phát hiện có tồn kho.",
+  "Theo dõi các cảnh báo tương tự từ cơ quan quản lý để đảm bảo an toàn thiết bị y tế trong quá trình chăm sóc bệnh nhân."
+ ],
+ "implications_en": [
+  "Review inventory and medical devices within facilities to check for the presence of the specified Intersurgical 22mm Smoothbore breathing tube product codes and lot numbers.",
+  "Immediately quarantine and discontinue the use of any affected lots if found in stock.",
+  "Monitor similar regulatory safety alerts to ensure medical device safety during patient care."
+ ],
+ "source_excerpt": "This is an update to an Early Alert. The affected products and recommendations for what to do with the devices below have not changed. This recall involves removing certain devices from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it. Affected Product The FDA is aware that Intersurgical Inc. has issued a letter to affected customers recommending certain breathing systems be removed from where they are used or sold. Affected devices: REF Description Product Lot Numbers 5018000 22mm Smoothbore tube with soft end connectors, 22F-22F, ≥ 1.8m 32511811 5025000 22mm Smoothbore single heated wire breathing system with water trap, ≥ 1.6m 32522651 5025310 22mm Smoothbore single heated wire breathing system with water trap and auto-fill chamber, ≥ 1.6m 32526115 5026000 22mm Smoothbore dual heated wire breathing system, ≥ 1.6m 32525551 5183000 22mm Smoothbore breathing system with monitoring line and exhalation valve, ≥ 1.6m 32527207 5191000 22mm Smoothbore breathing system with monitoring line and exhalation valve, single limb, 1.8m 32520670, 32522190, 32522802 5191850 22mm Smoothbore exhalation valve heated wire breathing system with monitoring line and extra limb, ≥ 1.6m 32521551, 32521655 5194850 22mm Smoothbore exhalation valve heated wire breathing system with extra limb, ≥ 1.6m 32518127 5804000 22mm Smoothbore bilevel breathing system with swivel CO₂ leak port, ≥ 1.8m 32508034, 32509327, 32510909, 32516895, 32518659, 32519175, 32525543 5805000 22mm Smoothbore bilevel breathing system with monitoring line and swivel CO₂ leak port, ≥ 1.6m 32516315, 32517877 5805030 22mm Smoothbore bilevel breathing system with swivel CO₂ leak port and Clear-Guard Midi filter, ≥ 1.8m 32505469, 32506841, 32513929, 32514276, 32515579, 32518484, 32519342, 32519468, 32519979, 32522143, 32522415, 32523651, 32525498, 32525628, 32526171, 32526270, 32527299, 32528409 What to Do Immediately stop using and quarantine affected lots. Return affected product to Intersurgical. On November 3, 2026, Intersurgical sent all affected customers a letter recommending the following actions: Immediately discontinue use and quarantine any stock with the affected product/lot numbers. Return affected product to Intersurgical. Share this notice with all users of these products within your facility. If you have distributed any of these products, please immediately contact your customers. Reason …"
+}

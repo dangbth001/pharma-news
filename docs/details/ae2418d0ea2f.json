@@ -1,0 +1,47 @@
+{
+ "background_vi": "FDA ban hành văn bản hướng dẫn chính thức này nhằm cung cấp cho các nhà sản xuất liệu pháp tế bào và gen (CGT) một lộ trình rõ ràng, có thể dự đoán để đáp ứng yêu cầu pháp lý về việc xác minh sản phẩm hoạt động đúng dự định từ khâu phê duyệt đến giám sát hậu mãi. Văn bản này thay thế tài liệu hướng dẫn kiểm tra độ mạnh năm 2011, phản ánh sự tiến bộ khoa học và nhu cầu cấp thiết trong việc áp dụng chiến lược đảm bảo chất lượng toàn diện cho các sản phẩm y tế phức tạp.",
+ "background_en": "The FDA issued this final guidance to provide cellular and gene therapy (CGT) manufacturers with a clear, predictable roadmap to meet the legal requirement of verifying that products work as intended from approval through post-approval monitoring. This document replaces the 2011 potency testing guidance, reflecting scientific advancements and the critical need to apply comprehensive quality assurance strategies to highly complex medical products.",
+ "details_vi": [
+  "Văn bản thiết lập một Chiến lược Đảm bảo Độ mạnh (Potency Assurance Strategy) toàn diện, dựa trên khoa học và rủi ro để đảm bảo mỗi lô sản phẩm đáp ứng tiêu chuẩn độ mạnh trước khi đến tay bệnh nhân.",
+  "Phạm vi áp dụng bao gồm các sản phẩm liệu pháp tế bào và gen (CGT) dùng cho các tình trạng bệnh lý nghiêm trọng và đe dọa tính mạng.",
+  "Hướng dẫn áp dụng xuyên suốt từ giai đoạn nộp hồ sơ thuốc mới thử nghiệm (IND) ban đầu, qua quá trình phê duyệt đơn đăng ký sinh phẩm (BLA) cho đến xác minh hậu mãi.",
+  "Yêu cầu nhà sản xuất thực hiện kiểm soát biến động của nguyên liệu thô và tiến hành kiểm tra trong suốt quá trình sản xuất.",
+  "Yêu cầu các xét nghiệm trong phòng thí nghiệm xác nhận rằng mỗi lô sản phẩm có hoạt tính sinh học tương ứng với hiệu quả điều trị dự kiến.",
+  "Cung cấp các hướng dẫn chuyên biệt đối với các sản phẩm có hạn sử dụng ngắn, liệu pháp gen sử dụng vector virus và các liệu pháp sản xuất riêng cho từng cá thể bệnh nhân.",
+  "FDA sẽ tổ chức hội thảo trực tuyến vào ngày 10/12/2026 để hướng dẫn các bên liên quan triển khai văn bản này."
+ ],
+ "details_en": [
+  "The document establishes a comprehensive, science- and risk-based Potency Assurance Strategy to ensure every product batch meets defined potency standards before reaching a patient.",
+  "The scope applies to cellular and gene therapy (CGT) products intended for serious and life-threatening conditions.",
+  "Recommendations span the entire lifecycle from early-phase investigational new drug (IND) submissions through biologics license application (BLA) approval and continued post-market verification.",
+  "Manufacturers are expected to implement controls for variability in raw materials and testing during manufacturing.",
+  "Laboratory tests are required to confirm that each batch is biologically active in a way that matches its intended therapeutic effect.",
+  "Specialized considerations are addressed for products with short shelf lives, viral vector gene therapies, and patient-specific therapies.",
+  "The FDA will host a webinar on December 10, 2026, to assist stakeholders in understanding and implementing the guidance."
+ ],
+ "affected_vi": "Các nhà sản xuất, phát triển sản phẩm liệu pháp tế bào và gen (CGT), cơ quan quản lý chất lượng và các bên liên quan tham gia vào quy trình nộp hồ sơ IND/BLA tại thị trường Hoa Kỳ.",
+ "affected_en": "Manufacturers and developers of cellular and gene therapy (CGT) products, quality control organizations, and stakeholders involved in IND/BLA submissions in the US market.",
+ "timeline": [
+  {
+   "date": "2026-11-02",
+   "event_vi": "FDA chính thức ban hành tài liệu hướng dẫn Chiến lược Đảm bảo Độ mạnh cho liệu pháp tế bào và gen.",
+   "event_en": "The FDA issued the final guidance on Potency Assurance Strategy for cellular and gene therapies."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "FDA tổ chức hội thảo trực tuyến hỗ trợ các bên liên quan hiểu và thực thi hướng dẫn.",
+   "event_en": "The FDA will host a stakeholder webinar to help understand and implement the guidance."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị phát triển liệu pháp tế bào và gen định hướng xuất khẩu hoặc nộp hồ sơ tại FDA cần rà soát lại quy trình kiểm tra độ mạnh và chiến lược kiểm soát chất lượng hiện tại.",
+  "Cần cập nhật các yêu cầu mới về kiểm soát nguyên liệu thô và thử nghiệm sinh học cho từng lô sản phẩm theo hướng dẫn cập nhật thay thế bản năm 2011.",
+  "Các nhà sản xuất nên cử nhân sự tham gia buổi hội thảo trực tuyến của FDA vào ngày 10/12/2026 để nắm bắt chi tiết kỹ thuật thực thi."
+ ],
+ "implications_en": [
+  "Developers of cellular and gene therapies targeting the US market should review their current potency testing procedures and quality control strategies.",
+  "Update raw material controls and batch biological activity testing requirements in accordance with the new guidance replacing the 2011 version.",
+  "Manufacturers should consider attending the FDA webinar on December 10, 2026, to understand technical implementation details."
+ ],
+ "source_excerpt": "For Immediate Release: November 02, 2026 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards. The guidance provides FDA’s recommendations for a Potency Assurance Strategy, which guides manufacturers to test and verify — before a product reaches a patient — that every batch meets a defined standard of potency to do what the product is supposed to do therapeutically. The Potency Assurance for Cellular and Gene Therapy Products final guidance replaces FDA's 2011 potency testing guidance for CGT products and applies to treatments for serious and often life-threatening conditions. By law, manufacturers are expected to verify that their products work as intended, from the time of approval through post-approval monitoring. This final guidance provides FDA’s current thinking and recommendations on how manufacturers can meet that requirement. \"Patients who receive cellular and gene therapies are often battling serious or life-threatening conditions, such as cancers and rare diseases, and they deserve the assurance that the product administered to them will perform as intended,\" said Karim Mikhail, B. Pharm., M.S., Director of the Center for Biologics Evaluation and Research . \"This guidance reflects the FDA's commitment to ensuring America remains the best place in the world to innovate — and that innovation is matched by the highest standards of product quality and patient safety.\" The guidance provides flexible, risk-based recommendations for manufacturers on how to integrate potency considerations at every stage of development and commercialization — from early-phase investigational new drug (IND) submissions through biologics license application (BLA) approval and continued post-market verification. Key topics include controls for variability in raw materials, testing during manufacturing, and lab tests that confirm each batch is biologically active in a way that matches its intended therapeutic effect. The guidance also addresses specialized considerations for products with short shelf lives, viral vector gene therapies, and patient-specific therapies. By giving manufacturers a clear, predictable roadmap, this guidance supports faster access to safe and effective therapies for patients who often have no other treatment options — many of whom receive products made …"
+}

@@ -1,0 +1,48 @@
+{
+ "background_vi": "Hội đồng Quốc tế về Hòa hợp (ICH) thường xuyên phát triển và bổ sung các tài liệu đào tạo vào Thư viện Đào tạo nhằm hỗ trợ việc áp dụng đồng bộ các hướng dẫn kỹ thuật trên phạm vi toàn cầu. Từ tháng 7 đến tháng 9 năm 2026, ICH tiếp tục tung ra các gói đào tạo mới cho hàng loạt hướng dẫn quan trọng liên quan đến thực hành lâm sàng, đánh giá an toàn, giao thức điện tử, tương đương sinh học, mô hình hóa và quản lý chất lượng dược phẩm.",
+ "background_en": "The International Council for Harmonisation (ICH) regularly develops and adds training materials to its Training Library to support the harmonised global implementation of technical guidelines. From July through September 2026, ICH continued to release new training packages for a series of important guidelines concerning clinical practice, safety evaluation, electronic protocols, bioequivalence, modeling, and pharmaceutical quality management.",
+ "details_vi": [
+  "Đối với hướng dẫn ICH E6(R3) về Thực hành lâm sàng tốt (GCP), Thư viện đã bổ sung Module 3 về Quản trị dữ liệu gồm 6 tiểu module vào tháng 10 năm 2026, và Module 5 về Hồ sơ thiết yếu gồm 2 tiểu module vào tháng 9 năm 2026, trong khi Module 2 vẫn đang được phát triển.",
+  "Đối với ICH E14/S7B Q&As (R1) về đánh giá lâm sàng và phi lâm sàng sự kéo dài khoảng QT/QTc và tiềm năng gây loạn nhịp, bài thuyết trình Step 4 đã được phát hành vào tháng 9 năm 2026.",
+  "Đối với ICH M11 về Giao thức lâm sàng cấu trúc điện tử hài hòa (CeSHarP), nhóm công tác chuyên gia đã phát hành 10 module đào tạo mới vào tháng 9 năm 2026.",
+  "Đối với ICH M13B về Tương đương sinh học cho các dạng bào chế rắn uống giải phóng tức thời, bài thuyết trình Step 4 đã được công bố vào tháng 7 năm 2026.",
+  "Đối với ICH M15 về Nguyên tắc chung cho Phát triển thuốc dựa trên mô hình (MIDD), Module 1 bao gồm file thuyết trình và văn bản về ví dụ bảng đánh giá đã được xuất bản vào tháng 7 năm 2026.",
+  "Đối với nhóm Hướng dẫn Chất lượng (Q) từ Q8 đến Q12, ICH đã xuất bản 4 bài học đầu tiên trong tổng số 8 bài học dự kiến về các nguyên tắc và khái niệm chi phối, bao gồm tổng quan khái niệm, quản lý rủi ro chất lượng, tương tác hướng dẫn chất lượng và cách tiếp cận hệ thống toàn diện đối với quản lý vòng đời sản phẩm dược phẩm vào tháng 10 năm 2026."
+ ],
+ "details_en": [
+  "For ICH E6(R3) Good Clinical Practice (GCP), the library added Module 3 on Data Governance consisting of six sub-modules in October 2026, and Module 5 on Essential Records consisting of two sub-modules in September 2026, while Module 2 remains in development.",
+  "For ICH E14/S7B Q&As (R1) on clinical and nonclinical evaluation of QT/QTc interval prolongation and proarrhythmic potential, the Step 4 presentation was released in September 2026.",
+  "For ICH M11 Clinical electronic Structured harmonised Protocol (CeSHarP), the expert working group released ten new training modules in September 2026.",
+  "For ICH M13B Bioequivalence for Immediate-release Solid Oral Dosage Forms, the Step 4 presentation was published in July 2026.",
+  "For ICH M15 General Principles for Model-Informed Drug Development, Module 1 containing presentation files and text on an example assessment table was published in July 2026.",
+  "For ICH Quality (Q) Guidelines 8 through 12, ICH published the first four of eight planned lessons on governing principles and concepts—covering conceptual overview, quality risk management, guideline interactions, and a comprehensive lifecycle systems approach—in October 2026."
+ ],
+ "affected_vi": "Thông tin này tác động đến các tổ chức nghiên cứu lâm sàng, nhà sản xuất dược phẩm, chuyên gia phát triển thuốc và nhân sự phụ trách đăng ký thuốc, đảm bảo chất lượng muốn tìm hiểu sâu về các tiêu chuẩn kỹ thuật quốc tế mới nhất của ICH.",
+ "affected_en": "This information affects clinical research organizations, pharmaceutical manufacturers, drug development experts, and regulatory affairs or quality assurance personnel seeking in-depth understanding of the latest international technical standards from ICH.",
+ "timeline": [
+  {
+   "date": "2026-07",
+   "event_vi": "Công bố tài liệu đào tạo cho ICH M13B và ICH M15 (Module 1)",
+   "event_en": "Published training materials for ICH M13B and ICH M15 (Module 1)"
+  },
+  {
+   "date": "2026-09",
+   "event_vi": "Công bố Module 5 của ICH E6(R3), bài thuyết trình Step 4 của ICH E14/S7B Q&As (R1), và các module đào tạo ICH M11",
+   "event_en": "Published Module 5 of ICH E6(R3), Step 4 presentation of ICH E14/S7B Q&As (R1), and ICH M11 training modules"
+  },
+  {
+   "date": "2026-10",
+   "event_vi": "Công bố Module 3 của ICH E6(R3) và 4 bài học đầu tiên về nhóm Hướng dẫn Chất lượng ICH Q8-Q12",
+   "event_en": "Published Module 3 of ICH E6(R3) and the first 4 lessons on ICH Quality Guidelines Q8-Q12"
+  }
+ ],
+ "implications_vi": [
+  "Nhân sự làm công tác đăng ký thuốc và R&D tại Việt Nam có thể truy cập Thư viện Đào tạo của ICH để tham khảo các tài liệu hướng dẫn chi tiết về E6(R3) GCP, M13B, M15 và nhóm hướng dẫn chất lượng Q8-Q12.",
+  "Các bộ tài liệu và video từ ICH cung cấp góc nhìn chuẩn mực giúp tối ưu hóa việc thiết kế hồ sơ kỹ thuật (CMC, lâm sàng, tương đương sinh học) theo tiêu chuẩn quốc tế khi nộp hồ sơ hoặc cập nhật tiêu chuẩn sản phẩm."
+ ],
+ "implications_en": [
+  "Regulatory affairs and R&D personnel in Vietnam can access the ICH Training Library to reference detailed instructional materials on E6(R3) GCP, M13B, M15, and the Q8-Q12 quality guidelines.",
+  "Training packages and videos from ICH provide standard perspectives to help optimize the design of technical dossiers (CMC, clinical, bioequivalence) according to international standards when submitting applications or updating product standards."
+ ],
+ "source_excerpt": "ICH Training Library Sees Addition of New Materials Covering 11 Harmonised Guidelines 6 October 2026 News From July through September, ICH has published newly developed training materials for four ICH harmonised guidelines, a two-guideline Q&A, and the principles and concepts governing a group of five ICH Quality Guidelines. Training materials range from overview presentations to multi-module training packages with videos and transcripts. Some materials were developed by the ICH Expert Working Groups that developed the relevant guidelines or by specially constituted Implementation Working Groups. Others were developed by ICH Training Associates, which are typically non-profit academic institutions with guideline-specific expertise. ICH supports the development of high-quality training materials as part of its efforts to increase globally harmonised implementation of ICH guidelines. New training materials are published regularly in the ICH Training Library. Newly available training materials are as follows (find the ICH guideline link in the heading, followed by links to training materials in the details): ICH E6(R3) – Good Clinical Practice (GCP) – The new GCP training modules join the already-published modules 1 and 4. Module 2 is in development. Module 3: Data Governance (six sub-modules), published October 2026 Module 5: Essential Records (two sub-modules), published September 2026 ICH E14/S7B Q&As (R1) – Questions & Answers: Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential ICH E14/S7B Q&As (R1) Step 4 Presentation , published September 2026 ICH M11 – Clinical electronic Structured harmonised Protocol (CeSHarP) – The ten new training modules were developed by the ICH M11 Expert Working Group M11 Training Modules , published September 2026 ICH M13B – Bioequivalence for Immediate-release Solid Oral Dosage Forms ICH M13B Step 4 Presentation , published July 2026 ICH M15 – General Principles for Model-Informed Drug Development – The new module has two files for the presentation and text. Module 1 – Example of Assessment Table, published July 2026 ICH Quality (Q) Guidelines 8 to 12 – Just published are the first four of eight planned modules on the principles and concepts governing this subset of harmonised ICH Quality Guidelines. Lesson 1: Conceptual Overview of ICH Quality Guidelines , published October 2026 Lesson 2: Understanding the Principles and Applicability of Quality Risk Management , published …"
+}

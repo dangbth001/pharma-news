@@ -1,0 +1,42 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành phiên bản 5 của 'Hướng dẫn thực thi EU (Vet EU IG) về dữ liệu sản phẩm thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh (UPD)'. Văn bản này nhằm cụ thể hóa các yêu cầu kỹ thuật cho việc triển khai Quy định (EU) 2019/6 đối với dữ liệu sản phẩm thú y trong khu vực kinh tế Châu Âu.",
+ "background_en": "The European Medicines Agency (EMA) has released version 5 of the 'EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database (UPD)'. This document aims to define the technical requirements for the implementation of Regulation (EU) 2019/6 regarding veterinary medicinal product data within the European Economic Area.",
+ "details_vi": [
+  "Tài liệu Chương 5 tập trung vào các thông số kỹ thuật chi tiết của RESTful API (SPOR API) được sử dụng để quản lý thông tin sản phẩm trong UPD.",
+  "Bản cập nhật mới bổ sung mục 1.5.5, chính thức giới thiệu endpoint EP405 cho phép cơ quan có thẩm quyền (NCA) thực hiện xóa tài liệu trong hệ thống.",
+  "API được xây dựng dựa trên tiêu chuẩn HL7 FHIR R5 Preview #2 (v4.4.0), hỗ trợ các hoạt động truy xuất, tạo, cập nhật dữ liệu sản phẩm, hồ sơ thủ tục và dữ liệu doanh số (Volume of Sales).",
+  "Hướng dẫn cung cấp chi tiết các endpoint cho từng nhóm người dùng: Cơ quan có thẩm quyền (NCA), Chủ sở hữu giấy phép lưu hành (MAH) và công chúng.",
+  "Đối với các thao tác tạo hoặc cập nhật sản phẩm, hệ thống yêu cầu sử dụng Bundle (định dạng transaction) với các quy tắc xác thực (validation rules) cụ thể theo 'Chapter 2' hoặc 'Chapter 4 Legacy'.",
+  "Tài liệu cũng làm rõ quy trình quản lý các thay đổi không yêu cầu đánh giá (VNRA) qua API, bao gồm việc truy xuất, tải xuống tệp VNeeS và gửi quyết định phê duyệt/từ chối của cơ quan chức năng."
+ ],
+ "details_en": [
+  "Chapter 5 of the guide focuses on technical specifications for the RESTful API (SPOR API) used to manage product information in the Union Product Database (UPD).",
+  "The new update adds section 1.5.5, officially introducing endpoint EP405 to allow National Competent Authorities (NCAs) to delete documents within the system.",
+  "The API is built on the HL7 FHIR R5 Preview #2 (v4.4.0) standard, supporting operations for retrieving, creating, and updating product data, procedure records, and Volume of Sales (VoS) data.",
+  "The guide details endpoints for specific user groups: National Competent Authorities (NCAs), Marketing Authorisation Holders (MAHs), and the General Public.",
+  "For product creation or update operations, the system requires the use of Bundles (transaction format) with specific validation rules based on 'Chapter 2' or 'Chapter 4 Legacy'.",
+  "The document also clarifies the management of Variations Not Requiring Assessment (VNRA) via API, including retrieving data, downloading VNeeS files, and submitting approval/rejection decisions by competent authorities."
+ ],
+ "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia (NCA), các chủ sở hữu giấy phép lưu hành (MAH) thuốc thú y tại EU, và các nhà phát triển hệ thống phần mềm tích hợp với cơ sở dữ liệu thuốc thú y của Liên minh Châu Âu.",
+ "affected_en": "National Competent Authorities (NCAs), veterinary Marketing Authorisation Holders (MAHs) in the EU, and software system developers integrating with the Union Product Database for veterinary medicines.",
+ "timeline": [
+  {
+   "date": "2026-11-27",
+   "event_vi": "EMA phát hành tài liệu Hướng dẫn thực thi EU (Vet EU IG) Chương 5, phiên bản 5.",
+   "event_en": "EMA released the EU Implementation Guide (Vet EU IG) Chapter 5, version 5."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp có sản phẩm thú y tại thị trường EU cần cập nhật hệ thống CNTT theo các thông số kỹ thuật FHIR mới nhất để đảm bảo tính tương thích với UPD API v3.",
+  "Cần lưu ý các thay đổi trong quy trình quản lý tài liệu và các thay đổi không yêu cầu đánh giá (VNRA) để điều chỉnh quy trình nộp hồ sơ trực tuyến.",
+  "Các đơn vị phát triển giải pháp phần mềm cho ngành thú y nên kiểm tra tính sẵn sàng của endpoint EP405 nếu có nhu cầu thực hiện chức năng xóa tài liệu.",
+  "Thường xuyên kiểm tra cổng thông tin Open API của EMA để cập nhật các hướng dẫn mới nhất về cấu trúc payload và quy tắc xác thực (validation rules)."
+ ],
+ "implications_en": [
+  "Companies with veterinary products in the EU market should update their IT systems according to the latest FHIR technical specifications to ensure compatibility with the UPD API v3.",
+  "Take note of changes in document management and Variations Not Requiring Assessment (VNRA) procedures to align internal electronic submission workflows.",
+  "Software developers for the veterinary sector should verify the availability of the EP405 endpoint if they require document deletion functionality.",
+  "Regularly monitor the EMA Open API portal for updates on payload structures and validation rules."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 27 November 2026 EMA/772575/2022 Information Management Division EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database Implementation of the requirements of Regulation (EU) 2019/6 for the Union database on veterinary medicinal products in the European Economic Area Chapter 5: Technical specifications Version 5 Overview of changes: The key changes in this version are listed below: • New section 1.5.5 added to reflect the availability of the endpoint EP405 to delete documents (for NCA) Users are advised to read and consult the whole document. EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database EMA/676106/2019 Page 2/39 Acronym key and glossary terms API Application Programming Interface MS Member State CA Competent Authority NAP Nationally Authorised Products CAP Centrally Authorised Products OPAD Other Post Authorisation Data CMDv Coordination group for mutual recognition and decentralised procedures for veterinary medicinal products PET Veterinary medicinal products intended for animals which are exclusively kept as pets: aquarium or pond animals, ornamental fish, cage birds, homing pigeons, terrarium animals, small rodents, ferrets and rabbits CMS Concerned Member State PMS Product Management Service CSV Comma-separated values RMS Reference Member State DCP Decentralised Procedure SMS Substances Management Services EAM EMA Account Management SPOR Substances, Products, Organisations and Referentials EC European Commission SRP Subsequent Recognition Procedure EEA European Economic Area UAT User Acceptance Testing EMA European Medicines Agency UI User Interface EP End Point UPD Union Product Database EU IG European Union Implementation Guide NCA National Competent Authority FHIR Fast Healthcare Interoperability Resources NP National Procedure HL7 Health Level Seven OMS Organisation Management Service JSON JavaScript Object Notation UUID Universally Unique Identifier LOC ID Location identifier VNeeS Veterinary Non eCTD Electronic Submission MAH Marketing Authorisation Holder VNRA Variations not …"
+}

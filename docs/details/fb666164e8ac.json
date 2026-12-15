@@ -1,0 +1,48 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phê duyệt Welgemda (ribitol) dạng dung dịch uống dùng hai lần mỗi ngày, đánh dấu loại thuốc đầu tiên trên thế giới được chấp thuận để điều trị bệnh loạn dưỡng cơ vành đai loại 2I/R9 (LGMD2I/R9). Đây là một bệnh cơ di truyền hiếm gặp do đột biến gen FKRP, gây suy yếu cơ tiến triển, khó đi lại và suy giảm chức năng hô hấp.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) approved Welgemda (ribitol) oral solution twice daily, marking the first-ever medicine approved to treat limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9). This condition is a rare inherited muscle disease caused by FKRP gene mutations, leading to progressive muscle weakness, walking difficulties, and impaired respiratory function.",
+ "details_vi": [
+  "Welgemda (ribitol) được phê duyệt dành cho người lớn và bệnh nhân nhi từ 30 kg trở lên mắc bệnh loạn dưỡng cơ vành đai loại 2I/R9 (LGMD2I/R9), và đây cũng là liệu pháp đầu tiên được phê duyệt cho bất kỳ thể bệnh loạn dưỡng cơ vành đai nào.",
+  "Bệnh LGMD2I/R9 xuất phát từ đột biến gen FKRP làm gián đoạn quá trình gắn kết phân tử đường vào protein alpha-dystroglycan, khiến tế bào cơ trở nên mỏng manh và tổn thương theo thời gian.",
+  "Mặc dù cơ chế chính xác chưa được hiểu đầy đủ, thuốc có thể hoạt động bằng cách làm tăng phân tử đường tự nhiên (matriglycan) giúp neo giữ alpha-dystroglycan trong mô cơ.",
+  "Thuốc được bào chế dưới dạng dung dịch uống dùng hai lần mỗi ngày sau khi pha với nước.",
+  "Hiệu quả và độ an toàn của Welgemda được đánh giá trong một nghiên cứu ngẫu nhiên, đối chứng với giả dược, mù kép (NCT05775848) thực hiện trên 112 bệnh nhân có chẩn đoán xác định di truyền LGMD2I/R9 trong thời gian lên đến 36 tháng.",
+  "Tại phân tích giữa kỳ sau 12 tháng điều trị, nhóm dùng Welgemda cho thấy sự cải thiện đáng kể về tốc độ đi lại (đo bằng bài kiểm tra 100 mét tính giờ) và chức năng phổi (đo bằng dung tích sống gắng sức - FVC) so với nhóm dùng giả dược.",
+  "Bệnh nhân điều trị bằng Welgemda cũng cho thấy sự gia tăng đáng kể alpha-dystroglycan đã được glycosyl hóa, chứng minh thuốc đã tác động đến đích sinh học mục tiêu.",
+  "Các phản ứng bất lợi phổ biến nhất bao gồm tác dụng trên đường tiêu hóa (như tiêu chảy, đau bụng) và đau khớp.",
+  "Quá trình phát triển của Welgemda nhận được các danh hiệu Thuốc mồ côi (Orphan Drug), Lộ trình nhanh (Fast Track) và chỉ định bệnh nhi hiếm gặp.",
+  "Sản phẩm được sản xuất bởi công ty ML Bio Solutions Inc. và phân phối bởi BridgeBio Pharma, Inc."
+ ],
+ "details_en": [
+  "Welgemda (ribitol) has been approved for adults and pediatric patients weighing at least 30 kg with limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), representing the first therapy approved for any form of limb-girdle muscular dystrophy.",
+  "LGMD2I/R9 is caused by mutations in the FKRP gene which disrupt sugar molecule attachment to alpha-dystroglycan, making muscle cells fragile and prone to breakdown over time.",
+  "Although the precise mechanism is not fully known, the drug may increase natural sugar molecules (matriglycan) that anchor alpha-dystroglycan in muscle tissue.",
+  "The medicine is administered as an oral solution twice daily, mixed with water.",
+  "Welgemda was evaluated in a randomized, placebo-controlled, double-blind study (NCT05775848) involving 112 patients with genetically confirmed LGMD2I/R9 treated for up to 36 months.",
+  "At a planned interim analysis after 12 months, patients receiving Welgemda showed significant improvements in walking speed (measured by the 100-meter timed test) and lung function (measured by forced vital capacity) compared to placebo.",
+  "Patients treated with Welgemda also exhibited significant increases in glycosylated alpha-dystroglycan, confirming target engagement at the proposed dose.",
+  "The most common adverse reactions reported were gastrointestinal effects such as diarrhea and stomach pain, alongside joint pain.",
+  "Welgemda previously received Orphan Drug, Fast Track, and rare pediatric disease designations for treating LGMD2I/R9.",
+  "The product is manufactured by ML Bio Solutions Inc. and distributed by BridgeBio Pharma, Inc."
+ ],
+ "affected_vi": "Doanh nghiệp phát triển dược phẩm sinh học, nhà sản xuất thuốc hiếm (ML Bio Solutions Inc.), nhà phân phối BridgeBio Pharma, Inc., cùng cộng đồng bệnh nhân mắc bệnh loạn dưỡng cơ vành đai loại 2I/R9 (người lớn và trẻ em từ 30 kg trở lên) tại Hoa Kỳ.",
+ "affected_en": "Biopharmaceutical developers, rare disease drug manufacturers (ML Bio Solutions Inc.), distributors (BridgeBio Pharma, Inc.), and patients aged and weighing at least 30 kg diagnosed with limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in the U.S.",
+ "timeline": [
+  {
+   "date": "2026-11-23",
+   "event_vi": "FDA chính thức phê duyệt Welgemda (ribitol) là thuốc đầu tiên điều trị bệnh LGMD2I/R9.",
+   "event_en": "The FDA officially approved Welgemda (ribitol) as the first treatment for LGMD2I/R9."
+  }
+ ],
+ "implications_vi": [
+  "Cập nhật thông tin về việc FDA phê duyệt liệu pháp điều trị đầu tiên cho nhóm bệnh loạn dưỡng cơ vành đai (LGMD2I/R9), hỗ trợ cho công tác theo dõi xu hướng phát triển thuốc hiếm trên toàn cầu.",
+  "Lưu ý các tiêu chí đánh giá lâm sàng đối với bệnh cơ di truyền hiếm gặp, bao gồm các chỉ số chức năng vận động (như bài kiểm tra đi bộ 100m) và chức năng hô hấp (FVC).",
+  "Theo dõi khả năng mở rộng hồ sơ đăng ký hoặc tiếp cận thuốc tại Việt Nam đối với các bệnh nhân mắc bệnh hiếm thông qua cơ chế nhập khẩu thuốc chưa có giấy đăng ký lưu hành theo nhu cầu điều trị đặc biệt."
+ ],
+ "implications_en": [
+  "Update regulatory intelligence regarding the FDA's approval of the first therapy for limb-girdle muscular dystrophy (LGMD2I/R9), assisting in monitoring global rare disease drug development trends.",
+  "Take note of clinical endpoint criteria implemented for rare inherited muscle diseases, including motor function metrics (e.g., 100-meter timed walk test) and respiratory parameters (FVC).",
+  "Monitor potential future pathways for named-patient import or special access mechanisms in Vietnam for rare disease treatments lacking local marketing authorization."
+ ],
+ "source_excerpt": "For Immediate Release: November 23, 2026 The U.S. Food and Drug Administration today approved Welgemda (ribitol), the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg. Welgemda is the first therapy approved for any form of limb-girdle muscular dystrophy. “Today’s approval is a historic milestone for patients and families living with limb-girdle muscular dystrophy, delivering the first-ever FDA-approved treatment for this disease, backed by clinical evidence,” said Acting FDA Commissioner Kyle Diamantas, J.D. “Under the Trump Administration’s commitment to accelerating innovation and removing unnecessary barriers for rare disease therapies, while maintaining high standards for safety, the FDA is proud to deliver real hope and meaningful progress for patients who have waited far too long for options.” LGMD2I/R9 is caused by mutations in the FKRP gene, which disrupt a key biological process in muscle cells. In healthy individuals, the FKRP enzyme helps attach sugar molecules to a protein called alpha-dystroglycan, which acts as an anchor, helping muscle cells connect to surrounding tissue. When this process is disrupted, muscle cells become fragile and break down over time, leading to progressive weakness, difficulty walking, and in many patients, impaired breathing. Symptoms typically appear in childhood or early adulthood and worsen over time. “Limb-girdle muscular dystrophy is a progressive muscle disease that gradually takes away a patient’s ability to walk, breathe, and live independently, often beginning in childhood,” said Laura Jawidzik, M.D., Director of the Division of Neurology 2 in the FDA’s Center for Drug Evaluation and Research . “The clinical data supporting Welgemda's approval show meaningful improvements in walking speed and lung function, and we are encouraged by what that can mean for patients' daily lives.” The precise mechanism of Welgemda in the treatment of LGMD2I/R9 is not fully known, but may involve increases in a natural sugar molecule (matriglycan) that anchors alpha-dystroglycan in muscle tissue. The medicine is taken as an oral solution twice daily, mixed with water. Welgemda was evaluated in a randomized, placebo-controlled, double-blind study ( NCT05775848 ) involving 112 patients with genetically confirmed LGMD2I/R9. Patients were randomly assigned to receive either Welgemda or placebo for up to 36 …"
+}

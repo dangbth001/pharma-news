@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T00:42:57+00:00",
-  "new_this_run": 52,
-  "total": 444,
+  "updated_at": "2026-12-15T01:39:50+00:00",
+  "new_this_run": 0,
+  "total": 437,
   "sources": {
    "fda-newly-added-guidance": {
     "name": "FDA Newly Added Guidance Documents",
@@ -145,174 +145,172 @@
     "ok": true,
     "found": 57,
     "new": 0,
-    "at": "2026-12-15T00:20:39+00:00"
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-15T00:20:39+00:00"
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 11,
-    "at": "2026-12-15T00:20:39+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 3,
-    "at": "2026-12-15T00:20:39+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-15T00:20:39+00:00"
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-15T00:20:39+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:12+00:00"
    },
    "federal-register": {
     "ok": true,
     "found": 13,
     "new": 0,
-    "at": "2026-12-15T00:20:40+00:00"
+    "at": "2026-12-15T01:27:13+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-15T00:20:40+00:00"
+    "at": "2026-12-15T01:27:13+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-15T00:20:41+00:00"
+    "at": "2026-12-15T01:27:13+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-15T00:20:41+00:00"
+    "at": "2026-12-15T01:27:13+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 11,
-    "new": 1,
-    "at": "2026-12-15T00:20:41+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:13+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 33,
-    "new": 6,
-    "at": "2026-12-15T00:20:41+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:14+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-15T00:20:41+00:00"
+    "at": "2026-12-15T01:27:14+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-15T00:20:42+00:00"
+    "at": "2026-12-15T01:27:14+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
-    "new": 1,
-    "at": "2026-12-15T00:20:45+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:17+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-15T00:20:47+00:00"
+    "at": "2026-12-15T01:27:19+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-15T00:20:48+00:00"
+    "at": "2026-12-15T01:27:20+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-15T00:20:48+00:00"
+    "at": "2026-12-15T01:27:20+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-15T00:20:48+00:00"
+    "at": "2026-12-15T01:27:20+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 4,
-    "at": "2026-12-15T00:20:49+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:20+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
-    "new": 4,
-    "at": "2026-12-15T00:20:51+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:22+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 3,
-    "at": "2026-12-15T00:20:51+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:22+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 65,
+    "done": 61,
     "detailed": 15,
-    "deep": 9,
-    "errors": [
-     "Hết thời gian của lượt, bài chi tiết còn lại để lượt sau"
-    ],
-    "pending_after": 231,
-    "at": "2026-12-15T00:42:57+00:00"
+    "deep": 28,
+    "errors": [],
+    "pending_after": 169,
+    "at": "2026-12-15T01:39:50+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-15T00:20:43+00:00"
+    "at": "2026-12-15T01:27:15+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
-    "new": 2,
-    "at": "2026-12-15T00:20:43+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:15+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-15T00:20:43+00:00"
+    "at": "2026-12-15T01:27:16+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-15T00:20:43+00:00"
+    "at": "2026-12-15T01:27:16+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 16,
-    "at": "2026-12-15T00:20:49+00:00"
+    "new": 0,
+    "at": "2026-12-15T01:27:21+00:00"
    }
   }
  },
@@ -1674,8 +1672,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "832c379b2dc2",
-   "is_primary": false
+   "cluster_id": "9a31572c5cda",
+   "is_primary": true
   },
   {
    "id": "b6849126e938",
@@ -1707,8 +1705,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "59b6d6a91b65",
-   "is_primary": false
+   "cluster_id": "b6849126e938",
+   "is_primary": true
   },
   {
    "id": "c9e6bd9f6bbf",
@@ -2086,8 +2084,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "832c379b2dc2",
-   "is_primary": true,
+   "cluster_id": "9a31572c5cda",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -2119,8 +2117,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "59b6d6a91b65",
-   "is_primary": true,
+   "cluster_id": "b6849126e938",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -2972,7 +2970,7 @@
     "Q1"
    ],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
+   "cluster_id": "7e46343cd24c",
    "is_primary": false,
    "title_vi": "Hướng dẫn ICH Q1 về thử nghiệm độ ổn định của hoạt chất và thuốc - Bước 5",
    "title_en": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
@@ -3669,7 +3667,7 @@
     "Q9"
    ],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
+   "cluster_id": "7e46343cd24c",
    "is_primary": false,
    "title_vi": "Hướng dẫn ICH Q1 về thử nghiệm độ ổn định của dược chất và sản phẩm dược phẩm - Bước 5",
    "title_en": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
@@ -5164,7 +5162,7 @@
    "importance": 3,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
+   "cluster_id": "7e46343cd24c",
    "is_primary": false,
    "date_checked": true,
    "title_vi": "Dự thảo Hướng dẫn về các nguyên tắc chấp nhận theo quy định đối với Phương pháp tiếp cận mới (NAMs) và phương pháp thử nghiệm 3Rs (Thay thế, Giảm bớt, Tinh chỉnh) - Lần sửa đổi 1",
@@ -5299,7 +5297,7 @@
    "importance": 3,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
+   "cluster_id": "7e46343cd24c",
    "is_primary": false,
    "date_checked": true,
    "title_vi": "Dự thảo hướng dẫn về nguyên tắc chấp nhận theo quy định đối với các phương pháp tiếp cận thử nghiệm mới (NAMs) và phương pháp 3Rs (Thay thế, Giảm bớt, Tinh giảm) - Bản sửa đổi 1",
@@ -5431,7 +5429,7 @@
     "Q2"
    ],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
+   "cluster_id": "7e46343cd24c",
    "is_primary": false,
    "date_checked": true,
    "title_vi": "Dự thảo hướng dẫn về nguyên tắc công nhận theo quy định đối với Phương pháp tiếp cận mới (NAM) và các cách tiếp cận thử nghiệm 3Rs (Thay thế, Giảm bớt, Tinh chỉnh) - Bản sửa đổi số 1",
@@ -6848,44 +6846,6 @@
    "relevant": true
   },
   {
-   "id": "86682154f0bb",
-   "source_id": "fda-medwatch",
-   "agency": "FDA",
-   "source_name": "FDA MedWatch Safety Alerts",
-   "first_seen": "2026-12-13T15:22:01+00:00",
-   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
-   "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
-   "published": "2026-12-01",
-   "excerpt": "Medline removes or corrects all brand beds & accessories due to fire, electrical overheating, entrapment & asphyxiation risks. Risk of serious injury or death.",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "86682154f0bb",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "f65a7ea4a19b",
-   "source_id": "fda-medwatch",
-   "agency": "FDA",
-   "source_name": "FDA MedWatch Safety Alerts",
-   "first_seen": "2026-12-13T15:22:01+00:00",
-   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-   "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-   "published": "2026-11-30",
-   "excerpt": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "f65a7ea4a19b",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
    "id": "3c241e3f85aa",
    "source_id": "dav-press",
    "agency": "DAV",
@@ -6897,12 +6857,26 @@
    "excerpt": "Nguồn: https://cafebiz.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3c241e3f85aa",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Thu hồi và tiêu hủy trên toàn quốc lô sản phẩm sữa tắm chai 1.000 ml",
+   "title_en": "Nationwide Recall and Destruction of a 1,000 ml Body Wash Product Batch",
+   "summary_vi": "Cục Quản lý Dược thông báo thu hồi và tiêu hủy trên toàn quốc lô sản phẩm sữa tắm đóng chai 1.000 ml, khuyến cáo người tiêu dùng đang sử dụng nên kiểm tra ngay.",
+   "summary_en": "The Drug Administration of Vietnam announced a nationwide recall and destruction of a 1,000 ml bottled body wash product batch, advising users to check immediately if they are using it.",
+   "key_points_vi": [
+    "Thu hồi và tiêu hủy trên toàn quốc đối với lô sản phẩm sữa tắm chai 1.000 ml.",
+    "Khuyến cáo người đang sử dụng nên kiểm tra ngay."
+   ],
+   "key_points_en": [
+    "Nationwide recall and destruction of a 1,000 ml bottled body wash batch.",
+    "Users are advised to check their products immediately."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "1a9c5d4a2889",
@@ -6921,8 +6895,8 @@
     "Q1"
    ],
    "ai": true,
-   "cluster_id": "1a9c5d4a2889",
-   "is_primary": true,
+   "cluster_id": "7e46343cd24c",
+   "is_primary": false,
    "date_checked": true,
    "title_vi": "ICH ban hành hướng dẫn mới ICH Q1 về thử nghiệm độ ổn định của thuốc",
    "title_en": "ICH Publishes New Q1 Guideline on Stability Testing of Medicines",
@@ -6961,14 +6935,29 @@
    "title": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 5: Technical specifications",
    "published": "2026-11-27",
    "excerpt": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 5: Technical specifications",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ea8a84e71b64",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn thực thi EU về dữ liệu thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh - Chương 5: Thông số kỹ thuật",
+   "title_en": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 5: Technical specifications",
+   "summary_vi": "EMA phát hành phiên bản mới của Hướng dẫn thực thi EU (Vet EU IG) về dữ liệu sản phẩm thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh (UPD) theo Quy định (EU) 2019/6, tập trung vào Chương 5 về thông số kỹ thuật API.",
+   "summary_en": "EMA published a new version of the EU Implementation Guide (Vet EU IG) on veterinary medicines product data in the Union Product Database (UPD) under Regulation (EU) 2019/6, focusing on Chapter 5 regarding API technical specifications.",
+   "key_points_vi": [
+    "Cập nhật Chương 5 về thông số kỹ thuật API thuộc Hướng dẫn thực thi EU về dữ liệu thuốc thú y.",
+    "Bổ sung mục 1.5.5 phản ánh tính khả dụng của endpoint EP405 để xóa tài liệu dành cho Cơ quan có thẩm quyền quốc gia (NCA)."
+   ],
+   "key_points_en": [
+    "Updated Chapter 5 on API technical specifications under the EU Implementation Guide for veterinary product data.",
+    "Added section 1.5.5 reflecting the availability of endpoint EP405 for NCAs to delete documents."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "926cfe375f75",
@@ -6980,14 +6969,31 @@
    "title": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 2: Format for the electronic submission of veterinary medicinal product information",
    "published": "2026-11-27",
    "excerpt": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 2: Format for the electronic submission of veterinary medicinal product information",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "926cfe375f75",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn thực thi EU về dữ liệu thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh - Chương 2: Định dạng nộp điện tử",
+   "title_en": "EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 2: Format for the electronic submission of veterinary medicinal product information",
+   "summary_vi": "EMA ban hành phiên bản 1.13 của Chương 2 thuộc Hướng dẫn thực thi EU về dữ liệu thuốc thú y trong Cơ sở dữ liệu sản phẩm Liên minh (UPD), cung cấp các hướng dẫn chi tiết, ví dụ và làm rõ về định dạng nộp hồ sơ điện tử.",
+   "summary_en": "EMA released version 1.13 of Chapter 2 of the EU Implementation Guide on veterinary medicines product data in the Union Product Database (UPD), providing detailed guidance, examples, and clarifications on electronic submission formats.",
+   "key_points_vi": [
+    "Cập nhật hướng dẫn hai bước về cách 'vô hiệu hóa' (nullify) sản phẩm MRP/DCP/SRP/MRPh.",
+    "Làm rõ thông tin về tên QPPV, loại tài liệu đính kèm cho sản phẩm vi lượng đồng căn đã đăng ký, và mã định danh tổ chức (LOC-ID).",
+    "Quy định EMA hoặc EC không thể được chọn làm Chủ sở hữu sản phẩm khi tạo hoặc cập nhật sản phẩm DCP/SRP/MRP."
+   ],
+   "key_points_en": [
+    "Updated two-step guidance on how to nullify MRP/DCP/SRP/MRPh products.",
+    "Clarified QPPV name requirements, attached document types for registered homeopathic products, and organization LOC-IDs.",
+    "Specified that EMA or EC cannot be selected as Product owner during creation or update of DCP/SRP/MRP products."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "28554c4e7055",
@@ -6999,14 +7005,29 @@
    "title": "Executive Director speech at European media workshop on vaccines",
    "published": "2026-11-27",
    "excerpt": "Amsterdam, 28 October 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Thank you for joining…",
-   "category": "Phê duyệt thuốc mới",
+   "category": "Tin khác",
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "28554c4e7055",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Bài phát biểu của Giám đốc điều hành EMA tại hội thảo truyền thông châu Âu về vaccine",
+   "title_en": "Executive Director speech at European media workshop on vaccines",
+   "summary_vi": "Giám đốc điều hành EMA Emer Cooke đã có bài phát biểu tại hội thảo truyền thông châu Âu về vaccine, thảo luận về vai trò quan trọng của truyền thông khoa học trong việc xây dựng niềm tin và sự chấp nhận đối với vaccine trong EU.",
+   "summary_en": "EMA Executive Director Emer Cooke delivered a speech at the European media workshop on vaccines, discussing the crucial role of science communication in building trust and vaccine acceptance across the EU.",
+   "key_points_vi": [
+    "Nhấn mạnh thành tựu lịch sử của vaccine trong việc cứu sống hàng triệu người và xóa bỏ bệnh đậu mùa.",
+    "Thảo luận về thách thức của tình trạng do dự tiêm chủng và tầm quan trọng của việc truyền thông khoa học dựa trên bằng chứng."
+   ],
+   "key_points_en": [
+    "Highlighted the historical achievements of vaccines in saving millions of lives and eradicating smallpox.",
+    "Discussed the challenge of vaccine hesitancy and the importance of evidence-based science communication."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "4bf4e09f6863",
@@ -7066,12 +7087,29 @@
    "excerpt": "A large European real-world evidence study has shown that the use of GLP-1 medicines has changed substantially over the past decade. Originally authorised for type 2 diabetes,…",
    "category": "Tin khác",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "a70e493e24bc",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Nghiên cứu mới cho thấy việc sử dụng thuốc GLP-1 tại châu Âu dịch chuyển sang điều trị béo phì",
+   "title_en": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
+   "summary_vi": "Nghiên cứu thực tế (real-world evidence) DARWIN EU cho thấy việc sử dụng thuốc GLP-1 đã thay đổi đáng kể trong thập kỷ qua, với béo phì trở thành chỉ định phổ biến nhất từ năm 2022 do sự gia tăng của các thuốc chứa semaglutide và tirzepatide.",
+   "summary_en": "A DARWIN EU real-world evidence study shows that the use of GLP-1 medicines has changed substantially over the past decade, with obesity becoming the most common recorded indication from 2022 driven by the uptake of semaglutide and tirzepatide.",
+   "key_points_vi": [
+    "Nghiên cứu dựa trên hơn 1,6 triệu bệnh nhân từ 12 cơ sở dữ liệu y tế tại 10 nước châu Âu từ năm 2015 đến 2025.",
+    "Từ năm 2022, béo phì trở thành chỉ định bắt đầu điều trị phổ biến nhất nhờ các thuốc chứa semaglutide và tirzepatide.",
+    "Ghi nhận sự thay đổi đa dạng trong phác đồ điều trị thực tế như điều chỉnh liều và chuyển đổi giữa các loại thuốc GLP-1."
+   ],
+   "key_points_en": [
+    "Study includes over 1.6 million patients from 12 healthcare databases across 10 European countries from 2015 to 2025.",
+    "Obesity became the most common indication for starting treatment from 2022, driven by semaglutide and tirzepatide.",
+    "Observed varied treatment patterns in routine clinical practice, including dose adjustments and switching between GLP-1 medicines."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "ce418bdbe883",
@@ -7201,63 +7239,6 @@
    "date_checked": true
   },
   {
-   "id": "cb9b882dda59",
-   "source_id": "fda-medwatch",
-   "agency": "FDA",
-   "source_name": "FDA MedWatch Safety Alerts",
-   "first_seen": "2026-12-13T15:22:01+00:00",
-   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
-   "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
-   "published": "2026-11-25",
-   "excerpt": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "cb9b882dda59",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "fd9e02a007da",
-   "source_id": "fda-medwatch",
-   "agency": "FDA",
-   "source_name": "FDA MedWatch Safety Alerts",
-   "first_seen": "2026-12-13T15:22:01+00:00",
-   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
-   "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
-   "published": "2026-11-25",
-   "excerpt": "Certain Portex Endotracheal Tubes removed due to material softness issue that may lead to delays and issues with intubation.",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "fd9e02a007da",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "ef91312f3986",
-   "source_id": "fda-medwatch",
-   "agency": "FDA",
-   "source_name": "FDA MedWatch Safety Alerts",
-   "first_seen": "2026-12-13T15:22:01+00:00",
-   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
-   "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
-   "published": "2026-11-25",
-   "excerpt": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "ef91312f3986",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
    "id": "9be1afe574e1",
    "source_id": "fda-medwatch",
    "agency": "FDA",
@@ -7268,13 +7249,30 @@
    "published": "2026-11-25",
    "excerpt": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9be1afe574e1",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thu hồi hệ thống đường thở Smoothbore 22mm của Intersurgical do nguy cơ rời đầu nối",
+   "title_en": "Recall of Intersurgical 22mm Smoothbore Breathing Systems Due to Risk of Connector Detachment",
+   "summary_vi": "Intersurgical Inc. đang tự nguyện thu hồi một số lô ống thở và hệ thống đường thở Smoothbore 22mm trên toàn quốc do lỗi đầu nối có thể bị lỏng hoặc rời ra trong quá trình sử dụng. Sự cố này có thể dẫn đến mất thông khí, gây thiếu oxy nghiêm trọng, tổn thương não hoặc tử vong. FDA xác định đây là mức thu hồi nghiêm trọng nhất và yêu cầu các cơ sở y tế ngừng sử dụng ngay lập tức.",
+   "summary_en": "Intersurgical Inc. is voluntarily recalling certain lots of 22mm Smoothbore breathing tubes and systems nationwide because connectors may detach during use. This issue can cause a loss of ventilation, leading to severe hypoxia, brain death, or mortality. The FDA has classified this as a serious recall and advises healthcare facilities to immediately discontinue use.",
+   "key_points_vi": [
+    "Thu hồi các lô ống thở Smoothbore 22mm do sử dụng quá ít dung môi THF khiến đầu nối dễ bị tách rời.",
+    "Nguy cơ gây mất thông khí, suy giảm độ bão hòa oxy, tổn thương não hoặc tử vong do thiếu oxy.",
+    "Khuyến cáo ngừng sử dụng ngay lập tức, cách ly sản phẩm và hoàn trả cho nhà sản xuất."
+   ],
+   "key_points_en": [
+    "Recalling 22mm Smoothbore breathing tube lots due to insufficient THF solvent causing connector detachment.",
+    "Risks include loss of ventilation, oxygen desaturation, brain damage, or death from hypoxia.",
+    "Immediate discontinuation of use, quarantining of stock, and product return to the manufacturer are strongly advised."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "b7cccd7ab96c",
@@ -7286,14 +7284,31 @@
    "title": "European Commission: Outline of information on financial support received to develop priority antimicrobials",
    "published": "2026-11-24",
    "excerpt": "European Commission: Outline of information on financial support received to develop priority antimicrobials",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "b7cccd7ab96c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Ủy ban Châu Âu: Đề cương thông tin về hỗ trợ tài chính phát triển kháng sinh ưu tiên",
+   "title_en": "European Commission: Outline of Information on Financial Support Received to Develop Priority Antimicrobials",
+   "summary_vi": "EMA công bố tài liệu dự thảo của Ủy ban Châu Âu phác thảo các yêu cầu khai báo hỗ trợ tài chính trực tiếp cho việc nghiên cứu và phát triển thuốc kháng sinh ưu tiên theo Quy định (EU) mới. Chủ sở hữu giấy phép lưu hành (MAH) phải công bố minh bạch các khoản tài trợ này trên trang web chuyên dụng trong vòng 30 ngày kể từ khi được cấp phép và cung cấp liên kết cho Cơ quan.",
+   "summary_en": "The EMA published a European Commission draft document outlining requirements to declare direct financial support received for research and development of priority antimicrobials under the new EU Regulation. Marketing authorisation holders must publicly disclose these funds on a dedicated webpage within 30 days of authorization and communicate the electronic link to the Agency.",
+   "key_points_vi": [
+    "Áp dụng cho đơn xin cấp chứng nhận độc quyền dữ liệu chuyển nhượng đối với thuốc kháng sinh ưu tiên.",
+    "Yêu cầu khai báo toàn bộ nguồn tài trợ trực tiếp từ khu vực công, tư hoặc các nguồn toàn cầu khác trước và sau khi chuyển giao công nghệ.",
+    "Thông tin phải được công khai qua trang web chuyên dụng và liên kết đến cơ sở dữ liệu của EMA."
+   ],
+   "key_points_en": [
+    "Applies to applicants seeking transferable data exclusivity vouchers for priority antimicrobials.",
+    "Mandates declaration of all direct financial support from public, private, or global sources prior to and post technology transfer.",
+    "Information must be published via a dedicated webpage linked to the EMA database."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "2e208281a331",
@@ -7305,14 +7320,31 @@
    "title": "European Commission: Outline of information on capacity to supply priority antimicrobials",
    "published": "2026-11-24",
    "excerpt": "European Commission: Outline of information on capacity to supply priority antimicrobials",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "2e208281a331",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Ủy ban Châu Âu: Đề cương chứng minh năng lực cung ứng thuốc kháng sinh ưu tiên",
+   "title_en": "European Commission: Outline of Information on Capacity to Supply Priority Antimicrobials",
+   "summary_vi": "Tài liệu dự thảo của Ủy ban Châu Âu do EMA công bố hướng dẫn các yêu cầu đối với nhàω nộp đơn xin voucher độc quyền dữ liệu nhằm chứng minh năng lực cung ứng thuốc kháng sinh ưu tiên tại thị trường Liên minh Châu Âu. Nhà nộp đơn phải cung cấp dữ liệu dự báo nhu cầu trong 5 năm, năng lực sản xuất quy mô thương mại và khả năng bảo đảm chuỗi cung ứng.",
+   "summary_en": "A European Commission draft document published by EMA provides guidance for applicants demonstrating the capacity to supply priority antimicrobials in sufficient quantities for the EU market under the new pharmaceutical legislation. Applicants must provide 5-year demand forecasts, commercial-scale production capacity, and supply chain adequacy evidence.",
+   "key_points_vi": [
+    "Yêu cầu dự báo nhu cầu thị trường EU trong 5 năm dựa trên dữ liệu ECDC và mầm bệnh kháng thuốc.",
+    "Mô tả chi tiết năng lực sản xuất theo Module 3 của CTD và kế hoạch mở rộng quy mô.",
+    "Bảo đảm quản lý chặt chẽ các rủi ro phụ thuộc bên thứ ba trong chuỗi cung ứng."
+   ],
+   "key_points_en": [
+    "Requires 5-year EU market demand forecasts based on ECDC data and resistant pathogen trends.",
+    "Detailed description of manufacturing capacity per CTD Module 3 and scale-up plans.",
+    "Must ensure robust management of third-party dependencies within the supply chain."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "5ff28a0addbe",
@@ -7376,13 +7408,30 @@
    "published": "2026-11-24",
    "excerpt": "FOR IMMEDIATE RELEASE – November 23, 2026, Golden State Medical Supply, Incorporated (GSMS, Inc.) - Camarillo, CA has initiated a voluntary consumer level recall of Ibuprofen 800mg Tablets (NDC 51407-841-05) Lot# GS069303 due to potential aluminum particulate contamination localized on the surface o",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ed8fa7d83d7a",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thu hồi tự nguyện thuốc viên Ibuprofen 800mg của Golden State Medical Supply do ô nhiễm hạt nhôm",
+   "title_en": "Voluntary Recall of Ibuprofen 800mg Tablets by Golden State Medical Supply Due to Aluminum Particulate Contamination",
+   "summary_vi": "Golden State Medical Supply, Inc. (GSMS) đang tiến hành thu hồi tự nguyện một lô thuốc viên Ibuprofen 800mg trên toàn quốc do phát hiện các hạt nhôm ô nhiễm nằm trên bề mặt viên thuốc. Việc tiếp tục sử dụng có thể gây kích ứng và trầy xước nhẹ đường tiêu hóa, mặc dù nguy cơ xảy ra biến cố bất lợi là rất thấp.",
+   "summary_en": "Golden State Medical Supply, Inc. (GSMS) is voluntarily recalling one lot of Ibuprofen 800mg tablets nationwide due to potential aluminum particulate contamination localized on the tablet surface. Continued use may cause minor gastrointestinal irritation and abrasion, although the likelihood of adverse events is remote.",
+   "key_points_vi": [
+    "Sản phẩm thu hồi: Ibuprofen 800mg Tablets, NDC 51407-841-05, Số lô GS069303, Hạn dùng 01/2030.",
+    "Nguyên nhân: Ô nhiễm hạt nhôm kích thước 0.01 đến 0.10 mm trên bề mặt viên thuốc.",
+    "Khuyến cáo người bệnh ngừng sử dụng và liên hệ cơ sở y tế hoặc nhà thuốc để trả lại sản phẩm."
+   ],
+   "key_points_en": [
+    "Recalled product: Ibuprofen 800mg Tablets, NDC 51407-841-05, Lot GS069303, Exp. 01/2030.",
+    "Reason: Aluminum particulates ranging from 0.01 to 0.10 mm found on the tablet surface.",
+    "Patients are advised to stop use and return unused portions to their pharmacy."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "9389c146c1df",
@@ -7395,13 +7444,30 @@
    "published": "2026-11-24",
    "excerpt": "FOR IMMEDIATE RELEASE - ROCHESTER, MI– November 23, 2026 – Par Health is recalling 46 lots across six injectable drug products to the hospital/user level. This recall is being conducted due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum th",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9389c146c1df",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Par Health thu hồi 46 lô của 6 sản phẩm thuốc tiêm do phát hiện dị vật hạt",
+   "title_en": "Par Health Recalls 46 Lots Across Six Injectable Drug Products Due to Presence of Particulate Matter",
+   "summary_vi": "Par Health thực hiện thu hồi trên toàn quốc ở cấp độ bệnh viện/người sử dụng đối với 46 lô thuộc 6 sản phẩm thuốc tiêm khác nhau sau khi phát hiện sự hiện diện của các dị vật hạt gồm cellulose, polystyrene, vật liệu nút cao su và nhôm. Việc quản trị các sản phẩm này có nguy cơ gây tắc nghẽn mạch máu, thuyên tắc phổi và tổn thương cơ quan.",
+   "summary_en": "Par Health is recalling 46 lots across six injectable drug products to the hospital/user level nationwide due to the presence of particulate matter identified as cellulose, polystyrene, stopper material, and aluminum. Administration of these affected injectables poses risks of vascular occlusion, pulmonary emboli, and organ damage.",
+   "key_points_vi": [
+    "Thu hồi 46 lô của 6 sản phẩm thuốc tiêm bao gồm Brevital Sodium, Coly-Mycin M, Dantrium IV, Doxycycline, Ethacrynate Sodium và Micafungin.",
+    "Phát hiện dị vật gồm cellulose, polystyrene, mảnh nút cao su và nhôm.",
+    "Nguy cơ gây thuyên tắc phổi, tắc mạch máu và viêm thành mạch đe dọa tính mạng."
+   ],
+   "key_points_en": [
+    "Recalls 46 lots of six injectables including Brevital Sodium, Coly-Mycin M, Dantrium IV, Doxycycline, Ethacrynate Sodium, and Micafungin.",
+    "Identified particulates include cellulose, polystyrene, stopper material, and aluminum.",
+    "Risks include life-threatening pulmonary emboli, blood vessel occlusion, and phlebitis."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "fb666164e8ac",
@@ -7414,13 +7480,30 @@
    "published": "2026-11-23",
    "excerpt": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "fb666164e8ac",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt liệu pháp đầu tiên điều trị bệnh loạn dưỡng cơ vành đai loại 2I/R9",
+   "title_en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+   "summary_vi": "FDA phê duyệt thuốc Welgemda (ribitol) dạng dung dịch uống dùng hai lần mỗi ngày, là loại thuốc đầu tiên điều trị bệnh loạn dưỡng cơ vành đai loại 2I/R9 (LGMD2I/R9) cho người lớn và bệnh nhân nhi nặng từ 30 kg trở lên. Thuốc đã chứng minh cải thiện đáng kể tốc độ đi lại và chức năng phổi trong thử nghiệm lâm sàng.",
+   "summary_en": "The FDA approved Welgemda (ribitol) oral solution, taken twice daily, as the first-ever treatment for limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adults and pediatric patients weighing at least 30 kg. Clinical data demonstrated significant improvements in walking speed and lung function.",
+   "key_points_vi": [
+    "Welgemda là liệu pháp đầu tiên được phê duyệt cho bất kỳ thể bệnh loạn dưỡng cơ vành đai nào.",
+    "Chỉ định cho bệnh nhân mắc hội chứng LGMD2I/R9 do đột biến gen FKRP ở người lớn và trẻ em từ 30 kg.",
+    "Cải thiện các chỉ số về tốc độ đi bộ và dung tích sống gắng sức qua nghiên cứu pha III."
+   ],
+   "key_points_en": [
+    "Welgemda is the first therapy ever approved for any form of limb-girdle muscular dystrophy.",
+    "Indicated for adults and pediatric patients weighing >=30 kg with genetically confirmed LGMD2I/R9.",
+    "Showed meaningful improvements in walking speed and forced vital capacity in clinical trials."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "7e91772bad71",
@@ -7433,32 +7516,30 @@
    "published": "2026-11-23",
    "excerpt": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "7e91772bad71",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "2d4cf642ff51",
-   "source_id": "dav-press",
-   "agency": "DAV",
-   "source_name": "Tin báo chí về Cục Quản lý Dược",
-   "first_seen": "2026-12-14T00:09:26+00:00",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdTJpZHVwT09ObzJUdkJXLW1DSDhqM1REbm12U3EzRmVjYnVtakd5OU5LcnplbThzRXZaN1gxY084Q3QwZW5BcnEzY2RET184QzVRSHJJUzFYYW84enZJdld1bVp4cXhiREJtQ194YVFjMnhHNWxOdFk0ZlNxLWZvbTFCNFl1a0VUQ1lwZ2t4Rmd4MmdESHc?oc=5",
-   "title": "Hà Tĩnh thông báo thu hồi 5 sản phẩm mỹ phẩm",
-   "published": "2026-11-21",
-   "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "2d4cf642ff51",
+   "ai": true,
+   "cluster_id": "7e91772bad71",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt liệu pháp hormone mới đầu tiên cho ung thư vú giai đoạn đầu sau hơn 20 năm",
+   "title_en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+   "summary_vi": "FDA phê duyệt Wilserdly (giredestrant) dạng viên nang uống mỗi ngày một lần, là liệu pháp hormone mới đầu tiên trong hơn 20 năm dành cho người lớn mắc ung thư vú giai đoạn đầu thụ thể estrogen dương tính, HER2 âm tính sau phẫu thuật. Thuốc thuộc nhóm đối kháng thụ thể estrogen đường uống, làm giảm 30% nguy cơ tái phát hoặc tử vong so với liệu pháp hormone tiêu chuẩn.",
+   "summary_en": "The FDA approved Wilserdly (giredestrant) daily oral capsules, marking the first new hormone therapy for early-stage estrogen receptor-positive, HER2-negative breast cancer in over 20 years. As an oral estrogen receptor antagonist, it reduced the risk of invasive breast cancer recurrence or death by 30% compared to standard hormone therapy.",
+   "key_points_vi": [
+    "Thuộc nhóm thuốc kháng thụ thể estrogen đường uống dùng sau phẫu thuật cho bệnh nhân giai đoạn I, II, III có nguy cơ trung bình đến cao.",
+    "Giảm 30% nguy cơ tái phát hoặc tử vong so với chuẩn chăm sóc hiện hành trong thử nghiệm lidERA.",
+    "Tỷ lệ sống sót không có bệnh xâm lấn tại thời điểm 3 năm đạt 92.4% so với 89.6% ở nhóm chuẩn."
+   ],
+   "key_points_en": [
+    "An oral estrogen receptor antagonist indicated post-surgery for adults with intermediate-to-high risk early-stage disease.",
+    "Demonstrated a 30% risk reduction in invasive recurrence or death compared to standard care in the lidERA trial.",
+    "Achieved a 3-year invasive disease-free survival rate of 92.4% versus 89.6% for standard therapy."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "f5c04f27eace",
@@ -7471,13 +7552,46 @@
    "published": "2026-11-19",
    "excerpt": "The Assembly of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) met on 17-18 November 2026 in Prague, Czechia for its biannual meeting. The ICH Assembly meeting was preceded by meetings of the ICH Management Committee and the MedDRA Steering Committee on 15-16 November 2026. In parallel, 12 ICH Expert Working Groups met for face-to-face working sessions. The post Key Outcomes of ICH 53 Assembly in Prague appeared first on ICH .",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "f5c04f27eace",
-   "is_primary": true,
-   "date_checked": true
+   "guideline_codes": [
+    "E14",
+    "Q1",
+    "S7B"
+   ],
+   "ai": true,
+   "cluster_id": "7e46343cd24c",
+   "is_primary": false,
+   "date_checked": true,
+   "title_vi": "Kết quả Kỳ họp Đại hội đồng ICH 53 tại Prague và Hướng dẫn ICH E14/S7B Q&As (R1)",
+   "title_en": "Key Outcomes of ICH 53 Assembly in Prague and ICH E14/S7B Q&As (R1) Guideline",
+   "summary_vi": "Kỳ họp Đại hội đồng ICH lần thứ 53 diễn ra vào tháng 11/2026 tại Prague đã thông qua hướng dẫn ICH Q1 về thử nghiệm độ ổn định ở Bước 4 để thay thế bộ hướng dẫn Q1A-Q1F và Q5C. Đồng thời, văn bản ghi nhận việc phê duyệt chính thức hướng dẫn ICH E14/S7B Q&As (R1) vào tháng 8/2026 về đánh giá lâm sàng và tiền lâm sàng đối với kéo dài khoảng QT/QTc và nguy cơ gây loạn nhịp. Phiên bản E14/S7B Q&As (R1) cập nhật các câu hỏi quan trọng liên quan đến mô hình hóa nồng độ - đáp ứng (concentration-response modeling), các trường hợp đặc biệt không thể thực hiện nghiên cứu thorough QT (TQT) chuẩn, và miễn trừ thử nghiệm đối với các liệu pháp sinh học phân tử lớn. Ngoài ra, văn bản cung cấp khuôn khổ đánh giá rủi ro phi lâm sàng tích hợp (integrated risk assessment) và phương pháp tính toán biên an toàn hERG (hERG safety margin). Đây là tài liệu hướng dẫn chính thức đã được thông qua (Final) và có hiệu lực triển khai tại các khu vực thành viên ICH.",
+   "summary_en": "The 53rd ICH Assembly meeting held in November 2026 in Prague adopted ICH Q1 on stability testing at Step 4, which will supersede the ICH Q1A-Q1F series and ICH Q5C. The Assembly also noted the formal Step 4 adoption in August 2026 of ICH E14/S7B Q&As (R1) on clinical and nonclinical evaluation of QT/QTc interval prolongation and proarrhythmic potential. The revised E14/S7B Q&As (R1) updates critical sections regarding concentration-response modeling, special clinical cases where dedicated thorough QT (TQT) studies are not feasible, and exemptions for large targeted proteins and monoclonal antibodies. Furthermore, it outlines an integrated nonclinical risk assessment strategy and explicit criteria for calculating the hERG safety margin. This is a final harmonised document adopted under Step 4 with immediate relevance for regulatory implementation across ICH regions.",
+   "key_points_vi": [
+    "Đại hội đồng ICH 53 đã thông qua hướng dẫn ICH Q1 chính thức thay thế toàn bộ 7 hướng dẫn độ ổn định trước đây (ICH Q1A-Q1F và ICH Q5C).",
+    "ICH E14/S7B Q&As (R1) được phê duyệt chính thức ở Bước 4, sửa đổi các câu hỏi E14 (5.1, 6.1, 6.3) và phần 1, 3 của S7B.",
+    "Phân tích nồng độ - đáp ứng (concentration-response modeling) từ các nghiên cứu pha sớm (FIH, MAD) có thể thay thế nghiên cứu TQT chuyên biệt nếu nồng độ đạt bội số đủ lớn (thường là 2x mức phơi nhiễm lâm sàng cao nhất).",
+    "Ngưỡng chấp nhận theo phân tích phơi nhiễm - đáp ứng để loại trừ nguy cơ QT là giới hạn trên của khoảng tin cậy hai phía 90% đối với kéo dài QTc phải dưới 10 ms tại mức phơi nhiễm liên quan lâm sàng cao nhất.",
+    "Đối với các trường hợp không thể làm TQT thông thường (ví dụ không thể dùng liều cao ở người tình nguyện khỏe mạnh), có thể dùng đánh giá tích hợp dữ liệu phi lâm sàng (hERG, in vivo QT) và dữ liệu lâm sàng thay thế.",
+    "Các kháng thể đơn dòng và protein đích kích thước lớn thường không có khả năng chẹn kênh hERG, do đó không bắt buộc phải thực hiện thử nghiệm hERG hay nghiên cứu TQT lâm sàng trừ khi có dấu hiệu cơ chế đặc thù.",
+    "Quy tắc tính toán biên an toàn hERG yêu cầu chuẩn hóa nồng độ ức chế IC50 với nồng độ đỉnh tự do ở trạng thái ổn định (free Cmax,ss); nếu tỷ lệ gắn protein huyết tương <1% thì quy ước tính là 1%.",
+    "Bazett's correction bị coi là phương pháp hiệu chỉnh QT kém chính xác ở người trưởng thành và không còn được khuyến nghị nộp trong mọi hồ sơ, thay vào đó Fridericia (QTcF) được ưu tiên sử dụng."
+   ],
+   "key_points_en": [
+    "The ICH 53 Assembly adopted the final harmonised guideline ICH Q1 on stability testing, which supersedes the seven existing guidelines (ICH Q1A-Q1F and ICH Q5C).",
+    "ICH E14/S7B Q&As (R1) was officially approved at Step 4, revising E14 Questions 5.1, 6.1, 6.3 and introducing revised/new questions in Sections 1 and 3 of S7B.",
+    "Concentration-response modeling using early phase data (FIH, MAD) can serve as an alternative to dedicated TQT studies when safely achieving exposure at a sufficient multiple (typically 2x) of the high clinical exposure scenario.",
+    "For exposure-response analysis, the upper bound of the two-sided 90% confidence interval for QTc prolongation must be <10 ms at the highest clinically relevant exposure to exclude regulatory concern.",
+    "In special scenarios where standard TQT studies are not feasible, marketing approval can be supported by an integrated risk assessment combining nonclinical data (hERG, in vivo QT) and alternative clinical ECG designs.",
+    "Monoclonal antibodies and large targeted proteins are unlikely to interact with hERG channels, exempting them from in vitro hERG testing and clinical TQT studies unless mechanistically indicated.",
+    "Calculation of the hERG safety margin requires normalising IC50 to the unbound steady-state Cmax,ss; if experimental free fraction in plasma is <1%, it should be set to 1% by convention.",
+    "Bazett's correction is considered inferior in adults and is no longer routinely warranted in all submissions, whereas Fridericia's correction (QTcF) is preferred in most clinical settings."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://database.ich.org/sites/default/files/ICH%20E14_S7B%20Q%26As%28R1%29%202026_2008.pdf",
+   "has_deep": true
   },
   {
    "id": "af772c10b155",
@@ -7489,14 +7603,31 @@
    "title": "EudraGMDP database",
    "published": "2026-11-18",
    "excerpt": "EudraGMDP database",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "af772c10b155",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA cập nhật thông tin về cơ sở dữ liệu EudraGMDP và lộ trình hiện đại hóa",
+   "title_en": "EMA Updates on EudraGMDP Database and Modernisation Roadmap",
+   "summary_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) duy trì cơ sở dữ liệu công khai EudraGMDP đối với giấy phép sản xuất, nhập khẩu, phân phối buôn bán cùng các chứng nhận GMP/GDP. Hệ thống này đang được hiện đại hóa và dự kiến ra mắt phiên bản mới vào quý 1 năm 2027 nhằm nâng cao độ ổn định, tính năng tìm kiếm và chất lượng dữ liệu.",
+   "summary_en": "The EMA maintains the EudraGMDP database containing EU manufacturing, import, and wholesale distribution authorisations, along with GMP and GDP certificates. The platform is undergoing modernisation with a new launch scheduled for Q1 2027 to improve system stability, usability, search features, and data consistency.",
+   "key_points_vi": [
+    "EudraGMDP chứa thông tin về cơ sở sản xuất, nhập khẩu, phân phối thuốc và hoạt chất hợp pháp.",
+    "Phiên bản EudraGMDP hiện đại hóa mới sẽ ra mắt vào quý 1/2027.",
+    "Tất cả các tổ chức sản xuất, nhập khẩu phải đảm bảo thông tin chính xác trên hệ thống OMS (Organisation Management Service) trước khi nộp hồ sơ xin cấp phép."
+   ],
+   "key_points_en": [
+    "EudraGMDP houses manufacturing, import, wholesale authorisations and GMP/GDP certificates.",
+    "A modernized version of EudraGMDP is slated to launch in Q1 2027.",
+    "Manufacturers and importers must ensure details are correctly recorded in the OMS master data prior to NCA applications."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "e8a5c33dbb40",
@@ -7509,13 +7640,30 @@
    "published": "2026-11-18",
    "excerpt": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "e8a5c33dbb40",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt loại thuốc đầu tiên điều trị triệu chứng thần kinh của bệnh Gaucher loại 3",
+   "title_en": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+   "summary_vi": "FDA phê duyệt viên nén Infilbray (venglustat), là liệu pháp đầu tiên điều trị các triệu chứng thần kinh của bệnh Gaucher loại 3 (GD3) cho người lớn và trẻ em có trọng lượng từ 15 kg trở lên. Thuốc có khả năng vượt qua hàng rào máu não để ức chế tổng hợp glucosylceramide và giảm sự tích tụ chất béo có hại trong não.",
+   "summary_en": "The FDA approved Infilbray (venglustat) tablets as the first treatment for neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. The drug crosses the blood-brain barrier as a glucosylceramide synthase inhibitor to reduce harmful lipid accumulation in the brain.",
+   "key_points_vi": [
+    "Chỉ định cho bệnh nhân GD3 từ 15 kg trở lên giúp cải thiện các biểu hiện thần kinh trung ương như mất điều hòa vận động và nhận thức.",
+    "Là chất ức chế glucosylceramide synthase có khả năng vượt qua hàng rào máu não.",
+    "Tác dụng phụ thường gặp bao gồm rối loạn tiêu hóa và nguy cơ tâm thần như ý nghĩ tự sát."
+   ],
+   "key_points_en": [
+    "Indicated for GD3 patients weighing >=15 kg to improve central nervous system symptoms like ataxia and cognitive functions.",
+    "Acts as a glucosylceramide synthase inhibitor capable of crossing the blood-brain barrier.",
+    "Common adverse effects include gastrointestinal symptoms and psychiatric risks such as suicidal ideation."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "43cb18974b9c",
@@ -7527,14 +7675,31 @@
    "title": "Amended Biologics Working Party Vaccines Quality Operational Expert Group (BV-OEG) Influenza Meeting: EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027",
    "published": "2026-11-17",
    "excerpt": "Amended Biologics Working Party Vaccines Quality Operational Expert Group (BV-OEG) Influenza Meeting: EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "43cb18974b9c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Khuyến nghị của EMA về thành phần vaccine cúm mùa 2026/2027",
+   "title_en": "EMA recommendations for the 2026/2027 seasonal influenza vaccine composition",
+   "summary_vi": "EMA đã cập nhật khuyến nghị về thành phần các chủng virus cho vaccine cúm mùa 2026/2027, bao gồm các vaccine sản xuất trên trứng, tế bào và công nghệ mRNA. Khuyến nghị này được xây dựng dựa trên dữ liệu giám sát quốc tế của WHO.",
+   "summary_en": "EMA has updated its recommendations for the virus strain composition of 2026/2027 seasonal influenza vaccines, covering egg-based, cell-based, and mRNA-based vaccines. The guidance is based on international surveillance data provided by the WHO.",
+   "key_points_vi": [
+    "Cập nhật chủng virus cho vaccine dựa trên trứng, tế bào và mRNA.",
+    "Không còn khuyến nghị cho chủng B/Yamagata.",
+    "Marketing Authorization Holders cần nộp hồ sơ thay đổi thành phần vaccine trước ngày 15/06/2026."
+   ],
+   "key_points_en": [
+    "Updated virus strains for egg-based, cell-based, and mRNA vaccines.",
+    "No official recommendation for the B/Yamagata lineage.",
+    "Marketing Authorization Holders are advised to submit variation applications by 15 June 2026."
+   ],
+   "deadline": "2026-06-15",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "2483a8138fa6",
@@ -7565,14 +7730,31 @@
    "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
    "published": "2026-11-17",
    "excerpt": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
-   "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "26e7b3b8765d",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA khởi động Chương trình Công khai Tin cậy Toàn cầu (GRDP)",
+   "title_en": "FDA Launches the Global Reliance Disclosure Program (GRDP)",
+   "summary_vi": "FDA giới thiệu chương trình GRDP nhằm chia sẻ các đánh giá khoa học và quy định đã được che bớt thông tin nhạy cảm với các cơ quan quản lý khác trên toàn cầu. Mục tiêu là hỗ trợ đẩy nhanh quá trình phê duyệt và tăng cường tiếp cận thuốc cho bệnh nhân.",
+   "summary_en": "The FDA launched the GRDP to share minimally redacted scientific and regulatory assessment packages with international health authorities. The program aims to leverage FDA's rigorous reviews to accelerate medicine approvals and expand patient access worldwide.",
+   "key_points_vi": [
+    "Chia sẻ hồ sơ phê duyệt đã che bớt thông tin với các cơ quan quản lý quốc tế.",
+    "Hiện áp dụng cho các thuốc phê duyệt theo chương trình PEPFAR.",
+    "Dự kiến mở rộng cho tất cả thuốc mới và sinh phẩm (NME/BLA) vào tháng 01/2027."
+   ],
+   "key_points_en": [
+    "Sharing minimally redacted approval packages with global regulatory authorities.",
+    "Currently available for products with PEPFAR tentative approval.",
+    "Expansion to all novel drugs and biologics (NME/BLA) planned for January 2027."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "6a738b763f3f",
@@ -7585,13 +7767,30 @@
    "published": "2026-11-17",
    "excerpt": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6a738b763f3f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt Lembaz điều trị bệnh Niemann-Pick type C khởi phát ở trẻ em",
+   "title_en": "FDA Approves Lembaz for Infantile-Onset Niemann-Pick Disease Type C",
+   "summary_vi": "FDA đã phê duyệt Lembaz (adrabetadex) dạng tiêm, phương pháp điều trị đầu tiên được chứng minh giúp kéo dài sự sống cho bệnh nhân mắc bệnh Niemann-Pick type C (NPC) khởi phát ở trẻ em.",
+   "summary_en": "The FDA has approved Lembaz (adrabetadex) injection, the first therapy demonstrated to improve survival in adult and pediatric patients with infantile-onset Niemann-Pick disease type C (NPC).",
+   "key_points_vi": [
+    "Chỉ định giảm nguy cơ tử vong cho bệnh nhân NPC khởi phát trước 6 tuổi, nặng ít nhất 7kg.",
+    "Liều dùng: Tiêm nội tủy mỗi 2 tuần.",
+    "Cảnh báo hộp đen (boxed warning) về nguy cơ suy giảm thính lực vĩnh viễn."
+   ],
+   "key_points_en": [
+    "Indicated to reduce the risk of death in patients with infantile-onset NPC (symptoms before age 6), weighing at least 7 kg.",
+    "Administration: Intrathecal injection every two weeks.",
+    "Includes a boxed warning for permanent hearing loss."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "ccc571c26ba9",
@@ -7622,14 +7821,46 @@
    "title": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
    "published": "2026-11-13",
    "excerpt": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
-   "category": "Dự thảo lấy ý kiến",
+   "category": "Guideline/Guidance mới",
    "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "42e03663f99c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Dự thảo Hướng dẫn thực hành cảnh giác dược thú y (VGVP) – Danh mục các thuật ngữ VeDDRA có tầm quan trọng y tế (MIT)",
+   "title_en": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
+   "summary_vi": "Văn bản này là dự thảo hướng dẫn của EMA tách danh mục các thuật ngữ VeDDRA có tầm quan trọng y tế (MIT) ra khỏi Phụ lục của Hướng dẫn thực hành cảnh giác dược thú y (VGVP) Module về Quản lý tín hiệu (EMA/522332/2021) nhằm tạo sự linh hoạt hơn trong việc cập nhật danh mục. Phạm vi áp dụng bao gồm các sản phẩm thuốc thú y, nhằm làm công cụ ưu tiên trong việc phát hiện và quản lý tín hiệu cảnh giác dược cho cả động vật và con người. Dự thảo bắt đầu lấy ý kiến công chúng vào ngày 13/11/2026 và thời hạn kết thúc nhận góp ý là ngày 31/01/2027. Văn bản nêu rõ các nguyên tắc giải thích, áp dụng danh mục MIT và chi tiết bảng phân loại các thuật ngữ theo loài cùng các thay đổi so với bản trước.",
+   "summary_en": "This document is an EMA draft guideline separating the list of medically important (MI) VeDDRA terms from the Appendix of the Guideline on veterinary good pharmacovigilance practices (VGVP) Module: Signal Management (EMA/522332/2021) to allow for greater flexibility in updates. The scope covers veterinary medicinal products, serving as a prioritisation tool in signal detection and management activities for both animals and humans. The public consultation started on 13 November 2026 and the deadline for comments is 31 January 2027. The guideline details the principles for interpreting and applying the MIT list, alongside a comprehensive table of terms categorized by species and changes compared to the previous version.",
+   "key_points_vi": [
+    "Tách danh mục MIT khỏi Phụ lục của VGVP Module Quản lý tín hiệu để tăng tính linh hoạt khi cập nhật.",
+    "Danh mục MIT hoạt động như một công cụ ưu tiên trong các hoạt động phát hiện và quản lý tín hiệu cảnh giác dược.",
+    "Đối với động vật lấy thịt (food-producing animals), MIT bao gồm các PT có thể gây hậu quả đáng kể ở cấp độ đàn.",
+    "Tất cả các báo cáo sự cố xảy ra ở người đều được coi là có tầm quan trọng y tế và xử lý như MIT.",
+    "Các sự kiện liên quan đến mẹ - con (parent-offspring), đặc biệt là tình trạng bẩm sinh, được coi là có tầm quan trọng y tế.",
+    "Các trường hợp u ác tính và u có ảnh hưởng nghiêm trọng đến sức khỏe, phúc lợi động vật được xem xét theo từng trường hợp.",
+    "Các tín hiệu liên quan đến MIT cần được ưu tiên khi đạt tiêu chí tín hiệu báo cáo không tương xứng (SDR) trong DWH.",
+    "Các tín hiệu MIT cũng cần ưu tiên khi có sự gia tăng bất thường về tần suất báo cáo hoặc số lượng động vật ảnh hưởng.",
+    "Ưu tiên tín hiệu khi có bằng chứng tăng mức độ nghiêm trọng hoặc thay đổi kết quả (như tăng số ca tử vong so với thông tin sản phẩm).",
+    "Bảng chi tiết liệt kê các thuật ngữ ưu tiên (PT) theo loài cùng mã thay đổi so với danh mục trước (N, T, S, D)."
+   ],
+   "key_points_en": [
+    "The MIT list is separated from the Appendix of the VGVP Signal Management Module to increase update flexibility.",
+    "The MIT list functions as a prioritisation tool within signal detection and management activities.",
+    "For food-producing animals, MITs include PTs associated with significant herd- or flock-level consequences.",
+    "All events occurring in humans are regarded as medically important and handled as MITs.",
+    "Parent-offspring events, particularly congenital conditions, are considered medically important.",
+    "Malignant and serious neoplastic conditions are considered medically important on a case-by-case basis.",
+    "Detected signals involving MITs must be prioritised when fulfilling SDR criteria in DWH.",
+    "Signals involving MITs must be prioritised upon observing unusual reporting frequency or affected animal numbers.",
+    "Signals must be prioritised when showing increased severity or outcome changes compared to product information.",
+    "A detailed table lists Preferred Terms (PT) by species with change codes compared to the previous list (N, T, S, D)."
+   ],
+   "deadline": "2027-01-31",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "ea27f2ae28f8",
@@ -7641,14 +7872,33 @@
    "title": "VICH GL49: Studies to evaluate the metabolism and residue kinetics of veterinary drugs in food producing animals: validation of analytical methods used in residue depletion studies - Revision 2",
    "published": "2026-11-13",
    "excerpt": "VICH GL49: Studies to evaluate the metabolism and residue kinetics of veterinary drugs in food producing animals: validation of analytical methods used in residue depletion studies - Revision 2",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [
+    "VICHGL49"
+   ],
+   "ai": true,
    "cluster_id": "ea27f2ae28f8",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Dự thảo sửa đổi VICH GL49 về phương pháp phân tích dư lượng thuốc thú y",
+   "title_en": "Draft Revision 2 of VICH GL49: Validation of analytical methods for veterinary drug residues",
+   "summary_vi": "EMA công bố dự thảo sửa đổi lần 2 (Revision 2) của hướng dẫn VICH GL49 về việc thẩm định phương pháp phân tích dư lượng thuốc thú y trong thực phẩm. Các đơn vị quan tâm có thể gửi ý kiến đóng góp trước ngày 30/04/2027.",
+   "summary_en": "EMA has released the draft Revision 2 of VICH GL49, providing guidance on the validation of analytical methods for veterinary drug residues in food-producing animals. Comments are invited until April 30, 2027.",
+   "key_points_vi": [
+    "Hướng dẫn thẩm định các chỉ tiêu phân tích (tính tuyến tính, độ chính xác, giới hạn phát hiện, giới hạn định lượng).",
+    "Áp dụng cho nghiên cứu sự suy giảm dư lượng thuốc thú y.",
+    "Hạn chót góp ý: 30/04/2027."
+   ],
+   "key_points_en": [
+    "Covers performance characteristics such as linearity, accuracy, precision, LOD, and LOQ.",
+    "Applicable for residue depletion studies in food-producing animals.",
+    "Comment deadline: 30 April 2027."
+   ],
+   "deadline": "2027-04-30",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "f4c28487c17f",
@@ -7661,13 +7911,45 @@
    "published": "2026-11-13",
    "excerpt": "Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products - Revision 1",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "f4c28487c17f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Tài liệu phản ánh về việc sử dụng xử lý nhiệt để bất hoạt virus retrovirus nội sinh trong thuốc miễn dịch thú y sống - Bản sửa đổi 1",
+   "title_en": "Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products - Revision 1",
+   "summary_vi": "Tài liệu phản ánh này vạch ra các yêu cầu dữ liệu mà người giữ giấy phép lưu hành (MAH) phải nộp để giới thiệu quy trình xử lý nhiệt nhằm bất hoạt retrovirus nội sinh trong hoạt chất trong quá trình sản xuất thuốc miễn dịch thú y sống (IVMP), đồng thời chứng minh việc không có tác động tiêu cực của quá trình xử lý này đối với sản phẩm. Việc sửa đổi lần này (Rev. 1) bao gồm các thay đổi hành chính nhằm căn chỉnh tài liệu với Quy định (EU) 2019/6 mà không làm thay đổi nội dung khoa học. Văn bản được Ủy ban về Thuốc Thú y (CVMP) thông qua vào ngày 05 tháng 11 năm 2026 và chính thức có hiệu lực từ ngày 05 tháng 5 năm 2027. Tài liệu này thay thế phiên bản trước đó mã số EMA/CVMP/IWP/37924/2014.",
+   "summary_en": "This reflection paper outlines the data requirements to be submitted by the marketing authorisation holder (MAH) to introduce a heat treatment step to inactivate endogenous retroviruses in the active substance during the production of live viral immunological veterinary medicinal products (IVMPs) and to show the absence of negative impact of this treatment on the IVMP. This revision (Rev. 1) consists of administrative changes made to align the reflection paper with Regulation (EU) 2019/6 without altering the scientific content. It was adopted by the CVMP on 5 November 2026 and comes into effect on 5 May 2027, replacing the previous version EMA/CVMP/IWP/37924/2014.",
+   "key_points_vi": [
+    "Áp dụng cho việc bổ sung bước xử lý nhiệt nhằm bất hoạt virus retrovirus nội sinh (như virus RD114) trong các hoạt chất virus sống của thuốc miễn dịch thú y (IVMP).",
+    "Yêu cầu thiết lập phương pháp phát hiện tiêu chuẩn và xác thực, cùng với giới hạn chấp nhận đối với tác nhân retrovirus liên quan.",
+    "Mục tiêu của việc xác thực quá trình xử lý nhiệt là xác định các thông số xử lý và cung cấp bằng chứng cho thấy phương pháp này bất hoạt hiệu quả retrovirus nội sinh có khả năng nhân lên.",
+    "Thiết kế nghiên cứu yêu cầu cấy nhiễm (spiking) hoạt chất với lượng virus sống đã biết và sử dụng xét nghiệm khả năng gây nhiễm định lượng đã được xác thực để xác định hệ số giảm.",
+    "Cần xem xét các tác động có thể có của xử lý nhiệt đối với thành phẩm, bao gồm việc có thể phải tăng hàm lượng kháng nguyên hoặc chọn lọc các biến thể virus chịu nhiệt.",
+    "Người giữ giấy phép lưu hành phải chứng minh không có tác động tiêu cực về mặt chất lượng, độ an toàn và hiệu quả của thành phẩm.",
+    "Về mặt chất lượng, kết quả chuẩn độ hoạt chất sống trong thành phẩm phải nằm trong khoảng đã thiết lập cho vaccine chưa qua xử lý nhiệt.",
+    "Về mặt an toàn, cần chứng minh độ an toàn của liều quá mức đối với hoạt chất sống được xử lý nhiệt theo các yêu cầu của Quy định (EU) 2019/6.",
+    "Về mặt hiệu quả, cần thử nghiệm hiệu quả trên loài mục tiêu theo chuyên khảo Ph. Eur. liên quan nếu có bất kỳ chỉ dấu nào cho thấy hiệu quả của hoạt chất bị ảnh hưởng.",
+    "Ngày triển khai thực hiện chính thức của tài liệu này là 05 tháng 5 năm 2027."
+   ],
+   "key_points_en": [
+    "Applies to the introduction of a heat treatment step to inactivate endogenous retroviruses (such as RD114 virus) in live viral active substances of immunological veterinary medicinal products (IVMPs).",
+    "Requires the establishment of a standardized, validated detection assay and an acceptable limit for the relevant retroviral agent.",
+    "The objective of heat treatment validation is to define treatment parameters and provide evidence that the treatment effectively inactivates replicative endogenous retroviruses.",
+    "Study design requires spiking the active substance with a known amount of live virus and using a validated quantitative infectivity assay to determine the reduction factor.",
+    "Potential impacts on the finished product must be considered, including potential antigen content increases or selection of heat-resistant viral variants.",
+    "The marketing authorisation holder must demonstrate the absence of negative impact on the quality, safety, and efficacy of the finished product.",
+    "Regarding quality, titration results of the live active substance in the finished product must remain within the range established for untreated vaccines.",
+    "Regarding safety, the safety of an overdose of the heat-treated live active substance must be demonstrated in compliance with Regulation (EU) 2019/6.",
+    "Regarding efficacy, testing in the target species must follow relevant Ph. Eur. monographs if there is any indication that the efficacy of the active substance may be impacted.",
+    "The official implementation date of this reflection paper is 5 May 2027."
+   ],
+   "deadline": "2027-05-05",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "42e03663f99c",
@@ -7679,14 +7961,44 @@
    "title": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
    "published": "2026-11-13",
    "excerpt": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
-   "category": "Dự thảo lấy ý kiến",
+   "category": "Guideline/Guidance mới",
    "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "42e03663f99c",
    "is_primary": false,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Dự thảo hướng dẫn thực hành cảnh giác dược thú y (VGVP) - Danh mục các thuật ngữ VeDDRA có tầm quan trọng y tế (MI)",
+   "title_en": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
+   "summary_vi": "Văn bản này là bản dự thảo hướng dẫn thực hành cảnh giác dược thú y (VGVP) về danh mục các thuật ngữ VeDDRA có tầm quan trọng y tế (MIT), được tách ra từ Phụ cụ Quản lý Tín hiệu trước đó để tăng tính linh hoạt khi cập nhật. Mục đích của danh mục MIT là làm công cụ ưu tiên trong việc phát hiện và quản lý tín hiệu an toàn thuốc thú y đối với các sự kiện bất lợi cần sự chú ý nâng cao. Phạm vi áp dụng bao gồm các loại động vật khác nhau, động vật lấy thịt, con người và sự kiện mẹ - con. Dự thảo hiện đang trong giai đoạn lấy ý kiến công khai bắt đầu từ ngày 13 tháng 11 năm 2026 và hạn chót nhận góp ý là ngày 31 tháng 1 năm 2027.",
+   "summary_en": "This document is a draft guideline on veterinary good pharmacovigilance practices (VGVP) regarding the list of medically important (MI) VeDDRA terms (MIT), which has been separated from the previous Signal Management Appendix to allow more flexibility for updates. The purpose of the MIT list is to serve as a prioritisation tool within signal detection and management activities for adverse events requiring enhanced attention. The scope covers various animal species, food-producing animals, humans, and parent-offspring events. The draft is currently undergoing public consultation starting on 13 November 2026 with a deadline for comments on 31 January 2027.",
+   "key_points_vi": [
+    "Danh mục MIT được tách khỏi Phụ lục Quản lý Tín hiệu của Hướng dẫn VGVP (EMA/522332/2021) để tạo sự linh hoạt khi cập nhật.",
+    "Các thuật ngữ MIT hoạt động như một công cụ ưu tiên trong việc phát hiện và quản lý tín hiệu nhằm đánh giá kịp thời các biến cố bất lợi.",
+    "Đối với động vật lấy thịt, MIT bao gồm các thuật ngữ VeDDRA có thể liên quan đến hậu quả nghiêm trọng ở cấp độ đàn (giảm năng suất, suy giảm sinh sản, tăng tỷ lệ chết).",
+    "Tất cả các báo cáo sự cố xảy ra ở người đều được coi là có tầm quan trọng y tế (MIT) bất kể điều khoản lâm sàng hay mức độ nghiêm trọng.",
+    "Các sự kiện liên quan đến 'mẹ - con' (parent-offspring) và tình trạng dị tật bẩm sinh phải được coi là có tầm quan trọng y tế.",
+    "Các u tân sinh ác tính hoặc u tân sinh có tác động nghiêm trọng đến sức khỏe và phúc lợi động vật được xem xét MIT theo từng trường hợp cụ thể.",
+    "Các tín hiệu liên quan đến MIT cần được ưu tiên khi thỏa mãn tiêu chí tỷ lệ báo cáo bất cân xứng (SDR) trong DWH.",
+    "Hạn chót để gửi ý kiến đóng góp cho dự thảo này là ngày 31 tháng 1 năm 2027 tới địa chỉ email của EMA.",
+    "Các thay đổi so với danh mục trước được ký hiệu gồm N (không đổi), T (thuật ngữ và loài mới), S (thay đổi loài), và D (đã xóa)."
+   ],
+   "key_points_en": [
+    "The MIT list has been separated from the Signal Management Appendix of the VGVP Guideline (EMA/522332/2021) to allow flexibility for updates.",
+    "MITs function as a prioritisation tool in signal detection and management to ensure timely regulatory follow-up for adverse events.",
+    "In food-producing animals, MITs include terms associated with significant herd- or flock-level consequences such as productivity losses or increased mortality.",
+    "All adverse events occurring in humans are regarded as medically important (MIT) regardless of clinical term or seriousness classification.",
+    "Parent-offspring events, particularly congenital conditions, must be considered medically important.",
+    "Malignant neoplastic conditions and those seriously impacting animal health are considered medically important on a case-by-case basis.",
+    "Detected signals involving MITs must be prioritised when fulfilling criteria for a signal of disproportionate reporting (SDR) in DWH.",
+    "The deadline for submitting comments on this draft guideline is 31 January 2027 via the designated EMA email address.",
+    "Changes compared to the previous list are indicated by symbols: N (no change), T (new term and species), S (species change), and D (deleted)."
+   ],
+   "deadline": "2027-01-31",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "ea27f2ae28f8",
@@ -7698,14 +8010,32 @@
    "title": "VICH GL49: Studies to evaluate the metabolism and residue kinetics of veterinary drugs in food producing animals: validation of analytical methods used in residue depletion studies - Revision 2",
    "published": "2026-11-13",
    "excerpt": "VICH GL49: Studies to evaluate the metabolism and residue kinetics of veterinary drugs in food producing animals: validation of analytical methods used in residue depletion studies - Revision 2",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [
+    "VICHGL49"
+   ],
+   "ai": true,
    "cluster_id": "ea27f2ae28f8",
    "is_primary": false,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Dự thảo sửa đổi VICH GL49 về phương pháp phân tích dư lượng thuốc thú y",
+   "title_en": "Draft Revision 2 of VICH GL49: Validation of analytical methods for veterinary drug residues",
+   "summary_vi": "EMA công bố dự thảo sửa đổi lần 2 (Revision 2) của hướng dẫn VICH GL49 về việc thẩm định phương pháp phân tích dư lượng thuốc thú y trong thực phẩm. Các đơn vị quan tâm có thể gửi ý kiến đóng góp trước ngày 30/04/2027.",
+   "summary_en": "EMA has released the draft Revision 2 of VICH GL49, providing guidance on the validation of analytical methods for veterinary drug residues in food-producing animals. Comments are invited until April 30, 2027.",
+   "key_points_vi": [
+    "Hướng dẫn thẩm định các chỉ tiêu phân tích (tính tuyến tính, độ chính xác, giới hạn phát hiện, giới hạn định lượng).",
+    "Áp dụng cho nghiên cứu sự suy giảm dư lượng thuốc thú y.",
+    "Hạn chót góp ý: 30/04/2027."
+   ],
+   "key_points_en": [
+    "Covers performance characteristics such as linearity, accuracy, precision, LOD, and LOQ.",
+    "Applicable for residue depletion studies in food-producing animals.",
+    "Comment deadline: 30 April 2027."
+   ],
+   "deadline": "2027-04-30",
+   "relevant": true
   },
   {
    "id": "1fc1c71701ec",
@@ -7718,13 +8048,30 @@
    "published": "2026-11-13",
    "excerpt": "Seven new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended seven medicines for approval at its November 2026 meeting.The committee…, CHMP statistics Key figures from the November 2026 CHMP meeting are represented in the graphic below. © European Medicines Agency , CHMP statistics:…, Positive recommendations on new medicines, Aumseqa International non-proprietary name (INN) aumolertinib Marketing authorisation applicant SFL Pharmaceuticals Deutschland GmbH Therapeutic indication…, Baxfendy INN baxdrostat Marketing authorisation applicant AstraZeneca AB Therapeutic indication Treatment of hypertension in adults More information…, Zybrivo INN sintilimab Marketing authorisation applicant Fortvita Biologics (Ireland) Limited Therapeutic indication Treatment of non-squamous non…, Positive recommendations on new biosimilar medicines, Garzulys INN insulin aspart Marketing authorisation applicant Sciencepharma Sp. z o.o. Therapeutic indication Treatment of diabetes mellitus from 1 year of…, Donrafylix INN insulin aspart Marketing authorisation applicant Kuraci Therapeutic indication Treatment of diabetes mellitus from 1 year of age More…, Positive recommendation on new generic medicines, Fondaparinux sodium Evumed INN fondaparinux sodium Marketing authorisation applicant Evumed Limited Therapeutic indication Prevention of venous thromboembolic…, Ruxolitinib Krka INN ruxolitinib Marketing authorisation applicant KRKA tovarna zdravil d.d. Novo mesto T",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "1fc1c71701ec",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Điểm tin cuộc họp CHMP tháng 11/2026: Phê duyệt 7 loại thuốc mới",
+   "title_en": "CHMP Meeting Highlights November 2026: Seven new medicines recommended for approval",
+   "summary_vi": "Trong cuộc họp tháng 11/2026, Ủy ban CHMP của EMA đã đưa ra ý kiến tích cực cho 7 loại thuốc mới và 11 yêu cầu mở rộng chỉ định điều trị. Ngoài ra, CHMP xác nhận từ chối cấp phép cho hai loại thuốc KemSu và Meplyffa.",
+   "summary_en": "During the November 2026 meeting, EMA's CHMP recommended seven new medicines for approval and 11 extensions of therapeutic indications. The committee also confirmed the refusal of marketing authorization for KemSu and Meplyffa after re-examination.",
+   "key_points_vi": [
+    "Các thuốc mới được khuyến nghị bao gồm Aumseqa, Baxfendy, Zybrivo và 2 thuốc biosimilar insulin aspart.",
+    "Mở rộng chỉ định cho Gazyvaro, Isturisa và 9 thuốc khác.",
+    "Từ chối KemSu (sufentanil/ketamine) và Meplyffa (arimoclomol citrate)."
+   ],
+   "key_points_en": [
+    "New recommendations include Aumseqa, Baxfendy, Zybrivo, and two insulin aspart biosimilars.",
+    "Extensions of indication for Gazyvaro, Isturisa, and nine other authorized medicines.",
+    "Refusal confirmed for KemSu and Meplyffa."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "8bc0333f5ce8",
@@ -7775,13 +8122,30 @@
    "published": "2026-11-13",
    "excerpt": "Human medicines European public assessment report (EPAR): Zybrivo, sintilimab, Status: Opinion",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3dcc0940ae18",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA khuyến nghị cấp phép cho thuốc Zybrivo (sintilimab)",
+   "title_en": "EMA recommends marketing authorization for Zybrivo (sintilimab)",
+   "summary_vi": "Ủy ban CHMP của EMA đã ra ý kiến tích cực, khuyến nghị cấp phép lưu hành cho thuốc Zybrivo chứa hoạt chất sintilimab. Thuốc do công ty Fortvita Biologics (Ireland) Limited phát triển, dùng kết hợp với hóa trị trong điều trị bước đầu ung thư biểu mô tuyến phổi không tế bào nhỏ (NSCLC) không phải vảy ở người lớn.",
+   "summary_en": "The EMA's CHMP has adopted a positive opinion recommending marketing authorization for Zybrivo containing sintilimab. Developed by Fortvita Biologics (Ireland) Limited, it is indicated in combination with chemotherapy for the first-line treatment of adult non-squamous non-small cell lung cancer (NSCLC).",
+   "key_points_vi": [
+    "Hoạt chất: sintilimab, kháng thể đơn kháng khối u.",
+    "Chỉ định: Kết hợp với hóa trị cho bệnh nhân NSCLC không phải vảy tiến triển tại chỗ hoặc di căn.",
+    "Đơn vị nộp hồ sơ: Fortvita Biologics (Ireland) Limited."
+   ],
+   "key_points_en": [
+    "Active substance: sintilimab, an antineoplastic monoclonal antibody.",
+    "Indication: In combination with chemotherapy for locally advanced or metastatic non-squamous NSCLC.",
+    "Applicant: Fortvita Biologics (Ireland) Limited."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "6071cedfa083",
@@ -7794,13 +8158,30 @@
    "published": "2026-11-13",
    "excerpt": "Human medicines European public assessment report (EPAR): Ruxolitinib Krka, ruxolitinib, Status: Opinion",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6071cedfa083",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA ra ý kiến tích cực cho thuốc generic Ruxolitinib Krka",
+   "title_en": "EMA issues positive opinion for generic Ruxolitinib Krka",
+   "summary_vi": "CHMP của EMA đã thông qua ý kiến tích cực đề nghị cấp phép cho Ruxolitinib Krka dưới dạng thuốc generic của Jakavi. Thuốc chứa hoạt chất ruxolitinib, do KRKA d.d. Novo mesto sản xuất, dùng để điều trị xơ tủy, bệnh đa hồng cầu nguyên phát và bệnh ghép chống chủ (GvHD).",
+   "summary_en": "The EMA's CHMP adopted a positive opinion recommending authorization for Ruxolitinib Krka, a generic version of Jakavi. Containing ruxolitinib and developed by KRKA d.d. Novo mesto, it is indicated for myelofibrosis, polycythaemia vera, and graft-versus-host disease.",
+   "key_points_vi": [
+    "Là thuốc generic tương đương sinh học với biệt dược gốc Jakavi.",
+    "Hoạt chất: ruxolitinib, chất ức chế protein kinase.",
+    "Chỉ định điều trị xơ tủy, đa hồng cầu nguyên phát và GvHD."
+   ],
+   "key_points_en": [
+    "A generic medicine demonstrated to be bioequivalent to the reference product Jakavi.",
+    "Active substance: ruxolitinib, a protein kinase inhibitor.",
+    "Indicated for myelofibrosis, polycythaemia vera, and GvHD."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "84bb64fd402f",
@@ -7813,13 +8194,30 @@
    "published": "2026-11-13",
    "excerpt": "Human medicines European public assessment report (EPAR): Garzulys, insulin aspart, Status: Opinion",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "84bb64fd402f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA khuyến nghị phê duyệt thuốc biosimilar Garzulys (insulin aspart)",
+   "title_en": "EMA recommends approval of biosimilar Garzulys (insulin aspart)",
+   "summary_vi": "EMA đã ra ý kiến tích cực khuyến nghị cấp phép cho Garzulys, một thuốc sinh phẩm tương tự (biosimilar) của biệt dược gốc NovoRapid. Thuốc chứa hoạt chất insulin aspart, do SciencePharma Sp. z o.o. đăng ký, dùng để điều trị đái tháo đường cho người lớn, thiếu niên và trẻ em từ 1 tuổi trở lên.",
+   "summary_en": "The EMA issued a positive opinion recommending marketing authorization for Garzulys, a biosimilar to the reference product NovoRapid. Containing insulin aspart and submitted by SciencePharma Sp. z o.o., it is indicated for the treatment of diabetes mellitus in adults, adolescents, and children aged 1 year and above.",
+   "key_points_vi": [
+    "Là thuốc biosimilar của NovoRapid.",
+    "Hoạt chất: insulin aspart, insulin tác dụng nhanh.",
+    "Chỉ định điều trị đái tháo đường."
+   ],
+   "key_points_en": [
+    "A biosimilar medicine to NovoRapid.",
+    "Active substance: insulin aspart, a fast-acting insulin.",
+    "Indicated for the treatment of diabetes mellitus."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "5a5083fe5185",
@@ -7832,13 +8230,30 @@
    "published": "2026-11-13",
    "excerpt": "Human medicines European public assessment report (EPAR): Fondaparinux sodium Evumed, fondaparinux sodium, Status: Opinion",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "5a5083fe5185",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA thông qua ý kiến tích cực cho thuốc generic Fondaparinux sodium Evumed",
+   "title_en": "EMA adopts positive opinion for generic Fondaparinux sodium Evumed",
+   "summary_vi": "CHMP của EMA đã đưa ra ý kiến tích cực, khuyến nghị cấp phép cho Fondaparinux sodium Evumed do Evumed Limited đăng ký. Đây là thuốc generic của Arixtra dùng để phòng ngừa và điều trị các biến cố huyết khối tắc mạch.",
+   "summary_en": "The EMA's CHMP adopted a positive opinion recommending marketing authorization for Fondaparinux sodium Evumed by Evumed Limited. It is a generic medicine of Arixtra intended for the prevention and treatment of venous thromboembolic events.",
+   "key_points_vi": [
+    "Là thuốc generic của Arixtra (fondaparinux sodium).",
+    "Chỉ định phòng ngừa và điều trị huyết khối tĩnh mạch, thuyên tắc phổi và nhồi máu cơ tim.",
+    "Không yêu cầu nghiên cứu tương đương sinh học do dùng đường tiêm và sinh khả dụng 100%."
+   ],
+   "key_points_en": [
+    "A generic version of Arixtra (fondaparinux sodium).",
+    "Indicated for the prevention and treatment of thrombosis, pulmonary embolism, and myocardial infarction.",
+    "Bioequivalence study was not required as it is administered parenterally with 100% bioavailability."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "75235c37d759",
@@ -7851,13 +8266,30 @@
    "published": "2026-11-09",
    "excerpt": "FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "75235c37d759",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt Sunharbo (asundexian) - chất ức chế yếu tố XIa đầu tiên",
+   "title_en": "FDA approves Sunharbo (asundexian), the first Factor XIa inhibitor",
+   "summary_vi": "FDA đã phê duyệt viên nén Sunharbo (asundexian) 50mg, là chất ức chế yếu tố XIa đầu tiên được kết hợp với liệu pháp kháng tiểu cầu để giảm nguy cơ đột quỵ ở người lớn có tiền sử thiếu máu cục bộ nhẹ đến trung bình không do tim mạch hoặc cơn thiếu máu não thoáng qua nguy cơ cao.",
+   "summary_en": "The FDA approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor used in combination with antiplatelet therapy to reduce stroke risk in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or high-risk transient ischemic attack.",
+   "key_points_vi": [
+    "Hoạt chất: asundexian 50 mg, chất ức chế yếu tố XIa đầu tiên.",
+    "Chỉ định giảm nguy cơ đột quỵ thiếu máu cục bộ kết hợp với thuốc kháng tiểu cầu.",
+    "Được cấp các ưu đãi Fast Track và Priority Review từ FDA."
+   ],
+   "key_points_en": [
+    "Active substance: asundexian 50 mg, the first factor XIa inhibitor.",
+    "Indicated to reduce ischemic stroke risk in combination with antiplatelet therapy.",
+    "Granted Fast Track and Priority Review designations by the FDA."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "867051790657",
@@ -7870,13 +8302,29 @@
    "published": "2026-11-05",
    "excerpt": "The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "867051790657",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA cấp phép đẩy nhanh (accelerated approval) cho Rybrevant Faspro trong ung thư biểu mô tế bào vảy đầu và cổ",
+   "title_en": "FDA grants accelerated approval to Rybrevant Faspro for head and neck squamous cell carcinoma",
+   "summary_vi": "FDA đã cấp phép đẩy nhanh cho Rybrevant Faspro (amivantamab và hyaluronidase-lpuj) để điều trị cho người lớn mắc ung thư biểu mô tế bào vảy đầu và cổ (HNSCC) tái phát hoặc di căn đã kháng với hóa trị chứa platinum và liệu pháp miễn dịch.",
+   "summary_en": "The FDA granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for adult patients with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease progressed on or after platinum-based chemotherapy and immunotherapy.",
+   "key_points_vi": [
+    "Thuốc kết hợp amivantamab và hyaluronidase-lpuj.",
+    "Chỉ định cho bệnh nhân HNSCC tái phát/di căn sau khi thất bại với hóa trị gốc platinum và liệu pháp miễn dịch.",
+    "Được cấp phép dựa trên tỷ lệ đáp ứng tổng thể (ORR) trong thử nghiệm lâm sàng."
+   ],
+   "key_points_en": [
+    "Combines amivantamab and hyaluronidase-lpuj.",
+    "Indicated for recurrent/metastatic HNSCC progressing after platinum-based chemotherapy and immunotherapy.",
+    "Granted under the Accelerated Approval Program based on overall response rate."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "f270a679d62c",
@@ -7888,14 +8336,30 @@
    "title": "Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus",
    "published": "2026-11-03",
    "excerpt": "Testing Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus Final 11/3/2026",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "f270a679d62c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA ban hành hướng dẫn chính thức về giảm thiểu rủi ro truyền nhiễm virus viêm gan B qua đường truyền máu",
+   "title_en": "FDA issues final guidance on reducing the risk of transfusion-transmitted hepatitis B virus",
+   "summary_vi": "FDA ban hành hướng dẫn chính thức cung cấp các khuyến nghị xét nghiệm máu và thành phần máu đối với virus viêm gan B (HBV) nhằm giảm thiểu rủi ro lây truyền qua đường truyền máu. Hướng dẫn áp dụng cho các cơ sở thu gom máu và thành phần máu bao gồm huyết tương nguồn.",
+   "summary_en": "The FDA issued a final guidance providing testing recommendations for blood and blood components to reduce the risk of transfusion-transmitted hepatitis B virus (HBV). The recommendations apply to establishments collecting whole blood and blood components, including Source Plasma.",
+   "key_points_vi": [
+    "Cơ quan ban hành: CBER thuộc FDA.",
+    "Yêu cầu xét nghiệm bắt buộc đối với tất cả các đơn vị máu và thành phần máu nhằm phát hiện HBV.",
+    "Số hiệu Docket: FDA-2024-D-5942."
+   ],
+   "key_points_en": [
+    "Issued by CBER within the FDA.",
+    "Mandates testing requirements for all blood donations and components for evidence of HBV infection.",
+    "Docket Number: FDA-2024-D-5942."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "ae2418d0ea2f",
@@ -7908,13 +8372,39 @@
    "published": "2026-11-02",
    "excerpt": "The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ae2418d0ea2f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA cung cấp hướng dẫn rõ ràng hỗ trợ phát triển và chất lượng liệu pháp tế bào và gen",
+   "title_en": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+   "summary_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức dành cho các nhà sản xuất sản phẩm liệu pháp tế bào và gen (CGT) nhằm thực hiện kế hoạch toàn diện dựa trên khoa học và rủi ro để đảm bảo sản phẩm đáp ứng các tiêu chuẩn về độ mạnh (potency). Văn bản này cung cấp các khuyến nghị về Chiến lược Đảm bảo Độ mạnh (Potency Assurance Strategy), hướng dẫn nhà sản xuất kiểm tra và xác minh trước khi sản phẩm đến tay bệnh nhân rằng mỗi lô đạt tiêu chuẩn quy định. Hướng dẫn này thay thế tài liệu hướng dẫn kiểm tra độ mạnh CGT năm 2011 của FDA và áp dụng cho các phương pháp điều trị các bệnh lý nghiêm trọng và đe dọa tính mạng. Các khuyến nghị linh hoạt, dựa trên rủi ro áp dụng từ giai đoạn thử nghiệm IND ban đầu đến phê duyệt BLA và giám sát hậu mãi. Văn bản có hiệu lực chính thức từ ngày ban hành 02/11/2026, với một hội thảo trực tuyến hỗ trợ tổ chức vào ngày 10/12/2026.",
+   "summary_en": "The U.S. Food and Drug Administration (FDA) has issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan to ensure products meet potency standards. The document provides recommendations for a Potency Assurance Strategy, guiding manufacturers to test and verify before product administration that every batch meets defined standards. This final guidance replaces FDA's 2011 potency testing guidance for CGT products and applies to treatments for serious and life-threatening conditions. Flexible, risk-based recommendations cover every stage from early-phase IND submissions through BLA approval and continued post-market verification. The guidance is final as of its issuance on November 02, 2026, with a stakeholder webinar scheduled for December 10, 2026.",
+   "key_points_vi": [
+    "FDA ban hành hướng dẫn chính thức về Chiến lược Đảm bảo Độ mạnh (Potency Assurance Strategy) cho các sản phẩm liệu pháp tế bào và gen (CGT).",
+    "Văn bản thay thế hướng dẫn kiểm tra độ mạnh cũ năm 2011 của FDA đối với các sản phẩm CGT.",
+    "Áp dụng cho các liệu pháp điều trị các bệnh nghiêm trọng và thường đe dọa tính mạng như ung thư và bệnh hiếm gặp.",
+    "Đưa ra các khuyến nghị linh hoạt dựa trên rủi ro để tích hợp các cân nhắc về độ mạnh từ giai đoạn nộp hồ sơ IND ban đầu, phê duyệt BLA đến giám sát hậu mãi.",
+    "Bao gồm các nội dung kiểm soát biến động nguyên liệu thô, kiểm tra trong quá trình sản xuất và xét nghiệm xác nhận hoạt tính sinh học của từng lô.",
+    "Đưa ra các cân nhắc chuyên biệt cho sản phẩm có hạn dùng ngắn, liệu pháp gen vector virus và liệu pháp cá thể hóa cho từng bệnh nhân.",
+    "FDA tổ chức một hội thảo trực tuyến vào ngày 10/12/2026 để hỗ trợ các bên liên quan hiểu và thực thi hướng dẫn."
+   ],
+   "key_points_en": [
+    "The FDA issued final guidance on a Potency Assurance Strategy for cellular and gene therapy (CGT) products.",
+    "The document replaces FDA's 2011 potency testing guidance for CGT products.",
+    "It applies to treatments for serious and often life-threatening conditions such as cancers and rare diseases.",
+    "It provides flexible, risk-based recommendations to integrate potency considerations from early-phase IND submissions through BLA approval and post-market verification.",
+    "Key topics include controls for raw material variability, in-process testing, and lab tests confirming biological activity per batch.",
+    "It addresses specialized considerations for short shelf-life products, viral vector gene therapies, and patient-specific therapies.",
+    "The FDA will host a webinar on December 10, 2026, to help stakeholders understand and implement the guidance."
+   ],
+   "deadline": "2026-12-10",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "7c2d369dc723",
@@ -7974,13 +8464,29 @@
    "published": "2026-10-30",
    "excerpt": "The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "a6b5fd2dc7f7",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt liệu pháp miễn dịch DNA plasmid đầu tiên cho bệnh u nhú đường hô hấp tái phát (RRP)",
+   "title_en": "FDA approves first plasmid DNA-based immunotherapy for recurrent respiratory papillomatosis",
+   "summary_vi": "FDA đã cấp phép đẩy nhanh cho Voceryq (doruxapapogene ralaplasmid và lalikinogene sifuplasmid-gxfd) để điều trị u nhú đường hô hấp tái phát (RRP) ở người lớn. Đây là liệu pháp miễn dịch dựa trên DNA plasmid đầu tiên tại Mỹ giúp giảm tần suất phẫu thuật cho bệnh nhân.",
+   "summary_en": "The FDA granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for adults with recurrent respiratory papillomatosis (RRP). It is the first plasmid DNA-based immunotherapy in the U.S. designed to reduce surgical intervention frequency.",
+   "key_points_vi": [
+    "Liệu pháp miễn dịch DNA plasmid đầu tiên được phê duyệt tại Mỹ.",
+    "Chỉ định điều trị u nhú đường hô hấp tái phát (RRP) do HPV mẫu 6 và 11.",
+    "Sử dụng thiết bị CELLECTRA 5PSP thông qua tiêm bắp kết hợp điện di."
+   ],
+   "key_points_en": [
+    "First plasmid DNA-based immunotherapy approved in the U.S.",
+    "Indicated for adults with recurrent respiratory papillomatosis (RRP) caused by HPV types 6 and 11.",
+    "Administered via intramuscular injection using the CELLECTRA 5PSP electroporation device."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "7361197cf189",
@@ -8031,25 +8537,6 @@
    "date_checked": true
   },
   {
-   "id": "b3e9a1db1e79",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQck9tWGF0S2RFU0lmME1EdlpoUW5nSlNZMVZITkpYcXBYRERYTGtWUFFEenJYYnpTaElGc2plSVBnSmtnVm10dG1kTVV3ZXlrY1RXM1BWcklCUnp6NDd3aFlLdkJKQVVHTTNDQzM4Z3NjaVgwMGo2SkVXYmNKV3JaUW5SaS1TUXhTVGY3aW9sdVdJQQ?oc=5",
-   "title": "The GMP-Compliance Manager - ECA Academy - GMP-Compliance.org",
-   "published": "2026-10-28",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "b3e9a1db1e79",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
    "id": "4a199d5aaee1",
    "source_id": "fda-press",
    "agency": "FDA",
@@ -8059,14 +8546,30 @@
    "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
    "published": "2026-10-22",
    "excerpt": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "4a199d5aaee1",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA khởi động chương trình mới NAIN nhằm thúc đẩy phát triển sản phẩm y tế thần kinh học",
+   "title_en": "FDA launches NAIN program to advance neuroscience medical product development",
+   "summary_vi": "FDA công bố thành lập Mạng lưới Đổi mới và Tiên tiến Thần kinh học (NAIN) nhằm đẩy mạnh khoa học, công cụ và cách tiếp cận quản lý cho các sản phẩm y tế điều trị bệnh lý não và hệ thần kinh. Sáng kiến đầu tiên của NAIN là chương trình Tăng tốc Phòng ngừa Alzheimer.",
+   "summary_en": "The FDA announced the launch of the Neuroscience Advancement and Innovation Nexus (NAIN) to advance science, tools, and regulatory approaches for brain and nervous system medical products. Its inaugural initiative is the Alzheimer's Prevention Accelerator.",
+   "key_points_vi": [
+    "Thành lập chương trình NAIN phối hợp giữa CDER, CBER và CDRH của FDA.",
+    "Tập trung vào các rối loạn thần kinh, tâm thần và đau.",
+    "Sáng kiến đầu tiên là Alzheimer's Prevention Accelerator nhằm thúc đẩy thử nghiệm lâm sàng phòng ngừa sớm bệnh Alzheimer."
+   ],
+   "key_points_en": [
+    "Established NAIN involving collaboration across FDA's CDER, CBER, and CDRH.",
+    "Focuses broadly on neurological and psychiatric disorders, substance use, and pain.",
+    "Inaugural initiative is the Alzheimer's Prevention Accelerator to advance early clinical trials."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "2bab3cf72bf5",
@@ -8078,14 +8581,30 @@
    "title": "Submitting Clinical Trial Data to Evaluate the Ability to Operate a Motor Vehicle",
    "published": "2026-10-20",
    "excerpt": "Technical Specifications Submitting Clinical Trial Data to Evaluate the Ability to Operate a Motor Vehicle Final 10/20/2026",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "2bab3cf72bf5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn của FDA về nộp dữ liệu thử nghiệm lâm sàng đánh giá khả năng vận hành phương tiện giao thông",
+   "title_en": "FDA Guidance on Submitting Clinical Trial Data to Evaluate the Ability to Operate a Motor Vehicle",
+   "summary_vi": "FDA ban hành hướng dẫn cung cấp các thông số kỹ thuật để nộp dữ liệu từ các nghiên cứu lái xe nhằm hỗ trợ đơn đăng ký lưu hành thuốc hoặc sản phẩm sinh học. Văn bản này hướng dẫn các nhà tài trợ cách báo cáo dữ liệu đánh giá tác động của thuốc đối với khả năng vận hành phương tiện.",
+   "summary_en": "The FDA issued this guidance providing technical specifications for submitting data from driving studies to support marketing applications for drugs or biological products. It guides sponsors on reporting data assessing the effects of drugs on the ability to operate a motor vehicle.",
+   "key_points_vi": [
+    "Áp dụng cho các nghiên cứu lái xe hỗ trợ đơn đăng ký lưu hành.",
+    "Tập trung vào thuốc hướng thần và một số loại thuốc không hướng thần.",
+    "Cung cấp các thông số kỹ thuật để nộp dữ liệu."
+   ],
+   "key_points_en": [
+    "Applies to driving studies supporting marketing applications.",
+    "Focuses on psychoactive and certain non-psychoactive drugs.",
+    "Provides technical specifications for data submission."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "9292f9575362",
@@ -8097,14 +8616,30 @@
    "title": "Regulatory Considerations for Prescription Drug Use-Related Software",
    "published": "2026-10-20",
    "excerpt": "Labeling Regulatory Considerations for Prescription Drug Use-Related Software Final 10/20/2026",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9292f9575362",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Quy định về phần mềm liên quan đến việc sử dụng thuốc kê đơn",
+   "title_en": "Regulatory Considerations for Prescription Drug Use-Related Software",
+   "summary_vi": "FDA ban hành hướng dẫn chính thức về việc áp dụng các quy định về nhãn thuốc đối với một số đầu ra phần mềm được phân phối bởi hoặc thay mặt cho nhà tài trợ thuốc. Hướng dẫn này áp dụng cho phần mềm sử dụng cùng với thuốc kê đơn hoặc sản phẩm phối hợp thuốc-thiết bị.",
+   "summary_en": "The FDA finalized guidance describing the application of drug labeling authorities to certain software outputs disseminated by or on behalf of a drug sponsor. This applies to software used with prescription drugs or drug-device combination products.",
+   "key_points_vi": [
+    "Áp dụng cho phần mềm đi kèm thuốc kê đơn hoặc sản phẩm phối hợp thuốc-thiết bị.",
+    "Chính thức hóa dự thảo hướng dẫn từ tháng 9/2023.",
+    "Quy định về thẩm quyền ghi nhãn thuốc cho các đầu ra phần mềm."
+   ],
+   "key_points_en": [
+    "Applies to software used with prescription drugs or drug-device combinations.",
+    "Finalizes the draft guidance from September 2023.",
+    "Clarifies drug labeling authority for software outputs."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "49eb6e072523",
@@ -8117,13 +8652,31 @@
    "published": "2026-10-20",
    "excerpt": "FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "49eb6e072523",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt thuốc điều trị viêm gan B mãn tính Hibsago",
+   "title_en": "FDA Approves Chronic Hepatitis B Treatment Hibsago",
+   "summary_vi": "FDA phê duyệt Hibsago (bepirovirsen) dạng tiêm, kết hợp với liệu pháp kháng virus hiện có, để điều trị viêm gan B mãn tính ở người lớn không bị xơ gan. Đây là thuốc antisense oligonucleotide đầu tiên được FDA chấp thuận cho chỉ định này.",
+   "summary_en": "The FDA approved Hibsago (bepirovirsen) injection in combination with existing antiviral therapy for chronic hepatitis B in adults without cirrhosis. It is the first antisense oligonucleotide approved by the FDA for this indication.",
+   "key_points_vi": [
+    "Chỉ định: Viêm gan B mãn tính ở người lớn không xơ gan, đã dùng thuốc kháng virus ít nhất 6 tháng.",
+    "Cơ chế: Antisense oligonucleotide nhắm vào hướng dẫn di truyền của virus.",
+    "Cảnh báo hộp đen: Phản ứng gan nghiêm trọng và giảm tiểu cầu.",
+    "Kèm theo thiết bị chẩn đoán đồng hành Roche Elecsys HBsAg II."
+   ],
+   "key_points_en": [
+    "Indication: Chronic HBV in non-cirrhotic adults on antiviral therapy for at least 6 months.",
+    "Mechanism: Antisense oligonucleotide targeting viral genetic instructions.",
+    "Boxed warning: Serious liver reactions and low platelet counts.",
+    "Includes companion diagnostic: Roche Elecsys HBsAg II."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "fb96352278a3",
@@ -8136,13 +8689,31 @@
    "published": "2026-10-20",
    "excerpt": "Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "fb96352278a3",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA phê duyệt thuốc generic hormone trị liệu dạng miếng dán dùng hàng tuần",
+   "title_en": "FDA Approves Once-Weekly Generic Hormone Therapy Patch",
+   "summary_vi": "FDA phê duyệt phiên bản generic đầu tiên của Climara Pro (estradiol và levonorgestrel), một hệ thống phân phối qua da dùng hàng tuần cho phụ nữ mãn kinh còn tử cung. Sản phẩm này giúp tăng khả năng tiếp cận thuốc điều trị thay thế hormone hiệu quả.",
+   "summary_en": "The FDA approved the first generic version of Climara Pro (estradiol and levonorgestrel), a once-weekly transdermal system for menopausal women with an intact uterus. This approval aims to improve access to effective hormone replacement therapy.",
+   "key_points_vi": [
+    "Chỉ định: Điều trị triệu chứng vận mạch và dự phòng loãng xương sau mãn kinh.",
+    "Dạng dùng: Miếng dán qua da dùng một lần mỗi tuần.",
+    "Sản phẩm generic của Zydus Pharmaceuticals.",
+    "Chống chỉ định: Ung thư vú, chảy máu âm đạo chưa chẩn đoán, bệnh huyết khối tắc mạch."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of vasomotor symptoms and prevention of postmenopausal osteoporosis.",
+    "Dosage form: Once-weekly transdermal patch.",
+    "Generic product by Zydus Pharmaceuticals.",
+    "Contraindications: Breast cancer, undiagnosed vaginal bleeding, thromboembolic disease."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "d8b2dd5e6ae5",
@@ -8155,13 +8726,39 @@
    "published": "2026-10-20",
    "excerpt": "The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "d8b2dd5e6ae5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "FDA ban hành hướng dẫn chính thức về các ứng dụng và phần mềm thuốc kê đơn",
+   "title_en": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+   "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành tài liệu hướng dẫn chính thức thiết lập khung pháp lý rõ ràng cho việc phát triển, phân phối và dán nhãn các ứng dụng sử dụng kèm với thuốc kê đơn. Văn bản này giải quyết tình trạng không chắc chắn lâu nay bằng cách đưa ra các khuyến nghị về thời điểm nội dung ứng dụng thuộc diện yêu cầu nộp hồ sơ cho FDA, khi nào ứng dụng cần được đề cập trên nhãn chính thức của thuốc và những gì các công ty phải nộp cho cơ quan này. Hướng dẫn phân biệt rõ ràng giữa phần mềm kết nối với thiết bị y tế và phần mềm độc lập nhằm đảm bảo thông tin cung cấp cho bệnh nhân và bác sĩ là chính xác, dựa trên bằng chứng. Văn bản chính thức được phát hành vào ngày 20 tháng 10 năm 2026.",
+   "summary_en": "The U.S. Food and Drug Administration (FDA) has released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines. This guidance ends longstanding uncertainty by providing recommendations about when app content is subject to FDA submission requirements, when an app should be mentioned on a drug's official label, and what companies should submit to the agency. It distinguishes between device-connected software and standalone apps to ensure information provided to patients and providers is accurate and evidence-based. The final guidance was issued on October 20, 2026.",
+   "key_points_vi": [
+    "Cung cấp khung pháp lý rõ ràng cho các công ty dược khi phát triển, phân phối và dán nhãn các ứng dụng di động dùng kèm thuốc kê đơn.",
+    "Làm rõ thời điểm nội dung ứng dụng phải chịu các yêu cầu nộp hồ sơ của FDA và khi nào ứng dụng cần được đề cập trên nhãn chính thức của thuốc.",
+    "Ứng dụng kết nối với thiết bị y tế (như ứng dụng ghép nối với ống hít hen suyễn) thường nên được mô tả trên nhãn kê đơn chính thức do đóng vai trò trung tâm trong cách sử dụng thuốc.",
+    "Ứng dụng độc lập (như trình theo dõi triệu chứng, nhắc nhở liều dùng hoặc công cụ huấn luyện sức khỏe) nên xuất hiện trên nhãn kê đơn nếu công ty chứng minh được ứng dụng là thiết yếu cho việc sử dụng an toàn, hiệu quả hoặc mang lại lợi ích lâm sàng ý nghĩa.",
+    "Trong hầu hết các trường hợp, nội dung hiển thị cho người dùng bởi ứng dụng đi kèm sẽ được xử lý như tài liệu quảng cáo, tương tự cách FDA quản lý quảng cáo thuốc khác.",
+    "Đưa ra hướng dẫn cụ thể về những gì các công ty phải nộp cho FDA khi phân phối nội dung ứng dụng cho người dùng.",
+    "Phản ánh cam kết của FDA trong việc hiện đại hóa khung quy định để theo kịp công nghệ y tế kỹ thuật số phát triển nhanh chóng."
+   ],
+   "key_points_en": [
+    "Provides a clear framework for drug companies to develop, distribute, and label mobile apps used alongside prescription drugs.",
+    "Clarifies when app content is subject to FDA submission requirements and when an app should be mentioned on a drug's official label.",
+    "Apps connected to a medical device (such as an asthma inhaler app) generally should be described on the official prescribing label given their central role in medicine use.",
+    "Standalone apps (such as symptom trackers, dose reminders, or health coaching tools) should appear on the prescribing label if shown to be essential for safe and effective use or providing meaningful clinical benefit.",
+    "In most cases, content displayed to users by a companion app will be treated as promotional material, consistent with FDA drug advertising handling.",
+    "Provides specific guidance on what companies must submit to the FDA when distributing app content to users.",
+    "Reflects FDA's commitment to modernizing its regulatory framework to keep pace with rapidly evolving digital health technologies."
+   ],
+   "deadline": "2026-10-20",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "5c085347d2e5",
@@ -8249,15 +8846,33 @@
    "title": "M8 – Electronic Common Technical Document (eCTD)",
    "published": "2026-10-13",
    "excerpt": "M8 M8 – Electronic Common Technical Document (eCTD)",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [
+    "M8"
+   ],
+   "ai": true,
    "cluster_id": "e165b12f715b",
    "is_primary": true,
    "updated": "2026-12-08",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cập nhật về ICH M8 – Hồ sơ kỹ thuật chung điện tử (eCTD)",
+   "title_en": "Update on ICH M8 – Electronic Common Technical Document (eCTD)",
+   "summary_vi": "Thông tin cập nhật về tiến trình triển khai eCTD của ICH. Mặc dù eCTD v4.0 là phiên bản mới nhất, phiên bản v3.2.2 vẫn được duy trì để hỗ trợ quá trình chuyển đổi của người dùng.",
+   "summary_en": "Update on the progress of ICH eCTD implementation. While v4.0 is the latest version of the eCTD, v3.2.2 remains available to facilitate the transition period for users.",
+   "key_points_vi": [
+    "M8 tập trung phát triển và sửa đổi hướng dẫn eCTD v4.0.",
+    "Vẫn duy trì khả dụng phiên bản v3.2.2.",
+    "Nhóm công tác M8 chịu trách nhiệm bảo trì các tiêu chuẩn eCTD và Study Tagging File."
+   ],
+   "key_points_en": [
+    "M8 focuses on the development and revision of eCTD v4.0.",
+    "Version v3.2.2 remains available.",
+    "M8 working group is responsible for maintenance of eCTD and Study Tagging File specifications."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "fb364107bf73",
@@ -8269,15 +8884,33 @@
    "title": "M11 – Clinical electronic Structured Harmonised Protocol (CeSHarP)",
    "published": "2026-10-13",
    "excerpt": "M11 M11 – Clinical electronic Structured Harmonised Protocol (CeSHarP)",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "fb364107bf73",
-   "is_primary": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [
+    "M11"
+   ],
+   "ai": true,
+   "cluster_id": "81d1b4f7ab52",
+   "is_primary": false,
    "updated": "2026-12-08",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cập nhật về ICH M11 – Giao thức nghiên cứu lâm sàng điện tử có cấu trúc (CeSHarP)",
+   "title_en": "Update on ICH M11 – Clinical electronic Structured Harmonised Protocol (CeSHarP)",
+   "summary_vi": "ICH thông báo về tình trạng hướng dẫn M11, nhằm cung cấp tiêu chuẩn hóa cho các giao thức nghiên cứu lâm sàng điện tử. Hướng dẫn bao gồm một mẫu (template) và các đặc tính kỹ thuật để trao đổi dữ liệu điện tử, hiện đang thực hiện vòng tham vấn công chúng thứ hai.",
+   "summary_en": "ICH provides an update on the M11 guideline, aimed at standardizing clinical electronic protocols. The guideline includes a template and technical specifications for electronic data exchange and is currently undergoing its second round of public consultation.",
+   "key_points_vi": [
+    "Hướng dẫn thiết lập cấu trúc và nội dung chuẩn cho giao thức lâm sàng.",
+    "Bao gồm Template và Technical Specification.",
+    "Đang thực hiện vòng tham vấn công chúng thứ hai."
+   ],
+   "key_points_en": [
+    "Guideline establishes a standardized structure and content for clinical protocols.",
+    "Includes a template and technical specifications.",
+    "Currently entering the second round of public consultation."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "f3e7d85733d3",
@@ -8289,15 +8922,31 @@
    "title": "Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers",
    "published": "2026-10-09",
    "excerpt": "Biosimilars Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers Final 10/9/2026",
-   "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "f3e7d85733d3",
    "is_primary": true,
    "updated": "2026-10-13",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn của FDA về thay đổi sản xuất sau phê duyệt đối với thuốc sinh học tương tự",
+   "title_en": "FDA Guidance on Postapproval Manufacturing Changes to Biosimilar Products",
+   "summary_vi": "FDA ban hành hướng dẫn cuối cùng nhằm giải đáp các câu hỏi thường gặp về những thay đổi trong quá trình sản xuất sau khi đã được cấp phép đối với các thuốc sinh học tương tự (biosimilars) và thuốc sinh học tương tự có khả năng thay thế.",
+   "summary_en": "The FDA issued final guidance addressing commonly asked questions regarding postapproval manufacturing changes for biosimilar and interchangeable biosimilar products licensed under the PHS Act.",
+   "key_points_vi": [
+    "Hướng dẫn áp dụng cho thuốc sinh học tương tự được cấp phép theo PHS Act.",
+    "Giải đáp các thắc mắc về quy trình thay đổi sản xuất sau phê duyệt.",
+    "Chính thức hóa dự thảo hướng dẫn từ tháng 7/2024."
+   ],
+   "key_points_en": [
+    "Applies to biosimilars licensed under the PHS Act.",
+    "Addresses questions regarding postapproval manufacturing changes.",
+    "Finalizes the draft guidance from July 2024."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6b8d49ab61ec",
@@ -9155,15 +9804,33 @@
    "title": "M7 Addendum – Risk Assessment and Control of Nitrosamine Impurities",
    "published": "2026-10-06",
    "excerpt": "M7 Addendum M7 Addendum – Risk Assessment and Control of Nitrosamine Impurities",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 3,
+   "guideline_codes": [
+    "M7"
+   ],
+   "ai": true,
    "cluster_id": "57513ff1f1d7",
    "is_primary": true,
    "updated": "2026-12-10",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "ICH phát triển phụ lục M7 về kiểm soát tạp chất Nitrosamine",
+   "title_en": "ICH Developing M7 Addendum on Nitrosamine Impurities",
+   "summary_vi": "ICH thành lập tiểu ban để xây dựng phụ lục cho hướng dẫn M7 hiện có, tập trung vào đánh giá an toàn và thiết lập các biện pháp kiểm soát phù hợp đối với tạp chất Nitrosamine có khả năng gây đột biến.",
+   "summary_en": "The ICH established a sub-group to develop an addendum to the M7 guideline, focusing on safety assessment and the establishment of appropriate controls for nitrosamine impurities.",
+   "key_points_vi": [
+    "Mở rộng hướng dẫn M7 về đánh giá tạp chất gây đột biến.",
+    "Tập trung đặc biệt vào tạp chất Nitrosamine.",
+    "Được phê duyệt bởi Đại hội đồng ICH từ tháng 6/2024."
+   ],
+   "key_points_en": [
+    "Extends the M7 guideline on mutagenic impurities.",
+    "Focuses specifically on nitrosamine impurities.",
+    "Endorsed by the ICH Assembly in June 2024."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "1b701a891a87",
@@ -9223,14 +9890,53 @@
    "title": "ICH Training Library Sees Addition of New Materials Covering 11 Harmonised Guidelines",
    "published": "2026-10-06",
    "excerpt": "ICH has recently published newly developed training materials for four ICH harmonised guidelines, a two-guideline Q&A, and the principles and concepts governing a group of five ICH Quality Guidelines. The post ICH Training Library Sees Addition of New Materials Covering 11 Harmonised Guidelines appeared first on ICH .",
-   "category": "Guideline/Guidance mới",
+   "category": "Tin khác",
    "status": "Không áp dụng",
-   "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "e1d5c7e17bc3",
-   "is_primary": true,
-   "date_checked": true
+   "importance": 1,
+   "guideline_codes": [
+    "E14/S7B",
+    "E6(R3)",
+    "M11",
+    "M13B",
+    "M15",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q8",
+    "Q9"
+   ],
+   "ai": true,
+   "cluster_id": "81d1b4f7ab52",
+   "is_primary": false,
+   "date_checked": true,
+   "title_vi": "Thư viện đào tạo ICH bổ sung tài liệu mới cho 11 hướng dẫn hài hòa",
+   "title_en": "ICH Training Library Sees Addition of New Materials Covering 11 Harmonised Guidelines",
+   "summary_vi": "Hội đồng Quốc tế về Hòa hợp (ICH) vừa công bố các tài liệu đào tạo mới được phát triển từ tháng 7 đến tháng 9 năm 2026 cho 4 hướng dẫn hài hòa, 1 bộ câu hỏi đáp (Q&A) gồm 2 hướng dẫn, và các nguyên tắc, khái niệm chi phối nhóm 5 Hướng dẫn Chất lượng ICH. Các tài liệu đào tạo bao gồm từ bài thuyết trình tổng quan đến các gói đào tạo nhiều module có video và bản ghi chép. Việc bổ sung này nhằm mục đích hỗ trợ quá trình triển khai hài hòa toàn cầu các hướng dẫn của ICH. Văn bản thuộc trạng thái Không áp dụng do đây là thông báo tin tức về tài liệu đào tạo chứ không phải văn bản quy phạm pháp luật hay hướng dẫn kỹ thuật mới có hiệu lực ràng buộc.",
+   "summary_en": "The International Council for Harmonisation (ICH) has published newly developed training materials from July through September 2026 covering four harmonised guidelines, a two-guideline Q&A, and the principles and concepts governing a group of five ICH Quality Guidelines. Training materials range from overview presentations to multi-module training packages with videos and transcripts. This addition aims to support globally harmonised implementation of ICH guidelines. The document status is Not Applicable as this is a news announcement regarding training materials rather than a new binding regulatory text or technical guideline.",
+   "key_points_vi": [
+    "ICH đã công bố các tài liệu đào tạo mới từ tháng 7 đến tháng 9 năm 2026 cho 11 hướng dẫn hài hòa.",
+    "Bổ sung Module 3 về Quản trị dữ liệu gồm 6 tiểu module thuộc ICH E6(R3) Good Clinical Practice (GCP), xuất bản tháng 10 năm 2026.",
+    "Bổ sung Module 5 về Hồ sơ thiết yếu gồm 2 tiểu module thuộc ICH E6(R3) GCP, xuất bản tháng 9 năm 2026.",
+    "Công bố bài thuyết trình Step 4 cho ICH E14/S7B Q&As (R1) về đánh giá khoảng QT/QTc lâm sàng và phi lâm sàng vào tháng 9 năm 2026.",
+    "Xuất bản 10 module đào tạo mới cho ICH M11 Clinical electronic Structured harmonised Protocol (CeSHarP) vào tháng 9 năm 2026.",
+    "Công bố bài thuyết trình Step 4 cho ICH M13B về Tương đương sinh học cho các dạng bào chế rắn uống giải phóng tức thời vào tháng 7 năm 2026.",
+    "Xuất bản Module 1 gồm bảng đánh giá mẫu cho ICH M15 Nguyên tắc chung về Phát triển thuốc dựa trên mô hình (MIDD) vào tháng 7 năm 2026.",
+    "Xuất bản 4 bài học đầu tiên (Lesson 1 đến 4) về các nguyên tắc và khái niệm chi phối nhóm Hướng dẫn Chất lượng ICH (Q8 đến Q12) vào tháng 10 năm 2026."
+   ],
+   "key_points_en": [
+    "ICH published newly developed training materials from July through September 2026 covering 11 harmonised guidelines.",
+    "Added Module 3 on Data Governance comprising six sub-modules under ICH E6(R3) Good Clinical Practice (GCP), published in October 2026.",
+    "Added Module 5 on Essential Records comprising two sub-modules under ICH E6(R3) GCP, published in September 2026.",
+    "Published the Step 4 Presentation for ICH E14/S7B Q&As (R1) on clinical and nonclinical QT/QTc interval evaluation in September 2026.",
+    "Released ten new training modules for ICH M11 Clinical electronic Structured harmonised Protocol (CeSHarP) in September 2026.",
+    "Published the Step 4 Presentation for ICH M13B on Bioequivalence for Immediate-release Solid Oral Dosage Forms in July 2026.",
+    "Released Module 1 featuring an Assessment Table example for ICH M15 General Principles for Model-Informed Drug Development in July 2026.",
+    "Published the first four lessons (Lesson 1 to 4) on principles and concepts governing the subset of ICH Quality Guidelines (Q8 to Q12) in October 2026."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "3b1d46f81a14",
@@ -9242,14 +9948,36 @@
    "title": "WHO PQT launches eCTD submissions through the ePQS Portal",
    "published": "2026-10-01",
    "excerpt": "WHO PQT launches eCTD submissions through the ePQS Portal glajman@gmail.com Thu, 10/01/2026 - 21:55 1 October, 2026 - 08:00 (CEST) The WHO Prequalification Unit (PQT) has launched eCTD submission capability through the ePQS Portal. The eCTD is a globally harmonized format for electronic regulatory submissions that will improve dossier lifecycle management and streamline the assessment process. PQT is implementing the transition in phases, with voluntary adoption currently underway and mandatory eCTD submission for all new applications starting on 30 September 2027 . Guidance documents, technical specifications, FAQs, and training materials are available to support applicants in the transition to eCTD.",
-   "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3b1d46f81a14",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO PQT triển khai nộp hồ sơ eCTD thông qua cổng thông tin ePQS",
+   "title_en": "WHO PQT launches eCTD submissions through the ePQS Portal",
+   "summary_vi": "Đơn vị Tiền thẩm định của WHO (WHO PQT) đã chính thức triển khai khả năng nộp hồ sơ đăng ký thuốc theo định dạng eCTD qua cổng thông tin ePQS. eCTD là định dạng chuẩn hóa toàn cầu giúp cải thiện quản lý vòng đời hồ sơ và đơn giản hóa quá trình đánh giá. Việc chuyển đổi được thực hiện theo từng giai đoạn, bắt đầu bằng giai đoạn tự nguyện hiện nay. WHO sẽ yêu cầu bắt buộc nộp hồ sơ eCTD cho tất cả các hồ sơ đăng ký mới kể từ ngày 30 tháng 9 năm 2027. Các tài liệu hướng dẫn, thông số kỹ thuật và tài liệu đào tạo đã được cung cấp để hỗ trợ nhà sản xuất.",
+   "summary_en": "The WHO Prequalification Unit (PQT) has launched eCTD submission capability through the ePQS Portal. The eCTD is a globally harmonized format for electronic regulatory submissions that will improve dossier lifecycle management and streamline the assessment process. PQT is implementing the transition in phases, with voluntary adoption currently underway. Mandatory eCTD submission for all new applications will commence on 30 September 2027. Guidance documents, technical specifications, and training materials are available to support applicants during this transition.",
+   "key_points_vi": [
+    "WHO PQT chính thức hỗ trợ nộp hồ sơ đăng ký qua định dạng eCTD trên cổng ePQS.",
+    "eCTD giúp chuẩn hóa quy trình nộp hồ sơ, cải thiện quản lý vòng đời và tăng tốc độ đánh giá.",
+    "Giai đoạn nộp hồ sơ eCTD tự nguyện bắt đầu từ ngày 01/10/2026.",
+    "Việc nộp hồ sơ eCTD sẽ trở thành quy định bắt buộc đối với tất cả các hồ sơ mới từ 30/09/2027.",
+    "WHO cung cấp bộ tài liệu kỹ thuật, hướng dẫn và các câu hỏi thường gặp (FAQs) để hỗ trợ quá trình chuyển đổi."
+   ],
+   "key_points_en": [
+    "WHO PQT has officially enabled eCTD submission capability via the ePQS Portal.",
+    "eCTD serves as a globally harmonized format to enhance dossier lifecycle management and streamline assessment.",
+    "Voluntary eCTD submission phase is effective as of 01 October 2026.",
+    "Mandatory eCTD submission will be enforced for all new applications starting 30 September 2027.",
+    "Technical guidance, specifications, and training materials are provided to assist applicants with the transition."
+   ],
+   "deadline": "2027-09-30",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "d08be628812f",
@@ -9314,12 +10042,20 @@
    "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "f08a4c961d02",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Thu hồi Giấy chứng nhận kinh doanh dược của Công ty CP Eplus Research",
+   "title_en": "Revocation of Pharmaceutical Business Certificate of Eplus Research JSC",
+   "summary_vi": "Cục Quản lý Dược thực hiện thu hồi Giấy chứng nhận kinh doanh dược đối với Công ty Cổ phần Eplus Research.",
+   "summary_en": "The Drug Administration of Vietnam (DAV) revoked the pharmaceutical business certificate of Eplus Research JSC.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "dfd156bb0d5c",
@@ -9333,12 +10069,20 @@
    "excerpt": "Nguồn: http://soytequangninh.gov.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "dfd156bb0d5c",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Quyết định thu hồi Giấy đăng ký lưu hành thuốc tại Việt Nam",
+   "title_en": "Decision on Revocation of Drug Registration Certificates in Vietnam",
+   "summary_vi": "Cục Quản lý Dược ban hành quyết định thu hồi Giấy đăng ký lưu hành đối với các thuốc đã được cấp phép tại Việt Nam.",
+   "summary_en": "The Drug Administration of Vietnam (DAV) issued a decision to revoke the drug registration certificates for several previously authorized drugs.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "0661069092bc",
@@ -9408,16 +10152,44 @@
    "published": "2026-09-18",
    "excerpt": "ICH has published the updated ICH E14/S7B Questions & Answers (R1) to provide clarifications related to the clinical and nonclinical assessment of QT/QTc prolongation and proarrhythmic risk. The post Revised Q&As for ICH E14 and ICH S7B Provide Updated Implementation Support appeared first on ICH .",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [
     "E14",
     "S7B"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "7e46343cd24c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cập nhật Q&A cho ICH E14 và ICH S7B cung cấp hỗ trợ triển khai mới nhất",
+   "title_en": "Revised Q&As for ICH E14 and ICH S7B Provide Updated Implementation Support",
+   "summary_vi": "ICH đã công bố tài liệu Hỏi & Đáp ICH E14/S7B (R1) kết hợp và cập nhật nhằm cung cấp các làm rõ liên quan đến đánh giá lâm sàng và phi lâm sàng về việc kéo dài khoảng QT/QTc và nguy cơ gây loạn nhịp tim. Tài liệu mới này đại diện cho tập hợp các câu hỏi và câu trả lời được cập nhật, thay thế phiên bản kết hợp trước đó được xuất bản vào năm 2022. Tài liệu Q&A này bổ sung cho các hướng dẫn ICH E14 và ICH S7B với các làm rõ về phương pháp điện tâm đồ, thiết kế nghiên cứu, sử dụng mô hình nồng độ-đáp ứng, và các thực hành tốt nhất cho nghiên cứu phi lâm sàng in vitro và in vivo. Văn bản này mang trạng thái chính thức (Final) được công bố vào ngày 18 tháng 9 năm 2026. Các tài liệu Q&A của ICH đóng vai trò là văn bản đi kèm nhằm hài hòa hóa việc thực hiện toàn cầu bởi các cơ quan quản lý và ngành công nghiệp dược phẩm.",
+   "summary_en": "ICH has published the combined and updated ICH E14/S7B Questions & Answers (R1) to provide clarifications related to the clinical and nonclinical assessment of QT/QTc prolongation and proarrhythmic risk. The new document represents an updated set of questions and answers that replaces the last combined version published in 2022. This Q&A document complements the ICH E14 and ICH S7B guidelines with clarifications related to several areas, including electrocardiogram methodology, study design, use of concentration response-modeling, best practices for in vitro and in vivo non-clinical studies, and others. This document is in Final status, published on 18 September 2026. ICH Q&As are companion documents intended to harmonise global implementation by regulatory authorities and industry.",
+   "key_points_vi": [
+    "ICH đã công bố tài liệu Hỏi & Đáp kết hợp và cập nhật ICH E14/S7B (R1) vào ngày 18 tháng 9 năm 2026.",
+    "Tài liệu mới này thay thế phiên bản kết hợp trước đó từng được xuất bản vào năm 2022.",
+    "Cung cấp các làm rõ quan trọng liên quan đến việc đánh giá lâm sàng và phi lâm sàng về kéo dài khoảng QT/QTc và nguy cơ gây loạn nhịp.",
+    "Bao gồm hướng dẫn chi tiết về phương pháp điện tâm đồ và thiết kế nghiên cứu lâm sàng.",
+    "Làm rõ việc sử dụng mô hình nồng độ-đáp ứng (concentration-response modeling) trong đánh giá.",
+    "Đưa ra các thực hành tốt nhất (best practices) đối với các nghiên cứu phi lâm sàng in vitro và in vivo.",
+    "Đóng vai trò là tài liệu đi kèm (companion document) sử dụng song song với các hướng dẫn đã được hài hòa hóa ICH E14 và ICH S7B.",
+    "Hỗ trợ cải thiện việc bảo vệ bệnh nhân khỏi các tác dụng phụ trên tim mạch của các loại thuốc mới."
+   ],
+   "key_points_en": [
+    "ICH published the combined and updated ICH E14/S7B Questions & Answers (R1) on 18 September 2026.",
+    "This new document replaces the previous combined version published in 2022.",
+    "Provides essential clarifications related to the clinical and nonclinical assessment of QT/QTc prolongation and proarrhythmic risk.",
+    "Includes guidance on electrocardiogram methodology and clinical study design.",
+    "Clarifies the use of concentration-response modeling in evaluations.",
+    "Outlines best practices for in vitro and in vivo nonclinical studies.",
+    "Serves as companion documents to be used alongside the harmonized ICH E14 and ICH S7B guidelines.",
+    "Supports improved patient protection from cardiac adverse effects of new medicines."
+   ],
+   "deadline": "2026-09-18",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "af62595a5cfc",
@@ -9468,14 +10240,38 @@
    "title": "ICH and ISoP Sign MOU to Advance Global Awareness and Adoption of Harmonised Pharmacovigilance Requirements",
    "published": "2026-09-02",
    "excerpt": "ICH and ISoP have signed a Memorandum of Understanding to formalise their strategic collaboration to strengthen global awareness, recognition and adoption of ICH Guidelines, with a focus on pharmacovigilance, medication safety and MedDRA. The post ICH and ISoP Sign MOU to Advance Global Awareness and Adoption of Harmonised Pharmacovigilance Requirements appeared first on ICH .",
-   "category": "Guideline/Guidance mới",
+   "category": "Tin khác",
    "status": "Không áp dụng",
-   "importance": 3,
+   "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "892473235ca8",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "ICH và ISoP ký kết Bản ghi nhớ nhằm thúc đẩy nhận thức và áp dụng toàn cầu các yêu cầu cảnh giác dược hài hòa",
+   "title_en": "ICH and ISoP Sign MOU to Advance Global Awareness and Adoption of Harmonised Pharmacovigilance Requirements",
+   "summary_vi": "Hội đồng Quốc tế về Hài hòa các Yêu cầu Kỹ thuật đối với Dược phẩm dùng cho Người (ICH) và Hiệp hội Cảnh giác dược Quốc tế (ISoP) đã ký kết Bản ghi nhớ (MoU) nhằm chính thức hóa sự hợp tác chiến lược giữa hai bên. Thỏa thuận này tập trung vào việc tăng cường nhận thức, sự công nhận và áp dụng toàn cầu các Hướng dẫn của ICH, với trọng tâm là lĩnh vực cảnh giác dược, an toàn thuốc và thuật ngữ y tế chuẩn hóa MedDRA. Hai tổ chức sẽ phối hợp thúc đẩy giáo dục, trao đổi khoa học và các hoạt động truyền thông mục tiêu để hỗ trợ thực hiện nhất quán các tiêu chuẩn này. Văn bản được công bố vào ngày 02/09/2026 và không quy định hạn nộp góp ý cụ thể do đây là thông báo hợp tác chiến lược.",
+   "summary_en": "The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) and the International Society of Pharmacovigilance (ISoP) have signed a Memorandum of Understanding (MoU) to formalise their strategic collaboration. The agreement focuses on strengthening global awareness, recognition, and adoption of ICH Guidelines, with a primary emphasis on pharmacovigilance, medication safety, and the standardized medical terminology MedDRA. Both organizations will collaborate through education, scientific exchange, and targeted outreach activities to support consistent implementation of these standards. The agreement was announced on September 2, 2026, and does not specify a public consultation deadline as it represents a strategic partnership announcement.",
+   "key_points_vi": [
+    "ICH và ISoP chính thức ký kết Bản ghi nhớ (MoU) để củng cố sự hợp tác chiến lược toàn cầu.",
+    "Trọng tâm hợp tác là nâng cao nhận thức, sự công nhận và áp dụng các Hướng dẫn An toàn của ICH, đặc biệt về cảnh giác dược và an toàn thuốc.",
+    "Thỏa thuận nhấn mạnh việc thúc đẩy sử dụng và hiểu biết về MedDRA, thuật ngữ y tế quốc tế chuẩn hóa do ICH sản xuất.",
+    "Hai tổ chức sẽ phối hợp thực hiện các chương trình giáo dục, hội họp khoa học, hội thảo trực tuyến và hoạt động truyền thông mục tiêu.",
+    "Hợp tác nhằm giải quyết các vấn đề về sai sót dùng thuốc và báo cáo sự cố bất lợi nhanh chóng (expedited adverse event reporting).",
+    "Thỏa thuận phản ánh cam kết chung trong việc xây dựng năng lực và hỗ trợ các bên liên quan trên toàn cầu áp dụng cách tiếp cận hài hòa về an toàn thuốc."
+   ],
+   "key_points_en": [
+    "ICH and ISoP officially signed a Memorandum of Understanding (MoU) to strengthen global strategic collaboration.",
+    "The collaboration focuses on enhancing awareness, recognition, and adoption of ICH Safety Guidelines, specifically regarding pharmacovigilance and medication safety.",
+    "The agreement emphasizes promoting the use and understanding of MedDRA, the standardized international medical terminology produced by ICH.",
+    "Both organizations will coordinate through educational programs, scientific meetings, webinars, and targeted outreach activities.",
+    "The partnership aims to address medication errors and expedited adverse event reporting.",
+    "The agreement reflects a shared commitment to capacity building and supporting stakeholders worldwide in applying harmonized approaches to medicine safety."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "34e510483f85",
@@ -9537,14 +10333,36 @@
    "title": "MedDRA Version 29.1 Released in English",
    "published": "2026-09-01",
    "excerpt": "MedDRA Version 29.1 was released today in English. All 26 language translations will be available on 15 September 2026. The post MedDRA Version 29.1 Released in English appeared first on ICH .",
-   "category": "Guideline/Guidance mới",
+   "category": "Tin khác",
    "status": "Không áp dụng",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "4d4be5c77b72",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Phát hành MedDRA Phiên bản 29.1 bằng tiếng Anh",
+   "title_en": "MedDRA Version 29.1 Released in English",
+   "summary_vi": "Tổ chức ICH đã công bố phát hành MedDRA Phiên bản 29.1 bằng tiếng Anh vào ngày 01 tháng 9 năm 2026. Tất cả 26 bản dịch ngôn ngữ khác sẽ chính thức có sẵn vào ngày 15 tháng 9 năm 2026. MedDRA là công cụ quan trọng được sử dụng cho việc đăng ký, lập tài liệu và giám sát an toàn các sản phẩm y tế trước và sau khi được cấp phép lưu hành. Phạm vi sản phẩm bao gồm dược phẩm, vaccine và sản phẩm kết hợp thuốc - thiết bị. Văn bản này thuộc dạng thông báo phát hành định kỳ từ ICH MSSO.",
+   "summary_en": "The ICH has announced the release of MedDRA Version 29.1 in English on September 1, 2026. All 26 language translations will be officially available on September 15, 2026. MedDRA is a powerful tool used for the registration, documentation, and safety monitoring of medical products before and after authorization. Covered products include pharmaceuticals, vaccines, and drug-device combination products. This document is a routine release notice from the ICH MSSO.",
+   "key_points_vi": [
+    "MedDRA Phiên bản 29.1 bằng tiếng Anh chính thức được phát hành vào ngày 01 tháng 9 năm 2026.",
+    "Tất cả 26 bản dịch ngôn ngữ sẽ có mặt vào ngày 15 tháng 9 năm 2026.",
+    "MedDRA phục vụ cho công tác đăng ký, lập tài liệu và giám sát an toàn sản phẩm y tế trước và sau khi phê duyệt.",
+    "Phạm vi sản phẩm bao gồm dược phẩm, vaccine và sản phẩm kết hợp thuốc - thiết bị.",
+    "MedDRA được cập nhật hai lần mỗi năm bởi Tổ chức Dịch vụ Hỗ trợ và Bảo trì MedDRA của ICH (MSSO)."
+   ],
+   "key_points_en": [
+    "MedDRA Version 29.1 in English was officially released on September 1, 2026.",
+    "All 26 language translations will be available on September 15, 2026.",
+    "MedDRA is used for the registration, documentation, and safety monitoring of medical products pre- and post-authorization.",
+    "Products within the scope include pharmaceuticals, vaccines, and drug-device combination products.",
+    "MedDRA is updated twice a year by the ICH MedDRA Maintenance and Support Services Organisation (MSSO)."
+   ],
+   "deadline": "2026-09-15",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "44cbee5068d5",
@@ -9556,14 +10374,43 @@
    "title": "2026 Joint UNICEF, UNFPA and WHO Meeting with Manufacturers and Suppliers",
    "published": "2026-08-28",
    "excerpt": "2026 Joint UNICEF, UNFPA and WHO Meeting with Manufacturers and Suppliers glajman@gmail.com Fri, 08/28/2026 - 17:34 9 - 12 November, 2026 - 08:00 - 08:00 (CET) WHO Academy, Lyon, France | 9-12 November 2026 (Update) Following the Joint UNICEF/UNFPA/WHO Meeting , presentations and supporting documents shared during the sessions are now available below for consultation and download. We thank all participants and speakers for their valuable contributions to the meeting. The meeting report is currently being finalized and will be published on this page shortly. The report will provide an overview of the key discussions, outcomes and recommendations from the meeting, serving as a reference for participants and stakeholders. We invite you to visit this page regularly for updates and access to the final report once available. 1. The conference presentations: (Attached files below) 2. The link to official photos: https://multimedia.who.int/Share/rv34l5v438xbkuo226ncrp88q87tsjun?FR_=1&W=1460&H=803 3. The survey: https://forms.cloud.microsoft/pages/responsepage.aspx?id=t8AQ9iS9OUuBCz3CgK-1kBLaFvtwXElDjrW5s83NdINUM1lLUkpNTzBPV0s3V0E5T0hRRE5RSUNIRS4u&route=shorturl Attached files Name Conference presentations day3.zip Document Conference presentations day3.zip Name Conference presentations day2.zip Document Conference presentations day2.zip Name Conference presentations day1.zip Document Conference presentations day1.zip Name Conference presentations day4.zip Document Conference presenta",
-   "category": "Dự thảo lấy ý kiến",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "44cbee5068d5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hội nghị thường niên năm 2026 giữa UNICEF, UNFPA, WHO và các nhà sản xuất, nhà cung cấp",
+   "title_en": "2026 Joint UNICEF, UNFPA and WHO Meeting with Manufacturers and Suppliers",
+   "summary_vi": "Hội nghị thường niên năm 2026 giữa UNICEF, UNFPA và WHO phối hợp cùng các nhà sản xuất và nhà cung cấp diễn ra từ ngày 9 đến 12 tháng 11 năm 2026 tại Học viện WHO ở Lyon, Pháp với chủ đề xây dựng thị trường y tế kiên cường: đổi mới, chuyển đổi quy định và quan hệ đối tác. Sự kiện kết hợp trực tiếp và trực tuyến này thu hút các nhà sản xuất, cơ quan quản lý, tổ chức mua sắm và đối tác kỹ thuật để thảo luận về ưu tiên y tế công cộng, chất lượng, tiền thẩm định (prequalification), quy định, mua sắm và chuỗi cung ứng. Báo cáo hội nghị tổng hợp các tiến trình thảo luận, tài liệu trình bày, các phiên chuyên đề về thuốc, thiết bị y tế, vaccine, sản phẩm kiểm soát véc-tơ và các cơ chế hỗ trợ mua sắm quốc tế. Các tài liệu, bản trình bày và báo cáo chi tiết hiện đã được công bố chính thức trên cổng thông tin của WHO để các bên liên quan tham khảo.",
+   "summary_en": "The 2026 Joint UNICEF, UNFPA and WHO Meeting with Manufacturers and Suppliers was held from 9 to 12 November 2026 at the WHO Academy in Lyon, France, under the theme building resilient health markets: innovation, regulatory transformation and partnerships. This hybrid event brought together manufacturers, suppliers, UN agencies, regulators, procurement organizations and technical partners for dialogue on public-health priorities, quality, prequalification, regulation, procurement, innovation and resilient supply. The meeting report compiles key discussions, outcomes, presentations, and specialized parallel sessions covering medicines, medical devices, in vitro diagnostics, vaccines, vector control products, and procurement mechanisms. Conference presentations, photographs, and related documentation are published on the WHO website for stakeholder consultation.",
+   "key_points_vi": [
+    "Hội nghị diễn ra từ ngày 9 đến 12 tháng 11 năm 2026 tại Học viện WHO, Lyon, Pháp, tập trung vào chủ đề xây dựng thị trường y tế kiên cường, đổi mới và chuyển đổi quy định.",
+    "Các phiên toàn thể tập trung vào bối cảnh chiến lược toàn cầu, đẩy nhanh tiếp cận thuốc trẻ em (GAP-f và PADO), và mở rộng khả năng tiếp cận công bằng thông qua hỗ trợ sản xuất và chính sách sản phẩm của WHO (PAM).",
+    "Cập nhật về tiền thẩm định thuốc (PQT-MED) cho thấy việc mở rộng sang các lĩnh vực ưu tiên mới như tiểu đường, rối loạn sử dụng chất, ung thư nhi khoa và thuốc liều lượng mới, đồng thời chuẩn bị cập nhật các hướng dẫn về thử nghiệm tương đương sinh học vào năm 2027.",
+    "Lộ trình nộp hồ sơ điện tử qua cổng ePQS đang bắt buộc đối với hoạt động đăng ký, và yêu cầu nộp hồ sơ định dạng eCTD sẽ bắt buộc cho sản phẩm mới từ ngày 30 tháng 9 năm 2027.",
+    "Cập nhật về đánh giá thiết bị y tế và chẩn đoán in vitro (IVD) bao gồm việc áp dụng các phiên bản hướng dẫn thay đổi mới (PQDx 121 và PQDx 119) từ ngày 1 tháng 1 năm 2027.",
+    "Hoạt động kiểm tra tiền thẩm định (INS) tiếp tục chuyển dịch sang mô hình đánh giá dựa trên rủi ro và dựa vào sự tin cậy (reliance), ghi nhận 114 cuộc thanh tra thực tế và 48 đánh giá hồ sơ bàn giấy trong năm 2026.",
+    "Các cơ quan mua sắm như UNICEF và UNFPA đưa ra các yêu cầu đảm bảo chất lượng và Chiến lược bền vững mới, đồng thời kêu gọi cải thiện dự báo nhu cầu và giảm thời gian giao hàng.",
+    "Toàn bộ tài liệu hội nghị, bản trình bày của các ngày và báo cáo chính thức đã được cung cấp để các bên tham khảo và tải về trên trang thông tin của WHO."
+   ],
+   "key_points_en": [
+    "The meeting took place from 9 to 12 November 2026 at the WHO Academy in Lyon, France, focusing on building resilient health markets, innovation, and regulatory transformation.",
+    "Plenary sessions addressed strategic global contexts, accelerating pediatric medicines through GAP-f and PADO, and strengthening equitable access via WHO Product Policies, Access and Manufacturing Support (PAM).",
+    "Medicines prequalification updates highlighted expansion into new priority areas such as diabetes, substance use disorders, and childhood cancer, along with upcoming bioequivalence guideline updates in 2027.",
+    "Digital submission mandates via the ePQS portal are in effect, with eCTD formatting becoming mandatory for new product applications starting 30 September 2027.",
+    "Updates on in vitro diagnostics (IVDs) and medical devices include the mandatory adoption of updated change-related guidance documents (PQDx 121 and PQDx 119) from 1 January 2027.",
+    "Inspection services (INS) highlighted a transition towards risk-based and reliance-oriented models, reporting 114 on-site inspections and 48 desk assessments in 2026.",
+    "Procurement agencies including UNICEF and UNFPA outlined new quality assurance requirements and sustainability strategies, emphasizing improved demand forecasting and reduced lead times.",
+    "Conference presentations, daily session files, and the official meeting report are made available for consultation and download on the WHO web portal."
+   ],
+   "deadline": "2027-09-30",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://extranet.who.int/prequal/sites/default/files/media_document/2026_Joint_Meeting_Report_vf.pdf",
+   "has_deep": true
   },
   {
    "id": "f46568104bca",
@@ -9659,14 +10506,38 @@
    "published": "2026-08-14",
    "excerpt": "Pharmaceutical Quality; Chemistry, Manufacturing, and Controls (CMC) Container Closure Systems for Human Drugs and Biological Products Draft 8/14/2026",
    "category": "Dự thảo lấy ý kiến",
-   "status": "Không áp dụng",
+   "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "811f0bd5581a",
    "is_primary": true,
    "updated": "2026-08-18",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hệ thống nắp nút bao bì cho thuốc người và sản phẩm sinh học",
+   "title_en": "Container Closure Systems for Human Drugs and Biological Products",
+   "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) công bố bản dự thảo hướng dẫn dành cho ngành công nghiệp mang tiêu đề \"Hệ thống nắp nút bao bì cho thuốc người và sản phẩm sinh học\". Văn bản này cung cấp các nguyên tắc chỉ đạo để đánh giá chất lượng của hệ thống nắp nút bao bì (CCS) dùng để đóng gói thuốc và sản phẩm sinh học dùng cho người. Phạm vi áp dụng bao gồm cả các CCS đóng vai trò là bộ phận thiết bị của sản phẩm kết hợp (combination products) và CCS dùng để đóng gói các bộ phận dược phẩm hoặc sinh học của sản phẩm kết hợp. Đây là tài liệu dạng dự thảo dưới số Docket FDA-2026-D-7957 được ban hành vào ngày 14/08/2026. Các bên liên quan có thể nộp ý kiến đóng góp trực tuyến hoặc bằng văn bản vào bất kỳ thời điểm nào theo quy định.",
+   "summary_en": "The U.S. Food and Drug Administration (FDA) is announcing the availability of a draft guidance for industry entitled \"Container Closure Systems for Human Drugs and Biological Products.\" This document provides guiding principles for evaluating the quality of container closure systems (CCSs) used to package drugs and biological products for human use. The scope includes CCSs that are also device constituent parts of combination products and CCSs used to package the drug or biological product constituent parts of combination products. This is a draft document under Docket Number FDA-2026-D-7957 issued on August 14, 2026. Interested parties can submit online or written comments at any time in accordance with regulations.",
+   "key_points_vi": [
+    "FDA ban hành bản dự thảo hướng dẫn mới về hệ thống nắp nút bao bì (CCS) cho thuốc người và sản phẩm sinh học.",
+    "Tài liệu cung cấp các nguyên tắc chỉ đạo nhằm đánh giá chất lượng của CCS trong quá trình đóng gói dược phẩm và sinh học.",
+    "Phạm vi áp dụng mở rộng đến các CCS là bộ phận thiết bị của sản phẩm kết hợp cũng như các CCS dùng cho thành phần dược phẩm hoặc sinh học trong sản phẩm kết hợp.",
+    "Văn bản được quản lý dưới số Docket: FDA-2026-D-7957.",
+    "Cơ quan ban hành hướng dẫn là Trung tâm Nghiên cứu và Đánh giá Thuốc (CDER) và Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER).",
+    "Doanh nghiệp và các bên liên quan có thể nộp ý kiến đóng góp trực tuyến hoặc gửi thư qua đường bưu điện đến Dockets Management bất cứ lúc nào."
+   ],
+   "key_points_en": [
+    "The FDA has issued a new draft guidance on container closure systems (CCSs) for human drugs and biological products.",
+    "The document provides guiding principles for evaluating the quality of CCSs used in packaging pharmaceutical and biological products.",
+    "The scope extends to CCSs that serve as device constituent parts of combination products and CCSs used for drug or biological product components of combination products.",
+    "The document is managed under Docket Number: FDA-2026-D-7957.",
+    "The guidance is issued by the Center for Drug Evaluation and Research (CDER) and the Center for Biologics Evaluation and Research (CBER).",
+    "Industry and interested parties can submit online or written comments to Dockets Management at any time."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "a0dfe22fe323",
@@ -9717,15 +10588,41 @@
    "published": "2026-07-30",
    "excerpt": "The ICH M8: Electronic Common Technical Document (eCTD) Implementation Working Group has issued updates to multiple support materials for eCTD v4.0: the Implementation Guide Package, the Controlled Vocabulary Package and the Q&A document. The post Updated Support Package Published for ICH M8: Electronic Common Technical Document (eCTD) appeared first on ICH .",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [
     "M8"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3e2ed60de101",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cập nhật gói hỗ trợ cho ICH M8: Hồ sơ kỹ thuật chung điện tử (eCTD)",
+   "title_en": "Updated Support Package Published for ICH M8: Electronic Common Technical Document (eCTD)",
+   "summary_vi": "Nhóm công tác thực hiện ICH M8 về Hồ sơ kỹ thuật chung điện tử (eCTD) đã ban hành các bản cập nhật cho nhiều tài liệu hỗ trợ eCTD v4.0 vào ngày 30 tháng 7 năm 2026. Các tài liệu được cập nhật bao gồm Gói Hướng dẫn Thực hiện (Implementation Guide Package), Gói Từ vựng Có kiểm soát (Controlled Vocabulary Package) và tài liệu Hỏi đáp (Q&A document). eCTD là định dạng điện tử tiêu chuẩn hóa được thống nhất trên toàn cầu dùng để nộp thông tin sản phẩm dược phẩm cho cơ quan quản lý để xem xét và phê duyệt. Văn bản này đóng vai trò là thông báo cập nhật tài liệu kỹ thuật chính thức và hiện có thể tải xuống trên trang web của ICH.",
+   "summary_en": "The ICH M8 Electronic Common Technical Document (eCTD) Implementation Working Group has issued updates to multiple support materials for eCTD v4.0 on July 30, 2026. The updated materials include the Implementation Guide Package, the Controlled Vocabulary Package, and the Q&A document. eCTD is a globally agreed-upon standardized electronic format used to submit pharmaceutical product information to regulatory authorities for review and approval. This document serves as an official technical support update notification and is now available for download on the ICH website.",
+   "key_points_vi": [
+    "Nhóm công tác thực hiện ICH M8 đã phát hành các bản cập nhật cho nhiều tài liệu hỗ trợ eCTD v4.0 vào ngày 30 tháng 7 năm 2026.",
+    "Gói Hướng dẫn Thực hiện (Implementation Guide Package) đã được cập nhật nhằm hỗ trợ quá trình nộp hồ sơ eCTD.",
+    "Gói Từ vựng Có kiểm soát (Controlled Vocabulary Package) được làm mới để chuẩn hóa từ vựng sử dụng trong hồ sơ.",
+    "Tài liệu Hỏi đáp (Q&A document) được cập nhật để giải đáp các thắc mắc kỹ thuật liên quan đến việc triển khai eCTD v4.0.",
+    "eCTD là định dạng điện tử tiêu chuẩn hóa toàn cầu dùng để nộp thông tin sản phẩm dược phẩm cho các cơ quan quản lý.",
+    "Hệ thống eCTD tổ chức tất cả các tài liệu khoa học, lâm sàng, chất lượng và hành chính theo định dạng kỹ thuật số hài hòa.",
+    "Các gói thông tin và cập nhật eCTD v4.0 hiện có sẵn để tải xuống trực tiếp trên trang web của ICH."
+   ],
+   "key_points_en": [
+    "The ICH M8 Implementation Working Group issued updates to multiple support materials for eCTD v4.0 on July 30, 2026.",
+    "The Implementation Guide Package has been updated to assist with the eCTD submission process.",
+    "The Controlled Vocabulary Package has been refreshed to standardize vocabulary used within the dossiers.",
+    "The Q&A document has been updated to address technical inquiries regarding eCTD v4.0 implementation.",
+    "eCTD is a globally standardized electronic format used to submit pharmaceutical product information to regulatory agencies.",
+    "The eCTD system organizes all scientific, clinical, quality, and administrative documents in a harmonized digital format.",
+    "Information and update packages for eCTD v4.0 are now available for download directly on the ICH website."
+   ],
+   "deadline": "2026-07-30",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "9d12da5d10c2",
@@ -9795,15 +10692,44 @@
    "published": "2026-07-10",
    "excerpt": "The International Council for Harmonisation (ICH) recently adopted Annex 2 of ICH E6(R3): Good Clinical Practice, concluding the revision of this essential ICH Guideline. The post ICH E6(R3): Good Clinical Practice Annex 2 Adopted and Published appeared first on ICH .",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [
-    "E6(R3)"
+    "E6(R3)",
+    "E8(R1)"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "cb0077b82c28",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "ICH E6(R3): Phụ lục 2 về Thực hành Lâm sàng Tốt (GCP) đã được thông qua và công bố",
+   "title_en": "ICH E6(R3): Good Clinical Practice Annex 2 Adopted and Published",
+   "summary_vi": "Hội đồng Quốc tế về Hài hòa hóa (ICH) đã chính thức thông qua Phụ lục 2 của hướng dẫn ICH E6(R3) về Thực hành Lâm sàng Tốt (GCP), hoàn tất quá trình sửa đổi hướng dẫn nền tảng này. Văn bản bao gồm các nguyên tắc, Phụ lục 1 và Phụ lục 2 đã được hợp nhất thành một hướng dẫn thống nhất nhằm giải quyết các thách thức của thử nghiệm lâm sàng hiện đại, bao gồm thiết kế phức tạp, công nghệ và dữ liệu thế giới thực. Phụ lục 1 được thông qua vào ngày 06/01/2025, trong khi Phụ lục 2 được thông qua vào ngày 03/06/2026. Phụ lục 2 cũng sẽ được cung cấp dưới dạng tài liệu riêng lẻ cho đến hết tháng 12 năm 2026 để hỗ trợ các cơ quan quản lý chưa hoàn tất việc triển khai giai đoạn trước. Văn bản này đóng vai trò chuẩn mực quốc tế cốt lõi cho việc thực hiện và đánh giá các thử nghiệm lâm sàng có sự tham gia của con người.",
+   "summary_en": "The International Council for Harmonisation (ICH) has officially adopted Annex 2 of the ICH E6(R3) Good Clinical Practice (GCP) guideline, concluding the revision of this foundational guideline. The consolidated guideline comprises the Principles, Annex 1, and Annex 2, addressing the complexities of modern clinical trials including complex designs, technologies, and real-world data. Annex 1 was adopted on January 6, 2025, while Annex 2 was adopted on June 3, 2026. Annex 2 will also be available as a separate document until the end of December 2026 to assist regulatory authorities transitioning through the implementation stages. This standard serves as a core international benchmark for the conduct and oversight of clinical trials involving human participants.",
+   "key_points_vi": [
+    "ICH đã chính thức thông qua Phụ lục 2 của ICH E6(R3) vào ngày 03/06/2026, hoàn tất việc sửa đổi toàn diện hướng dẫn Thực hành Lâm sàng Tốt (GCP).",
+    "Toàn bộ hướng dẫn ICH E6(R3) được hợp nhất thành một tài liệu duy nhất bao gồm các Nguyên tắc, Phụ lục 1 và Phụ lục 2.",
+    "Các Nguyên tắc và Phụ lục 1 đã được thông qua trước đó vào ngày 06/01/2025, thiết lập khung quản lý linh hoạt dựa trên rủi ro cho thử nghiệm lâm sàng can thiệp.",
+    "Phụ lục 2 bổ sung các cân nhắc về GCP phù hợp với bối cảnh thử nghiệm lâm sàng không ngừng phát triển, bao gồm yếu tố phi tập trung (decentralised), yếu tố thực tế (pragmatic) và việc sử dụng dữ liệu thế giới thực (real-world data).",
+    "ICH E6 là một trong ba hướng dẫn Cấp độ 1 nền tảng của ICH và là yêu cầu bắt buộc đối với bất kỳ cơ quan quản lý quốc gia nào muốn gia nhập ICH.",
+    "Phụ lục 2 sẽ tạm thời được cung cấp dưới dạng tài liệu độc lập cho đến hết tháng 12 năm 2026 do một số cơ quan quản lý đã bắt đầu triển khai các phần trước đó.",
+    "Hướng dẫn này được xây dựng dựa trên các khái niệm chính được nêu tại ICH E8(R1): Cân nhắc chung về nghiên cứu lâm sàng.",
+    "Việc áp dụng tiêu chuẩn này giúp đảm bảo quyền, sự an toàn và phúc lợi của đối tượng tham gia thử nghiệm, đồng thời đảm bảo độ tin cậy của kết quả nghiên cứu."
+   ],
+   "key_points_en": [
+    "ICH officially adopted Annex 2 of ICH E6(R3) on June 3, 2026, concluding the comprehensive revision of the Good Clinical Practice (GCP) guideline.",
+    "The entire ICH E6(R3) guideline has been consolidated into a single unified document comprising the Principles, Annex 1, and Annex 2.",
+    "The Principles and Annex 1 were previously adopted on January 6, 2025, introducing a flexible, risk-based framework for interventional clinical trials.",
+    "Annex 2 provides additional GCP considerations tailored to the evolving clinical trial landscape, covering decentralised elements, pragmatic elements, and the use of real-world data.",
+    "ICH E6 is one of ICH's three foundational Tier 1 Guidelines and an implementation requirement for any regulatory authority wishing to become an ICH member.",
+    "Annex 2 will temporarily be available as a separate document until the end of December 2026 to accommodate regulatory authorities that began implementing prior parts early.",
+    "The guideline builds on key concepts outlined in ICH E8(R1): General Considerations for Clinical Studies.",
+    "Implementation of this standard helps ensure the protection of trial participants' rights, safety, and well-being, as well as the reliability of clinical trial results."
+   ],
+   "deadline": "2026-12-31",
+   "relevant": true,
+   "detailed": true,
+   "has_deep": true
   },
   {
    "id": "2b995476293e",

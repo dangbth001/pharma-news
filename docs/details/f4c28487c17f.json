@@ -1,0 +1,63 @@
+{
+ "background_vi": "Vào năm 2010, một công bố khoa học đã báo cáo việc phát hiện retrovirus RD114 trong một số vaccine giảm độc lực sống cho chó mèo trên thị trường EU và Nhật Bản. Đánh giá khoa học sau đó của EMA/CVMP kết luận rằng sự hiện diện này xuất phát từ vật liệu khởi nguồn có nguồn gốc từ mèo (như tế bào thận mèo CrFK). Mặc dù lợi ích của vaccine vẫn vượt trội rủi ro và không cần hành động quản lý khẩn cấp, chiến lược quản lý rủi ro yêu cầu điều chỉnh quy trình sản xuất để đưa mức retrovirus RD114 về dưới giới hạn chấp nhận hoặc loại bỏ virus có khả năng nhân lên. Tài liệu này được ban hành nhằm phác thảo các yêu cầu xử lý nhiệt để đạt được mục đích đó và nay được sửa đổi lần 1 để cập nhật các thay đổi hành chính theo Quy định (EU) 2019/6.",
+ "background_en": "In 2010, a scientific publication reported the detection of retrovirus RD114 in certain live attenuated feline and canine vaccines on the EU and Japanese markets. Subsequent scientific evaluation by EMA/CVMP concluded that this presence originated from feline-origin starting materials (such as CrFK feline kidney cells). Although vaccine benefits outweighed risks and no immediate regulatory action was required, a risk management strategy mandated manufacturing adjustments to ensure RD114 levels remain within acceptance limits or eliminate replicative virus. This reflection paper outlines heat treatment requirements for this purpose and has now undergone Revision 1 to implement administrative updates aligned with Regulation (EU) 2019/6.",
+ "details_vi": [
+  "Tài liệu vạch ra các yêu cầu dữ liệu cho việc bổ sung bước xử lý nhiệt nhằm bất hoạt retrovirus nội sinh trong hoạt chất của thuốc miễn dịch thú y sống (IVMP) và chứng minh không có tác động tiêu cực đến sản phẩm.",
+  "Về việc xác thực quá trình xử lý nhiệt, nghiên cứu cần xác định các thông số xử lý và chứng minh khả năng bất hoạt hiệu quả các retrovirus nội sinh có khả năng nhân lên.",
+  "Thiết kế nghiên cứu yêu cầu cấy nhiễm (spike) hoạt chất bằng lượng virus sống biết trước (như RD114 hoặc virus có liên quan) được sản xuất theo đúng hồ sơ cấp phép, sau đó dùng xét nghiệm khả năng gây nhiễm định lượng đã xác thực để đo lường thể giá trước và sau xử lý nhằm tính hệ số giảm.",
+  "Phương pháp định lượng virus phải có độ nhạy, độ lặp lại đầy đủ và thực hiện với số lần đo lặp lại đủ lớn để đảm bảo độ chính xác thống kê.",
+  "Xử lý nhiệt áp dụng cho hoạt chất sống có thể gây ra hệ quả như làm giảm một phần hoạt chất sống, đòi hỏi nhà sản xuất phải tăng hàm lượng kháng nguyên hoặc điều chỉnh công thức để đạt hàm lượng tương đương vaccine chưa xử lý, dẫn đến tổng hàm lượng kháng nguyên cao hơn.",
+  "Xử lý nhiệt cũng có thể dẫn đến việc chọn lọc các biến thể virus sống kháng nhiệt (quasispecies) có các đặc tính khác biệt tồn tại trong thành phẩm.",
+  "Về yêu cầu chất lượng, ngoại trừ bước xử lý nhiệt và việc điều chỉnh hàm lượng hoạt chất sống, quy trình sản xuất không được thay đổi trừ khi có giải trình thích hợp; kết quả chuẩn độ hoạt chất sống trong thành phẩm phải nằm trong khoảng đã thiết lập cho vaccine chưa xử lý.",
+  "Về yêu cầu an toàn, phải chứng minh độ an toàn của liều quá mức đối với hoạt chất sống được xử lý nhiệt trong điều kiện phòng thí nghiệm theo Quy định (EU) 2019/6; với vaccine phối hợp mà không cần tăng hàm lượng kháng nguyên, chỉ cần chứng minh an toàn trên vaccine đơn giá chứa hoạt chất xử lý nhiệt đó.",
+  "Về yêu cầu hiệu quả, nếu dữ liệu cho thấy không ảnh hưởng đến khả năng sống của vi sinh vật, không cần xác nhận lại hiệu quả trên loài mục tiêu; nếu có chỉ dấu ảnh hưởng hiệu quả, phải thử nghiệm theo chuyên khảo Ph. Eur. tương ứng.",
+  "Bản sửa đổi lần 1 (Revision 1) chỉ bao gồm các thay đổi hành chính để căn chỉnh với Quy định (EU) 2019/6 mà không thay đổi nội dung khoa học, do đó không cần qua bước lấy ý kiến công khai."
+ ],
+ "details_en": [
+  "The paper outlines data requirements for introducing a heat treatment step to inactivate endogenous retroviruses in active substances of live immunological veterinary medicinal products (IVMPs) and demonstrating the absence of negative impacts.",
+  "Regarding heat treatment validation, studies must define treatment parameters and provide evidence demonstrating the effective inactivation of replicative endogenous retroviruses.",
+  "Study design requires spiking the active substance with a known amount of live virus (such as RD114 or another relevant virus) produced according to the marketing authorisation dossier, and applying a validated quantitative infectivity assay to determine titers before and after treatment to calculate the reduction factor.",
+  "The virus quantification method must have adequate sensitivity and reproducibility, performed with a sufficient number of repeated measurements to ensure statistical accuracy.",
+  "Heat treatment applied to live active substances may result in partial inactivation, requiring applicants to increase antigen content or adjust formulations to match untreated vaccines, leading to an overall higher total antigen content.",
+  "Heat treatment may also lead to the selection of heat-resistant live virus variants (quasispecies) with distinct properties present in the finished product.",
+  "Regarding quality requirements, except for the heat treatment and potential active substance adjustments, the manufacturing process must not be modified unless justified, and live active substance titration results in the finished product must remain within the range established for untreated vaccines.",
+  "Regarding safety requirements, the safety of an overdose of the heat-treated live active substance must be demonstrated under laboratory conditions in compliance with Regulation (EU) 2019/6; for combination vaccines requiring no antigen increase, demonstrating safety of a monovalent vaccine containing the treated active substance is sufficient.",
+  "Regarding efficacy requirements, if data indicate no impact on microorganism viability, target species efficacy confirmation is unnecessary; if any indication of impact exists, efficacy testing must follow the relevant Ph. Eur. monograph.",
+  "Revision 1 consists solely of administrative changes aligned with Regulation (EU) 2019/6 without changing scientific content, thus requiring no public consultation."
+ ],
+ "affected_vi": "Các doanh nghiệp nắm giữ giấy phép lưu hành (MAH) và nhà sản xuất thuốc miễn dịch thú y sống (IVMP) có sử dụng nguyên liệu khởi nguồn có nguồn gốc từ mèo hoặc có nguy cơ chứa retrovirus nội sinh.",
+ "affected_en": "Marketing authorisation holders (MAHs) and manufacturers of live immunological veterinary medicinal products (IVMPs) using feline-origin starting materials or carrying risks of containing endogenous retroviruses.",
+ "timeline": [
+  {
+   "date": "2015-09-10",
+   "event_vi": "Tài liệu phản ánh ban đầu được Ủy ban về Thuốc Thú y (CVMP) thông qua.",
+   "event_en": "Initial reflection paper adopted by the Committee for Veterinary Medicinal Products (CVMP)."
+  },
+  {
+   "date": "2026-09-18",
+   "event_vi": "Nhóm công tác về thuốc miễn dịch (IWP) thống nhất bản dự thảo sửa đổi phản ánh (revision 1).",
+   "event_en": "Revised reflection paper (revision 1) agreed by the Immunologicals Working Party (IWP)."
+  },
+  {
+   "date": "2026-11-05",
+   "event_vi": "Bản sửa đổi lần 1 của tài liệu phản ánh được CVMP thông qua.",
+   "event_en": "Revision 1 of the reflection paper adopted by the CVMP."
+  },
+  {
+   "date": "2027-05-05",
+   "event_vi": "Ngày chính thức triển khai thực hiện tài liệu phản ánh sửa đổi.",
+   "event_en": "Implementation date of the revised reflection paper."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất vaccine thú y sống có nguồn gốc từ tế bào động vật (đặc biệt là mèo) cần rà soát lại quy trình sản xuất và dữ liệu xác thực nếu áp dụng bước xử lý nhiệt để bất hoạt retrovirus.",
+  "Cần chuẩn bị hồ sơ đánh giá chất lượng, thử nghiệm an toàn quá liều và thử nghiệm hiệu quả (nếu cần) theo đúng hướng dẫn của Ph. Eur. và Quy định (EU) 2019/6 khi thay đổi quy trình sản xuất.",
+  "Theo dõi các yêu cầu cập nhật liên quan đến việc tuân thủ Quy định (EU) 2019/6 đối với các sản phẩm thuốc thú y lưu hành tại thị trường châu Âu."
+ ],
+ "implications_en": [
+  "Manufacturers of live veterinary vaccines derived from animal cell sources (especially feline) should review manufacturing processes and validation data if applying heat treatment steps for retrovirus inactivation.",
+  "Companies must prepare quality evaluation, overdose safety testing, and efficacy testing dossiers (if applicable) in accordance with Ph. Eur. guidelines and Regulation (EU) 2019/6 when modifying manufacturing processes.",
+  "Monitor updated compliance requirements associated with Regulation (EU) 2019/6 for veterinary medicinal products authorized in the European market."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 13 November 2026 EMA/CVMP/IWP/37924/2014-Rev.1* Committee for Veterinary Medicinal Products (CVMP) Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products (IVMPs) Adoption by Committee for Veterinary Medicinal Products (CVMP) 10 September 2015 Revised reflection paper (revision 1) agreed by Immunologicals Working Party (IWP) 18 September 2026 Adopted by CVMP 5 November 2026 Implementation date 5 May 2027 * This reflection paper replaces the Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products (EMA/CVMP/IWP/37924/2014). The current revision consists of administrative changes made in order to align the reflection paper to Regulation (EU) 2019/6. As no changes were made to the scientific content, no concept paper and no public consultation were deemed necessary. Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products (IVMPs) EMA/CVMP/IWP/37924/2014-Rev.1 Page 2/6 Reflection paper on the use of heat treatment to inactivate endogenous retroviruses in live immunological veterinary medicinal products (IVMPs) Table of contents Executive summary ..................................................................................... 3 1. Introduction ............................................................................................ 3 2. Scope....................................................................................................... 3 3. Background ............................................................................................. 4 4. Validation of the heat treatment ............................................................. 4 5. Possible impact of the heat treatment on the finished product................ 5 6. Requirements to demonstrate the absence of negative impact ............... 5 References .................................................................................................. 6 Reflection paper on the use of heat …"
+}

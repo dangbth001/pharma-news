@@ -1,0 +1,62 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) duy trì cơ sở dữ liệu công khai EudraGMDP chứa thông tin về giấy phép sản xuất, nhập khẩu, phân phối buôn bán và các chứng nhận GMP/GDP. Hệ thống này hiện đang được hiện đại hóa để nâng cao độ ổn định, tính năng tìm kiếm và chất lượng dữ liệu chung.",
+ "background_en": "The European Medicines Agency (EMA) maintains the public EudraGMDP database containing information on manufacturing, import, and wholesale distribution authorisations as well as GMP/GDP certificates. The system is currently undergoing modernisation to improve system stability, usability, search functionalities, and overall data quality.",
+ "details_vi": [
+  "Phiên bản công khai của cơ sở dữ liệu EudraGMDP đã hoạt động từ năm 2011, cho phép tiếp cận thông tin không mang tính bảo mật thương mại hoặc cá nhân đối với cả thuốc người và thuốc thú y.",
+  "Hệ thống EudraGMDP mới đang được lên lịch ra mắt vào quý 1 năm 2027 nhằm cải thiện tính ổn định, khả năng sử dụng và tính năng tìm kiếm.",
+  "Mục tiêu của cơ sở dữ liệu bao gồm cải thiện việc chia sẻ thông tin giữa cơ quan quản lý, công ngành dược và công chúng; hỗ trợ điều phối thanh tra nhà sản xuất tại nước thứ ba; và loại bỏ việc doanh nghiệp phải nộp tài liệu giấy khi nộp hồ sơ xin cấp phép lưu hành hoặc thay đổi.",
+  "Hệ thống cũng giúp bảo vệ chuỗi phân phối thuốc và chuỗi cung ứng hoạt chất bằng cách xác minh các bên liên quan hợp pháp, đồng thời tạo điều kiện chia sẻ kết quả thanh tra của các cơ quan thuộc Khu vực Kinh tế Châu Âu (EEA) với các cơ quan quản lý trên thế giới.",
+  "Các quốc gia thành viên EEA có quyền đọc và viết đầy đủ trên EudraGMDP, trong khi các quốc gia có thỏa thuận công nhận lẫn nhau (MRA) được cung cấp quyền viết để thay thế việc trao đổi chứng nhận giấy.",
+  "Từ ngày 28 tháng 1 năm 2022, các nhà sản xuất, nhà nhập khẩu và nhà phân phối phải đảm bảo thông tin chi tiết về tổ chức như tên và địa chỉ được ghi nhận chính xác trong dịch vụ quản lý tổ chức OMS của EMA trước khi nộp đơn xin cấp phép hoặc chứng nhận liên quan đến NCA.",
+  "Các cơ quan có thẩm quyền quốc gia (NCA) không còn tự nhập thủ công thông tin chi tiết về tổ chức vào EudraGMDP mà dựa vào dữ liệu chính từ OMS."
+ ],
+ "details_en": [
+  "A public version of the EudraGMDP database has been available since 2011, providing public access to non-confidential information regarding both human and veterinary medicines.",
+  "The new EudraGMDP system is scheduled to launch in Q1 2027 to improve system stability, usability, and search functionalities.",
+  "The database aims to improve information sharing between regulators, the pharmaceutical industry, and the public; aid the coordination of inspections of third-country manufacturers; and eliminate the need for industry to submit paper documents for marketing authorisation and variation applications.",
+  "It also helps protect the medicine distribution chain and active substance supply chain by verifying legitimate actors, and facilitates sharing inspection outcomes from EEA authorities with global regulatory authorities.",
+  "EEA Member States have full read and write access to EudraGMDP, while countries with mutual recognition agreements are offered write access to replace paper certificate exchanges.",
+  "Since 28 January 2022, manufacturers, importers, and distributors must ensure organization-related details such as name and address are correctly recorded in EMA's Organisation Management Service (OMS) prior to applying to national competent authorities for relevant authorizations or certificates.",
+  "National competent authorities (NCA) no longer manually enter organization-related details into EudraGMDP but rely on master data held in OMS."
+ ],
+ "affected_vi": "Áp dụng cho các nhà sản xuất, nhà nhập khẩu và nhà phân phối thuốc người, thuốc thú y hoặc tá dược/hoạt chất (cả trong và ngoài EU) có liên quan đến tài liệu tải lên EudraGMDP, cũng như các cơ quan quản lý quốc gia.",
+ "affected_en": "Applies to all EU and non-EU manufacturers, importers, and distributors of human and veterinary medicines or active substances mentioned in documentation uploaded to EudraGMDP, as well as national competent authorities.",
+ "timeline": [
+  {
+   "date": "2022-01-28",
+   "event_vi": "Thời hạn các nhà sản xuất, nhập khẩu, phân phối phải cập nhật chính xác thông tin tổ chức trong OMS của EMA trước khi nộp hồ sơ cho NCA.",
+   "event_en": "Deadline for manufacturers, importers, and distributors to ensure organization details are correctly recorded in EMA's OMS before applying to NCAs."
+  },
+  {
+   "date": "2026-Q1",
+   "event_vi": "EMA tổ chức trình diễn hệ thống quý 1 năm 2026 liên quan đến EudraGMDP.",
+   "event_en": "EMA hosted the Q1 2026 quarterly system demo regarding EudraGMDP."
+  },
+  {
+   "date": "2026-Q2",
+   "event_vi": "EMA tổ chức trình diễn hệ thống quý 2 năm 2026 liên quan đến EudraGMDP.",
+   "event_en": "EMA hosted the Q2 2026 quarterly system demo regarding EudraGMDP."
+  },
+  {
+   "date": "2026-Q3",
+   "event_vi": "EMA tổ chức trình diễn hệ thống quý 3 năm 2026 liên quan đến EudraGMDP.",
+   "event_en": "EMA hosted the Q3 2026 quarterly system demo regarding EudraGMDP."
+  },
+  {
+   "date": "2027-Q1",
+   "event_vi": "Dự kiến ra mắt phiên bản mới của cơ sở dữ liệu EudraGMDP.",
+   "event_en": "Scheduled launch of the new EudraGMDP database version."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp dược phẩm có hoạt động xuất khẩu hoặc liên quan đến thị trường EU cần theo dõi sát sao lộ trình ra mắt phiên bản EudraGMDP mới vào quý 1 năm 2027.",
+  "Cần đảm bảo dữ liệu tổ chức của nhà sản xuất, nhà nhập khẩu, nhà phân phối trên hệ thống OMS của EMA luôn chính xác và đồng bộ để tránh vướng mắc khi nộp hồ sơ.",
+  "Lưu ý việc liên kết chặt chẽ giữa dữ liệu OMS và các dữ liệu khai báo trên EudraGMDP trong các thủ tục pháp lý tại EU."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies with export activities or connections to the EU market should closely monitor the roadmap for the new EudraGMDP version launching in Q1 2027.",
+  "Ensure that organization data for manufacturers, importers, and distributors in EMA's OMS system is accurate and synchronized to prevent issues during regulatory submissions.",
+  "Note the tight integration between OMS master data and declarations in EudraGMDP for regulatory procedures within the EU."
+ ],
+ "source_excerpt": "EudraGMDP database The EudraGMDP database is the EU database on manufacturing, import and wholesale-distribution authorisations as well as good manufacturing-practice (GMP) and good-distribution-practice (GDP) certificates. A public version of the database has been available since 2011. This allows public access to the information in the database that is not of a commercially or personally confidential nature. Human Veterinary Compliance and inspections Regulatory and procedural guidance Research and development This content applies to human and veterinary medicines. EudraGMDP is undergoing modernisation , with the new EudraGMDP scheduled to launch in Q1 2027. The modernisation improves system stability, usability, and search functionalities. It also enhances data quality and consistency across EMA systems. The database aims to: improve the sharing of information between regulators and the public, including the pharmaceutical industry; aid the coordination of inspections of manufacturers in third countries among national competent authorities; eliminate the need for industry to submit paper documents to support marketing-authorisation and variation applications; help protect the medicine distribution chain and active-substance supply chain by facilitating the verification of legitimate actors; facilitate the sharing of information on the outcomes of inspections conducted by European Economic Area (EEA) authorities with regulatory authorities elsewhere in the world. EEA Member States include data in the EudraGMDP database as it becomes available. Regulatory authorities in the EEA have full read and write access to EudraGMDP. EudraGMDP is maintained and operated by EMA. Countries with mutual recognition agreements have also been offered write access, to replace the exchange of paper certificates needed for these agreements to operate. For more information, see: EudraGMDP for the general public EudraGMDP for regulatory authorities in the EEA Guidance and support Guidance on authorisation, registration and certificate formats , together with relevant procedures, is available below. Training for national competent authorities EMA makes available training materials and recordings of trainings to national competent authorities (NCAs). Training for the public EMA also provides training materials for the public and for users who do not require access to the restricted registered view. EudraGMDP Q&A for public users EMA carries out public system demonstrations, or …"
+}
