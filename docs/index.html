@@ -134,7 +134,8 @@
   <select id="range">
     <option value="7">7 ngày</option>
     <option value="30" selected>30 ngày</option>
-    <option value="3650">Tất cả (100 ngày)</option>
+    <option value="90">90 ngày</option>
+    <option value="3650">Tất cả</option>
   </select>
   <select id="lang">
     <option value="both">Song ngữ</option>
@@ -153,6 +154,12 @@
   <div id="list"></div>
   <div id="toast" hidden><span id="toast-msg"></span><button id="toast-undo" type="button">Hoàn tác</button></div>
   <details class="status"><summary>Tình trạng nguồn</summary><table id="status"></table></details>
+  <details class="status" id="admin"><summary>Quản trị</summary>
+    <p>Dán GitHub token (fine-grained, chỉ repo pharma-news, quyền Contents: Read and write) để vuốt trái là xóa tin khỏi trang cho mọi người. Token chỉ lưu trên máy này.</p>
+    <p><input type="password" id="tok" placeholder="github_pat_…" autocomplete="off" style="width:100%;max-width:420px">
+    <button class="btn2" type="button" id="toksave">Lưu</button> <button class="btn2" type="button" id="tokdel">Gỡ token</button></p>
+    <p id="tokmsg"></p>
+  </details>
 </main>
 <script>
 const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "DAV", "Tổng hợp"];
@@ -160,6 +167,41 @@ const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "", lang: lo
 let DATA = { meta: {}, items: [] };
 // Tin đã ẩn (vuốt trái), lưu trên máy này.
 let HIDDEN = new Set(JSON.parse(localStorage.getItem("hidden") || "[]"));
+// Admin (có GitHub token trên máy này): vuốt trái = xóa khỏi trang cho mọi người, ghi vào docs/removed.json.
+const REPO = "dangbth001/pharma-news";
+let TOKEN = localStorage.getItem("ghToken") || "";
+let REMOVED = new Set();
+const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${REPO}${path ? "/" + path : ""}`, { ...opt, cache: "no-store",
+  headers: { Authorization: `Bearer ${TOKEN}`, Accept: "application/vnd.github+json", ...(opt.headers || {}) } });
+const pagesRemoved = () => fetch("removed.json", { cache: "no-store" }).then(r => r.ok ? r.json() : []).catch(() => []);
+// Admin đọc qua API (luôn mới nhất), người khác đọc file trên trang.
+function loadRemoved() {
+  const get = TOKEN
+    ? gh("contents/docs/removed.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => JSON.parse(atob(j.content)))
+    : pagesRemoved();
+  return get.catch(pagesRemoved).then(ids => { REMOVED = new Set(Array.isArray(ids) ? ids : []); });
+}
+let ghQueue = Promise.resolve();
+// Gộp thay đổi vào bản mới nhất trên GitHub (không ghi đè thay đổi khác), thử lại nếu bị trùng lúc ghi.
+function commitRemoved(id, remove) {
+  ghQueue = ghQueue.then(async () => {
+    for (let i = 0; i < 3; i++) {
+      const r = await gh("contents/docs/removed.json");
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json();
+      const ids = new Set(JSON.parse(atob(j.content)));
+      remove ? ids.add(id) : ids.delete(id);
+      const body = JSON.stringify({ message: `${remove ? "Xóa" : "Khôi phục"} tin ${id}`, sha: j.sha,
+        content: btoa(JSON.stringify([...ids].sort()) + "\n") });
+      const w = await gh("contents/docs/removed.json", { method: "PUT", body });
+      if (w.ok) return;
+      if (w.status !== 409 && w.status !== 422) throw new Error("HTTP " + w.status);
+    }
+    throw new Error("GitHub đang bận, thử lại sau");
+  }).catch(e => toast(`Chưa ${remove ? "xóa" : "khôi phục"} được trên trang: ${e.message}`));
+}
+const isHidden = id => HIDDEN.has(id) || REMOVED.has(id);
+
 // view: "all" | "hidden" | "saved"
 let view = "all";
 const saveHidden = () => localStorage.setItem("hidden", JSON.stringify([...HIDDEN]));
@@ -306,7 +348,8 @@ function detail(it) {
   h += `<div class="actions"><a class="btn" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${en ? "Open original page" : "Mở trang gốc"} ↗</a>`;
   if (it.doc_url) h += `<a class="btn" href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${en ? "Full document (PDF)" : "Văn bản gốc (PDF)"} ↗</a>`;
   h += `<button class="btn2" type="button" id="dsave">${SAVED.has(it.id) ? (en ? "★ Unsave" : "★ Bỏ lưu") : (en ? "☆ Save" : "☆ Lưu tin này")}</button>`;
-  if (!it._gone) h += `<button class="btn2" type="button" id="dhide">${HIDDEN.has(it.id) ? (en ? "Unhide" : "Bỏ ẩn tin này") : (en ? "Hide this item" : "Ẩn tin này")}</button></div>`;
+  if (!it._gone) h += `<button class="btn2" type="button" id="dhide">${isHidden(it.id) ? (TOKEN ? "Khôi phục tin này" : en ? "Unhide" : "Bỏ ẩn tin này") : (TOKEN ? "Xóa khỏi trang" : en ? "Hide this item" : "Ẩn tin này")}</button>`;
+  h += `</div>`;
   const others = (byCluster[it.cluster_id] || []).filter(m => m.id !== it.id);
   if (others.length) h += `<div class="also">${en ? "Also published by" : "Cũng đăng tại"}: ${others.map(o =>
     `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} – ${esc(o.source_name)} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
@@ -364,7 +407,7 @@ function showDetail() {
   document.getElementById("back").textContent = state.lang === "en" ? "‹ Back" : "‹ Quay lại";
   box.hidden = false; box.scrollTop = 0; document.body.classList.add("noscroll");
   const dh = document.getElementById("dhide");
-  if (dh) dh.onclick = () => { const was = HIDDEN.has(it.id); closeDetail(); toggleHidden(it.id, !was); };
+  if (dh) dh.onclick = () => { const was = isHidden(it.id); closeDetail(); toggleHidden(it.id, !was); };
   document.getElementById("dsave").onclick = () => { setSaved(it.id, !SAVED.has(it.id)); showDetail(); };
 }
 let openedFromList = false;
@@ -383,7 +426,7 @@ function render() {
   const shown = pool.filter(it => {
     if (view !== "saved") {
       if (!it.is_primary) return false;
-      if (HIDDEN.has(it.id) !== (view === "hidden")) return false;
+      if (isHidden(it.id) !== (view === "hidden")) return false;
       if (dayOf(it) < since) return false;
     }
     if (state.agencies.size && !(byCluster[it.cluster_id] || [it]).some(m => state.agencies.has(m.agency))) return false;
@@ -397,10 +440,13 @@ function render() {
   });
   const list = document.getElementById("list");
   const hb = document.getElementById("hidbtn");
-  hb.textContent = `Đã ẩn${HIDDEN.size ? ` (${HIDDEN.size})` : ""}`; hb.setAttribute("aria-pressed", view === "hidden");
+  const nh = DATA.items.filter(x => x.is_primary && isHidden(x.id)).length;
+  hb.textContent = `${TOKEN ? "Đã xóa" : "Đã ẩn"}${nh ? ` (${nh})` : ""}`; hb.setAttribute("aria-pressed", view === "hidden");
   const sb = document.getElementById("savbtn");
   sb.textContent = `★ Đã lưu${SAVED.size ? ` (${SAVED.size})` : ""}`; sb.setAttribute("aria-pressed", view === "saved");
-  let html = view === "hidden" ? `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>`
+  let html = view === "hidden" ? (TOKEN
+      ? `<div class="hidbar"><span>Tin đã xóa khỏi trang (mọi người không thấy). Vuốt trái để khôi phục.</span></div>`
+      : `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>`)
     : view === "saved" ? `<div class="hidbar"><span>Tin đã lưu trên máy này, đọc được cả khi máy chủ đã xóa tin (sau ${DATA.meta.keep_days || 100} ngày). Vuốt trái để bỏ lưu.</span></div>` : "";
   let lastDay = "";
   if (!shown.length) {
@@ -432,10 +478,16 @@ function bindHidBar() {
   };
 }
 
-function toggleHidden(id, hide) {
+function toggleHidden(id, hide, quiet) {
+  if (TOKEN) {
+    hide ? REMOVED.add(id) : (REMOVED.delete(id), HIDDEN.delete(id));
+    saveHidden(); commitRemoved(id, hide); render();
+    if (!quiet) toast(hide ? "Đã xóa 1 tin khỏi trang" : "Đã khôi phục 1 tin", () => toggleHidden(id, !hide, true));
+    return;
+  }
   hide ? HIDDEN.add(id) : HIDDEN.delete(id);
   saveHidden(); render();
-  toast(hide ? "Đã ẩn 1 tin" : "Đã bỏ ẩn 1 tin", () => { hide ? HIDDEN.delete(id) : HIDDEN.add(id); saveHidden(); render(); });
+  if (!quiet) toast(hide ? "Đã ẩn 1 tin" : "Đã bỏ ẩn 1 tin", () => toggleHidden(id, !hide, true));
 }
 
 let toastTimer;
@@ -527,7 +579,9 @@ function renderStatus() {
   document.getElementById("status").innerHTML = rows.join("");
 }
 
-Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), loadSaved()]).then(([d]) => {
+Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), loadSaved(), loadRemoved()]).then(([d]) => {
+  // Người xem thường: tin admin đã xóa biến mất hẳn. Admin: xem trong mục "Đã xóa" để khôi phục.
+  if (!TOKEN) d.items = d.items.filter(x => !REMOVED.has(x.id));
   DATA = d;
   for (const it of d.items) { byId[it.id] = it; (byCluster[it.cluster_id] ??= []).push(it); }
   // Tin đã lưu nhưng máy chủ đã xóa: lấy từ bản lưu trên máy.
@@ -540,6 +594,16 @@ Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), load
 document.getElementById("back").onclick = closeDetail;
 document.getElementById("hidbtn").onclick = () => { view = view === "hidden" ? "all" : "hidden"; render(); scrollTo(0, 0); };
 document.getElementById("savbtn").onclick = () => { view = view === "saved" ? "all" : "saved"; render(); scrollTo(0, 0); };
+document.getElementById("tokmsg").textContent = TOKEN ? "Đang ở chế độ quản trị trên máy này." : "";
+document.getElementById("toksave").onclick = async () => {
+  const msg = document.getElementById("tokmsg"), t = document.getElementById("tok").value.trim();
+  if (!t) return;
+  const prev = TOKEN; TOKEN = t;
+  const r = await gh("").then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!r || !(r.permissions && r.permissions.push)) { TOKEN = prev; msg.textContent = "Token không có quyền ghi vào repo này."; return; }
+  localStorage.setItem("ghToken", t); msg.textContent = "Đã bật chế độ quản trị. Đang tải lại…"; setTimeout(() => location.reload(), 600);
+};
+document.getElementById("tokdel").onclick = () => { localStorage.removeItem("ghToken"); location.reload(); };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>

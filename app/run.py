@@ -28,11 +28,14 @@ def age_day(it: dict) -> str:
 
 
 def prune_old(items: list[dict], state: dict) -> list[dict]:
-    """Bỏ tin quá KEEP_DAYS ngày và ghi id vào state["pruned"] để lượt sau không lấy lại như tin mới."""
+    """Bỏ tin quá KEEP_DAYS ngày và ghi id vào state["pruned"] để lượt sau không lấy lại như tin mới.
+    Chỉ áp dụng cho tin lấy về từ khi bật quy tắc (state["prune_from"]); tin có từ trước giữ nguyên để admin tự lọc."""
+    prune_from = state.setdefault("prune_from", now_iso())
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).date().isoformat()
     keep, gone = [], []
     for it in items:
-        (keep if age_day(it) >= cutoff else gone).append(it)
+        old = it["first_seen"] >= prune_from and age_day(it) < cutoff
+        (gone if old else keep).append(it)
     if gone:
         pruned = state.get("pruned", [])
         known = set(pruned)
@@ -83,7 +86,10 @@ def main():
     status = load_json(DATA / "status.json", {})
 
     # Tin đã bị xóa vì quá hạn vẫn tính là "đã biết" để không bị thêm lại như tin mới.
-    new, report = collect(sources, state, {it["id"] for it in items} | set(state.get("pruned", [])))
+    # Tin admin đã xóa khỏi trang (vuốt trái, ghi vào docs/removed.json): vẫn giữ trong data/items.json
+    # để có thể khôi phục, nhưng không xuất ra trang và không bị lấy lại như tin mới.
+    removed = set(load_json(DOCS / "removed.json", []))
+    new, report = collect(sources, state, {it["id"] for it in items} | set(state.get("pruned", [])) | removed)
     items.extend(new)
 
     # Ngày đăng / cập nhật trên trang gốc (cho tin cào HTML không có ngày)
@@ -121,7 +127,8 @@ def main():
     status.update(report)
     ids = {x["id"] for x in sources_all}
     status = {k: v for k, v in status.items() if k in ids or k == "_ai"}  # bỏ nguồn đã xóa
-    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(items), "keep_days": KEEP_DAYS,
+    shown = [it for it in items if it["id"] not in removed]
+    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(shown), "keep_days": KEEP_DAYS,
             "sources": {s["id"]: {"name": s["name"], "agency": s["agency"], "url": s["url"]}
                         for s in yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))},
             "status": status}
@@ -129,7 +136,7 @@ def main():
     save_json(DATA / "items.json", items)
     save_json(DATA / "state.json", state)
     save_json(DATA / "status.json", status)
-    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(items)})
+    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(shown)})
     print(f"Xong: {len(new)} tin mới, tổng {len(items)} tin")
 
 
