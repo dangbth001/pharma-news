@@ -30,6 +30,21 @@ def _date(entry) -> str | None:
     return None
 
 
+# Không đưa tin về thuốc thú y lên trang (áp dụng cho mọi nguồn, kể cả nguồn thêm sau).
+VET_TITLE = re.compile(r"veterinar|\bVICH\b|\bCVMP?\b|animal health|animal drugs?|food[- ]producing animal|"
+                       r"livestock|poultry|thú y|vật nuôi|gia súc|gia cầm", re.I)
+VET_EXCERPT = re.compile(r"veterinar|thú y", re.I)
+
+
+def is_veterinary(it: dict) -> bool:
+    """Tin thú y: tiêu đề có từ khóa thú y, hoặc đoạn trích nói về thú y mà không nhắc tới thuốc cho người
+    (EMA hay viết "human and veterinary medicines" nên đoạn trích có "human" thì vẫn giữ)."""
+    if VET_TITLE.search(it.get("title", "")):
+        return True
+    ex = it.get("excerpt", "")
+    return bool(VET_EXCERPT.search(ex)) and not re.search(r"\bhuman|cho người", ex, re.I)
+
+
 def _keep(title: str, src: dict) -> bool:
     kws = src.get("keywords")
     if not kws:
@@ -178,6 +193,8 @@ def collect(sources: list[dict], state: dict, known_ids: set[str]) -> tuple[list
                 seen.add(iid)
                 continue
             seen.add(iid)
+            if is_veterinary(it):
+                continue
             it.pop("_internal", None)
             fresh.append({"id": iid, "source_id": sid, "agency": src["agency"],
                           "source_name": src["name"], "first_seen": now_iso(), **it})
