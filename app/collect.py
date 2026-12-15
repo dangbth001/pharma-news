@@ -139,6 +139,10 @@ def fetch_scrape(src: dict) -> list[dict]:
             excerpt = ""
         us = src.get("agency") == "FDA"
         published = dates.from_url(href) or dates.from_text(excerpt or text, us=us)
+        if src.get("require_date") and not published:
+            continue  # link điều hướng/menu, không phải một mục tin
+        if src.get("title_strip"):
+            text = re.sub(src["title_strip"], "", text).strip() or text
         out.append({"url": href, "title": text[:400], "published": published, "excerpt": excerpt,
                     "_internal": urlparse(href).netloc == host})
     return out

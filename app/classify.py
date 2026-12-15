@@ -23,7 +23,7 @@ def classify(it: dict) -> None:
     if it["category"] in ("Guideline/Guidance mới", "Cảnh báo an toàn/Thu hồi", "Dự thảo lấy ý kiến"):
         imp = 2
     if re.search(HIGH, it["title"], re.I) and it["category"] != "Tin khác":
-        imp = 3 if it["agency"] in ("ICH", "EMA", "FDA", "DAV") else 2
+        imp = 3 if it["agency"] in ("ICH", "EMA", "FDA", "MHRA", "PMDA", "DAV") else 2
     it["importance"] = imp
     it["guideline_codes"] = sorted(codes_from_text(text))
     it["ai"] = False

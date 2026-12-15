@@ -5,7 +5,7 @@ from datetime import datetime, timedelta
 # Mã ICH: Q1, Q3E, Q5C, S7A, E6(R3), E2D(R1), M4Q(R2), M14 ...
 ICH_RE = re.compile(r"\bICH[\s-]*(?:guideline\s+)?([QSEM]\d{1,2}[A-Z]?(?:\s?\(R\d\)|\s?R\d)?)", re.I)
 # Ưu tiên nguồn gốc khi chọn tin chính của một nhóm
-PRIORITY = {"ICH": 0, "EMA": 1, "FDA": 2, "WHO": 3, "DAV": 4, "Tổng hợp": 9}
+PRIORITY = {"ICH": 0, "EMA": 1, "FDA": 2, "WHO": 3, "MHRA": 4, "PMDA": 5, "DAV": 6, "Tổng hợp": 9}
 
 
 def norm_code(code: str) -> str:

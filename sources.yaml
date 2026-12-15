@@ -151,6 +151,50 @@
   url: https://www.who.int/teams/regulation-prequalification/incidents-and-SF/full-list-of-who-medical-product-alerts
   link_pattern: '/news/item/'
 
+# MHRA (Anh): gov.uk có sẵn Atom feed chính thức cho từng loại nội dung của MHRA
+- id: mhra-news
+  agency: MHRA
+  name: MHRA News & communications
+  type: rss
+  url: https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=medicines-and-healthcare-products-regulatory-agency
+
+- id: mhra-guidance
+  agency: MHRA
+  name: MHRA Guidance & regulation
+  type: rss
+  url: https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=medicines-and-healthcare-products-regulatory-agency
+
+- id: mhra-consultations
+  agency: MHRA
+  name: MHRA Policy papers & consultations
+  type: rss
+  url: https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=medicines-and-healthcare-products-regulatory-agency
+
+- id: mhra-drug-safety-update
+  agency: MHRA
+  name: MHRA Drug Safety Update
+  type: rss
+  url: https://www.gov.uk/drug-safety-update.atom
+
+- id: mhra-alerts
+  agency: MHRA
+  name: MHRA Drug alerts & recalls
+  type: rss
+  url: https://www.gov.uk/drug-device-alerts.atom
+  # feed gộp cả thuốc và thiết bị y tế: chỉ giữ cảnh báo về thuốc
+  keywords: [medicine, drug, vaccine]
+
+# PMDA (Nhật): không có RSS tiếng Anh, cào trang "What's New" (Back number) bản tiếng Anh
+- id: pmda-whats-new
+  agency: PMDA
+  name: "PMDA What's New (English)"
+  type: scrape
+  url: https://www.pmda.go.jp/english/0006.html
+  link_pattern: 'pmda\.go\.jp/english/.+\.(html|pdf)$'
+  require_date: true
+  # tiêu đề dạng "December 11, 2026 JP New Implementation of ..." -> bỏ ngày và nhãn mục
+  title_strip: '^[A-Z][a-z]+\.? \d{1,2}, 20\d\d\s+(?:(?:Events|Event|JP|Review|Safety|Pub cmt|Int|Relief|RS|Std|Others?|Info)\s+)*(?:New\s+)?'
+
 # dav.gov.vn chặn truy cập từ máy chủ nước ngoài (GitHub đặt ở Mỹ), nên lấy qua Google News.
 - id: dav
   agency: DAV

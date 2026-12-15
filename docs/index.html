@@ -16,7 +16,7 @@
   :root {
     --bg: #f6f7f9; --card: #fff; --text: #1d2330; --muted: #5d6677; --line: #e3e6eb;
     --accent: #1b5e8a; --hi: #b4361f; --mid: #a66a00;
-    --FDA: #1f5fa8; --EMA: #2c7a4b; --ICH: #6a3fa0; --WHO: #0a7ea4; --DAV: #b4361f; --other: #5d6677;
+    --FDA: #1f5fa8; --EMA: #2c7a4b; --ICH: #6a3fa0; --WHO: #0a7ea4; --MHRA: #8a1f5c; --PMDA: #b07a00; --DAV: #b4361f; --other: #5d6677;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #14171c; --card: #1c2027; --text: #e6e8ec; --muted: #9aa3b2; --line: #2c323c; --accent: #6fb3e0; }
@@ -162,7 +162,7 @@
   </details>
 </main>
 <script>
-const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "DAV", "Tổng hợp"];
+const AGENCIES = ["FDA", "EMA", "ICH", "WHO", "MHRA", "PMDA", "DAV", "Tổng hợp"];
 const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "", lang: localStorage.getItem("lang") || "both" };
 let DATA = { meta: {}, items: [] };
 // Tin đã ẩn (vuốt trái), lưu trên máy này.
@@ -279,7 +279,7 @@ function refreshSaved() {
 }
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const color = a => `var(--${["FDA","EMA","ICH","WHO","DAV"].includes(a) ? a : "other"})`;
+const color = a => `var(--${["FDA","EMA","ICH","WHO","MHRA","PMDA","DAV"].includes(a) ? a : "other"})`;
 const dayOf = it => (it.published || it.first_seen || "").slice(0, 10);
 const fmtDay = d => { const [y, m, dd] = d.split("-"); return `${dd}/${m}/${y}`; };
 const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";

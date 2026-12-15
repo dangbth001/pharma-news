@@ -1,4 +1,4 @@
-# Bản tin quy định dược (FDA · EMA · ICH · WHO · DAV)
+# Bản tin quy định dược (FDA · EMA · ICH · WHO · MHRA · PMDA · DAV)
 
 Mỗi sáng 7:00 (giờ VN) GitHub Actions chạy `python -m app.run`:
 
