@@ -99,7 +99,12 @@
   .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 14px; }
   .sw { position: relative; margin-bottom: 10px; border-radius: 10px; overflow: hidden; background: #c0392b; transition: height .22s ease, margin .22s ease; }
   .sw.restore { background: #2c7a4b; }
+  .sw.right { background: #c98a00; }
   .sw .swlbl { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: #fff; font-weight: 600; font-size: 14px; opacity: 0; }
+  .sw .swlbl.l { right: auto; left: 18px; }
+  .star { color: #c98a00; font-size: 13px; }
+  .chip.sav[aria-pressed="true"] { background: #c98a00; border-color: #c98a00; }
+  .gone { font-size: 12px; color: var(--muted); }
   .sw article.card { margin: 0; touch-action: pan-y; will-change: transform; position: relative; }
   .sw article.card.anim { transition: transform .22s ease; }
   #toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 20;
@@ -129,8 +134,7 @@
   <select id="range">
     <option value="7">7 ngày</option>
     <option value="30" selected>30 ngày</option>
-    <option value="90">90 ngày</option>
-    <option value="3650">Tất cả</option>
+    <option value="3650">Tất cả (100 ngày)</option>
   </select>
   <select id="lang">
     <option value="both">Song ngữ</option>
@@ -138,6 +142,7 @@
     <option value="en">English</option>
   </select>
   <input type="search" id="q" placeholder="Tìm: E6(R3), nitrosamine, GMP…">
+  <button class="chip sav" id="savbtn" aria-pressed="false" type="button">★ Đã lưu</button>
   <button class="chip hid" id="hidbtn" aria-pressed="false" type="button">Đã ẩn</button>
 </div></div>
 <div id="detail" hidden>
@@ -155,8 +160,56 @@ const state = { agencies: new Set(), cat: "", imp: 1, range: 30, q: "", lang: lo
 let DATA = { meta: {}, items: [] };
 // Tin đã ẩn (vuốt trái), lưu trên máy này.
 let HIDDEN = new Set(JSON.parse(localStorage.getItem("hidden") || "[]"));
-let viewHidden = false;
+// view: "all" | "hidden" | "saved"
+let view = "all";
 const saveHidden = () => localStorage.setItem("hidden", JSON.stringify([...HIDDEN]));
+
+// Tin đã lưu (vuốt phải): giữ vĩnh viễn trên máy này trong IndexedDB, gồm cả tóm tắt và bài chi tiết,
+// để vẫn đọc được sau khi tin bị xóa khỏi máy chủ (máy chủ chỉ giữ tin 100 ngày).
+const SAVED = new Map(); // id -> { id, item, deep, saved_at }
+const savedDb = new Promise((ok, fail) => {
+  if (!("indexedDB" in window)) return fail(new Error("no indexedDB"));
+  const r = indexedDB.open("tin-duoc", 1);
+  r.onupgradeneeded = () => r.result.createObjectStore("saved", { keyPath: "id" });
+  r.onsuccess = () => ok(r.result); r.onerror = () => fail(r.error);
+});
+const dbDo = (mode, fn) => savedDb.then(db => new Promise((ok, fail) => {
+  const tx = db.transaction("saved", mode), st = tx.objectStore("saved"), req = fn(st);
+  tx.oncomplete = () => ok(req && req.result); tx.onerror = () => fail(tx.error);
+}));
+const loadSaved = () => dbDo("readonly", st => st.getAll())
+  .then(rows => { for (const r of rows || []) SAVED.set(r.id, r); }).catch(() => {});
+const putSaved = rec => dbDo("readwrite", st => st.put(rec)).catch(e => toast("Không lưu được trên máy này: " + e));
+const delSaved = id => dbDo("readwrite", st => st.delete(id)).catch(() => {});
+function fetchDeep(it) {
+  if (!it.has_deep) return Promise.resolve(null);
+  if (DEEP[it.id]) return Promise.resolve(DEEP[it.id]);
+  return fetch(`details/${encodeURIComponent(it.id)}.json`).then(r => r.ok ? r.json() : null)
+    .then(d => { if (d) DEEP[it.id] = d; return d; }).catch(() => null);
+}
+function setSaved(id, save, quiet) {
+  const it = byId[id]; if (!it) return;
+  if (save) {
+    const { _gone, ...item } = it;
+    const rec = { id, item, deep: DEEP[id] || null, saved_at: new Date().toISOString() };
+    SAVED.set(id, rec); putSaved(rec);
+    if (!rec.deep) fetchDeep(it).then(d => { if (d && SAVED.get(id) === rec) { rec.deep = d; putSaved(rec); } });
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  } else { SAVED.delete(id); delSaved(id); }
+  render();
+  if (!quiet) toast(save ? "Đã lưu 1 tin" : "Đã bỏ lưu 1 tin", () => setSaved(id, !save, true));
+}
+// Cập nhật bản đã lưu khi máy chủ có bản mới hơn (vd. vừa có bài chi tiết).
+function refreshSaved() {
+  for (const rec of SAVED.values()) {
+    const cur = DATA.items.find(x => x.id === rec.id);
+    if (!cur) continue;
+    let changed = JSON.stringify(cur) !== JSON.stringify(rec.item);
+    if (changed) rec.item = cur;
+    if (!rec.deep && cur.has_deep) fetchDeep(cur).then(d => { if (d) { rec.deep = d; putSaved(rec); } });
+    else if (changed) putSaved(rec);
+  }
+}
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const color = a => `var(--${["FDA","EMA","ICH","WHO","DAV"].includes(a) ? a : "other"})`;
@@ -210,11 +263,15 @@ function tags(it) {
 
 function card(it) {
   const n = (it.key_points_vi || it.key_points_en || []).length;
-  return `<div class="sw${viewHidden ? " restore" : ""}"><span class="swlbl">${viewHidden ? "Bỏ ẩn" : "Ẩn"}</span><article class="card imp${it.importance ?? 1}" data-id="${esc(it.id)}" tabindex="0" role="button">
+  const sv = SAVED.has(it.id);
+  const lbl = view === "hidden" ? "Bỏ ẩn" : view === "saved" ? "Bỏ lưu" : "Ẩn";
+  return `<div class="sw${view === "hidden" ? " restore" : ""}"><span class="swlbl l">${sv ? "Bỏ lưu" : "★ Lưu"}</span><span class="swlbl r">${lbl}</span><article class="card imp${it.importance ?? 1}" data-id="${esc(it.id)}" tabindex="0" role="button">
     <div class="meta">
+      ${sv ? '<span class="star" title="Đã lưu">★</span>' : ""}
       <span class="badge" style="background:${color(it.agency)}">${esc(it.agency)}</span>
       <span>${esc(it.source_name)}</span>
       ${it.status === "Draft" ? '<span class="tag draft">Dự thảo</span>' : ""}
+      ${it._gone ? '<span class="gone">· đã xóa khỏi máy chủ, bản lưu trên máy</span>' : ""}
       ${(it.guideline_codes || []).map(c => `<span class="tag">${esc(c)}</span>`).join("")}
     </div>
     ${dateLine(it)}
@@ -248,7 +305,8 @@ function detail(it) {
     : it.ai ? `<p class="note">${en ? "The full article for this item will be written in an upcoming update." : "Bài chi tiết cho tin này sẽ có ở các lượt cập nhật tới."}</p>` : ""}</div>`;
   h += `<div class="actions"><a class="btn" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${en ? "Open original page" : "Mở trang gốc"} ↗</a>`;
   if (it.doc_url) h += `<a class="btn" href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${en ? "Full document (PDF)" : "Văn bản gốc (PDF)"} ↗</a>`;
-  h += `<button class="btn2" type="button" id="dhide">${HIDDEN.has(it.id) ? (en ? "Unhide" : "Bỏ ẩn tin này") : (en ? "Hide this item" : "Ẩn tin này")}</button></div>`;
+  h += `<button class="btn2" type="button" id="dsave">${SAVED.has(it.id) ? (en ? "★ Unsave" : "★ Bỏ lưu") : (en ? "☆ Save" : "☆ Lưu tin này")}</button>`;
+  if (!it._gone) h += `<button class="btn2" type="button" id="dhide">${HIDDEN.has(it.id) ? (en ? "Unhide" : "Bỏ ẩn tin này") : (en ? "Hide this item" : "Ẩn tin này")}</button></div>`;
   const others = (byCluster[it.cluster_id] || []).filter(m => m.id !== it.id);
   if (others.length) h += `<div class="also">${en ? "Also published by" : "Cũng đăng tại"}: ${others.map(o =>
     `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} – ${esc(o.source_name)} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
@@ -288,9 +346,12 @@ function deepHtml(d, it) {
 function loadDeep(it) {
   if (!it.has_deep) return;
   const put = d => { const box = document.getElementById("deep"); if (box && location.hash.endsWith(encodeURIComponent(it.id))) box.innerHTML = d ? deepHtml(d, it) : ""; };
-  if (DEEP[it.id]) return put(DEEP[it.id]);
-  fetch(`details/${encodeURIComponent(it.id)}.json`).then(r => r.ok ? r.json() : null)
-    .then(d => { if (d) DEEP[it.id] = d; put(d); }).catch(() => put(null));
+  const rec = SAVED.get(it.id);
+  if (DEEP[it.id] || (rec && rec.deep)) return put(DEEP[it.id] || rec.deep);
+  fetchDeep(it).then(d => {
+    if (d && rec && !rec.deep) { rec.deep = d; putSaved(rec); }
+    put(d);
+  });
 }
 
 function showDetail() {
@@ -302,7 +363,9 @@ function showDetail() {
   loadDeep(it);
   document.getElementById("back").textContent = state.lang === "en" ? "‹ Back" : "‹ Quay lại";
   box.hidden = false; box.scrollTop = 0; document.body.classList.add("noscroll");
-  document.getElementById("dhide").onclick = () => { const was = HIDDEN.has(it.id); closeDetail(); toggleHidden(it.id, !was); };
+  const dh = document.getElementById("dhide");
+  if (dh) dh.onclick = () => { const was = HIDDEN.has(it.id); closeDetail(); toggleHidden(it.id, !was); };
+  document.getElementById("dsave").onclick = () => { setSaved(it.id, !SAVED.has(it.id)); showDetail(); };
 }
 let openedFromList = false;
 function openItem(id) { openedFromList = true; location.hash = "tin/" + encodeURIComponent(id); }
@@ -314,11 +377,16 @@ window.addEventListener("hashchange", showDetail);
 
 function render() {
   const since = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10);
-  const shown = DATA.items.filter(it => {
-    if (!it.is_primary) return false;
-    if (HIDDEN.has(it.id) !== viewHidden) return false;
-    if (dayOf(it) < since) return false;
-    if (state.agencies.size && !byCluster[it.cluster_id].some(m => state.agencies.has(m.agency))) return false;
+  const pool = view === "saved"
+    ? [...SAVED.values()].sort((a, b) => b.saved_at.localeCompare(a.saved_at)).map(r => byId[r.id]).filter(Boolean)
+    : DATA.items;
+  const shown = pool.filter(it => {
+    if (view !== "saved") {
+      if (!it.is_primary) return false;
+      if (HIDDEN.has(it.id) !== (view === "hidden")) return false;
+      if (dayOf(it) < since) return false;
+    }
+    if (state.agencies.size && !(byCluster[it.cluster_id] || [it]).some(m => state.agencies.has(m.agency))) return false;
     if (state.cat && it.category !== state.cat) return false;
     if ((it.importance ?? 1) < state.imp) return false;
     if (state.q) {
@@ -329,24 +397,28 @@ function render() {
   });
   const list = document.getElementById("list");
   const hb = document.getElementById("hidbtn");
-  hb.textContent = `Đã ẩn${HIDDEN.size ? ` (${HIDDEN.size})` : ""}`; hb.setAttribute("aria-pressed", viewHidden);
-  let html = viewHidden ? `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>` : "";
+  hb.textContent = `Đã ẩn${HIDDEN.size ? ` (${HIDDEN.size})` : ""}`; hb.setAttribute("aria-pressed", view === "hidden");
+  const sb = document.getElementById("savbtn");
+  sb.textContent = `★ Đã lưu${SAVED.size ? ` (${SAVED.size})` : ""}`; sb.setAttribute("aria-pressed", view === "saved");
+  let html = view === "hidden" ? `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>`
+    : view === "saved" ? `<div class="hidbar"><span>Tin đã lưu trên máy này, đọc được cả khi máy chủ đã xóa tin (sau ${DATA.meta.keep_days || 100} ngày). Vuốt trái để bỏ lưu.</span></div>` : "";
   let lastDay = "";
   if (!shown.length) {
-    list.innerHTML = html + `<p class="empty">${viewHidden ? "Chưa ẩn tin nào." : "Không có tin phù hợp bộ lọc."}</p>`;
+    list.innerHTML = html + `<p class="empty">${view === "hidden" ? "Chưa ẩn tin nào." : view === "saved" ? "Chưa lưu tin nào. Vuốt một tin sang phải để lưu." : "Không có tin phù hợp bộ lọc."}</p>`;
     bindHidBar(); return;
   }
   for (const it of shown) {
     const d = dayOf(it);
-    if (d !== lastDay) { html += `<h2 class="day">${fmtDay(d)}</h2>`; lastDay = d; }
+    if (view !== "saved" && d !== lastDay) { html += `<h2 class="day">${fmtDay(d)}</h2>`; lastDay = d; }
     html += card(it);
   }
-  if (!viewHidden && !localStorage.getItem("swipeTip")) html += '<p class="tip">Mẹo: vuốt một tin sang trái để ẩn tin không quan tâm.</p>';
+  if (view === "all" && !localStorage.getItem("swipeTip2")) html += '<p class="tip">Mẹo: vuốt trái để ẩn tin, vuốt phải để lưu tin đọc lại sau.</p>';
   list.innerHTML = html;
   bindHidBar();
   list.querySelectorAll(".card").forEach(c => {
     c.onclick = () => { if (!c.dataset.swiped) openItem(c.dataset.id); };
-    c.onkeydown = e => { if (e.key === "Enter") openItem(c.dataset.id); if (e.key === "Delete" || e.key === "Backspace") swipeOut(c); };
+    c.onkeydown = e => { if (e.key === "Enter") openItem(c.dataset.id); if (e.key === "Delete" || e.key === "Backspace") swipeOut(c);
+      if (e.key === "s" && view !== "hidden") setSaved(c.dataset.id, !SAVED.has(c.dataset.id)); };
     attachSwipe(c);
   });
   if (!document.getElementById("detail").hidden) showDetail();
@@ -378,20 +450,29 @@ function toast(msg, undo) {
 // Trượt thẻ ra khỏi màn hình rồi ẩn (hoặc bỏ ẩn khi đang xem mục "Đã ẩn").
 function swipeOut(card) {
   const wrap = card.parentElement, id = card.dataset.id;
-  localStorage.setItem("swipeTip", "1");
+  localStorage.setItem("swipeTip2", "1");
   card.classList.add("anim");
   card.style.transform = `translateX(${-wrap.offsetWidth - 20}px)`;
   setTimeout(() => {
     wrap.style.height = wrap.offsetHeight + "px"; void wrap.offsetHeight;
     wrap.style.height = "0px"; wrap.style.marginBottom = "0px";
-    setTimeout(() => toggleHidden(id, !viewHidden), 220);
+    setTimeout(() => view === "saved" ? setSaved(id, false) : toggleHidden(id, view !== "hidden"), 220);
   }, 200);
 }
 
+// Vuốt phải: lưu / bỏ lưu, thẻ trượt về chỗ cũ (không có ở mục "Đã ẩn" và "Đã lưu").
+function swipeSave(card) {
+  localStorage.setItem("swipeTip2", "1");
+  card.classList.add("anim");
+  card.style.transform = `translateX(${card.parentElement.offsetWidth * 0.4}px)`;
+  setTimeout(() => setSaved(card.dataset.id, !SAVED.has(card.dataset.id)), 180);
+}
+
 function attachSwipe(card) {
-  const lbl = card.parentElement.querySelector(".swlbl");
+  const wrap = card.parentElement, lblR = wrap.querySelector(".swlbl.r"), lblL = wrap.querySelector(".swlbl.l");
+  const canRight = view === "all";
   let x0 = 0, y0 = 0, dx = 0, t0 = 0, mode = null, pid = null;
-  const reset = () => { card.classList.add("anim"); card.style.transform = ""; lbl.style.opacity = 0; };
+  const reset = () => { card.classList.add("anim"); card.style.transform = ""; lblR.style.opacity = 0; lblL.style.opacity = 0; };
   card.addEventListener("pointerdown", e => {
     if (e.pointerType === "mouse" && e.button !== 0) return;
     // Bỏ qua chạm sát mép màn hình để không tranh cử chỉ "quay lại" của hệ điều hành.
@@ -404,20 +485,26 @@ function attachSwipe(card) {
     const mx = e.clientX - x0, my = e.clientY - y0;
     if (mode === "?") {
       if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
-      if (Math.abs(mx) > Math.abs(my) * 1.2 && mx < 0) { mode = "x"; card.setPointerCapture(pid); }
+      if (Math.abs(mx) > Math.abs(my) * 1.2 && (mx < 0 || canRight)) { mode = "x"; card.setPointerCapture(pid); }
       else { mode = null; return; }
     }
-    dx = Math.min(0, mx);
+    dx = canRight ? mx : Math.min(0, mx);
+    if (dx > 0) dx = Math.min(dx, wrap.offsetWidth * 0.5); // vuốt phải: kéo tối đa nửa thẻ
+    wrap.classList.toggle("right", dx > 0);
     card.style.transform = `translateX(${dx}px)`;
-    lbl.style.opacity = Math.min(1, -dx / 80);
+    lblR.style.opacity = Math.min(1, -dx / 80);
+    lblL.style.opacity = Math.min(1, dx / 80);
   });
   const end = e => {
     if (e.pointerId !== pid) return;
     const was = mode; mode = null; pid = null;
     if (was !== "x") return;
     card.dataset.swiped = "1"; setTimeout(() => delete card.dataset.swiped, 50);
-    const fast = -dx / Math.max(1, Date.now() - t0) > 0.6 && dx < -40;
-    if (e.type !== "pointercancel" && (dx < -card.offsetWidth * 0.35 || fast)) swipeOut(card); else reset();
+    const v = Math.abs(dx) / Math.max(1, Date.now() - t0), fast = v > 0.6 && Math.abs(dx) > 40;
+    if (e.type === "pointercancel") return reset();
+    if (dx < 0 && (dx < -card.offsetWidth * 0.35 || fast)) swipeOut(card);
+    else if (dx > 0 && (dx > card.offsetWidth * 0.25 || fast)) swipeSave(card);
+    else reset();
   };
   card.addEventListener("pointerup", end);
   card.addEventListener("pointercancel", end);
@@ -427,7 +514,7 @@ function renderStatus() {
   const m = DATA.meta;
   const t = m.updated_at ? new Date(m.updated_at).toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" }) : "?";
   document.getElementById("updated").textContent =
-    `Cập nhật lúc ${t} (giờ Việt Nam) · ${m.new_this_run ?? 0} tin mới ở lượt gần nhất · ${m.total ?? 0} tin lưu trữ`;
+    `Cập nhật lúc ${t} (giờ Việt Nam) · ${m.new_this_run ?? 0} tin mới ở lượt gần nhất · ${m.total ?? 0} tin trong ${m.keep_days || 100} ngày gần nhất`;
   const rows = Object.entries(m.sources || {}).map(([id, s]) => {
     const st = (m.status || {})[id];
     const cell = !st ? "chưa chạy" : st.ok ? `<span class="ok">OK</span> · ${st.found} mục, ${st.new} mới`
@@ -440,13 +527,19 @@ function renderStatus() {
   document.getElementById("status").innerHTML = rows.join("");
 }
 
-fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), loadSaved()]).then(([d]) => {
   DATA = d;
   for (const it of d.items) { byId[it.id] = it; (byCluster[it.cluster_id] ??= []).push(it); }
+  // Tin đã lưu nhưng máy chủ đã xóa: lấy từ bản lưu trên máy.
+  for (const rec of SAVED.values()) if (!byId[rec.id]) byId[rec.id] = { ...rec.item, _gone: true, has_deep: !!rec.deep };
+  // Bỏ khỏi danh sách ẩn những tin máy chủ đã xóa.
+  const before = HIDDEN.size; HIDDEN = new Set([...HIDDEN].filter(id => id in byId)); if (HIDDEN.size !== before) saveHidden();
+  refreshSaved();
   buildControls(); renderStatus(); render(); showDetail();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
 document.getElementById("back").onclick = closeDetail;
-document.getElementById("hidbtn").onclick = () => { viewHidden = !viewHidden; render(); scrollTo(0, 0); };
+document.getElementById("hidbtn").onclick = () => { view = view === "hidden" ? "all" : "hidden"; render(); scrollTo(0, 0); };
+document.getElementById("savbtn").onclick = () => { view = view === "saved" ? "all" : "saved"; render(); scrollTo(0, 0); };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
