@@ -186,6 +186,7 @@ def collect(sources: list[dict], state: dict, known_ids: set[str]) -> tuple[list
             fresh = fresh[:MAX_PER_SOURCE_FIRST_RUN]
         seen_by_source[sid] = sorted(seen)[-5000:]
         new_items.extend(fresh)
+        known_ids.update(x["id"] for x in fresh)  # cùng một tin có thể nằm ở hai nguồn (vd. FDA Drugs và Biologics)
         report[sid] = {"ok": True, "found": len(raw), "new": len(fresh), "at": now_iso()}
         print(f"[{sid}] {len(raw)} mục, {len(fresh)} mới")
     return new_items, report

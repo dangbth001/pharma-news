@@ -56,6 +56,8 @@ def main():
         sources = [s for s in sources if s["id"] in wanted]
 
     items = load_json(DATA / "items.json", [])
+    _ids = set()
+    items = [it for it in items if not (it["id"] in _ids or _ids.add(it["id"]))]  # bỏ tin trùng id từ các lượt cũ
     state = load_json(DATA / "state.json", {})
     status = load_json(DATA / "status.json", {})
 
