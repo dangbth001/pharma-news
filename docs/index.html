@@ -179,27 +179,52 @@ function loadRemoved() {
   const get = TOKEN
     ? gh("contents/docs/removed.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => JSON.parse(atob(j.content)))
     : pagesRemoved();
-  return get.catch(pagesRemoved).then(ids => { REMOVED = new Set(Array.isArray(ids) ? ids : []); });
+  return get.catch(pagesRemoved).then(ids => {
+    REMOVED = new Set(Array.isArray(ids) ? ids : []);
+    if (TOKEN) for (const [k, v] of Object.entries(PENDING)) v ? REMOVED.add(k) : REMOVED.delete(k);
+  });
 }
+// Thay đổi chưa ghi lên GitHub: giữ trên máy (id -> true = xóa, false = khôi phục) để không mất khi tải lại,
+// và gửi lại ở lần mở trang sau nếu lần trước lỗi.
+let PENDING = JSON.parse(localStorage.getItem("pendingRemoved") || "{}");
+const savePending = () => localStorage.setItem("pendingRemoved", JSON.stringify(PENDING));
+const ghErr = s => s === 401 ? "token sai hoặc đã hết hạn" : s === 403 || s === 404
+  ? "token không có quyền ghi (cần Contents: Read and write cho repo pharma-news)" : "lỗi GitHub " + s;
+function setAdminMsg(t) { const m = document.getElementById("tokmsg"); if (m) m.textContent = t; }
 let ghQueue = Promise.resolve();
-// Gộp thay đổi vào bản mới nhất trên GitHub (không ghi đè thay đổi khác), thử lại nếu bị trùng lúc ghi.
-function commitRemoved(id, remove) {
+// Gộp mọi thay đổi đang chờ vào bản mới nhất trên GitHub (không ghi đè thay đổi khác), thử lại nếu bị trùng lúc ghi.
+function flushRemoved() {
   ghQueue = ghQueue.then(async () => {
-    for (let i = 0; i < 3; i++) {
+    const ops = { ...PENDING }, keys = Object.keys(ops);
+    if (!keys.length) return;
+    for (let i = 0; i < 4; i++) {
       const r = await gh("contents/docs/removed.json");
-      if (!r.ok) throw new Error("HTTP " + r.status);
+      if (!r.ok) throw new Error(ghErr(r.status));
       const j = await r.json();
       const ids = new Set(JSON.parse(atob(j.content)));
-      remove ? ids.add(id) : ids.delete(id);
-      const body = JSON.stringify({ message: `${remove ? "Xóa" : "Khôi phục"} tin ${id}`, sha: j.sha,
+      for (const k of keys) ops[k] ? ids.add(k) : ids.delete(k);
+      const nAdd = keys.filter(k => ops[k]).length, nDel = keys.length - nAdd;
+      const msg = [nAdd && `Xóa ${nAdd} tin`, nDel && `Khôi phục ${nDel} tin`].filter(Boolean).join(", ");
+      const body = JSON.stringify({ message: msg, sha: j.sha,
         content: btoa(JSON.stringify([...ids].sort()) + "\n") });
       const w = await gh("contents/docs/removed.json", { method: "PUT", body });
-      if (w.ok) return;
-      if (w.status !== 409 && w.status !== 422) throw new Error("HTTP " + w.status);
+      if (w.ok) {
+        for (const k of keys) if (PENDING[k] === ops[k]) delete PENDING[k];
+        savePending(); setAdminMsg("Đang ở chế độ quản trị trên máy này. Đã ghi lên trang.");
+        if (Object.keys(PENDING).length) flushRemoved();
+        return;
+      }
+      if (w.status !== 409 && w.status !== 422) throw new Error(ghErr(w.status));
+      await new Promise(ok => setTimeout(ok, 800 * (i + 1)));
     }
-    throw new Error("GitHub đang bận, thử lại sau");
-  }).catch(e => toast(`Chưa ${remove ? "xóa" : "khôi phục"} được trên trang: ${e.message}`));
+    throw new Error("GitHub đang bận");
+  }).catch(e => {
+    const n = Object.keys(PENDING).length;
+    setAdminMsg(`Chưa ghi được ${n} thay đổi lên trang (${e.message}). Thay đổi vẫn giữ trên máy này và sẽ gửi lại khi mở trang.`);
+    toast(`Chưa ghi được lên trang: ${e.message}`);
+  });
 }
+function commitRemoved(id, remove) { PENDING[id] = remove; savePending(); flushRemoved(); }
 const isHidden = id => HIDDEN.has(id) || REMOVED.has(id);
 
 // view: "all" | "hidden" | "saved"
@@ -427,7 +452,7 @@ function render() {
     if (view !== "saved") {
       if (!it.is_primary) return false;
       if (isHidden(it.id) !== (view === "hidden")) return false;
-      if (dayOf(it) < since) return false;
+      if (view !== "hidden" && dayOf(it) < since) return false;
     }
     if (state.agencies.size && !(byCluster[it.cluster_id] || [it]).some(m => state.agencies.has(m.agency))) return false;
     if (state.cat && it.category !== state.cat) return false;
@@ -445,7 +470,7 @@ function render() {
   const sb = document.getElementById("savbtn");
   sb.textContent = `★ Đã lưu${SAVED.size ? ` (${SAVED.size})` : ""}`; sb.setAttribute("aria-pressed", view === "saved");
   let html = view === "hidden" ? (TOKEN
-      ? `<div class="hidbar"><span>Tin đã xóa khỏi trang (mọi người không thấy). Vuốt trái để khôi phục.</span></div>`
+      ? `<div class="hidbar"><span>Tin đã xóa khỏi trang (mọi người không thấy). Vuốt trái để khôi phục.</span>${HIDDEN.size ? `<button type="button" id="pushhidden">Xóa cho mọi người ${HIDDEN.size} tin đã ẩn trên máy này</button>` : ""}</div>`
       : `<div class="hidbar"><span>Tin đã ẩn. Vuốt trái để bỏ ẩn.</span>${HIDDEN.size ? '<button type="button" id="unhideall">Bỏ ẩn tất cả</button>' : ""}</div>`)
     : view === "saved" ? `<div class="hidbar"><span>Tin đã lưu trên máy này, đọc được cả khi máy chủ đã xóa tin (sau ${DATA.meta.keep_days || 100} ngày). Vuốt trái để bỏ lưu.</span></div>` : "";
   let lastDay = "";
@@ -471,6 +496,12 @@ function render() {
 }
 
 function bindHidBar() {
+  const p = document.getElementById("pushhidden");
+  if (p) p.onclick = () => {
+    const ids = [...HIDDEN]; HIDDEN.clear(); saveHidden();
+    for (const i of ids) { REMOVED.add(i); PENDING[i] = true; }
+    savePending(); flushRemoved(); render(); toast(`Đã xóa ${ids.length} tin khỏi trang`);
+  };
   const b = document.getElementById("unhideall");
   if (b) b.onclick = () => {
     const ids = [...HIDDEN]; HIDDEN.clear(); saveHidden(); render();
@@ -590,6 +621,7 @@ Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), load
   const before = HIDDEN.size; HIDDEN = new Set([...HIDDEN].filter(id => id in byId)); if (HIDDEN.size !== before) saveHidden();
   refreshSaved();
   buildControls(); renderStatus(); render(); showDetail();
+  if (TOKEN && Object.keys(PENDING).length) flushRemoved();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
 document.getElementById("back").onclick = closeDetail;
 document.getElementById("hidbtn").onclick = () => { view = view === "hidden" ? "all" : "hidden"; render(); scrollTo(0, 0); };
@@ -599,8 +631,11 @@ document.getElementById("toksave").onclick = async () => {
   const msg = document.getElementById("tokmsg"), t = document.getElementById("tok").value.trim();
   if (!t) return;
   const prev = TOKEN; TOKEN = t;
-  const r = await gh("").then(r => r.ok ? r.json() : null).catch(() => null);
-  if (!r || !(r.permissions && r.permissions.push)) { TOKEN = prev; msg.textContent = "Token không có quyền ghi vào repo này."; return; }
+  msg.textContent = "Đang kiểm tra token…";
+  // Thử ghi thật (tạo 1 blob rỗng, không đổi gì trên trang) vì quyền "push" của tài khoản không nói token có quyền ghi.
+  const st = await gh("git/blobs", { method: "POST", body: JSON.stringify({ content: "", encoding: "utf-8" }) })
+    .then(r => r.status).catch(() => 0);
+  if (st !== 201) { TOKEN = prev; msg.textContent = `Token không dùng được: ${st ? ghErr(st) : "không kết nối được GitHub"}.`; return; }
   localStorage.setItem("ghToken", t); msg.textContent = "Đã bật chế độ quản trị. Đang tải lại…"; setTimeout(() => location.reload(), 600);
 };
 document.getElementById("tokdel").onclick = () => { localStorage.removeItem("ghToken"); location.reload(); };

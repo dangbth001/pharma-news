@@ -127,8 +127,10 @@ def main():
     status.update(report)
     ids = {x["id"] for x in sources_all}
     status = {k: v for k, v in status.items() if k in ids or k == "_ai"}  # bỏ nguồn đã xóa
-    shown = [it for it in items if it["id"] not in removed]
-    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(shown), "keep_days": KEEP_DAYS,
+    # data.json vẫn chứa cả tin admin đã xóa để admin thấy trong mục "Đã xóa" và khôi phục được;
+    # trang lọc chúng đi cho người xem thường dựa vào docs/removed.json.
+    total = sum(1 for it in items if it["id"] not in removed)
+    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": total, "keep_days": KEEP_DAYS,
             "sources": {s["id"]: {"name": s["name"], "agency": s["agency"], "url": s["url"]}
                         for s in yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))},
             "status": status}
@@ -136,7 +138,7 @@ def main():
     save_json(DATA / "items.json", items)
     save_json(DATA / "state.json", state)
     save_json(DATA / "status.json", status)
-    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(shown)})
+    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(items)})
     print(f"Xong: {len(new)} tin mới, tổng {len(items)} tin")
 
 
