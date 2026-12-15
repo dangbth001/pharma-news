@@ -18,7 +18,31 @@ from .common import DATA, DOCS, ROOT, load_json, now_iso, save_json
 from .dedupe import assign_clusters
 from .classify import classify
 
-KEEP_DAYS = 365
+KEEP_DAYS = 100  # chỉ giữ tin trong 100 ngày; tin cũ hơn bị xóa (người dùng tự lưu trên máy những tin cần giữ)
+
+
+def age_day(it: dict) -> str:
+    """Ngày dùng để tính tuổi tin: ngày đăng hoặc cập nhật trên trang gốc (lấy ngày mới hơn), không có thì ngày lấy về."""
+    days = [d[:10] for d in (it.get("published"), it.get("updated")) if d]
+    return max(days) if days else it["first_seen"][:10]
+
+
+def prune_old(items: list[dict], state: dict) -> list[dict]:
+    """Bỏ tin quá KEEP_DAYS ngày và ghi id vào state["pruned"] để lượt sau không lấy lại như tin mới.
+    Chỉ áp dụng cho tin lấy về từ khi bật quy tắc (state["prune_from"]); tin có từ trước giữ nguyên để admin tự lọc."""
+    prune_from = state.setdefault("prune_from", now_iso())
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).date().isoformat()
+    keep, gone = [], []
+    for it in items:
+        old = it["first_seen"] >= prune_from and age_day(it) < cutoff
+        (gone if old else keep).append(it)
+    if gone:
+        pruned = state.get("pruned", [])
+        known = set(pruned)
+        pruned += [it["id"] for it in gone if it["id"] not in known]
+        state["pruned"] = pruned[-50000:]  # giữ thứ tự xóa, cắt bớt id cũ nhất nếu quá dài
+        print(f"Xóa {len(gone)} tin cũ hơn {KEEP_DAYS} ngày")
+    return keep
 
 
 def export_details(items: list[dict]) -> list[dict]:
@@ -61,13 +85,21 @@ def main():
     state = load_json(DATA / "state.json", {})
     status = load_json(DATA / "status.json", {})
 
-    new, report = collect(sources, state, {it["id"] for it in items})
+    # Tin đã bị xóa vì quá hạn vẫn tính là "đã biết" để không bị thêm lại như tin mới.
+    # Tin admin đã xóa khỏi trang (vuốt trái, ghi vào docs/removed.json): vẫn giữ trong data/items.json
+    # để có thể khôi phục, nhưng không xuất ra trang và không bị lấy lại như tin mới.
+    removed = set(load_json(DOCS / "removed.json", []))
+    new, report = collect(sources, state, {it["id"] for it in items} | set(state.get("pruned", [])) | removed)
     items.extend(new)
 
     # Ngày đăng / cập nhật trên trang gốc (cho tin cào HTML không có ngày)
     from . import enrich
     enrich.SCRAPED = {s["id"] for s in sources_all if s["type"] == "scrape"}
     enrich_dates(items)
+    # Xóa tin quá hạn trước khi gọi AI để không tốn lượt tóm tắt cho tin sắp bị xóa.
+    items = prune_old(items, state)
+    kept = {it["id"] for it in items}
+    new = [it for it in new if it["id"] in kept]
 
     # Phân loại bằng từ khóa cho mọi tin mới (miễn phí). Nếu có cấu hình AI thì AI ghi đè bằng bản tóm tắt tiếng Việt.
     for it in new:
@@ -87,8 +119,7 @@ def main():
         ai_report["pending_after"] = sum(1 for it in items if not it.get("ai"))
         status["_ai"] = {**ai_report, "at": now_iso()}
 
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
-    items = [it for it in items if it.get("relevant", True) and it["first_seen"] >= cutoff
+    items = [it for it in items if it.get("relevant", True)
              and len(it["title"]) >= 12 and not re.match(r"(?i)^(documents|view all)", it["title"])]
     assign_clusters(items)
     items.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
@@ -96,7 +127,8 @@ def main():
     status.update(report)
     ids = {x["id"] for x in sources_all}
     status = {k: v for k, v in status.items() if k in ids or k == "_ai"}  # bỏ nguồn đã xóa
-    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(items),
+    shown = [it for it in items if it["id"] not in removed]
+    meta = {"updated_at": now_iso(), "new_this_run": len(new), "total": len(shown), "keep_days": KEEP_DAYS,
             "sources": {s["id"]: {"name": s["name"], "agency": s["agency"], "url": s["url"]}
                         for s in yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))},
             "status": status}
@@ -104,7 +136,7 @@ def main():
     save_json(DATA / "items.json", items)
     save_json(DATA / "state.json", state)
     save_json(DATA / "status.json", status)
-    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(items)})
+    save_json(DOCS / "data.json", {"meta": meta, "items": export_details(shown)})
     print(f"Xong: {len(new)} tin mới, tổng {len(items)} tin")
 
 

@@ -26,3 +26,8 @@ python -m http.server -d docs           # xem trang tại http://localhost:8000
 ## Thêm/bớt nguồn
 Sửa `sources.yaml`. Với nguồn `scrape`, `link_pattern` là regex chọn link tin trong trang; lần chạy đầu chỉ lấy 15 mục làm mốc, các lần sau chỉ lấy mục mới xuất hiện.
 Bảng "Tình trạng nguồn" cuối trang cho biết nguồn nào đang lỗi (ví dụ trang đổi cấu trúc hoặc chặn truy cập).
+
+## Lưu trữ
+- Máy chủ chỉ giữ tin trong 100 ngày (`KEEP_DAYS` trong `app/run.py`), tính theo ngày đăng/cập nhật trên trang gốc, không có thì theo ngày lấy về. Quy tắc chỉ áp dụng cho tin lấy về từ khi bật (`prune_from` trong `data/state.json`); tin có từ trước giữ nguyên. Id tin đã xóa ghi vào `pruned` để không bị lấy lại.
+- Trên trang: vuốt phải để lưu. Tin đã lưu (cả tóm tắt và bài chi tiết) nằm trong IndexedDB của trình duyệt trên từng máy, vẫn đọc được sau khi máy chủ xóa tin.
+- Vuốt trái: người xem thường chỉ ẩn trên máy mình. Admin (dán GitHub token ở mục "Quản trị" cuối trang) xóa tin khỏi trang cho mọi người: id được ghi vào `docs/removed.json`, trang lọc ngay, lượt chạy sau không xuất tin đó nữa (vẫn giữ trong `data/items.json` để khôi phục được trong mục "Đã xóa").

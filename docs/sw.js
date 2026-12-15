@@ -1,5 +1,5 @@
 // Lưu tạm trang và dữ liệu để mở được cả khi mất mạng. Dữ liệu luôn ưu tiên bản mới nhất từ mạng.
-const CACHE = "tin-duoc-v6";
+const CACHE = "tin-duoc-v7";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/icon-192.png"];
 
 self.addEventListener("install", e => {
