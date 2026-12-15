@@ -1,0 +1,69 @@
+{
+ "background_vi": "Văn bản này được ban hành nhằm triển khai các yêu cầu pháp lý về cảnh giác dược theo Quy chế (EC) No 726/2004, Chỉ thị 2001/83/EC và Quy chế thực thi (EU) No 520/2012 của Ủy ban Châu Âu. Phiên bản đầu tiên của GVP Mô-đun IX có hiệu lực từ ngày 02/07/2012. Phiên bản Sửa đổi 1 (Rev 1) được hoàn thiện sau quá trình tham vấn công chúng từ tháng 8 đến tháng 10 năm 2016, nhằm làm rõ quy trình giám sát EudraVigilance của các cơ sở sở hữu giấy phép lưu hành, thống nhất thuật ngữ và điều chỉnh cách thức xử lý các vấn đề an toàn khẩn cấp.",
+ "background_en": "This guideline was developed to implement the legal pharmacovigilance provisions outlined in Regulation (EC) No 726/2004, Directive 2001/83/EC, and Commission Implementing Regulation (EU) No 520/2012. The original version of GVP Module IX came into effect on 2 July 2012. Revision 1 (Rev 1) was finalized following public consultation held between August and October 2016 to clarify MAH requirements for EudraVigilance data monitoring, harmonize signal management terminology, and streamline procedures for handling emerging safety issues.",
+ "details_vi": [
+  "Văn bản phân định rõ các giai đoạn trong chu trình quản lý tín hiệu an toàn: Phát hiện tín hiệu (tìm kiếm/nhận diện từ mọi nguồn dữ liệu); Thẩm định tín hiệu (đánh giá bằng chứng xem có đủ cơ sở chứng minh mối liên quan nhân quả mới hoặc khía cạnh mới hay không); Xác nhận tín hiệu (PRAC Rapporteur hoặc Lead Member State quyết định xem tín hiệu có cần PRAC phân tích và ưu tiên hóa hay không); Phân tích và ưu tiên hóa; Đánh giá tín hiệu; và Đưa ra khuyến nghị can thiệp.",
+  "Vấn đề an toàn mới nổi (emerging safety issue) được định nghĩa là vấn đề an toàn đòi hỏi cơ quan quản lý phải xem xét khẩn cấp do tác động nghiêm trọng tiềm tàng lên cán cân lợi ích - nguy cơ hoặc sức khỏe cộng đồng. MAH phải gửi thông báo bằng văn bản qua hòm thư điện tử chuyên biệt (P-PV-emerging-safety-issue@ema.europa.eu) và tới các quốc gia thành viên liên quan trong vòng không quá 3 ngày làm việc.",
+  "MAH có trách nhiệm giám sát liên tục cơ sở dữ liệu EudraVigilance tương ứng với mức độ truy cập được cấp (gói dữ liệu mức độ 2B hoặc mức độ 3). Tần suất giám sát EudraVigilance được khuyến cáo tối thiểu là 6 tháng một lần, và cần dày hơn đối với các thuốc thuộc Danh mục giám sát bổ sung (Black Triangle).",
+  "Khi MAH phát hiện tín hiệu an toàn mới từ EudraVigilance, có 3 lựa chọn thủ tục tùy tình huống: Nộp hồ sơ thay đổi (variation) giấy phép lưu hành nếu kết luận cần sửa đổi thông tin sản phẩm/RMP (trong 3 tháng với nguy cơ quan trọng, 6 tháng với nguy cơ khác); Đưa vào báo cáo PSUR nếu PSUR đến hạn nộp trong vòng 6 tháng; hoặc nộp Thông báo tín hiệu độc lập (standalone signal notification) trong vòng 30 ngày nếu không thuộc 2 trường hợp trên.",
+  "Đối với thông báo tín hiệu độc lập hoặc tín hiệu do EMA/Quốc gia thành viên thẩm định, PRAC Rapporteur hoặc Quốc gia thành viên dẫn đầu có thời hạn 30 ngày để đưa ra quyết định xác nhận (confirmed signal) hoặc không xác nhận (non-confirmed signal). Lý do không xác nhận có thể do tín hiệu đã được xử lý qua quy trình khác (PSUR, variation), đã có trong thông tin sản phẩm, hoặc thiếu ý nghĩa lâm sàng.",
+  "Đối với các tín hiệu được PRAC xem xét đánh giá, thời hạn tiêu chuẩn đặt ra là 2 tháng để MAH cung cấp dữ liệu phân tích tích lũy bổ sung và 2 tháng tiếp theo để Rapporteur lập báo cáo đánh giá trình PRAC thông qua khuyến nghị.",
+  "Các khuyến nghị cuối cùng của PRAC có thể bao gồm: yêu cầu nộp thêm dữ liệu, cập nhật thông tin sản phẩm qua hồ sơ thay đổi, cập nhật RMP, triển khai biện pháp giảm thiểu nguy cơ bổ sung (tài liệu giáo dục, phát hành thư gửi cán bộ y tế DHPC), yêu cầu thực hiện nghiên cứu an toàn sau cấp phép (PASS), hoặc khởi động quy trình xem xét lại toàn EU (referral).",
+  "Quản lý tín hiệu an toàn được xếp loại là quy trình trọng yếu (critical process), bắt buộc các tổ chức phải thiết lập hệ thống quản lý chất lượng, quy trình thao tác chuẩn (SOP), đào tạo nhân sự, kiểm soát dấu vết kiểm toán (audit trail) và mô tả hệ thống trong PSMF."
+ ],
+ "details_en": [
+  "The guideline outlines the clear sequence of the signal management lifecycle: signal detection (identifying signals from any source); signal validation (evaluating evidence to verify plausible causality or a new aspect of a known association); signal confirmation (decision by PRAC Rapporteur or Lead Member State on whether PRAC prioritization is needed); analysis and prioritization; comprehensive assessment; and recommendations for regulatory action.",
+  "An emerging safety issue is defined as a safety concern requiring urgent regulatory attention due to potential major impact on the benefit-risk balance or public health. MAHs must notify the EMA via a dedicated inbox (P-PV-emerging-safety-issue@ema.europa.eu) and relevant national competent authorities within a maximum of 3 working days.",
+  "MAHs are legally obligated to continuously monitor EudraVigilance data according to their granted access levels (Level 2B or Level 3 dataset). The recommended baseline monitoring periodicity is at least once every 6 months, with increased frequency recommended for products subject to additional monitoring.",
+  "For validated signals detected by MAHs from EudraVigilance, three procedural pathways exist: submit a variation within 3 months for important risks or 6 months for non-important risks; report within the upcoming PSUR if its submission is due within 6 months; or submit a standalone signal notification form within 30 days if neither pathway applies.",
+  "Upon receipt of a standalone signal notification or EMA/NCAs validated signal in EPITT, the PRAC Rapporteur or Lead Member State has a 30-day window to confirm or non-confirm the signal. Non-confirmation may occur if the risk is already addressed in product labels, ongoing procedures, or lacks clinical relevance.",
+  "When a confirmed signal enters PRAC formal assessment, the standard timeline allows 2 months for MAHs to submit cumulative safety reviews and discussions, followed by 2 months for the appointed PRAC Rapporteur to draft the assessment report.",
+  "PRAC recommendations adopted post-assessment may include: requests for supplementary data, mandatory label updates via variation applications, updates to the RMP, implementation of additional risk minimization measures (educational materials, DHPC), post-authorization safety study (PASS) obligations, or initiating an EU referral procedure.",
+  "Signal management is formally classified as a critical pharmacovigilance process, requiring dedicated quality management systems, detailed procedures, competent staff training, comprehensive tracking/audit trails, and full documentation within the MAH's PSMF."
+ ],
+ "affected_vi": "Các cơ sở sở hữu giấy phép lưu hành (MAH) thuốc tại EU, các cơ quan quản lý dược phẩm quốc gia thành viên EU, Cơ quan Quản lý Dược phẩm Châu Âu (EMA) và Ủy ban PRAC.",
+ "affected_en": "Marketing authorisation holders (MAHs) of human medicinal products in the EU, national competent authorities of EU Member States, the European Medicines Agency (EMA), and the PRAC.",
+ "timeline": [
+  {
+   "date": "2012-07-02",
+   "event_vi": "Phiên bản đầu tiên của GVP Mô-đun IX chính thức có hiệu lực",
+   "event_en": "Date of coming into effect of the first version of GVP Module IX"
+  },
+  {
+   "date": "2016-08-08",
+   "event_vi": "Phát hành dự thảo Revision 1 để lấy ý kiến công chúng rộng rãi",
+   "event_en": "Release of draft Revision 1 for public consultation"
+  },
+  {
+   "date": "2016-10-14",
+   "event_vi": "Kết thúc thời hạn góp ý cho dự thảo Revision 1",
+   "event_en": "End of public consultation for draft Revision 1"
+  },
+  {
+   "date": "2017-10-09",
+   "event_vi": "Giám đốc điều hành EMA chính thức thông qua phiên bản GVP Mô-đun IX (Rev 1)",
+   "event_en": "Revised draft Revision 1 adopted by Executive Director as final"
+  },
+  {
+   "date": "2017-11-22",
+   "event_vi": "GVP Mô-đun IX (Rev 1) bắt đầu có hiệu lực chung",
+   "event_en": "Date of coming into effect of Revision 1"
+  },
+  {
+   "date": "2018-02-22",
+   "event_vi": "Yêu cầu bắt buộc MAH giám sát EudraVigilance và báo cáo tín hiệu bắt đầu áp dụng",
+   "event_en": "Requirement for MAHs to monitor EudraVigilance and report validated signals enters into force"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận Đăng ký thuốc và Cảnh giác dược cần lưu ý các mốc thời gian báo cáo khắt khe (3 ngày làm việc đối với vấn đề an toàn mới nổi, 30 ngày đối với thông báo tín hiệu độc lập, 3-6 tháng đối với hồ sơ thay đổi nhãn/RMP do tín hiệu).",
+  "Do Cục Quản lý Dược (DAV) thường tham chiếu các quyết định an toàn và khuyến nghị cập nhật thông tin thuốc từ EMA/PRAC, doanh nghiệp nên chủ động theo dõi các khuyến nghị định kỳ của PRAC để kịp thời cập nhật Tờ tóm tắt đặc tính sản phẩm (SmPC) và Tờ hướng dẫn sử dụng tại Việt Nam.",
+  "Cần rà soát Hồ sơ tổng thể hệ thống cảnh giác dược (PSMF) và các SOP nội bộ về phát hiện và quản lý tín hiệu an toàn thuốc để bảo đảm tuân thủ các nguyên tắc khoa học và kiểm soát chất lượng tương đương chuẩn mực GVP."
+ ],
+ "implications_en": [
+  "Regulatory affairs and pharmacovigilance teams should note the strict reporting timelines (3 working days for emerging safety issues, 30 days for standalone signal notifications, 3-6 months for label/RMP variation filings).",
+  "Because the Drug Administration of Vietnam (DAV) frequently refers to EMA/PRAC safety decisions and label recommendations, companies should proactively monitor PRAC outcomes to align local prescribing information and package leaflets in Vietnam in a timely manner.",
+  "Internal SOPs for signal detection/validation and the Pharmacovigilance System Master File (PSMF) should be reviewed to ensure alignment with international GVP quality and audit trail standards."
+ ],
+ "source_excerpt": "See websites for contact details European Medicines Agency www.ema.europa.eu Heads of Medicines Agencies www.hma.eu The European Medicines Agency is an agency of the European Union © European Medicines Agency and Heads of Medicines Agencies, 2026. Reproduction is authorised provided the source is acknowledged. 9 October 2017 EMA/827661/2011 Rev 1* - Superseded version Guideline on good pharmacovigilance practices (GVP) Module IX – Signal management (Rev 1) Date of coming into effect of first version 2 July 2012 Draft Revision 1* finalised by the Agency in collaboration with Member States 30 June 2016 Draft Revision 1 agreed by the European Risk Management Facilitation Group (ERMS FG) 18 July 2016 Draft Revision 1 adopted by Executive Director 4 August 2016 Release for public consultation 8 August 2016 End of consultation (deadline for comments) 14 October 2016 Revised draft Revision 1 finalised by the Agency in collaboration with Member States 27 September 2017 Revised draft Revision 1 agreed by the EU Network Pharmacovigilance Oversight Group (EU-POG) 4 October 2017 Revised draft Revision 1 adopted by Executive Director as final 9 October 2017 Date for coming into effect of Revision 1* 22 November 2017** This version is not valid anymore, but kept on the Agency’s website for the purpose of public access to historical documents. For the valid version, please refer to the Agency’s GVP webpage for the latest revision of this GVP Module. ** Note: The requirement for marketing authorisation holders to monitor EudraVigilance data (Sections IX.C.1.1. and IX.C.3.) and inform the Agency and national competent authorities of validated signals (Section IX.C.4.) will enter into force on 22 February 2018 and will only apply, for a transition period, to active substances contained in medicinal products included in the ‘List of medicinal products under additional monitoring’ in force as of 22 November 2017. Please refer to dedicated communication from the Agency for more details. * Note: Revision 1 is a major revision with modifications throughout and contains the following: - Revised definition and process for emerging safety issues, previously addressed in GVP Module VI (IX.A.1.1. and IX.C.2.); Guideline on good pharmacovigilance practices (GVP) – Module IX (Rev 1) EMA/827661/2011 Rev 1 (Superseded version – not valid anymore) Page 2/25 - Streamlined information on scientific aspects of signal management (IX.B.2. to IX.B.4.), statistical aspects now addressed in …"
+}

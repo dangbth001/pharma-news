@@ -1,0 +1,41 @@
+{
+ "background_vi": "XEVMPD (eXtended EudraVigilance Medicinal Product Dictionary) là cơ sở dữ liệu quan trọng của Liên minh Châu Âu phục vụ việc thu thập và quản lý thông tin các thuốc lưu hành cho người nhằm hỗ trợ cảnh giác dược. Để hỗ trợ các đơn vị nắm giữ giấy phép lưu hành (MAH) và các bên liên quan cập nhật dữ liệu chính xác, EMA thường xuyên tổ chức các buổi hỗ trợ kỹ thuật và giải đáp thắc mắc.",
+ "background_en": "The eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) is a critical EU database used to collect and manage information on authorized human medicinal products to support pharmacovigilance. To assist marketing authorisation holders (MAHs) and stakeholders in maintaining accurate data submissions, EMA conducts regular technical support and Q&A sessions.",
+ "details_vi": [
+  "Phiên hỏi đáp kỹ thuật trực tuyến về dịch vụ XEVMPD được ấn định vào ngày 02 tháng 02 năm 2027, phát sóng trực tiếp từ 09:30 đến 10:30 giờ Amsterdam (CET).",
+  "Mục tiêu chính của buổi làm việc là cung cấp kênh tương tác trực tiếp để nhóm dịch vụ quản trị dữ liệu pháp lý của EMA giải đáp các câu hỏi thực tế của doanh nghiệp và chuyên viên pháp chế liên quan đến XEVMPD.",
+  "Chương trình này thuộc chuỗi hỗ trợ kỹ thuật được EMA duy trì định kỳ hàng tháng cho đến cuối năm 2027.",
+  "EMA lưu ý rõ phạm vi của phiên này giới hạn ở XEVMPD; các thắc mắc về SPOR (Substance, Organisation, Referentials Management Services) hoặc PMS (Product Management Service) sẽ được giải quyết tại các phiên hội thảo chuyên đề riêng."
+ ],
+ "details_en": [
+  "The online technical Q&A clinic on the XEVMPD service is scheduled for 2 February 2027, broadcast live from 09:30 to 10:30 Amsterdam time (CET).",
+  "The primary purpose is to provide a direct interaction channel where EMA's regulatory data management services team answers practical questions regarding the XEVMPD service.",
+  "This session is part of a routine monthly clinic series running until the end of 2027.",
+  "EMA notes that the scope of this session is restricted to XEVMPD; inquiries regarding SPOR (Substance, Organisation, Referentials Management Services) or PMS (Product Management Service) are addressed in dedicated separate series."
+ ],
+ "affected_vi": "Các đơn vị nắm giữ giấy phép lưu hành thuốc (MAH), chuyên viên quản lý dữ liệu đăng ký thuốc và cán bộ cảnh giác dược có sản phẩm đăng ký lưu hành hoặc nộp dữ liệu tại thị trường Châu Âu (EU).",
+ "affected_en": "Marketing authorisation holders (MAHs), regulatory data management specialists, and pharmacovigilance professionals responsible for submitting product data in the European Union.",
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "event_vi": "EMA công bố thông báo tổ chức phiên hỏi đáp XEVMPD tháng 2/2027.",
+   "event_en": "EMA published the announcement for the February 2027 XEVMPD Q&A clinic."
+  },
+  {
+   "date": "2027-02-02",
+   "event_vi": "Diễn ra phiên hỏi đáp trực tuyến XEVMPD từ 09:30 đến 10:30 CET.",
+   "event_en": "Live broadcast of the XEVMPD Q&A clinic from 09:30 to 10:30 CET."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược Việt Nam có kế hoạch hoặc đang duy trì số đăng ký thuốc tại EU nên cử cán bộ phụ trách dữ liệu pháp lý/cảnh giác dược tham gia để nắm bắt các yêu cầu vận hành hệ thống XEVMPD.",
+  "Cần phân biệt rõ nội dung giữa cơ sở dữ liệu XEVMPD và hệ thống dữ liệu SPOR/PMS để chuẩn bị câu hỏi phù hợp với đúng phiên giải đáp của EMA.",
+  "Theo dõi các xu hướng chuẩn hóa dữ liệu dược phẩm của EMA để chủ động nâng cao năng lực quản trị dữ liệu thuốc trong doanh nghiệp."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies holding or seeking EU marketing authorisations should have regulatory data/pharmacovigilance staff attend to understand operational XEVMPD requirements.",
+  "Stakeholders should clearly distinguish between XEVMPD inquiries and SPOR/PMS topics to prepare questions for the appropriate EMA clinic sessions.",
+  "Monitor EMA's data standardization initiatives to proactively enhance regulatory product data management practices internally."
+ ],
+ "source_excerpt": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - February 2027 Event Human Medicines Add to calendar Google Calendar Apple Calendar Office365 Calendar Outlook Calendar Yahoo Calendar The original event time is: Tuesday, February 2, 2027 - 09:30 - 10:30 Amsterdam time (CET) Date Tuesday, 02 February 2027 , 09:30 - 10:30 Amsterdam time (CET) Location Online Live broadcast Event summary In this Q&A session, EMA's regulatory data management services team is available to answer your questions regarding the XEVMPD Service. These Q&A clinics take place monthly until the end of 2027. If you have questions on Substance, Organisation, Referentials Management Services or Product Management Service (PMS), note that dedicated Q&A clinics series are planned for those topics as well. Registration To participate in the webinar, please register via the Webex link: Q&A Clinics for XEVMPD service Related content Past and upcoming Q&A clinics on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service Share this page"
+}

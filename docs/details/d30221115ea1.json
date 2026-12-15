@@ -1,0 +1,90 @@
+{
+ "background_vi": "Sự phát triển mạnh mẽ của các liệu pháp dựa trên oligonucleotide (ONT) mở ra tiềm năng điều trị to lớn cho nhiều bệnh lý hiểm nghèo, bệnh hiếm và liệu pháp cá thể hóa. Trước khi có ICH S13, không có hướng dẫn hài hòa quốc tế chuyên biệt nào cho ONT, khiến các nhà phát triển phải dựa vào hướng dẫn ICH M3 vốn không bao quát đầy đủ tính chất độc đáo của nhóm phân tử này. Dự thảo ICH S13 được ban hành tại Bước 2b nhằm thiết lập các chuẩn mực khoa học thống nhất, hỗ trợ nguyên tắc 3Rs (thay thế, giảm thiểu, tinh chế động vật thí nghiệm) và đẩy nhanh tiến độ đưa thuốc ONT đến với người bệnh.",
+ "background_en": "Oligonucleotide-based therapeutics (ONTs) represent a rapidly advancing modality offering substantial clinical potential for rare conditions, common diseases, and individualized treatments. Prior to ICH S13, no dedicated international harmonised guidance existed for ONTs, compelling sponsors to rely on ICH M3 which failed to address the modality's distinct biological and pharmacokinetic features. The ICH S13 draft guideline was released at Step 2b to establish harmonised scientific criteria, endorse the 3Rs principles (replacement, reduction, refinement), and accelerate patient access to innovative oligonucleotide medicines.",
+ "details_vi": [
+  "Về phạm vi và định nghĩa: Hướng dẫn áp dụng cho hoạt chất oligonucleotide kết hợp cùng hệ thống phân phối (DDS) như dạng liên hợp (GalNAc, kháng thể) hoặc hạt nano lipid (LNP). Áp dụng cho các nhóm ASO (cắt qua RNase H, biến đổi vị trí nối splice-switching, ức chế miRNA, chỉnh sửa RNA ADAR), siRNA, saRNA và miRNA mimics. Hướng dẫn loại trừ gRNA phục vụ chỉnh sửa DNA, vaccine DNA/RNA và mRNA mã hóa.",
+  "Khái niệm ONT đã được đặc tính hóa (Well-characterised ONT): Cho phép các hoạt chất cùng nhóm có cấu trúc, thành phần hóa học và DDS tương tự được kế thừa dữ liệu an toàn phi lâm sàng sẵn có (từ y văn, dữ liệu sở hữu của nhà tài trợ hoặc quyền tham chiếu). Điều này giúp giảm thiểu các thử nghiệm độc tính lặp lại cho các chỉ tiêu không phụ thuộc vào trình tự chuỗi.",
+  "Ứng dụng phương pháp tiếp cận mới (NAMs): Khuyến khích sử dụng có cơ sở khoa học các công cụ in vitro, in silico (QSAR), mô hình tế bào người nhằm đánh giá tác động on-target/off-target, giải thích cơ chế độc tính loài và đánh giá nguy cơ của tạp chất liên quan đến sản phẩm.",
+  "Đánh giá Dược lý: Cần tiến hành nghiên cứu on-target trên ít nhất một loài có hoạt tính dược lý trước thử nghiệm FIH. Khi thiếu loài tương thích do tính đặc hiệu trình tự người, có thể cân nhắc dùng phân tử thay thế đặc hiệu loài (surrogate molecule) hoặc động vật chuyển gen (transgenic models). Đối với off-target phụ thuộc lai hóa, bắt buộc thực hiện sàng lọc in silico trên toàn bộ transcriptome người và kiểm tra in vitro tế bào người (như giải trình tự RNAseq).",
+  "Dược lý an toàn: Ưu tiên tích hợp các chỉ tiêu tim mạch, hô hấp và thần kinh trung ương (CNS) vào nghiên cứu độc tính chung. Đối với an toàn tim mạch toàn thân, khuyến cáo ban đầu là đo in vivo QTc nhạy cảm; thử nghiệm hERG in vitro thường quy không được xem là lựa chọn hàng đầu cho ONT.",
+  "Đặc điểm Dược động học (PK/TK): ONT thường có đặc tính đào thải nhanh khỏi huyết tương nhưng lưu giữ kéo dài trong mô, tạo ra sự chênh lệch lớn giữa nồng độ huyết tương và hiệu ứng dược lực tại mô. Chuyển hóa chủ yếu qua enzyme nuclease được bảo tồn cao giữa các loài. Các chất chuyển hóa dạng cắt ngắn chuỗi ở người vượt quá 10% tổng mức phơi nhiễm cần được đánh giá an toàn và sàng lọc nguy cơ off-target.",
+  "Độc tính liều lặp lại (General Toxicology): Đối với ONT mới, khuyến nghị đánh giá trên 2 loài (1 loài gặm nhấm và 1 không gặm nhấm); có thể giảm xuống 1 loài nghiên cứu mạn tính tối đa 6 tháng nếu độc tính bán mạn tính có thể dự đoán và PK tương đương nhóm đã biết. Đối với 'well-characterised ONT', nghiên cứu bán mạn tính 3 tháng trên 1 loài có thể là đủ nếu không phát hiện độc tính mới bất thường.",
+  "Lựa chọn liều khởi đầu trên người (FIH): Xác định dựa trên NOAEL của loài nhạy cảm nhất kết hợp hệ số an toàn và diện tích dưới đường cong tích lũy (cumulative AUC). Có thể áp dụng phương pháp liều hoạt tính dược lý (PAD) hoặc mức tác động sinh học tối thiểu dự kiến (MABEL) cho các ONT tác động lên điều hòa miễn dịch.",
+  "Độc tính di truyền (Genotoxicity): Tuân thủ ICH S2 đối với ONT có biến đổi hóa học mới hoặc DDS phân tử nhỏ mới. Miễn trừ thử nghiệm độc tính gen thực nghiệm nếu ONT chỉ chứa nucleic acid tự nhiên hoặc các cấu trúc hóa học/DDS đã được chứng minh an toàn (âm tính qua ≥2 phân tử có cùng kiểu biến đổi). Đồng thời, hướng dẫn yêu cầu đánh giá nguy cơ tạo cấu trúc chuỗi ba (triplex formation) trên hệ gen.",
+  "Độc tính sinh ung thư (Carcinogenicity): Áp dụng phương pháp trọng số bằng chứng (WoE) qua 7 yếu tố. Khi cần khảo nghiệm thực nghiệm, khuyến nghị thực hiện thử nghiệm sinh học 2 năm trên 1 loài gặm nhấm thay vì mô hình chuột chuyển gen rasH2 6 tháng đối với ONT mới.",
+  "Độc tính sinh sản và phát triển (DART): Tuân thủ ICH S5 và ICH M3, ưu tiên loài có hoạt tính dược lực. Trường hợp ONT không có hoạt tính trên loài thường quy, cần cân nhắc thử nghiệm kết hợp phân tử surrogate trên 1 loài cùng với ứng viên lâm sàng trên 2 loài (chuột và thỏ) cho thử nghiệm EFD."
+ ],
+ "details_en": [
+  "Scope and Definition: The guideline applies to the complete drug product comprising the oligonucleotide and its drug delivery system (DDS), such as conjugates (GalNAc, antibodies) or lipid nanoparticles (LNPs). Classes covered include ASOs (RNase H-dependent, splice-switching, antagomirs, ADAR RNA editing), siRNAs, saRNAs, and miRNA mimics. Out of scope are DNA-targeting gRNAs, prophylactic/therapeutic DNA/RNA vaccines, and protein-coding mRNAs.",
+  "Well-characterised ONT Concept: Enables candidate molecules sharing the same class, chemical modifications, and DDS to leverage prior nonclinical data from literature, proprietary databases, or rights of reference. This approach reduces redundant nonclinical studies for sequence-independent endpoints, supporting 3Rs.",
+  "Application of NAMs: Sponsors are encouraged to utilize in vitro, in silico (QSAR), and human cell-derived New Approach Methodologies to clarify human biological relevance, investigate target/off-target interactions, and evaluate product-related impurities without unnecessary animal usage.",
+  "Pharmacology Requirements: On-target pharmacodynamics must be assessed in at least one responsive species prior to FIH trials; animal surrogates or human-target transgenic models may be utilized if cross-reactivity is lacking. Hybridisation-dependent off-target binding must be screened pre-FIH via in silico alignment against the entire human transcriptome combined with human cell-based in vitro profiling (e.g., RNAseq).",
+  "Safety Pharmacology: Organ function assessments (cardiovascular, respiratory, CNS) should be embedded into general toxicity studies where feasible. For systemic ONTs, a sensitive in vivo QTc study is recommended initially; routine in vitro hERG testing is not predictive and discouraged as a primary test.",
+  "Pharmacokinetic Profile: ONTs typically exhibit rapid clearance from circulation but prolonged tissue half-life, causing a divergence between plasma PK and tissue PD. Metabolism occurs primarily through conserved endogenous nucleases. Shortened human oligonucleotide metabolites exceeding 10% of total drug exposure require tailored off-target and safety characterisation.",
+  "Repeat-Dose Toxicology: Novel ONTs generally require two species; however, an abbreviated single-species chronic program up to 6 months is permissible when subchronic studies demonstrate predictable toxicity and comparable PK. For well-characterised ONTs, a 3-month subchronic study in a single species with reduced dose groups may suffice under a WoE evaluation.",
+  "First-in-Human Starting Dose: Calculated using NOAEL from the most sensitive or human-relevant species with cumulative AUC scaling. Pharmacologically active dose (PAD) or minimal anticipated biological effect level (MABEL) approaches are advocated when targeting immunostimulatory pathways or when human-animal target discordance exists.",
+  "Genotoxicity Evaluation: Standard ICH S2 testing is required for novel chemical backbones or small-molecule DDS components. Testing is not warranted for ONTs consisting solely of natural nucleotides or well-characterised chemistries (e.g., supported by negative data from two or more related molecules). Assessment of sequence-dependent triplex helix formation risk is required.",
+  "Carcinogenicity Evaluation: A 7-factor Weight of Evidence (WoE) evaluation is applied. When in vivo testing is warranted for novel ONTs, a single-species 2-year rodent bioassay is favored over the 6-month rasH2 transgenic mouse model due to mechanistic and target considerations.",
+  "Developmental and Reproductive Toxicity (DART): Follows ICH S5 frameworks, necessitating a pharmacologically active species. If nonclinical species lack cross-reactivity, surrogate molecules are combined with the clinical ONT; standard EFD evaluations require two species unless justified by well-characterised criteria."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu phát triển, sản xuất và đăng ký dược phẩm sinh học/oligonucleotide; các nhóm phụ trách an toàn tiền lâm sàng (Toxicology, DMPK), cùng cơ quan quản lý dược phẩm thẩm định hồ sơ đăng ký thuốc.",
+ "affected_en": "Pharmaceutical and biotechnology companies developing oligonucleotide therapeutics, nonclinical safety and DMPK teams, and regulatory agency assessors reviewing nonclinical modules.",
+ "timeline": [
+  {
+   "date": "2026-11-18",
+   "event_vi": "Đại hội đồng ICH thông qua Dự thảo ICH S13 tại Bước 2b và chuyển giao để lấy ý kiến công chúng.",
+   "event_en": "ICH Assembly endorses the ICH S13 Draft Guideline under Step 2b and releases it for public consultation."
+  },
+  {
+   "date": "2026-11-25",
+   "event_vi": "Văn bản dự thảo được chuyển tiếp đến Ủy ban Sản phẩm Thuốc dùng cho Người (CHMP) thuộc EMA.",
+   "event_en": "Draft text transmitted to the EMA Committee for Human Medicinal Products (CHMP)."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "CHMP chính thức thông qua dự thảo ICH S13 để công bố lấy ý kiến trong khu vực châu Âu.",
+   "event_en": "CHMP formally adopts the ICH S13 draft for public consultation in the European region."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "EMA mở cổng tiếp nhận góp ý công chúng đối với dự thảo.",
+   "event_en": "EMA opens the public consultation period for the draft guideline."
+  },
+  {
+   "date": "2027-01-24",
+   "event_vi": "Hạn chót đóng góp ý kiến tại Ai Cập (EDA).",
+   "event_en": "Consultation comment deadline for Egypt (EDA)."
+  },
+  {
+   "date": "2027-02-26",
+   "event_vi": "Hạn chót đóng góp ý kiến tại Đài Loan (TFDA).",
+   "event_en": "Consultation comment deadline for Chinese Taipei (TFDA)."
+  },
+  {
+   "date": "2027-03-11",
+   "event_vi": "Hạn chót đóng góp ý kiến khu vực châu Âu (EMA/EC).",
+   "event_en": "Consultation comment deadline for European Union (EMA/EC)."
+  },
+  {
+   "date": "2027-03-15",
+   "event_vi": "Hạn chót đóng góp ý kiến tại Ả Rập Xê Út (SFDA).",
+   "event_en": "Consultation comment deadline for Saudi Arabia (SFDA)."
+  },
+  {
+   "date": "2027-03-31",
+   "event_vi": "Hạn chót đóng góp ý kiến tại Thụy Sĩ (Swissmedic).",
+   "event_en": "Consultation comment deadline for Switzerland (Swissmedic)."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký và nghiên cứu tiền lâm sàng tại Việt Nam cần cập nhật ngay khái niệm 'well-characterised ONT' và các tiêu chí giảm bớt nghiên cứu động vật khi xây dựng hồ sơ phát triển thuốc oligonucleotide.",
+  "Đối với các hồ sơ đăng ký thuốc ONT nhập khẩu vào Việt Nam (theo Cục Quản lý Dược - DAV), cần chủ động chuẩn bị báo cáo phân tích off-target in silico/in vitro và tài liệu biện minh sử dụng phân tử surrogate khi loài thử nghiệm tiền lâm sàng thiếu tính tương thích sinh học.",
+  "Lưu ý chiến lược đánh giá an toàn tim mạch cho ONT: không nên phụ thuộc vào xét nghiệm hERG in vitro đơn độc mà cần chú trọng dữ liệu in vivo QTc theo đúng khuyến nghị của ICH S13."
+ ],
+ "implications_en": [
+  "Regulatory affairs and nonclinical teams in Vietnam should review the 'well-characterised ONT' criteria and animal study reduction frameworks when designing nonclinical packages for oligonucleotide candidates.",
+  "For imported ONT dossiers submitted to the DAV, sponsors should proactively compile in silico/in vitro off-target screening reports and scientific justifications for surrogate molecules where nonclinical species lack target homology.",
+  "Note the dedicated cardiovascular safety strategy: avoid sole reliance on standard in vitro hERG testing and emphasize sensitive in vivo QTc assessments in accordance with ICH S13."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 10 December 2026 EMA/CHMP/ICH/266015/2026 Committee for Human Medicinal Products ICH S13 Guideline on Non-clinical safety evaluation of Oligonucleotide-based therapeutics Step 2b Transmission to CHMP 25 November 2026 Adoption by CHMP 10 December 2026 Release for public consultation 11 December 2026 Deadline for comments 11 March 2027 Comments should be provided using this template. The completed comments form should be sent to ich@ema.europa.eu 1 INTERNATIONAL COUNCIL FOR HARMONISATION OF TECHNICAL REQUIREMENTS FOR PHARMACEUTICALS FOR HUMAN USE ICH HARMONISED GUIDELINE NONCLINICAL SAFETY EVALUATION OF OLIGONUCLEOTIDE-BASED THERAPEUTICS S13 Draft version Endorsed on 18 November 2026 Currently under public consultation At Step 2 of the ICH Process, a consensus draft text or guideline, agreed by the appropriate ICH Expert Working Group, is transmitted by the ICH Assembly to the regulatory authorities of the ICH regions for internal and external consultation, according to national or regional procedures. ICH S13 Guideline 2 S13 Document History Code History Date S13 Endorsement by the Members of the ICH Assembly under Step 2 and release for public consultation. 18/11/2026 Legal notice: This document is protected by copyright and may, with the exception of the ICH logo, be used, reproduced, incorporated into other works, adapted, modified, translated or distributed under a public license provided that ICH’s copyright in the document is acknowledged at all times. In case of any adaptation, modification or translation of the document, reasonable steps must be taken to clearly label, demarcate or otherwise identify that changes were made to or based on the original document. Any impression that the adaptation, modification or translation of the original document is endorsed or sponsored by the ICH must be avoided. The document is provided “as is” without warranty of any kind. In no event shall the ICH or the authors of the original document be liable for any claim, damages or other liability arising from the use of the document. The above-mentioned permissions do not apply to content supplied by third …"
+}

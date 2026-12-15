@@ -1,0 +1,36 @@
+{
+ "background_vi": "Cổng thông tin Đào tạo Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (SBIA) thuộc Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) của FDA cung cấp các nguồn tài nguyên đa phương tiện nhằm hỗ trợ các doanh nghiệp dược phẩm. Nền tảng này giúp các bên liên quan tiếp cận thông tin toàn diện và tương tác về các quy định dược phẩm.",
+ "background_en": "The Center for Drug Evaluation and Research (CDER) Small Business and Industry Assistance (SBIA) Learn portal provides multimedia resources to support pharmaceutical businesses. This platform helps stakeholders access comprehensive and interactive information regarding pharmaceutical regulations.",
+ "details_vi": [
+  "FDA duy trì Thư viện Học tập Theo yêu cầu (On-Demand Learning Library) với nhiều định dạng tài nguyên như bài thuyết trình hội thảo trực tuyến, khóa học trực tuyến, bản tin và podcast.",
+  "Nền tảng cung cấp bộ lọc tìm kiếm theo loại tài nguyên như CDERLearn Course, Conference/Workshop, On Demand, SBIA Chronicles, SBIA Chronicles Podcast, Symposium, và Webinar.",
+  "Hệ thống phân loại theo các chủ đề chuyên sâu bao gồm Hóa học, Sản xuất và Kiểm soát (CMC), Phát triển Thuốc gốc (ANDA), Hồ sơ thuốc mới (NDA), Hồ sơ sinh phẩm (BLA), Thực hành sản xuất tốt (CGMP), và Thanh tra (Inspections).",
+  "FDA đã bổ sung danh sách phát trên YouTube cung cấp phụ đề tiếng Tây Ban Nha cho một số mô-đun đào tạo được lựa chọn nhằm mở rộng khả năng tiếp cận.",
+  "Trang web liệt kê nhiều sự kiện sắp diễn ra và các tài liệu hội thảo đã phát hành như Hội nghị Chất lượng Dược phẩm 2027 (Pharmaceutical Quality Symposium 2027) dự kiến diễn ra vào ngày 03/02/2027."
+ ],
+ "details_en": [
+  "The FDA maintains the SBIA On-Demand Learning Library featuring multimedia resources such as conference and webinar presentations, online courses, newsletters, and podcasts.",
+  "The platform offers filtering options by resource type including CDERLearn Course, Conference/Workshop, On Demand, SBIA Chronicles, SBIA Chronicles Podcast, Symposium, and Webinar.",
+  "Content is categorized across specialized topics including Chemistry, Manufacturing, and Controls (CMC), ANDA, New Drug Applications (NDA), Biologics License Applications (BLA), CGMP, and Inspections.",
+  "The FDA added a YouTube playlist providing Spanish captions for selected training modules to broaden accessibility.",
+  "The portal lists upcoming events and previously issued workshop materials, such as the Pharmaceutical Quality Symposium 2027 scheduled for February 3, 2027."
+ ],
+ "affected_vi": "Doanh nghiệp dược phẩm vừa và nhỏ, nhà phát triển thuốc gốc (ANDA), nhà sản xuất sinh phẩm (BLA), và các tổ chức tuân thủ quy định pháp lý của FDA.",
+ "affected_en": "Small and medium-sized pharmaceutical businesses, generic drug developers (ANDAs), biological product manufacturers (BLAs), and organizations navigating FDA regulatory compliance.",
+ "timeline": [
+  {
+   "date": "2027-02-03",
+   "event_vi": "Sự kiện Hội nghị Chất lượng Dược phẩm 2027 (Pharmaceutical Quality Symposium 2027)",
+   "event_en": "Pharmaceutical Quality Symposium 2027 event"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp Việt Nam xuất khẩu thuốc sang Mỹ hoặc nộp hồ sơ ANDA/NDA có thể tham khảo thư viện SBIA để cập nhật các hướng dẫn mới nhất về CMC, CGMP và quy trình thanh tra.",
+  "Theo dõi các tài liệu hội thảo và webinar của SBIA để nắm bắt tư duy đánh giá của cơ quan quản lý FDA."
+ ],
+ "implications_en": [
+  "Vietnamese enterprises exporting drugs to the US or submitting ANDA/NDA dossiers can utilize the SBIA library to update on CMC, CGMP, and inspection processes.",
+  "Monitor SBIA workshop materials and webinars to understand FDA's regulatory assessment mindset."
+ ],
+ "source_excerpt": "The table below lists SBIA multimedia training resources, including conference/webinar presentations and recordings, online courses, newsletters and podcasts. Explore the SBIA On-Demand Learning Library to browse by most popular videos and see upcoming events for a list of future live events. You can now find Spanish captions for selected training modules on our SBIA Spanish Captions YouTube playlist . Ahora se tienen subtítulos en español para módulos de capacitación seleccionados en nuestra lista de reproducción en español en YouTube . SBIA On-Demand Learning Library Upcoming SBIA Events Use filters and search box to find resources Advanced search (combine topic and search terms) Type CDERLearn Course Conference/Workshop On Demand SBIA Chronicles SBIA Chronicles Podcast Symposium Webinar Topic Advanced Manufacturing Analytical Validation ANDA Animal Rule Antibody Drug Conjugates Artificial Intelligence Bioanalysis Bioavailability Bioequivalence Biologics Biomarkers Biosimilars BLA Chemistry Manufacturing and Controls (CMC) Clinical Pharmacology Clinical Trials and Research ClinicalTrials.gov Combination Products Complex Generic Drug Complex Injectables Compounding Continuous Manufacturing Controlled Correspondence Current Good Manufacturing Practice (CGMP) Data Management Data Standards Delivery System Devices Digital Health Technologies Distributor Drug Development Drug Interaction Drug Master Files Drug Quality Drug Safety Drug Supply Chain DSCSA Electronic Submissions Emerging Technology FDA Form 483 FDA Meetings/Communications Generic Drug Development Good Clinical Practice Good Laboratory Practice Import/Export IND Inspections Integrated Safety Analyses International Investigations Knowledge-aided Assessment and Structured Application (KASA) Labeling Lipid Liposome Manufacturing Marketing Meetings Model Master Files Nanomaterials NDA New Drug Development Noncirrhotic NASH Non-Clinical Noninvasive tests Oligonucleotide Therapeutics Orally Inhaled Products OTC Drug Regulation Pediatric Pharmaceutical Quality Post Approval Product Specific Guidances Quality Assessments Radiolabeled Mass Balance Real World Evidence Recalls Registration and Listing Regulatory Assessment Regulatory Science Regulatory Submissions Resources Risk Evaluation and Mitigation Strategy (REMS) Risk Management Safety Stability Statistical Analysis Supply Chain Surrogate Endpoints Therapeutic Protein Topical Products Unique Serial Numbers User Fees Wholesaler Clear Filters Summary …"
+}

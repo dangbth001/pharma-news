@@ -1,0 +1,38 @@
+{
+ "background_vi": "Chương trình Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (SBIA) thuộc Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) của FDA đóng vai trò là nguồn tài nguyên toàn diện nhằm cung cấp thông tin về quy trình phát triển thuốc cho con người dưới góc độ quản lý. Nền tảng này giúp các doanh nghiệp, đặc biệt là các công ty quy mô nhỏ, tiếp cận các hướng dẫn quản lý, cơ sở dữ liệu và các kênh đào tạo trực tuyến chính thức từ cơ quan quản lý.",
+ "background_en": "The Center for Drug Evaluation and Research (CDER) Small Business & Industry Assistance (SBIA) program serves as a comprehensive resource providing information on human drug development under regulatory frameworks. This platform helps businesses, particularly small-scale companies, access regulatory guidances, databases, and official online training channels from the regulatory agency.",
+ "details_vi": [
+  "Trang thông tin CDER SBIA cung cấp cổng truy cập trung tâm đến các tài liệu tham khảo quy định, bao gồm quy trình phát triển thuốc, hồ sơ nộp, sản xuất và chất lượng, an toàn cũng như nhãn thuốc.",
+  "Nền tảng này tích hợp kho tàng đào tạo trực tuyến SBIA Learn Online với các hội nghị, hội thảo trực tuyến, khóa học, bản tin và podcast nhằm cập nhật kiến thức chuyên môn cho ngành.",
+  "Thư viện học tập theo yêu cầu SBIA On-Demand Learning Library cho phép người dùng tìm kiếm và xem lại các bản ghi hình hội nghị và hội thảo trực tuyến trên YouTube.",
+  "Các cơ sở dữ liệu quan trọng về thuốc được tích hợp trực tiếp bao gồm Drugs@FDA, FDALabel và Orange Book để tra cứu thông tin phê duyệt và danh mục thuốc.",
+  "Sự kiện sắp tới được thông báo là Hội nghị chuyên đề về Chất lượng Dược phẩm 2027 (Pharmaceutical Quality Symposium 2027) diễn ra vào tháng 2 năm 2027.",
+  "Chương trình cũng cung cấp các hội thảo trực tuyến theo yêu cầu về các cuộc họp chính thức theo PDUFA VII và các phương pháp hay nhất trong giao tiếp với cơ quan quản lý."
+ ],
+ "details_en": [
+  "The CDER SBIA information portal provides a centralized gateway to regulatory reference materials, covering drug development processes, application submissions, manufacturing and quality, safety, and labeling.",
+  "The platform integrates the SBIA Learn Online training repository featuring conferences, webinars, online courses, newsletters, and podcasts to update industry professionals on technical knowledge.",
+  "The SBIA On-Demand Learning Library allows users to search and review conference and webinar recordings hosted on YouTube.",
+  "Key drug databases are directly integrated, including Drugs@FDA, FDALabel, and Orange Book, to look up approval information and drug portfolios.",
+  "An upcoming event is announced as the Pharmaceutical Quality Symposium 2027, scheduled for February 3-4, 2027.",
+  "The program also features on-demand webinars regarding formal meetings under PDUFA VII and best practices for agency communication."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, công ty phát triển thuốc quy mô nhỏ và vừa, cùng các chuyên gia phụ trách công tác đăng ký thuốc, tuân thủ quy định và đảm bảo chất lượng.",
+ "affected_en": "Pharmaceutical companies, small and medium-sized drug development enterprises, and professionals handling regulatory affairs, compliance, and quality assurance.",
+ "timeline": [
+  {
+   "date": "2027-02-03",
+   "event_vi": "Khai mạc Hội nghị chuyên đề về Chất lượng Dược phẩm 2027 (Pharmaceutical Quality Symposium 2027)",
+   "event_en": "Start of the Pharmaceutical Quality Symposium 2027"
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các sự kiện đào tạo và hội thảo trực tuyến của CDER SBIA để cập nhật kịp thời các yêu cầu pháp lý và kỹ thuật mới nhất từ FDA.",
+  "Sử dụng các cơ sở dữ liệu như Drugs@FDA, FDALabel và Orange Book làm công cụ tham khảo chuẩn khi nghiên cứu thông tin thuốc đối chứng hoặc chuẩn bị hồ sơ."
+ ],
+ "implications_en": [
+  "Monitor CDER SBIA training events and webinars to timely update the latest legal and technical requirements from the FDA.",
+  "Utilize databases such as Drugs@FDA, FDALabel, and Orange Book as standard reference tools when researching reference drug information or preparing dossiers."
+ ],
+ "source_excerpt": "What's New Upcoming Event: Pharmaceutical Quality Symposium 2027 | February 3-4, 2027 On-Demand Webinar: Formal Meetings under PDUFA VII and Best Practices for Communication Sub-Topic Paragraphs Regulatory References Find information on drug development, applications, submissions, manufacturing & quality, safety, labeling and more SBIA Learn Online Training Repository Search for conferences, webinars, online courses, newsletters and podcasts SBIA on LinkedIn Stay connected and receive regulatory updates and event notifications SBIA On-Demand Learning Library Browse conference and webinar recordings on YouTube Guidances Related to Drugs Documents representing FDA's thinking on a particular subject Drug Approvals and Databases Approvals and medications – Drugs@FDA, FDALabel, Orange Book, and more Development & Approval Process Drug applications, submissions, manufacturing, and small business help Advisory Committees Independent opinions and recommendations from outside experts on applications to market new drugs and on FDA policies Paragraph Header Contact SBIA Contact Point CDER Small Business and Industry Assistance Office of Drug Information Center for Drug Evaluation and Research 10903 New Hampshire Avenue Building 51, Room 1109 Silver Spring, MD 20993 CDERSBIA@fda.hhs.gov (301) 796-6707 (866) 405-5367 Hours Available Center for Drug Evaluation and Research (CDER) For Latest Updates Follow Contact Point Twitter FDAdrugs Receive the latest drug information from the US FDA"
+}

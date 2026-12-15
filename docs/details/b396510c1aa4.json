@@ -1,0 +1,54 @@
+{
+ "background_vi": "EMA, HMA và Ủy ban Châu Âu (EC) đã chính thức công bố mở việc nộp hồ sơ tự nguyện đối với thông tin sản phẩm điện tử (ePI) cho các loại vaccine được cấp phép tập trung. Động thái này đánh dấu cột mốc quan trọng trong chiến lược chuyển đổi số thông tin y tế tại Liên minh Châu Âu, chuẩn bị cho việc triển khai các điều khoản ePI theo luật dược phẩm mới trong những năm tới.",
+ "background_en": "EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) have jointly announced the opening of voluntary submissions of electronic product information (ePI) for centrally authorised vaccines. This marks a major step forward in the digitalisation of medicines information in the EU, preparing for the phased implementation of ePI provisions under the new EU pharmaceutical legislation over the coming years.",
+ "details_vi": [
+  "EMA, HMA và Ủy ban Châu Âu đã công bố khởi chạy ePI, bắt đầu bằng việc tiếp nhận các hồ sơ nộp tự nguyện cho vaccine được cấp phép tập trung tại EU.",
+  "ePI là định dạng kỹ thuật số có cấu trúc bán phần của thông tin sản phẩm được cấp phép (bao gồm tờ hướng dẫn sử dụng cho bệnh nhân, tóm tắt đặc tính sản phẩm SmPC và nhãn mác), dùng để bổ sung thay vì thay thế tờ hướng dẫn bằng giấy truyền thống.",
+  "Việc chuyển sang ePI giúp người bệnh và nhân viên y tế dễ dàng tìm kiếm, tra cứu thông tin theo ngôn ngữ ưu tiên, cải thiện khả năng tiếp cận nhờ các tính năng như phóng to cỡ chữ hoặc trình đọc màn hình cho người khiếm thị.",
+  "Theo lộ trình ePI cập nhật được công bố cùng ngày, việc triển khai sẽ bắt đầu với vaccine cấp phép tập trung, tiếp theo là các sản phẩm điều trị ung thư được cấp phép tập trung vào năm 2027 và các nhóm điều trị tiếp theo.",
+  "Nhóm Quốc gia Thành viên đầu tiên sẽ bắt đầu tiếp nhận ePI tự nguyện cho các thuốc được cấp phép theo quốc gia vào nửa cuối năm 2027, với hai đợt gia nhập tiếp theo được lên kế hoạch vào năm 2028.",
+  "Các nhà nộp đơn xin cấp phép lưu hành hiện có thể sử dụng cổng thông tin Quản lý Vòng đời Sản phẩm (PLM) để tạo và nộp ePI như một phần của các thủ tục quản lý, song song với các tài liệu thông tin sản phẩm hiện hành.",
+  "EMA cũng sẽ cung cấp quy trình nộp ePI bên ngoài các thủ tục quản lý, với các chi tiết tiếp theo được công bố vào đầu năm 2027.",
+  "Một cơ sở dữ liệu trung tâm của EU đã được xây dựng để lưu trữ ePI cho tất cả các loại thuốc người tại EU theo tiến độ triển khai, với ePI đầu tiên dự kiến xuất bản vào năm 2027 trên trang web của EMA và thông qua giao diện lập trình ứng dụng (API)."
+ ],
+ "details_en": [
+  "EMA, HMA and the European Commission have announced the go-live of ePI, starting with the opening of voluntary submissions for centrally authorised vaccines in the EU.",
+  "ePI presents the same authorised content of product information (including package leaflet, SmPC, and labelling) in a semi-structured digital format, complementing rather than immediately replacing the paper package leaflet.",
+  "Moving to ePI makes information easier to find, search, and use in preferred languages, while improving accessibility for visually impaired individuals through large font sizes and screen readers.",
+  "According to the updated ePI roadmap, the rollout starts with centrally authorised vaccines, followed by centrally authorised oncology products in 2027 and further therapeutic areas thereafter.",
+  "The first group of Member States will start accepting voluntary ePI submissions for nationally authorised medicines in the second half of 2027, with two additional onboarding waves planned for 2028.",
+  "Marketing authorisation applicants can now use the Product Lifecycle Management (PLM) portal to create ePI and submit it as part of regulatory procedures, alongside existing product information documents.",
+  "EMA will also provide a process for submitting ePI outside regulatory procedures, with further details to be published in early 2027.",
+  "A central EU repository has been built to host ePI for all human medicines authorised in the EU as the rollout progresses, with the first ePI expected to be published in 2027 via the EMA website and an application programming interface (API)."
+ ],
+ "affected_vi": "Các công ty dược phẩm có sản phẩm vaccine và thuốc điều trị ung thư được cấp phép tập trung tại EU, các nhà nộp đơn xin lưu hành, cùng các cơ quan quản lý dược phẩm quốc gia tại EU.",
+ "affected_en": "Pharmaceutical companies holding centrally authorised vaccines and oncology products in the EU, marketing authorisation applicants, and national competent authorities within the EU.",
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "event_vi": "Chính thức mở tiếp nhận nộp hồ sơ ePI tự nguyện cho vaccine cấp phép tập trung và công bố lộ trình ePI cập nhật.",
+   "event_en": "Official go-live of voluntary ePI submissions for centrally authorised vaccines and publication of the updated ePI roadmap."
+  },
+  {
+   "date": "2027",
+   "event_vi": "Mở rộng ePI sang các sản phẩm ung thư cấp phép tập trung; nhóm quốc gia thành viên đầu tiên tiếp nhận ePI thuốc quốc gia; công bố chi tiết nộp ngoài thủ tục và xuất bản ePI đầu tiên trên kho lưu trữ trung tâm EU.",
+   "event_en": "Expansion of ePI to centrally authorised oncology products; first group of Member States to accept ePI for nationally authorised medicines; publication of out-of-procedure submission details and publishing of the first ePI in the central EU repository."
+  },
+  {
+   "date": "2028",
+   "event_vi": "Hai đợt bổ sung các quốc gia tiếp theo tham gia triển khai ePI cho thuốc quốc gia.",
+   "event_en": "Two additional waves of countries onboarding for nationally authorised medicines."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có sản phẩm vaccine cấp phép tập trung tại EU cần nghiên cứu sử dụng cổng PLM để thử nghiệm tạo và nộp ePI theo hình thức tự nguyện.",
+  "Theo dõi sát sao các hướng dẫn chi tiết tiếp theo của EMA vào đầu năm 2027 về quy trình nộp ePI ngoài các thủ tục quản lý thông thường.",
+  "Chuẩn bị nguồn lực kỹ thuật và quy trình nội bộ để đón đầu việc mở rộng ePI sang nhóm thuốc ung thư vào năm 2027 và các liệu pháp tiếp theo."
+ ],
+ "implications_en": [
+  "Companies with centrally authorised vaccines in the EU should evaluate using the PLM portal to test voluntary ePI creation and submission.",
+  "Closely monitor upcoming detailed guidance from EMA in early 2027 regarding ePI submissions outside regulatory procedures.",
+  "Prepare technical resources and internal processes in anticipation of the ePI expansion to oncology products in 2027 and subsequent therapeutic areas."
+ ],
+ "source_excerpt": "Image credit: © pikselstock | stock.adobe.com Electronic product information (ePI) goes live: submissions start with vaccines 14 December 2026 First rollout marks a major step towards digital medicines information in the EU News Human New EU pharmaceutical legislation Product information EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) jointly announce the opening of voluntary submissions of electronic product information (ePI) for centrally authorised vaccines, marking the go-live of ePI in the EU. This is a major step forward in the digitalisation of product information for medicines in the EU, paving the way for patients to access information about their medicines more easily through digital tools, alongside the paper package leaflet. The go-live is the beginning of the wider rollout of ePI for human medicines in the EU under the new EU pharmaceutical legislation. Product information (PI) is the authorised information that accompanies every medicine. It includes the package leaflet for patients and the summary of product characteristics (SmPC) for healthcare professionals, together with the labelling, and explains how a medicine should be prescribed and used. Today it is mostly provided on paper or as PDF documents. ePI presents the same authorised content in a digital format. Moving to ePI will make this information easier for patients and healthcare professionals to find, search and use, in their preferred language when available. It will allow them to access the latest authorised medicines information through different digital platforms. The semi-structured digital format of ePI will also improve accessibility, for example, by facilitating the use of large font sizes and screen readers for people with visual impairment. ePI will bring many public health benefits, including significantly shortening the time it takes to provide patients across the EU with updates to information about their medicine. Starting with voluntary submissions now gives companies and regulators the opportunity to gain experience with ePI and prepare for the new pharmaceutical legislation. Melanie Carr, Deputy Executive Director of EMA. Today’s launch comes ahead of the phased implementation of ePI provisions under the new EU pharmaceutical legislation, expected over the coming years. The new legislation supports the use of ePI as part of the digital transformation of healthcare and medicines regulation across Europe. A phased rollout across the EU An …"
+}

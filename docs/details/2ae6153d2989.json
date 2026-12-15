@@ -1,0 +1,55 @@
+{
+ "background_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA đã đề xuất thu hồi phê duyệt thuốc TAVNEOS (avacopan) do phát hiện dữ liệu mới cho thấy thuốc không chứng minh được hiệu quả điều trị và hồ sơ xin cấp phép chứa thông tin sai sự thật về mặt bản chất. Cuộc điều tra cho thấy nhân sự nghiên cứu đã thao túng kết quả thử nghiệm lâm sàng then chốt và không báo cáo phân tích ban đầu cho FDA.",
+ "background_en": "The FDA's Center for Drug Evaluation and Research (CDER) has proposed to withdraw the approval of TAVNEOS (avacopan) because new information indicates that the drug has not been shown to be effective and the application contained untrue statements of material fact. Investigations revealed that unblinded study personnel manipulated pivotal clinical trial results and failed to disclose the original analysis to the FDA.",
+ "details_vi": [
+  "CDER đề xuất rút giấy phép lưu hành của TAVNEOS (avacopan) và đã ban hành thông báo cơ hội điều trần (NOOH) gửi cho chủ sở hữu hồ sơ là công ty ChemoCentryx Inc., công ty con thuộc sở hữu hoàn toàn của Amgen, Inc.",
+  "TAVNEOS được phê duyệt vào ngày 07/10/2021 dùng kết hợp với glucocorticoid và các thuốc tiêu chuẩn khác để điều trị cho người lớn mắc bệnh viêm mạch liên quan đến kháng thể tế bào chất chống bạch cầu đa nhân trung tính (ANCA) hoạt tính nặng.",
+  "Thông tin mới cho thấy nhân sự nghiên cứu không mù (unblinded) đã thao túng kết quả của nghiên cứu lâm sàng then chốt để làm cho thuốc có vẻ hiệu quả khi phân tích ban đầu không ủng hộ kết luận đó, đồng thời đơn vị nộp hồ sơ không tiết lộ phân tích ban đầu cho FDA vi phạm quy định.",
+  "Bên cạnh vấn đề hiệu quả, CDER cũng gia tăng lo ngại về hồ sơ an toàn của TAVNEOS, đặc biệt là các ca tổn thương gan do thuốc (DILI) nghiêm trọng và hội chứng mất ống mật (VBDS) có kết cục tử vong.",
+  "Thuốc TAVNEOS vẫn tiếp tục có mặt trên thị trường cho đến khi nhà tài trợ quyết định rút thuốc hoặc Ủy viên FDA ra lệnh thu hồi.",
+  "Công chúng có thể theo dõi vấn đề này thông qua hồ sơ công khai trên trang regulations.gov với mã số FDA-2026-N-1321."
+ ],
+ "details_en": [
+  "CDER has proposed to withdraw the marketing approval of TAVNEOS (avacopan) and issued a notice of opportunity for a hearing (NOOH) to the application holder ChemoCentryx Inc., a wholly owned subsidiary of Amgen, Inc.",
+  "TAVNEOS was approved on October 7, 2021, to be used with glucocorticoids and other standard-of-care medications to treat adults with severe active anti-neutrophil cytoplasmic autoantibody (ANCA)-associated vasculitis.",
+  "New information revealed that unblinded study personnel manipulated the pivotal clinical trial results to make the drug appear effective when original analyses did not support it, and the applicant failed to disclose the original analysis to the FDA in violation of regulations.",
+  "In addition to efficacy concerns, CDER raised heightened safety concerns regarding TAVNEOS, specifically identifying cases of serious drug-induced liver injury (DILI) and vanishing bile duct syndrome (VBDS) with fatal outcomes.",
+  "TAVNEOS will remain on the market until the applicant decides to remove the drug or the FDA Commissioner mandates its removal.",
+  "The public docket for this matter can be accessed at regulations.gov under docket number FDA-2026-N-1321."
+ ],
+ "affected_vi": "Chủ sở hữu hồ sơ đăng ký thuốc ChemoCentryx Inc. (Amgen, Inc.), các chuyên gia y tế đang kê đơn TAVNEOS, và bệnh nhân trưởng thành mắc bệnh viêm mạch liên quan đến ANCA hoạt tính nặng.",
+ "affected_en": "The application holder ChemoCentryx Inc. (Amgen, Inc.), healthcare professionals prescribing TAVNEOS, and adult patients with severe active ANCA-associated vasculitis.",
+ "timeline": [
+  {
+   "date": "2021-10-07",
+   "event_vi": "TAVNEOS được FDA phê duyệt.",
+   "event_en": "TAVNEOS was approved by the FDA."
+  },
+  {
+   "date": "2026-03-31",
+   "event_vi": "CDER công bố thông tin an toàn thuốc về các ca tổn thương gan nghiêm trọng liên quan đến TAVNEOS.",
+   "event_en": "CDER issued a drug safety communication regarding serious liver injury cases associated with TAVNEOS."
+  },
+  {
+   "date": "2026-04-27",
+   "event_vi": "CDER đề xuất thu hồi phê duyệt TAVNEOS và ban hành thông báo cơ hội điều trần (NOOH).",
+   "event_en": "CDER proposed to withdraw the approval of TAVNEOS and issued a notice of opportunity for a hearing (NOOH)."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "Thông tin về việc đề xuất thu hồi phê duyệt TAVNEOS được cập nhật trên trang thông tin của FDA.",
+   "event_en": "Information regarding the proposed withdrawal of TAVNEOS approval was updated on the FDA's update page."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi sát sao các quyết định tiếp theo của FDA (quyết định của Ủy viên FDA sau quá trình điều trần hoặc rút thuốc tự nguyện từ phía công ty) để cập nhật tình trạng pháp lý của thuốc.",
+  "Rà soát lại dữ liệu lâm sàng và hồ sơ chất lượng của các thuốc tham chiếu hoặc có chứa hoạt chất avacopan nếu có kế hoạch nộp hồ sơ tại Việt Nam.",
+  "Lưu ý các cảnh báo về an toàn gan nghiêm trọng (DILI và VBDS) khi đánh giá hồ sơ dược lý và thông tin kê đơn của các sản phẩm tương tự."
+ ],
+ "implications_en": [
+  "Closely monitor subsequent FDA decisions (such as the FDA Commissioner's ruling following a hearing or voluntary withdrawal by the company) regarding the regulatory status of the drug.",
+  "Review clinical data and quality dossiers for reference products or products containing avacopan if planning regulatory submissions.",
+  "Take note of serious liver safety warnings (DILI and VBDS) when evaluating pharmacological dossiers and prescribing information for similar products."
+ ],
+ "source_excerpt": "For updated information on this issue, please visit CDER Proposes to Withdraw Approval of Tavneos (avacopan) Used to Treat Severe Active Anti-Neutrophil Cytoplasmic Autoantibody (ANCA)-Associated Vasculitis On April 27, 2026, the Center for Drug Evaluation and Research (CDER) proposed that TAVNEOS (avacopan) be withdrawn from the market because new information indicates that TAVNEOS has not been shown to be effective for its approved use, and because the application that resulted in FDA approval contained untrue statements of material fact. TAVNEOS was approved on October 7, 2021, and is used together with glucocorticoids and other standard-of-care medications to treat adults with severe active anti-neutrophil cytoplasmic autoantibody (ANCA)-associated vasculitis (granulomatosis with polyangiitis and microscopic polyangiitis), a group of rare diseases that cause inflammation in small-to-medium-sized blood vessels. Tavneos does not eliminate glucocorticoid use. As explained in the proposal to withdraw approval of TAVNEOS, new information that only became known to CDER more than three years after approval shows that unblinded study personnel manipulated the results of the pivotal clinical study so the drug looked effective when the original analysis did not support that conclusion. The applicant also did not disclose the original analysis to FDA, in violation of FDA regulations. CDER can no longer conclude that there is, or has ever been, a valid demonstration that TAVNEOS is effective for its approved use. Therefore, CDER has proposed that TAVNEOS be withdrawn from the market and has issued a notice of opportunity for a hearing (NOOH) to the application holder of TAVNEOS, ChemoCentryx Inc., a wholly owned subsidiary of Amgen, Inc. Additionally, CDER is increasingly concerned about the safety profile of TAVNEOS. As further detailed in a March 31, 2026, drug safety communication , CDER has identified cases of serious drug-induced liver injury (DILI) associated with TAVNEOS. Some cases involved vanishing bile duct syndrome (VBDS), which is characterized by progressive destruction and disappearance of the bile ducts in the liver. Although hepatotoxicity is a serious adverse reaction for TAVNEOS identified in premarket clinical trials and described in product labeling, VBDS and DILI cases with fatal outcomes represent new safety concerns. TAVNEOS will remain on the market until the applicant decides to remove the drug or the FDA Commissioner mandates its …"
+}

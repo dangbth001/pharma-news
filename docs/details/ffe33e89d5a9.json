@@ -1,0 +1,46 @@
+{
+ "background_vi": "Hướng dẫn ICH Q3C là văn bản nền tảng quốc tế về kiểm soát dung môi tồn dư trong quá trình sản xuất hoạt chất và dược phẩm. Nhằm cập nhật kịp thời dữ liệu độc tính mới cũng như bổ sung hoặc điều chỉnh giới hạn dung môi (PDE), ICH định kỳ duy trì và sửa đổi tài liệu này thông qua các bước hiệu chỉnh (revisions). Bước 2b đánh dấu việc dự thảo đã được các cơ quan thành viên thống nhất về mặt kỹ thuật để tiến hành lấy ý kiến cộng đồng.",
+ "background_en": "ICH Q3C is the international benchmark guideline on controlling residual solvents in drug substances and drug products. To incorporate emerging toxicological data and adjust permissible daily exposures (PDE) or classifications, the ICH Expert Working Group maintains and updates this guideline periodically. Reaching Step 2b signifies that regulatory consensus on the draft text has been achieved, enabling release for regional public consultations.",
+ "details_vi": [
+  "Vào ngày 16/11/2026, dự thảo ICH Q3C(R10) chính thức hoàn thành Bước 2b của quy trình ICH và được công bố tham vấn cộng đồng.",
+  "Văn bản thuộc nhóm duy trì guideline (maintenance), tập trung vào các cập nhật dữ liệu dung môi tồn dư áp dụng trong phát triển và đăng ký thuốc.",
+  "Các cơ quan quản lý thành viên ICH chịu trách nhiệm tổ chức tiếp nhận ý kiến đóng góp tại khu vực địa phương theo các mốc thời gian cụ thể.",
+  "Đối với khu vực Liên minh Châu Âu (EC, Europe), hạn nộp ý kiến góp ý cho đợt tham vấn này kết thúc vào ngày 11/02/2027."
+ ],
+ "details_en": [
+  "On 16 November 2026, the ICH Q3C(R10) draft guideline reached Step 2b of the ICH process and was released for public consultation.",
+  "The document belongs to the maintenance program for residual solvents, reflecting updated evaluations and limits relevant to drug development and registration dossiers.",
+  "Each ICH Regulatory Member is responsible for administering the local public consultation within its jurisdiction according to its specific timeline.",
+  "For the European Commission (EC, Europe), the public consultation period is open until the comment deadline of 11 February 2027."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu phát triển dược phẩm, nhà sản xuất hoạt chất (API), nhà sản xuất thành phẩm thuốc và các chuyên viên quản trị hồ sơ chất lượng (CMC/regulatory affairs).",
+ "affected_en": "Pharmaceutical R&D entities, active pharmaceutical ingredient (API) manufacturers, finished drug product manufacturers, and CMC/regulatory affairs professionals.",
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "event_vi": "Dự thảo ICH Q3C(R10) đạt Bước 2b trong quy trình ICH và bắt đầu mở tham vấn.",
+   "event_en": "ICH Q3C(R10) draft guideline reached Step 2b of the ICH process and was opened for consultation."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "ICH cập nhật thông báo công khai về đợt tham vấn cộng đồng đối với Q3C(R10).",
+   "event_en": "ICH published public consultation announcement for Q3C(R10)."
+  },
+  {
+   "date": "2027-02-11",
+   "event_vi": "Hạn chót đóng góp ý kiến tham vấn tại khu vực Châu Âu (EC).",
+   "event_en": "Deadline for comments under the European Commission (EC, Europe) regional consultation."
+  }
+ ],
+ "implications_vi": [
+  "Chuyên viên đăng ký thuốc và đảm bảo chất lượng nên theo dõi nội dung chi tiết của bản dự thảo Q3C(R10) để xác định các dung môi có thay đổi về phân loại hoặc giới hạn tiếp xúc tối đa (PDE).",
+  "Các doanh nghiệp có sản phẩm xuất khẩu hoặc đang chuẩn bị nộp hồ sơ vào thị trường Châu Âu cần rà soát hồ sơ kiểm soát dung môi tồn dư trước khi guideline chuyển sang Bước 4 chính thức.",
+  "Cục Quản lý Dược (DAV) thường áp dụng tiêu chuẩn chất lượng tham chiếu theo ICH và các dược điển tham chiếu (USP, Ph. Eur.), do đó các thay đổi tại Q3C(R10) sẽ có tác động gián tiếp đến tiêu chuẩn kiểm nghiệm của thuốc tại Việt Nam trong tương lai."
+ ],
+ "implications_en": [
+  "Regulatory affairs and quality control specialists should examine the detailed changes in the Q3C(R10) draft to identify any revised solvent classifications or Permissible Daily Exposure (PDE) limits.",
+  "Companies with export products or upcoming dossier submissions in the European market should review their residual solvent specifications in advance of Step 4 adoption.",
+  "Because the Drug Administration of Vietnam (DAV) regularly aligns with ICH standards and reference pharmacopoeias (USP, Ph. Eur.), updates in Q3C(R10) will eventually influence local quality control and dossier review practices."
+ ],
+ "source_excerpt": "ICH Q3C(R10) Public Consultation Q3C(R10) – Maintenance of the Guideline for Residual Solvents The ICH Q3C(R10) Draft Guideline on Maintenance of the Guideline for Residual Solvents reached Step 2b of the ICH process on 16 November 2026 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with the deadlines listed below. Regional Consultations EC, Europe Deadline for comments: 11 February 2027"
+}

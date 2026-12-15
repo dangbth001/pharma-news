@@ -1,0 +1,60 @@
+{
+ "background_vi": "Nghiên cứu cân bằng khối lượng bằng hoạt chất gắn đồng vị phóng xạ ở người là công cụ cốt lõi để làm rõ đặc tính hấp thu, phân bố, chuyển hóa và thải trừ (ADME), giúp định lượng các con đường thải trừ và phơi nhiễm toàn thân của các chất chuyển hóa. Ngày 30/11/2024, hướng dẫn ICH M12 về nghiên cứu tương tác thuốc chính thức có hiệu lực và thay thế hướng dẫn tương tác thuốc Rev. 1 của EMA. Do hướng dẫn cũ của EMA có chứa phụ lục hướng dẫn về nghiên cứu cân bằng khối lượng nhưng ICH M12 lại lược bỏ nội dung này, EMA đã xây dựng một văn bản hướng dẫn chuyên biệt nhằm cập nhật các tiến bộ phân tích, công nghệ phóng xạ và kinh nghiệm thẩm định mới.",
+ "background_en": "Human mass balance studies using radiolabelled drug substances are fundamental to characterizing absorption, distribution, metabolism, and excretion (ADME), enabling quantitative assessment of elimination pathways and systemic metabolite exposure. On 30 November 2024, the ICH M12 guideline on drug interaction studies formally superseded EMA's previous DDI guideline Rev. 1. Because EMA's former guidance included an appendix on mass balance studies while ICH M12 omitted mass balance specifics, EMA established this dedicated guideline to reflect modern bioanalytical technologies, radiolabelled methodologies, and evolving regulatory expectations.",
+ "details_vi": [
+  "Về phạm vi và đối tượng: Hướng dẫn tập trung vào việc thiết kế, tiến hành, phân tích và giải thích dữ liệu cân bằng khối lượng của các thuốc phân tử nhỏ dùng cho người; không áp dụng cho các sản phẩm sinh học (biologics) hay liệu pháp tiên tiến (ATMPs) trừ khi có quy định riêng.",
+  "Về thời điểm thực hiện: Nghiên cứu cần hoàn thành trước khi bước vào Phase 3 để tránh hạn chế không đáng có trong đề cương và để phát hiện các chất chuyển hóa đặc hiệu ở người cần thử nghiệm an toàn tiền lâm sàng theo ICH M3(R2).",
+  "Về các trường hợp ngoại lệ: Doanh nghiệp có thể biện giải không làm nghiên cứu đối với các chất có con đường chuyển hóa/thải trừ đã biết rõ (chất nội sinh, peptide, hormone, oligonucleotide không biến đổi cấu trúc), thuốc tác dụng tại chỗ với phơi nhiễm không đáng kể, hoạt chất đào thải dạng nguyên vẹn qua nước tiểu >= 85%, hoặc liên hợp kháng thể - thuốc (ADC) khi việc dùng liều phóng xạ cao không đảm bảo đạo đức.",
+  "Về thiết kế và quần thể nghiên cứu: Nghiên cứu thường tiến hành trên ít nhất 6 người tình nguyện khỏe mạnh (hoặc bệnh nhân nếu vấn đề an toàn không cho phép dùng người khỏe mạnh) tại mức liều và đường dùng dự kiến điều trị. Có thể dùng liều đơn nếu dược động học tuyến tính, hoặc phải đưa liều phóng xạ ở trạng thái ổn định (steady-state) nếu thuốc có hiện tượng tích lũy, thải trừ phụ thuộc liều hoặc dược động học phụ thuộc thời gian.",
+  "Về tiêu chuẩn dừng lấy mẫu và sinh khả dụng: Lấy mẫu nước tiểu và phân nên kéo dài đến khi thu hồi tích lũy > 90% liều VÀ < 1% liều/24 giờ trong 2 ngày liên tiếp. Hướng dẫn cũng khuyến khích kết hợp nghiên cứu cân bằng khối lượng với đánh giá sinh khả dụng tuyệt đối (sử dụng vi liều tiêm tĩnh mạch IV gắn nhãn phóng xạ kèm liều uống không phóng xạ).",
+  "Về phân tích chất chuyển hóa và báo cáo: Cần định danh cấu trúc cho chất chuyển hóa chiếm > 10% AUC chất liên quan đến thuốc trong huyết tương; các chất chuyển hóa có AUC >= 25% AUC chất mẹ và >= 10% chất liên quan đến thuốc phải được kiểm tra nguy cơ DDI (ICH M12) và kiểm định an toàn tiền lâm sàng (ICH M3(R2)). Tỷ lệ nhận diện phóng xạ trong phân và nước tiểu nên đạt > 80%."
+ ],
+ "details_en": [
+  "Scope and applicability: The guideline covers overarching principles for the design, conduct, analysis, and interpretation of radiolabelled mass balance studies primarily for small molecules, excluding biologics or ATMPs unless explicitly stated.",
+  "Timing: Study results should be available before initiating Phase 3 trials to avoid unnecessary restrictions in protocols and ensure any human-specific metabolites are qualified non-clinically pursuant to ICH M3(R2).",
+  "Justified exceptions: Mass balance studies may be omitted with adequate scientific justification for endogenous substances (peptides, hormones, oligonucleotides), locally acting drugs with negligible exposure, active substances with >= 85% recovered unchanged in urine, or antibody-drug conjugates (ADCs) where high radioactive doses pose ethical issues.",
+  "Study design and population: Studies are typically performed in at least 6 evaluable healthy volunteers (or target patients if safety dictates) at intended therapeutic doses and routes. Single-dose design suffices for linear PK, whereas dosing radiolabel at steady-state is expected for drugs exhibiting accumulation, dose-dependent, or time-dependent pharmacokinetics.",
+  "Collection endpoints and bioavailability: Sample collection should continue until cumulative recovery exceeds 90% in excreta and is < 1% of dose/24h on two consecutive days. Combining mass balance with an IV microdose absolute bioavailability study is also supported to clarify gut/biliary clearance and BCS classification.",
+  "Metabolite quantification and reporting: Structural characterization is recommended for metabolites contributing > 10% of plasma drug-related AUC. Major metabolites (AUC >= 25% of parent and >= 10% of drug-related material) trigger DDI evaluation under ICH M12 and qualification under ICH M3(R2). Recovered radioactivity identification should preferably exceed 80% in excreta."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu phát triển lâm sàng, chuyên viên đăng ký thuốc (regulatory affairs) và các công ty dược phẩm đang phát triển thuốc mới dạng phân tử nhỏ.",
+ "affected_en": "Clinical pharmacology R&D units, regulatory affairs professionals, and pharmaceutical companies developing small-molecule new chemical entities.",
+ "timeline": [
+  {
+   "date": "2024-11-30",
+   "event_vi": "Hướng dẫn ICH M12 chính thức có hiệu lực, thay thế hướng dẫn DDI cũ của EMA và tạo ra khoảng trống về quy định nghiên cứu mass balance",
+   "event_en": "ICH M12 guideline came into effect, superseding EMA's previous DDI guideline and leaving a regulatory gap regarding mass balance studies"
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "Nhóm công tác Phương pháp luận (MWP) thông qua dự thảo",
+   "event_en": "Draft agreed by MWP"
+  },
+  {
+   "date": "2026-10-05",
+   "event_vi": "PROM thông qua dự thảo để phát hành lấy ý kiến công chúng",
+   "event_en": "Adopted by PROM for release for consultation"
+  },
+  {
+   "date": "2026-12-01",
+   "event_vi": "Bắt đầu thời gian tham vấn công chúng",
+   "event_en": "Start of public consultation"
+  },
+  {
+   "date": "2027-02-28",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp cho dự thảo",
+   "event_en": "End of public consultation (deadline for comments)"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận phát triển lâm sàng cần rà soát kế hoạch thực hiện nghiên cứu ADME/mass balance gắn đồng vị phóng xạ trên người để đảm bảo hoàn thành trước khi mở rộng sang thử nghiệm Phase 3.",
+  "Cần kiểm tra chặt chẽ ngưỡng phơi nhiễm của các chất chuyển hóa (ngưỡng 10% AUC tuần hoàn và ngưỡng chất chuyển hóa chính 25% so với chất mẹ) để kịp thời kích hoạt các nghiên cứu DDI theo ICH M12 và đánh giá an toàn phi lâm sàng theo ICH M3(R2).",
+  "Đối với hồ sơ đăng ký thuốc mới (NCE) nộp vào Việt Nam (Cục Quản lý Dược), dữ liệu mass balance là tài liệu nền tảng trong Module 5 / Module 2.7.2; người làm đăng ký cần nắm rõ các tiêu chí này để chuẩn bị hồ sơ lâm sàng đáp ứng chuẩn mực quốc tế khi DAV tham chiếu tiêu chuẩn ICH/EMA."
+ ],
+ "implications_en": [
+  "Clinical pharmacology teams must ensure human ADME/radiolabelled mass balance studies are planned and executed early enough to deliver final data prior to Phase 3 trial initiation.",
+  "Metabolite profiling data should be carefully monitored against key thresholds (> 10% circulating drug-related AUC, and >= 25% of parent AUC) to trigger timely DDI studies (ICH M12) and non-clinical qualification (ICH M3(R2)).",
+  "For NCE registration dossiers in Vietnam, mass balance data forms the backbone of Module 5 and Module 2.7.2; regulatory professionals should ensure study reports meet these EMA/ICH-aligned standards to facilitate review by DAV."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 5 October 2026 1 EMA/219681/2026 2 Committee for Medicinal Products for Human Use (CHMP) Guideline on considerations for a human radiolabelled 3 mass balance study of a medicinal product 4 Draft 5 6 Draft agreed by MWP March 2026 Adopted by PROM for release for consultation 5 October 2026 Start of public consultation 1 December 2026 End of consultation (deadline for comments) 28 February 2027 7 8 Comments should be provided using this EUSurvey form. For any technical issues, please contact the EUSurvey Support. 9 Keywords Mass balance 10 Guideline on considerations for a human radiolabelled mass balance study of a medicinal product EMA/219681/2026 Page 2/8 Guideline on considerations for a human radiolabelled 11 mass balance study of a medicinal product 12 Table of contents 13 Executive summary ..................................................................................... 3 14 1. Introduction (background) ...................................................................... 3 15 2. Scope....................................................................................................... 3 16 3. Legal basis and relevant guidelines ......................................................... 3 17 4. Objectives and timing of the mass balance study .................................... 4 18 5. Design and conduct of the study ............................................................. 4 19 5.1. Formulation ......................................................................................................... 4 20 5.2. Population ........................................................................................................... 5 21 5.3. Dose ................................................................................................................... 5 22 5.4. Duration .............................................................................................................. 5 23 5.5. Absolute bioavailability.......................................................................................... 5 24 6. Data collection and interpretation …"
+}

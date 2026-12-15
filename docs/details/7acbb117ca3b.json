@@ -1,0 +1,59 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đang triển khai và hoàn thiện hệ thống Dịch vụ Quản lý Sản phẩm (PMS), một cấu phần quan trọng trong kiến trúc cơ sở dữ liệu SPOR (Substance, Product, Organisation, and Referentials). Để hỗ trợ các đơn vị trong ngành dược và cơ quan quản lý chuyển đổi, cập nhật dữ liệu thuốc thông qua Giao diện người dùng (PUI) và Giao diện lập trình ứng dụng (API), EMA định kỳ tổ chức các phiên giải đáp trực tuyến Q&A clinic.",
+ "background_en": "The European Medicines Agency (EMA) is continuously enhancing the Product Management Service (PMS), a core pillar of the SPOR (Substance, Product, Organisation, and Referentials) master data framework. To support pharmaceutical industry users and regulatory authorities in managing and submitting product data via the Product User Interface (PUI) and Application Programming Interface (API), the EMA organizes regular online Q&A clinics.",
+ "details_vi": [
+  "Phiên giải đáp Q&A clinic được tổ chức vào Thứ Năm, ngày 18/02/2027, trong khung giờ từ 09:30 đến 10:30 (giờ Amsterdam / CET) theo hình thức trực tuyến qua Webex.",
+  "Đội ngũ chuyên trách PMS của EMA sẽ trực tiếp tham gia để giải đáp các câu hỏi kỹ thuật và vận hành liên quan đến PUI và API đối với danh mục thuốc dùng cho người.",
+  "Phạm vi dữ liệu bao gồm cả sản phẩm được cấp phép lưu hành tập trung (CAPs) và các sản phẩm cấp phép theo các quy trình khác (non-CAPs).",
+  "Dữ liệu non-CAPs bao gồm toàn bộ các sản phẩm được phê duyệt theo quy trình thừa nhận lẫn nhau (MRP), quy trình phi tập trung (DCP) và quy trình quốc gia (NAP) của các nước thành viên EU.",
+  "Về phân quyền truy cập, từ ngày 31/01/2025, người dùng từ các doanh nghiệp dược phẩm đã có thể sử dụng PUI ở chế độ chỉnh sửa (edit mode) đối với dữ liệu non-CAPs.",
+  "Đối với các cơ quan quản lý quốc gia (NCAs), PUI hiện chỉ khả dụng ở chế độ chỉ đọc (read-only mode).",
+  "Đối với hệ thống kết nối trực tiếp PMS API, chế độ chỉ đọc (read-only) hiện đang được áp dụng đồng thời cho cả NCAs và người dùng trong ngành công nghiệp dược.",
+  "EMA cũng thông báo phiên Q&A Clinic tiếp theo sẽ được tổ chức vào ngày 04/03/2027 và yêu cầu người tham gia đăng ký qua liên kết Webex được cung cấp."
+ ],
+ "details_en": [
+  "The Q&A clinic session is scheduled for Thursday, 18 February 2027, from 09:30 to 10:30 Amsterdam time (CET), broadcast live online via Webex.",
+  "The EMA PMS dedicated team will be available during this session to answer technical and operational questions regarding the PUI and API for human medicinal products.",
+  "The scope of data covers both centrally authorised products (CAPs) and non-centrally authorised products (non-CAPs).",
+  "Non-CAPs data specifically encompass medicines authorised through mutual recognition procedures (MRP), decentralised procedures (DCP), and national procedures (NAP) within EU Member States.",
+  "Regarding access permissions, industry users have been granted edit mode access on the PUI for human non-CAPs since 31 January 2025.",
+  "For National Competent Authorities (NCAs), the PUI interface remains accessible exclusively in read-only mode.",
+  "The PMS API is currently operating in read-only mode for both NCAs and pharmaceutical industry users.",
+  "EMA indicated that the subsequent Q&A clinic is scheduled for 4 March 2027, and participants are required to register through the designated Webex link."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm nắm giữ giấy phép lưu hành (MAH) tại Châu Âu (bao gồm CAPs và non-CAPs), các bộ phận quản lý dữ liệu pháp lý (Regulatory Affairs/Regulatory Operations) và các Cơ quan Quản lý Dược phẩm Quốc gia tại EU.",
+ "affected_en": "Pharmaceutical marketing authorisation holders (MAHs) in the EU (for both CAPs and non-CAPs), regulatory operations/regulatory affairs data teams, and National Competent Authorities (NCAs).",
+ "timeline": [
+  {
+   "date": "2025-01-31",
+   "event_vi": "PUI bắt đầu mở chế độ chỉnh sửa (edit mode) cho người dùng doanh nghiệp đối với thuốc non-CAPs",
+   "event_en": "PUI became available in edit mode for industry users for human non-CAPs"
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "EMA phát hành thông báo về phiên họp Q&A clinic tháng 2/2027",
+   "event_en": "EMA published the announcement for the February 2027 Q&A clinic session"
+  },
+  {
+   "date": "2027-02-18",
+   "event_vi": "Tổ chức phiên PMS Q&A Clinic (09:30 - 10:30 CET)",
+   "event_en": "PMS Q&A Clinic session held (09:30 - 10:30 CET)"
+  },
+  {
+   "date": "2027-03-04",
+   "event_vi": "Phiên PMS Q&A Clinic tiếp theo dự kiến diễn ra",
+   "event_en": "Next scheduled PMS Q&A Clinic session"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận RA phụ trách thị trường Châu Âu cần nắm rõ tiến độ phân quyền PMS PUI (quyền chỉnh sửa đối với non-CAPs từ 31/01/2025) để chủ động rà soát, làm sạch và cập nhật dữ liệu thuốc MRP/DCP/NAP.",
+  "Theo dõi sát các giải đáp của EMA về PMS API để chuẩn bị cho các kế hoạch tích hợp trực tiếp cơ sở dữ liệu nội bộ (eDMS/RIM) của doanh nghiệp với hệ thống dữ liệu của EMA.",
+  "Tại Việt Nam, Cục Quản lý Dược (DAV) chưa áp dụng hệ thống SPOR/PMS của EMA, nhưng việc nắm bắt chuẩn dữ liệu ISO IDMP/PMS sẽ hỗ trợ doanh nghiệp chuẩn hóa danh mục sản phẩm theo thông lệ quốc tế."
+ ],
+ "implications_en": [
+  "Regulatory affairs teams managing EU portfolios should track PMS PUI access milestones (edit mode for non-CAPs enabled since 31 January 2025) to review and update MRP/DCP/NAP product entries.",
+  "Organizations should monitor EMA clarifications during these clinics regarding the PMS API to plan internal integration between company RIM/eDMS systems and EMA repositories.",
+  "While the Drug Administration of Vietnam (DAV) does not currently interface with EMA's SPOR/PMS, alignment with ISO IDMP standards will help international-facing companies standardize product data governance."
+ ],
+ "source_excerpt": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - February 2027 Event Human Medicines Add to calendar Google Calendar Apple Calendar Office365 Calendar Outlook Calendar Yahoo Calendar The original event time is: Thursday, February 18, 2027 - 09:30 - 10:30 Amsterdam time (CET) Date Thursday, 18 February 2027 , 09:30 - 10:30 Amsterdam time (CET) Location Online Live broadcast Event summary The PMS team is available in this Q&A session to answer your questions regarding the Product Management Service (PMS) User Interface (PUI) and the Application Programming Interface (API), through which both human centrally authorised products (CAPs) and non-centrally authorised products (non-CAPs) data are available. The PUI is available for industry users only in edit mode for human non-CAPs from 31 January 2025, while it is only available in read-only mode for National Competent Authorities (NCAs), and the PMS API read-only mode is available for all NCAs and Industry users. Note that data on non-centrally authorised products (non-CAPs) include those authorised through the mutual recognition procedure (MRP), decentralised procedure (DCP), and national procedure (NAP). The next Q&A Clinic is scheduled on 4 March 2027. Registration To participate in the webinar, please register via the Webex link: Q&A clinic registration Related content Substance and product data management services Share this page"
+}

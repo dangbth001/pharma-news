@@ -1,0 +1,41 @@
+{
+ "background_vi": "Các sản phẩm liệu pháp tế bào và gen (CGT) có độ phức tạp sinh học cao, khiến việc đánh giá và duy trì hoạt lực (potency) trở thành một trong những thách thức lớn nhất trong phát triển CMC. Để hỗ trợ các nhà sản xuất thiết lập chiến lược kiểm soát phù hợp, FDA CBER OTP đã hoàn thiện hướng dẫn ngành về đảm bảo hoạt lực và tổ chức hội thảo phổ biến các nội dung cập nhật cốt lõi.",
+ "background_en": "Human cell and gene therapy (CGT) products possess inherent biological complexity, making potency evaluation and assurance one of the primary CMC challenges. To support manufacturers in establishing robust control strategies, FDA CBER OTP finalized its industry guidance on potency assurance and hosted a dedicated webinar to walk through critical updates.",
+ "details_vi": [
+  "Văn bản hướng dẫn tập trung vào việc thiết lập một chiến lược đảm bảo hoạt lực dựa trên khoa học và quản lý rủi ro xuyên suốt vòng đời phát triển của sản phẩm liệu pháp tế bào và gen ở người.",
+  "FDA nhấn mạnh việc tích hợp công tác đảm bảo hoạt lực vào hệ thống chất lượng dược phẩm sẵn có của cơ sở nhằm tạo tính đồng bộ trong kiểm soát quy trình và chất lượng thành phẩm.",
+  "Hướng dẫn mở rộng nội dung về đánh giá rủi ro (risk assessment), giúp doanh nghiệp nhận diện sớm các yếu tố ảnh hưởng đến hoạt tính sinh học từ nguyên liệu đầu vào đến quy trình sản xuất.",
+  "Tài liệu cũng làm rõ các kênh và lộ trình làm việc, trao đổi với FDA (regulatory engagement pathways) để thống nhất chiến lược kiểm tra hoạt lực trong từng giai đoạn thử nghiệm lâm sàng và nộp hồ sơ BLA."
+ ],
+ "details_en": [
+  "The guidance centers on developing a science- and risk-based potency assurance strategy throughout the entire lifecycle of human cell and gene therapy products.",
+  "FDA highlights the integration of potency assurance into existing pharmaceutical quality systems to ensure cohesive control over manufacturing processes and drug product quality.",
+  "The document expands recommendations on risk assessment, guiding sponsors to identify critical factors impacting biological activity from raw materials through downstream processing.",
+  "It also clarifies regulatory engagement pathways with FDA OTP to align on potency testing strategies during clinical stages and BLA preparation."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu, phát triển, sản xuất và đăng ký lưu hành các sản phẩm liệu pháp tế bào và liệu pháp gen dùng cho người.",
+ "affected_en": "Sponsors, developers, manufacturers, and regulatory affairs professionals dealing with human cell and gene therapy products.",
+ "timeline": [
+  {
+   "date": "2026-12-10",
+   "event_vi": "FDA CBER OTP tổ chức hội thảo trực tuyến phổ biến hướng dẫn chính thức về đảm bảo hoạt lực cho sản phẩm CGT",
+   "event_en": "FDA CBER OTP hosted the virtual public webinar discussing the finalized guidance on CGT potency assurance"
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "FDA CBER công bố thông tin cập nhật về sự kiện hội thảo trên cổng thông tin",
+   "event_en": "FDA CBER posted the update on the webinar event page"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển hoặc nhập khẩu các sản phẩm CGT cần cập nhật chiến lược kiểm tra hoạt tính sinh học (potency assay) theo hướng tiếp cận toàn bộ vòng đời thay vì chỉ dựa vào kiểm nghiệm xuất xưởng đơn thuần.",
+  "Rà soát việc tích hợp các tiêu chí đánh giá nguy cơ hoạt lực vào hồ sơ CMC và hệ thống quản lý chất lượng (QMS).",
+  "Theo dõi các tài liệu đào tạo và bản ghi hình (recording) từ OTP để nắm rõ kỳ vọng thẩm định của FDA khi chuẩn bị hồ sơ BLA hoặc hồ sơ đăng ký sinh phẩm tương tự tại các thị trường tham chiếu."
+ ],
+ "implications_en": [
+  "Sponsors developing or importing CGT products should align potency assay strategies with a lifecycle approach rather than relying solely on end-product release testing.",
+  "Review the integration of potency risk assessments into CMC dossiers and pharmaceutical quality management systems (QMS).",
+  "Monitor available recordings and materials from FDA OTP to understand reviewer expectations when preparing BLA or advanced biologic submissions across reference markets."
+ ],
+ "source_excerpt": "Date: December 10, 2026 Time: 1:00 p.m. - 2:00 p.m. ET The FDA Center for Biologics Evaluation and Research (CBER), Office of Therapeutic Products (OTP) hosted a virtual public webinar on Thursday, December 10, 2026 to discuss the recently finalized guidance, \" Guidance for Industry: Potency Assurance for Cellular and Gene Therapy Products \". This guidance provides recommendations for developing a science- and risk-based strategy to help ensure the potency of human cell and gene therapy products throughout the product lifecycle. OTP subject matter experts presented an overview of the final guidance and highlighted key updates, including recommendations on integrating potency assurance into existing quality systems, expanded guidance on risk assessment, regulatory engagement pathways, and more. Stay Connected Sign up for the CBER listserv to receive updates on FDA CBER news and events. For questions about this event, contact OTPEvents@fda.hhs.gov . Learn more about OTP and view recordings from previous webinars, meetings, and events."
+}

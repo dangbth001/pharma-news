@@ -1,0 +1,47 @@
+{
+ "background_vi": "Nghiên cứu độ ổn định là yêu cầu cốt lõi nhằm chứng minh thuốc duy trì chất lượng, an toàn và hiệu quả trong suốt hạn dùng khi chịu tác động của nhiệt độ, độ ẩm và ánh sáng. Trước đây, các nguyên tắc về độ ổn định bị phân tán ở nhiều văn bản riêng lẻ (ICH Q1A-Q1F và Q5C) chưa theo kịp những tiến bộ trong khoa học dược phẩm, quản lý rủi ro chất lượng và quản lý vòng đời sản phẩm. Hướng dẫn ICH Q1 mới được ban hành nhằm hiện đại hóa toàn diện và thống nhất các quy định này thành một chuẩn mực tham chiếu toàn cầu duy nhất.",
+ "background_en": "Stability testing is critical to demonstrate that a medicinal product maintains its quality, safety, and efficacy throughout its shelf life under factors such as temperature, humidity, and light. Previously, stability requirements were dispersed across multiple individual guidelines (ICH Q1A-Q1F and Q5C) that required modernization to reflect advances in pharmaceutical science, quality risk management, and lifecycle management. The newly published ICH Q1 guideline provides a unified, modernized global reference framework.",
+ "details_vi": [
+  "Hội đồng ICH đã chính thức thông qua hướng dẫn ICH Q1: Stability Testing of Drug Substances and Drug Products vào ngày 17/11/2026 và công bố vào ngày 27/11/2026.",
+  "Văn bản mới hợp nhất và thay thế hoàn toàn 7 hướng dẫn ổn định trước đây của ICH, bao gồm chuỗi ICH Q1A-Q1F và ICH Q5C (vốn áp dụng riêng cho sản phẩm công nghệ sinh học/sinh học).",
+  "Phạm vi của hướng dẫn mới bao trùm cả hoạt chất và thuốc thành phẩm, áp dụng chung cho thuốc tổng hợp hóa học, sinh phẩm, vắc xin, sản phẩm kết hợp thuốc - thiết bị và các liệu pháp tiên tiến (ATMP).",
+  "Văn bản đưa ra các phương pháp tiếp cận linh hoạt hơn dựa trên khoa học và quản lý rủi ro, cho phép tối ưu hóa thiết kế nghiên cứu độ ổn định phù hợp với từng loại sản phẩm.",
+  "Hướng dẫn bổ sung nội dung kỹ thuật mới về mô hình hóa độ ổn định (stability modelling), giúp dự đoán và đánh giá tuổi thọ sản phẩm một cách chuẩn xác hơn.",
+  "Các yêu cầu và cân nhắc kỹ thuật mới đối với nghiên cứu độ ổn định trong quá trình sử dụng (in-use stability) cũng đã được tích hợp thành một phần chính thức trong văn bản.",
+  "Dữ liệu độ ổn định theo khung chuẩn mới tiếp tục là căn cứ pháp lý để nhà sản xuất và cơ quan quản lý xác định điều kiện bảo quản, tuổi thọ và hạn dùng lưu hành của thuốc."
+ ],
+ "details_en": [
+  "The ICH Assembly adopted the new ICH Q1 Guideline: Stability Testing of Drug Substances and Drug Products on 17 November 2026, with official publication on 27 November 2026.",
+  "The guideline consolidates and supersedes seven previous stability guidelines: the entire ICH Q1A through Q1F series and ICH Q5C for biotechnological/biological products.",
+  "Its scope applies comprehensively to both drug substances and drug products, covering chemical synthetics, biologicals, vaccines, drug-device combinations, and advanced therapy medicinal products (ATMPs).",
+  "The document introduces increased flexibility by employing science- and risk-based approaches across stability testing strategies throughout the product lifecycle.",
+  "Guidance on stability modelling is introduced to support predictive stability assessments and shelf-life determination.",
+  "Specific technical considerations and guidance for in-use stability testing have been formally incorporated into the consolidated text.",
+  "Data generated under this updated framework will serve as the global regulatory basis to justify shelf life, storage conditions, and expiry dates for patient use."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu phát triển và sản xuất dược phẩm (thuốc hóa dược, sinh phẩm, vắc xin, sản phẩm kết hợp, ATMP), bộ phận đăng ký thuốc (RA), bảo đảm chất lượng (QA/QC) và các cơ quan quản lý dược phẩm trên toàn cầu.",
+ "affected_en": "Pharmaceutical manufacturers and developers (chemical entities, biologics, vaccines, combination products, ATMPs), regulatory affairs (RA) and quality departments (QA/QC), and global regulatory authorities.",
+ "timeline": [
+  {
+   "date": "2026-11-17",
+   "event_vi": "Hội đồng ICH thông qua hướng dẫn ICH Q1 mới.",
+   "event_en": "ICH Assembly formally adopts the new ICH Q1 guideline."
+  },
+  {
+   "date": "2026-11-27",
+   "event_vi": "ICH chính thức công bố văn bản hướng dẫn ICH Q1 trên cổng thông tin.",
+   "event_en": "ICH officially publishes the new ICH Q1 guideline."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát và chuẩn bị cập nhật SOP thiết kế nghiên cứu độ ổn định cho cả hoạt chất và thành phẩm theo khung ICH Q1 mới hợp nhất.",
+  "Nghiên cứu ứng dụng các công cụ mới như mô hình hóa độ ổn định (stability modelling) và thiết kế thử nghiệm độ ổn định trong quá trình sử dụng (in-use stability) cho hồ sơ CMC.",
+  "Theo dõi lộ trình tiếp nhận và nội luật hóa hướng dẫn ICH Q1 từ Cục Quản lý Dược (DAV) và các cơ quan quản lý tham chiếu (như US FDA, EMA) để chuẩn bị hồ sơ đăng ký lưu hành phù hợp."
+ ],
+ "implications_en": [
+  "Review and prepare to update stability study SOPs for both active substances and drug products in accordance with the new consolidated ICH Q1 guideline.",
+  "Evaluate the application of new concepts such as stability modelling and formal in-use stability test designs for upcoming CMC dossiers.",
+  "Monitor the timeline for adoption and local implementation of ICH Q1 by the Drug Administration of Vietnam (DAV) and reference regulatory agencies (e.g., US FDA, EMA) to ensure dossier compliance."
+ ],
+ "source_excerpt": "ICH Publishes New Q1 Guideline on Stability Testing of Medicines 27 November 2026 News The International Council for Harmonisation (ICH) has published the new ICH Q1 Guideline: Stability Testing of Drug Substances and Drug Products, following adoption by the ICH Assembly on 17 November 2026. The new guideline represents the first comprehensive modernisation of ICH stability requirements in some years and will serve as the global reference for stability studies across the pharmaceutical product lifecycle. The new ICH Q1 guideline consolidates seven existing guidelines into a single harmonised framework, replacing ICH Q1A-Q1F stability guidelines and ICH Q5C for biotechnological/biological products. The new guideline applies to both synthetic and biological products, including vaccines, drug-device combination products and advanced therapy medicinal products. Why stability testing matters Stability testing is essential because it demonstrates that a medicine maintains its quality, safety and effectiveness throughout its shelf life. By studying how a product responds over time to factors such as temperature, humidity and light, manufacturers can determine the appropriate shelf life, storage conditions and expiry date for a medicine. Patients, healthcare providers and regulators rely on stability data to ensure that medicines remain fit for use from the time of manufacture through to the end of the approved shelf life. The ICH Q1 guideline therefore plays an important role in protecting public health and supporting confidence in the global pharmaceutical supply chain. What’s new in ICH Q1? The new guideline brings together stability principles for a broad range of product types and reflects advances in pharmaceutical science, quality risk management and product lifecycle management. It introduces greater flexibility through science- and risk-based approaches, provides guidance on stability modelling and includes new topics such as in-use stability and considerations for advanced therapies, vaccines and drug-device combinations. The publication of ICH Q1 marks an important milestone in global pharmaceutical harmonisation, providing a single, updated and streamlined framework that supports efficient development, regulation and supply of safe, effective and high-quality medicines worldwide. >> Find ICH Q1: Stability Testing of Drug Substances and Drug Products here . Related links Related news No results found. News Title Lorem ipsum dolor sit amet, consectetur …"
+}

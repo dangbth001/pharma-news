@@ -1,0 +1,52 @@
+{
+ "background_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA đã đề xuất thu hồi giấy phép lưu hành của thuốc Tavneos (avacopan) sau khi phát hiện các vấn đề nghiêm trọng liên quan đến tính trung thực của dữ liệu lâm sàng. Tavneos ban đầu được phê duyệt vào năm 2021 để kết hợp với các liệu pháp chuẩn nhằm điều trị bệnh viêm mạch liên quan đến kháng thể kháng bạch cầu đa nhân trung tính (ANCA) ở người lớn. Tuy nhiên, thông tin mới cho thấy nghiên cứu then chốt làm cơ sở phê duyệt đã bị can thiệp dữ liệu.",
+ "background_en": "The FDA's Center for Drug Evaluation and Research (CDER) has proposed withdrawing the approval of Tavneos (avacopan) after uncovering serious issues regarding the integrity of its clinical data. Tavneos was originally approved in 2021 to be used alongside standard therapies to treat adults with anti-neutrophil cytoplasmic autoantibody (ANCA)-associated vasculitis. However, new information revealed that the pivotal study supporting approval was subjected to data manipulation.",
+ "details_vi": [
+  "CDER đã chính thức đề xuất rút lại sự chấp thuận lưu hành đối với thuốc Tavneos (avacopan) vào ngày 27/04/2026.",
+  "Lý do thu hồi là do cơ quan quản lý nhận được thông tin mới cho thấy hồ sơ đăng ký thuốc chứa các tuyên bố sai sự thật về các dữ liệu trọng yếu, khiến cơ quan này không thể kết luận thuốc thực sự hiệu quả.",
+  "Cụ thể, nhân sự nghiên cứu không được che mù đã can thiệp vào dữ liệu trong nghiên cứu lâm sàng đơn lẻ mang tính quyết định sau khi cơ sở dữ liệu đã bị khóa.",
+  "Sau khi phân tích ban đầu không chứng minh được tính hiệu quả của thuốc, nhân sự đã chọn ra 9 bệnh nhân để tái thẩm định dữ liệu tiêu chí chính là tình trạng thuyên giảm tại tuần 52.",
+  "Kết quả tái thẩm định này đã được nhà tài trợ sử dụng trong một phân tích mới nhằm tạo ra vẻ ngoài rằng thuốc có hiệu quả, đồng thời không nộp dữ liệu và kết quả phân tích nguyên bản vào hồ sơ xin cấp phép.",
+  "Vào ngày 23/07/2026, công ty dược phẩm Amgen (nhà tài trợ) đã gửi phản hồi đối với đề xuất của CDER và chính thức yêu cầu tổ chức một phiên điều trần.",
+  "Trong thời gian quy trình thủ tục rút giấy phép đang diễn ra, CDER cho biết các chương trình hỗ trợ sẽ đảm bảo bệnh nhân vẫn tiếp tục được tiếp cận thuốc nếu phù hợp."
+ ],
+ "details_en": [
+  "CDER officially proposed to withdraw the approval of Tavneos (avacopan) on April 27, 2026.",
+  "The withdrawal is proposed because the agency learned that the application contained untrue statements of material fact regarding drug efficacy, meaning the agency can no longer conclude the drug is effective.",
+  "Specifically, unblinded study personnel manipulated data in the single pivotal clinical study after the study database had been locked.",
+  "After the original analysis failed to demonstrate effectiveness, unblinded personnel selected nine patients for the readjudication of primary endpoint data regarding remission at 52 weeks.",
+  "These readjudicated determinations were used in a new analysis to make the drug appear effective, while the applicant omitted the original data and analysis results from the application.",
+  "On July 23, 2026, the drug sponsor Amgen submitted its response to CDER's proposal and formally requested a hearing.",
+  "While the withdrawal administrative process is underway, CDER states that well-established programs will help patients continue accessing the drug as appropriate."
+ ],
+ "affected_vi": "Nhà tài trợ Amgen, các bệnh nhân đang mắc chứng viêm mạch liên quan đến ANCA (ANCA-associated vasculitis) cần điều trị, và các cán bộ y tế đang kê đơn thuốc Tavneos (avacopan).",
+ "affected_en": "The drug sponsor Amgen, patients suffering from ANCA-associated vasculitis requiring treatment, and healthcare providers prescribing Tavneos (avacopan).",
+ "timeline": [
+  {
+   "date": "2021",
+   "event_vi": "Tavneos được FDA phê duyệt dựa trên kết quả nghiên cứu lâm sàng chứng minh hiệu quả thuyên giảm sau 52 tuần.",
+   "event_en": "Tavneos was approved by the FDA based primarily on clinical findings demonstrating sustained remission after 52 weeks."
+  },
+  {
+   "date": "2026-04-27",
+   "event_vi": "CDER chính thức đề xuất thu hồi giấy phép lưu hành của Tavneos do phát hiện sai phạm và thao túng dữ liệu nghiên cứu.",
+   "event_en": "CDER proposed to withdraw the approval of Tavneos due to the discovery of data manipulation and untrue statements in the application."
+  },
+  {
+   "date": "2026-07-23",
+   "event_vi": "Công ty dược phẩm Amgen nộp phản hồi đối với đề xuất thu hồi và yêu cầu tổ chức điều trần.",
+   "event_en": "Drug sponsor Amgen submitted its response to the withdrawal proposal and requested a hearing."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát sao kết quả phiên điều trần và quyết định cuối cùng của FDA/CDER đối với số phận pháp lý của Tavneos.",
+  "Đội ngũ đăng ký thuốc cần lưu ý tầm quan trọng tối thượng của tính toàn vẹn dữ liệu (data integrity) và việc bảo mật quy trình che mù trong các thử nghiệm lâm sàng nộp hồ sơ.",
+  "Cập nhật các phương án điều trị thay thế cho chỉ định viêm mạch liên quan đến ANCA trong trường hợp thuốc bị rút giấy phép hoàn toàn."
+ ],
+ "implications_en": [
+  "Closely monitor the outcome of the hearing and the final FDA/CDER decision regarding the regulatory status of Tavneos.",
+  "Regulatory affairs teams should take note of the utmost importance of data integrity and blinding maintenance in clinical trials submitted for marketing authorization.",
+  "Stay updated on alternative treatment options for ANCA-associated vasculitis in the event of a complete product withdrawal."
+ ],
+ "source_excerpt": "The information below aims to keep patients and health care providers informed during the proposed withdrawal process. The Center for Drug Evaluation and Research can no longer conclude that there is, or has ever been, a valid demonstration that Tavneos (avacopan) is effective for treating ANCA-associated vasculitis, a serious immune condition that causes blood vessel inflammation, because new information shows that the pharmaceutical company manipulated the data used to support the approval. Tavneos is FDA-approved to be used alongside other standard medications to treat adults with ANCA-associated vasculitis. Other treatments are also available for ANCA-associated vasculitis. After Tavneos was approved, the agency learned that the application that led to its approval contained untrue statements of material fact. New information shows the single pivotal study supporting approval was not properly conducted and no longer supports effectiveness of the drug. CDER proposed to withdraw the approval of Tavneos on April 27, 2026. On July 23, 2026, the drug sponsor, Amgen, submitted its response to CDER’s proposal to withdraw Tavneos's approval, including a request for a hearing. If Tavneos's approval is withdrawn, CDER expects the process to be orderly and has well-established programs to help patients continue accessing the drug, as appropriate. Frequently Asked Questions What is the current FDA-approved indication for Tavneos (avacopan)? Tavneos is approved to be used together with glucocorticoids and other standard-of-care medications to treat adults with severe active anti-neutrophil cytoplasmic autoantibody (ANCA)-associated vasculitis (granulomatosis with polyangiitis and microscopic polyangiitis), a group of rare diseases that cause inflammation in small-to-medium-sized blood vessels. The use of Tavneos does not eliminate the need for glucocorticoids. Why did CDER propose to withdraw the approval of Tavneos? On April 27, 2026, CDER proposed to withdraw the approval of Tavneos because new information indicates that the drug has not been shown to be effective for its approved use and that the application that resulted in approval contained untrue statements of material fact. This new information, which CDER learned about more than three years after approval, shows that unblinded study personnel manipulated data in the single pivotal clinical study submitted to support approval. The original analysis of unmanipulated data, conducted after the study database …"
+}
