@@ -85,6 +85,16 @@
   section.lang ul { margin: 4px 0; padding-left: 20px; }
   section.lang li { margin: 4px 0; }
   .note { color: var(--muted); font-size: 13px; }
+  section.lang h5:first-of-type { margin-top: 6px; }
+  section.lang p, details.lang p { margin: 4px 0; }
+  .paras p { margin: 0 0 8px; }
+  ul.tl { list-style: none; padding-left: 0; }
+  ul.tl li { border-left: 3px solid var(--accent); padding-left: 10px; }
+  .impl { background: var(--bg); border-radius: 8px; padding: 2px 10px 6px; margin-top: 10px; }
+  details.lang { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+  details.lang summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+  details.lang h5 { margin: 10px 0 2px; font-size: 14px; }
+  details.src p { font-size: 13.5px; color: var(--muted); white-space: pre-line; }
   .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
   .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 14px; }
   .sw { position: relative; margin-bottom: 10px; border-radius: 10px; overflow: hidden; background: #c0392b; transition: height .22s ease, margin .22s ease; }
@@ -229,10 +239,13 @@ function detail(it) {
   } else {
     const kv = it.key_points_vi || [], ke = it.key_points_en || [];
     const sec = (label, sum, kp) => `<section class="lang"><h4>${label}</h4><p>${esc(sum || "")}</p>${kp.length
-      ? `<h5>${label === "English" ? "Key points" : "Điểm chính"}</h5>${list(kp)}` : ""}</section>`;
-    if (L !== "en") h += sec("Tiếng Việt", it.summary_vi, kv);
-    if (L !== "vi") h += sec("English", it.summary_en, ke);
+      ? `<h5>${label === "Summary" ? "Key points" : "Điểm chính"}</h5>${list(kp)}` : ""}</section>`;
+    if (L !== "en") h += sec("Tóm tắt", it.summary_vi, kv);
+    // Song ngữ + có bài chi tiết: bản tiếng Anh gom vào mục "English version" bên dưới cho dễ đọc.
+    if (L === "en" || (L === "both" && !it.has_deep)) h += sec("Summary", it.summary_en, ke);
   }
+  h += `<div id="deep">${it.has_deep ? `<p class="note">${en ? "Loading full article…" : "Đang tải bài chi tiết…"}</p>`
+    : it.ai ? `<p class="note">${en ? "The full article for this item will be written in an upcoming update." : "Bài chi tiết cho tin này sẽ có ở các lượt cập nhật tới."}</p>` : ""}</div>`;
   h += `<div class="actions"><a class="btn" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${en ? "Open original page" : "Mở trang gốc"} ↗</a>`;
   if (it.doc_url) h += `<a class="btn" href="${esc(safeUrl(it.doc_url))}" target="_blank" rel="noopener">${en ? "Full document (PDF)" : "Văn bản gốc (PDF)"} ↗</a>`;
   h += `<button class="btn2" type="button" id="dhide">${HIDDEN.has(it.id) ? (en ? "Unhide" : "Bỏ ẩn tin này") : (en ? "Hide this item" : "Ẩn tin này")}</button></div>`;
@@ -242,12 +255,51 @@ function detail(it) {
   return h;
 }
 
+// Bài chi tiết (docs/details/<id>.json), tải khi mở tin.
+const DEEP = {};
+function deepHtml(d, it) {
+  const L = state.lang;
+  const paras = arr => (arr || []).filter(Boolean).map(x => `<p>${esc(x)}</p>`).join("");
+  const list = arr => (arr || []).length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  const fmtD = x => /^\d{4}-\d{2}-\d{2}$/.test(x) ? fmtDay(x) : /^\d{4}-\d{2}$/.test(x) ? x.split("-").reverse().join("/") : esc(x);
+  const one = lg => {
+    const vi = lg === "vi", t = (a, b) => vi ? a : b, f = k => d[`${k}_${lg}`];
+    let h = "";
+    if (f("background")) h += `<h5>${t("Bối cảnh", "Background")}</h5><p>${esc(f("background"))}</p>`;
+    if ((f("details") || []).length) h += `<h5>${t("Nội dung chi tiết", "Details")}</h5><div class="paras">${paras(f("details"))}</div>`;
+    if (f("affected")) h += `<h5>${t("Đối tượng áp dụng", "Who is affected")}</h5><p>${esc(f("affected"))}</p>`;
+    const tl = (d.timeline || []).filter(x => x[`event_${lg}`]);
+    if (tl.length) h += `<h5>${t("Mốc thời gian", "Timeline")}</h5><ul class="tl">${tl.map(x =>
+      `<li>${x.date ? `<b>${fmtD(x.date)}</b> · ` : ""}${esc(x[`event_${lg}`])}</li>`).join("")}</ul>`;
+    if ((f("implications") || []).length) h += `<div class="impl"><h5>${t("Lưu ý cho doanh nghiệp tại Việt Nam", "Notes for regulatory teams in Vietnam")}</h5>${list(f("implications"))}</div>`;
+    return h;
+  };
+  let h = "";
+  if (L === "en") h += `<section class="lang"><h4>Full article</h4>${one("en")}</section>`;
+  else {
+    h += `<section class="lang"><h4>Bài chi tiết</h4>${one("vi")}</section>`;
+    const ke = it.key_points_en || [];
+    if (L === "both") h += `<details class="lang"><summary>English version</summary>${it.summary_en ? `<h5>Summary</h5><p>${esc(it.summary_en)}</p>` : ""}${ke.length ? `<h5>Key points</h5>${list(ke)}` : ""}${one("en")}</details>`;
+  }
+  if (d.source_excerpt) h += `<details class="lang src"><summary>${L === "en" ? "Excerpt from the original text" : "Trích văn bản gốc"}</summary><p>${esc(d.source_excerpt)}</p></details>`;
+  h += `<p class="note">${L === "en" ? "AI-written from the original page. Check the original before acting on it." : "Bài do AI viết từ trang gốc, hãy đối chiếu văn bản gốc trước khi áp dụng."}</p>`;
+  return h;
+}
+function loadDeep(it) {
+  if (!it.has_deep) return;
+  const put = d => { const box = document.getElementById("deep"); if (box && location.hash.endsWith(encodeURIComponent(it.id))) box.innerHTML = d ? deepHtml(d, it) : ""; };
+  if (DEEP[it.id]) return put(DEEP[it.id]);
+  fetch(`details/${encodeURIComponent(it.id)}.json`).then(r => r.ok ? r.json() : null)
+    .then(d => { if (d) DEEP[it.id] = d; put(d); }).catch(() => put(null));
+}
+
 function showDetail() {
   const m = location.hash.match(/^#tin\/(.+)$/);
   const box = document.getElementById("detail");
   const it = m && byId[decodeURIComponent(m[1])];
   if (!it) { box.hidden = true; document.body.classList.remove("noscroll"); return; }
   document.getElementById("detail-body").innerHTML = detail(it);
+  loadDeep(it);
   document.getElementById("back").textContent = state.lang === "en" ? "‹ Back" : "‹ Quay lại";
   box.hidden = false; box.scrollTop = 0; document.body.classList.add("noscroll");
   document.getElementById("dhide").onclick = () => { const was = HIDDEN.has(it.id); closeDetail(); toggleHidden(it.id, !was); };
@@ -384,7 +436,7 @@ function renderStatus() {
   });
   const ai = (m.status || {})._ai;
   if (ai) rows.unshift(`<tr><td>AI</td><td>Tóm tắt (${esc(ai.provider)})</td><td>${ai.errors && ai.errors.length && !ai.done
-    ? `<span class="err">Lỗi</span> · ${esc(ai.errors[0])}` : `<span class="ok">OK</span>`} · ${ai.done} tin đã tóm tắt lượt này (${ai.detailed} chi tiết), còn ${ai.pending_after} tin chờ</td></tr>`);
+    ? `<span class="err">Lỗi</span> · ${esc(ai.errors[0])}` : `<span class="ok">OK</span>`} · ${ai.done} tin đã tóm tắt lượt này (${ai.detailed} guideline, ${ai.deep ?? 0} bài chi tiết), còn ${ai.pending_after} tin chờ</td></tr>`);
   document.getElementById("status").innerHTML = rows.join("");
 }
 
