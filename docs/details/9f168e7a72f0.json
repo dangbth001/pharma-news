@@ -1,0 +1,47 @@
+{
+ "background_vi": "Văn bản này được ban hành nhằm cập nhật các yêu cầu kỹ thuật trong Dược điển Nhật Bản (JP) liên quan đến thiết bị cân phân tích. Việc phân loại và chuẩn hóa quy trình kiểm tra các loại cân có khoảng chia biến đổi là cần thiết để đảm bảo tính đồng nhất trong các phép cân chính xác tại phòng thí nghiệm dược phẩm.",
+ "background_en": "This document is issued to update technical requirements in the Japanese Pharmacopoeia (JP) regarding analytical balance equipment. Classifying and standardizing verification procedures for variable-scale-interval balances is essential to ensure consistency in precise weighing operations within pharmaceutical laboratories.",
+ "details_vi": [
+  "Văn bản phân loại cân có khoảng chia biến đổi thành hai dạng chính: cân đa khoảng (multi-interval) và cân đa dải (multiple-range).",
+  "Cân đa khoảng tự động thay đổi khoảng chia theo khối lượng tải, trong khi cân đa dải duy trì các dải đo độc lập cho đến công suất tối đa tương ứng.",
+  "Đối với cân đa dải, sau khi thực hiện trừ bì (taring), khoảng chia của dải độ phân giải thấp được giữ nguyên, không chuyển sang dải độ phân giải cao.",
+  "Đối với kiểm tra độ lặp lại, cân đa dải yêu cầu kiểm tra riêng biệt cho cả dải độ phân giải cao và dải độ phân giải thấp sau khi chất tải trọng.",
+  "Mỗi dải cân trong cân đa dải cần được xác định khối lượng tịnh nhỏ nhất riêng biệt sau khi đã ước tính khối lượng tối thiểu.",
+  "Mọi quy trình xác nhận độ chính xác (trueness) phải tuân thủ hướng dẫn tại Measuring Instruments, Appliances <9.62>."
+ ],
+ "details_en": [
+  "The text classifies variable-scale-interval balances into two main types: multi-interval and multiple-range.",
+  "Multi-interval balances automatically switch the scale interval based on mass changes, while multiple-range balances maintain independent weighing ranges up to their respective maximum capacities.",
+  "For multiple-range balances, the low-resolution scale interval is maintained after taring and does not switch to the high-resolution interval.",
+  "Regarding repeatability, multiple-range balances require testing in both the low-resolution and high-resolution ranges after loading sufficient weight to trigger the switch.",
+  "The smallest net weight must be uniquely defined for each weighing range within a multiple-range balance based on the estimated minimum weight.",
+  "All trueness verification procedures must strictly comply with the guidance specified in Measuring Instruments, Appliances <9.62>."
+ ],
+ "affected_vi": "Các đơn vị kiểm nghiệm, phòng quản lý chất lượng (QC), và các cơ sở sản xuất dược phẩm sử dụng cân phân tích có chức năng thay đổi khoảng chia.",
+ "affected_en": "Testing laboratories, quality control (QC) departments, and pharmaceutical manufacturing facilities utilizing analytical balances with variable-scale-interval capabilities.",
+ "timeline": [
+  {
+   "date": "2026-12-01",
+   "event_vi": "Bắt đầu thời gian lấy ý kiến cho dự thảo hướng dẫn.",
+   "event_en": "Start of the public comment period for the draft guidance."
+  },
+  {
+   "date": "2026-12-31",
+   "event_vi": "Hạn cuối nhận ý kiến đóng góp cho các dự thảo.",
+   "event_en": "Deadline for submitting comments on the drafts."
+  }
+ ],
+ "implications_vi": [
+  "Các phòng kiểm nghiệm cần rà soát lại các thiết bị cân hiện có xem có thuộc danh mục cân có khoảng chia biến đổi hay không.",
+  "Cần cập nhật quy trình thao tác chuẩn (SOP) về kiểm tra thiết bị cân nếu các thiết bị tại đơn vị thuộc loại đa dải hoặc đa khoảng.",
+  "Đối với đơn vị xuất khẩu thuốc sang Nhật, cần đảm bảo các thiết bị sử dụng trong kiểm nghiệm đạt chuẩn theo dự thảo JP này để tránh sai sót trong hồ sơ đăng ký hoặc thanh tra.",
+  "Theo dõi website PMDA để cập nhật phiên bản chính thức sau khi hết hạn lấy ý kiến."
+ ],
+ "implications_en": [
+  "QC laboratories should review current weighing equipment to identify if any fall under the variable-scale-interval category.",
+  "Standard Operating Procedures (SOPs) for equipment verification should be updated if existing balances are of the multi-interval or multiple-range type.",
+  "For entities exporting pharmaceuticals to Japan, ensure laboratory equipment adheres to these JP standards to avoid discrepancies in regulatory filings or audits.",
+  "Monitor the PMDA website for the official version release following the comment period."
+ ],
+ "source_excerpt": "001-2612eng.pdf Variable-scale-interval balances〈G1-12-192〉 1 (最小表示変動型はかり（天秤）について〈G1-12-192〉) 2 Chemical balances include, in addition to those in which 3 the scale interval remains constant up to the balance capacity 4 (fixed-scale-interval balances), those in which the scale in-5 terval varies (variable-scale-interval balances). The latter in-6 cludes multi-interval and multiple-range types. 7 A multi-interval type is a balance in which a weighing 8 range for the same weighing pan is divided into partial 9 weighing ranges, each having a different scale interval (usu-10 ally with a different readability, corresponding to high or low 11 resolution), and the balance automatically switches between 12 the partial weighing ranges in response to increases or de-13 creases in the mass being weighed. By contrast, a multiple-14 range balance has two or more weighing ranges for the same 15 weighing pan, each having a different scale interval and max-16 imum capacity, and each weighing range extends from zero 17 up to its respective maximum capacity. The difference be-18 tween the two types of balances lies in the scale interval after 19 a mass that exceeds the high-resolution weighing limit has 20 been placed on the weighing pan and the balance has subse-21 quently been tared. In the multi-interval type balance, the 22 scale interval automatically switches to that of the high-reso-23 lution weighing range after taring. In the multiple-range type 24 balance, however, the scale interval of the low-resolution 25 weighing range is maintained after taring and does not switch 26 to that of the high-resolution weighing range. When using a 27 variable-scale-interval balance, attention should be paid to 28 the following points when verifying its performance. 29 When verifying repeatability, a multi-interval type balance 30 may be treated in the same manner as a fixed-scale-interval 31 balance. For a multiple-range type balance, however, repeat-32 ability should also be verified in the low-resolution weighing 33 range. After performing the repeatability test in the high-res-34 olution weighing range, a mass (such as a test weight or tare 35 vessel) sufficient to switch the balance to the low-resolution 36 weighing range is placed on the weighing pan, and the repeat-37 ability test is then performed in that state. The smallest net 38 weight should be defined in each of the two weighing ranges 39 after confirming the estimated minimum weight for each. 40 Therefore, for a …"
+}

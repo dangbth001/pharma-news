@@ -1,0 +1,46 @@
+{
+ "background_vi": "MHRA ban hành hướng dẫn mới về các liệu pháp miễn dịch mRNA ung thư cá thể hóa nhằm giải quyết các thách thức chuyên biệt về khoa học và pháp quy. Tài liệu này cung cấp khung pháp lý cho việc cấp phép lưu hành, thiết kế sản phẩm, quy trình sản xuất và dữ liệu lâm sàng/phi lâm sàng đối với các sản phẩm tiên tiến (ATMPs). Hướng dẫn được xây dựng dựa trên tham vấn cộng đồng và tư vấn chuyên môn từ Nhóm Chuyên gia về Thuốc Cá thể hóa cao cấp.",
+ "background_en": "The MHRA has issued new guidance on individualised mRNA cancer immunotherapies to address specific regulatory and scientific challenges. This document provides a framework for marketing authorisation, product design, manufacturing processes, and non-clinical/clinical data requirements for these advanced therapy medicinal products (ATMPs). The guidance was developed following public consultation and expert advice from the Highly Personalised Medicines Expert Working Group.",
+ "details_vi": [
+  "Các liệu pháp này được phân loại là Thuốc trị liệu tiên tiến (ATMP) và Thuốc trị liệu gen (GTMP), cho phép áp dụng cách tiếp cận linh hoạt dựa trên rủi ro.",
+  "Mặc dù sản phẩm có thành phần biến đổi theo từng bệnh nhân, nhà phát triển có thể xin cấp một giấy phép lưu hành (Marketing Authorisation - MA) duy nhất.",
+  "Quy trình thiết kế sản phẩm, bao gồm lấy mẫu, giải trình tự gen và tin sinh học (bioinformatics), phải tuân thủ nghiêm ngặt tiêu chuẩn Thực hành tốt sản xuất (GMP).",
+  "Việc sử dụng Trí tuệ nhân tạo (AI) để lựa chọn kháng nguyên khối u phải đảm bảo tính minh bạch, có sự giám sát của con người và được thẩm định chặt chẽ trong hệ thống quản lý chất lượng.",
+  "Yêu cầu về tính truy xuất nguồn gốc (end-to-end traceability) từ khâu thu thập mẫu bệnh phẩm đến sản xuất và tiêm thuốc cho bệnh nhân là bắt buộc.",
+  "Các thử nghiệm lâm sàng cần cân nhắc thiết kế đặc thù do thời gian sản xuất biến đổi, với nhóm chứng phải được nhận tiêu chuẩn chăm sóc hiện hành (standard of care).",
+  "Nhà sản xuất nên sớm thiết lập hệ thống dược cảnh giác, bao gồm theo dõi các phiên bản mô hình AI sử dụng để chọn kháng nguyên nhằm đánh giá tác động đến an toàn và hiệu quả sản phẩm.",
+  "Khuyến khích nhà phát triển tìm kiếm tư vấn khoa học từ MHRA ngay từ giai đoạn đầu do tính chất mới mẻ của các liệu pháp này."
+ ],
+ "details_en": [
+  "These therapies are classified as Advanced Therapy Medicinal Products (ATMPs) and Gene Therapy Medicinal Products (GTMPs), allowing for a flexible, risk-based regulatory approach.",
+  "Although the product contains patient-specific variable components, a single marketing authorisation (MA) may be granted.",
+  "Product design activities, including sampling, genetic sequencing, and bioinformatics, must strictly comply with Good Manufacturing Practice (GMP).",
+  "The use of Artificial Intelligence (AI) for tumour antigen selection must ensure transparency, incorporate human oversight, and undergo rigorous validation within the quality management system.",
+  "End-to-end traceability from patient sample collection to manufacturing and administration is mandatory.",
+  "Clinical trials must account for manufacturing variability in their design, ensuring that the control arm receives the standard of care.",
+  "Developers are expected to establish pharmacovigilance systems early, tracking AI model versions to assess their impact on product safety and effectiveness.",
+  "Developers are strongly advised to seek MHRA scientific advice early in the process due to the novel nature of these therapies."
+ ],
+ "affected_vi": "Các nhà phát triển và sản xuất thuốc ung thư sử dụng công nghệ mRNA, các cơ sở y tế tham gia quy trình lấy mẫu và điều trị cho bệnh nhân, và cơ quan quản lý dược phẩm.",
+ "affected_en": "Developers and manufacturers of cancer medicines using mRNA technology, healthcare facilities involved in patient sampling and treatment, and regulatory bodies.",
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "event_vi": "Ngày công bố chính thức văn bản hướng dẫn.",
+   "event_en": "Official publication date of the guidance."
+  }
+ ],
+ "implications_vi": [
+  "Người làm đăng ký cần rà soát các quy định về ATMP để áp dụng cho các sản phẩm mRNA cá thể hóa.",
+  "Cần chuẩn bị sẵn sàng hồ sơ giải trình chi tiết về quy trình tin sinh học và AI nếu có dự định nộp hồ sơ đăng ký tại các thị trường tham chiếu MHRA.",
+  "Chú trọng thiết lập hệ thống truy xuất nguồn gốc (chain of identity/custody) đạt chuẩn GMP để đáp ứng yêu cầu thẩm tra.",
+  "Theo dõi các cập nhật quốc tế về định nghĩa 'Platform Technology' trong sản xuất mRNA để tối ưu hóa quy trình sản xuất."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should review ATMP regulations for applicability to individualised mRNA products.",
+  "Prepare detailed dossiers justifying bioinformatics and AI processes if intending to submit applications in MHRA-referenced markets.",
+  "Prioritise establishing GMP-compliant chain of identity and chain of custody systems to meet audit requirements.",
+  "Monitor international updates regarding the definition of 'Platform Technology' in mRNA manufacturing to optimise production workflows."
+ ],
+ "source_excerpt": "Guidance on individualised mRNA cancer immunotherapies Page 2 of 47 Contents Executive summary ............................................................................................................. 4 1. Introduction and scope ................................................................................................. 6 2. Regulatory principles .................................................................................................... 8 3. Product design ........................................................................................................... 10 3.1. Introduction ......................................................................................................... 10 3.2. Patient sample processing .................................................................................. 10 3.3. Genetic sequencing and bioinformatics............................................................... 11 3.3.1. Genetic sequencing ....................................................................................... 11 3.3.2. Bioinformatics ................................................................................................ 12 3.4. Tumour antigen selection .................................................................................... 13 3.4.1. Introduction .................................................................................................... 13 3.4.2. Model development ........................................................................................ 14 3.4.3. Model deployment and lifecycle ..................................................................... 15 3.4.4. Regulatory submissions ................................................................................. 16 4. Product manufacturing ............................................................................................... 17 4.1. Introduction ......................................................................................................... 17 4.2. Drug substance ................................................................................................... 17 4.2.1. Starting materials ........................................................................................... 17 4.2.2. In vitro transcription or synthesis of mRNA and purification ........................... 18 4.2.3. Constant and variable elements in mRNA molecule ...................................... 18 4.2.4. Characterisation of drug …"
+}

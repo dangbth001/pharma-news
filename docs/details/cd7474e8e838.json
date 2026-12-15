@@ -1,0 +1,58 @@
+{
+ "background_vi": "EMA phát triển chính sách công bố dữ liệu lâm sàng (Chính sách 0070) để thực hiện cam kết minh bạch hóa các quyết định quản lý. Chính sách này được xây dựng dựa trên sự tham vấn chặt chẽ với các cơ quan châu Âu và nhiều nhóm bên liên quan để cân bằng giữa tính minh bạch và bảo mật thông tin.",
+ "background_en": "EMA developed its clinical data publication policy (Policy 0070) to uphold its commitment to transparency in regulatory decision-making. The policy was formulated through extensive consultation with European bodies and diverse stakeholders to balance transparency with the need for data protection.",
+ "details_vi": [
+  "Chính sách 0070 yêu cầu công khai các báo cáo lâm sàng và dữ liệu bệnh nhân cá nhân làm cơ sở cho việc cấp phép lưu hành.",
+  "Quá trình xây dựng bắt đầu với hội thảo kỹ thuật vào tháng 11/2012 để xác định các yếu tố thực tiễn, kỹ thuật và chính sách.",
+  "Năm nhóm tư vấn chuyên môn được thành lập từ tháng 1-4/2013 để tập trung vào các vấn đề cụ thể như bảo mật, định dạng dữ liệu và thực hành phân tích.",
+  "Thành phần các nhóm tư vấn rất đa dạng, trong đó nhóm 'Công nghiệp' chiếm tỷ lệ lớn nhất với 97 đại diện trong tổng số các nhóm.",
+  "EMA đã tổ chức tham vấn công khai về dự thảo chính sách trong giai đoạn từ tháng 6 đến tháng 9 năm 2013.",
+  "Chính sách chính thức được thông qua vào tháng 10/2014 và bắt đầu áp dụng vào tháng 10/2016."
+ ],
+ "details_en": [
+  "Policy 0070 mandates the publication of clinical reports and individual patient data underpinning regulatory authorization decisions.",
+  "The development process began with a technical workshop in November 2012 to address practical, technical, and policy considerations.",
+  "Five specialized advisory groups were established between January and April 2013, focusing on areas such as confidentiality, data formats, and good analysis practices.",
+  "The composition of these groups was broad, with the 'Industry' sector providing the largest number of representatives (97 total).",
+  "EMA conducted a public consultation on the draft policy between June and September 2013.",
+  "The policy was formally adopted in October 2014, with clinical data publication activities officially launching in October 2016."
+ ],
+ "affected_vi": "Các đơn vị đăng ký thuốc, tổ chức nghiên cứu lâm sàng (CRO) và các nhà tài trợ thử nghiệm lâm sàng tại EU.",
+ "affected_en": "Marketing authorization applicants, clinical research organizations (CROs), and clinical trial sponsors within the EU.",
+ "timeline": [
+  {
+   "date": "2012-11",
+   "event_vi": "Tổ chức hội thảo về dữ liệu thử nghiệm lâm sàng và tính minh bạch.",
+   "event_en": "Workshop on clinical-trial data and transparency held."
+  },
+  {
+   "date": "2013-01",
+   "event_vi": "Bắt đầu các phiên họp nhóm tư vấn chuyên môn.",
+   "event_en": "Advisory group meetings commenced."
+  },
+  {
+   "date": "2013-06",
+   "event_vi": "Phát hành dự thảo chính sách lấy ý kiến công chúng.",
+   "event_en": "Draft policy released for public consultation."
+  },
+  {
+   "date": "2014-10",
+   "event_vi": "Chính thức thông qua Chính sách 0070.",
+   "event_en": "Policy 0070 officially adopted."
+  },
+  {
+   "date": "2016-10",
+   "event_vi": "Triển khai thực hiện công bố dữ liệu lâm sàng.",
+   "event_en": "Implementation of clinical data publication launched."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp cần nắm vững yêu cầu về ẩn danh hóa dữ liệu (anonymisation) trước khi công bố theo Chính sách 0070.",
+  "Chuẩn bị kỹ lưỡng các báo cáo lâm sàng và bộ dữ liệu ngay từ giai đoạn chuẩn bị hồ sơ MAA tại EMA."
+ ],
+ "implications_en": [
+  "Companies must be familiar with data anonymisation requirements prior to publication under Policy 0070.",
+  "Prepare clinical reports and datasets thoroughly starting from the MAA preparation phase at the EMA."
+ ],
+ "source_excerpt": "20 February 2013 EMA/33489/2013 Senior Medical Officer Clinical Trial Advisory Groups Membership by affiliation category 1 = Protecting patient confidentiality 2 = Clinical trials data formats 3 = Rules of engagement 4 = Good analysis practice 5 = Legal aspects 1 2 3 4 5 Total Academia 11 14 17 14 9 65 Consultant 1 5 7 4 2 19 Government authority 5 2 3 2 3 15 Healthcare professional 4 6 6 6 1 23 Healthcare professionals' organisation 1 1 6 4 4 16 Industry 16 29 22 15 15 97 Law firm 1 0 0 0 2 3 Media 2 3 2 1 1 9 NGO 3 2 4 1 1 11 Other/Unknown 1 2 2 1 1 7 Patient 1 0 0 1 1 3 Patients' organisation 7 3 5 3 1 19 Payer / HTA 1 2 2 2 0 7 Public health organisation 0 3 2 1 1 7 Regulator 3 4 1 2 1 11 Research institute 0 2 1 1 0 4 Student 0 0 1 1 0 2 Total 57 78 81 59 43 7 Westferry Circus ● Canary Wharf ● London E14 4HB ● United Kingdom An agency of the European Union Telephone +44 (0)20 7418 8400 Facsimile +44 (0)20 7418 8409 E-mail info@ema.europa.eu Website www.ema.europa.eu © European Medicines Agency, 2013. Reproduction is authorised provided the source is acknowledged."
+}

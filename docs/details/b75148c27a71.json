@@ -1,0 +1,44 @@
+{
+ "background_vi": "FDA ghi nhận sự gia tăng các công ty dịch vụ y tế từ xa (telehealth) quảng cáo thuốc pha chế, bao gồm các thuốc đồng vận thụ thể GLP-1 (GLP-1 receptor agonists), thông qua các tuyên bố sai lệch. Các hoạt động này gây rủi ro nghiêm trọng cho bệnh nhân khi họ không thể đưa ra quyết định y tế sáng suốt dựa trên thông tin chính xác và vi phạm pháp luật liên bang.",
+ "background_en": "FDA has observed a rise in telehealth companies promoting compounded drugs, including GLP-1 receptor agonists, through false or misleading claims. These activities pose significant risks to patients who cannot make informed health decisions based on accurate information and violate federal law.",
+ "details_vi": [
+  "FDA nhấn mạnh rằng các thuốc pha chế (compounded drugs) không trải qua quy trình đánh giá của FDA về độ an toàn, hiệu quả hoặc chất lượng trước khi lưu hành trên thị trường.",
+  "Các công ty telehealth không được quảng cáo thuốc pha chế là phiên bản generic của thuốc đã được FDA phê duyệt hoặc khẳng định thuốc pha chế có kết quả lâm sàng tương đương.",
+  "Cơ quan này nghiêm cấm việc tuyên bố thuốc pha chế đã được FDA phê duyệt hoặc được cơ quan này đánh giá về tính an toàn và hiệu quả.",
+  "FDA khẳng định họ không phê duyệt hay cấp phép cho bất kỳ cơ sở pha chế nào; do đó, các khẳng định về việc thuốc được lấy từ 'nhà thuốc được FDA cấp phép' là sai sự thật.",
+  "Việc sử dụng các cơ sở đăng ký hoặc cơ sở được FDA thanh tra để làm bằng chứng cho độ an toàn, hiệu quả hoặc chất lượng cao của thuốc pha chế là không được chấp nhận.",
+  "Thông tin về nguồn gốc thuốc cũng phải chính xác; doanh nghiệp không được ghi chú thuốc pha chế có nguồn gốc từ Hoa Kỳ nếu các hoạt chất (API) được sản xuất bên ngoài Hoa Kỳ.",
+  "FDA đã bắt đầu gửi thư cảnh báo (warning letters) cho các công ty telehealth vi phạm và sẽ tiếp tục giám sát chặt chẽ các tài liệu quảng cáo để bảo vệ bệnh nhân."
+ ],
+ "details_en": [
+  "FDA emphasizes that compounded drugs do not undergo agency review for safety, effectiveness, or quality prior to marketing.",
+  "Telehealth companies must not promote compounded drugs as generic versions of FDA-approved products or claim they produce the same clinical results.",
+  "The agency strictly prohibits claims that compounded drugs have been FDA-approved or evaluated by the FDA for safety and effectiveness.",
+  "FDA clarifies that it does not approve or license any compounding facilities; therefore, claims of 'FDA-licensed pharmacies' or 'FDA-approved facilities' are false.",
+  "Promotional claims suggesting that registration with or inspection by the FDA equates to proof of safety, efficacy, or high quality for compounded products are unacceptable.",
+  "Companies must accurately state the origin of drugs; claiming compounded drugs are sourced within the U.S. when active ingredients originate from outside the U.S. is prohibited.",
+  "FDA has begun issuing warning letters to non-compliant telehealth firms and continues to actively oversee promotional materials to safeguard public health."
+ ],
+ "affected_vi": "Các công ty cung cấp dịch vụ y tế từ xa (telehealth), các cơ sở dược pha chế (compounding pharmacies) và các bên liên quan đến chuỗi cung ứng/quảng cáo thuốc.",
+ "affected_en": "Telehealth service providers, compounding pharmacies, and entities involved in the supply chain or marketing of drug products.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "FDA phát hành cảnh báo về hoạt động quảng cáo thuốc pha chế của các công ty telehealth.",
+   "event_en": "FDA issued a warning regarding the promotion of compounded drugs by telehealth companies."
+  }
+ ],
+ "implications_vi": [
+  "Cần lưu ý phân biệt rõ ràng giữa thuốc đã được FDA phê duyệt và thuốc pha chế trong mọi tài liệu marketing hoặc thông tin sản phẩm.",
+  "Tránh tuyệt đối việc sử dụng các cụm từ gây hiểu lầm như 'được FDA kiểm duyệt' hoặc 'được FDA cấp phép' đối với các cơ sở pha chế.",
+  "Đảm bảo thông tin về nguồn gốc hoạt chất (API) được minh bạch và chính xác trong hồ sơ và tài liệu quảng bá.",
+  "Theo dõi cơ sở dữ liệu về thư cảnh báo (warning letter database) của FDA để cập nhật các hành vi bị xử phạt và điều chỉnh chiến lược tuân thủ (compliance) tương ứng."
+ ],
+ "implications_en": [
+  "Maintain a clear distinction between FDA-approved drugs and compounded drugs in all marketing and product information materials.",
+  "Avoid the use of misleading claims such as 'FDA-cleared' or 'FDA-licensed' when referring to compounding facilities.",
+  "Ensure transparency and accuracy regarding the origin of active pharmaceutical ingredients (API) in both dossiers and promotional literature.",
+  "Regularly monitor the FDA warning letter database to identify penalized practices and align internal compliance strategies accordingly."
+ ],
+ "source_excerpt": "FDA warns telehealth companies FDA is concerned about telehealth companies promoting compounded drugs, including glucagon-like peptide-1 receptor agonists (GLP-1s) and other drugs, with false or misleading claims. This puts patients at risk as they cannot make an informed decision about their health based on false or misleading claims. It also violates federal law. FDA has issued warning letters to telehealth companies regarding concerns on false or misleading claims. Use the search term “telehealth” in the warning letter database to find these warning letters. FDA reminders for telehealth companies The agency reminds telehealth companies not to market compounded GLP-1 drugs to consumers with false or misleading claims, including: using branding on their website that falsely or misleadingly implies the telehealth company is the compounder. describing a compounded drug as a generic version of an FDA-approved drug or the same as a drug approved by FDA. Generic drugs are approved by FDA prior to marketing, while a compounded drug is not approved by FDA. claiming a compounded drug has been FDA-approved or has otherwise been evaluated for safety and effectiveness when they are not. Compounded drugs are not reviewed by the agency for safety, effectiveness or quality prior to marketing. describing a compounded drug as clinically proven to produce the same result as the FDA-approved drug. claiming a compounded drug is sourced from an FDA-approved or FDA-licensed pharmacy or outsourcing facility. FDA does not approve or license any facility. claiming compounded drugs are safe, effective or of high quality because the drugs were made at a facility registered with FDA, inspected by FDA, licensed by a state or the compounder adheres to regulatory standards. describing the compounded drugs as sourced in the U.S. when the active ingredients originated outside the U.S. The agency remains vigilant in its oversight of promotional materials and will continue to take actions to help protect patients from false or misleading claims by telehealth companies."
+}

@@ -1,0 +1,41 @@
+{
+ "background_vi": "Sự phát triển nhanh chóng của công nghệ AI trong y tế đòi hỏi hệ thống quản lý phải linh hoạt hơn so với các thiết bị y tế truyền thống. Văn bản này là bước thực hiện cam kết đầu tiên của Chính phủ Anh sau khi chấp nhận 44 khuyến nghị từ Ủy ban Quốc gia về Quản lý AI trong Chăm sóc sức khỏe. Mục tiêu là tạo ra khuôn khổ pháp lý thúc đẩy đổi mới nhưng vẫn đảm bảo an toàn cao nhất.",
+ "background_en": "The rapid advancement of AI technology in healthcare necessitates a more flexible regulatory system compared to traditional medical devices. This document represents the first major commitment delivered following the Government's acceptance of all 44 recommendations from the National Commission into the Regulation of AI in Healthcare. The goal is to create a regulatory framework that encourages innovation while maintaining the highest levels of patient safety.",
+ "details_vi": [
+  "PCCP cho phép nhà sản xuất thiết lập một 'phạm vi thay đổi' đã được phê duyệt trước cho các thiết bị y tế hỗ trợ AI, thay vì phải xin phê duyệt cho từng thay đổi nhỏ lẻ.",
+  "Nhà sản xuất cần xác định rõ trong kế hoạch: những gì sẽ thay đổi, cách thức đánh giá sự thay đổi, và các bằng chứng/kiểm soát an toàn đi kèm.",
+  "Đối với những thay đổi nằm ngoài phạm vi 'envelope' (bao hàm) đã thỏa thuận, nhà sản xuất bắt buộc phải thực hiện theo quy trình quản lý thông thường.",
+  "Hướng dẫn áp dụng cho các nhà sản xuất phần mềm y tế và thiết bị AI, tập trung vào khả năng phản ứng nhanh với dữ liệu mới và thực tế lâm sàng mà không làm suy yếu các rào cản an toàn."
+ ],
+ "details_en": [
+  "PCCPs allow manufacturers to establish a pre-approved 'envelope of changes' for AI-enabled medical devices, avoiding the need for individual approvals for every update.",
+  "Manufacturers must explicitly define within the plan: what will change, how the changes will be assessed, and the accompanying evidence, testing, and safety controls.",
+  "Any modifications falling outside the defined 'envelope' remain subject to the standard regulatory and certification processes.",
+  "The guidance applies to manufacturers of medical software and AI devices, focusing on the ability to respond rapidly to new data and real-world usage while maintaining safety guardrails."
+ ],
+ "affected_vi": "Nhà sản xuất phần mềm và thiết bị y tế tích hợp AI tại Anh, các đơn vị chứng nhận, bác sĩ lâm sàng, nhà nghiên cứu và bệnh nhân sử dụng các công nghệ này.",
+ "affected_en": "Manufacturers of software and AI-enabled medical devices in the UK, approved bodies, clinicians, researchers, and patients utilizing these technologies.",
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "event_vi": "Công bố dự thảo hướng dẫn PCCP để lấy ý kiến công chúng.",
+   "event_en": "Publication of the draft PCCP guidance for public comment."
+  },
+  {
+   "date": "2027-02-12",
+   "event_vi": "Hạn chót gửi ý kiến góp ý cho dự thảo.",
+   "event_en": "Deadline for submitting feedback on the draft."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp có sản phẩm AI/phần mềm y tế cần nghiên cứu kỹ dự thảo này để chuẩn bị cho mô hình đăng ký linh hoạt hơn trong tương lai.",
+  "Theo dõi sát sao kết quả của đợt tham vấn này vì MHRA thường tham chiếu các hướng dẫn về AI cho các lộ trình quản lý dài hạn.",
+  "Doanh nghiệp nên chủ động xây dựng chiến lược kiểm soát thay đổi (Change Control) đáp ứng các tiêu chuẩn khắt khe về bằng chứng và an toàn trong dự thảo."
+ ],
+ "implications_en": [
+  "Companies with AI/software medical devices should study this draft to prepare for a more flexible regulatory registration model in the future.",
+  "Closely monitor the outcomes of this consultation, as MHRA frequently references AI guidance for long-term regulatory pathways.",
+  "Manufacturers should proactively develop change control strategies that meet the stringent evidence and safety requirements outlined in the draft."
+ ],
+ "source_excerpt": "Press release MHRA seeks views on software and AI medical devices improvements Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations. From: Medicines and Healthcare products Regulatory Agency and James Frith MP Published: 11 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) today published draft guidance for public comment that could make it easier for manufacturers to change software and artificial intelligence (AI) medical devices while maintaining clear safeguards for product performance and safety. The guidance covers the MHRA’s proposals for Predetermined Change Control Plans (PCCPs). These would let manufacturers plan certain changes to an AI-enabled medical device in advance, and agree them during the certification process with approved bodies, instead of going through a new regulatory process each time. It is the first named recommendation of the National Commission into the Regulation of AI in Healthcare being delivered, following the Government’s acceptance of all 44 recommendations. The proposals are going out for public comment just 2 months after the government accepted those recommendations. Software medical devices are often intended, and may need, to be changed much faster than traditional devices. New data, evidence or functionality can create opportunities to improve how they perform and the benefits they offer patients. Predetermined Change Control Plans (PCCPs) allow manufacturers to agree certain changes to medical devices in advance, without needing separate approval for every update. The approach builds on internationally recognised principles. The MHRA is taking these foundations further, proposing a more flexible approach for software medical devices, including those using AI. Manufacturers could propose a defined envelope of changes rather than specifying every update in advance, allowing them to respond more quickly to new evidence and real-world use while maintaining safety and performance. Under the proposed approach, manufacturers would set out in advance what could change in a device and how they would make and assess those changes. They would also set out what evidence, testing, controls and monitoring would apply. Any changes outside those boundaries would still need to meet the usual regulatory requirements. The MHRA believes this flexible approach could give innovators a clear, predictable …"
+}

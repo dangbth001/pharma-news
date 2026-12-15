@@ -1,0 +1,51 @@
+{
+ "background_vi": "PMDA đã ban hành tài liệu hướng dẫn 'Early Consideration' nhằm làm rõ phương pháp đánh giá khả năng dung nạp của các thuốc chống ung thư ở bệnh nhân Nhật Bản, đặc biệt là khi quá trình phát triển lâm sàng bên ngoài Nhật Bản đã đi trước. Văn bản này bổ sung cho Thông báo P1 (PSB/PED số 1225-2) ngày 25/12/2023, giúp các đơn vị phát triển thuốc quyết định thời điểm và cách thức tiến hành nghiên cứu giai đoạn 1 tại Nhật Bản trước khi tham gia thử nghiệm lâm sàng đa quốc gia (MRCT).",
+ "background_en": "PMDA has issued an 'Early Consideration' document clarifying the approach to assessing the tolerability of anti-cancer agents in Japanese patients, particularly when clinical development outside Japan is already advanced. This document complements the P1 Notification (PSB/PED Notification No. 1225-2) dated December 25, 2023, assisting developers in determining if and how phase 1 studies should be conducted in Japan before participating in multi-regional clinical trials (MRCTs).",
+ "details_vi": [
+  "Tài liệu áp dụng cho các thuốc chống ung thư đã hoàn tất đánh giá khả năng dung nạp ở bệnh nhân nước ngoài nhưng chưa từng được sử dụng trên bệnh nhân Nhật Bản (đơn trị liệu, phối hợp, hoặc thay đổi đường dùng).",
+  "Nguyên tắc cơ bản là đảm bảo an toàn cho người tham gia Nhật Bản trong các MRCT; nếu dữ liệu hiện có đủ để giải thích an toàn và khả năng dung nạp, một nghiên cứu giai đoạn 1 riêng biệt tại Nhật Bản có thể không bắt buộc.",
+  "Việc đánh giá khả năng dung nạp tại Nhật Bản là bắt buộc nếu thuốc có nguy cơ gây biến cố bất lợi nghiêm trọng, thiếu dữ liệu an toàn, hoặc có sự khác biệt về sắc tộc ảnh hưởng đến dược động học/an toàn.",
+  "Đối với thuốc phối hợp, cho phép đánh giá khả năng dung nạp ngay trên phác đồ phối hợp nếu thuốc phối hợp đã được xác nhận an toàn tại Nhật Bản và không có lo ngại về tương tác dược động học hoặc độc tính cộng hưởng.",
+  "Lựa chọn liều khởi đầu cần thận trọng: có thể chọn liều dung nạp được ở nước ngoài, nhưng cần cân nhắc giảm liều nếu có tín hiệu rủi ro cao hơn ở người Nhật hoặc có khác biệt về sắc tộc.",
+  "Đối tượng nghiên cứu ưu tiên là bệnh nhân không còn lựa chọn điều trị tiêu chuẩn, nhưng có thể bao gồm bệnh nhân có phương pháp điều trị chuẩn nếu được giải thích thỏa đáng về lợi ích/rủi ro.",
+  "Phương pháp đánh giá bao gồm: thử nghiệm lâm sàng riêng tại Nhật, bổ sung cohort Nhật Bản vào thử nghiệm đang thực hiện, hoặc tham gia sớm vào các thử nghiệm thăm dò (exploratory clinical trials).",
+  "Trong trường hợp nhu cầu y tế cao nhưng khó tuyển bệnh nhân, có thể tham gia trực tiếp vào thử nghiệm khẳng định (confirmatory trial) nếu đảm bảo giám sát an toàn chặt chẽ tại các cơ sở có kinh nghiệm."
+ ],
+ "details_en": [
+  "The document applies to anti-cancer agents for which tolerability assessment in non-Japanese patients is complete, but which have not been administered to Japanese patients (monotherapy, combination, or different administration routes).",
+  "The fundamental principle is to ensure safety for Japanese participants in subsequent MRCTs; a separate phase 1 study in Japan may not be required if existing data adequately explains the safety and tolerability of the dosage regimen.",
+  "Tolerability assessment in Japanese patients is required, in principle, if the drug carries risks of serious adverse events, lacks safety data, or shows potential ethnic differences affecting pharmacokinetics or safety.",
+  "For combination therapy, assessment on the combination regimen is acceptable if the partner drug is confirmed safe in Japan and there are no concerns regarding pharmacokinetic interactions or synergistic toxicity.",
+  "The starting dose must be carefully considered: while a tolerable dose from foreign studies may be used, lower doses should be considered if there are signals of higher risk in Japanese patients or known ethnic differences.",
+  "The target population should primarily consist of patients for whom no standard treatment is available; inclusion of patients with standard treatment options is possible if justified by the benefit/risk profile.",
+  "Methods for assessment include: conducting a specific clinical trial in Japan, adding a Japanese cohort to an ongoing trial, or early participation in exploratory clinical trials.",
+  "In cases of high unmet medical need and limited patient recruitment, participation in confirmatory clinical trials without a separate tolerability study may be acceptable, provided there is rigorous safety monitoring at experienced sites."
+ ],
+ "affected_vi": "Các công ty dược phẩm đang phát triển thuốc chống ung thư mới và dự kiến đưa Nhật Bản vào các thử nghiệm lâm sàng đa quốc gia (MRCT).",
+ "affected_en": "Pharmaceutical companies developing new anti-cancer drugs and planning to include Japan in multi-regional clinical trials (MRCTs).",
+ "timeline": [
+  {
+   "date": "2023-12-25",
+   "event_vi": "Ban hành Thông báo P1 (PSB/PED Notification No. 1225-2) về nghiên cứu giai đoạn 1 tại Nhật Bản.",
+   "event_en": "Issuance of the P1 Notification (PSB/PED Notification No. 1225-2) regarding phase 1 studies in Japan."
+  },
+  {
+   "date": "2026-12-01",
+   "event_vi": "PMDA chính thức ban hành hướng dẫn 'Early Consideration' này.",
+   "event_en": "PMDA officially released this 'Early Consideration' guidance."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký cần rà soát lại chiến lược phát triển lâm sàng của các thuốc ung thư mới đang có kế hoạch tham gia MRCT tại Nhật Bản.",
+  "Cần đối chiếu dữ liệu dược động học và độ an toàn của thuốc giữa người Nhật và các sắc tộc khác để đánh giá khả năng cần thiết của nghiên cứu giai đoạn 1 tại Nhật.",
+  "Nếu thuốc có kế hoạch phối hợp, cần thu thập dữ liệu về độ an toàn của thuốc phối hợp tại Nhật Bản sớm để đáp ứng điều kiện bỏ qua đánh giá đơn trị liệu.",
+  "Lưu ý các quy định về liều khởi đầu và phương pháp đánh giá để đảm bảo hồ sơ nộp PMDA đáp ứng yêu cầu về an toàn cho người Nhật."
+ ],
+ "implications_en": [
+  "Regulatory affairs departments should review clinical development strategies for new anti-cancer drugs planned for inclusion in MRCTs in Japan.",
+  "Compare pharmacokinetic and safety data between Japanese and non-Japanese populations to determine the necessity of a dedicated phase 1 study in Japan.",
+  "For combination products, proactively gather safety data on partner drugs in Japan to fulfill criteria for skipping monotherapy tolerability assessments.",
+  "Monitor requirements for starting doses and assessment methodologies to ensure PMDA submissions align with Japanese safety standards."
+ ],
+ "source_excerpt": "1 Provisional Translation (as of December 2026)* Approach to Tolerability Assessment in Japanese Patients for Anti-cancer Agents for Which Clinical Development Is Preceding Outside Japan (Early Consideration) December 1, 2026 Pharmaceuticals and Medical Devices Agency Office of New Drug V 1. Purpose and Background The approach to conducting phase 1 studies in Japanese subjects prior to initiating multi-regional clinical trials (MRCTs) including Japan is described in the “Basic principles for conducting phase 1 studies in Japanese prior to initiating multi-regional clinical trials including Japan for drugs in which early clinical development is preceding outside Japan” (PSB/PED Notification No. 1225-2, dated December 25, 2023; hereinafter referred to as the “P1 Notification”) and the related Q&A (Administrative Notice from the Pharmaceutical Evaluation Division, Pharmaceutical Safety Bureau, Ministry of Health, Labour and Welfare, dated December 25, 2023). The P1 Notification states that, as an example of decisions for individual drugs, “the necessity of a phase 1 study in Japanese should be judged more carefully if the drug is expected to frequently cause serious adverse events and has a narrow safety margin, as observed for example in anti-cancer drugs, with limited safety data such as no experience of administration in Japanese regardless of age and/or indication”. In general, phase 1 studies are conducted to assess tolerability. This document sets out the approach to assessing tolerability in Japanese patients for anti-cancer agents whose clinical development has progressed further outside Japan. In this document, tolerability assessment is based on predefined criteria for dose-limiting toxicity (hereinafter referred to as “DLT”), and the scope of application is as follows. Scope of application: Anti-cancer agents for which tolerability assessment in non-Japanese patients has been completed and for which there is no prior administration experience in Japanese patients in any of the following settings:  Monotherapy  Combination therapy with other anti-cancer agents  Administration of the same active ingredient by a different route * This English version of the Japanese document is provided for reference purposes only. In the event of any inconsistency between the Japanese original and this English translation, the Japanese original shall prevail. 2 It should be noted that the contents of this document are based on the scientific knowledge available …"
+}

@@ -1,0 +1,40 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm và Thiết bị Y tế Nhật Bản (PMDA) và Bộ Y tế, Lao động và Phúc lợi (MHLW) định kỳ công bố danh sách các hoạt chất đang được đánh giá về các rủi ro an toàn tiềm ẩn. Thông tin này dựa trên các báo cáo phản ứng có hại của thuốc (ADR), giám sát giai đoạn đầu sau khi lưu hành (EPPV), hoặc các cảnh báo từ cơ quan quản lý/nghiên cứu khoa học nước ngoài.",
+ "background_en": "The Pharmaceuticals and Medical Devices Agency (PMDA) and the Ministry of Health, Labour and Welfare (MHLW) periodically publish a list of active substances currently under review for potential safety risks. This information is derived from cumulative adverse drug reaction (ADR) reports, Early Post-marketing Phase Vigilance (EPPV), or warnings from foreign regulatory agencies and scientific research.",
+ "details_vi": [
+  "PMDA đã cập nhật danh sách các hoạt chất đang trong quá trình đánh giá an toàn tính đến ngày 07/12/2026.",
+  "Các vấn đề an toàn đáng chú ý bao gồm: Enterocolitis (Olmesartan), suy gan (Bempedoic acid), hội chứng mạch vành cấp kèm dị ứng (Sugammadex), rối loạn mắt (Dupilumab), viêm tụy cấp (Givosiran), và kéo dài khoảng QT (Enzalutamide).",
+  "Danh sách cũng ghi nhận các cảnh báo nghiêm trọng đối với các thuốc ức chế miễn dịch (Avelumab, Cemiplimab, Durvalumab, Tremelimumab, Retifanlimab) liên quan đến viêm màng não và viêm tủy.",
+  "Đối với nhóm thuốc chủ vận thụ thể GLP-1 (Semaglutide, Tirzepatide, Dulaglutide, v.v.), cơ quan quản lý đang đánh giá tình trạng chán ăn, tiêu chảy và nôn mửa nghiêm trọng có thể dẫn đến suy dinh dưỡng, tổn thương thận cấp và nhiễm toan ceton.",
+  "PMDA nhấn mạnh rằng người bệnh không được tự ý ngừng thuốc hoặc thay đổi liều lượng nếu không có chỉ định từ bác sĩ trong thời gian chờ kết quả đánh giá.",
+  "Các thông tin này là tài liệu tham khảo và có thể dẫn đến việc sửa đổi phần 'Cảnh báo và thận trọng' (PRECAUTIONS) trong tờ hướng dẫn sử dụng sản phẩm trong tương lai."
+ ],
+ "details_en": [
+  "The PMDA updated its list of active substances currently under safety review as of December 7, 2026.",
+  "Notable safety concerns include: Enterocolitis (Olmesartan), hepatic impairment (Bempedoic acid), acute coronary syndrome with allergic reaction (Sugammadex), ocular disorders (Dupilumab), acute pancreatitis (Givosiran), and QT interval prolongation (Enzalutamide).",
+  "The list also notes serious warnings for immune checkpoint inhibitors (Avelumab, Cemiplimab, Durvalumab, Tremelimumab, Retifanlimab) regarding meningitis and myelitis.",
+  "For GLP-1 receptor agonists (Semaglutide, Tirzepatide, Dulaglutide, etc.), regulators are evaluating severe decreased appetite, diarrhea, and vomiting which may lead to malnutrition, acute kidney injury, and ketoacidosis.",
+  "The PMDA emphasizes that patients must not stop taking these medications or reduce dosages without consulting a physician while evaluations are ongoing.",
+  "These notifications serve as reference materials and may lead to formal revisions of the 'PRECAUTIONS' section in the respective package inserts."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm có sản phẩm chứa các hoạt chất nêu trên lưu hành tại Nhật Bản, các chuyên gia y tế và bệnh nhân đang sử dụng các thuốc này.",
+ "affected_en": "Pharmaceutical companies with products containing the listed active substances marketed in Japan, healthcare professionals, and patients using these medications.",
+ "timeline": [
+  {
+   "date": "2026-12-07",
+   "event_vi": "PMDA cập nhật danh sách các thuốc đang đánh giá rủi ro an toàn mới.",
+   "event_en": "PMDA updated the list of drugs under new safety risk evaluations."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi sát các thông báo sửa đổi tờ hướng dẫn sử dụng (PRECAUTIONS) của PMDA đối với các hoạt chất này để cập nhật kịp thời hồ sơ đăng ký tại Việt Nam.",
+  "Các đơn vị sở hữu giấy đăng ký lưu hành cần chủ động rà soát dữ liệu an toàn nội bộ đối với các hoạt chất tương ứng.",
+  "Cục Quản lý Dược thường xuyên tham chiếu thông tin từ PMDA khi xem xét các cảnh báo an toàn cho thuốc lưu hành tại Việt Nam."
+ ],
+ "implications_en": [
+  "Monitor PMDA's formal 'PRECAUTIONS' revisions for these active substances to ensure timely updates for local marketing authorization dossiers in Vietnam.",
+  "Marketing authorization holders should proactively review internal safety data for the affected active ingredients.",
+  "The Drug Administration of Vietnam (DAV) frequently references PMDA safety communications when evaluating safety profiles for drugs marketed in Vietnam."
+ ],
+ "source_excerpt": "æ¥æ¬èªãã¼ã¸ã¯ãã¡ã This webpage provides drug risk information which has come under review by the PMDA and the Ministry of Health, Labour and Welfare (MHLW). Information provided here is as follows: Risk information suggested by a certain amount of accumulated information of adverse drug reactions (ADR) reports or Early Post-marketing Phase Vigilance (EPPV) Safety measures such as revision of PRECAUTIONS in the package insert of the product might be taken after the ongoing review. When evaluations are completed, the information in the table below will be deleted. You will find the results of evaluation on the “ Revisions of PRECAUTIONS ” webpage. Risk information which has attracted the attention of foreign regulatory agencies or academic societies based on studies published in scientific journals, etc., for which the PMDA and MHLW have started their evaluation since the risk information is related to drugs marketed in Japan Information provided here is still under review. If you are taking the following drugs, you should NOT stop taking them or reduce the dosage without consulting a physician. Consult your healthcare professionals if you have any questions or concerns about these drugs. Risk information note) for which some safety measures might be taken Note) This English version of risk information is intended to be a reference material to provide convenience for users. In the event of inconsistency between the Japanese original and this English translation, the former shall prevail. The PMDA shall not be responsible for any consequences resulting from the use of this English version.â Date Nonproprietary Name Risk Information of Ongoing Evaluation Related Information Investigation Results December 7,2026 Olmesartan medoxomil Olmesartan medoxomil /azelnidipine Enterocolitis ï¼ ï¼ Bempedoic acid Hepatic impairment ï¼ ï¼ Sugammadex sodium Acute coronary syndrome accompanying allergic reaction ï¼ ï¼ Dupilumab (genetical recombination) Ocular disorders ï¼ ï¼ Givosiran sodium Acute pancreatitis ï¼ ï¼ Enzalutamide QT interval prolongation, ventricular tachycardia (including torsade de pointes) ï¼ ï¼ Enzalutamide Severe skin disorders Drug-induced hypersensitivity syndrome ï¼ ï¼ Avelumab (genetical recombination) Cemiplimab (genetical recombination) Durvalumab (genetical recombination) Tremelimumab (genetical recombination) Retifanlimab (genetical recombination) 1.3.4. Meningitis, myelitis 2. Myelitis 5. Encephalitis, meningitis, …"
+}

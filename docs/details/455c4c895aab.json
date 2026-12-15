@@ -1,0 +1,57 @@
+{
+ "background_vi": "FDA đã ban hành thư cảnh báo (Warning Letter) đối với Westwood Laboratories, LLC sau đợt thanh tra cơ sở từ ngày 18 đến 26 tháng 3 năm 2026. Cơ quan này phát hiện các vi phạm nghiêm trọng liên quan đến việc sản xuất thuốc thú y và thuốc người không được phê duyệt, cũng như các vi phạm về Thực hành tốt sản xuất thuốc (CGMP).",
+ "background_en": "The FDA issued a Warning Letter to Westwood Laboratories, LLC following an inspection of their facility from March 18 to 26, 2026. The agency identified significant violations concerning the manufacturing of unapproved new animal and human drugs, as well as failures to comply with Current Good Manufacturing Practice (CGMP) regulations.",
+ "details_vi": [
+  "Cơ sở sản xuất và phân phối các loại thuốc thú y mới không được phê duyệt như 'Dogswell® Pet Wormer', 'Chew + Heal Stop the Worms', 'Chew + Heal Stop the Diarrhea', và 'Vetericyn® Triple Action Ear Treatment'. Các sản phẩm này không có đơn đăng ký thuốc thú y mới được FDA phê duyệt hoặc liệt kê theo danh mục, dẫn đến tình trạng thuốc không an toàn và bị coi là hàng giả mạo (adulterated).",
+  "Đối với thuốc người, 'CHAMOSYN Ointment with Manuka Honey' và 'Welmate Lidocaine 5% Cream Max Strength' bị xác định là thuốc mới chưa được phê duyệt, vi phạm Luật FD&C vì không tuân thủ các chuyên luận (monograph) OTC tương ứng.",
+  "Sản phẩm 'CHAMOSYN Ointment with Manuka Honey' bị coi là ghi nhãn sai (misbranded) do quảng cáo quá mức về thành phần Manuka Honey, tạo ấn tượng sai lệch về giá trị dược lý của một thành phần không hoạt tính.",
+  "Dòng sản phẩm 'Welmate Lidocaine 5% Roll-On Max Strength' bị ghi nhãn sai vì thiếu các hướng dẫn sử dụng và cảnh báo an toàn bắt buộc theo chuyên luận M015 về thuốc anorectal không kê đơn.",
+  "Về CGMP, cơ sở không thực hiện điều tra thấu đáo đối với các kết quả ngoài đặc điểm kỹ thuật (OOS) và các sai lệch trong quá trình sản xuất.",
+  "FDA ghi nhận 25 kết quả OOS về hàm lượng hoạt chất, 13 sai lệch và nhiều khiếu nại khách hàng cho các lô thuốc thú y sản xuất trong giai đoạn 2024-2025. Công ty thường xuyên sử dụng biện pháp gia công lại (rework) các lô thuốc không đạt chất lượng nhưng không đảm bảo kiểm soát chất lượng đầy đủ."
+ ],
+ "details_en": [
+  "The firm manufactured and distributed unapproved new animal drugs, including 'Dogswell® Pet Wormer', 'Chew + Heal Stop the Worms', 'Chew + Heal Stop the Diarrhea', and 'Vetericyn® Triple Action Ear Treatment', which lacked required FDA approvals or index listings, rendering them adulterated.",
+  "Human drugs such as 'CHAMOSYN Ointment with Manuka Honey' and 'Welmate Lidocaine 5% Cream Max Strength' were classified as unapproved new drugs for failing to comply with applicable OTC monographs.",
+  "'CHAMOSYN Ointment with Manuka Honey' was found to be misbranded by prominently featuring 'Manuka Honey'—an inactive ingredient—in a manner that misleadingly overstates its therapeutic value.",
+  "'Welmate Lidocaine 5% Roll-On Max Strength' failed to include mandatory usage instructions and safety warnings required by OTC monograph M015 for anorectal drugs.",
+  "CGMP violations included a failure to thoroughly investigate unexplained batch discrepancies or OOS results.",
+  "The firm reported 25 OOS results for potency, 13 deviations, and multiple consumer complaints for animal drugs produced in 2024-2025, with a pattern of inadequate rework procedures for subpotent batches."
+ ],
+ "affected_vi": "Doanh nghiệp sản xuất thuốc thú y và thuốc người không kê đơn (OTC), các đơn vị chịu trách nhiệm về tuân thủ nhãn thuốc và kiểm soát chất lượng (QC/QA) theo tiêu chuẩn CGMP tại Hoa Kỳ.",
+ "affected_en": "Manufacturers of animal drugs and over-the-counter (OTC) human drugs, specifically those responsible for drug labeling compliance and CGMP quality assurance/control.",
+ "timeline": [
+  {
+   "date": "2026-03-18",
+   "event_vi": "Bắt đầu đợt thanh tra cơ sở của FDA tại Westwood Laboratories.",
+   "event_en": "Start of FDA facility inspection at Westwood Laboratories."
+  },
+  {
+   "date": "2026-03-26",
+   "event_vi": "Kết thúc đợt thanh tra của FDA.",
+   "event_en": "Conclusion of FDA inspection."
+  },
+  {
+   "date": "2026-04-23",
+   "event_vi": "Công ty phản hồi Form FDA 483.",
+   "event_en": "Firm submitted response to Form FDA 483."
+  },
+  {
+   "date": "2026-12-03",
+   "event_vi": "FDA chính thức ban hành Thư cảnh báo.",
+   "event_en": "FDA formally issued the Warning Letter."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát kỹ lưỡng danh mục sản phẩm OTC để đảm bảo tuân thủ các chuyên luận (monograph) FDA mới nhất, đặc biệt là các chỉ định và cảnh báo.",
+  "Thận trọng với việc ghi nhãn các thành phần tá dược (inactive ingredients) để tránh cáo buộc quảng cáo gây hiểu lầm (misbranded).",
+  "Thiết lập quy trình điều tra OOS chặt chẽ; việc gia công lại (rework) lô không đạt phải có bằng chứng khoa học vững chắc và đánh giá rủi ro đầy đủ.",
+  "Đảm bảo sự nhất quán giữa nhãn sản phẩm và các quy định pháp lý hiện hành, tránh tự ý thêm các chỉ định điều trị chưa được cấp phép trong các monograph."
+ ],
+ "implications_en": [
+  "Conduct thorough reviews of OTC product portfolios to ensure compliance with the latest FDA monographs, particularly regarding permitted indications and warnings.",
+  "Exercise caution when featuring inactive ingredients in labeling to avoid 'misbranded' status due to misleading claims of therapeutic value.",
+  "Establish robust OOS investigation procedures; any rework of subpotent batches must be supported by sound scientific evidence and comprehensive risk assessments.",
+  "Ensure alignment between product labeling and regulatory requirements, avoiding the addition of claims or indications not permitted under established OTC monographs."
+ ],
+ "source_excerpt": "Delivery Method: Via Electronic Mail - Delivery and Read Receipt Requested Reference #: 320-27-29 Product: Animal & Veterinary Drugs Over-the-Counter Drugs Recipient: Recipient Name Ms. Celine Lebigot Recipient Title Chief Executive Officer Westwood Laboratories, LLC 710 S Ayon Ave. Azusa , CA 91702-5123 United States clebigot@westwoodlabs.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States Secondary Issuing Offices Center for Veterinary Medicine United States December 3, 2026 WARNING LETTER Reference number: 320-27-29 To Ms. Celine Lebigot: This warning letter advises you of significant violations observed during a U.S. Food and Drug Administration (FDA) inspection of your facility and provides you an opportunity to address them. Promptly address any violations described herein without delay, including ensuring that appropriate resources are allocated to fully address the violations and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. FDA Inspection and Review Violations were observed and documented during an inspection of your drug manufacturing facility, Westwood Laboratories, LLC, FDA Establishment Identifier (FEI) 2020372, at 710 S Ayon Ave., Azusa, from March 18 to 26, 2026. This inspection was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor-quality drugs. Your firm manufactures and distributes new animal drugs, as defined by section 201(v) of the FD&C Act [21 U.S.C. 321(v)]. Specifically, “Dogswell® Pet Wormer,” “Chew + Heal Stop the Worms,” “Chew + Heal Stop the Diarrhea,” and “Vetericyn® Triple Action Ear Treatment” are unapproved new animal drugs under sections 512, 571, and 572 of the FD&C Act [21 U.S.C. § 360b, 360ccc, and 360ccc-1]. To be legally marketed, these drug products must have an approved new animal drug application, conditionally approved new animal drug application, or index listing. These drug products are not approved, conditionally approved, or index listed by FDA, and therefore are unsafe within the meaning of section 512(a) of the FD&C Act [21 U.S.C. § …"
+}

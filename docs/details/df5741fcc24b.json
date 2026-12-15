@@ -1,0 +1,44 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã cập nhật hướng dẫn thủ tục cho các loại thuốc dành riêng cho thị trường ngoài EU thông qua sự hợp tác với Tổ chức Y tế Thế giới (WHO) theo Điều 58 của Quy định (EC) số 726/2004, thường được gọi là cơ chế EU-M4all. Tài liệu này cung cấp hướng dẫn chi tiết về quy trình nộp hồ sơ, đánh giá tính hợp lệ và các yêu cầu khoa học nhằm tạo điều kiện cho các quốc gia tiếp cận nhanh chóng với các thuốc quan trọng.",
+ "background_en": "The European Medicines Agency (EMA) has updated its procedural advice for medicinal products intended exclusively for markets outside the EU through cooperation with the World Health Organization (WHO) under Article 58 of Regulation (EC) No 726/2004, commonly known as the EU-M4all mechanism. This document provides detailed guidance on submission procedures, eligibility assessment, and scientific requirements to facilitate rapid access to essential medicinal products in non-EU countries.",
+ "details_vi": [
+  "Cơ chế EU-M4all cho phép EMA đưa ra ý kiến khoa học về chất lượng, an toàn và hiệu quả của thuốc, hỗ trợ các cơ quan quản lý quốc gia ngoài EU và WHO trong việc đánh giá và cấp phép.",
+  "Các sản phẩm đủ điều kiện bao gồm thuốc phòng ngừa hoặc điều trị các bệnh có tầm quan trọng lớn về sức khỏe cộng đồng, đặc biệt là vaccine trong Chương trình Tiêm chủng Mở rộng (EPI) của WHO, hoặc các thuốc điều trị HIV/AIDS, sốt rét, lao và các bệnh nhiệt đới bị lãng quên.",
+  "Quy trình bắt đầu bằng việc nộp yêu cầu kiểm tra tính hợp lệ qua nền tảng IRIS. Sau khi được EMA và WHO xác nhận, hồ sơ sẽ được đánh giá theo quy trình tương tự như quy trình tập trung (centralised procedure) của EU.",
+  "Thời gian đánh giá tiêu chuẩn là 210 ngày, có thể rút ngắn xuống 150 ngày hoặc ít hơn nếu thuốc được chấp thuận đánh giá tăng tốc (accelerated assessment) dựa trên nhu cầu cấp thiết về y tế.",
+  "Các sản phẩm trong chương trình EU-M4all được khuyến khích thực hiện tư vấn khoa học (scientific advice) từ sớm, bao gồm các khía cạnh về chất lượng, tiền lâm sàng, lâm sàng và quản trị rủi ro.",
+  "Không yêu cầu doanh nghiệp phải có trụ sở tại Khu vực Kinh tế Châu Âu (EEA). Các yêu cầu về quy định nhi khoa (paediatric legislation) không áp dụng, nhưng khuyến khích thảo luận về sự phát triển thuốc cho trẻ em.",
+  "Sau khi có ý kiến khoa học tích cực, EMA sẽ xuất bản báo cáo đánh giá công khai (EPAR) trên trang web của cơ quan để phục vụ mục đích minh bạch thông tin."
+ ],
+ "details_en": [
+  "The EU-M4all mechanism allows the EMA to provide scientific opinions on the quality, safety, and efficacy of medicinal products to support non-EU national regulatory authorities and the WHO in their assessment and licensing processes.",
+  "Eligible products include medicines for diseases of major public health interest, particularly vaccines in the WHO Expanded Program on Immunization (EPI), or treatments for HIV/AIDS, malaria, tuberculosis, and neglected tropical diseases.",
+  "The process begins with an eligibility request via the IRIS platform. Upon confirmation by the EMA and WHO, the dossier is evaluated following a procedure analogous to the EU's centralised procedure.",
+  "The standard evaluation timeline is 210 days, which may be reduced to 150 days or less if granted accelerated assessment due to unmet medical needs.",
+  "Applicants are strongly encouraged to seek early scientific advice regarding quality, non-clinical, clinical, and risk management aspects.",
+  "There is no requirement for applicants to be established in the European Economic Area (EEA). Paediatric legislation requirements do not apply, though development for paediatric populations is encouraged.",
+  "Following a positive scientific opinion, the EMA will publish a public assessment report (EPAR) on its website to ensure transparency."
+ ],
+ "affected_vi": "Các công ty dược phẩm phát triển thuốc đặc hiệu cho thị trường ngoài EU, các quốc gia đang phát triển hoặc các tổ chức y tế quốc tế muốn tiếp cận các thuốc sáng tạo đã được EMA đánh giá.",
+ "affected_en": "Pharmaceutical companies developing medicinal products exclusively for non-EU markets, developing countries, or international health organizations seeking access to innovative medicines evaluated by the EMA.",
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "event_vi": "Văn bản hướng dẫn thủ tục (Rev.6) chính thức được ban hành.",
+   "event_en": "The procedural advice document (Rev.6) was officially issued."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp Việt Nam có kế hoạch phát triển thuốc cho các bệnh ưu tiên sức khỏe công đồng (như bệnh truyền nhiễm) có thể cân nhắc cơ chế này để tối ưu hóa việc tiếp cận các thị trường quốc tế theo chuẩn mực của WHO/EMA.",
+  "Cần lưu ý các thay đổi trong quy trình nộp hồ sơ qua nền tảng IRIS để đảm bảo tính hợp lệ của yêu cầu xét duyệt.",
+  "Nên chủ động lên kế hoạch cho các cuộc họp tiền nộp hồ sơ (pre-submission meetings) để nhận tư vấn từ sớm, đặc biệt khi thuốc có dữ liệu lâm sàng hạn chế hoặc thuộc nhóm thuốc đổi mới.",
+  "Các quy định về dược cảnh giác và kế hoạch quản trị rủi ro phải được tùy chỉnh phù hợp với điều kiện thực tế của hệ thống y tế tại quốc gia dự kiến lưu hành thuốc."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies developing medicines for priority public health diseases (e.g., infectious diseases) may consider this mechanism to optimize access to international markets in accordance with WHO/EMA standards.",
+  "Carefully monitor updates in submission requirements via the IRIS platform to ensure eligibility requests are valid.",
+  "Proactively plan for pre-submission meetings to obtain early advice, especially for products with limited clinical data or those considered therapeutic innovations.",
+  "Pharmacovigilance requirements and risk management plans must be adapted to the realities of the healthcare systems in the intended target countries."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 11 December 2026 EMA/534107/2008 Rev.6 Human Medicines Division EMA procedural advice for medicinal products intended exclusively for markets outside the European Union in the context of co-operation with the World Health Organisation (WHO) Procedure under Article 58 of Regulation (EC) No 726/2004 (EU-M4all) Introduction This document addresses a number of questions that users of EU-M4all may have. It provides an overview of the EMA’s position on issues that are typically addressed in pre-submission meetings. The EMA emphasises the importance of pre-submission meetings with applicants. These meetings are an opportunity for applicants to obtain procedural and regulatory advice to streamline the submission of their application. Together with the guidance in this document, successful pre-submission meetings should enable applicants to submit applications that conform to legal and regulatory requirements and that can be validated speedily. Pre-submission meetings also enable applicants to establish contact with the EMA product team who will be involved with the application as it proceeds. In addition, applicants are actively encouraged to seek scientific advice as early as possible in the development process. For further information on the contents of this document or other questions, please send an e-mail to article58@ema.europa.eu. Instructions for users: To obtain the information on a certain topic, click on the highlighted keyword. Although the information in this document should answer most queries, each application has its own particularities, so we strongly encourage applicants to request a pre-submission meeting. EMA procedural advice for medicinal products intended exclusively for markets outside the European Union in the context of co-operation with the World Health Organisation (WHO) 2/30 Introduction ................................................................................................ 1 1. What is the aim of the procedure laid down in Article 58 of Regulation (EC) No 726/2004? Rev. Dec 2024 .............................................................. 5 2. What is the …"
+}

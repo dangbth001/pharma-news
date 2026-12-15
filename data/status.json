@@ -1,173 +1,215 @@
 {
  "fda-newly-added-guidance": {
   "ok": true,
-  "found": 57,
-  "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "found": 58,
+  "new": 1,
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "fda-search-guidance": {
   "ok": true,
   "found": 3,
   "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "fda-rss-drugs": {
   "ok": true,
   "found": 20,
-  "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "new": 7,
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "fda-rss-biologics": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "fda-press": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "fda-medwatch": {
   "ok": true,
   "found": 20,
   "new": 0,
-  "at": "2026-12-15T01:27:12+00:00"
+  "at": "2026-12-15T16:05:49+00:00"
  },
  "federal-register": {
   "ok": true,
-  "found": 13,
-  "new": 0,
-  "at": "2026-12-15T01:27:13+00:00"
+  "found": 15,
+  "new": 2,
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-scientific-guidelines": {
   "ok": true,
   "found": 11,
   "new": 0,
-  "at": "2026-12-15T01:27:13+00:00"
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-regulatory-procedural": {
   "ok": true,
-  "found": 7,
-  "new": 0,
-  "at": "2026-12-15T01:27:13+00:00"
+  "found": 12,
+  "new": 5,
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-public-consultations": {
   "ok": true,
   "found": 12,
   "new": 0,
-  "at": "2026-12-15T01:27:13+00:00"
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-news": {
   "ok": true,
-  "found": 11,
-  "new": 0,
-  "at": "2026-12-15T01:27:13+00:00"
+  "found": 14,
+  "new": 3,
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-whats-new": {
   "ok": true,
-  "found": 33,
-  "new": 0,
-  "at": "2026-12-15T01:27:14+00:00"
+  "found": 42,
+  "new": 9,
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-new-medicines": {
   "ok": true,
   "found": 9,
   "new": 0,
-  "at": "2026-12-15T01:27:14+00:00"
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "ema-inspections": {
   "ok": true,
   "found": 6,
   "new": 0,
-  "at": "2026-12-15T01:27:14+00:00"
+  "at": "2026-12-15T16:05:50+00:00"
  },
  "who-pq-news": {
   "ok": true,
   "found": 10,
   "new": 0,
-  "at": "2026-12-15T01:27:17+00:00"
+  "at": "2026-12-15T16:05:53+00:00"
  },
  "who-norms-standards": {
   "ok": true,
   "found": 3,
   "new": 0,
-  "at": "2026-12-15T01:27:19+00:00"
+  "at": "2026-12-15T16:05:54+00:00"
  },
  "who-trs": {
   "ok": true,
   "found": 55,
   "new": 0,
-  "at": "2026-12-15T01:27:20+00:00"
+  "at": "2026-12-15T16:05:55+00:00"
  },
  "who-drug-information": {
   "ok": true,
   "found": 85,
   "new": 0,
-  "at": "2026-12-15T01:27:20+00:00"
+  "at": "2026-12-15T16:05:55+00:00"
  },
  "who-product-alerts": {
   "ok": true,
   "found": 89,
   "new": 0,
-  "at": "2026-12-15T01:27:20+00:00"
+  "at": "2026-12-15T16:05:56+00:00"
  },
  "dav": {
   "ok": true,
   "found": 100,
-  "new": 0,
-  "at": "2026-12-15T01:27:20+00:00"
+  "new": 5,
+  "at": "2026-12-15T16:05:58+00:00"
  },
  "raps": {
   "ok": true,
   "found": 9,
   "new": 0,
-  "at": "2026-12-15T01:27:22+00:00"
+  "at": "2026-12-15T16:06:00+00:00"
  },
  "eca-gmp-news": {
   "ok": true,
   "found": 100,
-  "new": 0,
-  "at": "2026-12-15T01:27:22+00:00"
+  "new": 2,
+  "at": "2026-12-15T16:06:00+00:00"
  },
  "_ai": {
   "provider": "gemini",
-  "done": 61,
-  "detailed": 15,
-  "deep": 28,
-  "errors": [],
-  "pending_after": 169,
-  "at": "2026-12-15T01:39:50+00:00"
+  "done": 45,
+  "detailed": 12,
+  "deep": 23,
+  "errors": [
+   "Gemini không trả kết quả: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-fl",
+   "Gemini không trả kết quả: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+   "Gemini không trả kết quả: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, h",
+   "Gemini không trả kết quả: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'stat",
+   "Gemini không trả kết quả: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'stat"
+  ],
+  "pending_after": 263,
+  "at": "2026-12-15T16:31:18+00:00"
  },
  "ich-news": {
   "ok": true,
   "found": 10,
-  "new": 0,
-  "at": "2026-12-15T01:27:15+00:00"
+  "new": 1,
+  "at": "2026-12-15T16:05:51+00:00"
  },
  "ich-public-consultations": {
   "ok": true,
   "found": 6,
   "new": 0,
-  "at": "2026-12-15T01:27:15+00:00"
+  "at": "2026-12-15T16:05:51+00:00"
  },
  "ich-guidelines-in-process": {
   "ok": true,
   "found": 24,
   "new": 0,
-  "at": "2026-12-15T01:27:16+00:00"
+  "at": "2026-12-15T16:05:52+00:00"
  },
  "ich-harmonised-guidelines": {
   "ok": true,
   "found": 24,
   "new": 0,
-  "at": "2026-12-15T01:27:16+00:00"
+  "at": "2026-12-15T16:05:52+00:00"
  },
  "dav-press": {
   "ok": true,
   "found": 100,
-  "new": 0,
-  "at": "2026-12-15T01:27:21+00:00"
+  "new": 14,
+  "at": "2026-12-15T16:05:59+00:00"
+ },
+ "mhra-news": {
+  "ok": true,
+  "found": 20,
+  "new": 15,
+  "at": "2026-12-15T16:05:56+00:00"
+ },
+ "mhra-guidance": {
+  "ok": true,
+  "found": 20,
+  "new": 15,
+  "at": "2026-12-15T16:05:56+00:00"
+ },
+ "mhra-consultations": {
+  "ok": true,
+  "found": 20,
+  "new": 15,
+  "at": "2026-12-15T16:05:56+00:00"
+ },
+ "mhra-drug-safety-update": {
+  "ok": true,
+  "found": 50,
+  "new": 15,
+  "at": "2026-12-15T16:05:56+00:00"
+ },
+ "mhra-alerts": {
+  "ok": true,
+  "found": 17,
+  "new": 15,
+  "at": "2026-12-15T16:05:56+00:00"
+ },
+ "pmda-whats-new": {
+  "ok": true,
+  "found": 65,
+  "new": 15,
+  "at": "2026-12-15T16:05:58+00:00"
  }
 }

@@ -1,0 +1,47 @@
+{
+ "background_vi": "Mục 503A của Đạo luật FD&C quy định các điều kiện để thuốc pha chế được miễn trừ khỏi các yêu cầu phê duyệt NDA/ANDA, ghi nhãn và GMP. Danh mục 503A Bulks List được lập ra để xác định các hoạt chất được phép pha chế khi không có chuyên luận USP/NF hoặc không phải thành phần của thuốc đã được phê duyệt. FDA đang tiếp tục quá trình rà soát và cập nhật danh mục này dựa trên các tiêu chí về an toàn, hiệu quả và lịch sử sử dụng.",
+ "background_en": "Section 503A of the FD&C Act outlines the conditions under which compounded drugs are exempt from NDA/ANDA approval, labeling, and GMP requirements. The 503A Bulks List identifies bulk drug substances allowed for compounding when no USP/NF monograph exists or when the substance is not a component of an FDA-approved drug. The FDA is actively reviewing and updating this list based on criteria involving safety, efficacy, and historical use.",
+ "details_vi": [
+  "FDA sử dụng phương pháp 'cân bằng' các tiêu chí: đặc tính lý hóa, dữ liệu an toàn, bằng chứng hiệu quả và lịch sử sử dụng để đánh giá từng hoạt chất.",
+  "Melatonin cho đường uống được đề xuất thêm vào danh mục sau khi đánh giá lợi ích cho trẻ em và thanh thiếu niên mắc chứng rối loạn phổ tự kỷ.",
+  "Oxitriptan (5-HTP) được đề xuất thêm vào danh mục cho đường uống sau khi xem xét vai trò trong điều trị thiếu hụt BH4 (một tình trạng chưa có thuốc FDA phê duyệt).",
+  "Các hoạt chất như ATTM, AOD-9604, CJC-1295, và Thymosin alpha-1 bị từ chối đưa vào danh mục do thiếu bằng chứng hiệu quả và lo ngại về an toàn (như độc tính gan, ức chế tủy xương).",
+  "Việc loại bỏ Brilliant Blue G và Cantharidin phản ánh kết quả rà soát định kỳ của FDA đối với các chất đã nằm trong danh mục nhưng không còn phù hợp.",
+  "FDA nhấn mạnh rằng việc pha chế bằng các chất trong danh mục 503A không thay thế cho quy trình thử nghiệm lâm sàng đối với thuốc mới.",
+  "Mọi thông tin về việc một thuốc pha chế được FDA 'phê duyệt' do sử dụng hoạt chất từ danh mục này đều bị coi là vi phạm nhãn thuốc."
+ ],
+ "details_en": [
+  "The FDA employs a balancing test of physical/chemical characterization, safety, evidence of efficacy, and historical use to evaluate each substance.",
+  "Melatonin for oral use is proposed for inclusion based on evaluated benefits for sleep disorders in children and adolescents with autism spectrum disorder.",
+  "Oxitriptan (5-HTP) is proposed for inclusion for oral use, recognizing its role in treating BH4 deficiency, for which no FDA-approved drug exists.",
+  "Substances such as ATTM, AOD-9604, CJC-1295, and Thymosin alpha-1 were excluded due to insufficient efficacy data and safety concerns (e.g., hepatotoxicity, bone marrow suppression).",
+  "The removal of Brilliant Blue G and Cantharidin results from periodic FDA review of substances previously on the list.",
+  "The FDA emphasizes that compounding with listed bulk substances does not replace the drug approval process or clinical trial standards.",
+  "Representations that compounded drugs are 'FDA-approved' due to the use of a bulk substance from this list are considered misbranding."
+ ],
+ "affected_vi": "Các nhà thuốc pha chế, dược sĩ, bác sĩ tại Hoa Kỳ, và các cơ sở kinh doanh nguyên liệu dược phẩm cung cấp cho hoạt động pha chế.",
+ "affected_en": "Licensed pharmacists, pharmacies, physicians, and bulk drug substance suppliers within the United States.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "Văn bản đề xuất được công bố trên Federal Register.",
+   "event_en": "Proposed rule published in the Federal Register."
+  },
+  {
+   "date": "2027-02-16",
+   "event_vi": "Hạn chót gửi ý kiến đóng góp cho FDA.",
+   "event_en": "Deadline for submitting public comments to the FDA."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp cung ứng nguyên liệu cần lưu ý các hoạt chất sắp bị loại bỏ hoặc không được đưa vào danh mục để điều chỉnh danh mục kinh doanh.",
+  "Cơ sở pha chế cần theo dõi danh mục này để đảm bảo tuân thủ các điều kiện miễn trừ của Mục 503A khi pha chế.",
+  "Tại Việt Nam, các đơn vị nhập khẩu nên lưu ý danh mục 503A của FDA khi đánh giá các hoạt chất được sử dụng trong thuốc pha chế theo yêu cầu của đối tác hoặc theo các tiêu chuẩn quốc tế tham chiếu."
+ ],
+ "implications_en": [
+  "Suppliers should note substances slated for removal or exclusion to adjust their inventory accordingly.",
+  "Compounding facilities must monitor this list to ensure compliance with Section 503A exemptions.",
+  "Importers in Vietnam should be aware of the FDA's 503A list when assessing bulk substances used in compounding, especially when referencing international standards."
+ ],
+ "source_excerpt": "82916 Federal Register / Vol. 91, No. 239 / Tuesday, December 15, 2026 / Proposed Rules DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration 21 CFR Part 216 [Docket No. FDA–2018–N–4845] RIN 0910–AI70 Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act AGENCY: Food and Drug Administration, HHS. ACTION: Proposed rule. SUMMARY: The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA’s scientific evaluations of information available at this time, and consultation with the Pharmacy Compounding Advisory Committee (PCAC) and the United States Pharmacopeia (USP) Convention, Incorporated, this proposed rule would add two substances to the 503A Bulks List, remove two substances, not include seventeen others, and make a technical amendment. DATES: Either electronic or written comments on the proposed rule must be submitted by February 16, 2027. ADDRESSES: You may submit comments as follows. Please note that late, untimely filed comments will not be considered. The https:// www.regulations.gov electronic filing system will accept comments until 11:59 p.m. Eastern Time at the end of February 16, 2027. Comments received by mail/hand delivery/courier (for written/paper submissions) will be considered timely if they are received on or before that date. Electronic Submissions Submit electronic comments in the following way: • Federal eRulemaking Portal: https://www.regulations.gov. Follow the instructions for submitting comments. Comments submitted electronically, including attachments, to https:// www.regulations.gov will be posted to the docket unchanged. Because your comment will be made public, you are solely responsible for ensuring that your comment does not include any confidential information that you or a third party may not wish to be posted, such as medical information, your or anyone else’s Social Security number, or confidential business information, such as a manufacturing process. Please note that if you include your name, contact information, or other information that identifies you in the body of your comments, that information will be posted on https://www.regulations.gov. • If you want to …"
+}

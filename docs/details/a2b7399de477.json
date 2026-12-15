@@ -1,0 +1,38 @@
+{
+ "background_vi": "FDA ban hành dự thảo hướng dẫn này nhằm thiết lập khung yêu cầu rõ ràng về nghiên cứu ổn định trong bối cảnh các quy định quốc tế như ICH Q1 có sự thay đổi. Tài liệu nhằm mục đích chuẩn hóa cách tiếp cận dữ liệu ổn định từ giai đoạn phát triển đến dán nhãn sản phẩm. Đây là bước chuẩn bị quan trọng để đồng bộ hóa các tiêu chuẩn kỹ thuật cho dược phẩm tại Hoa Kỳ.",
+ "background_en": "The FDA issued this draft guidance to establish a clear framework for stability requirements in the context of updates to international regulations such as ICH Q1. The document aims to standardize approaches to stability data from development through product labeling. This is a critical step in aligning technical standards for drug products in the United States.",
+ "details_vi": [
+  "Dự thảo tập trung vào các cân nhắc về độ ổn định cho dược chất và thành phẩm, bao gồm việc hỗ trợ các tuyên bố về thời hạn sử dụng và điều kiện bảo quản.",
+  "Hướng dẫn đề cập chi tiết đến các yêu cầu đối với việc kiểm tra độ ổn định trong khi sử dụng, giúp đảm bảo chất lượng sản phẩm sau khi mở bao bì lần đầu.",
+  "Đối tượng áp dụng bao gồm các ứng dụng NDA, ANDA, BLA và hồ sơ DMF loại II, đồng thời mở rộng đến các thuốc OTC theo chuyên luận.",
+  "FDA lưu ý rằng bản dự thảo hiện tại chưa tích hợp đầy đủ các thay đổi của hướng dẫn ICH Q1 mới, nhưng cam kết sẽ thực hiện điều chỉnh trong phiên bản cuối cùng.",
+  "Người nộp hồ sơ được khuyến khích gửi ý kiến đóng góp thông qua cổng thông tin trực tuyến hoặc bằng văn bản tới văn phòng quản lý hồ sơ của FDA."
+ ],
+ "details_en": [
+  "The draft focuses on stability considerations for drug substances and products, including supporting shelf life claims and storage conditions.",
+  "The guidance provides detailed requirements for evaluating in-use stability to ensure product quality after first opening.",
+  "The scope includes NDAs, ANDAs, BLAs, and Type II DMFs, as well as OTC monograph drugs.",
+  "The FDA notes that this draft does not yet incorporate all changes from the revised ICH Q1 guideline but commits to alignment in the final version.",
+  "Applicants are encouraged to submit comments via the online portal or in writing to the FDA's Dockets Management office."
+ ],
+ "affected_vi": "Các đơn vị phát triển dược phẩm, nhà sản xuất thuốc generic, thuốc mới và thuốc sinh học đang chuẩn bị hồ sơ nộp cho FDA, cũng như các đơn vị quản lý hồ sơ DMF.",
+ "affected_en": "Pharmaceutical developers, manufacturers of generic, new, and biologic drugs preparing submissions to the FDA, as well as holders of DMFs.",
+ "timeline": [
+  {
+   "date": "2027-02-16",
+   "event_vi": "Hạn chót nộp ý kiến góp ý cho dự thảo.",
+   "event_en": "Deadline for submitting comments on the draft."
+  }
+ ],
+ "implications_vi": [
+  "Các bộ phận đăng ký thuốc cần theo dõi sát sao sự đồng bộ của dự thảo này với ICH Q1 (R2/R3) trước khi áp dụng vào hồ sơ thực tế.",
+  "Cần rà soát lại các nghiên cứu độ ổn định hiện có cho các sản phẩm đang phát triển để đảm bảo đáp ứng các khuyến nghị mới về 'in-use stability'.",
+  "DAV thường tham chiếu các hướng dẫn của FDA cho các sản phẩm đăng ký mới; doanh nghiệp nên chủ động cập nhật định hướng này để tránh yêu cầu bổ sung dữ liệu khi đăng ký thuốc tại Mỹ hoặc các thị trường liên quan."
+ ],
+ "implications_en": [
+  "Regulatory affairs departments should closely monitor the alignment of this draft with ICH Q1 (R2/R3) before applying it to actual submissions.",
+  "Existing stability studies for drugs in development should be reviewed to ensure they meet the new recommendations for 'in-use stability'.",
+  "The DAV often references FDA guidance for new drug registrations; companies should proactively adopt these directions to avoid deficiency letters for applications in the US or relevant markets."
+ ],
+ "source_excerpt": "Submit Comments by 02/16/2027 Submit Comments Online Although you can comment on any guidance at any time (see 21 CFR 10.115(g)(5)), to ensure that the FDA considers your comment on a draft guidance before it begins work on the final version of the guidance, submit either online or written comments on the draft guidance before the close date. If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2026-D-11617 Docket Number: FDA-2026-D-11617 Issued by: Guidance Issuing Office Center for Drug Evaluation and Research Center for Biologics Evaluation and Research This draft guidance does not reflect the recently revised ICH guideline Q1 Stability Testing of Drug Substances and Drug Products . The final version of this guidance will include revisions to align with ICH Q1. The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled “Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.” This draft guidance discusses stability considerations for drugs, addresses data to support the shelf life of a drug product and retest period or shelf life of its associated drug substance, includes recommendations for evaluation of the in-use stability of the drug product, and covers drug product labeling statements based on the storage conditions used in stability studies. The draft guidance applies to new drug applications (NDAs), abbreviated new drug applications (ANDAs), biologics license applications (BLAs), Type II drug substance drug master files (DMFs) referenced in NDAs and ANDAs, and other drugs that are not marketed pursuant to an approval or licensure, including over-the-counter (OTC) monograph drugs."
+}

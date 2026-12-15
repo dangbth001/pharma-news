@@ -1,0 +1,52 @@
+{
+ "background_vi": "Báo cáo JIACRA V là kết quả hợp tác đa cơ quan giữa EMA, ECDC, EFSA và lần đầu tiên có sự tham gia của EEA nhằm phân tích dữ liệu kháng kháng sinh (AMR) tại EU/EEA. Báo cáo đánh giá mối liên hệ giữa việc sử dụng kháng sinh ở người, động vật và tình trạng kháng thuốc trong môi trường. Nội dung này nhấn mạnh sự cần thiết của cách tiếp cận 'Một sức khỏe' (One Health) để bảo vệ hiệu quả của kháng sinh.",
+ "background_en": "The JIACRA V report is a multi-agency collaboration between EMA, ECDC, EFSA, and the EEA, which has joined for the first time to provide integrated analysis on antimicrobial resistance (AMR) in the EU/EEA. It examines the links between antimicrobial consumption in humans, animals, and the prevalence of AMR in the environment. This analysis underscores the necessity of a 'One Health' approach to preserve the efficacy of antibiotics.",
+ "details_vi": [
+  "Báo cáo chỉ ra rằng mức tiêu thụ kháng sinh ở động vật chăn nuôi đã giảm 45% trong giai đoạn 2015-2024, dẫn đến sự sụt giảm tương ứng của tình trạng kháng kháng sinh.",
+  "Tuy nhiên, từ năm 2022 đến 2024, mức tiêu thụ kháng sinh trung bình đã tăng khoảng 6% ở cả người và động vật, đặt ra thách thức trong việc duy trì các thành tựu trước đó.",
+  "Phân tích ghi nhận mối liên hệ giữa việc gia tăng sử dụng cephalosporin thế hệ 3 và 4 ở người với sự gia tăng kháng thuốc trên vi khuẩn Escherichia coli.",
+  "Ở gia cầm, việc sử dụng quinolone cao có liên quan đến mức độ kháng fluoroquinolone ở Campylobacter jejuni, cho thấy mối liên kết tiềm tàng giữa kháng sinh ở động vật và sức khỏe con người.",
+  "Khuyến nghị chính bao gồm tăng cường tiêm chủng, vệ sinh, kiểm soát nhiễm khuẩn để giảm nhu cầu điều trị bằng kháng sinh.",
+  "Cần thúc đẩy kê đơn hợp lý thông qua chẩn đoán xét nghiệm, tuân thủ hướng dẫn điều trị và cải thiện giám sát môi trường để hiểu rõ hơn sự lây lan của vi khuẩn kháng thuốc."
+ ],
+ "details_en": [
+  "The report highlights a 45% reduction in antimicrobial consumption in food-producing animals between 2015 and 2024, which has been accompanied by a decrease in AMR.",
+  "However, between 2022 and 2024, average antimicrobial consumption increased by approximately 6% in both humans and animals, threatening previous progress.",
+  "Data reveals a correlation between increased use of third- and fourth-generation cephalosporins in humans and higher resistance in Escherichia coli causing invasive infections.",
+  "In poultry, elevated use of quinolones was linked to increased fluoroquinolone resistance in Campylobacter jejuni, indicating a potential transmission link between animal and human bacteria.",
+  "Key recommendations emphasize reducing the need for treatment through vaccination, hygiene, and strict infection prevention and control measures.",
+  "Authorities are urged to promote responsible prescribing via diagnostic testing, strict adherence to treatment guidelines, and strengthened environmental monitoring to track the spread of resistance."
+ ],
+ "affected_vi": "Các cơ quan quản lý dược phẩm, nhà sản xuất thuốc thú y và nhân viên y tế, cùng các đơn vị quản lý chăn nuôi và an toàn thực phẩm tại EU/EEA.",
+ "affected_en": "Regulatory authorities, veterinary pharmaceutical manufacturers, healthcare professionals, and entities involved in animal husbandry and food safety within the EU/EEA.",
+ "timeline": [
+  {
+   "date": "2015-2024",
+   "event_vi": "Giai đoạn ghi nhận mức tiêu thụ kháng sinh ở động vật giảm 45%.",
+   "event_en": "Period where antimicrobial consumption in food-producing animals fell by 45%."
+  },
+  {
+   "date": "2022-2024",
+   "event_vi": "Giai đoạn ghi nhận sự gia tăng 6% mức tiêu thụ kháng sinh trung bình ở người và động vật.",
+   "event_en": "Period recording an average 6% increase in antibiotic consumption in both humans and animals."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "Công bố báo cáo JIACRA V.",
+   "event_en": "Publication of the JIACRA V report."
+  }
+ ],
+ "implications_vi": [
+  "Các chuyên viên đăng ký thuốc cần theo dõi chặt chẽ các xu hướng giám sát kháng sinh trong hồ sơ đăng ký sản phẩm thú y.",
+  "Lưu ý các yêu cầu về dữ liệu sử dụng kháng sinh (AMU) và kháng kháng sinh (AMR) trong các báo cáo định kỳ cho cơ quan quản lý.",
+  "Cần cập nhật các hướng dẫn mới về 'Một sức khỏe' (One Health) khi xây dựng chiến lược cho các sản phẩm kháng sinh mới.",
+  "Rà soát các biện pháp phòng ngừa nhiễm khuẩn trong quy trình sản xuất nếu liên quan đến các hoạt chất thuộc nhóm ưu tiên cần kiểm soát."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should closely monitor AMR and AMU surveillance trends when preparing dossiers for veterinary medicinal products.",
+  "Be mindful of increasing requirements for antibiotic usage data in periodic safety and efficacy reporting to regulatory bodies.",
+  "Incorporate 'One Health' considerations into development strategies for new antimicrobial agents.",
+  "Review infection prevention and control measures within manufacturing processes, particularly for classes of antibiotics identified as high priority for resistance monitoring."
+ ],
+ "source_excerpt": "Image credit: © Oleksandr | stock.adobe.com Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance 15 December 2026 Lower antimicrobial consumption is linked to lower resistance; latest findings reinforce the importance of prudent antimicrobial use in both people and animals News Veterinary Antimicrobial resistance The fifth Joint Inter-agency Antimicrobial Consumption and Resistance Analysis (JIACRA V) report shows that long-term reductions in antimicrobial use in food-producing animals have been accompanied by lower antimicrobial resistance (AMR) in many European countries. Recent increases in antimicrobial consumption in both humans and animals highlight the need to sustain efforts to curb AMR. The report brings together data from the European Centre for Disease Prevention and Control (ECDC), the European Food Safety Authority (EFSA), and the European Medicines Agency (EMA). For the first time, it also includes environmental expertise from the European Environment Agency (EEA). The report examines associations between antimicrobial consumption and resistance in the European Union and European Economic Area. Developments in antibiotic consumption and resistance Between 2015 and 2024, antimicrobial consumption in food-producing animals fell by 45% across the countries analysed. Human consumption remained broadly stable over the same period, although it increased following a temporary decline during the COVID-19 pandemic. More recent data show that efforts need to be sustained. Between 2022 and 2024, average antibiotic consumption increased by around 6% in both humans and animals. Country-level and EU-level analyses indicate that reductions in antimicrobial consumption have often been accompanied by lower AMR, while higher antibiotic use was associated with higher levels of AMR. Achieving substantial improvements in tackling AMR requires sustained reductions in antimicrobial consumption over time, particularly in countries with high initial consumption levels. In humans, increased use of third- and fourth-generation cephalosporins was associated with greater resistance in Escherichia coli causing invasive infections. In poultry, higher quinolone use was associated with greater fluoroquinolone resistance in Campylobacter jejuni . These higher levels of resistance were associated with higher resistance levels in the same bacteriacausing human infections, highlighting a potential link between antimicrobial …"
+}

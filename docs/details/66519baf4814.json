@@ -1,0 +1,54 @@
+{
+ "background_vi": "PMDA định kỳ cập nhật thông tin về việc tích hợp các văn bản đã hài hòa hóa của Nhóm Thảo luận Dược điển (PDG - gồm USP, Ph. Eur., và JP) vào Dược điển Nhật Bản. Việc này nhằm giảm thiểu sự khác biệt về yêu cầu kỹ thuật giữa các cơ quan quản lý dược lớn trên thế giới. Dữ liệu cũng bao gồm biên bản cuộc họp video của PDG tổ chức tháng 11 năm 2020 nhằm rà soát các tiến độ hài hòa hóa chương chung và chuyên khảo tá dược.",
+ "background_en": "PMDA periodically updates information on the integration of Pharmacopoeial Discussion Group (PDG - comprising USP, Ph. Eur., and JP) harmonized texts into the Japanese Pharmacopoeia. This aims to minimize technical requirement discrepancies among major global drug regulatory authorities. The data also includes the November 2020 PDG videoconference meeting highlights to review the progress of general chapter and excipient monograph harmonization.",
+ "details_vi": [
+  "Bảng triển khai chương chung của Dược điển Nhật Bản liệt kê chi tiết các hạng mục hài hòa hóa PDG tính đến ngày 4 tháng 12 năm 2026.",
+  "Thử nghiệm độ hòa tan (<6.10>) phản ánh các cột mốc từ khi ký kết tháng 6 năm 2004, thực thi tháng 4 năm 2006, đến phiên bản Rev. 5 (Giai đoạn 2).",
+  "Thử nghiệm độ rã (<6.09>) cập nhật bản Rev. 2 ký kết ngày 24/06/2025, đính chính ngày 27/09/2026, và dự kiến áp dụng vào tháng 10 năm 2027.",
+  "Độ đồng đều đơn vị liều lượng (<6.02>) ghi nhận các lần sửa đổi và điều chỉnh trang bìa ký kết từ năm 2004 đến năm 2016.",
+  "Kiểm tra vi sinh vật sản phẩm không vô trùng (<4.05> và <G4-1-170>) ghi nhận các bản sửa đổi, trong đó có đính chính tháng 8 năm 2023 có hiệu lực ngày 10/04/2026.",
+  "Cuộc họp PDG tháng 11 năm 2020 đã thông qua chương X-Ray Powder Diffraction (G-14) của Ph. Eur. và chuyên khảo tá dược Croscarmellose Sodium (E-09) của USP.",
+  "Thảo luận về các điểm khác biệt quy định pháp lý giữa các khu vực đối với phần thử nghiệm định tính (Identification) trong các chuyên khảo Alcohol và Glycerin do yêu cầu kiểm soát an toàn bệnh nhân của FDA.",
+  "Cập nhật tiến độ thử nghiệm nội độc tố vi khuẩn sử dụng thuốc thử tái tổ hợp, với việc JP phát hành chương <G4-4-180> trong JP18 vào tháng 6 năm 2021 và Ph. Eur. áp dụng chương 2.6.32 từ tháng 1 năm 2021."
+ ],
+ "details_en": [
+  "The JP general chapter implementation table details PDG harmonization items as of December 4, 2026.",
+  "Dissolution Test (<6.10>) reflects milestones from initial sign-off in June 2004, implementation in April 2006, up to Rev. 5 (Stage 2).",
+  "Disintegration Test (<6.09>) updates Rev. 2 signed on June 24, 2025, corrected on September 27, 2026, scheduled for implementation in October 2027.",
+  "Uniformity of Dosage Units (<6.02>) records revisions and sign-off cover sheet adjustments from 2004 to 2016.",
+  "Microbiological examination of non-sterile products (<4.05> and <G4-1-170>) records revisions, including the August 2023 correction implemented on April 10, 2026.",
+  "The November 2020 PDG meeting signed off on the X-Ray Powder Diffraction (G-14) chapter by Ph. Eur. and the Croscarmellose Sodium (E-09) excipient monograph by USP.",
+  "Discussed regional legal regulatory differences regarding Identification testing sections in Alcohol and Glycerin monographs due to FDA patient safety control requirements.",
+  "Updated progress on bacterial endotoxin assays using recombinant reagents, with JP issuing chapter <G4-4-180> in JP18 in June 2021 and Ph. Eur. implementing chapter 2.6.32 from January 2021."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất và đăng ký thuốc có thị trường xuất khẩu sang Nhật Bản hoặc sử dụng tiêu chuẩn Dược điển Nhật Bản (JP), cũng như các nhà phát triển nguyên liệu tá dược và dược chất.",
+ "affected_en": "Pharmaceutical manufacturing and registration companies exporting to Japan or utilizing Japanese Pharmacopoeia (JP) standards, as well as developers of active pharmaceutical ingredients and excipients.",
+ "timeline": [
+  {
+   "date": "2026-04-10",
+   "event_vi": "Thực thi bản đính chính Rev. 1, Corr. 2 cho mục Kiểm tra vi sinh vật đếm khuẩn lạc (<4.05>).",
+   "event_en": "Implementation of Rev. 1, Corr. 2 for Microbial Enumeration (<4.05>)."
+  },
+  {
+   "date": "2026-09-27",
+   "event_vi": "Ký kết đính chính Rev. 2, Corr. 1 cho chương Thử nghiệm độ rã (<6.09>).",
+   "event_en": "Sign-off of Rev. 2, Corr. 1 for Disintegration Test (<6.09>)."
+  },
+  {
+   "date": "2027-10",
+   "event_vi": "Dự kiến thực thi bản sửa đổi Rev. 2 chương Thử nghiệm độ rã (<6.09>).",
+   "event_en": "Scheduled implementation of Rev. 2 for Disintegration Test (<6.09>)."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận kiểm nghiệm chất lượng và phát triển hồ sơ cần cập nhật các thông số kỹ thuật mới theo Dược điển Nhật Bản (JP) phiên bản mới nhất, đặc biệt là các thử nghiệm độ rã và vi sinh.",
+  "Theo dõi sát các mốc thời gian thực thi (như tháng 10 năm 2027 đối với thử nghiệm độ rã) để chuẩn bị sẵn sàng dữ liệu kiểm nghiệm và hồ sơ thay đổi nếu cần thiết.",
+  "Lưu ý các yêu cầu địa phương (local requirements) của từng dược điển khi xây dựng tiêu chuẩn chất lượng sản phẩm xuất khẩu đa thị trường."
+ ],
+ "implications_en": [
+  "Quality control and regulatory affairs departments should update testing specifications according to the latest Japanese Pharmacopoeia (JP), especially for disintegration and microbiological tests.",
+  "Closely monitor implementation timelines (such as October 2027 for the disintegration test) to prepare testing data and variation filings if necessary.",
+  "Note local requirements of individual pharmacopoeias when establishing product quality standards for multi-market exports."
+ ],
+ "source_excerpt": "Pharmacopoeial Discussion Group Meeting Meeting Highlights 6 November 2020 Video Teleconference Host by the USP 1. Harmonisation Topics Signed off Due to the COVID-19 pandemic, individual work program sign-offs were handled by correspondence after the videoconference. As ever committed to transparency, the PDG has published the full signed-off texts on each pharmacopoeia’s website (link: general chapters, monographs). 1.1. Revised General Chapter 1.1.1. G-14 X-Ray Powder Diffraction (Rev.1) (EP) The PDG agreed to sign off on this text which had been revised to bring it up to date and to make it more scientifically rigorous. 1.2. Revised Excipient Monograph 1.2.1. E-09 Croscarmellose Sodium (Rev. 1) (USP) The PDG agreed to sign off on this text, which had been revised to include a new Identification (ID) test by Infrared (IR) spectroscopy, delete a non- specific ID test and replace the original flame test for sodium ID with a wet chemistry test using potassium pyroantimonate. 1.2.2. Other Monographs The PDG agreed to sign off on correction of 7 excipient monographs and to amend sign-off coversheets for 2 excipient monographs to correct errors in harmonised texts or to reflect the different local texts as follows. E-03 Benzyl Alcohol (Rev. 2, Corr. 2) (EP) E-25 Magnesium Stearate (Correction of Sign-off Coversheet) (USP) E-27 Methyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-31 Polysorbate 80 (Correction of Sign-off Coversheet) (EP) E-38 Sodium Chloride (Rev. 3, Corr. 2) (EP) E-43 Wheat Starch (Rev. 3, Corr. 1) (EP) E-48 Ethyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-49 Propyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-50 Butyl Parahydroxybenzoate (Rev.1, Corr. 1) (EP) 2. Maintenance of ICH Q4B annexes and engagement of the pharmacopoeias of the countries/regions of non-founding ICH Regulatory Members As host of the next PDG meeting, the European Pharmacopoeia (Ph. Eur.) summarised the latest information on this project which aims to achieve broader interchangeability between pharmacopoeial methods in different pharmacopoeias, including those published by non-founding and non-standing ICH Regulatory Members. It was noted that feedback had been received indicating that ICH would be disposed to agree to the proposed pilot at the upcoming ICH Management Committee and Assembly meetings on 18 November 2020. The PDG had agreed to present slides prepared by the Ph. Eur. at the next ICH Assembly meeting. Post meeting note: Following this meeting, the Ph. Eur. …"
+}

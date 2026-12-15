@@ -1,0 +1,50 @@
+{
+ "background_vi": "Tài liệu này cung cấp hướng dẫn thủ tục hậu cấp phép (post-authorisation) cho các chủ sở hữu giấy phép lưu hành (MAH) đối với các sản phẩm được phê duyệt theo quy trình tập trung (centralised procedure) tại EMA. Phiên bản cập nhật tháng 12/2026 này tổng hợp các yêu cầu pháp lý mới nhất nhằm hỗ trợ MAH thực hiện các thay đổi sau khi thuốc đã được đưa ra thị trường.",
+ "background_en": "This document provides post-authorisation procedural advice for Marketing Authorisation Holders (MAHs) regarding products approved via the centralised procedure at the EMA. This December 2026 integrated version consolidates the latest regulatory requirements to assist MAHs in managing post-authorisation changes effectively.",
+ "details_vi": [
+  "EMA đã cập nhật toàn diện hướng dẫn về các quy trình hậu cấp phép, bao gồm phân loại thay đổi (Type IA, IB, II), gia hạn, chuyển nhượng giấy phép và các nghiên cứu an toàn sau cấp phép (PASS).",
+  "Tài liệu nhấn mạnh tầm quan trọng của việc đăng ký các cơ sở sản xuất và tổ chức trong Hệ thống Quản lý Tổ chức (OMS) trước khi nộp hồ sơ, nhằm tránh lỗi chặn xác thực (validation blocking issue).",
+  "Hướng dẫn bổ sung thông tin kỹ thuật về việc kết thúc quy định miễn trừ ngôn ngữ đối với tiếng Ireland, yêu cầu các quyết định của Ủy ban châu Âu về các thủ tục như tham chiếu, PSUR và PASS phải được dịch sang tiếng Ireland.",
+  "MAH được khuyến nghị thực hiện các cuộc họp tiền nộp hồ sơ (pre-submission meetings) và thông báo cho EMA/Rapporteur về các hồ sơ dự kiến trong vòng 6-12 tháng tới để tối ưu hóa kế hoạch đánh giá.",
+  "Tài liệu cung cấp danh mục chi tiết các thay đổi hành chính, chất lượng, phi lâm sàng/lâm sàng và thay đổi biên tập, kèm theo các mốc thời gian xử lý cụ thể cho từng loại thủ tục."
+ ],
+ "details_en": [
+  "The EMA has comprehensively updated the procedural guidance for post-authorisation, covering variation classification (Type IA, IB, II), renewals, marketing authorisation transfers, and post-authorisation safety studies (PASS).",
+  "The guidance emphasizes the mandatory registration of sites and organizations in the Organisation Management Service (OMS) prior to regulatory submissions to prevent validation blocking issues.",
+  "Technical information is included regarding the ending of the Irish language derogation, requiring EU Commission decisions for procedures such as referrals, PSURs, and PASS to be translated into Irish.",
+  "MAHs are strongly recommended to conduct pre-submission meetings and inform the EMA/Rapporteur of upcoming submissions for the next 6-12 months to facilitate optimal procedural planning.",
+  "The document provides detailed classification lists for administrative, quality, (non-)clinical, and editorial changes, including specific timelines for various procedural types."
+ ],
+ "affected_vi": "Các chủ sở hữu giấy phép lưu hành (MAH) có sản phẩm được phê duyệt thông qua quy trình tập trung tại EU.",
+ "affected_en": "Marketing Authorisation Holders (MAHs) with medicinal products approved via the centralised procedure in the EU.",
+ "timeline": [
+  {
+   "date": "2021-11-01",
+   "event_vi": "Việc đăng ký các cơ sở mới trong OMS trở thành bắt buộc trước khi nộp hồ sơ.",
+   "event_en": "Registration of new sites in OMS became mandatory prior to regulatory submissions."
+  },
+  {
+   "date": "2022-01-01",
+   "event_vi": "Kết thúc quy định miễn trừ ngôn ngữ Ireland trong các quyết định của Ủy ban châu Âu.",
+   "event_en": "Expiry of the Irish language derogation concerning EU Commission decisions."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "Ngày ban hành phiên bản cập nhật hướng dẫn hậu cấp phép (Rev. 120).",
+   "event_en": "Issuance date of the updated post-authorisation procedural guidance (Rev. 120)."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp cần rà soát lại dữ liệu trong hệ thống OMS để đảm bảo thông tin cơ sở sản xuất luôn khớp với hồ sơ đăng ký trước khi nộp các thủ tục hậu cấp phép.",
+  "Cần lưu ý các thay đổi về phân loại thay đổi (variations) trong hướng dẫn mới để lựa chọn quy trình nộp hồ sơ phù hợp (IA, IB hoặc II).",
+  "Các đơn vị có sản phẩm được EMA phê duyệt cần cập nhật quy trình nội bộ về dịch thuật và ngôn ngữ sản phẩm nếu có liên quan đến thị trường Ireland.",
+  "Tận dụng dịch vụ tiền nộp hồ sơ (pre-submission) của EMA để giảm thiểu rủi ro bị từ chối hồ sơ hoặc chậm tiến độ do các vấn đề thủ tục."
+ ],
+ "implications_en": [
+  "Companies should review their data in the OMS system to ensure manufacturing site information is aligned with registration dossiers before submitting post-authorisation applications.",
+  "Pay attention to the updated variation classification lists to ensure the correct procedural path (Type IA, IB, or II) is followed.",
+  "Entities with EMA-approved products must update internal processes regarding translation and product labeling, especially concerning Irish language requirements.",
+  "Leverage the EMA's pre-submission service to minimize the risk of validation failure or procedural delays."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 11 December 2026 EMEA-H-19984/03 Rev. 120 Human Medicines Evaluation Division European Medicines Agency post-authorisation procedural advice for users of the centralised procedure Important information regarding ending of Irish language derogation As of 1st January 2022, a derogation expires concerning the status of Irish as a working language of the EU Institutions. This means that Irish will be the authentic language of Commission decisions on marketing authorisations, including the product information they contain, addressed to any marketing authorisation holder established in Ireland, unless they request a language waiver. This will also apply to post-authorisation decisions of the European Commission addressed to EU Member States, including the product information they contain, which will be translated into Irish together with the other official EU languages, for the following procedures: Referrals, Periodic safety update reports (PSURs), Post- authorisation safety studies (PASS). Companies should be aware that at a certain point in the future a more extensive use of the Irish language may be required. Please see also: Irish language (EMA webpage) and Guidance on Irish language derogation ending on 1 January 2022 Important technical information As of 1st of November 2021, the registration of new sites and organisations for centrally-authorised medicinal products in Organisation Management Service (OMS) will become mandatory prior to the associated regulatory submissions to the Agency (e.g. transfer of the marketing authorisation, addition of a manufacturing site). The EMA would like to emphasise the importance of these site/organisation registrations in OMS prior to pre- and post-authorisation submissions, in order to avoid any delay in the start of these procedures, as this would constitute a validation blocking issue. Please see also: SPOR Web UI (europa.eu) and Q&A on the mandatory use of OMS for CAPs This integrated version has been created for printing purposes only. Please refer to the individual question & answers as published in the post-authorisation guidance for access to the …"
+}

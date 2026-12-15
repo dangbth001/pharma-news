@@ -1,0 +1,36 @@
+{
+ "background_vi": "Hệ thống SPOR (Substance, Organisation, Referentials) là nền tảng quản lý dữ liệu chính của EMA nhằm tiêu chuẩn hóa thông tin về thuốc trên toàn EU. Các buổi hỏi đáp định kỳ được tổ chức để hỗ trợ các đơn vị đăng ký thuốc giải quyết các khó khăn trong việc cập nhật và duy trì dữ liệu trên cổng thông tin này.",
+ "background_en": "The SPOR (Substance, Organisation, Referentials) system is the EMA's master data management platform designed to standardize medicinal product information across the EU. Regular Q&A clinics are provided to support regulatory affairs professionals in resolving challenges related to updating and maintaining data on this portal.",
+ "details_vi": [
+  "Phiên hỏi đáp này dành riêng cho các vấn đề liên quan đến Dịch vụ quản lý chất, tổ chức và danh mục tham chiếu (S,O,R).",
+  "Người tham gia có thể đặt câu hỏi trực tiếp cho đội ngũ quản lý dữ liệu của EMA để làm rõ các yêu cầu về dữ liệu chính.",
+  "Sự kiện được tổ chức trực tuyến hoàn toàn qua nền tảng Webex, yêu cầu người tham gia đăng ký trước để nhận thông tin truy cập.",
+  "Lưu ý rằng hệ thống EMA phân tách các clinic theo chủ đề; nếu bạn có thắc mắc về XEVMPD hoặc Dịch vụ quản lý sản phẩm (PMS), bạn cần đăng ký các buổi hỏi đáp chuyên biệt khác."
+ ],
+ "details_en": [
+  "This Q&A session is dedicated exclusively to issues concerning Substance, Organisation, and Referentials (S,O,R) management services.",
+  "Participants have the opportunity to engage directly with the EMA's regulatory data management team to clarify master data submission requirements.",
+  "The event is held entirely online via Webex, and pre-registration is required to obtain access credentials.",
+  "Note that the EMA segregates clinics by topic; if you have questions regarding XEVMPD or the Product Management Service (PMS), you should register for their respective dedicated sessions."
+ ],
+ "affected_vi": "Nhân viên phụ trách đăng ký thuốc (Regulatory Affairs), chuyên viên quản lý dữ liệu thuốc và các nhà sản xuất có sản phẩm được cấp phép bởi EMA.",
+ "affected_en": "Regulatory Affairs personnel, medicinal product data managers, and manufacturers with products authorized by the EMA.",
+ "timeline": [
+  {
+   "date": "2027-02-10",
+   "event_vi": "Thời gian tổ chức phiên hỏi đáp trực tuyến.",
+   "event_en": "Date of the online Q&A clinic."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị nên kiểm tra tính chính xác của dữ liệu SPOR hiện có trước buổi họp để đặt câu hỏi cụ thể.",
+  "Theo dõi trang sự kiện của EMA để cập nhật các buổi hỏi đáp chuyên biệt cho PMS hoặc XEVMPD nếu cần thiết.",
+  "Cử đại diện kỹ thuật nắm rõ về hồ sơ sản phẩm tham dự để khai thác tối đa nội dung giải đáp từ EMA."
+ ],
+ "implications_en": [
+  "Companies should audit their current SPOR data prior to the session to prepare specific, actionable queries.",
+  "Monitor the EMA events page for dedicated sessions regarding PMS or XEVMPD as necessary.",
+  "Ensure technical staff familiar with product dossiers attend the session to maximize the benefit of EMA guidance."
+ ],
+ "source_excerpt": "Q&A clinic on Substance, Organisation, Referentials Management Services - February 2027 Event Human Data on medicines Add to calendar Google Calendar Apple Calendar Office365 Calendar Outlook Calendar Yahoo Calendar The original event time is: Wednesday, February 10, 2027 - 09:30 - 10:00 Amsterdam time (CET) Date Wednesday, 10 February 2027 , 09:30 - 10:00 Amsterdam time (CET) Location Online Event summary The EMA's regulatory data management services team is available in this Q&A session to answer your questions regarding the Substance, Organisation, Referentials Management Services. If you have any questions on XEVMPD or Product Management Service (PMS), note that dedicated Q&A clinics are also available. A video recording is made available after the event. Registration To participate in the webinar, please register via the Webex link: Q&A Clinic on Substance, Organisation, Referentials (S,O,R) management services Related content Substance, product, organisation and referential (SPOR) master data Share this page"
+}

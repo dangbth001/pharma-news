@@ -1,0 +1,49 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) vừa chính thức công bố Kế hoạch Kinh doanh giai đoạn 2026-2027. Văn bản này đánh dấu cam kết triển khai năm đầu tiên trong Chiến lược 2030 mới được công bố vào tháng 10 năm 2026, nhằm hiện đại hóa hệ thống quản lý dược phẩm và thiết bị y tế.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has officially published its Business Plan for 2026-2027. This document marks the first-year commitment to implementing the new 2030 Strategy, released in mid-October 2026, aimed at modernizing the regulatory framework for medicines and medical devices.",
+ "details_vi": [
+  "Kế hoạch kinh doanh được xây dựng dựa trên tám trụ cột chính của Chiến lược 2030, tập trung vào việc áp dụng công nghệ mới trong khi vẫn duy trì các tiêu chuẩn an toàn nghiêm ngặt.",
+  "Trọng tâm của kế hoạch là hiện đại hóa quy định về AI và thiết bị y tế (MedTech), bao gồm việc triển khai các khuyến nghị từ Ủy ban Quốc gia về Quản lý AI trong Chăm sóc Sức khỏe.",
+  "MHRA cam kết xây dựng lộ trình quản lý mới nhằm đẩy nhanh khả năng tiếp cận của bệnh nhân đối với các liệu pháp điều trị bệnh hiếm gặp.",
+  "Cơ quan sẽ áp dụng các 'hộp cát quy định' (regulatory sandboxes) để tạo lập bằng chứng về việc sử dụng an toàn các công nghệ mới trong môi trường thực tế.",
+  "Kế hoạch bao gồm việc xây dựng hướng dẫn về phương pháp nghiên cứu mới và dữ liệu in-silico nhằm giảm thiểu hoặc thay thế việc thử nghiệm trên động vật.",
+  "Đồng thời, MHRA sẽ tăng cường giám sát thuốc và thiết bị y tế thông qua việc cải thiện năng lực sử dụng dữ liệu và công cụ phân tích.",
+  "Một cam kết quan trọng khác là tăng cường quy định lấy bệnh nhân làm trung tâm, tạo điều kiện để bệnh nhân và công chúng tham gia sâu hơn vào quá trình ra quyết định của cơ quan quản lý."
+ ],
+ "details_en": [
+  "The business plan is structured around the eight key pillars of the 2030 Strategy, focusing on adopting new technologies while maintaining rigorous safety standards.",
+  "A major focus is the modernization of MedTech and AI regulation, including the implementation of recommendations from the National Commission for the Regulation of AI in Healthcare.",
+  "MHRA has committed to developing a new regulatory pathway to accelerate patient access to therapies for rare diseases.",
+  "The agency plans to utilize 'regulatory sandboxes' to generate evidence on the safe deployment of new technologies in healthcare settings.",
+  "The plan includes developing guidance on novel research methodologies and in-silico data to support approaches that reduce or replace animal testing.",
+  "MHRA will enhance the surveillance of medicines and medical devices by improving the utilization of data and analytical tools.",
+  "Another key commitment is strengthening patient-centred regulation, enabling patients and the public to contribute more effectively to regulatory decision-making processes."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà phát triển thiết bị y tế (MedTech), các công ty công nghệ AI trong y tế và các nhà nghiên cứu lâm sàng.",
+ "affected_en": "Pharmaceutical companies, medical device (MedTech) developers, AI-in-healthcare technology firms, and clinical researchers.",
+ "timeline": [
+  {
+   "date": "2026-10",
+   "event_vi": "Chiến lược 2030 của MHRA được công bố.",
+   "event_en": "MHRA's 2030 Strategy was published."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "MHRA chính thức phát hành Kế hoạch Kinh doanh 2026/2027.",
+   "event_en": "MHRA officially published the 2026/2027 Business Plan."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát các hướng dẫn mới về AI và MedTech từ MHRA để chuẩn bị hồ sơ đăng ký phù hợp tại thị trường Anh.",
+  "Cập nhật các phương pháp nghiên cứu thay thế thử nghiệm trên động vật khi MHRA bắt đầu ban hành các hướng dẫn chi tiết.",
+  "Doanh nghiệp nên chuẩn bị cho cơ chế tham vấn bệnh nhân trong quá trình phát triển thuốc và thiết bị y tế.",
+  "Lưu ý các tiêu chuẩn về dữ liệu in-silico mà MHRA sẽ thiết lập để đảm bảo hồ sơ CMC hoặc hồ sơ đăng ký tương thích với kỳ vọng của cơ quan quản lý."
+ ],
+ "implications_en": [
+  "Monitor new guidelines on AI and MedTech from the MHRA to ensure readiness for regulatory submissions in the UK market.",
+  "Update knowledge on alternatives to animal testing as MHRA begins to issue detailed guidance.",
+  "Prepare for increased patient engagement in drug and medical device development processes as prioritized by the MHRA.",
+  "Note the standards for in-silico data that MHRA will establish to ensure CMC or registration dossiers align with regulatory expectations."
+ ],
+ "source_excerpt": "News story MHRA published its Business Plan for 2026/2027 MHRA embraces new technology to support innovation and get treatments to patients faster. From: Medicines and Healthcare products Regulatory Agency Published: 15 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) has published its Business Plan for 2026 to 2027 and an in-year update, setting out the commitments for the first year in its new 2030 Strategy. The business plan follows the new five-year strategy, which was published mid-October. Structured on the eight key pillars of the strategy, the plan sets out the MHRA’s commitments for the full financial year, alongside updates on progress and achievements in the first six months of the year. Reflecting the ambition of the 2030 strategy, the plan recognises the need for regulation to keep pace with rapidly developing technologies, such as AI, and sets out a clear direction of travel whilst maintaining rigorous safety standards. The focus is also on ensuring patient safety and retaining public trust with a robust commitment to engaging patients and the public in shaping regulation and strengthening safety monitoring. The MHRA Business Plan for 2026/27 includes commitments towards: strengthening patient-centred regulation and how patients and the public contribute to regulatory decision-making modernising MedTech and AI regulation, including work to implement the recommendations of the National Commission for the Regulation of AI in Healthcare making better use of data and analytical tools to strengthen surveillance of medicines and medical devices and protect public safety developing a new regulatory pathway to accelerate patient access to rare disease therapies using regulatory sandboxes to generate evidence on the safe use of new technologies in healthcare settings developing guidance on new research methodologies and in-silico data to support approaches to reduce or replace animal testing. The full MHRA Business Plan 2026/27 can be found on the MHRA website. MHRA Business Plan: 2026 to 2027 - GOV.UK The MHRA’s 2030 Strategy can also be found on the MHRA’s website. MHRA 2030 Strategy . Share this page The following links open in a new tab Share on Facebook (opens in new tab) Share on X (opens in new tab)"
+}

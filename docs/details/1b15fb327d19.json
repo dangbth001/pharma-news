@@ -1,0 +1,51 @@
+{
+ "background_vi": "MHRA đang cải cách khuôn khổ pháp lý nhằm nâng cao an toàn bệnh nhân và thúc đẩy tiếp cận công nghệ y tế sáng tạo, đặc biệt là phần mềm AI. Dự thảo này ra đời nhằm cụ thể hóa khuyến nghị của Ủy ban Quốc gia về Quy định AI trong Chăm sóc sức khỏe, hỗ trợ chuyển dịch sang cách tiếp cận dựa trên vòng đời thiết bị thay vì đánh giá tĩnh.",
+ "background_en": "The MHRA is reforming the regulatory framework to improve patient safety and expedite access to innovative medical technologies, particularly AI software. This draft was developed to implement recommendations from the National Commission into the Regulation of AI in Healthcare, supporting a shift toward a lifecycle-based regulatory approach rather than static assessments.",
+ "details_vi": [
+  "PCCP cho phép nhà sản xuất định nghĩa trước các sửa đổi dự kiến (cá nhân hoặc theo envelope) và các kiểm soát để thực hiện chúng an toàn.",
+  "Khi PCCP được phê duyệt, các thay đổi trong phạm vi này không yêu cầu nộp thông báo thay đổi riêng biệt cho Tổ chức đánh giá (AB).",
+  "Thành phần chính của PCCP bao gồm đánh giá tác động rủi ro, giao thức thử nghiệm và giám sát, và kế hoạch truyền thông cho người dùng.",
+  "Mọi thay đổi phải đảm bảo không thay đổi mục đích sử dụng đã được phê duyệt ban đầu của thiết bị.",
+  "Đối với thay đổi tự động (như học máy liên tục), nhà sản xuất phải xác định các thông số vận hành để giới hạn thiết bị.",
+  "Nhà sản xuất phải nộp kết quả thực hiện PCCP vào Báo cáo giám sát hậu mãi (PMS) hoặc Báo cáo cập nhật an toàn định kỳ (PSUR).",
+  "Dự thảo không cho phép các thay đổi mang tính khắc phục sự cố sau khi có báo cáo hỏng hóc hoặc sự cố an toàn.",
+  "Tổ chức đánh giá (AB) sẽ xem xét PCCP và có thể phê duyệt, yêu cầu sửa đổi hoặc từ chối dựa trên mức độ đầy đủ và an toàn của hồ sơ."
+ ],
+ "details_en": [
+  "PCCPs allow manufacturers to pre-define anticipated modifications (individual or via envelopes) and the controls to implement them safely.",
+  "Once approved, modifications within the PCCP scope do not require submitting separate change notifications to the Approved Body (AB).",
+  "Core PCCP components include risk impact assessments, testing and monitoring protocols, and user communication plans.",
+  "All modifications must ensure the device remains within its initially approved intended purpose.",
+  "For automatic modifications (e.g., continuous learning), manufacturers must define operating parameters to bound the device.",
+  "Manufacturers must include implementation outcomes in Post-Market Surveillance (PMS) reports or Periodic Safety Update Reports (PSURs).",
+  "The guidance does not permit using PCCPs to address promissory corrective actions for known failures or safety incidents.",
+  "The Approved Body (AB) will assess the PCCP and may approve, request revisions, or refuse it based on the adequacy and safety of the proposal."
+ ],
+ "affected_vi": "Nhà sản xuất thiết bị y tế phần mềm và thiết bị chẩn đoán in vitro (bao gồm AI), các Tổ chức đánh giá (AB), và các cơ quan y tế tại Anh (GB).",
+ "affected_en": "Manufacturers of software-enabled medical devices and in vitro diagnostic devices (including AI), Approved Bodies (ABs), and healthcare organizations in Great Britain (GB).",
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "event_vi": "Công bố dự thảo hướng dẫn để lấy ý kiến công chúng.",
+   "event_en": "Publication of the draft guidance for public comment."
+  },
+  {
+   "date": "2027-02-12",
+   "event_vi": "Hạn cuối nộp ý kiến đóng góp cho dự thảo.",
+   "event_en": "Deadline for submitting public comments."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp cần rà soát lại các dòng sản phẩm phần mềm hiện tại để xác định các thay đổi dự kiến trong tương lai phù hợp với khung PCCP.",
+  "Chuẩn bị kỹ thuật cho việc xây dựng 'envelope' thay đổi nếu muốn tận dụng cơ chế này để giảm thiểu thủ tục hành chính.",
+  "Theo dõi sát các quy định sửa đổi của Anh (Medical Devices Regulations 2026) vì hướng dẫn này sẽ được cập nhật sau khi luật chính thức có hiệu lực.",
+  "Các chuyên viên cần cập nhật quy trình quản lý thay đổi nội bộ để đáp ứng yêu cầu về truy xuất nguồn gốc của PCCP."
+ ],
+ "implications_en": [
+  "Manufacturers should review existing software product portfolios to identify future anticipated changes suitable for the PCCP framework.",
+  "Prepare technical documentation for defining change 'envelopes' if intending to utilize this mechanism to reduce administrative burden.",
+  "Closely monitor the upcoming UK Medical Devices Regulations 2026 as this guidance will be updated following the final legislation.",
+  "Regulatory affairs personnel should update internal change control procedures to meet the traceability requirements of PCCPs."
+ ],
+ "source_excerpt": "Draft Guidance on Predetermined Change Control Plans (PCCPs) Guidance for public comment Published 11 December 2026 Contents Draft Guidance on Predetermined Change Control Plans (PCCPs).................................... 1 Development and purpose of this draft guidance ............................................................. 3 Application of this draft guidance ..................................................................................... 4 Definitions ........................................................................................................................ 5 Predetermined Change Control Plans (PCCPs)............................................................... 6 Components of a PCCP................................................................................................... 7 Description of modifications.......................................................................................... 8 Impact assessment .................................................................................................... 11 Modification protocol .................................................................................................. 12 Approving a PCCP ......................................................................................................... 15 Using an approved PCCP to implement modifications................................................... 17 User communication....................................................................................................... 18 Post market monitoring, surveillance and reporting ....................................................... 19 Modifying an approved PCCP ........................................................................................ 19 References..................................................................................................................... 20 Page 2 of 21 5 10 15 20 25 30 35 1 Development and purpose of this draft guidance 2 This draft guidance is intended to describe Predetermined Change Control Plans (PCCPs) 3 for medical devices and in vitro diagnostic medical devices that are software. It clarifies the 4 components of a PCCP and the modifications that PCCPs may include alongside the processes and controls needed to support a device’s continued safety and performance. 6 This draft guidance is intended to support the implementation of the PCCP provisions to be 7 introduced into Medical Devices Regulations 2002, by the …"
+}

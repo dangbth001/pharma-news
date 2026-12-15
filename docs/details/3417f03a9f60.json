@@ -1,0 +1,34 @@
+{
+ "background_vi": "EMA liên tục vận hành các hệ thống quản lý dữ liệu chủ (Master Data) để hỗ trợ quy trình đăng ký và quản lý dược phẩm tại EU. Các phiên hỏi đáp (Q&A clinics) được tổ chức định kỳ nhằm hỗ trợ các đơn vị trong ngành hiểu rõ hơn về cách vận hành hệ thống.",
+ "background_en": "The EMA continuously operates master data management systems to support pharmaceutical registration and lifecycle management in the EU. Q&A clinics are organized periodically to help industry stakeholders better understand and navigate these systems.",
+ "details_vi": [
+  "Sự kiện tập trung giải đáp các vướng mắc kỹ thuật và quy trình liên quan đến quản lý dữ liệu Substance (Hoạt chất), Organisation (Tổ chức) và Referentials (Danh mục tham chiếu).",
+  "Phiên làm việc kéo dài 30 phút, tập trung hoàn toàn vào các dịch vụ SPOR, không đề cập đến PMS hay XEVMPD.",
+  "Người tham gia cần chủ động chuẩn bị các câu hỏi trước để tối ưu hóa thời gian ngắn ngủi của phiên họp.",
+  "Việc đăng ký thực hiện qua nền tảng Webex và yêu cầu kết nối internet ổn định vào thời gian diễn ra."
+ ],
+ "details_en": [
+  "The session is dedicated to answering technical and procedural questions regarding the management of Substance, Organisation, and Referentials data.",
+  "The 30-minute window focuses exclusively on SPOR services, with no coverage of PMS or XEVMPD systems.",
+  "Participants are encouraged to prepare their questions in advance to make the most of the limited session time.",
+  "Registration is processed through Webex, requiring stable internet access at the scheduled time."
+ ],
+ "affected_vi": "Các đơn vị đăng ký thuốc, chuyên viên quản lý dữ liệu dược phẩm và các tổ chức có tương tác với hệ thống quản lý dữ liệu của EMA.",
+ "affected_en": "Marketing Authorization Holders (MAHs), regulatory affairs professionals managing drug data, and organizations interacting with EMA's data management systems.",
+ "timeline": [
+  {
+   "date": "2027-03-10",
+   "event_vi": "Phiên hỏi đáp trực tuyến diễn ra từ 09:30 đến 10:00 (CET).",
+   "event_en": "Online Q&A clinic held from 09:30 to 10:00 (CET)."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị có sản phẩm tại thị trường EU nên theo dõi các hệ thống SPOR để đảm bảo dữ liệu luôn đồng bộ.",
+  "Đây là cơ hội tốt để các công ty Việt Nam đang làm hồ sơ sang châu Âu cập nhật các lỗi thường gặp trong quản lý dữ liệu."
+ ],
+ "implications_en": [
+  "Companies with products in the EU market should monitor SPOR systems to ensure data synchronization.",
+  "This is a valuable opportunity for companies submitting applications to the EU to stay updated on common data management pitfalls."
+ ],
+ "source_excerpt": "Q&A clinic on Substance, Organisation, Referentials Management Services - March 2027 Event Human Data on medicines Add to calendar Google Calendar Apple Calendar Office365 Calendar Outlook Calendar Yahoo Calendar The original event time is: Wednesday, March 10, 2027 - 09:30 - 10:00 Amsterdam time (CET) Date Wednesday, 10 March 2027 , 09:30 - 10:00 Amsterdam time (CET) Location Online Event summary The EMA's regulatory data management services team is available in this Q&A session to answer your questions regarding the Substance, Organisation, Referentials Management Services. If you have any questions on XEVMPD or Product Management Service (PMS), note that dedicated Q&A clinics are also available. A video recording is made available after the event. Registration To participate in the webinar, please register via the Webex link: Q&A Clinic on Substance, Organisation, Referentials (S,O,R) management services Related content Substance, product, organisation and referential (SPOR) master data Share this page"
+}

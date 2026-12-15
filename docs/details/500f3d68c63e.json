@@ -1,0 +1,52 @@
+{
+ "background_vi": "FDA định kỳ cập nhật các văn bản hướng dẫn để phản ánh tư duy hiện tại về các vấn đề kỹ thuật và quản lý dược phẩm. Các văn bản này cung cấp khung hướng dẫn cho nhà sản xuất và đơn vị đăng ký nhằm đảm bảo tuân thủ các quy định hiện hành và tiêu chuẩn quốc tế (ICH). Việc cập nhật liên tục là cần thiết để đối phó với sự thay đổi trong công nghệ sản xuất và phương pháp đánh giá khoa học.",
+ "background_en": "The FDA periodically updates its guidance documents to reflect current thinking on pharmaceutical technical and regulatory matters. These documents provide a framework for manufacturers and applicants to ensure compliance with current regulations and ICH international standards. Continuous updates are essential to address shifts in manufacturing technology and scientific evaluation methods.",
+ "details_vi": [
+  "Văn bản bao gồm danh mục các hướng dẫn từ tháng 01/2026 đến tháng 12/2026, phân loại theo các nhóm: Chất lượng (CMC), Thử nghiệm lâm sàng, Thuốc Generic, Sinh học tương tự và Kỹ thuật kỹ thuật số.",
+  "Đối với lĩnh vực CMC, FDA đã ban hành các dự thảo liên quan đến độ ổn định của hoạt chất, thành phẩm và yêu cầu cho hệ thống bao bì.",
+  "Trong lĩnh vực thuốc Generic, các hướng dẫn tập trung vào đánh giá tương đương điều trị, các nghiên cứu tính kích ứng cho hệ thống dẫn thuốc tại chỗ (transdermal) và quy trình nộp hồ sơ ANDA.",
+  "Về thử nghiệm lâm sàng, các hướng dẫn ICH E6(R3) Annex 2 đã được hoàn thiện, bên cạnh các tài liệu mới về sử dụng dữ liệu thế giới thực trong nghiên cứu an toàn.",
+  "Đối với sinh học tương tự, các Q&A về phát triển sản phẩm sinh học tương tự và thay đổi quy trình sản xuất sau phê duyệt đã được cập nhật hoặc ban hành chính thức.",
+  "Danh sách cũng bao gồm các hướng dẫn về quản lý báo cáo an toàn điện tử (E2B(R3)) và các tiêu chuẩn về dữ liệu nộp hồ sơ trong các thử nghiệm lâm sàng."
+ ],
+ "details_en": [
+  "The document contains a list of guidance documents from January 2026 to December 2026, categorized by areas: Quality (CMC), Clinical Trials, Generic Drugs, Biosimilars, and Technical Specifications.",
+  "Regarding CMC, the FDA has issued drafts regarding stability considerations for drug substances, drug products, and labeling for container closure systems.",
+  "In the generic drug sector, guidance focuses on therapeutic equivalence evaluation, irritation/sensitization assessment for transdermal systems, and requirements for ANDA or 505(b)(2) submissions.",
+  "For clinical trials, the ICH E6(R3) Annex 2 guidance has been finalized, alongside new documents regarding the use of real-world data in safety studies.",
+  "For biosimilars, Q&As on biosimilar development and post-approval manufacturing changes have been either finalized or updated.",
+  "The list also includes guidance on electronic safety report management (E2B(R3)) and standards for clinical trial data submissions."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất thuốc, đơn vị phát triển thuốc sinh học/biosimilar, và các tổ chức thực hiện thử nghiệm lâm sàng chịu tác động trực tiếp trong việc cập nhật quy trình và hồ sơ đăng ký theo các tiêu chuẩn mới này.",
+ "affected_en": "Pharmaceutical companies, drug manufacturers, biosimilar developers, and clinical research organizations are directly affected, as they must update their processes and registration dossiers to align with these new standards.",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "Ban hành dự thảo hướng dẫn về độ ổn định của dược chất và thành phẩm.",
+   "event_en": "Issued draft guidance on stability for drug substances and products."
+  },
+  {
+   "date": "2026-12-03",
+   "event_vi": "Ban hành chính thức hướng dẫn ICH E6(R3) về GCP.",
+   "event_en": "Finalized ICH E6(R3) Good Clinical Practice guidance."
+  },
+  {
+   "date": "2026-05-21",
+   "event_vi": "Ban hành chính thức hướng dẫn ICH M11.",
+   "event_en": "Finalized ICH M11 guidance."
+  }
+ ],
+ "implications_vi": [
+  "Các chuyên viên đăng ký tại Việt Nam nên rà soát lại các hồ sơ đang chuẩn bị để đảm bảo cập nhật các yêu cầu mới từ các hướng dẫn FDA (đặc biệt là ICH).",
+  "DAV thường xuyên tham chiếu các hướng dẫn của FDA trong việc xem xét hồ sơ đăng ký thuốc mới hoặc thay đổi, bổ sung (variation).",
+  "Cần chú trọng đặc biệt đến các hướng dẫn mới về CMC và tương đương điều trị để tránh các yêu cầu giải trình bổ sung từ phía cơ quan quản lý.",
+  "Theo dõi sát sao trạng thái của các tài liệu từ 'Draft' sang 'Final' để kịp thời điều chỉnh chiến lược đăng ký."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals in Vietnam should review ongoing dossiers to ensure compliance with the latest FDA and ICH guidance requirements.",
+  "The Drug Administration of Vietnam (DAV) often references FDA guidance when reviewing applications for new drug registrations or variations.",
+  "Pay close attention to new guidance on CMC and therapeutic equivalence to avoid requests for additional data or clarifications from regulatory authorities.",
+  "Closely monitor the status of documents transitioning from 'Draft' to 'Final' to adjust registration strategies accordingly."
+ ],
+ "source_excerpt": "Below is a sortable list of the most recently added Guidance Documents. You can sort alphabetically by: Category/Subject Area; Guidance Title; Guidance Type (Draft or Final) and also sort by the Date the Guidance was issued. Topic Guidance Status Date Pharmaceutical Quality; Chemistry, Manufacturing, and Controls (CMC) Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements Draft 12/16/2026 Electronic Submissions Providing Submissions in Electronic Format — Postmarketing Safety Reports Draft 12/7/2026 ICH-Efficacy E6(R3) Good Clinical Practice: Annex 2 Final 12/3/2026 Over-the-Counter Drugs Over-the-Counter Monograph Order Requests: Format and Content Final 11/25/2026 Testing Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus Final 11/3/2026 ICH-Efficacy, ICH-Safety E14 and S7B Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential--Questions and Answers (R1) Final 10/30/2026 Combination Products Essential Drug Delivery Performance Characteristics for Devices Intended to Deliver Drugs and Biological Products Draft 10/29/2026 Technical Specifications Submitting Clinical Trial Data to Evaluate the Ability to Operate a Motor Vehicle Final 10/20/2026 Labeling Regulatory Considerations for Prescription Drug Use-Related Software Final 10/20/2026 Biosimilars Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers Final 10/9/2026 ICH-Efficacy E2B(R3) Electronic Transmission of Individual Case Safety Reports Implementation Guide — Data Elements and Message Specification; and Appendix to the Implementation Guide — Backwards and Forwards Compatibility Final 10/1/2026 Compounding Temporary Policies for Compounding Certain Starter Parenteral Nutrition Drug Products for Neonates Final 9/4/2026 Clinical Pharmacology Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosing and Labeling Draft 9/2/2026 Generic Drugs, Drug Competition Action Plan Evaluation of Therapeutic Equivalence Final 8/24/2026 Generic Drugs, Drug Competition Action Plan Determining Whether to Submit an ANDA or a 505(b)(2) Application Draft 8/18/2026 Pharmaceutical Quality; Chemistry, Manufacturing, and Controls (CMC) Container Closure Systems for Human Drugs and Biological Products Draft 8/14/2026 Generic Drugs, Drug Competition Action Plan Assessing the Irritation and Sensitization …"
+}

@@ -1,0 +1,43 @@
+{
+ "background_vi": "Việc hài hòa hóa các chuyên luận dược điển giữa các cơ quan quản lý (PMDA, USP, EP) thông qua nhóm PDG nhằm giảm thiểu gánh nặng thử nghiệm và tạo điều kiện cho việc lưu thông dược phẩm quốc tế. Dữ liệu này cập nhật tình trạng áp dụng các tiêu chuẩn hài hòa hóa vào Dược điển Nhật Bản (JP), đảm bảo tính thống nhất trong kiểm tra chất lượng tá dược.",
+ "background_en": "The harmonization of pharmacopoeial monographs between regulatory bodies (PMDA, USP, EP) through the PDG aims to reduce testing burdens and facilitate international pharmaceutical circulation. This data updates the status of implementing harmonized standards into the Japanese Pharmacopoeia (JP), ensuring consistency in excipient quality control.",
+ "details_vi": [
+  "PMDA duy trì bảng tổng hợp các chuyên luận tá dược đã được hài hòa hóa, bao gồm thông tin về các thuộc tính đã hài hòa và các yêu cầu địa phương.",
+  "Đối với mỗi chuyên luận (ví dụ: Ethanol E-01, Benzyl Alcohol E-03), bảng theo dõi liệt kê mã số hài hòa, ngày ký kết PDG và ngày bắt đầu áp dụng chính thức trong JP.",
+  "Kể từ sự kiện ngày 22/12/2020, PMDA cam kết tính minh bạch bằng cách công bố toàn văn các tài liệu hài hòa thay vì chỉ các phiếu xác nhận (cover sheets).",
+  "Dữ liệu cập nhật mới nhất cho thấy nhiều chuyên luận đã có các bản đính chính về phiếu xác nhận (ví dụ: E-06 Anhydrous Dibasic Calcium Phosphate) được cập nhật vào năm 2023 và 2026.",
+  "Việc thực hiện các tiêu chuẩn này được thực hiện thông qua các ấn bản chính thức hoặc các phụ lục của Dược điển Nhật Bản."
+ ],
+ "details_en": [
+  "PMDA maintains a summary table of harmonized excipient monographs, including information on harmonized attributes and local requirements.",
+  "For each monograph (e.g., Ethanol E-01, Benzyl Alcohol E-03), the tracking table lists the harmonization number, PDG sign-off date, and the official implementation date in JP.",
+  "Since the December 22, 2020 event, PMDA has committed to transparency by publishing the full text of harmonized documents in addition to the sign-off cover sheets.",
+  "The latest data update shows that many monographs have had corrections to their sign-off sheets (e.g., E-06 Anhydrous Dibasic Calcium Phosphate) updated in 2023 and 2026.",
+  "The implementation of these standards is conducted through official editions or supplements of the Japanese Pharmacopoeia."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất và xuất khẩu tá dược vào thị trường Nhật Bản, cũng như các đơn vị kiểm nghiệm chất lượng cần tuân thủ các tiêu chuẩn đã được hài hòa hóa trong hồ sơ đăng ký và kiểm tra chất lượng.",
+ "affected_en": "Manufacturers and exporters of excipients to the Japanese market, as well as quality control laboratories, need to adhere to the harmonized standards in regulatory filings and quality testing.",
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "event_vi": "Ngày dữ liệu được cập nhật mới nhất cho các chuyên luận tá dược.",
+   "event_en": "Date of the latest data update for excipient monographs."
+  },
+  {
+   "date": "2026-09-03",
+   "event_vi": "Ngày ký xác nhận mới nhất cho phiên bản 4 của phiếu xác nhận đối với E-06.",
+   "event_en": "Latest sign-off date for version 4 of the sign-off cover sheet for E-06."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát các tiêu chuẩn tá dược trong hồ sơ đăng ký thuốc tại Nhật Bản để đảm bảo khớp với các phiên bản hài hòa hóa mới nhất.",
+  "Theo dõi các cập nhật đính chính (corrigenda) trên trang web của PMDA đối với các chuyên luận tá dược đang sử dụng.",
+  "Các đơn vị kiểm nghiệm nên ưu tiên áp dụng các phương pháp thử nghiệm đã được hài hòa hóa theo PDG để thuận lợi cho việc công nhận kết quả giữa các thị trường."
+ ],
+ "implications_en": [
+  "Review excipient standards in drug registration files for the Japanese market to ensure alignment with the latest harmonized versions.",
+  "Monitor for corrigenda updates on the PMDA website for excipient monographs currently in use.",
+  "Testing laboratories should prioritize using PDG-harmonized test methods to facilitate mutual acceptance of results across markets."
+ ],
+ "source_excerpt": "Pharmacopoeial Discussion Group Meeting Meeting Highlights 6 November 2020 Video Teleconference Host by the USP 1. Harmonisation Topics Signed off Due to the COVID-19 pandemic, individual work program sign-offs were handled by correspondence after the videoconference. As ever committed to transparency, the PDG has published the full signed-off texts on each pharmacopoeia’s website (link: general chapters, monographs). 1.1. Revised General Chapter 1.1.1. G-14 X-Ray Powder Diffraction (Rev.1) (EP) The PDG agreed to sign off on this text which had been revised to bring it up to date and to make it more scientifically rigorous. 1.2. Revised Excipient Monograph 1.2.1. E-09 Croscarmellose Sodium (Rev. 1) (USP) The PDG agreed to sign off on this text, which had been revised to include a new Identification (ID) test by Infrared (IR) spectroscopy, delete a non- specific ID test and replace the original flame test for sodium ID with a wet chemistry test using potassium pyroantimonate. 1.2.2. Other Monographs The PDG agreed to sign off on correction of 7 excipient monographs and to amend sign-off coversheets for 2 excipient monographs to correct errors in harmonised texts or to reflect the different local texts as follows. E-03 Benzyl Alcohol (Rev. 2, Corr. 2) (EP) E-25 Magnesium Stearate (Correction of Sign-off Coversheet) (USP) E-27 Methyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-31 Polysorbate 80 (Correction of Sign-off Coversheet) (EP) E-38 Sodium Chloride (Rev. 3, Corr. 2) (EP) E-43 Wheat Starch (Rev. 3, Corr. 1) (EP) E-48 Ethyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-49 Propyl Parahydroxybenzoate (Rev.1, Corr. 2) (EP) E-50 Butyl Parahydroxybenzoate (Rev.1, Corr. 1) (EP) 2. Maintenance of ICH Q4B annexes and engagement of the pharmacopoeias of the countries/regions of non-founding ICH Regulatory Members As host of the next PDG meeting, the European Pharmacopoeia (Ph. Eur.) summarised the latest information on this project which aims to achieve broader interchangeability between pharmacopoeial methods in different pharmacopoeias, including those published by non-founding and non-standing ICH Regulatory Members. It was noted that feedback had been received indicating that ICH would be disposed to agree to the proposed pilot at the upcoming ICH Management Committee and Assembly meetings on 18 November 2020. The PDG had agreed to present slides prepared by the Ph. Eur. at the next ICH Assembly meeting. Post meeting note: Following this meeting, the Ph. Eur. …"
+}
