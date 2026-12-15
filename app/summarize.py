@@ -26,7 +26,7 @@ DEEP_CHARS = 20000   # trang tin: đọc nhiều hơn khi viết bài chi tiết
 EXCERPT_CHARS = 2500  # đoạn trích văn bản gốc hiển thị ở trang chi tiết
 DOC_CHARS = 60000
 # ^ khoảng 15 nghìn token, đủ cho phần lớn guideline (phần đầu + các mục chính)
-TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", 22 * 60))  # giây; dừng sớm để lượt chạy luôn kịp lưu kết quả
+TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", 28 * 60))  # giây; dừng sớm để lượt chạy luôn kịp lưu kết quả
 
 CATEGORIES = [
     "Guideline/Guidance mới", "Dự thảo lấy ý kiến", "Phê duyệt thuốc mới",
@@ -166,7 +166,7 @@ def fetch_text(url: str, limit: int, want_document: bool = False) -> tuple[str, 
                 except Exception:
                     pass
                 break
-    return page[:limit if want_document else PAGE_CHARS], url
+    return page[:limit], url
 
 
 # ---------- gọi AI ----------
