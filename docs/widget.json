@@ -1,56 +1,6 @@
 {
- "updated_at": "2026-12-16T15:49:00+00:00",
+ "updated_at": "2026-12-16T16:35:16+00:00",
  "items": [
-  {
-   "id": "488a28d90c93",
-   "agency": "Tổng hợp",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "FDA officials discuss efforts to boost domestic…",
-   "brief": "",
-   "summary": "",
-   "importance": 1
-  },
-  {
-   "id": "cfd2b4fd3209",
-   "agency": "Tổng hợp",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-15",
-   "title": "Recon: FDA approves Novartis’ Khondaya for…",
-   "brief": "",
-   "summary": "",
-   "importance": 1
-  },
-  {
-   "id": "ab18c7bd6bad",
-   "agency": "EMA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-15",
-   "title": "Ý kiến của CHMP về quy trình tham vấn đối với các…",
-   "brief": "",
-   "summary": "",
-   "importance": 3
-  },
-  {
-   "id": "6a015230c6ec",
-   "agency": "EMA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-15",
-   "title": "Thông tin khoa học và các bước thực hiện đối với…",
-   "brief": "",
-   "summary": "Tài liệu từ EMA cung cấp thông tin về các bước xử lý thủ tục và kết quả khoa học cho sản phẩm Irvine Scientific Reproductive Media sau tham vấn ban đầu.",
-   "importance": 2
-  },
-  {
-   "id": "2056734755ce",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "FDA Grand Rounds - Real-World Evidence Series…",
-   "brief": "",
-   "summary": "",
-   "importance": 1
-  },
   {
    "id": "5d405d0b83ab",
    "agency": "MHRA",
@@ -58,7 +8,7 @@
    "date": "2026-12-15",
    "title": "MHRA công bố kế hoạch kinh doanh giai đoạn 2026-2027",
    "brief": "Thúc đẩy quy định lấy người bệnh làm trung tâm.",
-   "summary": "",
+   "summary": "MHRA đã ban hành kế hoạch kinh doanh cho năm tài chính 2026-2027, định hướng thực hiện chiến lược 2030 với trọng tâm là ứng dụng công nghệ mới như AI, tăng cường an toàn người bệnh và hiện đại hóa…",
    "importance": 2
   },
   {
@@ -68,7 +18,7 @@
    "date": "2026-12-15",
    "title": "Đề xuất sửa đổi danh mục hoạt chất dạng rời (Bulk…",
    "brief": "",
-   "summary": "",
+   "summary": "FDA đề xuất sửa đổi danh mục các hoạt chất dạng rời (503A Bulks List) được phép sử dụng trong pha chế thuốc theo Mục 503A của Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act).",
    "importance": 3
   },
   {
@@ -128,7 +78,7 @@
    "date": "2026-12-15",
    "title": "Báo cáo JIACRA V: Tầm quan trọng của việc giảm sử…",
    "brief": "Tiêu thụ kháng sinh ở động vật thực phẩm giảm 45% (2015-2024).",
-   "summary": "",
+   "summary": "Báo cáo chung lần thứ 5 (JIACRA V) từ EMA, ECDC, EFSA và EEA chỉ ra mối liên hệ trực tiếp giữa việc giảm tiêu thụ kháng sinh ở động vật chăn nuôi và giảm tình trạng kháng kháng sinh (AMR).",
    "importance": 2
   },
   {
@@ -148,7 +98,7 @@
    "date": "2026-12-15",
    "title": "Phiên hỏi đáp (Q&A) về dịch vụ quản lý chất, tổ…",
    "brief": "Sự kiện tập trung vào các dịch vụ quản lý dữ liệu chính (SPOR).",
-   "summary": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) tổ chức phiên hỏi đáp trực tuyến về các dịch vụ quản lý dữ liệu chính (SPOR) bao gồm Substance, Organisation và Referentials Management Services.",
    "importance": 1
   },
   {
@@ -178,7 +128,7 @@
    "date": "2026-12-15",
    "title": "FDA phê duyệt thuốc điều trị bệnh Sjögren nặng",
    "brief": "Khondaya là phương pháp điều trị sinh học đầu tiên cho bệnh này.",
-   "summary": "FDA đã phê duyệt Khondaya (ianalumab-bdux) là thuốc đầu tiên điều trị cho người lớn mắc bệnh Sjögren nặng.",
+   "summary": "FDA đã phê duyệt Khondaya (ianalumab-bdux) là thuốc đầu tiên điều trị cho người lớn mắc bệnh Sjögren nặng. Thuốc hoạt động bằng cách làm giảm các tế bào miễn dịch B gây viêm và tổn thương mô.",
    "importance": 3
   },
   {
@@ -208,7 +158,7 @@
    "date": "2026-12-15",
    "title": "Cập nhật yêu cầu và biểu mẫu nộp ANDA của FDA",
    "brief": "Bắt buộc nộp hồ sơ ở định dạng eCTD.",
-   "summary": "",
+   "summary": "FDA cập nhật thông tin về quy trình nộp Hồ sơ đăng ký thuốc generic (ANDA), bao gồm các biểu mẫu yêu cầu, định dạng eCTD bắt buộc và các bảng tóm tắt dữ liệu tương đương sinh học mới.",
    "importance": 2
   },
   {
@@ -248,7 +198,7 @@
    "date": "2026-12-14",
    "title": "Quy định mới về thiết bị y tế tại Anh nhằm tăng…",
    "brief": "Cơ chế công nhận kết quả từ các cơ quan quản lý quốc tế (Úc, Canada, Mỹ).",
-   "summary": "",
+   "summary": "Chính phủ Anh đã trình dự thảo quy định mới về thiết bị y tế lên Quốc hội nhằm thắt chặt yêu cầu an toàn, cải thiện khả năng truy xuất nguồn gốc (thông qua UDI) và cung cấp thông tin rõ ràng hơn cho…",
    "importance": 3
   },
   {
@@ -268,7 +218,7 @@
    "date": "2026-12-14",
    "title": "Cập nhật hướng dẫn tư vấn khoa học của MHRA",
    "brief": "Bắt buộc nộp briefing book và danh mục câu hỏi tại thời điểm đăng ký.",
-   "summary": "",
+   "summary": "MHRA cập nhật quy trình tư vấn khoa học, yêu cầu tổ chức nộp danh mục câu hỏi và tài liệu tóm tắt (briefing book) ngay tại thời điểm yêu cầu để tối ưu hóa quá trình xử lý.",
    "importance": 2
   },
   {
@@ -318,7 +268,7 @@
    "date": "2026-12-14",
    "title": "Phiên hỏi đáp (Q&A Clinic) về Giao diện người dùng…",
    "brief": "Sự kiện diễn ra trực tuyến từ 09:30 đến 10:30 (giờ CET) ngày 23/03/2027.",
-   "summary": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) thông báo tổ chức phiên hỏi đáp trực tuyến vào ngày 23/03/2027 liên quan đến Giao diện người dùng (PUI) và Giao diện lập trình ứng dụng (API) của Dịch vụ quản…",
    "importance": 1
   },
   {
@@ -328,7 +278,7 @@
    "date": "2026-12-14",
    "title": "Phiên hỏi đáp PMS về Giao diện người dùng sản phẩm…",
    "brief": "Phiên hỏi đáp kế tiếp sau sự kiện này được lên lịch vào ngày 23/03/2027.",
-   "summary": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) thông báo tổ chức phiên hỏi đáp trực tuyến về Dịch vụ Quản lý Sản phẩm (PMS), tập trung vào Giao diện người dùng sản phẩm (PUI) và Giao diện lập trình ứng…",
    "importance": 1
   },
   {
@@ -338,7 +288,7 @@
    "date": "2026-12-14",
    "title": "Phiên giải đáp Q&A về Giao diện người dùng Sản…",
    "brief": "",
-   "summary": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) thông báo tổ chức phiên giải đáp thắc mắc (Q&A clinic) trực tuyến về Giao diện người dùng Sản phẩm (PUI) và Giao diện lập trình ứng dụng (API) thuộc Dịch vụ…",
    "importance": 1
   },
   {
@@ -348,7 +298,7 @@
    "date": "2026-12-14",
    "title": "Phiên hỏi đáp (Q&A Clinic) về PMS: Giao diện người…",
    "brief": "Phiên hỏi đáp PMS tiếp theo được lên kế hoạch tổ chức vào ngày 18/02/2027.",
-   "summary": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) thông báo tổ chức phiên hỏi đáp trực tuyến về Dịch vụ Quản lý Sản phẩm (PMS), tập trung vào Giao diện người dùng sản phẩm (PUI) và Giao diện lập trình ứng…",
    "importance": 1
   },
   {
@@ -378,7 +328,7 @@
    "date": "2026-12-14",
    "title": "FDA cập nhật Kế hoạch Hành động Cạnh tranh Thuốc…",
    "brief": "",
-   "summary": "FDA cập nhật Kế hoạch Hành động Cạnh tranh Thuốc nhằm hạn chế các thủ thuật từ các công ty biệt dược gốc gây chậm trễ phê duyệt thuốc generic và kéo dài độc quyền.",
+   "summary": "Cập nhật MAPP 5240.3 Rev 7 (tháng 12/2026) về thứ tự ưu tiên thẩm định hồ sơ ANDA và hồ sơ bổ sung.",
    "importance": 2
   },
   {
@@ -408,7 +358,7 @@
    "date": "2026-12-14",
    "title": "Hội thảo trực tuyến của FDA OTP về Hướng dẫn: Đảm…",
    "brief": "",
-   "summary": "",
+   "summary": "Văn phòng Sản phẩm Điều trị (OTP) thuộc Cục Đánh giá và Nghiên cứu Sinh học (CBER) của FDA đã tổ chức hội thảo trực tuyến vào ngày 10/12/2026 để thảo luận về hướng dẫn vừa hoàn thiện mang tên…",
    "importance": 2
   },
   {
@@ -418,7 +368,7 @@
    "date": "2026-12-14",
    "title": "FDA lấy ý kiến công chúng về biểu mẫu báo cáo tiêu…",
    "brief": "Áp dụng cho các dự án y tế công cộng và thỏa thuận tài trợ liên bang.",
-   "summary": "",
+   "summary": "FDA thông báo lấy ý kiến công chúng về việc đề xuất thu thập thông tin liên quan đến các biểu mẫu báo cáo tiêu chuẩn cho các dự án và thỏa thuận y tế công cộng do FDA tài trợ liên bang theo Đạo luật…",
    "importance": 1
   },
   {
@@ -428,7 +378,7 @@
    "date": "2026-12-14",
    "title": "FDA trình Văn phòng Quản lý và Ngân sách xem xét…",
    "brief": "Liên quan đến quy trình khai báo và nhập khẩu điện tử.",
-   "summary": "",
+   "summary": "FDA thông báo đã trình một đề xuất thu thập thông tin về nhập khẩu và khai báo nhập khẩu điện tử lên Văn phòng Quản lý và Ngân sách (OMB) để xem xét và phê duyệt theo Đạo luật Giảm thiểu Giấy tờ năm…",
    "importance": 1
   },
   {
@@ -588,7 +538,7 @@
    "date": "2026-12-13",
    "title": "Hướng dẫn về thủ tục Hồ sơ tổng quan dược chất…",
    "brief": "Bảo vệ thông tin sở hữu trí tuệ của nhà sản xuất API.",
-   "summary": "",
+   "summary": "Tài liệu này cung cấp hướng dẫn về thủ tục Hồ sơ tổng quan dược chất (APIMF) nhằm bảo vệ sở hữu trí tuệ của nhà sản xuất API trong khi vẫn đảm bảo đơn vị nộp hồ sơ chịu trách nhiệm về chất lượng sản…",
    "importance": 2
   },
   {
@@ -599,6 +549,56 @@
    "title": "Hướng dẫn nộp hồ sơ thuốc thành phẩm đa nguồn…",
    "brief": "Áp dụng định dạng Common Technical Document - Quality (M4Q) của ICH.",
    "summary": "Tài liệu đưa ra các khuyến nghị về thông tin chất lượng đối với dược chất (API) và thuốc thành phẩm (FPP) để hỗ trợ hồ sơ sản phẩm (PD) nộp cho WHO.",
+   "importance": 2
+  },
+  {
+   "id": "87686a4a6d3b",
+   "agency": "WHO",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-13",
+   "title": "Hướng dẫn nộp tài liệu tiền thẩm định thuốc thành…",
+   "brief": "Áp dụng cho cả thuốc phát minh và thuốc generic được phê duyệt bởi SRA.",
+   "summary": "Hướng dẫn này áp dụng cho cả thuốc phát minh (innovator) và thuốc đa nguồn (generic) được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA).",
+   "importance": 2
+  },
+  {
+   "id": "1da8e4797e38",
+   "agency": "WHO",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-13",
+   "title": "Yêu cầu nộp dữ liệu độ ổn định cho sản phẩm đã…",
+   "brief": "Yêu cầu dữ liệu độ ổn định vùng khí hậu IVb",
+   "summary": "Hướng dẫn yêu cầu nhà sản xuất nộp dữ liệu độ ổn định (bao gồm dữ liệu vùng khí hậu IVb) khi nộp hồ sơ tiền thẩm định cho các thuốc đã được các cơ quan quản lý nghiêm ngặt (SRA) phê duyệt.",
+   "importance": 3
+  },
+  {
+   "id": "1fa17c206eb9",
+   "agency": "WHO",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-13",
+   "title": "Làm rõ về tổ chức quản lý nghiêm ngặt áp dụng cho…",
+   "brief": "",
+   "summary": "Văn bản này được Tổ chức Y tế Thế giới (WHO) ban hành nhằm làm rõ lại định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA).",
+   "importance": 2
+  },
+  {
+   "id": "32781c4952a2",
+   "agency": "WHO",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-13",
+   "title": "Hướng dẫn các thay đổi đối với sản phẩm đã được…",
+   "brief": "Phân loại các hình thức thay đổi như thông báo, thay đổi nhỏ và thay đổi lớn.",
+   "summary": "Tài liệu quy định các loại hình báo cáo thay đổi, điều kiện và tài liệu cần thiết đối với các thay đổi về hành chính và chất lượng (dược chất và thuốc thành phẩm) cho các sản phẩm đã được WHO tiền…",
+   "importance": 2
+  },
+  {
+   "id": "3ec0cf247e60",
+   "agency": "WHO",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-13",
+   "title": "Thủ tục đánh giá tính chấp nhận về nguyên tắc đối…",
+   "brief": "Hỗ trợ đánh giá chất lượng API cho các cơ quan quản lý và mua sắm.",
+   "summary": "Thủ tục này hỗ trợ các cơ quan Liên Hợp Quốc và cơ quan quản lý dược quốc gia (NMRA) trong việc đánh giá chất lượng các hoạt chất (API) đáp ứng tiêu chuẩn chất lượng của WHO nhằm giảm thiểu rủi ro…",
    "importance": 2
   }
  ]
