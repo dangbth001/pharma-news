@@ -70,6 +70,13 @@ def export_details(items: list[dict]) -> list[dict]:
 WIDGET_ITEMS = 60
 
 
+def clip(text: str, n: int) -> str:
+    """Cắt tiêu đề dài tại ranh giới từ cho widget (chạm vào tin để xem tiêu đề đầy đủ trên web)."""
+    if len(text) <= n:
+        return text
+    return re.sub(r"\s+\S*$", "", text[: n - 1]).rstrip(" ,.;:-–") + "…"
+
+
 def widget_feed(items: list[dict], removed: set) -> dict:
     """docs/widget.json: bản gọn (vài chục KB) cho widget iPhone, vì data.json quá lớn để widget tải."""
     out = []
@@ -79,9 +86,10 @@ def widget_feed(items: list[dict], removed: set) -> dict:
         summary = (it.get("summary_vi") or it.get("excerpt") or "").strip()
         if len(summary) > 240:
             summary = summary[:237].rsplit(" ", 1)[0] + "…"
+        title = (it.get("title_vi") or it["title"]).strip()
         out.append({"id": it["id"], "agency": it.get("agency", ""), "category": it.get("category", ""),
                     "date": it.get("published") or it["first_seen"][:10],
-                    "title": it.get("title_vi") or it["title"], "summary": summary,
+                    "title": clip(title, 52), "summary": summary,
                     "importance": it.get("importance", 0)})
         if len(out) >= WIDGET_ITEMS:
             break
