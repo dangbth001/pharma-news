@@ -441,7 +441,7 @@ function closeDetail() {
   if (openedFromList) { openedFromList = false; history.back(); }
   else { history.replaceState(null, "", location.pathname); showDetail(); }
 }
-window.addEventListener("hashchange", showDetail);
+window.addEventListener("hashchange", () => { if (/^#dongbo\?/.test(location.hash)) { if (DATA.items.length) applyWidgetSync(); } else showDetail(); });
 
 function render() {
   const since = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10);
@@ -519,6 +519,22 @@ function toggleHidden(id, hide, quiet) {
   hide ? HIDDEN.add(id) : HIDDEN.delete(id);
   saveHidden(); render();
   if (!quiet) toast(hide ? "Đã ẩn 1 tin" : "Đã bỏ ẩn 1 tin", () => toggleHidden(id, !hide, true));
+}
+
+// Widget iPhone: nút "Đồng bộ" mở #dongbo?xoa=id1,id2 để xóa trên trang các tin đã xóa trong widget.
+// Admin (có token trong trình duyệt này): xóa cho mọi người. Không có token: chỉ ẩn trên máy này.
+function applyWidgetSync() {
+  const m = location.hash.match(/^#dongbo\?(.*)$/);
+  if (!m) return;
+  history.replaceState(null, "", location.pathname);
+  const ids = (new URLSearchParams(m[1]).get("xoa") || "").split(",").filter(id => id in byId && !isHidden(id));
+  if (TOKEN) { for (const id of ids) { REMOVED.add(id); PENDING[id] = true; } savePending(); if (ids.length) flushRemoved(); }
+  else { for (const id of ids) HIDDEN.add(id); saveHidden(); }
+  render();
+  toast(!ids.length ? "Các tin từ widget đã được xóa trước đó"
+    : TOKEN ? `Đã xóa ${ids.length} tin từ widget khỏi trang`
+    : `Đã ẩn ${ids.length} tin trên máy này. Muốn xóa cho mọi người, bật Quản trị trong trình duyệt này rồi bấm Đồng bộ lại trên widget`,
+    () => ids.forEach(id => toggleHidden(id, false, true)));
 }
 
 let toastTimer;
@@ -622,6 +638,7 @@ Promise.all([fetch("data.json", { cache: "no-store" }).then(r => r.json()), load
   refreshSaved();
   buildControls(); renderStatus(); render(); showDetail();
   if (TOKEN && Object.keys(PENDING).length) flushRemoved();
+  applyWidgetSync();
 }).catch(e => { document.getElementById("updated").textContent = "Không tải được dữ liệu: " + e; });
 document.getElementById("back").onclick = closeDetail;
 document.getElementById("hidbtn").onclick = () => { view = view === "hidden" ? "all" : "hidden"; render(); scrollTo(0, 0); };

@@ -67,6 +67,35 @@ def export_details(items: list[dict]) -> list[dict]:
     return slim
 
 
+WIDGET_ITEMS = 60
+
+
+def clip(text: str, n: int) -> str:
+    """Cắt tiêu đề dài tại ranh giới từ cho widget (chạm vào tin để xem tiêu đề đầy đủ trên web)."""
+    if len(text) <= n:
+        return text
+    return re.sub(r"\s+\S*$", "", text[: n - 1]).rstrip(" ,.;:-–") + "…"
+
+
+def widget_feed(items: list[dict], removed: set) -> dict:
+    """docs/widget.json: bản gọn (vài chục KB) cho widget iPhone, vì data.json quá lớn để widget tải."""
+    out = []
+    for it in items:
+        if it["id"] in removed or not it.get("is_primary", True):
+            continue
+        summary = (it.get("summary_vi") or it.get("excerpt") or "").strip()
+        if len(summary) > 240:
+            summary = summary[:237].rsplit(" ", 1)[0] + "…"
+        title = (it.get("title_vi") or it["title"]).strip()
+        out.append({"id": it["id"], "agency": it.get("agency", ""), "category": it.get("category", ""),
+                    "date": it.get("published") or it["first_seen"][:10],
+                    "title": clip(title, 52), "summary": summary,
+                    "importance": it.get("importance", 0)})
+        if len(out) >= WIDGET_ITEMS:
+            break
+    return {"updated_at": now_iso(), "items": out}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-summary", action="store_true")
@@ -139,6 +168,7 @@ def main():
     save_json(DATA / "state.json", state)
     save_json(DATA / "status.json", status)
     save_json(DOCS / "data.json", {"meta": meta, "items": export_details(items)})
+    save_json(DOCS / "widget.json", widget_feed(items, removed))
     print(f"Xong: {len(new)} tin mới, tổng {len(items)} tin")
 
 
