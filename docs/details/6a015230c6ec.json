@@ -1,0 +1,34 @@
+{
+ "background_vi": "Đây là tài liệu cập nhật lịch sử vòng đời sản phẩm theo quy trình quản lý của EMA, nhằm ghi nhận các bước thủ tục và kết quả khoa học sau khi hoàn tất giai đoạn tham vấn ban đầu. Thông tin giúp các bên liên quan nắm bắt được các thay đổi lớn về quản lý chất lượng và danh mục sản phẩm.",
+ "background_en": "This document serves as an update to the product lifecycle record under EMA's procedural management systems, documenting procedural steps and scientific outcomes following the initial consultation. The information assists stakeholders in tracking major changes regarding quality management and product portfolio.",
+ "details_vi": [
+  "EMA đã chấp thuận thay đổi mức độ lớn (tương đương Type II) cho sản phẩm Irvine Scientific Reproductive Media, bao gồm việc bổ sung các thiết bị y tế Fast Warm – NX vào danh mục đã được phê duyệt.",
+  "Các thiết bị y tế mới được thêm vào bao gồm các định dạng 20mL (2 chai) và 2mL (6 lọ), trong đó có chứa thành phần thuốc bổ trợ là gentamicin và human serum albumin.",
+  "Thủ tục này cũng chính thức ghi nhận việc chuyển đổi cơ quan thông báo (Notified Body) từ National Standards Authority Of Ireland sang BSI Group The Netherlands B.V.",
+  "Mọi dữ liệu chi tiết về lịch sử vòng đời sản phẩm khác có thể được tra cứu trong phần 'Assessment history' của EPAR trên cổng thông tin EMA."
+ ],
+ "details_en": [
+  "The EMA has approved a major amendment equivalent to a Type II variation for Irvine Scientific Reproductive Media, specifically concerning the inclusion of Fast Warm – NX medical devices.",
+  "The newly added medical devices include 20mL (2 bottles) and 2mL (6 vials) configurations, which contain ancillary medicinal substances, namely gentamicin and human serum albumin.",
+  "The procedure also formally records the transition of the Notified Body from the National Standards Authority Of Ireland to BSI Group The Netherlands B.V.",
+  "Comprehensive details regarding the historical product lifecycle can be found in the 'Assessment history' section of the EPAR on the EMA website."
+ ],
+ "affected_vi": "Các đơn vị phân phối và sử dụng sản phẩm Irvine Scientific Reproductive Media, đặc biệt là các tổ chức y tế sử dụng dòng thiết bị Fast Warm – NX.",
+ "affected_en": "Distributors and users of Irvine Scientific Reproductive Media, particularly medical institutions utilizing the Fast Warm – NX device range.",
+ "timeline": [
+  {
+   "date": "2026-12-10",
+   "event_vi": "Ban hành kết quả ý kiến về thay đổi lớn (Major amendment).",
+   "event_en": "Issuance of the opinion on the major amendment."
+  }
+ ],
+ "implications_vi": [
+  "Cần cập nhật hồ sơ đăng ký lưu hành nếu sản phẩm có sự thay đổi về Notified Body tương tự.",
+  "Kiểm tra lại tài liệu kỹ thuật và tiêu chuẩn chất lượng của các thành phần thuốc bổ trợ (gentamicin, albumin) khi có thay đổi trong thiết bị y tế đi kèm."
+ ],
+ "implications_en": [
+  "Update registration dossiers if the product experiences a similar change in Notified Body.",
+  "Review technical documentation and quality standards for ancillary medicinal substances (gentamicin, albumin) whenever changes occur in the associated medical devices."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 Irvine Scientific Reproductive Media Procedural steps taken and scientific information after the initial consultation* *Due to the Agency`s update of its procedure management systems, an additional document, reflecting the historical lifecycle may be available in the 'Assessment history' section. For the complete product lifecycle procedures, you may need to also refer to EPAR - Procedural steps taken and scientific information after initial consultation (archive). Application number Scope Opinion/ Notification 1 issued on Summary Variation type II / EMA/VR/0000343146 Outcome: - Major changes to an ancillary medicinal substance - Post consultation procedure equivalent to II - Accepted 10/12/2026 Major amendment (equivalent to Type II) to add the Fast Warm – NX medical devices: Catalog No. 90196-20mL: 2 bottles (2 x 20 mL) and Catalog No. 90196-2mL: 6 vials (6 x 2 mL), containing ancillary medicinal substances gentamicin and human serum albumin. In addition, the Notified Body submitting the variation has been changed from National Standards Authority Of Ireland, Ballybrit Business Park, Ballybrit, Galway, H91 NX52, 1 Notifications are issued for type I variations and Article 61(3) notifications (unless part of a group including a type II variation or extension application or a worksharing application). Opinions are issued for all other procedures. Page 2/2 IRELAND to BSI Group The Netherlands B.V., John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands."
+}

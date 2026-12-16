@@ -1,0 +1,44 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) cung cấp hướng dẫn chi tiết giúp chuyên gia y tế và công chúng tra cứu thông tin sản phẩm thuốc. Trang thông tin này tập hợp các tài liệu quan trọng như Tờ hướng dẫn sử dụng cho bệnh nhân (PIL), Đặc tính sản phẩm (SPC) và Báo cáo đánh giá khoa học (PAR).",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) provides detailed guidance on how healthcare professionals and the public can find product information about medicines. This platform compiles essential regulatory documents including patient information leaflets (PILs), summaries of product characteristics (SPCs), and public assessment reports (PARs).",
+ "details_vi": [
+  "MHRA cung cấp dịch vụ tra cứu trực tuyến cho phép tìm kiếm bất kỳ loại thuốc nào để xem chi tiết về SPC, PIL và PAR.",
+  "SPC (Summary of Product Characteristics) mô tả các tính chất của sản phẩm dược phẩm và điều kiện sử dụng, hướng dẫn cách sử dụng và kê đơn cho chuyên gia y tế.",
+  "PIL (Patient Information Leaflet) là tờ hướng dẫn sử dụng có trong mọi hộp thuốc, cung cấp thông tin an toàn cho bệnh nhân dựa trên dữ liệu từ SPC.",
+  "PAR (Public Assessment Report) là báo cáo đánh giá khoa học dựa trên báo cáo thẩm định của MHRA đối với các giấy phép lưu hành mới được cấp sau ngày 30 tháng 10 năm 2005, sau khi đã loại bỏ thông tin bảo mật.",
+  "Danh sách giám sát bổ sung (Additional monitoring) bao gồm các loại thuốc được theo dõi đặc biệt chặt chẽ bởi MHRA, được nhận diện bằng biểu tượng tam giác đen lộn ngược trên nhãn và tờ hướng dẫn.",
+  "Thông thường, thuốc chứa hoạt chất mới hoặc sinh phẩm mới sẽ chịu sự giám sát bổ sung tại thời điểm phê duyệt giấy phép lưu hành và trong 5 năm tiếp theo.",
+  "Sau ngày 1 tháng 1 năm 2025, theo Khung Windsor (Windsor framework), tất cả giấy phép lưu hành tại Anh (PLGB) đã được chuyển đổi thành giấy phép lưu hành toàn Vương quốc Anh mà không đổi số giấy phép.",
+  "MHRA cập nhật thường xuyên danh sách giám sát bổ sung hàng tháng, ví dụ như danh sách cập nhật mới nhất cho tháng 11 năm 2026."
+ ],
+ "details_en": [
+  "The MHRA offers an online search service allowing users to find details on SPCs, PILs, and PARs for any authorized medicine.",
+  "An SPC (Summary of Product Characteristics) outlines a medicinal product's properties and conditions of use, serving as a guide for doctors, nurses, and pharmacists.",
+  "A PIL (Patient Information Leaflet) is included in every medicine pack to provide safe usage information based on the medicine's SPC.",
+  "A PAR (Public Assessment Report) is available for new marketing authorisations granted after October 30, 2005, derived from MHRA assessment reports with confidential data redacted.",
+  "The additional monitoring list contains UK-authorized medicines closely monitored by the MHRA, identified by an inverted black triangle symbol on the package leaflet and SPC.",
+  "Typically, medicines with new active substances or new biologicals are placed under additional monitoring upon marketing authorisation approval for a duration of 5 years.",
+  "Following the implementation of the Windsor framework on January 1, 2025, all existing Great Britain marketing authorisations (PLGBs) were converted to UK-wide marketing authorisations with unchanged MA numbers.",
+  "The MHRA regularly publishes updated monthly additional monitoring lists, such as the UK Additional monitoring list for November 2026."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm có sản phẩm lưu hành tại Vương quốc Anh, chuyên gia y tế, bệnh nhân và các nhà quản lý quy định.",
+ "affected_en": "Pharmaceutical companies with products authorized in the UK, healthcare professionals, patients, and regulatory affairs professionals.",
+ "timeline": [
+  {
+   "date": "2026-12-08",
+   "event_vi": "Thêm danh sách giám sát bổ sung của Vương quốc Anh cho tháng 11 năm 2026.",
+   "event_en": "Added 'UK Additional monitoring list for November 2026'."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi cổng thông tin của MHRA để cập nhật các yêu cầu về nhãn và tờ hướng dẫn sử dụng (PIL/SPC) khi nộp hồ sơ tại thị trường Anh.",
+  "Lưu ý quy định về biểu tượng tam giác đen đối với các hoạt chất mới hoặc sinh phẩm thuộc diện giám sát bổ sung tại Anh.",
+  "Cập nhật các thay đổi liên quan đến Khung Windsor (Windsor framework) đối với số giấy phép lưu hành và quy định phân phối thuốc tại thị trường Anh Quốc."
+ ],
+ "implications_en": [
+  "Monitor the MHRA portal to stay updated on labelling and PIL/SPC requirements when submitting dossiers for the UK market.",
+  "Take note of the black triangle symbol requirements for new active substances or biologicals subject to additional monitoring in the UK.",
+  "Stay informed on changes resulting from the Windsor framework concerning marketing authorisation numbers and product distribution regulations in the UK."
+ ],
+ "source_excerpt": "Guidance Find product information about medicines How to get information including patient information leaflets (PILs), details on how the medicine can be used (SPCs) and scientific reports (PARs). From: Medicines and Healthcare products Regulatory Agency Published: 19 December 2019 Last updated: 8 December 2026 — See all updates Print this page Healthcare professionals and members of the public can use the MHRA products service using the link below to find: the leaflets which are provided with medicines the description of the medicinal product’s properties and how to use it scientific reports about marketing authorisations for medicines Search medicines You can search for any medicine to find details on how the medicine can be used (SPCs), patient information leaflets (PILs), and scientific reports (PARs). SPCs A summary of product characteristics (SPC) is a description of a medicinal product’s properties and the conditions attached to its use. It explains how to use and prescribe a medicine. It is used by healthcare professionals, such as doctors, nurses and pharmacists. PILs Every medicine pack includes a patient information leaflet (PIL), which provides information on using the medicine safely. PILs are based on information in the SPC of the medicine. PARs A public assessment report (PAR) is available for new marketing authorisations granted after 30 October 2005. This is based on the MHRA assessment report with any commercially or personally confidential information removed. We also publish safety public assessment reports Additional monitoring The list of medicines under additional monitoring includes medicines authorised in the UK that are being monitored particularly closely by MHRA. Medicines under additional monitoring have a black inverted triangle displayed in their package leaflet and summary of product characteristics, together with a short sentence explaining what the triangle means. The Commission on Human Medicines (CHM) and the MHRA encourages the reporting via the Yellow Card scheme of all suspected adverse reactions to medicines displaying the black triangle. Typically, medicines containing a new active substance or new biologicals would be subject to additional monitoring at the point of approval of the marketing authorisation and for the next 5 years. After 5 years a medicine would be removed from additional monitoring unless circumstances apply that may necessitate it remaining under additional monitoring (for example, an ongoing …"
+}

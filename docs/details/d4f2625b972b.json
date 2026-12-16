@@ -1,0 +1,56 @@
+{
+ "background_vi": "Với sự phát triển mạnh mẽ của công nghệ thông tin và trí tuệ nhân tạo, ngày càng có nhiều phần mềm y tế được phát triển nhằm chẩn đoán và điều trị bệnh. Đạo luật PMD tại Nhật Bản (có hiệu lực từ tháng 11 năm 2014) đã đưa các phần mềm độc lập vào diện quản lý thiết bị y tế nhằm bảo đảm an toàn cho người bệnh và hài hòa hóa quy định quốc tế. Hướng dẫn này được cập nhật để làm rõ các tiêu chí phân định, giúp doanh nghiệp gia tăng tính dự báo khi phát triển các sản phẩm Phần mềm như một thiết bị y tế (SaMD).",
+ "background_en": "With the rapid advancement of information technology and artificial intelligence, an increasing number of medical software products are being developed for disease diagnosis and treatment. Japan's PMD Act (enforced in November 2014) brought standalone software under medical device regulations to ensure patient safety and align with international harmonization. This guideline has been updated to clarify determination criteria, enhancing predictability for businesses developing Software as a Medical Device (SaMD) products.",
+ "details_vi": [
+  "Văn bản quy định rõ phạm vi áp dụng cho phần mềm đơn lẻ hoặc phần mềm ghi trên phương tiện lưu trữ dùng cho mục đích y tế như chẩn đoán, điều trị hoặc phòng ngừa bệnh.",
+  "Phần mềm có chức năng tương đương thiết bị y tế loại I (Class I) mà không gây nguy hại đến sức khỏe và tính mạng con người sẽ bị loại trừ khỏi phạm vi quản lý của Đạo luật PMD.",
+  "Các sản phẩm có nhiều tính năng sẽ bị quản lý toàn bộ như thiết bị y tế nếu có ít nhất một tính năng nằm trong định nghĩa thiết bị y tế, đòi hỏi phải tách biệt rõ ràng các tính năng phi y tế.",
+  "Các trường hợp điển hình không phải là thiết bị y tế bao gồm phần mềm giải thích cho bệnh nhân, hỗ trợ hành chính bệnh viện (đặt lịch, kế toán) và phần mềm tự ghi nhận dữ liệu sức khỏe cá nhân (đường huyết, nhịp tim) không dùng để chẩn đoán.",
+  "Quy trình đánh giá yêu cầu doanh nghiệp xác định rõ đối tượng sử dụng, mục đích, cấu trúc, phương pháp xử lý dữ liệu và nguồn gốc thuật toán (dựa trên hướng dẫn y khoa chính thống hay thuật toán độc lập).",
+  "Việc phân loại mức độ rủi ro dựa trên nguyên tắc phân loại GHTF áp dụng cho thiết bị y tế chủ động, trong đó các chương trình hỗ trợ chẩn đoán, sàng lọc, hoặc đưa ra quyết định điều trị thường được xếp từ Class II trở lên.",
+  "Các phần mềm hiển thị rủi ro bệnh lý hoặc dự báo nguy cơ phát triển bệnh cho cá nhân cụ thể được xem xét kỹ lưỡng dựa trên các lưu đồ quyết định chuyên biệt.",
+  "Doanh nghiệp không được phép sử dụng các nhãn mác gây nhầm lẫn rằng sản phẩm phi thiết bị y tế hoặc thiết bị loại I là trang thiết bị y tế quản lý cao hơn, đồng thời phải thực hiện các biện pháp truyền thông, giáo dục thích hợp để tránh sử dụng sai mục đích."
+ ],
+ "details_en": [
+  "The document specifies the scope for standalone software or software recorded on storage media intended for medical purposes such as diagnosing, treating, or preventing diseases.",
+  "Software corresponding to Class I medical devices that pose negligible risk to human life and health is excluded from the scope of the PMD Act regulations.",
+  "Products with multiple functions will be regulated entirely as medical devices if at least one function falls within the medical device definition, requiring clear separation of non-medical features.",
+  "Typical non-medical device cases include patient explanation software, hospital administrative support (scheduling, accounting), and personal health logging software (blood pressure, heart rate) without diagnostic purposes.",
+  "The evaluation process requires companies to clearly define target users, intended use, structure, data processing methods, and algorithm origins (whether based on official medical guidelines or independent algorithms).",
+  "Risk level classification is based on GHTF classification rules for active medical devices, where programs supporting diagnosis, screening, or treatment decisions are generally classified as Class II or higher.",
+  "Software displaying pathological risks or disease development predictions for specific individuals is thoroughly evaluated using specialized decision flowcharts.",
+  "Companies are prohibited from using labels that cause confusion that non-medical or Class I products are higher-class medical devices, and must implement appropriate communication and educational measures to prevent misuse."
+ ],
+ "affected_vi": "Các doanh nghiệp phát triển phần mềm y tế (SaMD), nhà sản xuất thiết bị y tế tích hợp phần mềm, các cơ sở y tế và nhà nghiên cứu lâm sàng tại Nhật Bản và quốc tế muốn thương mại hóa sản phẩm phần mềm y tế tại thị trường này.",
+ "affected_en": "Medical software developers (SaMD), medical device manufacturers integrating software, medical institutions, and clinical researchers in Japan and internationally seeking to commercialize software medical products in this market.",
+ "timeline": [
+  {
+   "date": "2014-11-25",
+   "event_vi": "Đạo luật PMD chính thức có hiệu lực, đưa phần mềm thiết bị y tế vào diện quản lý.",
+   "event_en": "The PMD Act officially entered into force, regulating medical device software."
+  },
+  {
+   "date": "2023-03-31",
+   "event_vi": "Ban hành bản sửa đổi một phần của Hướng dẫn về tính tương thích làm thiết bị y tế của chương trình (Thông báo số 0331-1 và 0331-4).",
+   "event_en": "Issuance of the partial revision of the Guideline on Qualification of Software as a Medical Device (Notifications No. 0331-1 and No. 0331-4)."
+  },
+  {
+   "date": "2026-12-07",
+   "event_vi": "PMDA cập nhật trang thông tin và lịch tư vấn về SaMD.",
+   "event_en": "PMDA updated the SaMD information page and consultation schedule."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển phần mềm y tế cần rà soát kỹ mục đích sử dụng và thuật toán của sản phẩm dựa trên các lưu đồ quyết định để xác định chính xác phân loại thiết bị y tế.",
+  "Cần chú ý phân tách rõ các tính năng y tế và phi y tế đối với các phần mềm đa chức năng để tránh vướng mắc pháp lý khi đăng ký lưu hành.",
+  "Đảm bảo nhãn mác, tài liệu quảng cáo và hướng dẫn sử dụng không gây hiểu nhầm về trạng thái pháp lý của phần mềm (ví dụ: gán nhãn thiết bị y tế cho phần mềm chăm sóc sức khỏe thông thường).",
+  "Tận dụng kênh tư vấn toàn diện (Comprehensive Consultation for SaMD) của PMDA và MHLW khi gặp vướng mắc trong việc xác định tính tương thích thiết bị y tế của phần mềm."
+ ],
+ "implications_en": [
+  "Medical software developers should thoroughly review the intended use and algorithms of their products based on decision flowcharts to accurately determine medical device classification.",
+  "Attention must be paid to clearly separating medical and non-medical features in multi-functional software to avoid regulatory hurdles during marketing authorization.",
+  "Ensure that labels, promotional materials, and instructions for use do not mislead regarding the legal status of the software (e.g., mislabeling general wellness software as medical devices).",
+  "Leverage the Comprehensive Consultation for SaMD channel provided by PMDA and MHLW when facing uncertainty in determining the software's medical device qualification."
+ ],
+ "source_excerpt": "薬生機審発 0331 第１号 薬生監麻発 0331 第４号 令 和 ５ 年 ３ 月 31 日 都 道 府 県 各 保健所設置市 衛生主管部（局）長 殿 特 別 区 厚生労働省医薬・生活衛生局医療機器審査管理課長 （ 公 印 省 略 ） 厚生労働省医薬・生活衛生局監視指導・麻薬対策課長 （ 公 印 省 略 ） プログラムの医療機器該当性に関するガイドラインの一部改正について プログラムが医薬品、医療機器等の品質、有効性及び安全性の確保等に関す る法律（昭和 35 年法律第 145 号）における医療機器に該当するか否かについ ては、「プログラムの医療機器該当性に関するガイドラインについて」（令和３ 年３月 31 日付け薬生機審発 0331 第１号・薬生監麻発第 15 号厚生労働省医 薬・生活衛生局医療機器審査管理課長・厚生労働省医薬・生活衛生局監視指導・ 麻薬対策課長連名通知。以下「該当性通知」という。）において、医療機器へ の該当性の判断に当たっての基本的な考え方を示しているところです。 今般、事業者からの該当性相談事例等を踏まえ、我が国におけるプログラム の医療機器への該当性判断に係るより一層の明確化・精緻化のため、該当性通 知を別添のとおり改正しましたので、御了知の上、貴管内関係業者、関係団体 に周知いただくとともに、適切な指導を行い、その実施に遺漏なきよう、御配 慮願います。 （別添） 写 1 （別添） プログラムの医療機器該当性に関するガイドライン 新旧対照表 （下線は改正部分） 改正後 改正前 プログラムの医療機器該当性に関するガイドライン 令和３年３月 31 日 （令和５年３月 31 日 一部改正） 厚生労働省医薬・生活衛生局 監視指導・麻薬対策課 医療機器審査管理課 目次 （略） プログラムの医療機器該当性に関するガイドライン 令和３年３月 31 日 厚生労働省医薬・生活衛生局 監視指導・麻薬対策課 医療機器審査管理課 ＜新設＞ １ はじめに 近年、科学技術の発展により、様々な新しいプログラムが開発され、利 用されるようになってきた。そのような新しい製品の中には、従来の医療 機器と同様に、疾病の診断、治療又は予防を目的としたものも現れてきた ことから、平成 25 年の医薬品、医療機器等の品質、有効性及び安全性の確 保等に関する法律（昭和 35 年法律第 145 号。以下「医薬品医療機器等法」 という。）の改正により、単体プログラムについても医薬品医療機器等法の 規制対象としている。 医薬品医療機器等法に基づき規制される医療機器プログラム（医療機器 のうちプログラムであるものをいう。以下同じ。）は、医療機器としての目 的性を有しており、かつ、意図したとおりに機能しない場合に患者（又は 使用者）の生命及び健康に影響を与えるおそれがあるプログラム（ソフト １ はじめに 近年、科学技術の発展により、様々な新しいプログラムが開発され、利用 されるようになってきた。そのような新しい製品の中には、従来の医療機器 と同様に、疾病の診断、治療、予防を目的としたものも現れてきたことから、 平成 25 年の医薬品、医療機器等の品質、有効性及び安全性の確保等に関す る法律（昭和 35 年法律第 145 号。以下「医薬品医療機器等法」という。） の改正により、単体プログラムについても医薬品医療機器等法の規制対象 としている。 医薬品医療機器等法に基づき規制される医療機器プログラムは、医療機 器としての目的性を有しており、かつ、意図したとおりに機能しない場合に 患者（又は使用者）の生命及び健康に影響を与えるおそれがあるプログラム （ソフトウェア機能）（人の生命及び健康に影響を与えるおそれがほとんど 2 改正後 改正前 ウェア機能）（人の生命及び健康に影響を与えるおそれがほとんどないもの （一般医療機器（クラスⅠ医療機器）に相当するもの）を除く。）であり、 その該当性に関する基本的な考え方等は、「プログラムの医療機器への該当 性に関する基本的な考え方について」（平成 26 年 11 月 14 日付け薬食監麻 発 1114 第５号厚生労働省医薬食品局監視指導・麻薬対策課長通知）におい て示してきたところである（関連通知を文末に掲載）。 本ガイドラインは、プログラムの開発者に対して、医薬品医療機器等法 における規制の基本的要素と判断の参考となる情報を提供することで、医 療機器プログラム開発に係る事業の予見可能性を高めることを目的とする ものである。 なお、本ガイドラインは、発出時点での規制及び相談事例等に基づいて 作成されたものであり、随時更新される可能性がある。 ないもの（一般医療機器に相当するもの）を除く。）であり、その該当性に 関する基本的な考え方等は、「プログラムの医療機器への該当性に関する基 本的な考え方について」（平成 26 年 11 月 14 日付け薬食監麻発 1114 第５ 号厚生労働省医薬食品局監視指導・麻薬対策課長通知）において示してきた ところである。 本ガイドラインは、プログラムの開発者に対して、医薬品医療機器等法に おける規制の基本的要素と判断の参考となる情報を提供することで、医療 機器プログラム開発に係る事業の予見可能性を高めることを目的とするも のである。 なお、本ガイドラインは、発出時点での規制及び相談事例等に基づいて作 成されたものであり、随時更新される可能性があることに留意する必要が ある。 ２ 基本的考え方 （１）医療機器プログラムの範囲（法令上の定義） 医薬品医療機器等法第２条第４項において、医療機器は「人若しくは 動物の疾病の診断、治療若しくは予防に使用されること、又は人若しく は動物の身体の構造若しくは機能に影響を及ぼすことが目的とされて いる機械器具等(再生医療等製品を除く。）であつて、政令で定めるもの」 と定義されている。 …"
+}

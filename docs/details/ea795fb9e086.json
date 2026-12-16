@@ -1,0 +1,44 @@
+{
+ "background_vi": "ICH đã phát hành hai bản thảo hướng dẫn mới nhằm củng cố việc đánh giá an toàn thuốc và hỗ trợ các phương pháp tiếp cận quản lý thống nhất trên toàn cầu. Các văn bản này giải quyết cả vấn đề an toàn trong quá trình sản xuất thiết lập sẵn và sự phát triển của các liệu pháp điều trị sáng tạo mới nổi.",
+ "background_en": "ICH has released two new draft guidelines to strengthen medicine safety assessment and support consistent regulatory approaches worldwide. These documents address both the safety of established manufacturing processes and the development of emerging innovative therapies.",
+ "details_vi": [
+  "Bản thảo sửa đổi ICH Q3C(R10) tập trung vào các chuyên luận về dung môi tồn dư là hóa chất dùng trong quá trình sản xuất dược phẩm.",
+  "Q3C(R10) cập nhật giới hạn phơi nhiễm cho phép và thông tin khoa học đối với ba dung môi cụ thể gồm dichloromethane, N,N-dimethylformamide và ethylene glycol.",
+  "Việc cập nhật này phản ánh các bằng chứng khoa học mới nhất nhằm bảo vệ sức khỏe bệnh nhân khỏi các tác động có hại từ dung môi tồn dư.",
+  "Hướng dẫn mới ICH S13 đưa ra các khuyến nghị về đánh giá an toàn phi lâm sàng cho các liệu pháp dựa trên oligonucleotide trước khi tiến hành thử nghiệm trên người.",
+  "Oligonucleotide là một nhóm thuốc mới đầy hứa hẹn để điều trị các bệnh lý có ít lựa chọn điều trị, đòi hỏi một chiến lược đánh giá an toàn phù hợp.",
+  "ICH S13 thiết lập cách tiếp cận hài hòa cho các nghiên cứu phi lâm sàng, giúp nhà phát triển và cơ quan quản lý nhận diện rủi ro đối với các sản phẩm đổi mới sáng tạo.",
+  "Cả hai hướng dẫn đã chính thức đạt Bước 2 của tiến trình hài hòa hóa ICH và bước vào giai đoạn lấy ý kiến công chúng.",
+  "Các bên liên quan gửi ý kiến góp ý thông qua các cơ quan quản lý khu vực tương ứng theo thời hạn do từng cơ quan ấn định."
+ ],
+ "details_en": [
+  "The revised draft ICH Q3C(R10) focuses on monographs regarding residual solvents, which are chemicals used during medicine manufacturing.",
+  "Q3C(R10) updates acceptable exposure limits and scientific information for three specific solvents: dichloromethane, N,N-dimethylformamide, and ethylene glycol.",
+  "This revision reflects the latest available scientific evidence to protect patient health from potential harmful effects of residual solvents.",
+  "The new ICH S13 guideline provides recommendations for the nonclinical safety evaluation of oligonucleotide-based therapeutics prior to human clinical testing.",
+  "Oligonucleotide-based therapeutics represent a promising class of medicines for conditions with limited treatment options, necessitating tailored safety evaluation strategies.",
+  "ICH S13 establishes a harmonized approach to nonclinical studies, assisting developers and regulators in identifying risks for innovative products.",
+  "Both guidelines have officially reached Step 2 of the ICH harmonization process and are open for public consultation.",
+  "Stakeholders are invited to submit comments through their respective regional regulatory authorities based on deadlines set by each region."
+ ],
+ "affected_vi": "Doanh nghiệp phát triển dược phẩm, nhà sản xuất thuốc hóa dược và sinh học (đặc biệt là các sản phẩm ứng dụng công nghệ oligonucleotide), các cơ quan quản lý dược phẩm và nhà đánh giá hồ sơ đăng ký thuốc.",
+ "affected_en": "Pharmaceutical development companies, manufacturers of chemical and biological medicines (especially those developing oligonucleotide technologies), regulatory agencies, and drug registration dossier reviewers.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "ICH công bố hai bản thảo Q3C(R10) và S13 đạt Bước 2 để lấy ý kiến công chúng.",
+   "event_en": "ICH released draft guidelines Q3C(R10) and S13 at Step 2 for public consultation."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà sản xuất có sản phẩm chứa dung môi dichloromethane, N,N-dimethylformamide hoặc ethylene glycol cần theo dõi sát sao giới hạn mới trong Q3C(R10) để đánh giá lại tiêu chuẩn chất lượng thành phẩm và nguyên liệu.",
+  "Các công ty đang phát triển thuốc oligonucleotide cần nghiên cứu trước các khuyến nghị phi lâm sàng của dự thảo S13 để chuẩn bị thiết kế thử nghiệm phù hợp.",
+  "Cơ quan quản lý và các nhóm làm hồ sơ đăng ký nên cập nhật tiến trình của hai guideline này để đón đầu các yêu cầu tuân thủ khi chúng chuyển sang Bước 4 (chính thức)."
+ ],
+ "implications_en": [
+  "Manufacturers utilizing dichloromethane, N,N-dimethylformamide, or ethylene glycol should closely monitor the new limits in Q3C(R10) to re-evaluate finished product and raw material quality specifications.",
+  "Companies developing oligonucleotide therapeutics should review the nonclinical recommendations in draft S13 to prepare appropriate study designs.",
+  "Regulatory bodies and dossier compilation teams should track the progress of these two guidelines to anticipate compliance requirements when they advance to Step 4."
+ ],
+ "source_excerpt": "ICH Releases Two Draft Guidelines for Public Consultation to Support Medicine Safety 15 December 2026 News ICH has released two draft guidelines for public consultation: the revised Q3C(R10) monographs on residual solvents and the new S13 guideline on the nonclinical safety evaluation of oligonucleotide-based therapeutics. Both drafts aim to strengthen the safety assessment of medicines and support consistent regulatory approaches worldwide. ICH Q3C(R10): Updating Safety Limits for Residual Solvents Residual solvents are chemicals used during the manufacture of medicines that may remain in small amounts in the finished product. The ICH Q3C guideline establishes acceptable exposure limits for these solvents to help protect patients from potentially harmful effects. The draft Q3C(R10) revision updates the scientific information and proposed safety limits for three solvents: dichloromethane, N,N-dimethylformamide and ethylene glycol. These revised monographs reflect the latest available scientific evidence and aim to ensure that these limits protect patient health. ICH S13: Supporting the Safe Development of Innovative Therapies Oligonucleotide-based therapeutics are an emerging class of medicines that offer promising treatment possibilities for a range of diseases, including conditions with limited treatment options. The new ICH S13 draft guideline provides recommendations for evaluating the safety of these therapies before they are tested in humans. It aims to establish a harmonised approach to nonclinical safety studies, helping developers and regulators identify potential risks while supporting the development of innovative treatments. Advancing Public Health Through Global Harmonisation Together, these draft guidelines reflect ICH’s commitment to promoting public health through science-based, internationally harmonised standards. By addressing both the safety of established manufacturing processes and the development of innovative therapies, they contribute to a common goal: ensuring that patients have access to medicines whose quality and safety are appropriately evaluated. Both guidelines have reached Step 2 of the ICH harmonisation process and are open for public consultation. Stakeholders are invited to review the drafts and submit comments through the relevant regional regulatory authorities. >> Draft guideline with revised monographs ICH Q3C(R10) – Impurities: Guideline for Residual Solvents >> Draft guideline ICH S13 – Nonclinical Safety Studies …"
+}

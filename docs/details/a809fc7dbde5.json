@@ -1,0 +1,42 @@
+{
+ "background_vi": "FDA đã phê duyệt Galleri, xét nghiệm máu kê đơn đầu tiên có khả năng sàng lọc nhiều loại ung thư. Đây là cột mốc quan trọng trong chẩn đoán ung thư, đặc biệt đối với các loại bệnh vốn chưa có phương pháp sàng lọc được khuyến cáo trong hướng dẫn lâm sàng.",
+ "background_en": "The FDA has approved Galleri, the first prescription blood test capable of screening for multiple types of cancer. This marks a landmark moment in cancer diagnostics, particularly for cancers that currently lack guideline-recommended screening options.",
+ "details_vi": [
+  "Galleri sử dụng công nghệ giải trình tự thế hệ mới (next-generation sequencing) để phân tích các đoạn DNA tự do (cell-free DNA) trong máu nhằm phát hiện các dấu hiệu methylation đặc hiệu của tế bào ung thư.",
+  "Xét nghiệm được chỉ định cho người lớn từ 50 tuổi trở lên không có các triệu chứng nghi ngờ ung thư. Kết quả không chỉ báo hiệu có tín hiệu ung thư mà còn dự đoán vị trí cơ quan/mô nghi ngờ chứa khối u.",
+  "Kết quả 'No Cancer Signal Detected' không loại trừ sự hiện diện của ung thư; bệnh nhân vẫn cần tuân thủ các hướng dẫn tầm soát định kỳ.",
+  "FDA phê duyệt dựa trên dữ liệu từ hai thử nghiệm lâm sàng quy mô lớn là PATHFINDER 2 (35.000 người) và NHS-Galleri (140.000 người).",
+  "Trong nghiên cứu PATHFINDER 2, tỷ lệ phát hiện ung thư đạt 35% trong 12 tháng với tỷ lệ dương tính giả là 0,15%. Hiệu quả sàng lọc có xu hướng tăng dần theo giai đoạn bệnh.",
+  "Các rủi ro chính bao gồm kết quả dương tính giả gây lo lắng và thủ thuật xâm lấn không cần thiết, hoặc kết quả âm tính giả gây trì hoãn chẩn đoán thực tế.",
+  "Đây là sản phẩm được phê duyệt thông qua quy trình Premarket Approval (PMA) – quy trình đánh giá nghiêm ngặt nhất của FDA đối với thiết bị y tế."
+ ],
+ "details_en": [
+  "Galleri uses next-generation sequencing technology to analyze cell-free DNA in a blood sample to detect cancer-specific methylation patterns.",
+  "The test is indicated for adults aged 50 and older who are not already being evaluated for suspected cancer. It identifies both the presence of cancer signals and the predicted Cancer Signal Origin.",
+  "A 'No Cancer Signal Detected' result does not rule out the presence of cancer; patients should continue routine cancer screening as recommended by their physicians.",
+  "Approval was granted based on data from two major clinical trials: the PATHFINDER 2 trial (35,000 participants) and the NHS-Galleri trial (140,000 participants).",
+  "In the PATHFINDER 2 study, the test identified 35% of cancers over 12 months with a 0.15% false-positive rate. Sensitivity was observed to be higher in later-stage cancers.",
+  "Key risks identified include potential false positives leading to unnecessary invasive procedures and false negatives causing delayed diagnoses.",
+  "The product was approved via the Premarket Approval (PMA) pathway, the FDA’s most rigorous regulatory process for medical devices."
+ ],
+ "affected_vi": "Người lớn từ 50 tuổi trở lên, các cơ sở y tế cung cấp dịch vụ tầm soát ung thư và các bác sĩ lâm sàng cần tư vấn về rủi ro và lợi ích của xét nghiệm sàng lọc mới.",
+ "affected_en": "Adults aged 50 and older, healthcare providers offering cancer screening services, and clinicians advising patients on the risks and benefits of the new screening test.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "FDA chính thức phê duyệt xét nghiệm Galleri.",
+   "event_en": "FDA formally approved the Galleri test."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi phản hồi từ các đơn vị quản lý quốc tế khác về khả năng chấp nhận công nghệ 'multi-cancer detection' trong các chương trình sàng lọc ung thư quốc gia.",
+  "Cần lưu ý phân biệt giữa 'xét nghiệm chẩn đoán' và 'xét nghiệm sàng lọc' khi tham chiếu quy định quản lý thiết bị y tế/IVD tại Việt Nam.",
+  "Người làm công tác đăng ký cần cập nhật các yêu cầu dữ liệu thử nghiệm lâm sàng (clinical performance) đối với các thiết bị y tế chẩn đoán in vitro (IVD) thế hệ mới."
+ ],
+ "implications_en": [
+  "Monitor feedback from other international regulatory bodies regarding the acceptance of multi-cancer detection technologies in national cancer screening programs.",
+  "Distinguish clearly between 'diagnostic tests' and 'screening tests' when referencing medical device/IVD regulatory frameworks in Vietnam.",
+  "Regulatory professionals should note the high clinical performance data requirements for new-generation in vitro diagnostic (IVD) medical devices."
+ ],
+ "source_excerpt": "For Immediate Release: December 15, 2026 The U.S. Food and Drug Administration today approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer. Galleri is the first multi-cancer detection test to receive FDA approval and may help detect cancers for which there are no guideline-recommended screening options. “Today’s approval is a landmark moment for cancer screening. For the first time, patients and their doctors have an FDA-approved option that can screen for cancer signals across dozens of cancer types, including many cancers that do not have a recommended screening test and might otherwise go undetected,” said Michelle Tarver, M.D., Ph.D., Director of the Center for Devices and Radiological Health. “This test may help patients and healthcare providers make more informed decisions about their care and represents a significant step forward in how we approach cancer detection for adults at risk.” According to the American Cancer Society, approximately 2.1 million new cancer cases and nearly 630,000 cancer deaths were projected to occur in the United States in 2026, with approximately 58% of those occurring from cancers with no guideline-recommended screening options that are frequently diagnosed at advanced stages, such as pancreatic, ovarian, and liver cancers. Galleri may provide an opportunity to detect these cancers at a stage of disease when curative treatment may be possible. Even for cancers that do have recommended screening, Galleri may provide complementary benefits, with clinical study data showing that, in some cases, Galleri detected cancers between standard screening intervals, called interval cancers, and in individuals ineligible for guideline-recommended screening. Galleri works by looking for cancer-specific signals in a standard blood sample and, when a signal is found, can also point to where in the body the cancer signal may be coming from. Galleri analyzes cell-free DNA which are small pieces of DNA that cells, including cancer cells, shed into the bloodstream. Cancer cells carry distinctive chemical marks (called methylation patterns) that differ from those of healthy cells. The test uses a technology called next-generation sequencing to detect these marks in a blood sample. The blood sample is collected at a clinical site and sent to a laboratory for analysis, and results are then …"
+}

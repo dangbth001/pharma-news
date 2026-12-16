@@ -1,0 +1,36 @@
+{
+ "background_vi": "Cơ quan Y tế Nhật Bản (MHLW/PMDA) đã công bố Bản thông tin an toàn dược phẩm số 433 (Pharmaceuticals and Medical Devices Safety Information No.433) ban hành tháng 10 năm 2026. Ấn bản này cung cấp các cập nhật quan trọng về an toàn thuốc, bao gồm việc sửa đổi các biện pháp phòng ngừa đối với hoạt chất cụ thể và cảnh báo về các rủi ro nghiêm trọng liên quan đến nhóm thuốc kháng sinh. Việc phát hành nhằm thông báo kịp thời cho cán bộ y tế và nhà sản xuất về các nguy cơ mới phát sinh trong quá trình lưu hành thuốc.",
+ "background_en": "The Japanese Ministry of Health, Labour and Welfare (MHLW) and the Pharmaceuticals and Medical Devices Agency (PMDA) have posted Pharmaceuticals and Medical Devices Safety Information No.433 issued in October 2026. This publication provides critical safety updates, including revisions to precautions for specific active substances and warnings regarding serious risks associated with certain antibiotic classes. The release aims to timely inform healthcare professionals and manufacturers of newly identified post-marketing risks.",
+ "details_vi": [
+  "Điều 1 của bản tin thông báo về việc sửa đổi mục CẢNH BÁO VÀ THẬN TRỌNG (PRECAUTIONS) đối với hoạt chất azathioprine, tập trung vào các lưu ý liên quan đến hội chứng tắc nghẽn xoang gan (Sinusoidal obstruction syndrome - SOS) / bệnh tắc tĩnh mạch gan (Veno-occlusive disease - VOD).",
+  "Điều 2 tập trung cảnh báo về tình trạng giảm carnitine huyết nghiêm trọng (serious hypocarnitinaemia) và hạ đường huyết nghiêm trọng (serious hypoglycaemia) có liên quan đến các thuốc kháng sinh chứa nhóm pivoxil được chỉ định sử dụng cho trẻ em (antibacterials with a pivoxil group for pediatric use).",
+  "Bản tin cũng bao gồm các nội dung khác như Thông tin An toàn Quan trọng (Important Safety Information) tại Điều 3, các bản sửa đổi mục CẢNH BÁO VÀ THẬN TRỌNG tiếp theo (Revisions of PRECAUTIONS No. 373) tại Điều 4.",
+  "Điều 5 cung cấp danh mục các sản phẩm thuộc diện theo dõi giai đoạn đầu sau khi đưa ra thị trường (List of Products Subject to Early Post-marketing Phase Vigilance - EPPV)."
+ ],
+ "details_en": [
+  "Article 1 of the bulletin announces the revision of PRECAUTIONS for azathioprine, focusing on precautions concerning Sinusoidal obstruction syndrome (SOS) / Veno-occlusive disease (VOD).",
+  "Article 2 highlights serious hypocarnitinaemia and serious hypoglycaemia associated with antibacterials containing a pivoxil group for pediatric use.",
+  "The bulletin also includes Important Safety Information in Article 3 and subsequent Revisions of PRECAUTIONS (No. 373) in Article 4.",
+  "Article 5 provides a list of products subject to Early Post-marketing Phase Vigilance (EPPV)."
+ ],
+ "affected_vi": "Các nhà sản xuất, nhà nhập khẩu dược phẩm có sản phẩm chứa azathioprine, kháng sinh chứa nhóm pivoxil dùng cho trẻ em, các cơ sở khám chữa bệnh và bệnh nhân sử dụng các loại thuốc này tại thị trường Nhật Bản.",
+ "affected_en": "Pharmaceutical manufacturers and importers marketing products containing azathioprine and pivoxil-group antibiotics for pediatric use, healthcare institutions, and patients using these products in the Japanese market.",
+ "timeline": [
+  {
+   "date": "2026-10",
+   "event_vi": "PMDA/MHLW phát hành Bản thông tin an toàn dược phẩm số 433",
+   "event_en": "PMDA/MHLW posted Pharmaceuticals and Medical Devices Safety Information No.433"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận Đăng ký thuốc và Cảnh giác dược (PV) tại các công ty dược nên rà soát thông tin an toàn liên quan đến azathioprine và kháng sinh nhóm pivoxil để cập nhật tờ hướng dẫn sử dụng (SmPC/PIL) nếu có sản phẩm tương tự tại thị trường Việt Nam.",
+  "Theo dõi sát các quyết định cập nhật nhãn thuốc của cơ quan quản lý tham chiếu (như PMDA, EMA, US-FDA) đối với các nguy cơ về hội chứng tắc nghẽn xoang gan và giảm carnitine huyết ở trẻ em.",
+  "Cập nhật danh mục sản phẩm theo dõi giai đoạn đầu sau lưu hành (EPPV) của PMDA để nắm bắt xu hướng quản lý hậu mãi của cơ quan quản lý dược Nhật Bản."
+ ],
+ "implications_en": [
+  "Regulatory affairs and pharmacovigilance (PV) departments in pharmaceutical companies should review safety information regarding azathioprine and pivoxil-group antibiotics to update product labeling (SmPC/PIL) if similar products are marketed in Vietnam.",
+  "Closely monitor labeling update decisions from reference regulatory authorities (such as PMDA, EMA, US-FDA) regarding risks of sinusoidal obstruction syndrome and hypocarnitinaemia in children.",
+  "Track PMDA's list of products subject to Early Post-marketing Phase Vigilance (EPPV) to understand post-market regulatory trends in Japan."
+ ],
+ "source_excerpt": "æ¥æ¬èªãã¼ã¸ã¯ãã¡ã FY 2026 (No.428-) Issue No. Table of contents October 2026 433 Full text [598KB] Article 1. Revision of \"PRECAUTIONS\" for azathioprine (precautions concerning Sinusoidal obstruction syndrome (SOS) /Veno-occlusive disease (VOD) Article 2. Serious hypocarnitinaemia and serious hypoglycaemia associated with antibacterials with a pivoxil group for pediatric use Article 3. Important Safety Information Article 4. Revisions of PRECAUTIONS (No. 373) Article 5. List of Products Subject to Early Post-marketing Phase Vigilance September 2026 432 Full text [893 KB] Article 1. Revision of PRECAUTIONS for acetaminophen-containing preparations Article 2. Revision of “Q&A on Handling of Labeling Items and Brand Name of Drugs to Prevent Medical Accidents” Article 3. Important Safety Information Article 4. Revisions of PRECAUTIONS (No. 372) Article 5. List of Products Subject to Early Post-marketing Phase Vigilance August 2026 431 Full text [604 KB] Article 1. Safety measures for use of colchicine in relief of gout attacks Article 2. Proper use of continuous glucose monitoring system Article 3. Important Safety Information Article 4. Revisions of PRECAUTIONS (No. 371) Article 5. List of Products Subject to Early Post-marketing Phase Vigilance July 2026 430 Full text [614 KB] Article 1. Revision of \"PRECAUTIONS\" for lithium carbonate Article 2. Serious hepatic impairment caused by avacopan Article 3. Revisions of PRECAUTIONS (No. 370) Article 4. List of Products Subject to Early Post-marketing Phase Vigilance May 2026 429 Full text [1,534 KB] Article 1. The Manuals for Management of Individual Serious Adverse Drug Reactions Article 2. The Survey Results on the Status of Acquisition, Communication, and Use of Drug Safety Information at Hospitals and Pharmacies and Desirable Directions Article 3. Important Safety Information Article 4. Revisions of PRECAUTIONS (No. 369) Article 5. List of Products Subject to Early Post-marketing Phase Vigilance April 2026 428 Full text [473 KB] Article 1. Precautions for antiepileptic drugs concerning driving a car, etc Article 2. Points to consider in taking safety measures when Notification on concomitant drugs are applied Article 3. Important Safety Information Article 3.-1 Olaparib Article 4. Revisions of PRECAUTIONS (No.368) Article 4.-1 Colchicine , and 48 others Article 5. List of Products Subject to Early Post-marketing Phase Vigilance"
+}

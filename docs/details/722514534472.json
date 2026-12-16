@@ -1,0 +1,34 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) thường xuyên cập nhật và công bố danh sách các giấy phép sản xuất và kinh doanh dược phẩm (wholesale dealer licences) bị chấm dứt, thu hồi hoặc hủy bỏ. Việc này nhằm cung cấp thông tin minh bạch về trạng thái pháp lý của các doanh nghiệp dược phẩm tại thị trường Anh. Danh sách mới nhất vừa được cập nhật vào tháng 12 năm 2026 dưới định dạng tệp tin CSV.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) regularly updates and publishes lists of manufacturing and wholesale dealer licences that have been terminated, cancelled, or revoked. This aims to provide transparent information regarding the legal status of pharmaceutical companies in the UK market. The latest list was updated in December 2026 in CSV file format.",
+ "details_vi": [
+  "MHRA đã cập nhật tệp dữ liệu chi tiết mang tên 'List of Terminated, Cancelled and Revoked Licences - December 2026' ghi nhận các giấy phép hành nghề bị mất hiệu lực.",
+  "Việc chấm dứt (termination) giấy phép, sự ủy quyền hoặc đăng ký diễn ra theo yêu cầu của chính chủ sở hữu giấy phép, ví dụ như khi doanh nghiệp quyết định không còn muốn thực hiện hoạt động đòi hỏi phải có giấy phép đó.",
+  "Việc hủy bỏ (cancellation) hoặc thu hồi (revocation) giấy phép diễn ra khi MHRA đưa ra quyết định pháp lý để hủy bỏ giấy phép, sự ủy quyền hoặc đăng ký của doanh nghiệp.",
+  "Tài liệu được cung cấp dưới dạng tệp CSV với dung lượng khoảng 17 KB để người dùng có thể tải về và tra cứu."
+ ],
+ "details_en": [
+  "The MHRA has updated a detailed data file titled 'List of Terminated, Cancelled and Revoked Licences - December 2026' recording licences that have lost their validity.",
+  "Termination of a licence, authorisation, or registration takes place at the request of the licence holder, for instance when a business decides it no longer wishes to perform an activity requiring such licence, authorisation, or registration.",
+  "Cancellation or revocation of a licence, authorisation, or registration occurs when the MHRA makes a regulatory decision to cancel the licence, authorisation, or registration.",
+  "The document is provided in a CSV file format with a size of approximately 17 KB for users to download and check."
+ ],
+ "affected_vi": "Các công ty dược phẩm tại Vương quốc Anh có giấy phép sản xuất hoặc phân phối bán buôn thuốc, cùng với các đối tác thương mại hoặc cơ quan quản lý cần theo dõi tình trạng tuân thủ và pháp lý của nhà cung cấp.",
+ "affected_en": "UK pharmaceutical companies holding manufacturing or wholesale dealer licences, along with commercial partners or regulatory authorities needing to monitor supplier compliance and legal status.",
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "event_vi": "Cập nhật danh sách giấy phép bị chấm dứt, hủy bỏ và thu hồi tháng 12 năm 2026",
+   "event_en": "Updated List of Terminated, Cancelled and Revoked Licences for December 2026"
+  }
+ ],
+ "implications_vi": [
+  "Các bộ phận đảm bảo chất lượng và pháp chế (QA/RA) của các công ty nhập khẩu thuốc từ Anh cần định kỳ kiểm tra danh sách này để rà soát tư cách pháp lý của các nhà sản xuất hoặc nhà phân phối đối tác.",
+  "Đảm bảo chuỗi cung ứng dược phẩm không bị gián đoạn do đối tác tại UK bị chấm dứt hoặc thu hồi giấy phép sản xuất/phân phối."
+ ],
+ "implications_en": [
+  "QA and RA departments of companies importing medicines from the UK should periodically check this list to verify the legal status of partner manufacturers or distributors.",
+  "Ensure that the pharmaceutical supply chain is not disrupted due to UK partners having their manufacturing or wholesale licences terminated or revoked."
+ ],
+ "source_excerpt": "Notice Medicines: terminated and cancelled manufacturing and wholesale dealer licences UK companies who have their licence to manufacture or wholesale medicines terminated and cancelled. From: Medicines and Healthcare products Regulatory Agency Published: 4 February 2015 Last updated: 4 December 2026 — See all updates Documents List of Terminated, Cancelled and Revoked Licences - December 2026 CSV , 17 KB View online Details Termination of a licence, authorisation or registration takes place at the request of the holder of the licence, authorisation or registrant. For example, the business decides they no longer wish to perform an activity that requires a licence, authorisation or registration. Cancellation of a licence, authorisation or registration is when the MHRA makes a decision to cancel the licence, authorisation or registration. Updates to this page Last updated: 4 December 2026 Show all updates 4 December 2026 Updated List of Terminated, Cancelled and Revoked Licences 10 November 2026 Replaced List of Terminated, Cancelled and Revoked Licences - October 2026 with November 2026 7 October 2026 Added latest List of Cancelled, Terminated and Revoked Licenses - October 2026 4 September 2026 Published 'List of Cancelled, Terminated and Revoked Licenses - September 2026' 11 August 2026 Published 'List of Cancelled, Terminated and Revoked Licenses - August 2026' 10 July 2026 Published List of Cancelled, Terminated and Revoked Licenses - July 2026 5 June 2026 Updated list of Cancelled, Terminated and Revoked Licenses - June 2026 7 May 2026 Updated List of Terminated Cancelled and Revoked Licences May2026 7 April 2026 Updated latest List of Cancelled, Terminated and Revoked Licenses to April 2026 version 5 March 2026 Updated List of Cancelled, Terminated and Revoked Licenses - March 2026 4 February 2026 Updated with file - List of Cancelled, Terminated and Revoked Licenses - February 2026 16 January 2026 Updated List of Cancelled, Terminated and Revoked Licenses - December 2025 to latest version 3 December 2025 Added List of Cancelled, Terminated and Revoked Licenses - December 2025 5 November 2025 Published 'List of Cancelled, Terminated and Revoked Licenses - November 2025' 3 October 2025 Changed to update list of Cancelled, Terminated and Revoked Licenses. 3 September 2025 Update to add List of Cancelled, Terminated and Revoked Licenses - September 2025 8 August 2025 Update to add List of Cancelled, Terminated and Revoked Licenses - August 2025 8 July …"
+}

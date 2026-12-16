@@ -1,0 +1,56 @@
+{
+ "background_vi": "Đại hội đồng ICH tổ chức cuộc họp định kỳ sáu tháng vào ngày 2-3 tháng 6 năm 2026 tại Rio de Janeiro, Brazil, nhằm tổng kết hoạt động hợp tác quốc tế, công bố các mốc phát triển hướng dẫn kỹ thuật mới và định hướng chiến lược hoạt động giai đoạn 2026-2030. Cuộc họp có sự tham gia của các ủy ban quản lý, ban chỉ đạo MedDRA và 12 nhóm công tác chuyên gia hoạt động song song.",
+ "background_en": "The ICH Assembly held its biannual meeting on 2–3 June 2026 in Rio de Janeiro, Brazil, to review international harmonization activities, announce new milestones in technical guideline development, and outline the strategic direction for 2026-2030. The meeting was accompanied by sessions from management committees, the MedDRA Steering Committee, and 12 expert working groups.",
+ "details_vi": [
+  "Đại hội đồng đã chính thức phê duyệt tư cách quan sát viên cho cơ quan quản lý dược phẩm Pakistan (DRAP) và New Zealand (Medsafe), nâng tổng số thành viên lên 25 và quan sát viên lên 43.",
+  "Kế hoạch Chiến lược ICH 2026-2030 được thông qua nhằm định hướng hoạt động hài hòa hóa kỹ thuật, giải quyết các thách thức về công nghệ đang phát triển nhanh, độ phức tạp của sản phẩm và chuỗi cung ứng toàn cầu.",
+  "Hướng dẫn ICH E6(R3) Annex 2 về Thực hành Lâm sàng Tốt (GCP) đã chính thức đạt Bước 4 (được thông qua làm văn bản chính thức).",
+  "Các nhóm công tác mảng Chất lượng (Quality) ghi nhận tiến độ tốt với ICH Q1 (Độ ổn định), ICH Q3E (Chất chiết xuất và chất rò rỉ), ICH Q5E Annex (Tính tương đương ATMP) và ICH Q6(R1) (Tiêu chuẩn kỹ thuật), cùng các hoạt động bảo trì Q4B qua Nhóm thảo luận Dược điển (PDG).",
+  "Các nhóm công tác mảng Hiệu quả (Efficacy) tiếp tục triển khai ICH E21 (Phụ nữ mang thai và cho con bú), ICH E22 (Nghiên cứu sở thích của bệnh nhân) và ICH E23 (Bằng chứng thực tế).",
+  "Nhóm an toàn (Safety) thúc đẩy hướng dẫn ICH S13 về các liệu pháp dựa trên oligonucleotide.",
+  "Các hướng dẫn đa ngành (Multidisciplinary) ghi nhận tiến độ với ICH M4Q(R2) về CTD, Phụ lục ICH M7 về Nitrosamines, ICH M13 về Tương đương sinh học và ICH M18 về Biosimilars.",
+  "Lực lượng đặc nhiệm công nghệ ICH (Technology Task Force) đã hoàn thành báo cáo về các yêu cầu kỹ thuật và chức năng cho nền tảng kỹ thuật số phục vụ công tác phát triển và thực thi hướng dẫn.",
+  "MedDRA Phiên bản 29.0 đã được phát hành bằng 27 ngôn ngữ vào tháng 3 năm 2026, với tài liệu kèm theo (Release 4.0) dự kiến ra mắt trong năm."
+ ],
+ "details_en": [
+  "The Assembly officially approved observership status for DRAP (Pakistan) and Medsafe (New Zealand), bringing total ICH members to 25 and observers to 43.",
+  "The ICH Strategic Plan 2026-2030 was adopted to guide technical harmonization activities, addressing rapidly evolving technologies, product complexity, and global supply chain challenges.",
+  "The ICH E6(R3) Annex 2 Guideline for Good Clinical Practice (GCP) reached Step 4 as a finalized guideline.",
+  "Quality working groups reported good progress on ICH Q1 (Stability), ICH Q3E (Extractables and Leachables), ICH Q5E Annex (ATMP comparability), ICH Q6(R1) (Specifications), alongside ICH Q4B maintenance activities via the Pharmacopeial Discussion Group.",
+  "Efficacy working groups progressed on ICH E21 (Pregnant and Breastfeeding Individuals), ICH E22 (Patient Preference Studies), and ICH E23 (Real-World Evidence).",
+  "The Safety working group advanced ICH S13 on oligonucleotide-based therapeutics.",
+  "Multidisciplinary guidelines progressed with ICH M4Q(R2) (CTD), ICH M7 Addendum (Nitrosamines), ICH M13 (Bioequivalence), and ICH M18 (Biosimilars).",
+  "The ICH Technology Task Force completed its report defining functional and technical requirements for a digital collaboration platform supporting guideline development and implementation.",
+  "MedDRA Version 29.0 was released in 27 languages in March 2026, with Companion Document Release 4.0 expected later in the year."
+ ],
+ "affected_vi": "Các cơ quan quản lý dược phẩm toàn cầu, các công ty dược phẩm đa quốc gia, nhà tài trợ thử nghiệm lâm sàng, và các đơn vị phát triển thuốc sinh học, oligonucleotide, sản phẩm trị liệu tiên tiến (ATMP).",
+ "affected_en": "Global regulatory authorities, multinational pharmaceutical companies, clinical trial sponsors, and developers of biologics, oligonucleotides, and advanced therapy medicinal products (ATMPs).",
+ "timeline": [
+  {
+   "date": "2026-06-02",
+   "event_vi": "Khai mạc cuộc họp Đại hội đồng ICH định kỳ sáu tháng tại Rio de Janeiro, Brazil.",
+   "event_en": "Opening of the biannual ICH Assembly meeting in Rio de Janeiro, Brazil."
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "Phát hành MedDRA Phiên bản 29.0 trên 27 ngôn ngữ.",
+   "event_en": "Release of MedDRA Version 29.0 in 27 languages."
+  },
+  {
+   "date": "2026-2030",
+   "event_vi": "Triển khai Kế hoạch chiến lược ICH giai đoạn 2026-2030.",
+   "event_en": "Implementation of the ICH Strategic Plan 2026-2030."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi việc ban hành chi tiết văn bản chính thức của ICH E6(R3) Annex 2 để cập nhật quy trình thử nghiệm lâm sàng và tuân thủ GCP.",
+  "Rà soát tiến độ của các hướng dẫn đang phát triển như ICH M4Q(R2) (CTD), ICH M13 (Bioequivalence) và Phụ lục ICH M7 (Nitrosamines) để chuẩn bị điều chỉnh hồ sơ đăng ký thuốc khi cần thiết.",
+  "Cập nhật việc sử dụng MedDRA phiên bản 29.0 trong công tác báo cáo và quản lý an toàn thuốc (pharmacovigilance)."
+ ],
+ "implications_en": [
+  "Monitor the formal publication details of ICH E6(R3) Annex 2 to update clinical trial procedures and GCP compliance.",
+  "Track the progress of developing guidelines such as ICH M4Q(R2) (CTD), ICH M13 (Bioequivalence), and ICH M7 Addendum (Nitrosamines) in anticipation of future regulatory submission updates.",
+  "Ensure adherence to MedDRA Version 29.0 for safety reporting and pharmacovigilance activities."
+ ],
+ "source_excerpt": "1 3 June 2026 ICH Strategic Vision Our Value Proposition The International Council for Harmonisation (ICH), a global non-profit organisation, is unique in bringing together regulatory authorities and the pharmaceutical industry to harmonise scientific and technical requirements for the safety, efficacy and quality of medicines, for the benefit of patients everywhere. ICH convenes the world’s top experts in their fields to develop harmonised guidelines, which are seen as global standards for the safety, efficacy and quality of medicines, and are embedded in the regulatory frameworks of many jurisdictions around the world. ICH harmonised guidelines facilitate more consistent and streamlined submissions by industry and more timely and coherent assessments by regulatory authorities, contributing to the more rapid availability of safe, effective and high-quality medicines for patients. In turn, global harmonisation and regulatory coherence support therapeutic innovation. Our Vision A world where all patients benefit from safe, effective and high-quality medicines and timely treatment innovations that meet harmonised, science-based requirements to protect and advance public health. Our Mission To protect and advance public health by bringing together regulatory authorities and the pharmaceutical industry to harmonise scientific and technical requirements across all stages of the pharmaceutical lifecycle, enabling safe, effective and high-quality medicines for the benefit of all patients. Our Impact • Trusted, globally harmonised, science-based requirements to support the safety, efficacy and quality of medicines, for the benefit of patients everywhere. • Faster access to medicines through streamlined development, reduced duplication, fewer animal tests, more consistent regulatory submissions and more efficient regulatory processes – without compromising quality or safety. • Increased regulatory certainty, which supports innovation and the development of advanced technologies. • Important contributions to international regulatory convergence, supporting global equity of product quality and clinical evidence, and more aligned assessment of medicines worldwide. • Shared, standardised medical language that makes global medicine safety monitoring and reporting possible through MedDRA (the Medical Dictionary for Regulatory Activities). 2 3 June 2026 ICH Strategic Plan 2026-2030 1. Operating Context The ICH Strategic Plan covers all technical harmonisation activities …"
+}

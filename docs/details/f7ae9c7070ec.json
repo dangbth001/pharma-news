@@ -1,0 +1,59 @@
+{
+ "background_vi": "Vương quốc Anh đã áp dụng cơ chế công nhận dấu CE trong thời gian chuyển đổi kể từ sau khi rời EU, với các mốc thời hạn giới hạn cho phép lưu hành thiết bị mà không cần thêm kiểm tra tiền kiểm tại Anh. Do sự khác biệt về tiến độ chuyển đổi giữa các quy định cũ (MDD) và mới (MDR/IVDR) của EU, cần có sự điều chỉnh để tránh đứt gãy nguồn cung thiết bị y tế tại Anh. Bản phản hồi này là kết quả của cuộc tham vấn kéo dài từ tháng 2 đến tháng 4 năm 2026 với hơn 1.000 bên liên quan.",
+ "background_en": "The UK has implemented transitional recognition for CE marked devices following its exit from the EU, with time-limited arrangements allowing placement on the Great Britain market without additional domestic pre-market checks. Due to discrepancies in transition timelines between older directives (MDD) and new regulations (MDR/IVDR) in the EU, adjustments were necessary to prevent supply chain disruptions. This response is the outcome of a targeted consultation that ran from February to April 2026 with over 1,000 stakeholders.",
+ "details_vi": [
+  "Chính phủ Anh quyết định công nhận vô thời hạn các thiết bị y tế có dấu CE tuân thủ EU MDR 2017/745 và EU IVDR 2017/746.",
+  "Đối với thiết bị thuộc EU MDD 93/42, thời hạn được kéo dài tới 31/12/2028 để đồng bộ với lịch trình của EU, nhằm đảm bảo cung ứng không bị gián đoạn.",
+  "Chính phủ từ chối áp dụng lộ trình reliance quốc tế cho thiết bị có phân loại rủi ro cao hơn tại Anh, cho rằng sự phức tạp là không tương xứng với lợi ích an toàn.",
+  "Mọi thiết bị CE vẫn phải tuân thủ các nghĩa vụ nội địa bao gồm: chỉ định UK Responsible Person (UKRP), đăng ký thiết bị với MHRA, và báo cáo giám sát hậu mãi (PMS).",
+  "Việc công nhận vô thời hạn này giúp duy trì tính thống nhất thị trường Anh, đồng thời hỗ trợ nguồn cung cho Bắc Ireland thông qua sự công nhận dấu CE.",
+  "MHRA cam kết thực thi giám sát an toàn thông qua việc điều tra sự cố, hệ thống báo cáo Yellow Card, và trao đổi thông tin với đối tác quốc tế.",
+  "Các nhà sản xuất cần đảm bảo tài liệu kỹ thuật và các tuyên bố sự phù hợp phải bằng tiếng Anh để lưu hành tại Anh."
+ ],
+ "details_en": [
+  "The UK government has decided to indefinitely recognise CE marked medical devices compliant with EU MDR 2017/745 and EU IVDR 2017/746.",
+  "For EU MDD 93/42-compliant devices, the transition period is extended until 31 December 2028 to align with EU timelines, ensuring no supply disruption.",
+  "The government rejected the proposal for a separate international reliance route for devices with higher risk classifications in Britain, deeming the regulatory complexity disproportionate to safety benefits.",
+  "CE marked devices must still meet domestic obligations, including appointing a UK Responsible Person (UKRP), registration with the MHRA, and adherence to Post-Market Surveillance (PMS) requirements.",
+  "This indefinite recognition supports the UK's internal market and facilitates ongoing supply to Northern Ireland by ensuring consistency with CE marked products.",
+  "The MHRA maintains safety oversight through investigations, the Yellow Card scheme, and international safety signal sharing.",
+  "Manufacturers must ensure that technical documentation and certificates of conformity are provided in English for UK market access."
+ ],
+ "affected_vi": "Các nhà sản xuất thiết bị y tế trong và ngoài nước, đơn vị phụ trách tại Anh (UKRP), các tổ chức được công nhận (Approved Bodies) và bệnh nhân sử dụng thiết bị y tế tại Anh (England, Wales, Scotland).",
+ "affected_en": "Medical device manufacturers, UK Responsible Persons (UKRP), Approved Bodies, and patients using medical devices in Great Britain (England, Wales, and Scotland).",
+ "timeline": [
+  {
+   "date": "2026-02-16",
+   "event_vi": "Bắt đầu thời gian tham vấn.",
+   "event_en": "Consultation period commenced."
+  },
+  {
+   "date": "2026-04-10",
+   "event_vi": "Kết thúc thời gian tham vấn.",
+   "event_en": "Consultation period concluded."
+  },
+  {
+   "date": "2026-10-21",
+   "event_vi": "Công bố báo cáo phản hồi của Chính phủ.",
+   "event_en": "Publication of the government response."
+  },
+  {
+   "date": "2028-06-30",
+   "event_vi": "Thời hạn dự kiến hoàn thành các thay đổi pháp lý trước khi các thỏa thuận chuyển đổi cũ hết hiệu lực.",
+   "event_en": "Expected deadline for legislative changes before the end of the earliest transition period."
+  }
+ ],
+ "implications_vi": [
+  "Các hãng dược/thiết bị y tế có dấu CE nên chuẩn bị hồ sơ cho thị trường Anh dựa trên các tiêu chuẩn EU MDR/IVDR vì đây sẽ là lộ trình dài hạn.",
+  "Cần rà soát lại vai trò của UK Responsible Person (UKRP) vì đây là yêu cầu bắt buộc và không thay đổi trong chính sách mới.",
+  "Tiếp tục theo dõi các yêu cầu giám sát hậu mãi (PMS) của MHRA vì đây là trọng tâm kiểm soát an toàn của cơ quan này đối với các thiết bị công nhận dấu CE.",
+  "Đối với thiết bị vẫn theo EU MDD, cần lập kế hoạch chuyển đổi sang EU MDR trước 31/12/2028 để duy trì sự chấp nhận tại Anh."
+ ],
+ "implications_en": [
+  "CE-marked medical device manufacturers should prepare dossiers for the UK market based on EU MDR/IVDR standards as this will be the long-term recognition route.",
+  "Review the appointment and responsibilities of the UK Responsible Person (UKRP) as this remains a non-negotiable domestic requirement.",
+  "Monitor MHRA's Post-Market Surveillance (PMS) requirements closely, as this is the agency's primary mechanism for safety control for CE marked devices.",
+  "For devices still under EU MDD, manufacturers must plan for transition to EU MDR before 31 December 2028 to maintain acceptance in the UK market."
+ ],
+ "source_excerpt": "1 Government response to the targeted consultation on indefinite recognition of CE marked medical devices Published 21 October 2026 2 Contents Ministerial Foreword ............................................................................................... 3 Executive Summary ................................................................................................ 4 Introduction ............................................................................................................. 6 Respondents ........................................................................................................ 7 Proposal 1 ............................................................................................................. 10 Background ....................................................................................................... 10 Feedback ............................................................................................................ 10 Proposal 2 ............................................................................................................. 12 Background ....................................................................................................... 12 Feedback ............................................................................................................ 12 Proposal 3 ............................................................................................................. 15 Proposal ............................................................................................................. 15 Feedback ............................................................................................................ 15 Government response .......................................................................................... 18 Next steps ............................................................................................................. 21 3 Ministerial Foreword One of this government’s long-term missions is to create an NHS fit for the future, as outlined in the 10 Year Health Plan for England. Central to this is delivering three key shifts: from treatment to prevention, from hospital to the community and from analogue to digital. Ensuring that patients and healthcare professionals have timely access to the medical devices they need is critical to delivering these three shifts. By ensuring rapid market access for new technologies, we can help treat patients more …"
+}

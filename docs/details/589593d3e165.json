@@ -1,0 +1,56 @@
+{
+ "background_vi": "Định nghĩa GTMP trong Quy định về Thuốc dành cho người 2012 tại Anh được xây dựng từ năm 2007, vốn hạn chế trong phạm vi các công nghệ cũ. Sự phát triển nhanh chóng của y học di truyền với các sản phẩm sử dụng vật liệu tổng hợp và kỹ thuật chỉnh sửa gene mới đã gây khó khăn cho việc phân loại theo luật cũ. Văn bản này được ban hành nhằm giải quyết các thách thức đó và duy trì vị thế của Anh trong lĩnh vực nghiên cứu và sản xuất thuốc tiên tiến.",
+ "background_en": "The GTMP definition within the UK Human Medicines Regulations 2012 was developed in 2007 and constrained by the technological landscape of that era. Rapid advancements in genetic medicine, involving synthetic materials and novel genome-editing techniques, have made it difficult to classify products under the existing legislation. This document is issued to address these challenges and maintain the UK's position as a hub for research and manufacturing of advanced therapies.",
+ "details_vi": [
+  "Chính phủ Anh sẽ cập nhật Quy định 2A của Quy định về Thuốc dành cho người 2012 để hiện đại hóa định nghĩa GTMP.",
+  "Phạm vi GTMP được mở rộng cho các sản phẩm sử dụng vật liệu khởi đầu phi sinh học, miễn là chúng đáp ứng các đặc điểm kỹ thuật khác về chức năng sinh học.",
+  "Để tránh việc phân loại lại các thuốc đã có mặt trên thị trường (như ASO và siRNA), GTMP chỉ bao gồm các acid nucleic (tái tổ hợp/tổng hợp) thực hiện phiên mã hoặc dịch mã.",
+  "Mọi sản phẩm thực hiện chỉnh sửa bộ gene theo trình tự đặc hiệu đều được coi là GTMP, bất kể bản chất của hoạt chất bên trong.",
+  "Định nghĩa mới cho phép các sản phẩm chứa vật liệu di truyền dùng cho mục đích hỗ trợ an toàn hoặc kiểm soát (không trực tiếp gây hiệu quả điều trị) vẫn được phân loại là GTMP.",
+  "Việc phân loại được xác định dựa trên cơ chế tác động khi dùng cho người, không phụ thuộc vào tế bào gốc là tế bào người hay các hệ thống vi khuẩn/tế bào khác được đưa vào cơ thể.",
+  "Các sản phẩm sử dụng cơ chế biểu di truyền (epigenetic) không được đưa vào khuôn khổ GTMP ở thời điểm hiện tại.",
+  "Vaccine phòng bệnh truyền nhiễm vẫn nằm ngoài khuôn khổ GTMP, trong khi các vaccine điều trị ung thư cá thể hóa có thể được phân loại là GTMP nếu thỏa mãn các tiêu chí khác."
+ ],
+ "details_en": [
+  "The UK Government will update Regulation 2A of the Human Medicines Regulations 2012 to modernize the GTMP definition.",
+  "The scope of GTMPs is extended to products using non-biological starting materials, provided they meet specific technical criteria regarding biological function.",
+  "To avoid reclassifying established medicines (such as ASOs and siRNA), GTMPs are restricted to those nucleic acids (recombinant/synthetic) that mediate their effect through transcription or translation.",
+  "Any product performing sequence-specific genome editing is classified as a GTMP, regardless of the nature of the active substance.",
+  "The new definition allows products containing genetic material for safety or control purposes (not directly exerting therapeutic effect) to be classified as GTMPs.",
+  "Classification is determined by the mechanism of action in humans, regardless of whether the system used is human-derived, bacterial, or other administered biological vectors.",
+  "Products relying solely on epigenetic mechanisms are not included in the GTMP framework at this time.",
+  "Vaccines for infectious diseases remain excluded from the GTMP framework, while personalized cancer vaccines may be classified as GTMPs if other criteria are met."
+ ],
+ "affected_vi": "Các công ty dược phẩm, công ty công nghệ sinh học đang phát triển các liệu pháp gene, vaccine, và các sản phẩm chứa acid nucleic. Các tổ chức nghiên cứu lâm sàng và cơ quan quản lý tại Anh chịu tác động trực tiếp trong việc phân loại và nộp hồ sơ sản phẩm.",
+ "affected_en": "Pharmaceutical and biotechnology companies developing gene therapies, vaccines, and nucleic acid-based products. Clinical research organizations and regulatory bodies in the UK are directly affected by the classification and filing requirements for these products.",
+ "timeline": [
+  {
+   "date": "2026-05-11",
+   "event_vi": "Bắt đầu tham vấn công khai",
+   "event_en": "Public consultation began"
+  },
+  {
+   "date": "2026-06-22",
+   "event_vi": "Kết thúc tham vấn công khai",
+   "event_en": "Public consultation ended"
+  },
+  {
+   "date": "2026-11-17",
+   "event_vi": "Công bố kết quả phản hồi của Chính phủ",
+   "event_en": "Government response published"
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát lại danh mục sản phẩm đang phát triển để xác định xem có thuộc định nghĩa GTMP mới hay không, đặc biệt các thuốc sử dụng nguyên liệu tổng hợp.",
+  "Theo dõi các văn bản luật thứ cấp sẽ được ban hành chi tiết hóa các đề xuất trong Appendix 1.",
+  "Lưu ý sự khác biệt trong định nghĩa của Anh so với EU (đặc biệt là việc không áp dụng tiêu chí 'long-lasting') khi xây dựng chiến lược nộp hồ sơ đa quốc gia.",
+  "Cập nhật quy trình CMC để phù hợp với các yêu cầu phân loại dựa trên cơ chế (mechanism-based) mới."
+ ],
+ "implications_en": [
+  "Review development pipelines to determine if products fall under the new GTMP definition, especially those using synthetic materials.",
+  "Monitor the forthcoming secondary legislation that will detail the proposals outlined in Appendix 1.",
+  "Note the divergence in the UK definition compared to the EU (specifically the non-adoption of the 'long-lasting' criterion) for multi-regional filing strategies.",
+  "Update CMC processes to align with the new mechanism-based classification requirements."
+ ],
+ "source_excerpt": "Government response: Consultation on the regulation of gene therapy medicinal products Published 17 November 2026 Page 2 of 28 Contents Executive summary ............................................................................................................. 4 Introduction .......................................................................................................................... 5 Respondents ....................................................................................................................... 6 Summary of the Government response ............................................................................... 7 Question set 1: Classification of medicinal products produced from non-biological starting material as GTMPs .......................................................................................................... 8 Summary of feedback (question 1.1): ............................................................................. 8 Government response (question 1.1): ............................................................................ 9 Question set 2: Classification of medicinal products containing recombinant or synthetic nucleic acids as GTMPs only where those nucleic acids undergo transcription or translation ....................................................................................................................... 10 Summary of feedback (question 2.2): ........................................................................... 10 Government response (question 2.2): .......................................................................... 11 Question set 3: Classification of medicinal products as GTMPs when their mechanism of action involves deliberate, sequence-specific genome editing ....................................... 12 Summary of feedback (question 3.3): ........................................................................... 12 Government response (question 3.3): .......................................................................... 12 Summary of feedback (question 3.4): ........................................................................... 13 Government response (question 3.4): .......................................................................... 14 Question set 4: Classification of medicinal products as GTMPs where the transferred genetic material is not directly responsible for the therapeutic, prophylactic, or diagnostic activity of the product …"
+}

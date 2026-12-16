@@ -1,0 +1,57 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Y tế Anh quốc (MHRA) đã cập nhật hướng dẫn chi tiết về quy trình nộp hồ sơ xin cấp giấy phép nhập khẩu song song (Parallel Import Licence - PLPI) cho thuốc tại thị trường Vương quốc Anh. Tài liệu này hướng dẫn cách thức đưa các loại thuốc đã được cấp phép tại các quốc gia thuộc Khu vực Kinh tế Châu Âu (EEA) vào thị trường Anh, đồng thời tích hợp các quy định mới liên quan đến Khung Windsor (Windsor Framework) và chính sách đánh giá một lần yêu cầu bổ sung thông tin (One RFI Rule).",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has updated comprehensive guidance on the procedures for applying for a parallel import licence (PLPI) for medicines in the UK. This guidance outlines how to market medicines authorised in European Economic Area (EEA) member states within the UK, while incorporating new requirements related to the Windsor Framework and the One 'RFI' Rule assessment policy.",
+ "details_vi": [
+  "Hệ thống cấp phép nhập khẩu song song của Vương quốc Anh cho phép lưu hành các loại thuốc đã được cấp phép tại các quốc gia thành viên EEA, với điều kiện sản phẩm nhập khẩu không có sự khác biệt về mặt điều trị so với sản phẩm tham chiếu tại Anh và tuân thủ các tiêu chuẩn GMP.",
+  "Các hồ sơ PLPI được chia thành 3 phân loại chính bao gồm: Nhập khẩu song song đơn giản (Simple - dựa trên tiêu chí nguồn gốc chung giữa các chủ sở hữu giấy phép), Nhập khẩu song song phức tạp (Complex - áp dụng khi không cùng nguồn gốc và có chứa tá dược mới, đường tổng hợp hoạt chất khác, chế phẩm giải phóng có kiểm soát, sản phẩm vô trùng có phương pháp tiệt trùng hoặc bao bì khác, vắc-xin cúm, ống hít định liều hoặc bột hít), và Nhập khẩu song song tiêu chuẩn (Standard).",
+  "Kể từ khi Khung Windsor có hiệu lực từ ngày 01/01/2025, MHRA cấp phép cho tất cả các loại thuốc trên toàn bộ Vương quốc Anh, Thông báo Phân phối Song song (PDNs) không còn hiệu lực tại Bắc Ireland và các yêu cầu về tính năng an toàn của Chỉ thị Chống thuốc giả (FMD) của Liên minh Châu Âu không áp dụng cho nhập khẩu song song.",
+  "Hồ sơ nộp qua cổng thông tin điện tử MHRA bao gồm các tài liệu tối thiểu: thư xin cấp phép, bản mẫu thiết kế nhãn dán, tờ hướng dẫn sử dụng cho bệnh nhân (PIL) bằng tiếng Anh, báo cáo kiểm tra tính dễ đọc (user test), danh sách chức năng của công ty, và bản scan mẫu bao bì sản phẩm gửi qua email với định dạng .jpg dưới tệp .zip tối đa 10 MB.",
+  "Quy trình đánh giá áp dụng Chính sách Một lần Yêu cầu Bổ sung Thông tin (One 'RFI' Rule), theo đó MHRA chỉ gửi một văn bản yêu cầu bổ sung thông tin duy nhất cho cả hồ sơ mới và hồ sơ thay đổi; nếu nhà nộp hồ sơ không phản hồi trong vòng 30 ngày dương lịch, hồ sơ sẽ bị từ chối.",
+  "Thủ tục thay đổi Tell and Do (TaD) cho phép doanh nghiệp tiếp tục đóng gói lại và phân phối sản phẩm trong khi MHRA đang đánh giá một số loại thay đổi nhất định (như thay đổi liên quan đến giấy phép tham chiếu tại Anh hoặc thông tin chủ sở hữu/nhà sản xuất), tuân thủ các điều kiện nghiêm ngặt và không cho phép phát hành RFI."
+ ],
+ "details_en": [
+  "The UK parallel import licensing scheme allows medicines authorised in EEA member states to be marketed in the UK, provided the imported product has no therapeutic difference from the cross-referenced UK product and is manufactured to GMP standards.",
+  "PLPI applications fall into 3 main categories: Parallel import (simple - based on the common origin criterion between marketing authorisation holders), Parallel import (complex - applying when products do not share a common origin and involve new excipients, different active ingredient synthetic routes, controlled release preparations, different sterilization methods or container materials for sterile products, influenza vaccines, metered dose inhalers, or powders for inhalation), and Parallel import (standard).",
+  "Following the implementation of the Windsor Framework on 1 January 2025, the MHRA licenses all medicines across the whole of the UK, Parallel Distribution Notices (PDNs) are no longer valid in Northern Ireland, and EU Falsified Medicines Directive (FMD) safety features do not apply to parallel imports.",
+  "Submissions must be made through the MHRA portal and must include a cover letter, mock-up artwork for labeling, English-language patient information leaflets (PIL), readability user test reports, company function lists, and scanned sample packs sent via email in .jpg format within a single .zip file not exceeding 10 MB.",
+  "The assessment process applies the One 'RFI' Rule policy, under which the MHRA will issue only one Request for Further Information for initial and variation applications; if the applicant fails to respond within 30 calendar days, the application will be refused.",
+  "The Tell and Do (TaD) variation procedure allows companies to continue processing and distributing products while certain variations (such as changes to the cross-referenced UK licence or MAH/manufacturer details) are being assessed by the MHRA, subject to strict conditions and zero RFI allowances."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà phân phối buôn bán dược liệu tham gia hoạt động nhập khẩu song song thuốc vào thị trường Vương quốc Anh, cũng như các cơ sở đóng gói lại, nhà sản xuất và các chủ sở hữu giấy phép lưu hành sản phẩm tham chiếu.",
+ "affected_en": "Pharmaceutical companies, wholesale dealers involved in the parallel importation of medicines into the UK market, as well as repackaging sites, manufacturers, and holders of marketing authorisations for reference products.",
+ "timeline": [
+  {
+   "date": "2015-01-21",
+   "event_vi": "MHRA ban hành hướng dẫn ban đầu về xin giấy phép nhập khẩu song song.",
+   "event_en": "MHRA published the initial guidance on applying for parallel import licences."
+  },
+  {
+   "date": "2025-01-01",
+   "event_vi": "Khung Windsor chính thức có hiệu lực, MHRA chính thức quản lý cấp phép toàn lãnh thổ Vương quốc Anh và bãi bỏ các yêu cầu FMD của EU đối với hàng nhập khẩu song song.",
+   "event_en": "The Windsor Framework implementation date, from which MHRA licenses medicines across the whole UK and EU FMD requirements are disapplied for parallel imports."
+  },
+  {
+   "date": "2026-08-26",
+   "event_vi": "Cập nhật hướng dẫn bổ sung thông tin chi tiết về quy trình nộp hồ sơ, mã thay đổi và tờ khai đính kèm.",
+   "event_en": "Guidance updated to provide more detailed information on submission processes, variation codes, and required cover sheets."
+  },
+  {
+   "date": "2026-12-09",
+   "event_vi": "Cập nhật trang hướng dẫn bổ sung phần hướng dẫn về các cuộc họp giới thiệu dành cho người nộp hồ sơ nhập khẩu song song mới.",
+   "event_en": "Guidance page updated to add a new section on introductory meetings for new parallel import applicants."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp khi thực hiện chiến lược nhập khẩu thuốc tham chiếu từ khu vực EEA vào Anh cần rà soát kỹ lưỡng phân loại hồ sơ (Simple, Complex hay Standard) để chuẩn bị đầy đủ các tài liệu kỹ thuật và mẫu nhãn đóng gói phù hợp.",
+  "Cần lưu ý tuân thủ chặt chẽ chính sách 'One RFI Rule' của MHRA, đảm bảo mọi tài liệu giải trình và bổ sung phải hoàn thiện và nộp trong thời hạn 30 ngày để tránh việc hồ sơ bị từ chối.",
+  "Theo dõi sát sao các biến động về giấy phép lưu hành của sản phẩm gốc (reference product) tại thị trường Anh để kịp thời nộp các hồ sơ thay đổi (variations) hoặc áp dụng quy trình 'Tell and Do' khi đủ điều kiện.",
+  "Đối với các đơn vị mới tham gia thị trường, nên tận dụng chính sách đăng ký cuộc họp giới thiệu (introductory meetings) với MHRA để làm rõ các yêu cầu về địa điểm nhập khẩu, đóng gói lại và các tài liệu hỗ trợ trước khi nộp hồ sơ chính thức."
+ ],
+ "implications_en": [
+  "Companies pursuing parallel importation strategies from the EEA into the UK should carefully review application categories (Simple, Complex, or Standard) to prepare accurate technical documentation and packaging mock-ups.",
+  "Strict attention must be paid to the MHRA's 'One RFI Rule' policy, ensuring that all clarifications and missing information are fully addressed and submitted within the 30-day limit to avoid application refusal.",
+  "Closely monitor any updates or variations to the marketing authorisation of the reference product in the UK market to promptly submit required licence variations or utilize the 'Tell and Do' procedure where eligible.",
+  "New entrants into the market should leverage the opportunity to request introductory meetings with the MHRA to clarify requirements regarding import/repackaging sites and supporting documentation before making formal submissions."
+ ],
+ "source_excerpt": "Guidance Medicines: apply for a parallel import licence How to get a parallel import licence for your medicine in the UK, including pharmacovigilance requirements and submitting your application. From: Medicines and Healthcare products Regulatory Agency Published: 21 January 2015 Last updated: 9 December 2026 — See all updates Print this page The UK parallel import licensing scheme lets a medicine authorised in European Economic Area ( EEA ) Member State be marketed in the UK , as long as the imported product has no therapeutic difference from the cross-referenced UK product. If you want to parallel import a product you must make sure that: the product is manufactured to good manufacturing practice ( GMP ) standards you hold a wholesale dealer’s licence covering importing, storage and sale for each product you hold the correct parallel import licence To assemble and repackage the product you will also need to have an manufacturer’s licence covering product assembly. If your product is controlled by the Misuse of Drugs Act you will need an import licence from the Home Office . If you are granted a licence, you will still need to comply with any other statutory provisions or any private civil rights of third parties. You must be entitled to use the name of your product and it must not infringe on trademarks. MHRA does not consider trademark infringements when granting parallel import ( PLPI ) licences. Parallel import licence application categories PLPI applications fall into 3 categories. Parallel import (simple) A simple parallel import licence can be granted when: the holder of the UK marketing authorisation and the holder of the marketing authorisation for the product to be imported from a Member State are held by companies in the same group; or a licensing agreement exists between the market authorisation holders This is the traditional ‘common origin’ criterion for parallel import licences. Parallel import (complex) This category applies when the UK and imported products do not share a common origin (as defined above) and: the imported product contains a new excipient the imported product contains an active ingredient made by a different route from the UK product the imported product is a controlled release preparation the imported product is a sterile product which is sterilised in a different way from the UK product the imported product is a sterile product in which the container is made from a different material to the container of the UK product …"
+}

@@ -1,0 +1,40 @@
+{
+ "background_vi": "Các liệu pháp mRNA cá thể hóa, còn được gọi là vắc-xin ung thư cá thể, hoạt động bằng cách kích thích hệ thống miễn dịch nhận diện và tấn công tế bào ung thư dựa trên cấu trúc gen của khối u. Do tính chất khác biệt hoàn toàn với thuốc sản xuất hàng loạt truyền thống, các liệu pháp này đặt ra thách thức lớn về mặt khoa học, quản lý sản xuất và phê duyệt quy định. MHRA ban hành hướng dẫn này nhằm tạo điều kiện cho sự đổi mới trong khi vẫn duy trì các tiêu chuẩn nghiêm ngặt về chất lượng và an toàn.",
+ "background_en": "Personalised mRNA immunotherapies, often referred to as personalised cancer vaccines, work by helping the immune system recognise and attack cancer cells based on the tumor's genetic structure. Because these therapies differ significantly from traditional mass-produced medicines, they present major challenges in science, manufacturing control, and regulatory approval. The MHRA issued this guidance to facilitate innovation while maintaining rigorous standards for quality and safety.",
+ "details_vi": [
+  "Hướng dẫn đưa ra các kỳ vọng rõ ràng cho các nhà phát triển trong suốt vòng đời của thuốc, từ khâu thiết kế đến hậu mãi.",
+  "Văn bản nhấn mạnh vào việc kiểm soát tính nhất quán và truy xuất nguồn gốc trong sản xuất quy mô nhỏ cho từng cá nhân.",
+  "Các tiêu chuẩn về sử dụng trí tuệ nhân tạo và dữ liệu di truyền để xác định mục tiêu khối u được quy định cụ thể để đảm bảo độ chính xác.",
+  "Hướng dẫn cho phép một giấy phép lưu hành có thể bao phủ các thành phần thuốc tùy chỉnh, miễn là các yêu cầu an toàn cốt lõi được đáp ứng.",
+  "Phạm vi áp dụng ban đầu tập trung vào các liệu pháp miễn dịch ung thư mRNA sử dụng hạt nano lipid (lipid nanoparticles).",
+  "Các nguyên tắc trong hướng dẫn có khả năng được mở rộng áp dụng cho các loại thuốc cá thể hóa khác, bao gồm cả điều trị bệnh hiếm gặp trong tương lai."
+ ],
+ "details_en": [
+  "The guidance sets out clear expectations for developers throughout the product lifecycle, from initial design to post-market monitoring.",
+  "It emphasizes the need for consistency and traceability in the manufacturing processes for individualised batches.",
+  "Standards regarding the use of AI and genomic data to identify tumor targets are specified to ensure precision.",
+  "The framework allows a single marketing authorisation to cover customised active components, provided core safety requirements are met.",
+  "The current scope primarily focuses on mRNA cancer immunotherapies delivered via lipid nanoparticles.",
+  "The underlying principles may eventually be extended to other individualised medicines, including treatments for rare diseases."
+ ],
+ "affected_vi": "Các công ty dược phẩm sinh học và nhà phát triển công nghệ liệu pháp gen/RNA tại Anh hoặc có kế hoạch nộp hồ sơ tại thị trường Anh. Các trung tâm nghiên cứu y sinh và cơ sở sản xuất biologics cũng chịu tác động.",
+ "affected_en": "Biopharmaceutical companies and developers of gene/RNA therapy technologies in the UK or those planning to file in the UK market. Biomedical research centres and biologics manufacturing facilities are also impacted.",
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "event_vi": "Công bố chính thức hướng dẫn của MHRA về liệu pháp mRNA cá thể hóa.",
+   "event_en": "Official publication of the MHRA guidance on individualised mRNA therapies."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi sát sao cách MHRA áp dụng khung pháp lý này cho các thử nghiệm lâm sàng tại Anh.",
+  "Đối với các nhà sản xuất có dự định xuất khẩu thuốc cá thể hóa sang Anh, cần cập nhật hồ sơ CMC theo tiêu chuẩn mới về tính nhất quán trong sản xuất.",
+  "Lưu ý cơ chế 'giấy phép lưu hành linh hoạt' của MHRA như một tham chiếu cho các quy định tương lai về thuốc cá thể hóa tại khu vực khác."
+ ],
+ "implications_en": [
+  "Monitor closely how the MHRA applies this framework to ongoing clinical trials in the UK.",
+  "Manufacturers intending to export individualised therapies to the UK should update CMC documentation to meet new manufacturing consistency standards.",
+  "Note the MHRA's 'flexible marketing authorisation' mechanism as a potential reference for future regulations on individualised medicines in other jurisdictions."
+ ],
+ "source_excerpt": "Press release UK leads world towards personalised mRNA cancer therapies with new framework New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly. From: Medicines and Healthcare products Regulatory Agency Published: 14 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) has today published pioneering regulatory guidance for individualised mRNA cancer immunotherapies, placing the UK at the forefront of efforts to support the development of a new generation of personalised cancer treatments. This is the first comprehensive guide to bring all the elements together for the rapid development and assessment of these therapies. These innovative therapies, sometimes referred to as personalised cancer vaccines, are designed around the unique genetic characteristics of an individual patient’s tumour. They aim to help the body’s immune system recognise and attack cancer cells. Unlike conventional medicines, which are generally manufactured in large quantities for use across patient populations, these treatments involve designing and manufacturing a different version of the medicine for each patient. This presents significant scientific, manufacturing and regulatory challenges, as well as opportunities. The MHRA’s new guidance addresses these challenges and opportunities by setting out clear expectations for developers across the medicine’s lifecycle, including: The design and manufacture of individualised treatments. The use of genomic information and artificial intelligence in selecting tumour targets. Quality control, manufacturing consistency and traceability. Evidence required to demonstrate safety and effectiveness. Regulatory approval and ongoing monitoring following authorisation. Importantly, the guidance explains how a single marketing authorisation may cover a treatment whose active substance contains a component tailored to individual patients, provided the necessary regulatory requirements are met. This offers greater clarity for developers seeking to bring these innovative treatments through clinical development and towards routine clinical use. The guidance follows extensive consultation with patients, researchers, clinicians, industry and international regulatory partners. It is intended to be a living framework, which the MHRA will review and update as scientific knowledge, clinical evidence and manufacturing technologies evolve. The announcement …"
+}

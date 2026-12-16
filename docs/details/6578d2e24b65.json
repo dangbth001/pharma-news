@@ -1,0 +1,50 @@
+{
+ "background_vi": "FDA phát cảnh báo sớm (Early Alert) về việc Edwards Lifesciences tự nguyện thu hồi hệ thống ECLIPTIS Left Atrial Appendage Exclusion System do rủi ro thiết bị tiềm ẩn nguy cơ cao. Vấn đề xuất phát từ việc kẹp của hệ thống có thể bị dịch chuyển trong quá trình phẫu thuật hoặc bong ra sau khi hoàn tất thủ thuật cấy ghép.",
+ "background_en": "The FDA is issuing an Early Alert regarding the voluntary recall of the ECLIPTIS Left Atrial Appendage Exclusion System by Edwards Lifesciences due to a potentially high-risk device issue. The problem stems from the possibility that the system's clip may be displaced during procedures or detach after procedures have been completed.",
+ "details_vi": [
+  "Edwards Lifesciences đã gửi thư thông báo tới các khách hàng bị ảnh hưởng vào ngày 24/11/2026, khuyến nghị ngừng sử dụng và thu hồi toàn bộ các lô sản phẩm ECLIPTIS Left Atrial Appendage Exclusion System.",
+  "Các sản phẩm bị thu hồi bao gồm các số model ECS135 (các lô 121357380, 121552071; hạn dùng 6/12/2027, 6/25/2027; UDI-DI 00690103221206), ECS140 (các lô 122039127, 122039128, 122039129; hạn dùng 7/29/2027, 7/30/2027, 8/18/2027; UDI-DI 00690103221213).",
+  "Danh mục thu hồi cũng bao gồm model ECS145 (các lô 122086362, 22086363; hạn dùng 8/6/2027, 8/18/2027; UDI-DI 00690103221220) và ECS150 (các lô 121852949, 121869235; hạn dùng 7/16/2027, 7/22/2027; UDI-DI 00690103221237).",
+  "Nguyên nhân thu hồi là do kẹp có thể bị dịch chuyển trong khi làm thủ thuật hoặc bong ra sau khi hoàn thành, dẫn đến mất tác dụng bịt tiểu nhĩ trái và làm tăng nguy cơ đột quỵ do huyết khối ở bệnh nhân rung nhĩ.",
+  "Ngoài ra, kẹp bị bong ra có thể gây tổn thương cầu nối chủ vành hoặc trầy xước tim, đồng thời việc lấy thiết bị ra ngoài có thể đòi hỏi phải can thiệp phẫu thuật với các rủi ro đi kèm.",
+  "Tính đến ngày 16/11/2026, nhà sản xuất chưa ghi nhận trường hợp thương tích nghiêm trọng hoặc tử vong nào liên quan đến vấn đề này.",
+  "Khách hàng được khuyến cáo rà soát ngay lập tức hàng tồn kho, đưa vào khu vực biệt trữ (quarantine) toàn bộ các đơn vị sản phẩm thuộc diện thu hồi và chia sẻ thông tin với nhân viên lâm sàng."
+ ],
+ "details_en": [
+  "Edwards Lifesciences sent a notification letter to affected customers on November 24, 2026, recommending the discontinuation of use and removal of all lots of the ECLIPTIS Left Atrial Appendage Exclusion System.",
+  "Affected products include model number ECS135 (lot numbers 121357380, 121552071; expiration dates 6/12/2027, 6/25/2027; UDI-DI 00690103221206) and ECS140 (lot numbers 122039127, 122039128, 122039129; expiration dates 7/29/2027, 7/30/2027, 8/18/2027; UDI-DI 00690103221213).",
+  "The recall also covers model ECS145 (lot numbers 122086362, 22086363; expiration dates 8/6/2027, 8/18/2027; UDI-DI 00690103221220) and ECS150 (lot numbers 121852949, 121869235; expiration dates 7/16/2027, 7/22/2027; UDI-DI 00690103221237).",
+  "The recall is initiated because clip displacement during procedures or detachment after completion results in a loss of intended left atrial appendage exclusion, potentially increasing the risk of thromboembolic stroke in atrial fibrillation patients.",
+  "Additionally, a detached clip could lead to cardiac bypass graft injury or cardiac abrasion, and retrieving a detached device may require surgical intervention with associated risks.",
+  "As of November 16, 2026, Edwards Lifesciences has reported no serious injuries or deaths associated with this issue.",
+  "Customers are advised to immediately review inventory, quarantine all affected units, and share the recall letter with appropriate clinical staff at their site."
+ ],
+ "affected_vi": "Các cơ sở y tế, bác sĩ phẫu thuật tim mạch và bệnh nhân sử dụng hệ thống ECLIPTIS Left Atrial Appendage Exclusion System của Edwards Lifesciences.",
+ "affected_en": "Healthcare facilities, cardiac surgeons, and patients utilizing the Edwards Lifesciences ECLIPTIS Left Atrial Appendage Exclusion System.",
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "event_vi": "Mốc thời điểm ghi nhận dữ liệu không có thương tích hay tử vong báo cáo bởi Edwards Lifesciences.",
+   "event_en": "Date as of which Edwards Lifesciences reported no serious injuries or deaths associated with the issue."
+  },
+  {
+   "date": "2026-11-24",
+   "event_vi": "Edwards Lifesciences gửi thư thông báo cho khách hàng khuyến nghị ngừng sử dụng và biệt trữ sản phẩm.",
+   "event_en": "Edwards Lifesciences sent a letter to all affected customers recommending discontinuing device use and quarantining units."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "FDA phát hành thông báo cảnh báo sớm (Early Alert) về thiết bị y tế.",
+   "event_en": "FDA issued an Early Alert regarding the medical device issue."
+  }
+ ],
+ "implications_vi": [
+  "Mặc dù thông tin này áp dụng cho thiết bị y tế (trang thiết bị y tế/phẫu thuật), các nhà quản lý quy định và tuân thủ cần lưu ý theo dõi các hành động thu hồi dòng sản phẩm tương tự nếu được lưu hành tại thị trường trong nước.",
+  "Các cơ sở y tế đang sử dụng thiết bị cấy ghép tim mạch cần chủ động rà soát kho hàng theo các số model và số lô đã được cảnh báo để đảm bảo an toàn tuyệt đối cho người bệnh."
+ ],
+ "implications_en": [
+  "Although this alert applies to a medical device, regulatory and compliance professionals should monitor similar device recalls if such products are distributed locally.",
+  "Healthcare facilities utilizing cardiac implant devices should proactively review inventories against the specified model and lot numbers to ensure patient safety."
+ ],
+ "source_excerpt": "CDRH is issuing this Early Alert to notify the public of a potentially high-risk device issue. The FDA will keep the public informed and update this web page as significant new information becomes available. Affected Product The FDA is aware that Edwards Lifesciences has issued a letter to affected customers recommending that all ECLIPTIS Left Atrial Appendage Exclusion Systems be removed from where they are used or sold. Affected devices: Model Number Lot Numbers Expiration Dates UDI-DI ECS135 121357380 121552071 6/12/2027 6/25/2027 00690103221206 ECS140 122039127 122039128 122039129 7/29/2027 7/30/2027 8/18/2027 00690103221213 ECS145 122086362 22086363 8/6/2027 8/18/2027 00690103221220 ECS150 121852949 121869235 7/16/2027 7/22/2027 00690103221237 What to Do On November 24, 2026, Edwards Lifesciences sent all affected customers a letter recommending the following actions: Discontinue use of the device. Carefully review the letter from Edwards Lifesciences and share it with the appropriate clinical staff at your site. Immediately review your inventory and quarantine all units. Check this web page for updates. The FDA is currently reviewing information about this potentially high-risk device issue and will keep the public informed as significant new information becomes available. Reason for Alert Edwards Lifesciences stated that it is initiating a voluntary medical device recall of all lots of its ECLIPTIS Left Atrial Appendage Exclusion System because use of these devices has resulted in displacement of the Left Atrial Appendage clip during procedures or detachment of the clip after procedures have been completed. Complete clip detachment results in loss of the intended Left Atrial Appendage exclusion, which may increase the risk of thromboembolic stroke in patients with atrial fibrillation. In addition, a detached clip could potentially result in cardiac bypass graft injury or cardiac abrasion. Retrieval of a detached device may require surgical intervention and its associated risks. As of November 16, 2026, Edwards Lifesciences has reported no serious injuries or deaths associated with this issue. Device Use The ECLIPTIS system is used to place an implantable clip at the base of the left atrial appendage to permanently exclude (or close off) the left atrial appendage from the left atrium. The implantation procedure is performed under direct visualization and in conjunction with other cardiac surgical procedures. Direct visualization, in this context, …"
+}

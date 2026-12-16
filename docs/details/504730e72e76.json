@@ -1,0 +1,52 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) ban hành tài liệu hướng dẫn thủ tục trước khi cấp phép dành cho người sử dụng thủ tục tập trung (centralised procedure). Tài liệu này cung cấp tư vấn chi tiết về các yêu cầu pháp lý, quy trình nộp hồ sơ, chuẩn bị dữ liệu chất lượng, an toàn và hiệu quả cho các công ty dược phẩm.",
+ "background_en": "The European Medicines Agency (EMA) has issued pre-authorisation procedural advice for users of the centralised procedure. This document provides detailed guidance on legal requirements, submission processes, and the preparation of quality, safety, and efficacy data for pharmaceutical companies.",
+ "details_vi": [
+  "Tài liệu cập nhật các thông tin quan trọng liên quan đến việc chấm dứt quy chế miễn trừ ngôn ngữ tiếng Ai-len kể từ ngày 01/01/2022, yêu cầu tiếng Ai-len là ngôn ngữ chính thức cho các quyết định của Ủy ban Châu Âu đối với các công ty thành lập tại Ai-len.",
+  "Bắt đầu từ ngày 01/11/2021, việc đăng ký các cơ sở và tổ chức mới trong Hệ thống Quản lý Tổ chức (OMS) là bắt buộc trước khi thực hiện các nộp hồ sơ quản lý liên quan để tránh bị chặn xác thực (validation blocking).",
+  "Tài liệu hướng dẫn cụ thể về các loại hồ sơ và người nộp đơn, bao gồm việc chứng minh tư cách pháp nhân được thành lập hợp pháp tại Khu vực Kinh tế Châu Âu (EEA).",
+  "Cung cấp các hỗ trợ đặc biệt dành cho doanh nghiệp siêu nhỏ, nhỏ và vừa (SME) như giảm lệ phí, hỗ trợ dịch thuật thông tin sản phẩm và tư vấn khoa học.",
+  "Làm rõ các cơ sở pháp lý để nộp hồ sơ theo Chỉ thị 2001/83/EC, bao gồm hồ sơ đầy đủ (Điều 8(3)), hồ sơ generic/hybrid/sinh phẩm tương tự (Điều 10), sử dụng truyền thống lâu năm (Điều 10a), kết hợp cố định (Điều 10b) và đồng thuận cung cấp thông tin (Điều 10c).",
+  "Quy định chi tiết về các bước chuẩn bị hồ sơ, bao gồm tên thuốc, thông tin sản phẩm, yêu cầu về trẻo mồ côi và nhi khoa, tiêu chuẩn chất lượng, đánh giá rủi ro môi trường (ERA), quản lý rủi ro (RMP) và các yêu cầu về thanh tra GMP/GCP/GLP."
+ ],
+ "details_en": [
+  "The document updates important information regarding the ending of the Irish language derogation as of 1 January 2022, requiring Irish to be the authentic language for European Commission decisions addressed to companies established in Ireland.",
+  "Starting from 1 November 2021, the registration of new sites and organisations in the Organisation Management Service (OMS) is mandatory prior to associated regulatory submissions to prevent validation blocking issues.",
+  "The guidance outlines application types and applicant requirements, including proving appropriate legal establishment within the European Economic Area (EEA).",
+  "Special support for micro, small, and medium-sized enterprises (SMEs) is detailed, such as fee reductions, product information translation assistance, and scientific advice.",
+  "Legal bases for submission under Directive 2001/83/EC are clarified, covering full applications (Article 8(3)), generic/hybrid/similar biological applications (Article 10), well-established use (Article 10a), fixed combinations (Article 10b), and informed consent (Article 10c).",
+  "Detailed steps for preparing the dossier are provided, including product names, product information, orphan and paediatric requirements, quality standards, environmental risk assessments (ERA), risk management plans (RMP), and GMP/GCP/GLP inspection requirements."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất và tổ chức nộp hồ sơ xin cấp phép lưu hành tập trung tại Liên minh Châu Âu (EU) và khu vực EEA, đặc biệt là các doanh nghiệp vừa và nhỏ (SME).",
+ "affected_en": "Pharmaceutical companies, manufacturers, and applicants submitting marketing authorisation applications via the centralised procedure in the EU and EEA, with specific provisions for small and medium-sized enterprises (SMEs).",
+ "timeline": [
+  {
+   "date": "2021-11-01",
+   "event_vi": "Bắt buộc đăng ký cơ sở và tổ chức mới trong hệ thống OMS trước khi nộp hồ sơ quản lý.",
+   "event_en": "Registration of new sites and organisations in OMS became mandatory prior to regulatory submissions."
+  },
+  {
+   "date": "2022-01-01",
+   "event_vi": "Chấm dứt quy chế miễn trừ ngôn ngữ tiếng Ai-len đối với các quyết định cấp phép.",
+   "event_en": "Expiry of the derogation concerning the status of Irish as a working language of EU institutions."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "EMA phát hành phiên bản cập nhật tài liệu hướng dẫn thủ tục trước khi cấp phép.",
+   "event_en": "EMA published the updated pre-authorisation procedural advice document."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp nộp hồ sơ theo thủ tục tập trung của EMA cần rà soát kỹ lưỡng các yêu cầu cập nhật về cơ sở pháp lý và định dạng hồ sơ theo chuẩn CTD.",
+  "Cần đảm bảo đăng ký đầy đủ mã định danh cơ sở trên hệ thống OMS trước khi nộp bất kỳ hồ sơ nào để tránh lỗi gián đoạn xác thực.",
+  "Các doanh nghiệp SME nên tận dụng các chính sách hỗ trợ về lệ phí và dịch thuật từ EMA nếu đáp ứng đủ điều kiện.",
+  "Cơ quan quản lý dược phẩm tại Việt Nam (DAV) thường tham khảo các tiêu chuẩn kỹ thuật và thủ tục hành chính từ EMA trong quá trình xây dựng hoặc cập nhật quy định đăng ký thuốc."
+ ],
+ "implications_en": [
+  "Companies submitting applications through the EMA centralised procedure should carefully review updated requirements regarding legal bases and CTD dossier formatting.",
+  "Ensure complete site and organisation registration within the OMS system prior to any regulatory submission to prevent validation blocking errors.",
+  "SME companies should leverage fee reduction and translation support policies offered by EMA if eligible.",
+  "The Drug Administration of Vietnam (DAV) frequently references EMA technical standards and administrative procedures when developing or updating domestic drug registration regulations."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 5 11 October December 2026 EMA/24037/2019 Human Medicines Division European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure Important information regarding ending of Irish language derogation As of 1st January 2022, a derogation expires concerning the status of Irish as a working language of the EU Institutions. This means that Irish will be the authentic language of Commission decisions on marketing authorisations, including the product information they contain, addressed to any marketing authorisation holder established in Ireland, unless they request a language waiver. This will also apply to post-authorisation decisions of the European Commission addressed to EU Member States, including the product information they contain, which will be translated into Irish together with the other official EU languages, for the following procedures: Referrals, Periodic safety update reports (PSURs), Post- authorisation safety studies (PASS). Companies should be aware that at a certain point in the future a more extensive use of the Irish language may be required. Please see also: Irish language (EMA webpage) and Guidance on Irish language derogation ending on 1 January 2022. Important technical information As of 1st of November 2021, the registration of new sites and organisations for centrally-authorised medicinal products in Organisation Management Service (OMS) will become mandatory prior to the associated regulatory submissions to the Agency (e.g. transfer of the marketing authorisation, addition of a manufacturing site). The EMA would like to emphasise the importance of these site/organisation registrations in OMS prior to pre- and post-authorisation submissions, in order to avoid any delay in the start of these procedures, as this would constitute a validation blocking issue. Please see also: SPOR Web UI (europa.eu) and Q&A on the mandatory use of OMS for CAPs European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure EMA/24037/2019 Page 2/154 This integrated version has been created for printing purposes only. …"
+}

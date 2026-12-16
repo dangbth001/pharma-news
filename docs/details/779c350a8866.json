@@ -1,0 +1,43 @@
+{
+ "background_vi": "MHRA thiết lập trung tâm kiến thức này nhằm chuẩn hóa và minh bạch hóa cách sử dụng dữ liệu thực tế trong quy trình cấp phép tại Vương quốc Anh. Mục tiêu là giúp các bên liên quan tận dụng dữ liệu ngoài thử nghiệm lâm sàng truyền thống để củng cố bằng chứng về hiệu quả và an toàn của sản phẩm.",
+ "background_en": "The MHRA established this knowledge hub to standardize and clarify the use of real-world data in the UK regulatory approval process. The goal is to help stakeholders leverage data collected outside traditional clinical trials to strengthen evidence of product efficacy and safety.",
+ "details_vi": [
+  "Cổng thông tin cung cấp định nghĩa rõ ràng về RWD và RWE, giúp phân biệt giữa dữ liệu thô và bằng chứng đã qua phân tích.",
+  "Hướng dẫn mới về 'nhánh đối chứng ngoài' (external control arms) cung cấp khuôn khổ để sử dụng dữ liệu thực tế thay thế hoặc bổ sung cho nhóm chứng trong thử nghiệm.",
+  "Cổng tích hợp các tài liệu liên quan đến yêu cầu dữ liệu (data requirements) cho việc nộp hồ sơ đăng ký.",
+  "Các sáng kiến bổ sung như AI Airlock cho thấy hướng tiếp cận của MHRA đối với việc tích hợp các công nghệ mới và dữ liệu thực tế trong sản phẩm y tế.",
+  "Tài liệu bao gồm các thông tin cho nghiên cứu sử dụng hệ thống dữ liệu CPRD, hỗ trợ các nghiên cứu chuyên sâu về sức khỏe cộng đồng."
+ ],
+ "details_en": [
+  "The hub provides clear definitions of RWD and RWE, distinguishing between raw data and analyzed evidence.",
+  "New guidance on 'external control arms' provides a framework for using real-world data to replace or supplement control groups in clinical trials.",
+  "The portal integrates documents related to data requirements for regulatory submissions.",
+  "Additional initiatives like the AI Airlock demonstrate the MHRA's approach to integrating new technologies and real-world data into medical products.",
+  "The documentation includes information for studies using the CPRD system, supporting in-depth research on public health."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất thiết bị y tế, các tổ chức nghiên cứu lâm sàng (CRO) và các nhà nghiên cứu đang hoạt động tại thị trường Vương quốc Anh.",
+ "affected_en": "Pharmaceutical companies, medical device manufacturers, clinical research organizations (CROs), and researchers operating within the UK market.",
+ "timeline": [
+  {
+   "date": "2026-10-09",
+   "event_vi": "Công bố lần đầu cổng thông tin và bổ sung liên kết đến yêu cầu dữ liệu.",
+   "event_en": "Initial publication of the hub and addition of the link to data requirements."
+  },
+  {
+   "date": "2026-12-08",
+   "event_vi": "Cập nhật mới bao gồm hướng dẫn về nhánh đối chứng ngoài, chương trình AI Airlock và nghiên cứu sức khỏe phụ nữ.",
+   "event_en": "Update including guidance on external control arms, AI Airlock initiative, and women's health studies."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị cần rà soát lại chiến lược bằng chứng lâm sàng nếu định sử dụng dữ liệu đời thực để hỗ trợ hồ sơ tại Vương quốc Anh.",
+  "Theo dõi sát các cập nhật trên hub này để nắm bắt tiêu chuẩn về chất lượng dữ liệu mà MHRA yêu cầu.",
+  "Cân nhắc áp dụng hướng dẫn về nhánh đối chứng ngoài nếu thử nghiệm lâm sàng truyền thống gặp khó khăn về tuyển bệnh nhân hoặc đạo đức."
+ ],
+ "implications_en": [
+  "Companies should review clinical evidence strategies if planning to use real-world data to support UK submissions.",
+  "Closely monitor updates on this hub to stay informed about the data quality standards required by the MHRA.",
+  "Consider applying the guidance on external control arms if traditional clinical trials face challenges regarding patient recruitment or ethics."
+ ],
+ "source_excerpt": "Guidance MHRA Real-World Evidence: knowledge and guidance Supporting guidance, publications and resources on the use of real-world data (RWD) and real-world evidence (RWE) in regulatory decision-making for medicines and medical devices in the UK. From: Medicines and Healthcare products Regulatory Agency Published: 9 October 2026 Last updated: 8 December 2026 — See all updates Documents MHRA Real-World Evidence: knowledge and guidance HTML Details The Real-World Evidence Knowledge and Guidance Hub brings together Medicines and Healthcare products Regulatory Agency (MHRA) guidance, publications and resources relating to the use of RWD and RWE in regulatory decision-making in the UK. This hub is intended to provide a source of information for researchers, healthcare professionals, industry, patients and other stakeholders interested in the generation and use of RWE. The MHRA defines RWD as data relating to patient health status or delivery of health care collected outside of a clinical study. When RWD are analysed, the information produced may be referred to as real-world evidence (RWE). Updates to this page Last updated: 8 December 2026 Show all updates 8 December 2026 Updated to include the publication of MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions, the call for proposals on women’s health studies using CPRD and the AI Airlock initiative. 9 October 2026 Added a link to data requirements page 9 October 2026 First published. Sign up for emails or print this page Print this page"
+}

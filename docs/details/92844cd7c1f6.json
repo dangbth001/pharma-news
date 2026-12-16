@@ -1,0 +1,46 @@
+{
+ "background_vi": "MHRA ban hành hướng dẫn này nhằm thiết lập các phương pháp hay nhất tại Vương quốc Anh trong việc tạo lập, trình bày và đánh giá bằng chứng lâm sàng cho các xét nghiệm chẩn đoán đồng hành (CDx). Vấn đề này xuất phát từ nhu cầu quản lý chặt chẽ và nhất quán các thiết bị y tế chẩn đoán in vitro gắn liền với các sản phẩm thuốc điều trị thông qua phương pháp tiếp cận dựa trên rủi ro trong suốt vòng đời sản phẩm.",
+ "background_en": "The MHRA issued this guidance to establish UK best practices for generating, presenting, and assessing clinical evidence for companion diagnostics (CDx). This arises from the need for rigorous and consistent regulation of in vitro diagnostic medical devices linked to medicinal products through a risk-based approach across their lifecycle.",
+ "details_vi": [
+  "Văn bản cung cấp hướng dẫn chi tiết về các yêu cầu bằng chứng lâm sàng hỗ trợ chẩn đoán đồng hành (CDx) dựa trên phương pháp tiếp cận đánh giá rủi ro.",
+  "Bao gồm định nghĩa, khái niệm cốt lõi và các tiêu chuẩn về tính hợp lệ khoa học (scientific validity) cho CDx.",
+  "Đưa ra các yêu cầu cụ thể về bằng chứng hiệu năng phân tích (analytical performance) và hiệu năng lâm sàng (clinical performance) cho CDx.",
+  "Làm rõ mối liên kết giữa CDx và sản phẩm dược phẩm (CDx-medicinal product linkage) cũng như các chiến lược đồng phát triển (co-development).",
+  "Cung cấp các khuyến nghị thiết kế nghiên cứu hiệu năng lâm sàng thông qua các ví dụ thực tế như sinh ấn hiếm và lựa chọn điều trị.",
+  "Đưa ra ví dụ về việc bắc cầu (bridging) từ một xét nghiệm thử nghiệm lâm sàng sang một CDx thương mại.",
+  "Đề cập đến tính đại diện của quần thể và mở rộng chỉ định (population representativeness and expansion of claims).",
+  "Thiết lập khung bằng chứng dựa trên rủi ro cho CDx và quy định các yêu cầu về hiệu năng hậu mãi cũng như bằng chứng vòng đời sản phẩm.",
+  "Tài liệu này bổ sung cho khung pháp lý hiện hành đối với thiết bị y tế IVD theo UK MDR 2002 và yêu cầu tính nhất quán với mục đích dự kiến, tài liệu kỹ thuật và phân loại IVD."
+ ],
+ "details_en": [
+  "The document provides detailed guidance on clinical evidence requirements supporting companion diagnostics (CDx) using a risk-based assessment approach.",
+  "It covers definitions, core concepts, and scientific validity standards for CDx.",
+  "It outlines specific analytical performance and clinical performance evidence requirements for CDx.",
+  "It clarifies CDx-medicinal product linkage and co-development strategies.",
+  "It provides clinical performance study design recommendations illustrated through practical examples such as rare biomarkers and treatment selection.",
+  "It includes an example of bridging from a clinical trial assay to a commercial CDx.",
+  "It addresses population representativeness and expansion of claims.",
+  "It establishes a risk-based evidence framework for CDx and specifies post-market performance requirements and lifecycle evidence.",
+  "The document complements the existing regulatory framework for IVD medical devices under the UK MDR 2002 and requires consistency with the intended purpose, technical documentation, and IVD classification."
+ ],
+ "affected_vi": "Nhà sản xuất thiết bị y tế chẩn đoán in vitro (IVD), nhà phát triển sản phẩm thuốc có kèm theo CDx, chủ sở hữu giấy phép lưu hành thuốc (MAH), phòng thí nghiệm lâm sàng, và các nhà nghiên cứu học thuật tham gia phát triển CDx tại Vương quốc Anh.",
+ "affected_en": "Manufacturers of IVD medical devices, medicinal product developers with accompanying CDx, marketing authorisation holders (MAHs), clinical laboratories, and academic investigators involved in CDx development in the UK.",
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "event_vi": "MHRA công bố hướng dẫn chính thức về tiếp cận dựa trên rủi ro đối với yêu cầu bằng chứng lâm sàng cho CDx.",
+   "event_en": "MHRA published the official guidance on risk-based approach for clinical evidence requirements for CDx."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm thuốc kết hợp với CDx cần rà soát lại gói bằng chứng lâm sàng và phân tích dựa trên phương pháp tiếp cận rủi ro mới của MHRA.",
+  "Cần đảm bảo sự liên kết chặt chẽ giữa dữ liệu thử nghiệm lâm sàng của thuốc và hiệu năng của thiết bị chẩn đoán đồng hành tương ứng.",
+  "Theo dõi sát các yêu cầu tiền thị trường và hậu thị trường theo quy định UK MDR 2002 khi nộp hồ sơ tại thị trường Vương quốc Anh."
+ ],
+ "implications_en": [
+  "Companies developing medicinal products combined with CDx should review clinical and analytical evidence packages using the MHRA's new risk-based approach.",
+  "Ensure a robust linkage between drug clinical trial data and the performance of the corresponding companion diagnostic device.",
+  "Closely monitor pre-market and post-market requirements under the UK MDR 2002 when preparing regulatory submissions for the UK market."
+ ],
+ "source_excerpt": "Guidance Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics (CDx) This page provides guidance on the clinical evidence required to support Companion Diagnostics (CDx). From: Medicines and Healthcare products Regulatory Agency Published: 3 December 2026 Documents Introduction to Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics (CDx) HTML Definitions and key concepts HTML Scientific validity for companion diagnostics HTML Analytical performance evidence requirements for companion diagnostics HTML Clinical performance requirements for companion diagnostics HTML CDx–Medicinal Product Linkage and Co-development HTML Clinical performance study design recommendations HTML Risk-Based evidence framework for companion diagnostics HTML Post-Market performance and lifecycle evidence for companion diagnostics HTML Details This page provides guidance on the clinical evidence required to support companion diagnostics (CDx). It includes guidance on scientific validity, analytical performance, clinical performance, risk-based evidence generation and post-market evidence across the device lifecycle. This collection contains the following guidance pages: Guidance pages Introduction Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics Definitions and key concepts Scientific validity for companion diagnostics Analytical performance evidence requirements for companion diagnostics Clinical performance evidence requirements for companion diagnostics CDx–Medicinal product linkage and co-development Clinical performance study design recommendations Risk-based evidence framework for companion diagnostics Example 1: Rare biomarker and treatment selection Example 2: Bridging from a clinical trial assay to a commercial CDx Example 3: Population representativeness and expansion of claims Post-market performance and lifecycle evidence for companion diagnostics Executive summary This guidance describes the UK best-practices for generating, presenting and assessing clinical evidence for CDx using a risk-based approach. It covers scientific validity, analytical performance, clinical performance, CDx–medicinal product linkage, proportionality of evidence requirements and lifecycle evidence. This document is intended for manufacturers of IVD medical devices, medicinal product developers that have an accompanying CDx, marketing authorisation holders with an accompanying CDx, clinical laboratories, …"
+}

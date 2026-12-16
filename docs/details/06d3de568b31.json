@@ -1,0 +1,61 @@
+{
+ "background_vi": "MHRA thực hiện rà soát phí định kỳ theo nguyên tắc thu hồi toàn diện chi phí theo hướng dẫn 'Managing Public Money' của Bộ Tài chính Anh nhằm duy trì dịch vụ bền vững tài chính. Cuộc tham vấn công khai diễn ra từ ngày 17/08 đến 25/09/2026 nhằm thu thập ý kiến từ 341 bên liên quan về các đề xuất cập nhật phí từ ngày 01/04/2027 để tài trợ cho việc nâng cao tốc độ, độ tin cậy và tính dự báo của dịch vụ quản lý dược phẩm và thiết bị y tế tại Anh.",
+ "background_en": "The MHRA regularly reviews its statutory fees to reflect delivery costs in line with HM Treasury's 'Managing Public Money' guidance to ensure financial sustainability. A public consultation ran from 17 August to 25 September 2026 to gather feedback from 341 stakeholders on proposals to update fees from 1 April 2027, aimed at funding faster, more reliable, and predictable regulatory services for medicines and medical devices in the UK.",
+ "details_vi": [
+  "Chỉ số trượt giá chung được hạ từ mức đề xuất ban đầu 8.93% xuống còn 4.86% đối với 180 loại phí do tỷ lệ đóng bảo hiểm hưu trí mới của công chức làm giảm chi phí dự kiến.",
+  "25 loại phí dịch vụ giá trị cao chịu mức tăng mục tiêu cộng dồn chỉ số trượt giá, với tổng mức tăng được điều chỉnh giảm từ 27% xuống còn 23%.",
+  "Thiết lập các tiêu chuẩn dịch vụ nâng cao và cam kết thời gian cho hồ sơ Hoạt chất mới (NAS) với đánh giá lần đầu trong 90 ngày, lộ trình ưu tiên NAS (Priority Pathway) 180 ngày với 10 suất hằng năm và phí phụ thu £100,000/suất.",
+  "Áp dụng cơ chế hoàn tiền một phần phí tăng thêm nếu MHRA không đáp ứng được thời gian cam kết đối với các dịch vụ thời gian nhạy cảm được chọn.",
+  "Miễn phí và hỗ trợ tài chính cho doanh nghiệp SME đạt chuẩn Anh, đồng thời mở rộng giảm 25% phí cho các viện nghiên cứu học thuật và tổ chức từ thiện đủ điều kiện đối với các dịch vụ chọn lọc, với tổng quỹ hỗ trợ giới hạn ở mức 2 triệu bảng Anh mỗi năm.",
+  "Cải tiến dịch vụ tư vấn khoa học với lộ trình tăng tốc 45 ngày làm việc cho các yêu cầu độ phức tạp cao/trung bình và bổ sung tuyến giải đáp thắc mắc quy định không chính thức mới.",
+  "Phí đăng ký giám sát sau hậu mãi thiết bị y tế (PMS) hàng năm tăng từ £300 lên £477 cho mỗi danh mục cấp độ 2 GMDN, thay vì mức đề xuất ban đầu £511, kèm theo việc tiếp tục tài trợ một phần từ chính phủ.",
+  "Điều chỉnh 73 loại phí hiện hành (chiếm 24%) dựa trên mô hình chi phí cập nhật để phản ánh đúng nguồn lực vận hành thực tế, trong đó phí tiêu chuẩn nhập khẩu song song được điều chỉnh giảm mức tăng từ 107.64% xuống 22.64% sau khi rà soát lại quy trình vận hành."
+ ],
+ "details_en": [
+  "The general indexation rate applied to 180 fees is reduced from the originally proposed 8.93% to 4.86% due to lower expected staff costs driven by revised Civil Service pension contribution rates.",
+  "25 higher-value service fees receive targeted increases combined with indexation, with the overall uplift adjusted down from 27% to 23%.",
+  "Enhanced service standards and guaranteed timelines are established for New Active Substance (NAS) dossiers featuring a 90-day first assessment, a 180-day NAS Priority Pathway capped at 10 slots annually with an additional £100,000 fee per slot.",
+  "A performance rebate mechanism will return the performance-related element of targeted fees if the MHRA fails to meet guaranteed timelines for selected time-sensitive services.",
+  "Financial support is introduced through waivers for eligible UK-based SMEs, while academic institutions and charities receive a 25% fee reduction for the same services, funded by an unchanged £2 million annual government grant-in-aid cap.",
+  "Scientific advice services are reformed to include an accelerated 45-working-day route for medium/high complexity advice and a new flexible route for simpler regulatory queries.",
+  "The annual medical devices post-market surveillance (PMS) registration fee increases from £300 to £477 per GMDN level 2 category instead of the proposed £511, alongside continued partial government funding.",
+  "73 existing fees (24% of all fees) are adjusted based on updated cost modeling to reflect actual resource requirements, notably lowering the parallel import standard fee increase from 107.64% down to 22.64% following an operational review."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà phát triển và nhà sản xuất thiết bị y tế, các doanh nghiệp vừa và nhỏ (SME), các viện nghiên cứu học thuật, tổ chức từ thiện và nhà tài trợ thử nghiệm lâm sàng có hoạt động tại Vương quốc Anh.",
+ "affected_en": "Pharmaceutical developers and manufacturers, medical device developers and manufacturers, small and medium-sized enterprises (SMEs), academic research institutions, charities, and clinical trial sponsors operating or submitting applications in the UK.",
+ "timeline": [
+  {
+   "date": "2026-08-17",
+   "event_vi": "MHRA bắt đầu mở đợt tham vấn công khai về biểu phí theo luật định.",
+   "event_en": "The MHRA launched a public consultation on statutory fees."
+  },
+  {
+   "date": "2026-09-25",
+   "event_vi": "Đóng cổng nhận ý kiến đóng góp từ các bên liên quan.",
+   "event_en": "The consultation period closed for stakeholder feedback."
+  },
+  {
+   "date": "2026-12-03",
+   "event_vi": "Chính phủ Anh công bố báo cáo kết quả phản hồi tham vấn chính thức.",
+   "event_en": "The UK government published the official consultation response outcome."
+  },
+  {
+   "date": "2027-04-01",
+   "event_vi": "Dự kiến các mức phí mới chính thức có hiệu lực thi hành sau khi thông qua quốc hội.",
+   "event_en": "The revised fees are planned to come into force, subject to parliamentary processes."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có sản phẩm nộp hồ sơ tại Anh cần cập nhật lại ngân sách dự trù chi phí đăng ký thuốc, thiết bị y tế, tư vấn khoa học và thử nghiệm lâm sàng áp dụng từ tháng 4/2027.",
+  "Các SME, viện nghiên cứu và tổ chức từ thiện tại Anh cần theo dõi hướng dẫn chi tiết sắp tới của MHRA để tận dụng các gói hỗ trợ giảm giá hoặc miễn phí dịch vụ định hướng đổi mới sáng tạo.",
+  "Theo dõi các văn bản hướng dẫn bổ sung từ MHRA về quy trình bấm giờ, cách tính toán hoàn tiền (rebate) và tiêu chí xác định độ phức tạp khi sử dụng dịch vụ tư vấn khoa học nâng cao.",
+  "Xem xét tận dụng các lộ trình dịch vụ ưu tiên hoặc tư vấn nhanh mới của MHRA nếu chiến lược phát triển sản phẩm đòi hỏi sự rút ngắn thời gian xét duyệt tại thị trường Anh."
+ ],
+ "implications_en": [
+  "Companies filing applications in the UK must update their regulatory budgets to account for the revised statutory fee schedules for medicinal products, medical devices, scientific advice, and clinical trials effective from April 2027.",
+  "SMEs, academic bodies, and charities should monitor upcoming detailed guidance from the MHRA to leverage fee waivers or the 25% reduction for innovation-focused services.",
+  "Keep track of upcoming MHRA operational guidance regarding performance clock start/stop rules, rebate administration mechanisms, and complexity criteria for scientific advice.",
+  "Evaluate whether to utilize the new expedited scientific advice paths or priority review pathways if product development timelines necessitate faster regulatory engagement in the UK market."
+ ],
+ "source_excerpt": "Page 1 of 60 MHRA consultation response on statutory fees (2026) Government response: Proposals for ongoing cost- recovery and to fund higher-value services Published 3 December 2026 Page 2 of 60 Contents Executive summary ............................................................................................................. 3 Introduction .......................................................................................................................... 5 Evaluation of responses by proposal ................................................................................... 7 Annex A ............................................................................................................................. 27 Annex B ............................................................................................................................. 30 Page 3 of 60 Executive summary The Medicines and Healthcare products Regulatory Agency (MHRA) held a public consultation from 17 August to 25 September 2026 on proposals to update its statutory fees from 1 April 2027. The consultation received 341 responses. This document sets out the government’s response and explains the changes the MHRA intends to take forward The UK is competing globally for life sciences activity and investment. Industry feedback indicates that applicants increasingly value speed, reliability and predictability in regulatory services, alongside scientific quality and independence. These proposals are designed to help the MHRA continue to recover the cost of delivering its regulatory services while investing to enable faster, more reliable and predictable services to support a more competitive UK regulatory offer. The MHRA Strategy 2030 sets out an ambitious programme to modernise regulation, strengthen patient safety and support the growth of the UK life sciences sector. The strategy aims to deliver faster, more reliable and predictable regulatory services, clearer pathways and earlier regulatory engagement for medicines and medical devices, and closer working with the NHS and international partners to support the development, approval and adoption of new products. These improvements are intended to reduce uncertainty for developers, support investment and innovation, and help make the UK a more attractive place to develop and bring new healthcare products to market. Fee reform is an important enabler of the strategy and forms part of the MHRA's wider programme of regulatory reform …"
+}

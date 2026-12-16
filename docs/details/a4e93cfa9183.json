@@ -1,0 +1,50 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành tài liệu tư vấn thủ tục sau khi cấp phép dành cho người dùng theo quy trình tập trung (centralised procedure). Tài liệu này cung cấp hướng dẫn chi tiết về cách xử lý các thủ tục trong giai đoạn vòng đời sản phẩm, bao gồm các thay đổi đối với thông tin sản phẩm, báo cáo an toàn và các yêu cầu kỹ thuật mới. Bản cập nhật này cũng nhấn mạnh về việc kết thúc thời gian miễn trừ ngôn ngữ tiếng Ai-len và nghĩa vụ bắt buộc sử dụng hệ thống quản lý tổ chức OMS.",
+ "background_en": "The European Medicines Agency (EMA) has issued post-authorisation procedural advice for users of the centralised procedure. This document provides detailed guidance on handling procedures during the product lifecycle, including variations to product information, safety reporting, and new technical requirements. This update also highlights the ending of the Irish language derogation and the mandatory use of the Organisation Management Service (OMS).",
+ "details_vi": [
+  "Tài liệu bao gồm hướng dẫn toàn diện về các thủ tục sau khi cấp phép (post-authorisation) cho các loại thuốc được phê duyệt theo quy trình tập trung tại EU.",
+  "Nội dung chi tiết được chia thành 24 chương, bao gồm các thay đổi loại IA, loại IB, loại II, gia hạn giấy phép lưu hành, nhóm thay đổi (grouping), và chia sẻ công việc (worksharing).",
+  "Tài liệu cũng đề cập đến các yêu cầu về an toàn dược lực học và quản lý rủi ro, bao gồm Nghiên cứu An toàn Sau khi Cấp phép (PASS), Nghiên cứu Hiệu quả Sau khi Cấp phép (PAES), và Kế hoạch Quản lý Rủi ro (RMP).",
+  "Kể từ ngày 01/01/2022, thời gian miễn trừ đối với ngôn ngữ tiếng Ai-len đã hết hiệu lực, biến tiếng Ai-len thành ngôn ngữ chính thức cho các quyết định của Ủy ban Châu Âu đối với các chủ thể đóng tại Ai-len hoặc các thủ tục liên quan đến Referral, PSUR và PASS trừ khi có yêu cầu miễn trừ.",
+  "Kể từ ngày 01/11/2021, việc đăng ký các cơ sở và tổ chức mới trong Hệ thống Quản lý Tổ chức (OMS) là bắt buộc trước khi nộp hồ sơ quản lý liên quan để tránh bị từ chối xác thực (validation blocking issue).",
+  "Tài liệu cung cấp hướng dẫn cụ thể về quy trình nộp hồ sơ thông báo theo Điều 61(3), cập nhật trạng thái tiếp thị, giám sát điều khoản hoàng hôn (sunset clause) và chuyển nhượng giấy phép lưu hành (Transfer of Marketing Authorisation)."
+ ],
+ "details_en": [
+  "The document provides comprehensive procedural advice on post-authorisation procedures for medicinal products approved under the EU centralised procedure.",
+  "Detailed guidance is divided into 24 chapters covering Type IA, Type IB, and Type II variations, extensions of marketing authorizations, grouping, and worksharing.",
+  "The document also addresses pharmacovigilance and risk management requirements, including Post-Authorisation Safety Studies (PASS), Post-Authorisation Efficacy Studies (PAES), and Risk Management Plans (RMP).",
+  "As of 1st January 2022, the derogation concerning the Irish language expired, making Irish the authentic language for European Commission decisions for holders established in Ireland or for procedures such as Referrals, PSURs, and PASS unless a waiver is requested.",
+  "As of 1st November 2021, registration of new sites and organisations in the Organisation Management Service (OMS) is mandatory prior to related regulatory submissions to prevent validation blocking issues.",
+  "The document provides specific guidance on Article 61(3) notifications, marketing status updates, sunset clause monitoring, and the transfer of marketing authorizations."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm và chủ sở hữu giấy phép lưu hành (MAH) có thuốc lưu hành hoặc đang nộp hồ sơ theo quy trình tập trung (centralised procedure) tại Liên minh Châu Âu.",
+ "affected_en": "Pharmaceutical companies and marketing authorisation holders (MAHs) with medicinal products authorised or under application via the centralised procedure in the European Union.",
+ "timeline": [
+  {
+   "date": "2021-11-01",
+   "event_vi": "Bắt buộc đăng ký cơ sở và tổ chức mới trong hệ thống OMS trước khi nộp hồ sơ.",
+   "event_en": "Registration of new sites and organisations in OMS became mandatory prior to submissions."
+  },
+  {
+   "date": "2022-01-01",
+   "event_vi": "Hết hạn thời gian miễn trừ ngôn ngữ tiếng Ai-len.",
+   "event_en": "Expiry of the derogation concerning the status of Irish as a working language."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "Ngày phát hành tài liệu hướng dẫn thủ tục sau cấp phép mới nhất của EMA có các thay đổi được theo dõi.",
+   "event_en": "Publication date of the latest EMA post-authorisation procedural advice document with tracked changes."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có sản phẩm đăng ký theo cơ chế tham chiếu châu Âu cần lưu ý các yêu cầu cập nhật về hệ thống OMS và dữ liệu tổ chức.",
+  "Cần theo dõi sát các mốc thời gian và yêu cầu kỹ thuật đối với từng loại thay đổi (variation) khi chuẩn bị hồ sơ nộp cho cơ quan quản lý.",
+  "Đảm bảo tuân thủ các quy định về ngôn ngữ và nghĩa vụ báo cáo an toàn định kỳ (PSUR, RMP) theo đúng hướng dẫn hiện hành của EMA."
+ ],
+ "implications_en": [
+  "Companies with products registered via European reference pathways should note the updated requirements regarding the OMS system and organizational data.",
+  "Closely monitor timelines and technical requirements for each type of variation when preparing submission dossiers for regulatory authorities.",
+  "Ensure compliance with language regulations and periodic safety reporting obligations (PSUR, RMP) according to current EMA guidelines."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 5 11 October December 2026 EMEA-H-19984/03 Rev. 12019 Human Medicines Evaluation Division European Medicines Agency post-authorisation procedural advice for users of the centralised procedure Important information regarding ending of Irish language derogation As of 1st January 2022, a derogation expires concerning the status of Irish as a working language of the EU Institutions. This means that Irish will be the authentic language of Commission decisions on marketing authorisations, including the product information they contain, addressed to any marketing authorisation holder established in Ireland, unless they request a language waiver. This will also apply to post-authorisation decisions of the European Commission addressed to EU Member States, including the product information they contain, which will be translated into Irish together with the other official EU languages, for the following procedures: Referrals, Periodic safety update reports (PSURs), Post- authorisation safety studies (PASS). Companies should be aware that at a certain point in the future a more extensive use of the Irish language may be required. Please see also: Irish language (EMA webpage) and Guidance on Irish language derogation ending on 1 January 2022 Important technical information As of 1st of November 2021, the registration of new sites and organisations for centrally-authorised medicinal products in Organisation Management Service (OMS) will become mandatory prior to the associated regulatory submissions to the Agency (e.g. transfer of the marketing authorisation, addition of a manufacturing site). The EMA would like to emphasise the importance of these site/organisation registrations in OMS prior to pre- and post-authorisation submissions, in order to avoid any delay in the start of these procedures, as this would constitute a validation blocking issue. Please see also: SPOR Web UI (europa.eu) and Q&A on the mandatory use of OMS for CAPs This integrated version has been created for printing purposes only. Please refer to the individual question & answers as published in the post-authorisation guidance for access …"
+}

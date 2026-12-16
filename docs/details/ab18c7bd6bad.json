@@ -1,0 +1,47 @@
+{
+ "background_vi": "Thiết bị y tế có kết hợp các chất phụ trợ có nguồn gốc từ dược phẩm hoặc máu người yêu cầu sự tham vấn của EMA đối với các cơ quan được thông báo (Notified Body). Văn bản này giải quyết quy trình đánh giá đối với Human serum albumin trong dung dịch XVIVO Heart Solution. Quy trình này đảm bảo chất lượng, tính an toàn và lợi ích lâm sàng của thành phần phụ trợ này khi được sử dụng cùng với thiết bị y tế.",
+ "background_en": "Medical devices incorporating ancillary substances of medicinal or human blood origin require EMA consultation by Notified Bodies. This document addresses the assessment procedure for Human serum albumin in the XVIVO Heart Solution. The process ensures the quality, safety, and clinical benefit of this ancillary component when used in conjunction with the medical device.",
+ "details_vi": [
+  "Thiết bị XVIVO Heart Solution sử dụng Human serum albumin (HSA) làm chất phụ trợ để duy trì áp suất thẩm thấu keo, ngăn ngừa phù nề mô tim trong quá trình bảo quản hạ thân nhiệt.",
+  "Hồ sơ chất lượng của HSA được cung cấp bởi hai nguồn (Grifols và Octapharma), đáp ứng yêu cầu của Ph. Eur. 0255 và được hỗ trợ bởi chứng nhận Plasma Master File (PMF) hiện hành.",
+  "CHMP yêu cầu nhà sản xuất cung cấp đầy đủ Module 3 (Drug Substance & Product) và đánh giá rủi ro nitrosamine, đảm bảo tính nhất quán với các sản phẩm Albumin đã được cấp phép tại EU.",
+  "Đánh giá lâm sàng bao gồm nghiên cứu NIHP2019 và thử nghiệm tại Úc/New Zealand, cho thấy việc sử dụng thiết bị giúp giảm tỷ lệ suy chức năng ghép tạng (PGD) so với phương pháp bảo quản lạnh tĩnh truyền thống.",
+  "Hồ sơ an toàn không ghi nhận các phản ứng bất lợi liên quan trực tiếp đến HSA khi sử dụng trong tưới máu ngoại cơ thể; các sự cố liên quan đến thiết bị đã được xử lý thông qua huấn luyện kỹ thuật.",
+  "Nhà sản xuất cần tiếp tục rà soát dữ liệu lâm sàng để hỗ trợ tuyên bố về thời gian lưu trữ tối thiểu 8 giờ của tim trong hệ thống vận chuyển."
+ ],
+ "details_en": [
+  "The XVIVO Heart Solution device utilizes Human serum albumin (HSA) as an ancillary substance to maintain oncotic pressure and prevent tissue edema during hypothermic preservation.",
+  "The quality dossier for HSA is supported by two sources (Grifols and Octapharma), meeting Ph. Eur. 0255 requirements and supported by current Plasma Master File (PMF) certificates.",
+  "CHMP required the manufacturer to provide full Module 3 (Drug Substance & Product) and a nitrosamine risk assessment, ensuring alignment with EU-authorized Albumin products.",
+  "Clinical evaluation included the NIHP2019 study and an Australian/New Zealand trial, demonstrating that the device reduces Primary Graft Dysfunction (PGD) rates compared to static cold storage.",
+  "The safety profile showed no adverse reactions directly linked to HSA during extracorporeal perfusion; device-related incidents were mitigated through technical retraining.",
+  "The manufacturer is advised to further review clinical data to substantiate the claim regarding the heart's minimum 8-hour storage duration in the transport system."
+ ],
+ "affected_vi": "Các doanh nghiệp thiết bị y tế có kết hợp thành phần dược chất/chế phẩm máu người, các cơ quan đánh giá được thông báo (Notified Body) và đơn vị vận chuyển/bảo quản tạng.",
+ "affected_en": "Medical device manufacturers incorporating medicinal or human blood-derived substances, Notified Bodies, and organ preservation/transport facilities.",
+ "timeline": [
+  {
+   "date": "2024-06-12",
+   "event_vi": "Nhận đơn đăng ký tham vấn từ Notified Body.",
+   "event_en": "Application for consultation received from the Notified Body."
+  },
+  {
+   "date": "2025-04-25",
+   "event_vi": "CHMP ban hành ý kiến tích cực về chất lượng và tính an toàn.",
+   "event_en": "CHMP issued a positive opinion on quality and safety."
+  }
+ ],
+ "implications_vi": [
+  "Cần tuân thủ chặt chẽ hướng dẫn MEDDEV 2.1/3 rev 3 khi đăng ký thiết bị y tế có thành phần ancillary substance.",
+  "Đối với sản phẩm có nguồn gốc từ huyết tương, cần chuẩn bị sẵn sàng hồ sơ PMF và đảm bảo có thỏa thuận chất lượng với nhà cung cấp thành phần phụ trợ.",
+  "Việc tham chiếu các sản phẩm đã được EU cấp phép (như Plasbumin, Albunorm) trong hồ sơ thiết bị y tế giúp giảm bớt gánh nặng thẩm định tại EMA.",
+  "Cần chú trọng vào dữ liệu lâm sàng đối chứng để chứng minh tính ưu việt của thiết bị so với phương pháp tiêu chuẩn."
+ ],
+ "implications_en": [
+  "Strict compliance with MEDDEV 2.1/3 rev 3 guidelines is essential when registering medical devices with ancillary substances.",
+  "For plasma-derived products, ensure readiness of PMF documentation and established quality agreements with the ancillary component supplier.",
+  "Referencing EU-authorized products (e.g., Plasbumin, Albunorm) in medical device dossiers can streamline EMA assessment.",
+  "Focus on robust controlled clinical data to demonstrate the superiority of the device over standard practice."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2025. Reproduction is authorised provided the source is acknowledged. 25 April 2025 EMA/170310/2025 Committee for Medicinal Products for Human Use (CHMP) Consultation procedure Public Assessment Report (CPAR) Consultation on an ancillary medicinal substance incorporated in a medical device Medical device: XVIVO Heart Solution Ancillary medicinal substance: Human serum albumin Procedure No.: EMEA/H/D/006540 Applicant: DNV Product Assurance AS Assessment report as adopted by the CHMP with all information of a commercially confidential nature deleted Administrative information Invented name of medical device: XVIVO Heart Solution INN (or common name) of the ancillary medicinal substance: Human serum albumin Applicant for medical device CE certification: XVIVO Perfusion AB Notified body: DNV Product Assurance AS Veritasveien 1 1363 Høvik Norway Applied intended purpose of the device: XVIVO Heart Solution is intended for use in cold flushing and continuous non-ischemic, hypothermic machine perfusion preservation of an isolated donor heart during retrieval, storage, and transportation, until eventual transplantation into a recipient. Intended purpose of the ancillary medicinal substance in the device: Human serum albumin provides a slightly hyper-oncotic solution, generating oncotic pressure across the capillary walls of the heart microcirculation to prevent loss of intravascular fluid into the extravascular space to avoid oedema formation during perfusion. Pharmaceutical form(s) and strength(s) of the ancillary medicinal substance: Extracorporeal solution 250 mg/ml Table of contents 1. Background information on the procedure .............................................. 6 1.1. Submission of the dossier ...................................................................................... 6 1.2. Steps taken for the assessment of the product ......................................................... 6 1.3. Manufacturers ...................................................................................................... 7 1.3.1. Manufacturers of the active substance used in ancillary medicinal substance ............. 7 1.3.2. Manufacturers responsible for batch release …"
+}

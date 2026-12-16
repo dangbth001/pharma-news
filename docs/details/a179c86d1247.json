@@ -1,0 +1,43 @@
+{
+ "background_vi": "PMDA đã cập nhật các tài liệu đào tạo và video e-learning trên cổng thông tin PMDA-ATC dành cho cơ quan quản lý dược phẩm. Việc cập nhật nhằm cung cấp thêm kiến thức chuyên môn trong các lĩnh vực quản lý dược phẩm, thuốc trị liệu tiên tiến và thiết bị y tế.",
+ "background_en": "The PMDA has updated training materials and e-learning videos on the PMDA-ATC portal for regulatory authorities. This update aims to provide additional specialized knowledge in the fields of pharmaceuticals, advanced therapy medicinal products, and medical devices.",
+ "details_vi": [
+  "PMDA-ATC cung cấp các video học tập trên kênh YouTube chính thức giới thiệu về dịch vụ chính của PMDA và hoạt động thúc đẩy hài hòa hóa quy định quốc tế.",
+  "Các khóa học e-learning chuyên sâu dành riêng cho cơ quan quản lý được cập nhật vào ngày 01/12/2026 trên cổng thông tin PMDA-ATC E-learning portal.",
+  "Quy trình đăng ký tham gia khóa học bao gồm việc điền thông tin vào biểu mẫu trực tuyến và nhận ID đăng nhập cùng mật khẩu từ ban thư ký trong vòng khoảng 5 ngày làm việc.",
+  "Tài khoản đăng nhập e-learning hiện tại sẽ hết hiệu lực vào tháng 03/2027.",
+  "Các danh mục cập nhật khóa học bao gồm Dược phẩm (Pharmaceuticals), Thuốc trị liệu tiên tiến (Advanced Therapy Medicinal Products), Thuốc thảo dược (Herbal Medicine) và Thiết bị y tế (Medical Devices).",
+  "Trang web cũng cung cấp các tài liệu tham khảo bổ sung bao gồm đường dẫn tới các hướng dẫn của ICH, thư viện đào tạo ICH, tài liệu kỹ thuật IMDRF và tài liệu đào tạo IMDRF."
+ ],
+ "details_en": [
+  "The PMDA-ATC offers learning videos on its official YouTube channel introducing PMDA's main services and international regulatory harmonization efforts.",
+  "Specialized e-learning courses exclusively for regulators were updated on December 1, 2026, on the PMDA-ATC E-learning portal.",
+  "The application process requires submitting an online registration form and receiving a Login ID and password from the secretariat typically within 5 business days.",
+  "Current login IDs will become invalid in March 2027.",
+  "The updated course lists cover Pharmaceuticals, Advanced Therapy Medicinal Products, Herbal Medicine, and Medical Devices.",
+  "The platform also provides reference materials including links to ICH Guidelines, the ICH Training Library, IMDRF Technical Documents, and IMDRF Training Materials."
+ ],
+ "affected_vi": "Cán bộ nhân viên thuộc các cơ quan quản lý dược phẩm và y tế tham gia chương trình đào tạo của PMDA-ATC.",
+ "affected_en": "Regulatory officials and personnel from pharmaceutical and medical authorities participating in PMDA-ATC training programs.",
+ "timeline": [
+  {
+   "date": "2026-12-01",
+   "event_vi": "PMDA-ATC cập nhật tài liệu đào tạo và các khóa học e-learning.",
+   "event_en": "PMDA-ATC updated training materials and e-learning courses."
+  },
+  {
+   "date": "2027-03",
+   "event_vi": "ID đăng nhập e-learning hiện tại hết hiệu lực.",
+   "event_en": "Current e-learning login IDs become invalid."
+  }
+ ],
+ "implications_vi": [
+  "Thông tin mang tính chất cập nhật hoạt động đào tạo của cơ quan quản lý nước ngoài, không trực tiếp thay đổi quy định đăng ký thuốc tại Việt Nam.",
+  "Nhân sự làm công tác đăng ký và chất lượng có thể tham khảo các tài liệu hướng dẫn của ICH và IMDRF được đính kèm để cập nhật tiêu chuẩn quốc tế."
+ ],
+ "implications_en": [
+  "This information reflects training updates from a foreign regulatory agency and does not directly alter drug registration regulations in Vietnam.",
+  "Regulatory and quality affairs personnel can utilize the referenced ICH and IMDRF guidelines for keeping up with international standards."
+ ],
+ "source_excerpt": "æ¥æ¬èªãã¼ã¸ã¯ãã¡ã Learning Videos (Pmda Channel) The PMDA-ATC offers you videos on introduction to the main services of PMDA and what we do to promote international regulatory harmonization. PLAYLIST plays all the movies in the category at the external website (YouTube : Pmda Channel) . Category Pharmaceuticals Advanced Therapy Medicinal Products Medical Devices PMDA Efforts December 1, 2026 Updated E-learning Courses (Regulators only) The PMDA-ATC offers you videos regarding some specialized fields in the regulator-only website. PMDA-ATC E-learning portal; https://atc-elearning.pmda.go.jp/ To start the training courses, please register by the following steps; 1) Access to the application page, please fill in the form and submit it. ( https://www16.webcas.net/form/pub/pmda-atc/atcelearning ) 2) After checking your application by the secretariat, PMDA-ATC will send you Login ID and password normally within 5 business days. â3) Your login ID will become invalid in March 2027. Course List Pharmaceuticals December 1, 2026 Updated Advanced Therapy Medicinal Products Herbal Medicine Medical Devices December 1 , 2026 Updated Please refer to the Frequently Asked Questions (FAQ) . Reference for the E-learning materials ICH Guideline The link for the ICH Guidelines https://www.ich.org/page/ich-guidelines Training materials developed by ICH Working Groups, ICH Training Associates and external Training Providers can be found in the below Training Library. https://www.ich.org/page/training-library (Note) ICH: International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use IMDRF Document The link for the IMDRF Technical Documents https://www.imdrf.org/documents/library?f%5B0%5D=type%3Atechnical_document The link for the GHTF Final Documents https://www.imdrf.org/documents/ghtf-final-documents The link for the IMDRF Training Materials https://www.imdrf.org/training (Note) IMDRF: International Medical Device Regulators Forum"
+}

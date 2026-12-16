@@ -1,0 +1,38 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) duy trì một danh sách công khai các đơn vị môi giới thuốc dành cho người đã được cấp phép. Việc cập nhật định kỳ danh sách này nhằm đảm bảo tính minh bạch và cung cấp nguồn thông tin chính xác cho các cơ quan quản lý trong Khu vực Kinh tế Châu Âu (EEA) khi cần kiểm tra tư cách pháp nhân của các nhà cung cấp tại Anh.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) maintains a public register of authorised brokers dealing in human medicines. This list is updated regularly to ensure transparency and provide accurate information for national health regulators within the European Economic Area (EEA) to verify the legal status of UK-based brokers.",
+ "details_vi": [
+  "MHRA cập nhật thường xuyên danh sách các đơn vị môi giới thuốc được ủy quyền tại Vương quốc Anh trên cổng thông tin GOV.UK.",
+  "Tài liệu bao gồm các thông tin chi tiết của đơn vị như: tên công ty, mã số đăng ký và địa chỉ liên lạc.",
+  "Danh sách này được thiết kế như một tài liệu tham khảo công khai cho các cơ quan quản lý y tế tại các quốc gia thành viên EEA để kiểm soát tính tuân thủ của các nhà cung cấp tại Anh.",
+  "Người dùng có thể truy cập danh sách dưới dạng file định dạng CSV để dễ dàng tra cứu và xử lý dữ liệu.",
+  "Đối với các đơn vị muốn hoạt động trong lĩnh vực này, MHRA hướng dẫn quy trình đăng ký cụ thể thông qua cổng thông tin PCL, nơi cũng quản lý các thông tin về phân phối thuốc bán buôn và hoạt chất dược phẩm (API)."
+ ],
+ "details_en": [
+  "The MHRA regularly updates the official register of authorised human medicine brokers in the UK via the GOV.UK portal.",
+  "The register provides comprehensive details for each entity, including company name, registration number, and business address.",
+  "This list serves as a public resource for national health regulators in EEA member states to verify the authorisation status of UK-based brokers.",
+  "The document is available in CSV format, allowing for efficient access and data processing.",
+  "Entities seeking to operate as brokers must follow the MHRA registration process via the PCL portal, which also oversees wholesale distribution authorisations and active pharmaceutical ingredient (API) registrations."
+ ],
+ "affected_vi": "Các đơn vị môi giới thuốc tại Anh, các cơ quan quản lý y tế quốc gia trong khu vực EEA và các nhà cung cấp dược phẩm có liên quan đến chuỗi cung ứng tại Anh.",
+ "affected_en": "UK-based medicine brokers, national health regulators within the EEA, and pharmaceutical suppliers involved in the UK supply chain.",
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "event_vi": "Cập nhật mới nhất danh sách các đơn vị môi giới thuốc được ủy quyền.",
+   "event_en": "Latest update of the list of brokers authorised to deal in human medicines."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp nhập khẩu dược phẩm từ Anh cần đối chiếu danh sách này để đảm bảo đối tác cung ứng/môi giới đang giữ giấy phép hợp lệ.",
+  "Người làm công tác đăng ký thuốc nên theo dõi định kỳ các cập nhật từ MHRA để cập nhật thông tin trong hồ sơ tuân thủ liên quan đến chuỗi cung ứng.",
+  "Sử dụng danh sách như một nguồn xác minh uy tín trong các báo cáo đánh giá nhà cung cấp (Vendor Qualification)."
+ ],
+ "implications_en": [
+  "Companies importing medicinal products from the UK should cross-reference this register to ensure that their suppliers or brokers hold valid authorisations.",
+  "Regulatory affairs professionals should periodically monitor these MHRA updates to maintain accurate supply chain compliance documentation.",
+  "Utilize this register as a reliable verification source during vendor qualification processes."
+ ],
+ "source_excerpt": "Notice Register of brokers authorised to deal in human medicines Current listing of UK brokers authorised to broker human medicines, including company name, registration and address. From: Medicines and Healthcare products Regulatory Agency Published: 18 December 2014 Last updated: 4 December 2026 — See all updates Documents List of brokers authorised to deal in human medicines - December 2026 CSV , 2.83 KB View online Details A publicly available UK register for national health regulators in other European Economic Area ( EEA ) member states to check who is an authorised broker in the UK. See how to register as a broker . Contact Email pcl@mhra.gov.uk Users of the PCL portal for: wholesale distribution authorisations active substance registrations distance selling logo registrations For enquiries from manufacturing and wholesale distribution authorisation holders, broker registration and active pharmaceutical ingredient (API) registration holders about their licence/authorisation/registration. Updates to this page Last updated: 4 December 2026 Show all updates 4 December 2026 Updated List of brokers authorised to deal in human medicines 10 November 2026 Replaced List of brokers authorised to deal in human medicines - October 2026 with November 2026 7 October 2026 Added latest List of brokers authorised to deal in human medicines - October 2026 4 September 2026 Published 'List of brokers authorised to deal in human medicines - September 2026' 11 August 2026 Published 'List of brokers authorised to deal in human medicines - August 2026'. 10 July 2026 Published List of brokers authorised to deal in human medicines - July 2026 5 June 2026 Updated List of brokers authorised to deal in human medicines - June 2026 7 May 2026 Updated List of registered brokers 7 April 2026 Updated the List of brokers authorised to deal in human medicines to March 2026 version 5 March 2026 Added List of brokers authorised to deal in human medicines - March 2026 4 February 2026 Updated to add file - List of brokers authorised to deal in human medicines - February 2026 16 January 2026 Updated List of brokers authorised to deal in human medicines - January 2026 3 December 2025 Added List of brokers authorised to deal in human medicines - December 2025 5 November 2025 Published 'List of brokers authorised to deal in human medicines - November 2025' 3 October 2025 Changed to update List of brokers authorised to deal in human medicines. 2 September 2025 Update to add latest 'List of …"
+}

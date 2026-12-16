@@ -1,0 +1,36 @@
+{
+ "background_vi": "MHRA phát triển công cụ kiểm tra đề cương thử nghiệm lâm sàng ứng dụng trí tuệ nhân tạo nhằm hỗ trợ các nhà tài trợ tối ưu hóa hồ sơ trước khi nộp. Sáng kiến này giúp giảm thiểu tỷ lệ các Yêu cầu cung cấp thêm thông tin (RFIs) từ cơ quan quản lý, từ đó đẩy nhanh quá trình đánh giá và phê duyệt thử nghiệm lâm sàng tại Anh.",
+ "background_en": "The MHRA developed an AI-powered clinical trial protocol checker tool to assist sponsors in optimizing their dossiers prior to submission. This initiative aims to minimize the rate of Requests for Further Information (RFIs) from the regulatory agency, thereby expediting the clinical trial review and approval process in the UK.",
+ "details_vi": [
+  "Công cụ Clinical Trial Protocol Checker là một sản phẩm do Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) phát triển.",
+  "Công nghệ cốt lõi của công cụ này dựa trên trí tuệ nhân tạo (AI) để rà soát văn bản.",
+  "Phạm vi áp dụng dành cho các nhà tài trợ thử nghiệm lâm sàng (Clinical Trial sponsors) và những người đại diện được ủy quyền.",
+  "Chức năng chính là kiểm tra các bản thảo đề cương thử nghiệm lâm sàng trước khi nộp hồ sơ chính thức lên cơ quan quản lý.",
+  "Mục tiêu vận hành là phát hiện trước các lỗi hoặc vấn đề tiềm ẩn có khả năng dẫn đến việc MHRA phát hành Yêu cầu cung cấp thêm thông tin (RFIs)."
+ ],
+ "details_en": [
+  "The Clinical Trial Protocol Checker tool is a product developed by the Medicines and Healthcare products Regulatory Agency (MHRA).",
+  "The core technology of the tool relies on artificial intelligence (AI) to review documents.",
+  "The scope of application is intended for clinical trial sponsors and their authorized representatives.",
+  "The main function is to check draft clinical trial protocols prior to official submission to the regulatory agency.",
+  "The operational objective is to proactively identify errors or potential issues that could lead to the MHRA issuing Requests for Further Information (RFIs)."
+ ],
+ "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng, tổ chức nghiên cứu hợp đồng (CRO) và các nhóm pháp chế/đăng ký thuốc thực hiện các thử nghiệm lâm sàng tại thị trường Anh Quốc.",
+ "affected_en": "Clinical trial sponsors, contract research organizations (CROs), and regulatory/clinical operations teams conducting clinical trials in the UK market.",
+ "timeline": [
+  {
+   "date": "2026-11-30",
+   "event_vi": "MHRA chính thức công bố hướng dẫn về công cụ kiểm tra đề cương thử nghiệm lâm sàng.",
+   "event_en": "The MHRA officially published the guidance on the Clinical Trial Protocol Checker tool."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có kế hoạch nộp hồ sơ thử nghiệm lâm sàng tại Anh nên tìm hiểu và tận dụng các công cụ hỗ trợ rà soát bằng AI của MHRA để giảm thiểu rủi ro bị RFI.",
+  "Theo dõi sát các cập nhật tiếp theo từ MHRA về cách thức truy cập và vận hành chi tiết của công cụ kiểm tra đề cương này."
+ ],
+ "implications_en": [
+  "Companies planning to submit clinical trial applications in the UK should explore and utilize the MHRA's AI screening tools to minimize the risk of receiving RFIs.",
+  "Closely monitor further updates from the MHRA regarding access methods and detailed operation of this protocol checker tool."
+ ],
+ "source_excerpt": "Guidance Clinical trials for medicines: Clinical Trial Protocol Checker Clinical Trial sponsors and their representatives can use this AI-powered tool to check their draft protocols for potential issues that could lead to Requests for Further Information (RFIs) prior to submission. From: Medicines and Healthcare products Regulatory Agency Published: 30 November 2026 Documents Clinical trials for medicines: Clinical Trial Protocol Checker HTML Details The Clinical Trial Protocol Checker is a Medicines and Healthcare products Regulatory Agency (MHRA) product. Sign up for emails or print this page Print this page"
+}

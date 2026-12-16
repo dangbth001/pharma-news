@@ -1,0 +1,52 @@
+{
+ "background_vi": "Đây là tài liệu hướng dẫn thủ tục tiền cấp phép (pre-authorisation) được EMA cập nhật định kỳ dành cho người nộp hồ sơ theo quy trình tập trung (centralised procedure). Văn bản cung cấp các hướng dẫn chi tiết về quy định, thủ tục, yêu cầu kỹ thuật và các cập nhật pháp lý quan trọng để hỗ trợ doanh nghiệp chuẩn bị hồ sơ đăng ký thuốc tại EU.",
+ "background_en": "This is the EMA pre-authorisation procedural advice for users of the centralised procedure, periodically updated to reflect the latest regulatory developments. It provides comprehensive guidance on requirements, procedures, and technical standards to assist applicants in preparing marketing authorisation applications within the EU framework.",
+ "details_vi": [
+  "EMA nhấn mạnh tầm quan trọng của các cuộc họp tiền nộp hồ sơ (pre-submission meetings), lý tưởng nhất là khoảng 7 tháng trước ngày nộp dự kiến, để nhận tư vấn về thủ tục và quy định.",
+  "Doanh nghiệp phải đăng ký các địa điểm sản xuất và tổ chức trong Hệ thống Quản lý Tổ chức (OMS) trước khi nộp hồ sơ, đây là yêu cầu bắt buộc để tránh chặn quá trình thẩm định.",
+  "Tài liệu làm rõ các cơ sở pháp lý cho hồ sơ đăng ký theo Chỉ thị 2001/83/EC, bao gồm hồ sơ đầy đủ (Điều 8(3)), hồ sơ thuốc generic/hybrid/sinh học tương tự (Điều 10), và các trường hợp sử dụng lâu đời hoặc kết hợp cố định.",
+  "Từ 01/01/2022, quy định miễn trừ tiếng Ireland đã hết hạn, yêu cầu tiếng Ireland là ngôn ngữ xác thực đối với các quyết định của Ủy ban Châu Âu về cấp phép lưu hành cho các công ty đặt tại Ireland hoặc trong các thủ tục liên quan đến Referral, PSUR và PASS.",
+  "Hướng dẫn cung cấp tiêu chí chi tiết cho các doanh nghiệp vừa và nhỏ (SME) để nhận ưu đãi như giảm phí, hỗ trợ dịch thuật và tư vấn khoa học.",
+  "Bản cập nhật tháng 12/2026 bổ sung các mục mới về chứng nhận độc quyền dữ liệu chuyển nhượng (Transferable Data Exclusivity Voucher) cho các kháng sinh ưu tiên."
+ ],
+ "details_en": [
+  "EMA emphasizes the importance of pre-submission meetings, ideally held approximately 7 months prior to the anticipated submission date, to obtain procedural and regulatory advice.",
+  "Applicants must register sites and organizations in the Organisation Management Service (OMS) prior to regulatory submissions to avoid validation-blocking issues.",
+  "The document clarifies the legal basis for applications under Directive 2001/83/EC, including full applications (Art 8(3)), generic/hybrid/biosimilar applications (Art 10), and other established use or fixed combination pathways.",
+  "Since 1 January 2022, the Irish language derogation has expired, making Irish an authentic language for Commission decisions on marketing authorisations involving Irish-based holders or specific procedures like Referrals, PSURs, and PASS.",
+  "The guidance details criteria for SMEs to access incentives, including fee reductions, translation assistance, and scientific advice.",
+  "The December 2026 update includes new sections regarding Transferable Data Exclusivity Vouchers for priority antimicrobials."
+ ],
+ "affected_vi": "Các công ty dược phẩm dự định nộp hồ sơ đăng ký thuốc theo quy trình tập trung tại EMA (centrally-authorised medicinal products).",
+ "affected_en": "Pharmaceutical companies intending to submit marketing authorisation applications via the EMA centralised procedure.",
+ "timeline": [
+  {
+   "date": "2021-11-01",
+   "event_vi": "Bắt buộc đăng ký địa điểm và tổ chức trong OMS trước khi nộp hồ sơ.",
+   "event_en": "Mandatory registration of sites and organisations in OMS prior to submissions."
+  },
+  {
+   "date": "2022-01-01",
+   "event_vi": "Kết thúc miễn trừ ngôn ngữ tiếng Ireland tại các văn bản của EU.",
+   "event_en": "Expiry of Irish language derogation in EU documents."
+  },
+  {
+   "date": "2026-12",
+   "event_vi": "Cập nhật tài liệu hướng dẫn, bao gồm quy định mới về phiếu độc quyền dữ liệu cho kháng sinh ưu tiên.",
+   "event_en": "Document update, including new provisions for transferable data exclusivity vouchers for priority antimicrobials."
+  }
+ ],
+ "implications_vi": [
+  "Chuyên viên đăng ký cần rà soát hồ sơ theo mục lục các câu hỏi thường gặp (Q&A) trong tài liệu để đảm bảo tính sẵn sàng trước khi nộp.",
+  "Cần lưu ý thời điểm đăng ký trên hệ thống OMS và các mốc thời gian họp tư vấn tiền nộp hồ sơ (7 tháng trước ngày nộp dự kiến).",
+  "Theo dõi các cập nhật về quy định ngôn ngữ và các thay đổi trong quy trình thẩm định kháng sinh mới nếu đang phát triển các sản phẩm thuộc danh mục này.",
+  "Tham chiếu hướng dẫn của EMA khi chuẩn bị hồ sơ cho các thuốc sinh học hoặc thuốc có công nghệ mới."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should cross-reference their dossiers with the document's Q&A section to ensure readiness prior to submission.",
+  "Pay close attention to OMS registration timelines and the recommended 7-month pre-submission meeting window.",
+  "Monitor updates regarding language requirements and procedural changes for priority antimicrobials if applicable to the product pipeline.",
+  "Utilize EMA guidance when preparing submissions for biologics or advanced therapy medicinal products."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 11 December 2026 EMA/24037/2019 Human Medicines Division European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure Important information regarding ending of Irish language derogation As of 1st January 2022, a derogation expires concerning the status of Irish as a working language of the EU Institutions. This means that Irish will be the authentic language of Commission decisions on marketing authorisations, including the product information they contain, addressed to any marketing authorisation holder established in Ireland, unless they request a language waiver. This will also apply to post-authorisation decisions of the European Commission addressed to EU Member States, including the product information they contain, which will be translated into Irish together with the other official EU languages, for the following procedures: Referrals, Periodic safety update reports (PSURs), Post- authorisation safety studies (PASS). Companies should be aware that at a certain point in the future a more extensive use of the Irish language may be required. Please see also: Irish language (EMA webpage) and Guidance on Irish language derogation ending on 1 January 2022. Important technical information As of 1st of November 2021, the registration of new sites and organisations for centrally-authorised medicinal products in Organisation Management Service (OMS) will become mandatory prior to the associated regulatory submissions to the Agency (e.g. transfer of the marketing authorisation, addition of a manufacturing site). The EMA would like to emphasise the importance of these site/organisation registrations in OMS prior to pre- and post-authorisation submissions, in order to avoid any delay in the start of these procedures, as this would constitute a validation blocking issue. Please see also: SPOR Web UI (europa.eu) and Q&A on the mandatory use of OMS for CAPs European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure EMA/24037/2019 Page 2/154 This integrated version has been created for printing purposes only. Please refer …"
+}

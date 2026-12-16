@@ -1,0 +1,53 @@
+{
+ "background_vi": "Văn bản này cập nhật quy trình tiền thẩm định vắc-xin của WHO sau phiên bản gần nhất được công bố năm 2013 trong TRS 978. Quá trình đại dịch COVID-19 và các tương tác thực tế với các bên liên quan đã làm nổi bật sự cần thiết phải cải tiến các quy trình quản lý, tăng cường hợp tác giữa các cơ quan quản lý quốc gia (NRA) và WHO, đồng thời thiết lập khung pháp lý linh hoạt để đáp ứng các mối đe dọa sức khỏe cộng đồng.",
+ "background_en": "This document updates the WHO vaccine prequalification procedure following the last revision published in 2013 in TRS 978. The COVID-19 pandemic and practical interactions with stakeholders highlighted the need to improve regulatory processes, enhance collaboration between National Regulatory Authorities (NRAs) and WHO, and establish flexible regulatory frameworks to address public health threats.",
+ "details_vi": [
+  "Văn bản quy định rõ các điều kiện chấp nhận hồ sơ, bao gồm việc vắc-xin phải thuộc danh mục sản phẩm ưu tiên mua sắm của Liên Hợp Quốc, đáp ứng tiêu chí về tính phù hợp theo chương trình (PSPQ), và được giám sát bởi cơ quan quản lý quốc gia (NRA) đạt mức trưởng thành ML3 hoặc ML4 theo GBT của WHO.",
+  "Cấu trúc quy trình đánh giá cung cấp 3 con đường chính: Đánh giá toàn diện (Full assessment) áp dụng khi NRA đạt ML3; Đánh giá rút gọn (Abbreviated assessment) áp dụng cho vắc-xin được cấp phép bởi các Cơ quan được WHO niêm phong (WLA) có ký kết thỏa thuận hợp tác chia sẻ thông tin; và Đánh giá nhanh (Fast-track) trong các tình huống khẩn cấp hoặc thiếu hụt nguồn cung trầm trọng.",
+  "Đối với sản phẩm sản xuất tại nhiều cơ sở hoặc nhiều quốc gia khác nhau, mỗi thành phẩm cuối cùng được coi là một sản phẩm độc lập và phải được tiền thẩm định riêng biệt, yêu cầu phải có hợp đồng dài hạn và dữ liệu so sánh tính tương đương.",
+  "Nhà sản xuất bắt buộc phải gửi Thư bày tỏ ý định (Letter of Intent) ít nhất 6 tháng trước ngày dự định nộp hồ sơ, kèm theo việc tuân thủ các kỳ hạn nộp hồ sơ cố định trong năm vào các ngày 31/01, 31/05 và 30/09.",
+  "Hồ sơ đăng ký phải tuân theo cấu trúc CTD chuẩn ICH (Module 2 đến 5) kết hợp với Module 1 được thiết kế riêng cho tiền thẩm định vắc-xin của WHO, nhằm giảm bớt gánh nặng chuẩn bị nhiều định dạng khác nhau cho doanh nghiệp.",
+  "Quy trình sàng lọc hồ sơ sẽ kiểm tra tính tuân thủ định dạng và nội dung trước khi tiến hành tính phí và lập hội đồng thẩm định; hồ sơ không đạt tiêu chí chương trình sẽ bị từ chối ngay lập tức.",
+  "Quá trình kiểm tra cơ sở sản xuất (GMP inspections) được thực hiện thông qua đánh giá tại chỗ, đánh giá hồ sơ (desk assessment) hoặc kết hợp cả hai, nhằm đảm bảo tuân thủ tiêu chuẩn sản xuất và các yêu cầu đấu thầu quốc tế.",
+  "Các cam kết hậu tiền thẩm định yêu cầu nhà sản xuất phải nộp báo cáo biến cố bất lợi nghiêm trọng (AEFI) và khiếu nại chất lượng trong vòng tối đa 15 ngày, cập nhật các thay đổi theo hướng dẫn biến đổi, và nộp Báo cáo thường niên vắc-xin tiền thẩm định (PQVAR) thông qua cổng thông tin điện tử ePQS.",
+  "WHO duy trì quyền áp dụng các biện pháp quản lý rủi ro chất lượng như tăng cường giám sát, đình chỉ mua sắm hoặc rút tên khỏi danh sách (delisting) trong trường hợp nhà sản xuất vi phạm các cam kết tuân thủ."
+ ],
+ "details_en": [
+  "The document outlines conditions for application acceptance, including that the vaccine must be on the UN procurement priority list, meet programmatic suitability for prequalification (PSPQ) criteria, and be overseen by an NRA achieving Maturity Level 3 (ML3) or 4 under the WHO GBT.",
+  "The assessment process provides three main pathways: Full assessment applicable when the NRA is at ML3; Abbreviated assessment for vaccines licensed by WHO-Listed Authorities (WLAs) with collaboration agreements; and Fast-track assessment for emergencies or severe supply shortages.",
+  "For products manufactured at multiple sites or across different countries, each final product is considered unique and must be prequalified separately, requiring long-term contracts and comparability data.",
+  "Manufacturers are strictly required to submit a Letter of Intent at least 6 months prior to the intended submission date, adhering to fixed annual submission windows on January 31, May 31, and September 30.",
+  "Application dossiers must follow the ICH CTD structure (Modules 2 to 5) combined with a customized Module 1 specifically designed for WHO vaccine prequalification to reduce formatting burdens for companies.",
+  "Dossier screening verifies format and content compliance before fee invoicing and expert panel appointment; dossiers failing mandatory programmatic criteria will be immediately rejected.",
+  "Manufacturing site inspections (GMP inspections) are conducted via on-site audits, desk assessments, or a combination of both to verify compliance with manufacturing standards and international tender specifications.",
+  "Post-prequalification commitments require manufacturers to submit serious adverse event following immunization (AEFI) reports and quality complaints within a maximum of 15 days, report variations according to guidance, and submit the Prequalified Vaccine Annual Report (PQVAR) via the ePQS portal.",
+  "WHO retains the right to apply quality risk management measures such as enhanced monitoring, suspension of procurement, or delisting if manufacturers fail to comply with post-prequalification requirements."
+ ],
+ "affected_vi": "Các nhà sản xuất vắc-xin trên toàn cầu có định hướng cung cấp sản phẩm cho các cơ quan mua sắm của Liên Hợp Quốc (như UNICEF), các cơ quan quản lý dược quốc gia (NRA) tại các quốc gia thành viên, và các tổ chức quốc tế.",
+ "affected_en": "Global vaccine manufacturers aiming to supply products to United Nations procurement agencies (such as UNICEF), National Regulatory Authorities (NRAs) in Member States, and international organizations.",
+ "timeline": [
+  {
+   "date": "2026-06-12",
+   "event_vi": "Công bố bản dự thảo quy trình tiền thẩm định vắc-xin để lấy ý kiến công chúng.",
+   "event_en": "Publication of the draft procedure for prequalification of vaccines for public consultation."
+  },
+  {
+   "date": "2026-07-10",
+   "event_vi": "Hạn chót nhận ý kiến đóng góp cho bản dự thảo qua biểu mẫu trực tuyến hoặc email.",
+   "event_en": "Deadline for submitting comments on the draft via the online feedback form or email."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất vắc-xin tại Việt Nam muốn tham gia thị trường cung ứng cho Liên Hợp Quốc cần rà soát hệ thống chất lượng và chuẩn bị hồ sơ theo định dạng ICH CTD kết hợp Module 1 của WHO.",
+  "Cần lưu ý yêu cầu về mức độ trưởng thành của cơ quan quản lý dược (NRA đạt ML3 trở lên) để đảm bảo điều kiện nộp hồ sơ tiền thẩm định.",
+  "Các nhà sản xuất nên nghiên cứu kỹ các mốc thời hạn nộp hồ sơ cố định (31/01, 31/05, 30/09) và quy định nộp Thư bày tỏ ý định trước 6 tháng.",
+  "Cần cập nhật các yêu cầu khắt khe về báo cáo hậu mãi như nộp PQVAR định kỳ hàng năm và báo cáo AEFI trong vòng 15 ngày."
+ ],
+ "implications_en": [
+  "Vaccine manufacturers in Vietnam intending to supply products to UN agencies should review their quality systems and prepare dossiers according to the ICH CTD format combined with WHO's Module 1.",
+  "Attention must be paid to the regulatory maturity requirement of the national regulatory authority (NRA at ML3 or higher) to ensure eligibility for prequalification submission.",
+  "Manufacturers should carefully track the fixed annual submission deadlines (January 31, May 31, September 30) and the requirement to submit a Letter of Intent 6 months in advance.",
+  "Companies must stay updated on strict post-market reporting requirements, such as annual PQVAR submissions and 15-day AEFI reporting windows."
+ ],
+ "source_excerpt": "WHO’s Procedure for prequaliﬁcation of vaccines (Draft for review) The distribution of this draft document is intended to provide information on the proposed document WHO’s procedure for Prequaliﬁcation of vaccines to a broad audience and to ensure transparency of the consultation process. Written comments proposing modiﬁcations to this text MUST be received by 10 July 2026. Feedback is through the on-line platform. In case feedback through the online platform is not feasible please contact us through vaccprequal@who.int indicating “Feedback PQ vaccines procedure” WHO's procedure for Prequaliﬁcation of vaccines – draft for review June 2026 2 Table of contents Abbreviations and glossary ............................................................................................ 4 1 Introduction ........................................................................................................... 5 2 Assessment process .............................................................................................. 7 2.1 Conditions for acceptance of applications ........................................................ 7 2.2 Selection of assessment pathways ................................................................... 7 2.2.1 Full assessment ....................................................................................... 8 2.2.2 Abbreviated assessment process .............................................................. 9 2.2.3 Fast-track assessment process ............................................................... 10 2.3 Special considerations for submissions related to products manufactured at multiple sites or in different countries ....................................................................... 11 2.4 Letter of Intent to submit an application .......................................................... 12 2.5 Submission deadlines ................................................................................... 12 2.6 Meetings between manufacturers and PQ ....................................................... 12 2.7 Submission format ........................................................................................ 13 2.8 Screening of the dossier and payment of fees .................................................. 13 2.9 Letter of agreement ....................................................................................... 14 2.10 Assessment of the dossier …"
+}

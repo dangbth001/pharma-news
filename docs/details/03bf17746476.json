@@ -1,0 +1,61 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Y tế Anh (MHRA) cùng các cơ quan thuộc Liên minh Access (Access Consortium) đã công bố quy trình hoạt động chi tiết cho Sáng kiến chia sẻ công việc đối với Hoạt chất mới (NASWSI) và Sáng kiến tương tự sinh học (BSWSI). Sáng kiến này nhằm tăng cường hợp tác quốc tế trong việc đánh giá và cấp phép thuốc, giúp đảm bảo bệnh nhân tiếp cận kịp thời với các sản phẩm y tế chất lượng cao, an toàn và hiệu quả. Tài liệu này cập nhật các bước thực hiện từ giai đoạn tiền nộp hồ sơ, nộp hồ sơ, đánh giá phối hợp cho đến giai đoạn ra quyết định quốc gia.",
+ "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) and other regulatory authorities within the Access Consortium have published detailed operational procedures for the New Active Substance Work Sharing Initiative (NASWSI) and Biosimilar Work Sharing Initiative (BSWSI). This initiative aims to enhance international cooperation in the evaluation and authorization of medicines, ensuring timely patient access to high-quality, safe, and effective therapeutic products. The document outlines procedures spanning from pre-submission, dossier filing, joint assessment, to the final national sovereign decision stage.",
+ "details_vi": [
+  "Sáng kiến chia sẻ công việc áp dụng cho hồ sơ xin cấp phép hoạt chất mới (New Active Substance) và thuốc tương tự sinh học (Biosimilar) hoặc chỉ định mới, được nộp đồng thời tới ít nhất hai, ưu tiên nhiều hơn, cơ quan quản lý thuộc Liên minh Access (gồm TGA của Úc, HC của Canada, HSA của Singapore, SMC của Thụy Sĩ và MHRA của Anh).",
+  "Ứng viên cần nộp Thư bày tỏ quan tâm (Expression of Interest - EoI) sử dụng mẫu biểu tương ứng ít nhất 3 đến 6 tháng trước ngày dự kiến nộp hồ sơ, tùy thuộc vào việc nộp theo quy trình chuẩn hay quy trình ưu tiên Promise Pilot pathway.",
+  "Hồ sơ đăng ký phải được nộp định dạng eCTD tại các quốc gia cho phép, trong đó các module từ 2 đến 5 nhìn chung phải tương đồng giữa các cơ quan, kèm theo bảng tổng hợp các điểm khác biệt (Summary of differences) nếu có.",
+  "Phân công công việc đánh giá (Role determination) sẽ được các cơ quan phối hợp thống nhất; ví dụ trong trường hợp 3 cơ quan tham gia, mỗi cơ quan sẽ chủ trì đánh giá một module cụ thể (Module 3, 4 hoặc 5) và các cơ quan còn lại sẽ tiến hành thẩm định chéo (peer review).",
+  "Giai đoạn nộp hồ sơ và đánh giá (Phase 2) có mốc Ngày 0 (Day 0) là ngày hồ sơ được chính thức chấp nhận sau quá trình sàng lọc hành chính và kỹ thuật kéo dài từ 30 đến 45 ngày.",
+  "Thời gian đánh giá mặc định cho quy trình chuẩn kéo dài tối đa từ 225 đến 255 ngày lịch (khoảng 180 ngày không tính thời gian phản hồi của doanh nghiệp), kết thúc bằng việc ban hành danh sách câu hỏi tổng hợp (Consolidated LoQ) và các báo cáo đánh giá.",
+  "Đối với lộ trình ưu tiên (Promise Pilot pathway), hồ sơ phải đáp ứng tiêu chí điều trị bệnh lý nghiêm trọng, đe dọa tính mạng và chưa có phương pháp điều trị nào khác được đăng ký tại các khu vực tham gia; thời gian phản hồi câu hỏi cuốn chiếu (rolling questions) trong lộ trình này là 15 ngày.",
+  "Giai đoạn cuối cùng (Phase 3 National steps) là bước ra quyết định chủ quyền độc lập (separate sovereign decisions) của từng cơ quan quản lý quốc gia, bao gồm việc hoàn thiện nhãn sản phẩm và công bố báo cáo đánh giá công khai."
+ ],
+ "details_en": [
+  "The work-sharing initiatives apply to applications for new active substances (NAS), biosimilars, and new indications submitted simultaneously to at least two, preferably more, regulatory authorities within the Access Consortium (comprising TGA Australia, HC Canada, HSA Singapore, SMC Switzerland, and MHRA UK).",
+  "Applicants must submit an Expression of Interest (EoI) using the relevant form at least 3 to 6 months prior to the target submission date, depending on whether the application follows the standard procedure or the Promise Pilot priority pathway.",
+  "Dossiers must be submitted in eCTD format where permitted, ensuring that Modules 2 to 5 are generally identical across participating countries, accompanied by a completed 'Summary of differences' table if discrepancies exist.",
+  "Review responsibilities are allocated collaboratively among the Access partners; for example, in a three-agency collaboration, each agency may take the lead on reviewing a specific module (Module 3, 4, or 5) while the other agencies conduct a peer review.",
+  "Phase 2 (Application submission and assessment) begins with Day 0, set upon the acceptance of the application following technical and administrative screening which typically takes 30 to 45 days.",
+  "The default evaluation timeframe for the standard pathway is up to 225 to 255 calendar days (approximately 180 active review days excluding stop-clocks), culminating in the issuance of a consolidated List of Questions (LoQ) and final assessment reports.",
+  "For the Promise Pilot priority pathway, applications must target serious, life-threatening conditions with no currently registered treatments in participating jurisdictions, and responses to rolling questions must be submitted within 15 calendar days.",
+  "Phase 3 covers national steps leading to separate sovereign decisions by each regulatory agency, including the finalization of product labelling and publication of public assessment reports."
+ ],
+ "affected_vi": "Các công ty dược phẩm đa quốc gia và nhà phát triển thuốc mới, thuốc tương tự sinh học có nhu cầu nộp hồ sơ xin cấp phép lưu hành đồng thời tại các thị trường thuộc Liên minh Access (Anh, Úc, Canada, Singapore, Thụy Sĩ).",
+ "affected_en": "Multinational pharmaceutical companies and developers of new active substances and biosimilars seeking simultaneous marketing authorization submissions across Access Consortium markets (UK, Australia, Canada, Singapore, and Switzerland).",
+ "timeline": [
+  {
+   "date": "2021-06-29",
+   "event_vi": "Công bố phiên bản gốc V1.0 của Quy trình hoạt động chuẩn (OP) cho NASWSI.",
+   "event_en": "Original publication of Operational Procedures V1.0 for NASWSI."
+  },
+  {
+   "date": "2023-12-13",
+   "event_vi": "Cập nhật phiên bản V1.1 liên quan đến lộ trình Promise Pilot pathway.",
+   "event_en": "Update on Promise Pilot pathway in version V1.1."
+  },
+  {
+   "date": "2025-06-01",
+   "event_vi": "Cập nhật phiên bản V1.2 liên quan đến lộ trình Promise Pilot pathway.",
+   "event_en": "Update on Promise Pilot pathway in version V1.2."
+  },
+  {
+   "date": "2026-12-02",
+   "event_vi": "Cập nhật mới nhất được ghi nhận trên trang hướng dẫn và quy định của MHRA.",
+   "event_en": "Latest update recorded on MHRA guidance and regulation page."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc nên cân nhắc tận dụng cơ chế chia sẻ công việc (NASWSI/BSWSI) của Liên minh Access khi có kế hoạch nộp hồ sơ song song tại nhiều cơ quan quản lý thành viên để tối ưu hóa thời gian đánh giá.",
+  "Cần lưu ý gửi Thư bày tỏ quan tâm (EoI) sớm từ 3 đến 6 tháng trước thời điểm nộp hồ sơ chính thức và chuẩn bị bộ hồ sơ đồng nhất giữa các nước (đặc biệt các module từ 2 đến 5).",
+  "Theo dõi sát các yêu cầu đặc thù về Module 1 và nhãn sản phẩm của từng quốc gia vì các cơ quan Access sẽ đưa ra quyết định chủ quyền độc lập ở giai đoạn cuối.",
+  "Tuân thủ nghiêm ngặt các mốc thời gian phản hồi câu hỏi (30/60 ngày cho LoQ tổng hợp hoặc 15 ngày cho câu hỏi cuốn chiếu trong lộ trình ưu tiên)."
+ ],
+ "implications_en": [
+  "Pharmaceutical applicants should consider leveraging the Access Consortium work-sharing initiatives (NASWSI/BSWSI) when planning simultaneous submissions across multiple member agencies to optimize review timelines.",
+  "Ensure timely submission of the Expression of Interest (EoI) 3 to 6 months prior to formal filing and maintain a consistent core dossier across participating countries (specifically Modules 2 through 5).",
+  "Pay close attention to country-specific requirements for Module 1 and product labelling, as Access agencies make separate sovereign decisions at the final stage.",
+  "Strictly adhere to the specified response timelines (30/60 days for consolidated LoQ or 15 days for rolling questions under the priority pathway)."
+ ],
+ "source_excerpt": "Operational Procedures (OP) Access Consortium New Active Substance Work-sharing Initiative (NASWSI) Version Description of Change Author Effective Date V 1.0 Original publication Access NASWSI WG June 29, 2021 V 1.1 Update on Promise Pilot pathway Access NASWSI WG December 13, 2023 V 1.2 Update on Promise Pilot pathway Access NASWSI WG June 1, 2025 2 Table of contents Introduction................................................................................................................................................................ 3 Applicant and application selection ........................................................................................................................... 3 Requirements for applications ............................................................................................................................... 3 Dossier requirements ............................................................................................................................................. 4 Phase 1: Pre-procedure – confirmation of operational approach ............................................................................. 4 Technical (scientific) pre-submission meeting/teleconference ............................................................................. 4 Submission of EoI form .......................................................................................................................................... 4 Pilot access request for priority review: Promise Pilot pathway ........................................................................... 5 Role determination for Access partners ................................................................................................................ 6 Development of an evaluation plan and timeline .................................................................................................. 6 Logistical pre-submission teleconference .............................................................................................................. 6 Phase 2: Application submission and assessment ...................................................................................................... 7 Milestone 1: Submission of the application ........................................................................................................... 7 Milestone 3: Consolidated LoQ issued to the applicants …"
+}
