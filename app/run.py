@@ -98,9 +98,12 @@ def widget_feed(items: list[dict], removed: set) -> dict:
         if len(summary) > 240:
             summary = summary[:237].rsplit(" ", 1)[0] + "…"
         title = (it.get("title_vi") or it["title"]).strip()
+        if summary[:30].lower() == title[:30].lower():
+            # Tóm tắt mở đầu bằng đúng tiêu đề thì widget hiện lặp lại: lấy các ý chính thay thế.
+            summary = " ".join(k.strip() for k in (it.get("key_points_vi") or [])[:3])
         out.append({"id": it["id"], "agency": it.get("agency", ""), "category": it.get("category", ""),
                     "date": it.get("published") or it["first_seen"][:10],
-                    "title": clip(title, 52), "brief": sentences(summary, 80) or next((k for k in it.get("key_points_vi") or [] if len(k) <= 80), ""), "summary": sentences(summary, 170),
+                    "title": clip(title, 52), "brief": sentences(summary, 80) or next((k for k in it.get("key_points_vi") or [] if len(k) <= 80), ""), "summary": sentences(summary, 200) or clip(summary, 200),
                     "importance": it.get("importance", 0)})
         if len(out) >= WIDGET_ITEMS:
             break
