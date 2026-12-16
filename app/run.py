@@ -77,6 +77,17 @@ def clip(text: str, n: int) -> str:
     return re.sub(r"\s+\S*$", "", text[: n - 1]).rstrip(" ,.;:-–") + "…"
 
 
+def sentences(text: str, n: int) -> str:
+    """Các câu nguyên vẹn từ đầu đoạn, tối đa n ký tự (không cắt giữa câu); rỗng nếu câu đầu đã dài hơn n."""
+    out = ""
+    for part in re.split(r"(?<=[.!?])\s+", text.strip()):
+        cand = (out + " " + part).strip()
+        if len(cand) > n:
+            break
+        out = cand
+    return out
+
+
 def widget_feed(items: list[dict], removed: set) -> dict:
     """docs/widget.json: bản gọn (vài chục KB) cho widget iPhone, vì data.json quá lớn để widget tải."""
     out = []
@@ -89,7 +100,7 @@ def widget_feed(items: list[dict], removed: set) -> dict:
         title = (it.get("title_vi") or it["title"]).strip()
         out.append({"id": it["id"], "agency": it.get("agency", ""), "category": it.get("category", ""),
                     "date": it.get("published") or it["first_seen"][:10],
-                    "title": clip(title, 52), "summary": summary,
+                    "title": clip(title, 52), "brief": sentences(summary, 80) or next((k for k in it.get("key_points_vi") or [] if len(k) <= 80), ""), "summary": sentences(summary, 170),
                     "importance": it.get("importance", 0)})
         if len(out) >= WIDGET_ITEMS:
             break
