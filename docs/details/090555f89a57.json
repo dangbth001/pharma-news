@@ -1,0 +1,48 @@
+{
+ "background_vi": "Các sản phẩm liệu pháp tế bào và gen (CGT) có độ phức tạp sinh học cao và tính biến thiên lớn, khiến việc xác định và kiểm soát hiệu lực gặp nhiều thách thức. Hướng dẫn ban hành năm 2011 chủ yếu tập trung vào các xét nghiệm hiệu lực truyền thống. Nhằm bắt kịp sự phát triển của công nghệ và nâng cao tính khả thi, FDA đã chuyển dịch mô hình sang 'chiến lược đảm bảo hiệu lực' toàn diện hơn, kết hợp quản trị rủi ro trong toàn bộ quy trình sản xuất.",
+ "background_en": "Human cellular and gene therapy (CGT) products exhibit significant biological complexity and variability, creating substantial hurdles for potency evaluation and control. The previous 2011 guidance was largely centered on standalone potency assays. To reflect advancements in manufacturing science and provide a pragmatic framework, FDA transitioned towards a comprehensive 'potency assurance strategy' encompassing risk management across the entire manufacturing lifecycle.",
+ "details_vi": [
+  "Văn bản được phát hành chính thức bởi Văn phòng Sản phẩm Điều trị (OTP) thuộc CBER, FDA với mã Docket FDA-2023-D-4299, thay thế văn bản ban hành tháng 1 năm 2011.",
+  "Hướng dẫn chuyển đổi cách tiếp cận từ việc chỉ dựa vào xét nghiệm hiệu lực xuất xưởng đơn lẻ sang một chiến lược đảm bảo hiệu lực tổng thể dựa trên khoa học và rủi ro.",
+  "Chiến lược này bao gồm việc tích hợp kiểm soát chặt chẽ thiết kế quy trình sản xuất, các biện pháp kiểm soát quá trình sản xuất, kiểm soát nguyên vật liệu đầu vào, các xét nghiệm trong quá trình (in-process testing) và thử nghiệm xuất xưởng lô.",
+  "Mục tiêu cốt lõi của chiến lược là đảm bảo rằng mọi lô sản phẩm khi được giải phóng ra thị trường đều sở hữu năng lực sinh học đặc hiệu nhằm đạt được hiệu quả điều trị mong muốn.",
+  "Cơ quan quản lý khuyến nghị các cơ sở tích hợp cách tiếp cận này vào hệ thống chất lượng hiện tại dựa trên nguyên tắc quản lý rủi ro chất lượng (Quality Risk Management).",
+  "FDA CBER OTP đã tổ chức hội thảo trực tuyến vào ngày 10 tháng 12 năm 2026 để giải thích các nội dung trọng tâm của văn bản chính thức và giải đáp thắc mắc từ các bên liên quan."
+ ],
+ "details_en": [
+  "The document is formally issued by the Office of Therapeutic Products (OTP) within FDA CBER under Docket Number FDA-2023-D-4299, superseding the January 2011 guidance.",
+  "The guidance shifts regulatory focus from relying solely on standalone lot-release potency testing to implementing a science- and risk-based potency assurance strategy.",
+  "This strategy spans manufacturing process design, process control, raw and starting material control, in-process testing, and potency lot release assays.",
+  "The overarching objective is to verify that each released product lot consistently maintains the specific capacity to yield the intended therapeutic effect.",
+  "Manufacturers are recommended to incorporate these potency assurance concepts into their current quality systems grounded in quality risk management.",
+  "FDA CBER OTP conducted a public webinar on December 10, 2026, to highlight key elements of the final guidance and answer stakeholder inquiries."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu phát triển, sản xuất và nộp hồ sơ đăng ký thuốc/sinh phẩm thuộc nhóm liệu pháp tế bào và liệu pháp gen (CGT).",
+ "affected_en": "Manufacturers, applicants, and developers of human cellular therapy and gene therapy (CGT) products.",
+ "timeline": [
+  {
+   "date": "2011-01",
+   "event_vi": "FDA ban hành văn bản hướng dẫn 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products'.",
+   "event_en": "FDA issued the guidance 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products'."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "FDA CBER OTP tổ chức hội thảo trực tuyến công khai về hướng dẫn đảm bảo hiệu lực cho sản phẩm CGT.",
+   "event_en": "FDA CBER OTP hosted a virtual public webinar on the final guidance for CGT potency assurance."
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "FDA công bố bản hướng dẫn chính thức (Final Guidance).",
+   "event_en": "FDA released the final guidance document."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển hoặc nhập khẩu các sản phẩm CGT tại Việt Nam cần cập nhật quan điểm quản lý mới của FDA: hiệu lực không chỉ chứng minh bằng một xét nghiệm xuất xưởng đơn lẻ mà là chuỗi kiểm soát chất lượng từ thiết kế đến IPC.",
+  "Cần rà soát lại hồ sơ CMC, đặc biệt là phần biện giải tiêu chuẩn chất lượng (justification of specifications) và chiến lược kiểm soát (control strategy) đối với hiệu lực sản phẩm nếu chuẩn bị hồ sơ theo tiêu chuẩn FDA."
+ ],
+ "implications_en": [
+  "Companies developing or registering CGT products in Vietnam should note FDA's paradigm shift: potency is demonstrated not solely via release tests but through an overarching control strategy spanning design to IPC.",
+  "Review CMC documentation, especially the justification of specifications and overall control strategy regarding potency, when aligning with stringent reference authorities like the US FDA."
+ ],
+ "source_excerpt": "Docket Number: FDA-2023-D-4299 Issued by: Guidance Issuing Office Center for Biologics Evaluation and Research, Office of Therapeutic Products This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. We, the FDA, are issuing this guidance to assist you (manufacturers, applicants, and other stakeholders) in developing approaches for assuring the potency of CGT products. A potency assurance strategy is a multifaceted and flexible approach that reduces risks to the potency of a product through manufacturing process design, manufacturing process control, material control, in-process testing, and potency lot release assays. The goal of a potency assurance strategy is to ensure that every lot of a product released will have the specific ability or capacity to achieve the intended therapeutic effect. This final guidance supersedes the document entitled “Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products,” dated January 2011. This guidance describes FDA’s recommendations for potency assays for CGT products along with a comprehensive approach to potency assurance that is grounded in quality risk management and can be integrated into your current quality system. The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) hosted a virtual public webinar on December 10, 2026 to highlight key considerations in the final guidance and answer stakeholder questions. Watch the recording to learn more . Submit Comments Submit Comments Online You can submit online or written comments on any guidance at any time (see 21 CFR 10.115(g)(5)) If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2023-D-4299 . Questions? Contact Point Center for Biologics Evaluation and Research (CBER) Food and Drug Administration 10903 New Hampshire Ave Bldg. 71, Rm. 3103 Silver Spring, MD 20993-0002 industry.biologics@fda.hhs.gov (800) 835-4709 (240) 402-8010"
+}

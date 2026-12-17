@@ -1,0 +1,53 @@
+{
+ "background_vi": "Tại Vương quốc Anh, bệnh hiếm ảnh hưởng đến hơn 3,5 triệu người, nhưng chỉ khoảng 5% trong số khoảng 10.000 bệnh hiếm có thuốc điều trị được phê duyệt. Các mô hình quản lý truyền thống thường yêu cầu quần thể bệnh nhân lớn và thử nghiệm giai đoạn 3 đối chứng ngẫu nhiên, điều bất khả thi đối với các bệnh cực hiếm hoặc các đột biến di truyền mang tính cá thể. Nhằm rút ngắn thời gian phát triển thuốc từ 10-12 năm xuống mức tối ưu hơn, MHRA đề xuất khung pháp lý mới nhằm hỗ trợ tiếp cận sớm nhưng vẫn kiểm soát nghiêm ngặt về chất lượng, an toàn và hiệu quả.",
+ "background_en": "In the UK, rare diseases affect over 3.5 million people, yet only approximately 5% of around 10,000 rare conditions have an approved medicinal product. Conventional regulatory pathways assume large patient populations and confirmatory Phase 3 randomised trials, which are impractical for extremely rare conditions or private genetic variants. To compress traditional development timelines of 10-12 years, MHRA proposed this new framework to facilitate early patient access while maintaining rigorous standards of safety, quality, and efficacy.",
+ "details_vi": [
+  "Khung pháp lý được thiết kế độc lập với công nghệ (technology-agnostic), áp dụng cho nhiều nhóm sản phẩm từ phân tử nhỏ tái định vị, sản phẩm thuốc sinh học tiên tiến (ATMP), đến các sản phẩm cá thể hóa hoặc nền tảng sản xuất mới.",
+  "Đối tượng trọng tâm là các bệnh có tỷ lệ hiện mắc điển hình tại Vương quốc Anh khoảng 1/50.000 người trở xuống, có rào cản định lượng đối với thử nghiệm thông thường như: số lượng bệnh nhân quá ít để làm thống kê suy luận, hội chứng chưa rõ tên (syndrome without a name), hoặc cần ngoại suy lâm sàng.",
+  "Cốt lõi của khung pháp lý là Giấy phép Lưu hành Thử nghiệm (IMA) - một hình thức cấp phép duy nhất cho phép kết hợp việc tiến hành nghiên cứu lâm sàng với việc lưu hành thuốc có kiểm soát khi đã có bằng chứng thuyết phục ban đầu.",
+  "Quy trình gồm 4 bước chính: (1) Họp trao đổi sớm (Early Engagement Meeting); (2) Cấp chỉ định bệnh hiếm (RD Designation); (3) Đăng ký IMA chính thức; và (4) Giám sát lâm sàng liên tục sau cấp phép.",
+  "MHRA có thể ban hành Ý kiến Khoa học (Scientific Opinion) sau cuộc họp trao đổi sớm để cung cấp điểm tựa pháp lý cho nhà phát triển. Ý kiến thuận lợi sẽ được công bố công khai kèm báo cáo đánh giá trong vòng 30 ngày.",
+  "Để được cấp Chỉ định bệnh hiếm (RD Designation), đơn vị đăng ký phải chứng minh mức độ nghiêm trọng, nhu cầu y tế chưa đáp ứng, dữ liệu dịch tễ học và giải trình rõ các rào cản định lượng không thể tiến hành thử nghiệm lâm sàng thông thường.",
+  "Hồ sơ xin cấp IMA tuân thủ quy chế thử nghiệm lâm sàng và chuẩn mực GCP (ICH E6, ICH E8), được thẩm định theo quy trình MA quốc gia với khung thời gian xem xét ban đầu là 90 ngày.",
+  "Bằng chứng được chấp nhận linh hoạt dựa trên rủi ro, bao gồm việc tận dụng kiến thức có trước (prior knowledge) từ các nền tảng công nghệ, nghiên cứu lịch sử tự nhiên của bệnh, mô hình in silico, và phương pháp tiếp cận mới thay thế động vật (NAMs).",
+  "Văn bản nhấn mạnh việc gắn kết bệnh nhân thông qua khái niệm 'đồng thuận thông tin liên tục' (ongoing understanding and consent), hỗ trợ bệnh nhân và người chăm sóc cập nhật thường xuyên các nguy cơ và dữ liệu mới trong suốt liệu trình.",
+  "Sau khi cấp IMA, sản phẩm được quản lý bằng Kế hoạch Giám sát Lâm sàng (Clinical Monitoring Plan). Tùy thuộc vào kết quả thu thập dữ liệu đời thực và thử nghiệm bổ sung, IMA có thể chuyển đổi thành Giấy phép lưu hành (MA) đầy đủ, hạn chế chỉ định, hoặc bị đình chỉ/thu hồi nếu cán cân lợi ích - nguy cơ bất lợi."
+ ],
+ "details_en": [
+  "The framework is designed to be technology-agnostic, applying across repurposed medicines, advanced therapy medicinal products (ATMPs), individualised therapies, and novel manufacturing platforms.",
+  "It primarily targets conditions with a UK prevalence of typically 1 in 50,000 or less, characterized by quantifiable barriers such as sample sizes too small for inferential statistics, syndromes without a name, or reliance on clinical extrapolation.",
+  "The cornerstone is the Investigational Marketing Authorisation (IMA), a single mechanism that bridges clinical trial conduct with controlled commercial supply based on compelling yet maturing clinical evidence.",
+  "The operational pathway comprises four main steps: (1) Early Engagement Meeting; (2) Rare Disease Designation; (3) IMA Application; and (4) Ongoing Clinical Monitoring.",
+  "MHRA introduces an optional Scientific Opinion following early engagement to endorse development strategies, with positive opinions published alongside assessment reports within 30 days.",
+  "To obtain Rare Disease Designation, developers must justify disease severity, high unmet need, UK prevalence around 1 in 50,000, and demonstrable, quantifiable barriers to conventional trials.",
+  "The IMA application relies on the clinical trial framework complying with GCP (ICH E6, ICH E8), assessed against national Marketing Authorisation standards within an initial 90-day review period.",
+  "Evidence requirements are risk-proportionate, allowing the leverage of prior knowledge (ICH Q8, Q10, Q11), natural history data, in silico predictive modeling, innovative designs (basket/umbrella), and New Approach Methodologies (NAMs).",
+  "The guidance emphasizes continuous patient engagement and 'ongoing consent', ensuring patients and caregivers receive regular, lay-friendly risk-benefit updates throughout the treatment continuum.",
+  "Lifecycle oversight is governed by a mandatory Clinical Monitoring Plan, enabling subsequent conversion to a conditional or standard MA, restriction of indications, or withdrawal if safety or efficacy signals deteriorate."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu, công ty dược phẩm phát triển thuốc điều trị bệnh hiếm, đặc biệt là các liệu pháp gene, liệu pháp tế bào (ATMP), thuốc cá thể hóa và thuốc tái định vị tại Vương quốc Anh.",
+ "affected_en": "Pharmaceutical developers and academic researchers developing therapies for rare and ultra-rare diseases, particularly ATMPs, individualised treatments, and repurposed medicines in the UK.",
+ "timeline": [
+  {
+   "date": "2026-05-21",
+   "event_vi": "MHRA chính thức mở đợt tham vấn công chúng đối với dự thảo khung pháp lý bệnh hiếm.",
+   "event_en": "MHRA opened the public consultation on the draft rare disease therapies regulatory framework."
+  },
+  {
+   "date": "2026-07-30",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp cho dự thảo tham vấn.",
+   "event_en": "Deadline for submitting feedback to the draft public consultation."
+  }
+ ],
+ "implications_vi": [
+  "Chuyên viên đăng ký thuốc tại Việt Nam cần theo dõi mô hình Giấy phép Lưu hành Thử nghiệm (IMA) của MHRA như một tham chiếu tiến bộ cho việc cấp phép tiếp cận sớm đối với các liệu pháp điều trị bệnh cực hiếm.",
+  "Doanh nghiệp phát triển ATMP hoặc thuốc tái định vị có thể nghiên cứu cơ chế tận dụng 'prior knowledge' và 'predictive knowledge' theo ICH Q8/Q10/Q11 khi xây dựng hồ sơ chất lượng CMC cho các quần thể bệnh nhân nhỏ.",
+  "Cần lưu ý yêu cầu về việc tạo lập Kế hoạch Giám sát Lâm sàng (Clinical Monitoring Plan) và chuẩn hóa dữ liệu thế giới thực (RWD/RWE), vì đây là xu hướng các cơ quan quản lý nghiêm ngặt (SRA) dùng để bù đắp cho việc thiếu thử nghiệm đối chứng quy mô lớn."
+ ],
+ "implications_en": [
+  "Vietnamese regulatory affairs professionals should track the MHRA IMA model as a forward-looking reference for accelerated and early access pathways for ultra-rare conditions.",
+  "Developers working on ATMPs or repurposed drugs should examine how prior knowledge and predictive knowledge under ICH Q8/Q10/Q11 can be leveraged within CMC dossiers for small populations.",
+  "Emphasis should be placed on structuring Clinical Monitoring Plans and prospective RWD/RWE collection strategies, which stringent regulatory authorities increasingly require to offset the absence of full-scale randomized trials."
+ ],
+ "source_excerpt": "The Rare Disease Therapies Regulatory Framework Draft guidance for publication May 2026 Page 2 of 42 Contents Contents .............................................................................................................................. 2 Foreword ............................................................................................................................. 4 1. A proposed practical approach ........................................................................................ 6 2. Expected impact .............................................................................................................. 8 3. Implementation ................................................................................................................ 9 4. Patient engagement ...................................................................................................... 10 4.1 Patient involvement in development of the framework ............................................. 10 4.2 Patient communication through the framework ........................................................ 10 4.2.1 Expectations for developers: ................................................................................ 11 4.2.2 Involvement of patient organisations, individuals, and carers ............................... 11 4.2.3 Collaboration across the healthcare system ......................................................... 11 4.2.4 Ongoing understanding, not one-off consent: ....................................................... 12 5. The Guidance ................................................................................................................ 13 5.1 Introduction .............................................................................................................. 13 5.2 Scope and definition ................................................................................................. 14 5.3 Product types considered for this framework ........................................................... 14 5.4 Relationship with existing MHRA routes ................................................................... 15 5.5 IMA process steps .................................................................................................... 15 5.5.1 Early Engagement Meeting .................................................................................. 16 5.5.2 Designation …"
+}

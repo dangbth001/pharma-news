@@ -1,0 +1,52 @@
+{
+ "background_vi": "Các hướng dẫn độ ổn định của ICH (như ICH Q1A(R2)) ban đầu được xây dựng chủ yếu cho dược chất và thuốc thành phẩm mới, bao gồm cả sinh phẩm trong các hồ sơ NDA và BLA. Sau đó, FDA đã xác định các nguyên tắc này cũng áp dụng cho ANDA, DMF Dược chất và các loại thuốc khác như thuốc OTC monograph, nhưng thực tế phát sinh nhu cầu hướng dẫn cụ thể hơn về độ bền quang học, độ ổn định khi sử dụng và đồng bộ hóa cách ghi nhãn điều kiện bảo quản.",
+ "background_en": "ICH stability guidelines (such as ICH Q1A(R2)) were originally created to provide stability testing recommendations for new drug substances and products, including biologics in NDAs and BLAs. FDA subsequently recognized these principles apply to ANDAs, DMFs, and other products like OTC monograph drugs, creating a need for updated and consolidated guidance on topics not fully addressed by ICH, such as in-use stability, photostability, and standardized labeling.",
+ "details_vi": [
+  "Văn bản quy định phạm vi bao quát toàn diện các loại hồ sơ tiền thị trường và lưu hành, bao gồm NDA, ANDA, BLA, hồ sơ DMF Dược chất Type II tham chiếu trong NDA/ANDA, cũng như các sản phẩm thuốc không cần phê duyệt cấp phép trước như thuốc OTC monograph theo mục 505G của Đạo luật FD&C.",
+  "Hướng dẫn đưa ra các khuyến cáo chi tiết về việc xây dựng dữ liệu độ ổn định nhằm chứng minh tuổi thọ của thuốc thành phẩm phục vụ phân phối thương mại, cùng hạn kiểm tra lại (retest period) hoặc tuổi thọ của dược chất tương ứng.",
+  "Về độ ổn định sử dụng (in-use stability), tài liệu bổ sung các khuyến nghị đánh giá cụ thể cho hai nhóm sản phẩm quan trọng: các dạng thuốc tiêm (injectable drug products) sau khi hoàn nguyên/pha loãng/mở nắp và các dạng thuốc phân liều rắn dùng đường uống (solid oral dosage forms).",
+  "Dự thảo giải quyết yêu cầu thử nghiệm độ ổn định quang học (photostability) đối với các chế phẩm nhạy cảm với ánh sáng (photolabile products), bảo đảm thuốc duy trì chất lượng trong chuỗi cung ứng.",
+  "FDA đưa ra các chỉ dẫn chuẩn hóa câu chữ về điều kiện bảo quản trên nhãn thuốc thành phẩm dựa trên các điều kiện nhiệt độ và độ ẩm thực tế đã được khảo sát trong nghiên cứu độ ổn định.",
+  "Đáng chú ý, khi hướng dẫn này hoàn thiện và có hiệu lực chính thức, FDA dự kiến sẽ thu hồi văn bản hướng dẫn ngành trước đây dành riêng cho thuốc generic là 'ANDAs: Stability Testing of Drug Substances and Products' ban hành ngày 20/06/2013.",
+  "Tài liệu được ban hành tuân thủ quy chế thực hành hướng dẫn tốt (Good Guidance Practices - 21 CFR 10.115), thể hiện quan điểm hiện tại của cơ quan quản lý và không ràng buộc về mặt pháp lý."
+ ],
+ "details_en": [
+  "The draft guidance applies across diverse regulatory pathways: NDAs, ANDAs, BLAs, Type II drug substance DMFs referenced in NDAs/ANDAs, and non-application drugs including OTC monograph drugs under section 505G of the FD&C Act.",
+  "It details stability data recommendations to support commercial distribution shelf life for drug products, as well as retest periods or shelf life for associated drug substances.",
+  "Specific recommendations are included for evaluating in-use stability of injectable drug products and solid oral dosage form products.",
+  "The guidance covers photostability evaluations specifically tailored for photolabile drug products to safeguard quality throughout shelf life.",
+  "Uniform storage statements for drug product labeling are established, aligning labeling text directly with the conditions evaluated in formal stability testing programs.",
+  "Significantly, FDA intends to withdraw the guidance for industry 'ANDAs: Stability Testing of Drug Substances and Products' (issued June 20, 2013) once this overarching guidance is finalized.",
+  "The document is issued under Good Guidance Practices (21 CFR 10.115), reflecting FDA's current thinking without creating legally binding mandates."
+ ],
+ "affected_vi": "Các cơ sở đăng ký và sản xuất dược phẩm nộp hồ sơ NDA, ANDA, BLA; các nhà sản xuất hoạt chất nộp DMF Type II; các nhà sản xuất thuốc OTC monograph; cũng như bộ phận Nghiên cứu & Phát triển (R&D), Đảm bảo chất lượng (QA) và Đăng ký thuốc (RA).",
+ "affected_en": "Pharmaceutical sponsors and manufacturers submitting NDAs, ANDAs, and BLAs; API manufacturers maintaining Type II DMFs; OTC monograph manufacturers; and associated R&D, QA, and regulatory affairs teams.",
+ "timeline": [
+  {
+   "date": "2013-06-20",
+   "event_vi": "FDA ban hành hướng dẫn 'ANDAs: Stability Testing of Drug Substances and Products' (sẽ bị thu hồi khi dự thảo mới được hoàn thiện)",
+   "event_en": "FDA issued guidance 'ANDAs: Stability Testing of Drug Substances and Products' (intended for withdrawal upon finalization of the new guidance)"
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "FDA công bố bản dự thảo hướng dẫn lấy ý kiến công chúng trên Federal Register",
+   "event_en": "FDA published the notice of availability for the draft guidance in the Federal Register"
+  },
+  {
+   "date": "2027-02-16",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp cho dự thảo hướng dẫn",
+   "event_en": "Deadline for submitting public comments on the draft guidance"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc xuất khẩu sang Mỹ cần chuẩn bị thiết kế đề cương độ ổn định bao gồm cả thử nghiệm in-use stability (đặc biệt với thuốc tiêm và thuốc rắn chia liều) và photostability theo chuẩn mới.",
+  "Cần rà soát các câu phát biểu điều kiện bảo quản trên nhãn và tờ hướng dẫn sử dụng (SmPC/PIL) để bảo đảm sự chuẩn hóa, thống nhất chặt chẽ với dữ liệu độ ổn định thực tế.",
+  "Đối với thị trường Việt Nam, Cục Quản lý Dược (DAV) thường tham chiếu trực tiếp hướng dẫn ICH (ICH Q1A) và thực hành của FDA; các khuyến cáo về in-use stability trong văn bản này là cơ sở kỹ thuật tốt để chuẩn bị hồ sơ giải trình khi nộp ACTD/ICH-CTD tại Việt Nam."
+ ],
+ "implications_en": [
+  "Sponsors targeting the US market should review and adapt stability testing protocols to systematically incorporate in-use stability (notably for injectables and solid orals) and photostability testing.",
+  "Regulatory teams should assess product labeling and storage statements to ensure strict alignment with evaluated stability data and FDA's standardized wording.",
+  "For regulatory submissions in Vietnam, where the Drug Administration of Vietnam (DAV) frequently aligns with ICH principles and FDA standards, these detailed in-use stability expectations provide valuable technical benchmarks for dossier preparation."
+ ],
+ "source_excerpt": "83029 Federal Register / Vol. 91, No. 240 / Wednesday, December 16, 2026 / Notices collection techniques or other forms of information technology to minimize the information collection burden. DATES: Comments must be received by February 16, 2027. ADDRESSES: When commenting, please reference the document identifier or OMB control number. To be assured consideration, comments and recommendations must be submitted in any one of the following ways: 1. Electronically: You may send your comments electronically to http:// www.regulations.gov. Follow the instructions for ‘‘Comment or Submission’’ or ‘‘More Search Options’’ to find the information collection document(s) that are accepting comments. 2. By regular mail: You may mail written comments to the following address: CMS, Office of Strategic Operations and Regulatory Affairs, Division of Regulations Development, Attention: Document Identifier: __/OMB Control Number: __, Room C4–26–05, 7500 Security Boulevard, Baltimore, Maryland 21244–1850. To obtain copies of a supporting statement and any related forms for the proposed collection(s) summarized in this notice, please access the CMS PRA website by copying and pasting the following web address into your web browser: https://www.cms.gov/ Regulations-and-Guidance/Legislation/ PaperworkReductionActof1995/PRA- Listing FOR FURTHER INFORMATION CONTACT: William N. Parham at (410) 786–4669. SUPPLEMENTARY INFORMATION: Contents This notice sets out a summary of the use and burden associated with the following information collections. More detailed information can be found in each collection’s supporting statement and associated materials (see ADDRESSES). Under the PRA (44 U.S.C. 3501– 3520), federal agencies must obtain approval from the Office of Management and Budget (OMB) for each collection of information they conduct or sponsor. The term ‘‘collection of information’’ is defined in 44 U.S.C. 3502(3) and 5 CFR 1320.3(c) and includes agency requests or requirements that members of the public submit reports, keep records, or provide information to a third party. Section 3506(c)(2)(A) of the PRA requires federal agencies to publish a 60-day notice in the Federal Register concerning each proposed collection of information, including each proposed extension or reinstatement of an existing collection of information, before submitting the collection to OMB for approval. To comply with this requirement, CMS is publishing this notice. Information Collections 1. Type of …"
+}

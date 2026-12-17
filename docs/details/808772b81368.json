@@ -1,0 +1,40 @@
+{
+ "background_vi": "EMA phát hành trang Hỏi và Đáp nhằm cung cấp góc nhìn cập nhật và chính thức của cơ quan quản lý về các vấn đề kỹ thuật, thủ tục trong phát triển thuốc sinh học tương tự. Nội dung này gắn liền với xu hướng khoa học mới về việc tinh giảm các thử nghiệm lâm sàng đối chứng hiệu quả tốn kém không cần thiết nếu dữ liệu tương đồng về mặt phân tích (analytical comparability) và dược lý đã đủ tin cậy, cụ thể hóa các nguyên tắc từ reflection paper EMA/CHMP/BMWP/60916/2025.",
+ "background_en": "EMA published this Q&A resource to provide an overview of its regulatory position on specific issues concerning biosimilar products. This directly complements ongoing regulatory evolution to reduce redundant, resource-intensive clinical efficacy trials when analytical comparability and pharmacological data are sufficiently robust, detailing principles from reflection paper EMA/CHMP/BMWP/60916/2025.",
+ "details_vi": [
+  "Tài liệu giải đáp câu hỏi liệu cách tiếp cận lâm sàng tinh giản (tailored clinical approach) có áp dụng được cho tất cả các loại kháng thể đơn dòng (mAbs) hay không.",
+  "EMA khẳng định về nguyên tắc, việc miễn nghiên cứu hiệu quả lâm sàng (CES waiver) có thể áp dụng cho phần lớn các mAbs tương đương sinh học.",
+  "Lý do khoa học được đưa ra là phần lớn mAbs hiện nay có thể được mô tả và kiểm chứng đặc tính cấu trúc rất chi tiết nhờ các phương pháp phân tích trực giao hiện đại nhất (orthogonal and state-of-the-art analytical methods), đồng thời cơ chế tác dụng sinh học (MoA) đã được làm sáng tỏ.",
+  "Mặc dù vậy, việc miễn trừ không áp dụng chung một cách mặc định mà đơn vị nộp hồ sơ phải đưa ra bản biện minh tính phù hợp (justification) cho từng trường hợp sản phẩm cụ thể tại thời điểm nộp hồ sơ xin cấp phép lưu hành (MAA).",
+  "Việc chuẩn bị hồ sơ cần bám sát các tiêu chí trong tài liệu phản ánh chuyên môn của EMA về cách tiếp cận lâm sàng tinh giản (EMA/CHMP/BMWP/60916/2025).",
+  "Doanh nghiệp được chào đón nộp yêu cầu tư vấn khoa học (Scientific Advice) với EMA nếu có bất kỳ nghi vấn nào liên quan đến chiến lược chứng minh tính tương đương sinh học."
+ ],
+ "details_en": [
+  "The Q&A addresses whether the tailored clinical approach described in the reflection paper applies universally to all monoclonal antibodies (mAbs).",
+  "EMA clarifies that, in principle, waiving a clinical efficacy study (CES) applies to most biosimilar mAbs.",
+  "The rationale is that mAbs can typically be well characterised using orthogonal, state-of-the-art analytical tools and their mechanism(s) of action are sufficiently understood.",
+  "However, a CES waiver is not automatically granted across the board; applicants must specifically justify suitability for the individual product at the time of MAA submission.",
+  "The justification must conform to the principles outlined in EMA reflection paper EMA/CHMP/BMWP/60916/2025 on tailored clinical approaches in biosimilar development.",
+  "Applicants are encouraged to utilize EMA's scientific advice procedures to resolve questions regarding their biosimilarity confirmation strategy."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu phát triển và công ty đăng ký thuốc sinh học tương tự, đặc biệt là các nhóm thuốc kháng thể đơn dòng (mAbs).",
+ "affected_en": "Manufacturers and regulatory applicants developing biosimilar products, specifically biosimilar monoclonal antibodies (mAbs).",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "EMA phát hành và đưa vào áp dụng trang Hỏi và Đáp về thuốc sinh học tương tự",
+   "event_en": "EMA first published the Q&A page on biosimilar medicinal products"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận R&D và Regulatory Affairs cần nghiên cứu kỹ tài liệu EMA/CHMP/BMWP/60916/2025 để chuẩn bị chiến lược phân tích chất lượng trực giao thay thế cho thử nghiệm lâm sàng pha 3 tốn kém nếu phát triển mAbs biosimilar theo chuẩn EU.",
+  "Khi chuẩn bị hồ sơ đăng ký MAA tại EMA hoặc các cơ quan tham chiếu EMA, cần chủ động xây dựng văn bản biện minh miễn CES (CES waiver justification) rõ ràng, logic.",
+  "Đối với hồ sơ đăng ký biosimilar tại Việt Nam, chuyên viên đăng ký cần theo dõi xem Cục Quản lý Dược (DAV) có chấp thuận hồ sơ lâm sàng tinh gọn (dựa trên phê duyệt của EMA mà không cần dữ liệu CES đầy đủ) hay không."
+ ],
+ "implications_en": [
+  "R&D and RA teams should thoroughly review EMA/CHMP/BMWP/60916/2025 to design robust orthogonal analytical packages that can justify waiving costly Phase 3 clinical efficacy trials for biosimilar mAbs.",
+  "When compiling MAA submissions for the EU or stringently aligned jurisdictions, applicants must proactively prepare a solid, product-specific CES waiver justification.",
+  "For registration in Vietnam, RA professionals should monitor whether the Drug Administration of Vietnam (DAV) accepts tailored clinical data packages relying on EMA approval when CES was waived."
+ ],
+ "source_excerpt": "Questions and answers on biosimilar medicinal products The questions and answers (Q&As) on this page provide an overview of the European Medicines Agency's (EMA) position on specific issues related to biosimilar medicinal products. Human Regulatory and procedural guidance Research and development Scientific guidelines 1. Is the tailored clinical approach described in the reflection paper applicable to all monoclonal antibodies? In principle, waiving a clinical efficacy study (CES) is applicable to most biosimilar monoclonal antibodies (mAbs), as mAbs can typically be well characterised using orthogonal and state of the art analytical methods and have sufficiently understood mechanism(s) of action. Suitability for a CES waiver should always be justified at the time of MAA for the individual product, as described in the EMA refection paper on a tailored clinical approach in biosimilar development (EMA/CHMP/BMWP/60916/2025). Applicants are welcome to come for scientific advice to address any questions regarding their strategy for demonstration of biosimilarity. Page update history An update log is available to show the date and summary of changes to this webpage. It does not include updates to linked documents or minor edits like typos or broken link fixes. The tracking of updates begins in December 2026. See update history 16 December 2026 Page first published Related content Biosimilar medicines: Overview Multidisciplinary guidelines: biosimilar Share this page"
+}

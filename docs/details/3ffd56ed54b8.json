@@ -1,0 +1,67 @@
+{
+ "background_vi": "Thiết kế thích ứng (adaptive designs) trong thử nghiệm lâm sàng ngày càng được ứng dụng rộng rãi nhằm tối ưu hóa quá trình phát triển thuốc và tăng tính linh hoạt dựa trên dữ liệu tích lũy giữa kỳ. Để thống nhất các nguyên tắc khoa học và pháp lý trên phạm vi toàn cầu, ICH đã xây dựng hướng dẫn E20. Văn bản này đã hoàn thành Bước 2a/2b vào ngày 25/06/2025 và được chuyển sang giai đoạn tham vấn cộng đồng rộng rãi.",
+ "background_en": "Adaptive designs in clinical trials are increasingly utilized to optimize drug development and provide flexibility based on accumulating interim data. To establish internationally harmonized scientific and regulatory principles, ICH initiated the development of guideline E20. The document formally reached Step 2a/2b on 25 June 2025 and was subsequently published for broad public consultation.",
+ "details_vi": [
+  "Vào ngày 25 tháng 6 năm 2025, ICH đã công bố dự thảo Hướng dẫn E20 về Thiết kế thích ứng cho Thử nghiệm lâm sàng (Adaptive Designs for Clinical Trials) sau khi đạt Bước 2b.",
+  "Văn bản đưa ra các nguyên tắc hướng dẫn áp dụng thiết kế nghiên cứu thích ứng trong các thử nghiệm lâm sàng để phục vụ đăng ký thuốc.",
+  "Tất cả các cơ quan quản lý thành viên chính thức của ICH hiện đang tổ chức các đợt lấy ý kiến đóng góp tại từng khu vực với các hạn chót riêng biệt.",
+  "Tại Bắc Mỹ, Health Canada chốt thời hạn vào ngày 25/09/2025, trong khi US FDA đặt thời hạn đến ngày 01/12/2025.",
+  "Tại khu vực Mỹ Latinh, ANMAT (Argentina) nhận ý kiến đến ngày 08/10/2025 và ANVISA (Brazil) nhận đến ngày 30/11/2025.",
+  "Tại châu Âu, Ủy ban châu Âu (EC), MHRA (Vương quốc Anh) và Swissmedic (Thụy Sĩ) đều ấn định thời hạn lấy ý kiến là ngày 30/11/2025.",
+  "Tại châu Á, HSA (Singapore), MHLW/PMDA (Nhật Bản), NMPA (Trung Quốc) và SFDA (Ả Rập Xê Út) đều có cùng hạn chót là 30/11/2025; riêng TFDA (Đài Bắc Trung Hoa) kết thúc vào ngày 13/10/2025."
+ ],
+ "details_en": [
+  "On 25 June 2025, ICH released the draft Guideline E20 on Adaptive Designs for Clinical Trials upon reaching Step 2b of the ICH harmonization process.",
+  "The guideline outlines foundational regulatory and scientific principles for applying adaptive designs across clinical trials supporting medicinal product applications.",
+  "Each ICH Regulatory Member conducts an independent regional consultation process subject to specific localized deadlines.",
+  "In North America, Health Canada established a deadline of 25 September 2025, whereas the US FDA accepts comments through 1 December 2025.",
+  "In Latin America, the consultation deadlines are 8 October 2025 for ANMAT (Argentina) and 30 November 2025 for ANVISA (Brazil).",
+  "In Europe, the European Commission (EC), MHRA (United Kingdom), and Swissmedic (Switzerland) have all established a closing date of 30 November 2025.",
+  "In Asia, HSA (Singapore), MHLW/PMDA (Japan), NMPA (China), and SFDA (Saudi Arabia) share a deadline of 30 November 2025, while TFDA (Chinese Taipei) closes on 13 October 2025."
+ ],
+ "affected_vi": "Các đơn vị tài trợ thử nghiệm lâm sàng, tổ chức nghiên cứu lâm sàng (CRO), chuyên gia thống kê sinh học, và bộ phận nghiên cứu lâm sàng & đăng ký thuốc của các công ty dược phẩm.",
+ "affected_en": "Clinical trial sponsors, contract research organizations (CROs), biostatisticians, and clinical development and regulatory affairs teams within pharmaceutical companies.",
+ "timeline": [
+  {
+   "date": "2025-06-25",
+   "event_vi": "Dự thảo Hướng dẫn ICH E20 đạt Bước 2b và được công bố để lấy ý kiến công chúng.",
+   "event_en": "ICH E20 draft Guideline reached Step 2b and was released for public consultation."
+  },
+  {
+   "date": "2025-09-25",
+   "event_vi": "Hạn chót góp ý tại Health Canada (Canada).",
+   "event_en": "Deadline for comments at Health Canada (Canada)."
+  },
+  {
+   "date": "2025-10-08",
+   "event_vi": "Hạn chót góp ý tại ANMAT (Argentina).",
+   "event_en": "Deadline for comments at ANMAT (Argentina)."
+  },
+  {
+   "date": "2025-10-13",
+   "event_vi": "Hạn chót góp ý tại TFDA (Đài Bắc Trung Hoa).",
+   "event_en": "Deadline for comments at TFDA (Chinese Taipei)."
+  },
+  {
+   "date": "2025-11-30",
+   "event_vi": "Hạn chót góp ý tại ANVISA, EC, HSA, MHLW/PMDA, MHRA, NMPA, SFDA và Swissmedic.",
+   "event_en": "Deadline for comments at ANVISA, EC, HSA, MHLW/PMDA, MHRA, NMPA, SFDA, and Swissmedic."
+  },
+  {
+   "date": "2025-12-01",
+   "event_vi": "Hạn chót góp ý tại US FDA (Hoa Kỳ).",
+   "event_en": "Deadline for comments at US FDA (United States)."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký và nghiên cứu lâm sàng cần theo dõi tiến trình của ICH E20 khi thiết kế hoặc nộp đề cương thử nghiệm lâm sàng có yếu tố thích ứng trong các chương trình phát triển toàn cầu.",
+  "Đối với các hồ sơ đăng ký thuốc mới tại Việt Nam có sử dụng dữ liệu từ thử nghiệm lâm sàng đa trung tâm có thiết kế thích ứng, doanh nghiệp nên chuẩn bị sẵn sàng lập luận thống kê và cơ sở khoa học phù hợp với thông lệ ICH.",
+  "Cần chú ý rằng Cục Quản lý Dược (DAV) và Hội đồng Đạo đức trong nghiên cứu y sinh học thường tham chiếu các tiêu chuẩn của ICH để đánh giá tính toàn vẹn và giá trị khoa học của dữ liệu thử nghiệm lâm sàng."
+ ],
+ "implications_en": [
+  "Regulatory and clinical development teams should monitor the progress of ICH E20 when designing or submitting adaptive clinical trial protocols for global drug development programs.",
+  "For new drug registration dossiers in Vietnam that rely on multi-regional adaptive clinical trials, sponsors should ensure statistical rationale and scientific rigor align with ICH standards.",
+  "Teams should note that the Drug Administration of Vietnam (DAV) and biomedical ethics committees frequently reference ICH guidance to evaluate the integrity and validity of clinical trial evidence."
+ ],
+ "source_excerpt": "E20 Public Consultation E20 – Adaptive Designs for Clinical Trials Closed The ICH E20 draft Guideline on Adaptive Designs for Clinical Trials reached Step 2b of the ICH process on 25 June 2025 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with the deadline listed below. Regional Consultations ANMAT, Argentina Deadline for comments by 8 October 2025 ANVISA, Brazil Deadline for comments by 30 November 2025 EC, Europe Deadline for comments by 30 November 2025 FDA, United States Deadline for comments by 1 December 2025 HSA, Singapore Deadline for comments by 30 November 2025 Health Canada, Canada Deadline for comments by 25 September 2025 MHLW/PMDA, Japan Deadline for comments by 30 November 2025 MHRA, UK Deadline for comments by 30 November 2025 NMPA, China Deadline for comments by 30 November 2025 SFDA, Saudi Arabia Deadline for comments by 30 November 2025 Swissmedic, Switzerland Deadline for comments by 30 November 2025 TFDA, Chinese Taipei Deadline for comments by 13 October 2025"
+}

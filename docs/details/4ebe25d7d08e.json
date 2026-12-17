@@ -1,0 +1,46 @@
+{
+ "background_vi": "FDA duy trì một trang danh mục tổng hợp các hướng dẫn về liệu pháp tế bào và gen để hỗ trợ các nhà tài trợ và doanh nghiệp trong việc phát triển sản phẩm, chuẩn bị hồ sơ IND và BLA. Trang này tập hợp các tài liệu hướng dẫn từ chính thức đến dự thảo, giúp cập nhật các tiêu chuẩn quy định mới nhất cho các sản phẩm trị liệu tiên tiến.",
+ "background_en": "The FDA maintains a consolidated guidance catalog for cellular and gene therapies to assist sponsors and companies in product development and the preparation of IND and BLA submissions. This page compiles both final and draft guidance documents to help update the latest regulatory standards for advanced therapy products.",
+ "details_vi": [
+  "Danh mục sắp xếp các tài liệu hướng dẫn theo từng năm, bắt đầu từ năm 2026 trở về các năm trước đó tới tận năm 1998.",
+  "Các hướng dẫn trong năm 2026 bao gồm bảo đảm độ mạnh (potency assurance), sản phẩm chỉnh sửa bộ gen người cá thể hóa cho hồ sơ BLA, và đánh giá độ mạnh của sản phẩm miễn dịch chủ động.",
+  "Nhiều tài liệu dự thảo và chính thức tập trung vào kỹ thuật chỉnh sửa gen, bao gồm đánh giá an toàn bằng giải trình tự thế hệ mới (NGS) và khung cơ chế hợp lý cho các liệu pháp nhắm trúng đích di truyền.",
+  "Các khía cạnh về CMC (Hóa học, Sản xuất và Kiểm soát chất lượng) được đề cập chi tiết, bao gồm các hướng dẫn về độ linh hoạt CMC cho BLA và các thay đổi trong quy trình sản xuất.",
+  "Các chương trình phát triển nhanh (expedited programs) cho liệu pháp y học tái tạo đối với các bệnh lý nghiêm trọng cũng được quy định rõ trong các tài liệu hướng dẫn.",
+  "Các hướng dẫn lâm sàng cung cấp tiêu chuẩn cho việc nghiên cứu các sản phẩm tế bào hoặc gen trong thử nghiệm lâm sàng giai đoạn đầu, bệnh thoái hóa thần kinh, bệnh hiếm và các rối loạn võng mạc.",
+  "Các tài liệu về kiểm tra an toàn tế bào đồng loại mở rộng, vật liệu có nguồn gốc từ người và động vật cũng được tích hợp đầy đủ trong danh mục.",
+  "Các quy định lịch sử từ những năm trước bao gồm yêu cầu theo dõi dài hạn sau khi dùng liệu pháp gen và xem xét tính tương đương của sản phẩm theo quy định thuốc mồ côi (orphan drug)."
+ ],
+ "details_en": [
+  "The catalog organizes guidance documents by year, ranging from 2026 back to earlier years down to 1998.",
+  "Guidance documents in 2026 include potency assurance, individualized human genome editing products for BLA submissions, and potency assessment of active immunotherapy products.",
+  "Multiple draft and final documents focus on gene editing technologies, including safety assessment using next-generation sequencing (NGS) and plausible mechanism frameworks for targeted genetic therapies.",
+  "Chemistry, Manufacturing, and Controls (CMC) aspects are covered extensively, including guidance on CMC flexibilities for BLAs and manufacturing changes.",
+  "Expedited programs for regenerative medicine therapies for serious conditions are clearly defined across guidance documents.",
+  "Clinical guidances provide standards for studying cell or gene products in early-phase clinical trials, neurodegenerative diseases, rare diseases, and retinal disorders.",
+  "Documents on safety testing of expanded allogeneic cells, and human- and animal-derived materials, are fully integrated into the catalog.",
+  "Historical regulations from previous years include requirements for long-term follow-up after gene therapy administration and determining the sameness of products under orphan drug regulations."
+ ],
+ "affected_vi": "Các công ty dược sinh học, nhà tài trợ thử nghiệm lâm sàng, và các nhà sản xuất sản phẩm liệu pháp tế bào, gen và y học tái tạo.",
+ "affected_en": "Biopharmaceutical companies, clinical trial sponsors, and manufacturers of cellular, gene therapy, and regenerative medicine products.",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "Cập nhật trang danh mục hướng dẫn liệu pháp tế bào và gen của FDA.",
+   "event_en": "Update of the FDA cellular and gene therapy guidances catalog page."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm tế bào và gen cần rà soát danh mục này để áp dụng đúng các hướng dẫn mới nhất về CMC, bảo đảm độ mạnh và chỉnh sửa gen.",
+  "Cần theo dõi sát các bản dự thảo (Draft Guidance) được liệt kê trong danh mục để chuẩn bị ý kiến đóng góp hoặc điều chỉnh chiến lược phát triển sản phẩm trước khi chúng chính thức hóa.",
+  "Hồ sơ IND và BLA nộp cho FDA cần tuân thủ các tiêu chuẩn kỹ thuật chi tiết được hướng dẫn tùy theo từng loại sản phẩm cụ thể.",
+  "Cơ quan quản lý tại Việt Nam có thể tham khảo các mốc chuẩn kỹ thuật này khi xây dựng hành lang pháp lý cho sản phẩm liệu pháp tế bào và gen trong nước."
+ ],
+ "implications_en": [
+  "Cell and gene therapy developers should review this catalog to apply the latest guidances on CMC, potency assurance, and genome editing.",
+  "Sponsors should closely monitor draft guidances listed in the catalog to prepare comments or adjust product development strategies before finalization.",
+  "IND and BLA submissions to the FDA must comply with detailed technical standards guided according to specific product types.",
+  "Regulatory authorities in Vietnam may reference these technical benchmarks when establishing legal frameworks for domestic cell and gene therapy products."
+ ],
+ "source_excerpt": "Image Should you find a link that does not work within any Guidance document, Rule or other document posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Cellular & Gene Therapy Guidances by Year Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry 11/2026 Individualized Human Genome Editing Products: Considerations for BLA Submission and Postapproval Management; Draft Guidance for Industry 10/2026 Frequently Asked Questions — Developing Potential Cellular and Gene Therapy Products; Guidance for Industry 8/2026 Potency Assessment of Active Immunotherapy Products; Draft Guidance for Industry 8/2026 Leveraging Prior Knowledge in the Development of Human Gene Therapy Products Incorporating Genome Editing; Draft Guidance for Industry 6/2026 Chemistry, Manufacturing, and Controls Flexibilities for Developing Human Cellular and Gene Therapy Products for a Biologics License Application; Guidance for Industry 5/2026 Safety Assessment of Genome Editing in Human Gene Therapy Products Using Next-Generation Sequencing; Draft Guidance for Industry 4/2026 Considerations for the use of the Plausible Mechanism Framework to Develop Individualized Therapies that Target Specific Genetic Conditions with Known Biological Cause; Draft Guidance for Industry 2/2026 2025 to 2024 Expedited Programs for Regenerative Medicine Therapies for Serious Conditions; Draft Guidance for Industry 9/2025 Postapproval Methods to Capture Safety and Efficacy Data for Cell and Gene Therapy Products; Draft Guidance for Industry 9/2025 Innovative Designs for Clinical Trials of Cellular and Gene Therapy Products in Small Populations; Draft Guidance for Industry 9/2025 Safety Testing of Human Allogeneic Cells Expanded for Use in Cell-Based Medical Products; Draft Guidance for Industry 4/2024 Considerations for the Use of Human-and Animal-Derived Materials in the Manufacture of Cell and Gene Therapy and Tissue-Engineered Medical Products; Draft Guidance for Industry 4/2024 Human Gene Therapy Products Incorporating Human Genome Editing; Guidance for Industry 1/2024 Considerations for the Development of Chimeric Antigen Receptor (CAR) T Cell Products; Guidance for Industry 1/2024 2023 to 2020 Potency Assurance for Cellular and Gene Therapy Products; Draft Guidance for Industry 12/2023 For a high-level overview of this guidance document, please view this recorded webinar featuring …"
+}

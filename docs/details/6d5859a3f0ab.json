@@ -1,0 +1,90 @@
+{
+ "background_vi": "Hướng dẫn M4Q(R1) của ICH quy định về cấu trúc và định dạng phần Chất lượng (CTD Quality Module) trong hồ sơ đăng ký thuốc dùng cho người. Nhằm cập nhật và hoàn thiện các yêu cầu kỹ thuật về chất lượng phù hợp với sự phát triển khoa học và công nghệ dược phẩm hiện đại, ICH đã khởi động đợt sửa đổi M4Q(R2). Vào ngày 14/05/2025, tài liệu dự thảo M4Q(R2) đã chính thức đạt Bước 2b trong quy trình ICH và chuyển sang giai đoạn lấy ý kiến tham vấn công chúng tại các khu vực thành viên.",
+ "background_en": "The ICH M4Q(R1) guideline establishes the Common Technical Document (CTD) structure and content for the Quality section for human pharmaceutical registration. To modernize and update quality-related regulatory requirements reflecting advancements in pharmaceutical science and technology, ICH initiated the M4Q(R2) revision. On 14 May 2025, the M4Q(R2) draft reached Step 2b of the ICH process and was formally released for regional public consultations across member jurisdictions.",
+ "details_vi": [
+  "Dự thảo ICH M4Q(R2) sửa đổi toàn diện nội dung phần Chất lượng trong hồ sơ kỹ thuật chung (CTD) phục vụ việc đăng ký thuốc dùng cho người.",
+  "Sau khi đạt Bước 2b vào ngày 14/05/2025, văn bản được phân phối để các cơ quan quản lý thành viên ICH tiến hành tham vấn công chúng độc lập theo quy trình nội bộ của từng khu vực.",
+  "Tại châu Á và châu Mỹ, hạn chót góp ý bắt đầu với TFDA (Đài Bắc Trung Hoa) vào ngày 29/08/2025 và Health Canada (Canada) vào ngày 25/09/2025.",
+  "Một nhóm lớn các cơ quan quản lý có hạn đóng góp ý kiến trong tháng 10/2025, cụ thể: SFDA (15/10/2025), ANVISA (20/10/2025), EC, Swissmedic và TITCK (24/10/2025), EDA và MHRA (26/10/2025), và NMPA (31/10/2025).",
+  "Khu vực Đông Á và Đông Nam Á tiếp tục nhận ý kiến vào tháng 11/2025, gồm MFDS (Hàn Quốc) và MHLW/PMDA (Nhật Bản) đến ngày 21/11/2025, và HSA (Singapore) đến ngày 30/11/2025.",
+  "Đợt tham vấn cộng đồng khu vực có thời hạn dài nhất được công bố bởi FDA Hoa Kỳ, với hạn chót tiếp nhận ý kiến đóng góp là ngày 23/03/2026."
+ ],
+ "details_en": [
+  "The ICH M4Q(R2) draft guideline is a revision of M4Q(R1), updating the Quality module of the Common Technical Document (CTD) for registration of pharmaceuticals for human use.",
+  "Following Step 2b endorsement on 14 May 2025, the draft guideline entered the public consultation phase managed independently by each ICH regulatory member.",
+  "Early consultation deadlines are observed in Chinese Taipei (TFDA) on 29 August 2025 and Canada (Health Canada) on 25 September 2025.",
+  "Several regulatory bodies set comment deadlines throughout October 2025, including SFDA (15 October 2025), ANVISA (20 October 2025), EC, Swissmedic, and TITCK (24 October 2025), EDA and MHRA (26 October 2025), and NMPA (31 October 2025).",
+  "East Asian and Southeast Asian agencies will conclude consultations in November 2025, specifically MFDS (Republic of Korea) and MHLW/PMDA (Japan) on 21 November 2025, and HSA (Singapore) on 30 November 2025.",
+  "The longest regional consultation period is hosted by the US FDA, which accepts public comments through 23 March 2026."
+ ],
+ "affected_vi": "Các chuyên viên và bộ phận đăng ký thuốc (RA), nghiên cứu phát triển và quản lý chất lượng (CMC) tại các công ty dược phẩm chuẩn bị hoặc nộp hồ sơ đăng ký theo định dạng CTD/eCTD tại các thị trường ICH và các thị trường tham chiếu ICH.",
+ "affected_en": "Regulatory affairs (RA) professionals, pharmaceutical manufacturers, and CMC/quality teams preparing or maintaining human pharmaceutical registration dossiers in CTD/eCTD format across ICH and ICH-referencing jurisdictions.",
+ "timeline": [
+  {
+   "date": "2025-05-14",
+   "event_vi": "Dự thảo ICH M4Q(R2) đạt Bước 2b và được công bố để lấy ý kiến công chúng.",
+   "event_en": "ICH M4Q(R2) draft guideline reaches Step 2b and is released for public consultation."
+  },
+  {
+   "date": "2025-08-29",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại TFDA (Đài Bắc Trung Hoa).",
+   "event_en": "Deadline for comments at TFDA (Chinese Taipei)."
+  },
+  {
+   "date": "2025-09-25",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại Health Canada (Canada).",
+   "event_en": "Deadline for comments at Health Canada (Canada)."
+  },
+  {
+   "date": "2025-10-15",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại SFDA (Ả Rập Xê Út).",
+   "event_en": "Deadline for comments at SFDA (Saudi Arabia)."
+  },
+  {
+   "date": "2025-10-20",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại ANVISA (Brazil).",
+   "event_en": "Deadline for comments at ANVISA (Brazil)."
+  },
+  {
+   "date": "2025-10-24",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại EC (Châu Âu), Swissmedic (Thụy Sĩ) và TITCK (Thổ Nhĩ Kỳ).",
+   "event_en": "Deadline for comments at EC (Europe), Swissmedic (Switzerland), and TITCK (Türkiye)."
+  },
+  {
+   "date": "2025-10-26",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại EDA (Ai Cập) và MHRA (Vương quốc Anh).",
+   "event_en": "Deadline for comments at EDA (Egypt) and MHRA (UK)."
+  },
+  {
+   "date": "2025-10-31",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại NMPA (Trung Quốc).",
+   "event_en": "Deadline for comments at NMPA (China)."
+  },
+  {
+   "date": "2025-11-21",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại MFDS (Hàn Quốc) và MHLW/PMDA (Nhật Bản).",
+   "event_en": "Deadline for comments at MFDS (Republic of Korea) and MHLW/PMDA (Japan)."
+  },
+  {
+   "date": "2025-11-30",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại HSA (Singapore).",
+   "event_en": "Deadline for comments at HSA (Singapore)."
+  },
+  {
+   "date": "2026-03-23",
+   "event_vi": "Hạn chót lấy ý kiến góp ý tại FDA (Hoa Kỳ).",
+   "event_en": "Deadline for comments at US FDA."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận RA cần chủ động theo dõi nội dung dự thảo M4Q(R2) để nắm bắt các định hướng thay đổi về cấu trúc Module 3 CTD và chuẩn bị cho việc xây dựng hồ sơ chất lượng trong tương lai.",
+  "Các doanh nghiệp xuất khẩu sang các thị trường ICH (như Mỹ, EU, Nhật Bản, Hàn Quốc) cần lưu ý lộ trình tham vấn của từng cơ quan để kịp thời đóng góp ý kiến hoặc cập nhật chiến lược hồ sơ CMC.",
+  "Cần theo dõi tiến trình ban hành chính thức ở Bước 4, do các cơ quan quản lý trong khu vực như HSA hoặc Cục Quản lý Dược Việt Nam (DAV) thường tham chiếu các tiêu chuẩn CTD của ICH khi hoàn thiện quy định đăng ký thuốc."
+ ],
+ "implications_en": [
+  "Regulatory affairs and CMC teams should review the M4Q(R2) draft text to anticipate forthcoming structural and technical changes in CTD Module 3.",
+  "Companies targeting registrations in ICH jurisdictions (such as the US, EU, Japan, Korea) should monitor regional consultation deadlines and consider contributing feedback or aligning CMC documentation strategies.",
+  "Stakeholders should track progress toward Step 4 adoption, as regional regulatory authorities frequently reference or adopt ICH CTD quality standards over time."
+ ],
+ "source_excerpt": "M4Q(R2) Public Consultation M4Q(R2) – Revision of M4Q(R1): The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality Closed The ICH M4Q(R2) draft Guideline, revising the Quality sections of the Common Technical Document, reached Step 2b of the ICH process on 14 May 2025 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with the deadline listed below. Regional Consultations ANVISA, Brazil Deadline for comments by 20 October 2025 EC, Europe Deadline for comments by 24 October 2025 EDA, Egypt Deadline for comments by 26 October 2025 FDA, United States Deadline for comments by 23 March 2026 HSA, Singapore Deadline for comments by 30 November 2025 Health Canada, Canada Deadline for comments by 25 September 2025 MFDS, Republic of Korea Deadline for comments by 21 November 2025 MHLW/PMDA, Japan Deadline for comments by 21 November 2025 MHRA, UK Deadline for comments by 26 October 2025 NMPA, China Deadline for comments by 31 October 2025 SFDA, Saudi Arabia Deadline for comments by 15 October 2025 Swissmedic, Switzerland Deadline for comments by 24 October 2025 TFDA, Chinese Taipei Deadline for comments by 29 August 2025 TITCK, Türkiye Deadline for comments by 24 October 2025"
+}

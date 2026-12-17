@@ -1,6 +1,176 @@
 {
- "updated_at": "2026-12-16T16:35:16+00:00",
+ "updated_at": "2026-12-17T01:18:36+00:00",
  "items": [
+  {
+   "id": "e6d65ef7038a",
+   "agency": "MHRA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "Thông báo lỗi khiếm khuyết thuốc nhóm 4: Dung dịch…",
+   "brief": "",
+   "summary": "MHRA thông báo lỗi sai sót công thức sản xuất đối với dung dịch uống ketamine không có giấy phép của Xeal Pharmaceuticals.",
+   "importance": 2
+  },
+  {
+   "id": "0567356a627e",
+   "agency": "MHRA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "Thu hồi thuốc nhóm 3: Viên nén bao phim…",
+   "brief": "Nguyên nhân do kết quả độ hòa tan thấp trong kiểm tra độ ổn định.",
+   "summary": "Ascend Laboratories UK Ltd thu hồi một số lô thuốc Varenicline viên nén bao phim do kết quả thử nghiệm độ hòa tan thấp trong quá trình thử độ ổn định.",
+   "importance": 2
+  },
+  {
+   "id": "808772b81368",
+   "agency": "EMA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
+   "importance": 2
+  },
+  {
+   "id": "0e5ac8513ff3",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Thông báo họp Ủy ban Cố vấn Thuốc Thần kinh Trung…",
+   "brief": "Thảo luận về NDA 210862 cho thuốc troriluzole điều trị chứng thất điều tiểu não.",
+   "summary": "FDA thông báo cuộc họp của Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi diễn ra vào ngày 08/02/2027 để thảo luận về đơn đăng ký thuốc mới (NDA) 210862 cho viên nang uống troriluzole của…",
+   "importance": 2
+  },
+  {
+   "id": "155258518777",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-16",
+   "title": "Danh sách thuốc ngoài bằng sáng chế và độc quyền…",
+   "brief": "Cập nhật định kỳ 6 tháng một lần (tháng 6 và tháng 12).",
+   "summary": "FDA duy trì và cập nhật định kỳ danh sách các sản phẩm thuốc theo đơn và không kê đơn (OTC) đã được phê duyệt theo NDA không còn bảo hộ bằng sáng chế hoặc độc quyền nhưng chưa có đơn đăng ký thuốc…",
+   "importance": 2
+  },
+  {
+   "id": "cb942d48316e",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-16",
+   "title": "Trang thông tin Phê duyệt Liệu pháp Generic Cạnh…",
+   "brief": "Được cập nhật định kỳ hai tuần một lần với các phê duyệt ANDA mới.",
+   "summary": "Văn phòng Thuốc Generic của FDA cung cấp danh sách công khai các đơn đăng ký thuốc mới rút gọn (ANDA) được phê duyệt cho các sản phẩm thuốc nhận được chỉ định Liệu pháp Generic Cạnh tranh (CGT) nhằm…",
+   "importance": 1
+  },
+  {
+   "id": "f593c3a938ca",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-16",
+   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
+   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
+   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
+   "importance": 1
+  },
+  {
+   "id": "4ebe25d7d08e",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của…",
+   "brief": "",
+   "summary": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen.",
+   "importance": 3
+  },
+  {
+   "id": "e203fb77379f",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "Cảnh báo FDA về các bộ kit tự thu thập mẫu máu xét…",
+   "brief": "Không có bộ kit tự thu thập máu xét nghiệm HIV nào được FDA cấp phép.",
+   "summary": "FDA cảnh báo người tiêu dùng và các đơn vị y tế về việc lưu hành các bộ kit tự thu thập mẫu máu xét nghiệm HIV tại Mỹ mà chưa có sự cho phép tiếp thị của FDA.",
+   "importance": 3
+  },
+  {
+   "id": "090555f89a57",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào…",
+   "brief": "",
+   "summary": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER).",
+   "importance": 3
+  },
+  {
+   "id": "71394119aae3",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-16",
+   "title": "2026 Safety and Availability Communications",
+   "brief": "Listing of 2026 Safety and Availability Communications",
+   "summary": "Listing of 2026 Safety and Availability Communications",
+   "importance": 1
+  },
+  {
+   "id": "1e7fe4a32b34",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "Cảnh báo an toàn: Không dùng ống lấy máu IVD để…",
+   "brief": "Nguy cơ cao về phản ứng nội độc tố (endotoxin) do không kiểm soát vô khuẩn.",
+   "summary": "FDA cảnh báo các cơ sở y tế không được sử dụng ống lấy máu xét nghiệm (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân trong các liệu pháp thẩm mỹ hoặc điều trị.",
+   "importance": 3
+  },
+  {
+   "id": "060c8a79014d",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-16",
+   "title": "FDA ban hành dự thảo hướng dẫn về độ ổn định cho…",
+   "brief": "",
+   "summary": "US FDA thông báo ban hành dự thảo hướng dẫn cho ngành công nghiệp có tiêu đề 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements'.",
+   "importance": 3
+  },
+  {
+   "id": "c868aba009fe",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Ban hành hướng dẫn về chính sách tuân thủ cho một…",
+   "brief": "",
+   "summary": "FDA ban hành hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị phòng độc được NIOSH phê duyệt, bao gồm mặt nạ N95, PAPR và các loại mặt nạ tái sử dụng khác.",
+   "importance": 2
+  },
+  {
+   "id": "5f9a2d667d9e",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-15",
+   "title": "Thông tin về chương trình GDUFA III (2022-2027)",
+   "brief": "Các ứng viên ANDA có thể liên hệ genericdrugs@fda.hhs.gov để được hỗ trợ.",
+   "summary": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III (tái phê duyệt ngày 30/9/2022, có hiệu lực đến 30/9/2027).",
+   "importance": 2
+  },
+  {
+   "id": "8486be96c019",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-15",
+   "title": "Báo cáo hoạt động Chương trình thuốc Generic năm…",
+   "brief": "",
+   "summary": "FDA công bố báo cáo kết quả hoạt động năm tài chính 2026 về đánh giá hồ sơ ANDA, PAS và các cam kết cuộc họp theo khung chương trình GDUFA III.",
+   "importance": 1
+  },
+  {
+   "id": "18bfe35ee5f0",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-15",
+   "title": "News & Events for Human Drugs",
+   "brief": "",
+   "summary": "",
+   "importance": 1
+  },
   {
    "id": "5d405d0b83ab",
    "agency": "MHRA",
@@ -170,6 +340,16 @@
    "brief": "",
    "summary": "FDA cảnh báo các công ty cung cấp dịch vụ y tế từ xa về việc quảng cáo các loại thuốc pha chế (bao gồm GLP-1) bằng những tuyên bố sai lệch hoặc gây hiểu lầm.",
    "importance": 3
+  },
+  {
+   "id": "cf9501b32b00",
+   "agency": "DAV",
+   "category": "GMP/Thanh tra",
+   "date": "2026-12-14",
+   "title": "Bộ Y tế xử phạt Traphaco 160 triệu đồng liên quan…",
+   "brief": "",
+   "summary": "Bộ Y tế thông báo xử phạt Công ty Cổ phần Traphaco mức phạt 160 triệu đồng do các vi phạm liên quan đến việc sử dụng bột talc trong sản xuất thuốc.",
+   "importance": 2
   },
   {
    "id": "99f0686f30f5",
@@ -419,186 +599,6 @@
    "title": "Ngăn doanh nghiệp lợi dụng cơ chế thu hồi thuốc tự…",
    "brief": "Ngăn chặn việc lợi dụng cơ chế thu hồi thuốc tự nguyện.",
    "summary": "Bài báo đề cập đến việc ngăn chặn các doanh nghiệp lợi dụng cơ chế thu hồi thuốc tự nguyện.",
-   "importance": 2
-  },
-  {
-   "id": "927cfd25b676",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Cục Quản lý Dược thông tin chính thức về chất…",
-   "brief": "Cục Quản lý Dược thông tin về chất lượng thuốc Traphaco.",
-   "summary": "Cục Quản lý Dược đưa ra thông tin chính thức về chất lượng các lô thuốc liên quan đến công ty Traphaco.",
-   "importance": 2
-  },
-  {
-   "id": "d79fa2ea860c",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Bộ Y tế nói gì về chất lượng thuốc của Traphaco?",
-   "brief": "Ý kiến của Bộ Y tế về chất lượng thuốc Traphaco.",
-   "summary": "Bộ Y tế đưa ra ý kiến và thông tin liên quan đến chất lượng thuốc của công ty Traphaco.",
-   "importance": 2
-  },
-  {
-   "id": "c085e8085a63",
-   "agency": "DAV",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-13",
-   "title": "Sau kết luận thanh tra, chất lượng thuốc Cty…",
-   "brief": "Giám sát chất lượng thuốc Traphaco hậu thanh tra.",
-   "summary": "Bài viết làm rõ phương thức giám sát chất lượng thuốc của công ty Traphaco sau kết luận thanh tra.",
-   "importance": 2
-  },
-  {
-   "id": "0c76326bb4bd",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "1.347 lô thuốc Traphaco dùng nguyên liệu không…",
-   "brief": "1.347 lô thuốc sử dụng nguyên liệu không đúng quy định.",
-   "summary": "Thông tin về việc 1.347 lô thuốc của Traphaco sử dụng nguyên liệu không đúng quy định và câu hỏi về việc có phải thu hồi hay không.",
-   "importance": 2
-  },
-  {
-   "id": "850acf883839",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Bộ Y tế nói về việc Traphaco dùng nguyên liệu…",
-   "brief": "Sử dụng nguyên liệu không đúng hồ sơ cho 21 loại thuốc.",
-   "summary": "Bộ Y tế thông tin về việc Traphaco sử dụng nguyên liệu không đúng hồ sơ đăng ký để sản xuất 21 loại thuốc.",
-   "importance": 2
-  },
-  {
-   "id": "192b344551c6",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Vì sao chưa thu hồi các lô thuốc Traphaco sử dụng…",
-   "brief": "Lý do vì sao các lô thuốc của Traphaco sử dụng bột Talc vẫn chưa bị thu hồi.",
-   "summary": "Lý do vì sao các lô thuốc của Traphaco sử dụng bột Talc vẫn chưa bị thu hồi.",
-   "importance": 2
-  },
-  {
-   "id": "167350ed9d67",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Cục Quản lý Dược: Chưa có căn cứ thu hồi các lô…",
-   "brief": "Chưa đủ căn cứ pháp lý/chuyên môn để thu hồi.",
-   "summary": "Cục Quản lý Dược khẳng định hiện chưa có căn cứ để tiến hành thu hồi các lô thuốc của Traphaco có sử dụng bột talc.",
-   "importance": 2
-  },
-  {
-   "id": "104a8c195058",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-13",
-   "title": "Chân dung Delta - công ty kê khai không đúng chi…",
-   "brief": "Công ty Delta kê khai chi phí không đúng làm tăng giá thuốc.",
-   "summary": "Bài báo phác họa thông tin về công ty Delta liên quan đến việc kê khai chi phí không đúng quy định làm tăng giá thuốc.",
-   "importance": 1
-  },
-  {
-   "id": "eb5c96b06fc8",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Thông tin báo chí về sai phạm tại Công ty Traphaco…",
-   "brief": "Phản ánh thông tin về loạt sai phạm tại Công ty Traphaco.",
-   "summary": "Các cơ quan báo chí phản ánh về các sai phạm tại Công ty Traphaco và thông tin từ Cục Quản lý Dược liên quan đến chất lượng thuốc.",
-   "importance": 2
-  },
-  {
-   "id": "f3e2372b3dc1",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-13",
-   "title": "Bộ Y tế thông tin về chất lượng thuốc sau các vi…",
-   "brief": "Liên quan đến các vi phạm tại Công ty Traphaco.",
-   "summary": "Bộ Y tế đưa ra ý kiến và thông tin chính thức về chất lượng thuốc sau khi các vi phạm tại Công ty Traphaco được phát hiện và phản ánh.",
-   "importance": 2
-  },
-  {
-   "id": "d73d5a7a16c8",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "WHO tổng hợp các hướng dẫn và yêu cầu tiền thẩm…",
-   "brief": "",
-   "summary": "WHO công bố danh mục các hướng dẫn thuộc Chuỗi Báo cáo Kỹ thuật (TRS) quy định yêu cầu tiền thẩm định (WHO PQ) đối với hoạt chất (API) và thành phẩm thuốc generic (FPP).",
-   "importance": 2
-  },
-  {
-   "id": "431606cb3c5a",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Hướng dẫn về thủ tục Hồ sơ tổng quan dược chất…",
-   "brief": "Bảo vệ thông tin sở hữu trí tuệ của nhà sản xuất API.",
-   "summary": "Tài liệu này cung cấp hướng dẫn về thủ tục Hồ sơ tổng quan dược chất (APIMF) nhằm bảo vệ sở hữu trí tuệ của nhà sản xuất API trong khi vẫn đảm bảo đơn vị nộp hồ sơ chịu trách nhiệm về chất lượng sản…",
-   "importance": 2
-  },
-  {
-   "id": "cc0888a09356",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Hướng dẫn nộp hồ sơ thuốc thành phẩm đa nguồn…",
-   "brief": "Áp dụng định dạng Common Technical Document - Quality (M4Q) của ICH.",
-   "summary": "Tài liệu đưa ra các khuyến nghị về thông tin chất lượng đối với dược chất (API) và thuốc thành phẩm (FPP) để hỗ trợ hồ sơ sản phẩm (PD) nộp cho WHO.",
-   "importance": 2
-  },
-  {
-   "id": "87686a4a6d3b",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Hướng dẫn nộp tài liệu tiền thẩm định thuốc thành…",
-   "brief": "Áp dụng cho cả thuốc phát minh và thuốc generic được phê duyệt bởi SRA.",
-   "summary": "Hướng dẫn này áp dụng cho cả thuốc phát minh (innovator) và thuốc đa nguồn (generic) được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA).",
-   "importance": 2
-  },
-  {
-   "id": "1da8e4797e38",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Yêu cầu nộp dữ liệu độ ổn định cho sản phẩm đã…",
-   "brief": "Yêu cầu dữ liệu độ ổn định vùng khí hậu IVb",
-   "summary": "Hướng dẫn yêu cầu nhà sản xuất nộp dữ liệu độ ổn định (bao gồm dữ liệu vùng khí hậu IVb) khi nộp hồ sơ tiền thẩm định cho các thuốc đã được các cơ quan quản lý nghiêm ngặt (SRA) phê duyệt.",
-   "importance": 3
-  },
-  {
-   "id": "1fa17c206eb9",
-   "agency": "WHO",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-13",
-   "title": "Làm rõ về tổ chức quản lý nghiêm ngặt áp dụng cho…",
-   "brief": "",
-   "summary": "Văn bản này được Tổ chức Y tế Thế giới (WHO) ban hành nhằm làm rõ lại định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA).",
-   "importance": 2
-  },
-  {
-   "id": "32781c4952a2",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Hướng dẫn các thay đổi đối với sản phẩm đã được…",
-   "brief": "Phân loại các hình thức thay đổi như thông báo, thay đổi nhỏ và thay đổi lớn.",
-   "summary": "Tài liệu quy định các loại hình báo cáo thay đổi, điều kiện và tài liệu cần thiết đối với các thay đổi về hành chính và chất lượng (dược chất và thuốc thành phẩm) cho các sản phẩm đã được WHO tiền…",
-   "importance": 2
-  },
-  {
-   "id": "3ec0cf247e60",
-   "agency": "WHO",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-13",
-   "title": "Thủ tục đánh giá tính chấp nhận về nguyên tắc đối…",
-   "brief": "Hỗ trợ đánh giá chất lượng API cho các cơ quan quản lý và mua sắm.",
-   "summary": "Thủ tục này hỗ trợ các cơ quan Liên Hợp Quốc và cơ quan quản lý dược quốc gia (NMRA) trong việc đánh giá chất lượng các hoạt chất (API) đáp ứng tiêu chuẩn chất lượng của WHO nhằm giảm thiểu rủi ro…",
    "importance": 2
   }
  ]

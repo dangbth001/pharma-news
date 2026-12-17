@@ -1,0 +1,72 @@
+{
+ "background_vi": "Dự thảo hướng dẫn ICH Q3E về chất chiết xuất và chất rò rỉ (Extractables and Leachables) được phát hành nhằm thiết lập một khung pháp lý quốc tế đồng bộ cho việc đánh giá và kiểm soát các chất này trong dược phẩm. Văn bản đã đạt mốc Bước 2b của quy trình ICH vào ngày 01 tháng 8 năm 2025 và được chuyển sang giai đoạn tham vấn công khai tại các cơ quan quản lý thành viên.",
+ "background_en": "The ICH Q3E draft Guideline for Extractables and Leachables was released to establish a harmonized international framework for the assessment and control of these substances in pharmaceuticals. The document reached Step 2b of the ICH process on 1 August 2025 and transitioned into the public consultation phase across member regulatory agencies.",
+ "details_vi": [
+  "Dự thảo hướng dẫn ICH Q3E chính thức đạt Bước 2b vào ngày 01 tháng 8 năm 2025 và bắt đầu quá trình lấy ý kiến công khai trên phạm vi toàn cầu.",
+  "Mỗi cơ quan thành viên quản lý của ICH tự tổ chức quá trình tham vấn khu vực của riêng mình với các mốc thời gian hạn chót khác nhau.",
+  "ANVISA (Brazil) đặt thời hạn nhận góp ý kết thúc vào ngày 11 tháng 11 năm 2025.",
+  "HSA (Singapore) yêu cầu gửi ý kiến đóng góp trước ngày 30 tháng 11 năm 2025.",
+  "TFDA (Đài Loan, Trung Quốc) quy định hạn chót góp ý là ngày 25 tháng 11 năm 2025.",
+  "NMPA (Trung Quốc) và SFDA (Ả Rập Xê Út) cùng có thời hạn góp ý kết thúc vào ngày 15 tháng 12 năm 2025.",
+  "MFDS (Hàn Quốc) đưa ra thời hạn nhận ý kiến đóng góp đến ngày 19 tháng 12 năm 2025.",
+  "FDA (Hoa Kỳ) duy trì mốc thời gian nhận góp ý dài nhất trong đợt này, kết thúc vào ngày 30 tháng 1 năm 2026."
+ ],
+ "details_en": [
+  "The ICH Q3E draft guideline officially reached Step 2b on 1 August 2025 and initiated public consultation globally.",
+  "Each ICH regulatory member agency conducts its own regional consultation process with distinct comment deadlines.",
+  "ANVISA (Brazil) has set its deadline for comments to close on 11 November 2025.",
+  "HSA (Singapore) requires comments to be submitted by 30 November 2025.",
+  "TFDA (Chinese Taipei) has established a comment deadline of 25 November 2025.",
+  "NMPA (China) and SFDA (Saudi Arabia) share a comment deadline of 15 December 2025.",
+  "MFDS (Republic of Korea) has set its comment deadline for 19 December 2025.",
+  "FDA (United States) maintains the longest consultation timeline in this round, with comments due by 30 January 2026."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất thuốc, nhà phát triển sản phẩm sinh học và hóa dược, cùng các đơn vị sản xuất bao bì tiếp xúc trực tiếp với thuốc chịu tác động trực tiếp khi đánh giá và kiểm soát chất chiết xuất và chất rò rỉ theo tiêu chuẩn mới.",
+ "affected_en": "Pharmaceutical companies, drug manufacturers, chemical and biological product developers, and primary packaging suppliers are directly impacted as they will need to assess and control extractables and leachables according to the new standards.",
+ "timeline": [
+  {
+   "date": "2025-08-01",
+   "event_vi": "Dự thảo ICH Q3E đạt Bước 2b và được phát hành để tham vấn công khai.",
+   "event_en": "ICH Q3E draft reached Step 2b and was released for public consultation."
+  },
+  {
+   "date": "2025-11-25",
+   "event_vi": "Hạn chót góp ý của TFDA (Đài Loan, Trung Quốc).",
+   "event_en": "Deadline for comments by TFDA (Chinese Taipei)."
+  },
+  {
+   "date": "2025-11-30",
+   "event_vi": "Hạn chót góp ý của HSA (Singapore).",
+   "event_en": "Deadline for comments by HSA (Singapore)."
+  },
+  {
+   "date": "2025-12-11",
+   "event_vi": "Hạn chót góp ý của ANVISA (Brazil).",
+   "event_en": "Deadline for comments by ANVISA (Brazil)."
+  },
+  {
+   "date": "2025-12-15",
+   "event_vi": "Hạn chót góp ý của NMPA (Trung Quốc) và SFDA (Ả Rập Xê Út).",
+   "event_en": "Deadline for comments by NMPA (China) and SFDA (Saudi Arabia)."
+  },
+  {
+   "date": "2025-12-19",
+   "event_vi": "Hạn chót góp ý của MFDS (Hàn Quốc).",
+   "event_en": "Deadline for comments by MFDS (Republic of Korea)."
+  },
+  {
+   "date": "2026-01-30",
+   "event_vi": "Hạn chót góp ý của FDA (Hoa Kỳ).",
+   "event_en": "Deadline for comments by FDA (United States)."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký thuốc và đảm bảo chất lượng tại Việt Nam cần theo dõi sát sao tiến trình của hướng dẫn ICH Q3E từ Bước 2b sang các bước tiếp theo.",
+  "Doanh nghiệp nên rà soát lại dữ liệu về chất chiết xuất và chất rò rỉ (Extractables and Leachables) trong hồ sơ CMC của các sản phẩm đang phát triển để chuẩn bị tương thích với tiêu chuẩn hài hòa quốc tế sắp tới."
+ ],
+ "implications_en": [
+  "Regulatory affairs and quality assurance teams in Vietnam should closely monitor the progress of the ICH Q3E guideline from Step 2b through subsequent stages.",
+  "Companies should review extractables and leachables data within the CMC dossiers of products under development to prepare for future harmonization with these international standards."
+ ],
+ "source_excerpt": "Q3E Public Consultation Q3E – Guideline for Extractables and Leachables Closed The ICH Q3E draft Guideline for Extractables and Leachables reached Step 2b of the ICH process on 1 August 2025 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with the deadline listed below. Regional Consultations ANVISA, Brazil Deadline for comments by 11 November 2025 FDA, United States Deadline for comments by 30 January 2026 HSA, Singapore Deadline for comments by 30 November 2025 MFDS, Republic of Korea Deadline for comments by 19 December 2025 NMPA, China Deadline for comments by 15 December 2025 SFDA, Saudi Arabia Deadline for comments by 15 December 2025 TFDA, Chinese Taipei Deadline for comments by 25 November 2025"
+}

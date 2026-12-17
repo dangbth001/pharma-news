@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T01:16:18+00:00",
-  "new_this_run": 11,
-  "total": 532,
+  "updated_at": "2026-12-17T01:18:36+00:00",
+  "new_this_run": 27,
+  "total": 533,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,722 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-16T01:02:22+00:00"
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-16T01:02:22+00:00"
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-16T01:02:22+00:00"
+    "new": 9,
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-16T01:02:22+00:00"
+    "new": 6,
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-16T01:02:23+00:00"
+    "new": 0,
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-16T01:02:23+00:00"
+    "new": 0,
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "federal-register": {
     "ok": true,
-    "found": 15,
-    "new": 0,
-    "at": "2026-12-16T01:02:23+00:00"
+    "found": 17,
+    "new": 2,
+    "at": "2026-12-17T00:50:18+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-news": {
     "ok": true,
-    "found": 14,
-    "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "found": 15,
+    "new": 1,
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-whats-new": {
     "ok": true,
-    "found": 44,
-    "new": 2,
-    "at": "2026-12-16T01:02:24+00:00"
+    "found": 45,
+    "new": 1,
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-16T01:02:24+00:00"
+    "at": "2026-12-17T00:50:19+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-16T01:02:27+00:00"
+    "at": "2026-12-17T00:50:22+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-16T01:02:28+00:00"
+    "at": "2026-12-17T00:50:23+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-16T01:02:31+00:00"
+    "at": "2026-12-17T00:50:23+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-16T01:02:32+00:00"
+    "at": "2026-12-17T00:50:24+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-16T01:02:32+00:00"
+    "at": "2026-12-17T00:50:24+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 1,
-    "at": "2026-12-16T01:02:35+00:00"
+    "new": 10,
+    "at": "2026-12-17T00:50:28+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
-    "new": 3,
-    "at": "2026-12-16T01:02:37+00:00"
+    "new": 0,
+    "at": "2026-12-17T00:50:29+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 0,
-    "at": "2026-12-16T01:02:37+00:00"
+    "new": 3,
+    "at": "2026-12-17T00:50:30+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 58,
-    "detailed": 15,
-    "deep": 27,
-    "errors": [],
-    "pending_after": 215,
-    "at": "2026-12-16T01:16:18+00:00"
+    "done": 37,
+    "detailed": 11,
+    "deep": 0,
+    "errors": [
+     "Hết thời gian của lượt, phần còn lại để lượt sau",
+     "Hết thời gian của lượt, bài chi tiết còn lại để lượt sau"
+    ],
+    "pending_after": 205,
+    "at": "2026-12-17T01:18:36+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-16T01:02:25+00:00"
+    "at": "2026-12-17T00:50:20+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-16T01:02:26+00:00"
+    "at": "2026-12-17T00:50:20+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-16T01:02:26+00:00"
+    "at": "2026-12-17T00:50:20+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-16T01:02:26+00:00"
+    "at": "2026-12-17T00:50:20+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 3,
-    "at": "2026-12-16T01:02:36+00:00"
+    "new": 10,
+    "at": "2026-12-17T00:50:28+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-16T01:02:32+00:00"
+    "at": "2026-12-17T00:50:25+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-16T01:02:33+00:00"
+    "at": "2026-12-17T00:50:25+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-16T01:02:33+00:00"
+    "at": "2026-12-17T00:50:25+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-16T01:02:34+00:00"
+    "at": "2026-12-17T00:50:26+00:00"
    },
    "mhra-alerts": {
     "ok": true,
-    "found": 17,
-    "new": 0,
-    "at": "2026-12-16T01:02:34+00:00"
+    "found": 19,
+    "new": 2,
+    "at": "2026-12-17T00:50:26+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 65,
     "new": 0,
-    "at": "2026-12-16T01:02:35+00:00"
+    "at": "2026-12-17T00:50:27+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "e6d65ef7038a",
+   "source_id": "mhra-alerts",
+   "agency": "MHRA",
+   "source_name": "MHRA Drug alerts & recalls",
+   "first_seen": "2026-12-17T00:50:26+00:00",
+   "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+   "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
+   "published": "2026-12-16",
+   "excerpt": "Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông báo lỗi khiếm khuyết thuốc nhóm 4: Dung dịch uống Ketamine của Xeal Pharma",
+   "title_en": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products",
+   "summary_vi": "MHRA thông báo lỗi sai sót công thức sản xuất đối với dung dịch uống ketamine không có giấy phép của Xeal Pharmaceuticals. Sản phẩm thực tế chứa hàm lượng ketamine thấp hơn so với nhãn do được tính toán theo muối ketamine hydrochloride. Tác động lâm sàng dự kiến ở mức thấp và chưa ghi nhận báo cáo tác hại nào.",
+   "summary_en": "MHRA notified of a manufacturing formulation error affecting Xeal Pharmaceuticals' unlicensed ketamine oral solution. The products contain less ketamine than indicated on the label because they were manufactured using equivalent amounts of ketamine hydrochloride. Clinical impact is expected to be limited with no reports of harm to date.",
+   "key_points_vi": [
+    "Sản phẩm chứa ít ketamine hơn nhãn (ví dụ loại 25mg/5ml thực tế chứa 21.7mg ketamine).",
+    "Ảnh hưởng khoảng 250 đơn vị sản phẩm do hạn dùng ngắn và là thuốc không có giấy phép.",
+    "Khuyên cán bộ y tế rà soát phác đồ điều trị nhưng không tự ý tăng liều nếu chưa có đánh giá lâm sàng."
+   ],
+   "key_points_en": [
+    "Products contain less ketamine than labelled (e.g., 25 mg/5 mL product actually contains 21.7 mg ketamine).",
+    "Affects approximately 250 individual units due to short shelf life and unlicensed status.",
+    "Healthcare professionals should review treatments and avoid increasing doses without clinical evaluation."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "e6d65ef7038a",
+   "is_primary": true
+  },
+  {
+   "id": "0567356a627e",
+   "source_id": "mhra-alerts",
+   "agency": "MHRA",
+   "source_name": "MHRA Drug alerts & recalls",
+   "first_seen": "2026-12-17T00:50:26+00:00",
+   "url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+   "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
+   "published": "2026-12-16",
+   "excerpt": "Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi thuốc nhóm 3: Viên nén bao phim Varenicline của Ascend Laboratories (UK) Limited",
+   "title_en": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products",
+   "summary_vi": "Ascend Laboratories UK Ltd thu hồi một số lô thuốc Varenicline viên nén bao phim do kết quả thử nghiệm độ hòa tan thấp trong quá trình thử độ ổn định. Đây là biện pháp phòng ngừa ở cấp độ nhà bán buôn và nhà thuốc, chưa ghi nhận sự cố bất lợi nào.",
+   "summary_en": "Ascend Laboratories UK Ltd is recalling batches of Varenicline film-coated tablets as a precautionary measure due to low dissolution results identified during stability testing. This is a pharmacy and wholesaler level recall with no adverse events reported.",
+   "key_points_vi": [
+    "Áp dụng cho các hàm lượng 0.5mg và 1mg cùng các vỉ khởi đầu của hãng Ascend Laboratories.",
+    "Nguyên nhân do kết quả độ hòa tan thấp trong kiểm tra độ ổn định.",
+    "Cán bộ y tế cần ngừng cung cấp, biệt trữ và trả lại các lô hàng bị ảnh hưởng."
+   ],
+   "key_points_en": [
+    "Applies to 0.5mg and 1mg strengths and initiation packs from Ascend Laboratories.",
+    "Triggered by low dissolution results identified during stability testing.",
+    "Healthcare professionals must stop supply, quarantine, and return affected batches."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "0567356a627e",
+   "is_primary": true
+  },
+  {
+   "id": "808772b81368",
+   "source_id": "ema-whats-new",
+   "agency": "EMA",
+   "source_name": "EMA What's new",
+   "first_seen": "2026-12-17T00:50:19+00:00",
+   "url": "https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products",
+   "title": "Questions and answers on biosimilar medicinal products",
+   "published": "2026-12-16",
+   "excerpt": "Questions and answers on biosimilar medicinal products",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar medicinal products)",
+   "title_en": "Questions and answers on biosimilar medicinal products",
+   "summary_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự. Trọng tâm ban đầu giải quyết tính khả thi của việc áp dụng cách tiếp cận lâm sàng tinh gọn (tailored clinical approach) đối với kháng thể đơn dòng (mAbs). Về nguyên tắc, việc miễn trừ nghiên cứu hiệu quả lâm sàng (clinical efficacy study - CES) có thể áp dụng cho hầu hết các mAbs sinh học tương tự do đặc tính hóa phân tích tiên tiến và cơ chế tác dụng rõ ràng. Mặc dù vậy, sự phù hợp để được miễn trừ CES luôn phải được biện minh cụ thể tại thời điểm nộp hồ sơ đăng ký lưu hành (MAA). Tài liệu được công bố chính thức vào ngày 16/12/2026 và khuyến khích doanh nghiệp tìm kiếm tư vấn khoa học (scientific advice) khi cần.",
+   "summary_en": "The European Medicines Agency (EMA) published a Questions and Answers (Q&A) document outlining its regulatory position on specific issues concerning biosimilar medicinal products. The initial update addresses whether the tailored clinical approach described in the reflection paper applies to all monoclonal antibodies (mAbs). In principle, waiving a clinical efficacy study (CES) is feasible for most biosimilar mAbs because they can be well characterised using orthogonal analytical methods and have well-understood mechanisms of action. However, the justification for a CES waiver must always be provided at the time of Marketing Authorisation Application (MAA). The guidance was first published on 16 December 2026, and applicants are encouraged to seek EMA scientific advice regarding their biosimilarity demonstration strategy.",
+   "key_points_vi": [
+    "Việc miễn trừ nghiên cứu hiệu quả lâm sàng (CES) về nguyên tắc có thể áp dụng cho hầu hết các kháng thể đơn dòng (mAbs) sinh học tương tự.",
+    "Cơ sở cho việc miễn CES là mAbs thường có thể được xác định đặc tính hoàn chỉnh bằng các phương pháp phân tích tiên tiến, trực giao và có cơ chế tác dụng được hiểu rõ.",
+    "Khả năng áp dụng miễn trừ CES không mang tính tự động mà luôn phải được giải trình, biện minh cụ thể cho từng sản phẩm tại thời điểm nộp hồ sơ đăng ký lưu hành (MAA).",
+    "Yêu cầu biện minh thực hiện theo hướng dẫn trong Reflection paper của EMA về cách tiếp cận lâm sàng tinh giản trong phát triển biosimilar (mã EMA/CHMP/BMWP/60916/2025).",
+    "EMA khuyến khích các cơ sở đăng ký đăng ký tư vấn khoa học (Scientific Advice) để giải quyết các vướng mắc về chiến lược chứng minh tính tương đồng sinh học."
+   ],
+   "key_points_en": [
+    "Waiving a clinical efficacy study (CES) is in principle applicable to most biosimilar monoclonal antibodies (mAbs).",
+    "The scientific justification is that mAbs can typically be thoroughly characterised using state-of-the-art orthogonal analytical methods and possess sufficiently understood mechanisms of action.",
+    "Suitability for a CES waiver is not automatic and must always be justified for the individual product at the time of MAA submission.",
+    "Justification must follow the EMA reflection paper on a tailored clinical approach in biosimilar development (EMA/CHMP/BMWP/60916/2025).",
+    "Applicants are encouraged to request scientific advice from EMA to address any questions regarding their biosimilarity demonstration strategy."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": false,
+   "cluster_id": "808772b81368",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "0e5ac8513ff3",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
+   "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
+   "published": "2026-12-16",
+   "excerpt": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông báo họp Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi ngày 08/02/2027",
+   "title_en": "February 8, 2027 Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement",
+   "summary_vi": "FDA thông báo cuộc họp của Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi diễn ra vào ngày 08/02/2027 để thảo luận về đơn đăng ký thuốc mới (NDA) 210862 cho viên nang uống troriluzole của Biohaven, Ltd. dùng điều trị chứng thất điều tiểu não (spinocerebellar ataxia).",
+   "summary_en": "FDA announces a meeting of the Peripheral and Central Nervous System Drugs Advisory Committee on February 8, 2027, to discuss NDA 210862 for troriluzole oral capsules submitted by Biohaven, Ltd. for the treatment of spinocerebellar ataxia.",
+   "key_points_vi": [
+    "Thảo luận về NDA 210862 cho thuốc troriluzole điều trị chứng thất điều tiểu não.",
+    "Hạn chót nộp ý kiến góp ý công khai vào ngày 01/02/2027.",
+    "Cuộc họp tổ chức theo hình thức trực tiếp kết hợp trực tuyến tại khuôn viên FDA White Oak."
+   ],
+   "key_points_en": [
+    "Discussion on NDA 210862 for troriluzole treating spinocerebellar ataxia.",
+    "Public comment submission deadline is February 1, 2027.",
+    "Meeting held in a hybrid format at the FDA White Oak Campus."
+   ],
+   "deadline": "2027-02-01",
+   "relevant": true,
+   "cluster_id": "0e5ac8513ff3",
+   "is_primary": true
+  },
+  {
+   "id": "155258518777",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/drugs/abbreviated-new-drug-application-anda/list-patent-exclusivity-drugs-without-approved-generic",
+   "title": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
+   "published": "2026-12-16",
+   "excerpt": "FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an ANDA referencing that NDA drug product.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Danh sách thuốc ngoài bằng sáng chế và độc quyền không có thuốc generic được duyệt của FDA",
+   "title_en": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
+   "summary_vi": "FDA duy trì và cập nhật định kỳ danh sách các sản phẩm thuốc theo đơn và không kê đơn (OTC) đã được phê duyệt theo NDA không còn bảo hộ bằng sáng chế hoặc độc quyền nhưng chưa có đơn đăng ký thuốc generic (ANDA) nào được phê duyệt, nhằm thúc đẩy cạnh tranh thị trường.",
+   "summary_en": "FDA maintains a periodic list of approved prescription and OTC drug products under NDAs that are off-patent and off-exclusivity without an approved ANDA to encourage market competition.",
+   "key_points_vi": [
+    "Cập nhật định kỳ 6 tháng một lần (tháng 6 và tháng 12).",
+    "Phân chia thành danh mục thuốc kê đơn (Rx) và không kê đơn (OTC).",
+    "Chia thành các phần hướng dẫn khả năng tiếp nhận ANDA ngay lập tức hoặc cần thảo luận trước với cơ quan quản lý."
+   ],
+   "key_points_en": [
+    "Updated every six months (June and December).",
+    "Separated into prescription (Rx) and over-the-counter (OTC) drug lists.",
+    "Divided into sections based on whether ANDAs can be accepted immediately or require prior agency discussion."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "155258518777",
+   "is_primary": true
+  },
+  {
+   "id": "cb942d48316e",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
+   "title": "Competitive Generic Therapy Approvals",
+   "published": "2026-12-16",
+   "excerpt": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Trang thông tin Phê duyệt Liệu pháp Generic Cạnh tranh của FDA",
+   "title_en": "Competitive Generic Therapy Approvals",
+   "summary_vi": "Văn phòng Thuốc Generic của FDA cung cấp danh sách công khai các đơn đăng ký thuốc mới rút gọn (ANDA) được phê duyệt cho các sản phẩm thuốc nhận được chỉ định Liệu pháp Generic Cạnh tranh (CGT) nhằm khuyến khích cạnh tranh thuốc generic.",
+   "summary_en": "FDA's Office of Generic Drugs provides a public list of approved ANDAs for drug products that received Competitive Generic Therapy (CGT) designation to encourage generic drug competition.",
+   "key_points_vi": [
+    "Được cập nhật định kỳ hai tuần một lần với các phê duyệt ANDA mới.",
+    "Cung cấp thông tin về tính đủ điều kiện hưởng độc quyền CGT và tình trạng thương mại hóa."
+   ],
+   "key_points_en": [
+    "Updated bi-weekly with new ANDA approvals.",
+    "Provides details on CGT exclusivity eligibility and commercial marketing status."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "cb942d48316e",
+   "is_primary": true
+  },
+  {
+   "id": "f593c3a938ca",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/workshops-meetings-conferences-biologics",
+   "title": "Workshops, Meetings & Conferences (Biologics)",
+   "published": "2026-12-16",
+   "excerpt": "Information on CBER sponsored or co-sponsored meetings, conferences and workshops about various biologics in order to educate the public and seek the opinion of interested parties.",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của CBER/FDA",
+   "title_en": "Workshops, Meetings & Conferences (Biologics)",
+   "summary_vi": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm giáo dục công chúng và lấy ý kiến các bên liên quan.",
+   "summary_en": "FDA's Center for Biologics Evaluation and Research (CBER) provides information on sponsored or co-sponsored meetings, conferences, and workshops regarding various biological products to educate the public and gather stakeholder feedback.",
+   "key_points_vi": [
+    "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
+    "Bao gồm các chủ đề về tế bào, liệu pháp gene, vaccine và quản lý chuỗi cung ứng."
+   ],
+   "key_points_en": [
+    "Provides materials, minutes, and presentations from past workshops.",
+    "Covers topics on cell and gene therapies, vaccines, and supply chain management."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "f593c3a938ca",
+   "is_primary": true
+  },
+  {
+   "id": "4ebe25d7d08e",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+   "title": "Cellular & Gene Therapy Guidances",
+   "published": "2026-12-16",
+   "excerpt": "This page contains a listing of cellular and gene therapy guidances.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của FDA",
+   "title_en": "Cellular & Gene Therapy Guidances by FDA",
+   "summary_vi": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen. Danh mục bao gồm các hướng dẫn chính thức và bản dự thảo được phát hành qua các năm, từ các năm gần đây như 2026 trở về trước. Các tài liệu đề cập đến nhiều khía cạnh khác nhau bao gồm bảo đảm độ mạnh (potency assurance), chỉnh sửa bộ gen người (genome editing), đánh giá tiền lâm sàng, sản xuất và kiểm soát chất lượng (CMC). Đây là nguồn tài liệu tham khảo tổng hợp cho các nhà phát triển sản phẩm sinh học nâng cao. Dữ liệu được cập nhật đến tháng 12 năm 2026.",
+   "summary_en": "The FDA information page provides a comprehensive list of guidance documents for the industry concerning cellular and gene therapies. The catalog includes official guidances and draft documents issued across various years up to 2026. These documents cover multiple aspects including potency assurance, human genome editing, preclinical assessment, and Chemistry, Manufacturing, and Controls (CMC). It serves as a consolidated reference source for developers of advanced biological products. Data is updated as of December 2026.",
+   "key_points_vi": [
+    "Cung cấp danh mục toàn diện các hướng dẫn và dự thảo hướng dẫn của FDA về liệu pháp tế bào và gen từ năm 1998 đến năm 2026.",
+    "Bao gồm các hướng dẫn mới trong năm 2026 như Bảo đảm độ mạnh cho sản phẩm tế bào và gen, và sản phẩm chỉnh sửa bộ gen người cá thể hóa.",
+    "Đề cập đến các yêu cầu về Hóa học, Sản xuất và Kiểm soát chất lượng (CMC) và các độ linh hoạt trong nộp hồ sơ BLA.",
+    "Bao gồm các hướng dẫn về đánh giá an toàn chỉnh sửa bộ gen bằng công nghệ giải trình tự thế hệ mới (NGS).",
+    "Liệt kê các hướng dẫn về chương trình thúc đẩy phát triển (expedited programs) cho liệu pháp y học tái tạo.",
+    "Bao gồm các tài liệu về thiết kế thử nghiệm lâm sàng cho các quần thể bệnh nhân nhỏ và liệu pháp cho các bệnh hiếm, bệnh thoái hóa thần kinh.",
+    "Cung cấp các quy định về vật liệu có nguồn gốc từ người và động vật dùng trong sản xuất sản phẩm tế bào, gen và mô.",
+    "Bao gồm hướng dẫn về xét nghiệm tế bào đồng loại (allogeneic cells) và đánh giá sản phẩm tế bào T thụ thể kháng nguyên chimeric (CAR-T)."
+   ],
+   "key_points_en": [
+    "Provides a comprehensive list of FDA guidances and draft guidances regarding cellular and gene therapy from 1998 to 2026.",
+    "Includes new 2026 guidances such as Potency Assurance for Cellular and Gene Therapy Products and Individualized Human Genome Editing Products.",
+    "Covers Chemistry, Manufacturing, and Controls (CMC) requirements and flexibilities for Biologics License Application (BLA) submissions.",
+    "Includes guidances on safety assessment of genome editing using next-generation sequencing (NGS).",
+    "Lists guidances on expedited programs for regenerative medicine therapies.",
+    "Covers clinical trial design documents for small patient populations, rare diseases, and neurodegenerative disorders.",
+    "Provides regulations on human- and animal-derived materials used in the manufacture of cell, gene, and tissue-engineered products.",
+    "Includes guidance on allogeneic cell testing and Chimeric Antigen Receptor (CAR-T) cell products."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "4ebe25d7d08e",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "e203fb77379f",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+   "title": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+   "published": "2026-12-16",
+   "excerpt": "The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo FDA về các bộ kit tự thu thập mẫu máu xét nghiệm HIV chưa được cấp phép",
+   "title_en": "FDA Warning on Unauthorized HIV Blood Sample Self-Collection Kits",
+   "summary_vi": "FDA cảnh báo người tiêu dùng và các đơn vị y tế về việc lưu hành các bộ kit tự thu thập mẫu máu xét nghiệm HIV tại Mỹ mà chưa có sự cho phép tiếp thị của FDA. Cơ quan này không thể đảm bảo tính an toàn hoặc hiệu quả của các thiết bị này, đồng thời khuyến cáo người dùng nên tham khảo ý kiến chuyên gia y tế nếu đã sử dụng sản phẩm chưa được kiểm chứng.",
+   "summary_en": "The FDA is advising the public and healthcare providers that HIV blood sample self-collection kits are being marketed in the U.S. without required marketing authorization. The FDA cannot assure the safety or effectiveness of these devices and recommends that individuals who used such unauthorized kits consult their healthcare providers.",
+   "key_points_vi": [
+    "Không có bộ kit tự thu thập máu xét nghiệm HIV nào được FDA cấp phép.",
+    "Các thiết bị chưa kiểm chứng có rủi ro về độ chính xác của kết quả và quy trình bảo quản mẫu.",
+    "Người dùng nên liên hệ chuyên gia y tế nếu đã sử dụng các kit này để xem xét việc xét nghiệm lại.",
+    "FDA đã gửi thư cảnh báo đến nhiều công ty vi phạm bao gồm Molecular Testing Labs, Genetrace, Genovate, và các đơn vị khác."
+   ],
+   "key_points_en": [
+    "No HIV blood sample self-collection kits are currently authorized by the FDA.",
+    "Unauthorized kits pose risks regarding sample integrity and result accuracy.",
+    "Users are advised to consult healthcare providers for potential retesting if unauthorized kits were used.",
+    "FDA has issued warning letters to several companies, including Molecular Testing Labs, Genetrace, and Genovate."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "e203fb77379f",
+   "is_primary": true
+  },
+  {
+   "id": "090555f89a57",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+   "title": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+   "published": "2026-12-16",
+   "excerpt": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào và liệu pháp gen | Hướng dẫn cho ngành công nghiệp",
+   "title_en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+   "summary_vi": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER). Hướng dẫn cung cấp các khuyến nghị nhằm xây dựng chiến lược dựa trên cơ sở khoa học và quản lý rủi ro để đảm bảo hiệu lực của các sản phẩm liệu pháp tế bào và gen ở người (CGT). Văn bản chính thức này thay thế hướng dẫn cũ ban hành vào tháng 1 năm 2011 mang tên 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products'. Thay vì chỉ tập trung vào xét nghiệm đơn thuần, chiến lược đảm bảo hiệu lực được tiếp cận toàn diện thông qua thiết kế quy trình, kiểm soát nguyên vật liệu, thử nghiệm trong quá trình và xuất xưởng lô. Mục tiêu cốt lõi là đảm bảo mọi lô sản phẩm khi xuất xưởng đều có năng lực hoặc khả năng đặc hiệu để đạt hiệu quả điều trị dự kiến. Văn bản đã có hiệu lực chính thức và các bên liên quan có thể tiếp tục đóng góp ý kiến theo quy định chung.",
+   "summary_en": "This final guidance is issued by the US FDA's Center for Biologics Evaluation and Research (CBER) to assist manufacturers and applicants in developing a science- and risk-based strategy to assure the potency of human cellular therapy and gene therapy (CGT) products. This document officially supersedes the January 2011 guidance entitled 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products'. It outlines a comprehensive, multifaceted, and flexible potency assurance strategy spanning process design, process control, material control, in-process testing, and lot release assays. The objective is to ensure that every product lot released has the specific ability or capacity to achieve the intended therapeutic effect. Grounded in quality risk management, the guidance is integrated into existing quality systems, and public comments may be submitted at any time under FDA regulations.",
+   "key_points_vi": [
+    "Áp dụng cho các nhà sản xuất, người nộp đơn và các bên liên quan phát triển sản phẩm liệu pháp tế bào và liệu pháp gen (CGT) ở người.",
+    "Chính thức thay thế bản hướng dẫn trước đây mang tên 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products' phát hành tháng 1 năm 2011.",
+    "Khái niệm 'Chiến lược đảm bảo hiệu lực' (Potency Assurance Strategy) được định nghĩa là một phương pháp tiếp cận linh hoạt, đa diện nhằm giảm thiểu rủi ro đối với hiệu lực sản phẩm.",
+    "Hệ thống đảm bảo hiệu lực bao gồm: thiết kế quy trình sản xuất, kiểm soát quy trình, kiểm soát nguyên vật liệu, thử nghiệm trong quá trình (IPC) và xét nghiệm xuất xưởng lô.",
+    "Mục tiêu là đảm bảo mọi lô sản phẩm CGT được xuất xưởng đều có khả năng hoặc năng lực cụ thể để tạo ra hiệu quả điều trị dự kiến.",
+    "Yêu cầu gắn kết chặt chẽ các khuyến nghị về xét nghiệm hiệu lực với quản trị rủi ro chất lượng (Quality Risk Management) trong hệ thống chất lượng hiện hành của cơ sở."
+   ],
+   "key_points_en": [
+    "Applies to manufacturers, applicants, and stakeholders developing human cellular therapy and gene therapy (CGT) products.",
+    "Formally supersedes the prior guidance entitled 'Guidance for Industry: Potency Tests for Cellular and Gene Therapy Products' dated January 2011.",
+    "Defines 'Potency Assurance Strategy' as a multifaceted and flexible approach to minimize risks to product potency.",
+    "Integrates potency assurance across manufacturing process design, process controls, material controls, in-process testing, and lot release assays.",
+    "Aims to ensure every released product lot has the specific ability or capacity to achieve the intended therapeutic effect.",
+    "Recommends grounding potency assay strategies in quality risk management principles integrated into existing quality systems."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "090555f89a57",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "71394119aae3",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2026-safety-and-availability-communications",
+   "title": "2026 Safety and Availability Communications",
+   "published": "2026-12-16",
+   "excerpt": "Listing of 2026 Safety and Availability Communications",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "71394119aae3",
+   "is_primary": true
+  },
+  {
+   "id": "1e7fe4a32b34",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/do-not-use-in-vitro-diagnostic-ivd-blood-collection-tubes-prepare-blood-or-blood-components-patient",
+   "title": "Do Not Use In Vitro Diagnostic (IVD) Blood Collection Tubes to Prepare Blood or Blood Components for Patient Reinjection: FDA Safety Communication",
+   "published": "2026-12-16",
+   "excerpt": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo an toàn: Không dùng ống lấy máu IVD để chuẩn bị máu/huyết tương tái tiêm",
+   "title_en": "Safety Communication: Do Not Use IVD Blood Collection Tubes for Preparing Blood/Plasma for Reinjection",
+   "summary_vi": "FDA cảnh báo các cơ sở y tế không được sử dụng ống lấy máu xét nghiệm (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân trong các liệu pháp thẩm mỹ hoặc điều trị. Các ống IVD không được kiểm soát hàm lượng nội độc tố (endotoxin) an toàn cho tiêm truyền, gây rủi ro nghiêm trọng như phản ứng viêm, sốc nhiễm khuẩn và tử vong.",
+   "summary_en": "The FDA is warning healthcare providers against using in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients for cosmetic or therapeutic purposes. These tubes are not validated for endotoxin control, posing risks of pyrogenic reactions, inflammatory responses, septic shock, and death.",
+   "key_points_vi": [
+    "Ống lấy máu IVD chỉ dùng cho chẩn đoán, không được thiết kế cho mục đích tái tiêm.",
+    "Nguy cơ cao về phản ứng nội độc tố (endotoxin) do không kiểm soát vô khuẩn.",
+    "Chỉ sử dụng các thiết bị đã được FDA cấp phép riêng cho quy trình PRP hoặc huyết tương tự thân.",
+    "Cần theo dõi các bệnh nhân đã từng thực hiện thủ thuật này để phát hiện kịp thời các triệu chứng viêm/nhiễm khuẩn."
+   ],
+   "key_points_en": [
+    "IVD blood collection tubes are not authorized for procedures involving blood reinjection.",
+    "High risk of endotoxin contamination as these devices lack safety validation for injection.",
+    "Use only devices specifically authorized by the FDA for autologous plasma/PRP procedures.",
+    "Monitor patients who previously received such injections for signs of pyrogenic or inflammatory reactions."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "1e7fe4a32b34",
+   "is_primary": true
+  },
+  {
+   "id": "060c8a79014d",
+   "source_id": "federal-register",
+   "agency": "FDA",
+   "source_name": "Federal Register (FDA)",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
+   "title": "[Notice] Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
+   "published": "2026-12-16",
+   "excerpt": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.\" This draft guidance discusses stability considerations for drugs, addresses data to support the shelf life of a drug product and retest period or shelf life of its associated drug substance, includes recommendations for evaluation of the in-use stability of the drug product, and covers drug product labeling statements based on the storage conditions used in stability studies. The draft guidance applies to new drug applications (NDAs), abbreviated new drug applications (ANDAs), biologics license applications (BLAs), Type II drug substance drug master files (DMFs) referenced in NDAs and ANDAs, and other drugs that are not marketed pursuant to an approval or licensure, including over-the-counter (OTC) monograph drugs.",
+   "date_checked": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 3,
+   "guideline_codes": [
+    "Q1A(R2)"
+   ],
+   "ai": true,
+   "title_vi": "FDA ban hành dự thảo hướng dẫn về độ ổn định cho dược chất, thuốc thành phẩm và nội dung ghi nhãn liên quan",
+   "title_en": "FDA Issues Draft Guidance on Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements",
+   "summary_vi": "US FDA thông báo ban hành dự thảo hướng dẫn cho ngành công nghiệp có tiêu đề 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements'. Hướng dẫn này đưa ra các khuyến cáo đánh giá độ ổn định hỗ trợ tuổi thọ thuốc thành phẩm, thời hạn kiểm tra lại (retest period) hoặc tuổi thọ của dược chất, đánh giá độ ổn định trong quá trình sử dụng (in-use stability) và chuẩn hóa thông tin bảo quản trên nhãn. Phạm vi áp dụng bao gồm hồ sơ NDA, ANDA, BLA, DMF Type II dùng cho NDA/ANDA và các thuốc không kê đơn theo chuyên luận (OTC monograph). Hướng dẫn tương thích với ICH Q1A(R2) và mở rộng sang các nội dung ICH chưa bao phủ; FDA dự kiến sẽ thu hồi hướng dẫn độ ổn định cho ANDA ban hành năm 2013 khi văn bản này được chính thức hóa. Văn bản đang ở tình trạng dự thảo và thời hạn lấy ý kiến đóng góp kết thúc vào ngày 16/02/2027.",
+   "summary_en": "The US FDA announced the availability of a draft guidance for industry titled 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.' This draft guidance provides stability recommendations to support drug product shelf life and drug substance retest period or shelf life, in-use stability evaluations, and uniform storage statements on labeling based on stability study conditions. The scope covers NDAs, ANDAs, BLAs, Type II DMFs supporting NDAs/ANDAs, and non-application drugs including OTC monograph drugs. The recommendations align with ICH Q1A(R2) and address stability topics not covered by ICH; FDA intends to withdraw its 2013 ANDA stability guidance once this guidance is finalized. The document is currently a draft open for public comment until February 16, 2027.",
+   "key_points_vi": [
+    "Dự thảo áp dụng rộng rãi cho hồ sơ đăng ký thuốc mới (NDA), thuốc generic (ANDA), sinh phẩm (BLA), DMF Dược chất Type II và thuốc OTC theo chuyên luận (monograph).",
+    "Hướng dẫn cung cấp các nguyên tắc dữ liệu độ ổn định để thiết lập tuổi thọ (shelf life) của thuốc thành phẩm và hạn tái kiểm (retest period) hoặc tuổi thọ của dược chất.",
+    "Bổ sung các khuyến cáo chuyên biệt về độ ổn định trong quá trình sử dụng (in-use stability) đối với dạng thuốc tiêm và dạng thuốc rắn dùng đường uống.",
+    "Đưa ra các hướng dẫn về nghiên cứu độ ổn định dưới ánh sáng (photostability) đối với các sản phẩm kém bền quang học (photolabile).",
+    "Quy chuẩn hóa cách diễn đạt các tuyên bố bảo quản thống nhất trên nhãn (labeling statements) dựa trên điều kiện bảo quản thực tế trong các nghiên cứu độ ổn định.",
+    "FDA duy trì tính nhất quán với hướng dẫn ICH Q1A(R2) đồng thời bổ sung các khía cạnh kỹ thuật thực tiễn chưa được ICH đề cập.",
+    "FDA dự kiến sẽ chính thức thu hồi tài liệu hướng dẫn 'ANDAs: Stability Testing of Drug Substances and Products' ban hành năm 2013 khi dự thảo này được ban hành chính thức.",
+    "Thời hạn tiếp nhận ý kiến đóng góp công khai từ các bên liên quan kéo dài đến ngày 16 tháng 02 năm 2027."
+   ],
+   "key_points_en": [
+    "The draft guidance applies broadly to NDAs, ANDAs, BLAs, Type II drug substance DMFs, and non-application drugs such as OTC monograph products.",
+    "It establishes stability data recommendations supporting shelf life for drug products and retest periods or shelf life for drug substances.",
+    "It introduces specific recommendations for evaluating in-use stability for injectable products and solid oral dosage form products.",
+    "It covers photostability testing considerations for photolabile drug products.",
+    "It provides uniform storage statements and associated labeling statements based on stability study storage conditions.",
+    "The guidance aligns with ICH Q1A(R2) while addressing additional stability-related topics not covered by ICH guidelines.",
+    "FDA plans to withdraw the 2013 guidance 'ANDAs: Stability Testing of Drug Substances and Products' once this guidance is finalized.",
+    "Public comments on this draft guidance document must be submitted by February 16, 2027."
+   ],
+   "deadline": "2027-02-16",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25598.pdf",
+   "cluster_id": "060c8a79014d",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "c868aba009fe",
+   "source_id": "federal-register",
+   "agency": "FDA",
+   "source_name": "Federal Register (FDA)",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
+   "title": "[Notice] Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
+   "published": "2026-12-16",
+   "excerpt": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This guidance document provides a compliance policy for and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act), specifically: surgical N95 respirators and N95 filtering facepiece respirators (FFRs) (FDA product code MSH); other NIOSH Approved, non- surgical respirators including powered air-purifying respirators (PAPRs), non-powered, air-purifying particulate FFRs, and reusable respirators (e.g., elastomeric half and full facepiece respirators); and FFRs for use by the general public in public health medical emergencies (FDA product code NZJ), and that are approved by the Centers for Disease Control and Prevention (CDC) National Institute for Occupational Safety and Health (NIOSH). These devices are collectively referred to in the guidance and this notice as \"certain FFRs and reusable respirators.\" This guidance is intended to facilitate more efficient and effective use of resources, consistent with the least burdensome policies for devices.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Ban hành hướng dẫn về chính sách tuân thủ cho một số loại mặt nạ phòng độc được NIOSH phê duyệt",
+   "title_en": "Guidance Availability: Compliance Policy for Certain NIOSH Approved Air-Purifying Respirators",
+   "summary_vi": "FDA ban hành hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị phòng độc được NIOSH phê duyệt, bao gồm mặt nạ N95, PAPR và các loại mặt nạ tái sử dụng khác. Tài liệu này nhằm tạo điều kiện thuận lợi cho việc sử dụng tài nguyên hiệu quả và giảm bớt gánh nặng quản lý cho các thiết bị trong các tình trạng khẩn cấp về y tế công cộng.",
+   "summary_en": "The FDA has issued a final guidance on the compliance policy regarding certain NIOSH-approved air-purifying respirators, including N95s, PAPRs, and reusable respirators. The guidance aims to facilitate efficient use of resources and apply least burdensome policies for devices used in public health medical emergencies.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "c868aba009fe",
+   "is_primary": true
+  },
   {
    "id": "46a8fbe40ec0",
    "source_id": "fda-newly-added-guidance",
@@ -427,6 +937,95 @@
    "has_deep": true
   },
   {
+   "id": "5f9a2d667d9e",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-iii-reauthorization",
+   "title": "GDUFA III Reauthorization",
+   "published": "2026-12-15",
+   "excerpt": "Generic drug user fees make it possible for FDA and industry to continue to ensure that the American public has access to safe, effective and high-quality generic drugs. The implementation of the Generic Drug User Fee Amendments (GDUFA) encompasses a wide range of activities that fall within the sco",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông tin về chương trình GDUFA III (2022-2027)",
+   "title_en": "Information on GDUFA III Reauthorization (2022-2027)",
+   "summary_vi": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III (tái phê duyệt ngày 30/9/2022, có hiệu lực đến 30/9/2027). Chương trình này nhằm đảm bảo khả năng tiếp cận của công chúng với các loại thuốc generic chất lượng cao thông qua việc thu phí người dùng để duy trì hoạt động đánh giá của FDA.",
+   "summary_en": "The FDA provides updates on GDUFA III implementation, effective from October 1, 2022, through September 30, 2027. The program facilitates the review of generic drugs to ensure public access to safe, effective, and high-quality generic medications.",
+   "key_points_vi": [
+    "GDUFA III cung cấp các tài nguyên đánh giá hồ sơ ANDA, DMF và các cuộc họp tiền đăng ký.",
+    "Thông tin chi tiết về các thay đổi chương trình được cung cấp trên trang chủ FDA.",
+    "Các ứng viên ANDA có thể liên hệ genericdrugs@fda.hhs.gov để được hỗ trợ."
+   ],
+   "key_points_en": [
+    "GDUFA III includes resources for ANDA assessments, DMF reviews, and pre-submission meetings.",
+    "Program details and policy documents are available on the FDA website.",
+    "ANDA applicants may direct inquiries to genericdrugs@fda.hhs.gov."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5f9a2d667d9e",
+   "is_primary": true
+  },
+  {
+   "id": "8486be96c019",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drugs-program-fiscal-year-2026-activities-report",
+   "title": "Generic Drugs Program Fiscal Year 2026 Activities Report",
+   "published": "2026-12-15",
+   "excerpt": "As outlined in the GDUFA III Commitment Letter, these performance metrics must be reported each fiscal year.",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Final",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo hoạt động Chương trình thuốc Generic năm tài chính 2026",
+   "title_en": "Generic Drugs Program Fiscal Year 2026 Activities Report",
+   "summary_vi": "FDA công bố báo cáo kết quả hoạt động năm tài chính 2026 về đánh giá hồ sơ ANDA, PAS và các cam kết cuộc họp theo khung chương trình GDUFA III. Báo cáo cung cấp các chỉ số hiệu suất về thời gian xử lý và tỷ lệ hoàn thành hồ sơ đúng hạn cho các loại thuốc generic.",
+   "summary_en": "The FDA has released the FY 2026 activities report for the generic drugs program, outlining performance metrics for ANDA and PAS reviews as well as meeting commitments under GDUFA III.",
+   "key_points_vi": [
+    "Báo cáo chi tiết hiệu suất cho các hồ sơ Original ANDA, PAS và các loại sửa đổi (Amendments).",
+    "Cung cấp số liệu về tỷ lệ đạt mục tiêu thời gian review (ví dụ: 10 tháng cho Original ANDA tiêu chuẩn).",
+    "Bao gồm hiệu suất các cuộc họp tư vấn phát triển sản phẩm (Product Development Meetings)."
+   ],
+   "key_points_en": [
+    "Detailed performance report for Original ANDAs, PASs, and various amendments.",
+    "Metrics on review timelines adherence (e.g., 10-month goal for standard Original ANDAs).",
+    "Includes data on product development and pre-submission meeting commitments."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "8486be96c019",
+   "is_primary": true
+  },
+  {
+   "id": "18bfe35ee5f0",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-17T00:50:18+00:00",
+   "url": "http://www.fda.gov/drugs/news-events-human-drugs",
+   "title": "News & Events for Human Drugs",
+   "published": "2026-12-15",
+   "excerpt": "News & Events for Human Drugs",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "18bfe35ee5f0",
+   "is_primary": true
+  },
+  {
    "id": "243eac8d2c08",
    "source_id": "raps",
    "agency": "Tổng hợp",
@@ -437,13 +1036,21 @@
    "published": "2026-12-15",
    "excerpt": "",
    "date_checked": true,
-   "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "243eac8d2c08",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Các bên liên quan yêu cầu FDA làm rõ hướng dẫn về suy gan",
+   "title_en": "Stakeholders Request Further Clarity on FDA Hepatic Impairment Guidance",
+   "summary_vi": "Các bên liên quan trong ngành dược đang yêu cầu FDA cung cấp thêm thông tin chi tiết và làm rõ hướng dẫn sửa đổi về việc đánh giá tác động của suy gan (HI) đối với dược động học và dược lực học của thuốc.",
+   "summary_en": "Drug industry stakeholders are requesting that the FDA provide greater clarity and detail within the revised guidance regarding the assessment of hepatic impairment (HI) on drug pharmacokinetics and pharmacodynamics.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "488a28d90c93",
@@ -659,13 +1266,29 @@
    "published": "2026-12-15",
    "excerpt": "FDA's Drug Competition Action Plan (DCAP) encourages robust and timely market competition for generic drugs and helps bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program.",
    "date_checked": true,
-   "category": "Tin khác",
+   "category": "Văn bản pháp quy/Thủ tục",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9fbdc19520ff",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "FDA cập nhật Kế hoạch Hành động Cạnh tranh Thuốc (DCAP)",
+   "title_en": "FDA Drug Competition Action Plan Updates",
+   "summary_vi": "FDA cập nhật thông tin về Kế hoạch Hành động Cạnh tranh Thuốc (DCAP) nhằm tăng tính cạnh tranh và hiệu quả cho quy trình xét duyệt thuốc generic theo GDUFA III. Trong tháng 12/2026, FDA đã ban hành dự thảo hướng dẫn về độ ổn định cho dược chất và thành phẩm, đồng thời sửa đổi MAPP để ưu tiên thẩm định ANDA cho các sản phẩm sản xuất nội địa tại Mỹ.",
+   "summary_en": "The FDA updated its Drug Competition Action Plan (DCAP) designed to facilitate timely market competition for generic drugs and improve review efficiency under GDUFA III. Key updates in December 2026 include publishing a draft guidance on stability considerations and revising the MAPP to establish priority review for generic drugs manufactured in the U.S. using domestic APIs and bioequivalence testing.",
+   "key_points_vi": [
+    "Ban hành dự thảo hướng dẫn về độ ổn định cho dược chất, thành phẩm và nội dung ghi nhãn liên quan ngày 15/12/2026.",
+    "Sửa đổi MAPP bổ sung tiêu chí ưu tiên thẩm định hồ sơ ANDA đối với thuốc sản xuất tại Mỹ, dùng API sản xuất tại Mỹ và thử tương đương sinh học tại Mỹ.",
+    "Tập trung vào 3 trọng tâm: đơn giản hóa tiêu chuẩn cho generic phức tạp, ngăn chặn hành vi kéo dài độc quyền của thuốc phát minh, và nâng cao hiệu quả phê duyệt ANDA."
+   ],
+   "key_points_en": [
+    "Draft guidance on stability considerations for drug substances, drug products, and associated labeling published on December 15, 2026.",
+    "Revised MAPP introduces a prioritization factor for ANDAs of products manufactured in the U.S. using domestic APIs and U.S. bioequivalence studies.",
+    "Focuses on three areas: streamlining complex generic standards, closing loopholes preventing delays by brand-name companies, and improving the generic approval process."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "2056734755ce",
@@ -682,9 +1305,23 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "2056734755ce",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "FDA tổ chức hội thảo khoa học về ứng dụng dữ liệu thực tế (RWE) tại CBER",
+   "title_en": "FDA Grand Rounds: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at CBER",
+   "summary_vi": "FDA thông báo tổ chức buổi hội thảo trực tuyến FDA Grand Rounds vào ngày 28/01/2027 với chủ đề giảm thiểu sự không chắc chắn trong các quyết định quản lý bằng bằng chứng đời thực (RWE) tại CBER. Chương trình dành cho giới chuyên môn, tập trung vào các khía cạnh thống kê và dịch tễ học khi sử dụng dữ liệu đời thực thông qua các nghiên cứu ca bệnh cụ thể.",
+   "summary_en": "FDA announced an FDA Grand Rounds webinar on January 28, 2027, featuring the RWE Program at CBER. The session addresses reducing uncertainty in regulatory decision-making through real-world evidence, presenting case studies on statistical and epidemiological aspects of real-world data in biologic evaluations.",
+   "key_points_vi": [
+    "Thời gian diễn ra hội thảo: 12:00 - 13:00 ET ngày 28/01/2027.",
+    "Trình bày các nghiên cứu ca bệnh về khía cạnh thống kê và dịch tễ học khi sử dụng RWD/RWE trong đánh giá an toàn, hiệu quả sinh phẩm."
+   ],
+   "key_points_en": [
+    "Event scheduled for January 28, 2027, from 12:00 p.m. to 1:00 p.m. ET.",
+    "Features case studies demonstrating statistical and epidemiological considerations of RWD/RWE in biologic evaluation."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "105b65bbae6d",
@@ -701,9 +1338,17 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "105b65bbae6d",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
+   "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
+   "summary_vi": "Báo chí phản ánh thông tin Công ty Cổ phần Traphaco gửi thông điệp trấn an đối tác liên quan đến chất lượng sản phẩm và mức độ tuân thủ quy định quản lý dược sau vụ việc liên quan đến nguyên liệu sản xuất. Tin tức đề cập đến trách nhiệm tuân thủ quy chuẩn chất lượng của doanh nghiệp.",
+   "summary_en": "Press report discusses Traphaco reassuring business partners regarding medicinal product quality standards and regulatory compliance responsibilities following issues related to manufacturing materials.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "118d7b208e02",
@@ -1737,6 +2382,37 @@
    "cluster_id": "b75148c27a71",
    "is_primary": true,
    "has_deep": true
+  },
+  {
+   "id": "cf9501b32b00",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-17T00:50:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTW9vakNQcE9fdXRXMEpyRVdlN1hybGFIZzlwTHlhNEdnbDM1MEZhZ3JZbWo3VHdxNzQwSFdjNkhNM3F3clJ3WlRORnA0UUxMTGhRdW83alJod0RIMy1WU0pUdHVGcWZIRXk3VF9mTHJjLTRoaE1pNEFUSmkybWNPMGpnb2ZfRzluMW5YRndGM3diQl9RdF81eGNvb3BXQ1lOTTlwX0tsclo4Y09YNGhMWnBWVWdHcnpE?oc=5",
+   "title": "Bộ Y tế thông báo vụ Traphaco dùng bột talc sản xuất thuốc, bị phạt 160 triệu",
+   "published": "2026-12-14",
+   "excerpt": "Nguồn: https://kienthuc.net.vn",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Bộ Y tế xử phạt Traphaco 160 triệu đồng liên quan đến bột talc sản xuất thuốc",
+   "title_en": "Ministry of Health Penalizes Traphaco VND 160 Million Over Talc Powder Used in Drug Manufacturing",
+   "summary_vi": "Bộ Y tế thông báo xử phạt Công ty Cổ phần Traphaco mức phạt 160 triệu đồng do các vi phạm liên quan đến việc sử dụng bột talc trong sản xuất thuốc. Vụ việc liên quan đến công tác thanh tra, kiểm soát nguyên liệu đầu vào và chất lượng trong sản xuất dược phẩm.",
+   "summary_en": "The Ministry of Health announced a fine of VND 160 million against Traphaco regarding regulatory violations involving the use of talc powder in pharmaceutical manufacturing.",
+   "key_points_vi": [
+    "Mức phạt vi phạm hành chính là 160 triệu đồng liên quan đến nguyên liệu bột talc sản xuất thuốc."
+   ],
+   "key_points_en": [
+    "Administrative fine of VND 160 million imposed due to violations involving talc powder in drug production."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "cf9501b32b00",
+   "is_primary": true
   },
   {
    "id": "99f0686f30f5",
@@ -8770,25 +9446,6 @@
    "relevant": true
   },
   {
-   "id": "c3c043031e49",
-   "source_id": "mhra-news",
-   "agency": "MHRA",
-   "source_name": "MHRA News & communications",
-   "first_seen": "2026-12-15T16:05:56+00:00",
-   "url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
-   "title": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
-   "published": "2026-12-03",
-   "excerpt": "The Medicines and Healthcare products Regulatory Agency (MHRA) has appointed Professor Mary De Silva as its new Chief Strategy Officer, to oversee the delivery of its ambitious 2030 Strategy.",
-   "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "c3c043031e49",
-   "is_primary": true
-  },
-  {
    "id": "92844cd7c1f6",
    "source_id": "mhra-guidance",
    "agency": "MHRA",
@@ -10993,12 +11650,28 @@
    "excerpt": "Human medicines European public assessment report (EPAR): Aumseqa, Aumolertinib, Status: Opinion",
    "category": "Phê duyệt thuốc mới",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "8de4921723f1",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA khuyến nghị cấp phép lưu hành cho Aumseqa (aumolertinib) điều trị ung thư phổi không tế bào nhỏ",
+   "title_en": "EMA CHMP Recommends Marketing Authorisation for Aumseqa (aumolertinib) in NSCLC",
+   "summary_vi": "Ngày 12/11/2026, Ủy ban CHMP thuộc EMA đã thông qua ý kiến tích cực khuyến nghị cấp phép lưu hành cho Aumseqa (aumolertinib) 55 mg dạng viên nén bao phim. Thuốc được chỉ định đơn trị liệu bước một cho bệnh nhân người lớn mắc ung thư phổi không tế bào nhỏ (NSCLC) tiến triển có đột biến EGFR Ex19Del hoặc L858R, hoặc bước tiếp theo ở bệnh nhân có đột biến kháng thuốc EGFR T790M. Đơn vị nộp hồ sơ đăng ký là SFL Pharmaceuticals Deutschland GmbH.",
+   "summary_en": "On 12 November 2026, EMA's CHMP adopted a positive opinion recommending the granting of a marketing authorisation for Aumseqa (aumolertinib) 55 mg film-coated tablets. The medicine is indicated as monotherapy for first-line treatment of adult patients with advanced NSCLC harboring EGFR exon 19 deletions or L858R mutations, and for advanced EGFR T790M mutation-positive NSCLC. The marketing authorisation applicant is SFL Pharmaceuticals Deutschland GmbH.",
+   "key_points_vi": [
+    "Aumolertinib là thuốc ức chế EGFR tyrosine kinase thế hệ mới, ức chế không hồi phục các đột biến EGFR nhạy cảm (Ex19Del, L858R) và đột biến đề kháng T790M.",
+    "Dữ liệu lâm sàng chứng minh cải thiện thời gian sống không tiến triển bệnh (PFS) so với gefitinib trong chỉ định bước 1.",
+    "Tác dụng phụ thường gặp nhất gồm tăng men gan AST/ALT, hạ natri máu, tăng CPK, giảm bạch cầu, giảm tiểu cầu, nhiễm trùng đường hô hấp trên và phát ban."
+   ],
+   "key_points_en": [
+    "Aumolertinib irreversibly inhibits EGFR sensitizing mutations (exon 19 deletion, L858R) and EGFR resistance mutation T790M.",
+    "Demonstrated improvement in progression-free survival (PFS) compared with gefitinib monotherapy in advanced EGFR-mutated NSCLC.",
+    "Most common side effects include elevated AST/ALT, hyponatraemia, elevated blood CPK, decreased WBC and platelet counts, rash, and upper respiratory tract infections."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "3dcc0940ae18",
@@ -11143,25 +11816,6 @@
    "deadline": "",
    "relevant": true,
    "has_deep": true
-  },
-  {
-   "id": "cecf178d51b5",
-   "source_id": "dav-press",
-   "agency": "DAV",
-   "source_name": "Tin báo chí về Cục Quản lý Dược",
-   "first_seen": "2026-12-15T16:05:59+00:00",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemlhemJmSEI3Tm9MbWkwX1Rtelp0STRDN3kxOTRlYU1vbWU3Y0NwVG9OaTIwUXI3QzJmSGhnbHBhR1YwSnZvaGppRWE4SnJuVjFzdnEyeWRJWnZYb0tCM1FZWXIxUDM2c243UzNISmhBNnN0TzUwVWl5cnRPWlZNT3dHSmt5ek5YYmF3RS02YkJZV0NoX1V3TlBoS2xvNHA5RC11WDcxUG9fNFM2cUFjOHZJOUs1UQ?oc=5",
-   "title": "Nước muối sinh lý SATBB 550ml tiếp tục bị thu hồi sau sự việc năm 2018",
-   "published": "2026-11-12",
-   "excerpt": "Nguồn: https://thuongtruong.com.vn",
-   "date_checked": true,
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "cecf178d51b5",
-   "is_primary": true
   },
   {
    "id": "d32ffd5fde3f",
@@ -13504,6 +14158,25 @@
    "date_checked": true
   },
   {
+   "id": "a94871ace3f0",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-17T00:50:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmR5LVA5YUNVeldNWWE2MTJOTFVwTjhHeTJPQ2NVR0NvYXBmZWp2S1I0dHFBck50c2xGTnhUb3lKVlFIWFgydnBJdTIzSWJTcnVNajN0b2VQSUhEc095WjFVLTUtdEstMTJPa3VzMGlwTkM1WjRWdkowRmsxT0hsaWUxdmpLcWY2MzVLTlJSR0V3cG9SX3pzbkRVTFNfTHlWOGthSmIwWQ?oc=5",
+   "title": "Bộ Y tế: Thu hồi, tiêu hủy 3 lô mỹ phẩm do vi phạm quy định",
+   "published": "2026-09-18",
+   "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "a94871ace3f0",
+   "is_primary": true
+  },
+  {
    "id": "5a08c1f60700",
    "source_id": "dav-press",
    "agency": "DAV",
@@ -13571,6 +14244,25 @@
    "relevant": true,
    "detailed": true,
    "has_deep": true
+  },
+  {
+   "id": "627922009018",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-17T00:50:28+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRDMzTWV2ZTNTa3l1eEN6aGhCeExBNWJfcnV3V011ZFFldjJlQjEwOWY0Q3hnakQ4cGxCejdGTW5aeUNFWDRoUy1hN3g0SWtmcU9Cck5zalBlZU5IU3kxdkpqWUhLRlJVZXI4NTZ6ci01d2kzcXNnc09wWkt3LVZHNUFJZnU0UU1sS21YTlpSak54OGVua1g0ekt6ckRjcnpZYThYWmxyRG4?oc=5",
+   "title": "Thu hồi, tiêu hủy 2 lô mỹ phẩm của Công ty TNHH Muse Medical",
+   "published": "2026-09-17",
+   "excerpt": "Nguồn: https://thoibaotaichinhvietnam.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "627922009018",
+   "is_primary": true
   },
   {
    "id": "af62595a5cfc",
@@ -14461,13 +15153,57 @@
    "published": "2026-06-04",
    "excerpt": "The Assembly of the International Council for Harmonisation (ICH) met in person on 2-3 June in Rio de Janeiro, in parallel with meetings of 12 Working Groups and preceded by meetings of the ICH Management Committee (MC) and the MedDRA Steering Committee (SC). The post Press Release: ICH Assembly Meeting, Rio de Janeiro, June 2026 appeared first on ICH .",
    "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "967fdeac1ada",
-   "is_primary": true,
-   "date_checked": true
+   "guideline_codes": [
+    "E21",
+    "E22",
+    "E23",
+    "E6(R3)",
+    "M13",
+    "M18",
+    "M4Q(R2)",
+    "M7",
+    "Q1",
+    "Q3E",
+    "Q4B",
+    "Q5E",
+    "Q6(R1)",
+    "S13"
+   ],
+   "ai": true,
+   "cluster_id": "0b6b04971409",
+   "is_primary": false,
+   "date_checked": true,
+   "title_vi": "Thông cáo báo chí Kỳ họp Đại hội đồng ICH tại Rio de Janeiro (tháng 6/2026): Thông qua ICH E6(R3) Phụ lục 2 và Kế hoạch chiến lược 2026-2030",
+   "title_en": "Press Release: ICH Assembly Meeting, Rio de Janeiro, June 2026: Adoption of ICH E6(R3) Annex 2 and Strategic Plan 2026-2030",
+   "summary_vi": "Kỳ họp Đại hội đồng ICH diễn ra trực tiếp ngày 2-3/6/2026 tại Rio de Janeiro (Brazil), đánh dấu việc chính thức thông qua hướng dẫn ICH E6(R3) Phụ lục 2 (Thực hành lâm sàng tốt - GCP) ở Bước 4. Đại hội đồng đã phê duyệt Tầm nhìn chiến lược và Kế hoạch chiến lược ICH giai đoạn 2026-2030 nhằm định hướng các ưu tiên hài hòa hóa quy định dược phẩm toàn cầu. Cơ quan quản lý dược phẩm Pakistan (DRAP) và New Zealand (Medsafe) đã được phê duyệt làm Quan sát viên mới, nâng tổng số thành viên lên 25 và quan sát viên lên 43. Kỳ họp cũng ghi nhận tiến độ quan trọng của nhiều nhóm hướng dẫn chất lượng, an toàn, hiệu quả và đa ngành như Q1, Q3E, Q5E Annex, Q6(R1), E21, E22, E23, S13, M4Q(R2), M7 Addendum, M13 và M18. Báo cáo của Nhóm công tác công nghệ về nền tảng cộng tác kỹ thuật số ICH cũng đã được phê duyệt công bố.",
+   "summary_en": "The ICH Assembly met in person on 2-3 June 2026 in Rio de Janeiro, Brazil, marking the final adoption of ICH E6(R3) Annex 2 (Good Clinical Practice) at Step 4 of the harmonisation process. The Assembly approved the ICH Strategic Vision and the Strategic Plan 2026-2030 to steer global pharmaceutical regulatory harmonisation priorities. DRAP (Pakistan) and Medsafe (New Zealand) were approved as new Observers, bringing ICH to 25 Members and 43 Observers. The Assembly reviewed significant progress across various quality, safety, efficacy, and multidisciplinary guidelines, including Q1, Q3E, Q5E Annex, Q6(R1), E21, E22, E23, S13, M4Q(R2), M7 Addendum, M13, and M18. Additionally, the Report of the ICH Technology Task Force defining requirements for a digital collaboration platform was approved for publication.",
+   "key_points_vi": [
+    "Chính thức thông qua ICH E6(R3) Phụ lục 2 (GCP) ở Bước 4 của quy trình hài hòa hóa ICH.",
+    "Phê duyệt Tầm nhìn chiến lược và Kế hoạch chiến lược ICH giai đoạn 2026-2030 với 5 ưu tiên chiến lược cốt lõi.",
+    "Kết nạp thêm hai Quan sát viên mới là DRAP (Pakistan) và Medsafe (New Zealand), nâng tổng số lên 25 Thành viên và 43 Quan sát viên.",
+    "Cập nhật tiến độ các hướng dẫn chất lượng: ICH Q1 (Độ ổn định), ICH Q3E (Chất chiết và chất thôi nhiễm), ICH Q5E Phụ lục (Tính tương đương của ATMP) và ICH Q6(R1) (Tiêu chuẩn chất lượng).",
+    "Ghi nhận tiến độ các hướng dẫn hiệu quả lâm sàng: ICH E21 (Phụ nữ mang thai và cho con bú), ICH E22 (Nghiên cứu sở thích bệnh nhân) và ICH E23 (Dữ liệu đời thực - RWE).",
+    "Ghi nhận tiến độ các hướng dẫn an toàn và đa ngành: ICH S13 (Trị liệu dựa trên oligonucleotide), ICH M4Q(R2) (CTD), ICH M7 Phụ lục (Nitrosamine), ICH M13 (Tương đương sinh học) và ICH M18 (Thuốc tương tự sinh học).",
+    "Phê duyệt công bố Báo cáo của Nhóm công tác công nghệ (ICH Technology Task Force) về nền tảng hợp tác kỹ thuật số phục vụ xây dựng và thực thi guideline.",
+    "Thông báo việc phát hành từ điển MedDRA Phiên bản 29.0 bằng 27 ngôn ngữ vào tháng 3/2026 cùng Tài liệu đồng hành Phiên bản 4.0."
+   ],
+   "key_points_en": [
+    "Formally adopted ICH E6(R3) Annex 2 (Good Clinical Practice) at Step 4 of the ICH harmonisation process.",
+    "Approved the ICH Strategic Vision and Strategic Plan 2026-2030 detailing five core strategic priorities.",
+    "Approved two new Observers, DRAP (Pakistan) and Medsafe (New Zealand), bringing ICH to 25 Members and 43 Observers.",
+    "Received progress updates on quality guidelines: ICH Q1 (Stability Testing), ICH Q3E (Extractables and Leachables), ICH Q5E Annex (ATMP comparability), and ICH Q6(R1) (Specifications).",
+    "Noted advances on efficacy guidelines: ICH E21 (Pregnant and Breastfeeding Individuals), ICH E22 (Patient Preference Studies), and ICH E23 (Real-World Evidence).",
+    "Reviewed progress on safety and multidisciplinary guidelines: ICH S13 (Oligonucleotide-based therapeutics), ICH M4Q(R2) (CTD), ICH M7 Addendum (Nitrosamines), ICH M13 (Bioequivalence), and ICH M18 (Biosimilars).",
+    "Approved for publication the Report of the ICH Technology Task Force on requirements for a digital collaboration platform supporting guideline development and implementation.",
+    "Noted the release of MedDRA Version 29.0 in 27 languages in March 2026 alongside Companion Document Release 4.0."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://ich.org/wp-content/uploads/2026/10/ICH_Strategic_Vision_2026_0603.pdf",
+   "has_deep": true
   },
   {
    "id": "da24f8cc05c9",
@@ -14482,11 +15218,46 @@
    "date_checked": true,
    "category": "Dự thảo lấy ý kiến",
    "status": "Draft",
-   "importance": 2,
-   "guideline_codes": [],
-   "ai": false,
+   "importance": 3,
+   "guideline_codes": [
+    "E6",
+    "E8",
+    "Q10",
+    "Q11",
+    "Q8"
+   ],
+   "ai": true,
    "cluster_id": "da24f8cc05c9",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Dự thảo Khung pháp lý cho các liệu pháp điều trị bệnh hiếm của MHRA",
+   "title_en": "Draft Rare Disease Therapies Regulatory Framework by MHRA",
+   "summary_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã ban hành dự thảo hướng dẫn về Khung pháp lý cho các liệu pháp điều trị bệnh hiếm nhằm tháo gỡ khó khăn trong phát triển thuốc cho các bệnh cực hiếm. Cốt lõi của khung pháp lý là việc đưa ra Giấy phép Lưu hành Thử nghiệm (Investigational Marketing Authorisation - IMA), cơ chế cấp phép linh hoạt tích hợp giữa phê duyệt thử nghiệm lâm sàng và cho phép lưu hành có giám sát. Khung hướng dẫn áp dụng cho các sản phẩm thuốc điều trị bệnh hiếm có tỷ lệ hiện mắc thông thường từ 1/50.000 người trở xuống tại Anh, bao gồm cả liệu pháp sinh học tiên tiến (ATMP) và thuốc tái định vị. Quy trình được thiết kế theo từng bước linh hoạt gồm Tiếp xúc sớm, Cấp chỉ định bệnh hiếm, Tư vấn khoa học, Cấp phép IMA và Giám sát lâm sàng liên tục. Văn bản này là dự thảo tham vấn công chúng, tiếp nhận ý kiến đóng góp từ ngày 21/05/2026 đến hết ngày 30/07/2026.",
+   "summary_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) published a draft guidance on the Rare Disease Therapies Regulatory Framework to overcome drug development barriers in extremely small patient populations. The centerpiece of this framework is the Investigational Marketing Authorisation (IMA), a single, flexible authorisation combining clinical trial approval with continuously reviewed marketing access. The scope typically covers medicinal therapies for rare conditions with a UK prevalence of 1 in 50,000 or less, encompassing advanced therapy medicinal products (ATMPs) and repurposed medicines. The regulatory pathway outlines a flexible stepwise process including Early Engagement Meetings, Rare Disease Designation, Scientific Advice, IMA Application, and Ongoing Clinical Monitoring. This document is a draft consultation open for public feedback from 21 May 2026 through 30 July 2026.",
+   "key_points_vi": [
+    "Giới thiệu Giấy phép Lưu hành Thử nghiệm (IMA), kết hợp phê duyệt thử nghiệm lâm sàng và cấp phép lưu hành có điều kiện để bệnh nhân được tiếp cận sớm với liệu pháp hứa hẹn.",
+    "Phạm vi áp dụng chính cho các tình trạng bệnh hiếm có tỷ lệ hiện mắc thông thường tại Vương quốc Anh từ 1/50.000 trở xuống và gặp rào cản định lượng khi triển khai thử nghiệm đối chứng ngẫu nhiên.",
+    "Khung quy trình từng bước bao gồm: Họp trao đổi sớm (Early Engagement Meeting), Cấp chỉ định bệnh hiếm (RD Designation), Thẩm định cấp IMA và Giám sát lâm sàng liên tục.",
+    "MHRA đề xuất ban hành Ý kiến Khoa học (Scientific Opinion) sau buổi trao đổi sớm để xác thực kế hoạch phát triển và công bố công khai cùng báo cáo đánh giá trong vòng 30 ngày.",
+    "Hồ sơ xin cấp IMA được thẩm định theo nguyên tắc Marketing Authorisation (MA) quốc gia với thời gian đánh giá ban đầu 90 ngày, dựa trên chuẩn mực GCP (ICH E6, ICH E8).",
+    "Chấp nhận bằng chứng tương xứng với rủi ro, cho phép tận dụng dữ liệu nền tảng (prior knowledge theo ICH Q8, Q10, Q11), dữ liệu đời thực (RWE), thiết kế thử nghiệm thích ứng (basket/umbrella) và phương pháp thay thế thử nghiệm trên động vật (NAMs).",
+    "Nhấn mạnh sự tham gia của bệnh nhân và quy trình đồng thuận liên tục (ongoing consent) xuyên suốt quá trình điều trị thay vì chỉ là sự đồng ý một lần tại thời điểm ban đầu.",
+    "Cơ chế quản lý vòng đời chặt chẽ qua Kế hoạch Giám sát Lâm sàng (Clinical Monitoring Plan), cho phép chuyển đổi sang MA đầy đủ/có điều kiện, điều chỉnh phạm vi hoặc thu hồi giấy phép nếu cán cân lợi ích - nguy cơ không còn thuận lợi."
+   ],
+   "key_points_en": [
+    "Introduces the Investigational Marketing Authorisation (IMA), a single authorisation bridging clinical trial approval with controlled marketing access to enable early patient access.",
+    "The primary scope targets rare diseases with a typical UK prevalence of 1 in 50,000 or less that present quantifiable barriers to conventional randomized controlled trials.",
+    "Establishes a stepwise pathway including an Early Engagement Meeting, Rare Disease (RD) Designation, IMA Application assessment, and Ongoing Clinical Monitoring.",
+    "MHRA proposes issuing a public Scientific Opinion after early engagement to benchmark development plans, published with an assessment report within 30 days.",
+    "IMA applications will follow national Marketing Authorisation principles with an initial 90-day review period, grounded in GCP standards (ICH E6, ICH E8).",
+    "Promotes risk-appropriate evidence generation, accepting prior knowledge (ICH Q8, Q10, Q11), predictive data, real-world evidence (RWE), innovative trial designs (basket/umbrella), and New Approach Methodologies (NAMs).",
+    "Emphasises continuous patient engagement and ongoing informed consent throughout the treatment journey, rather than a single, one-off consent event.",
+    "Requires lifecycle management via a Clinical Monitoring Plan, enabling transition to conditional/full MA, scope modifications, or license withdrawal if the benefit-risk balance becomes unfavourable."
+   ],
+   "deadline": "2026-07-30",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://assets.publishing.service.gov.uk/media/6a0c189dc75cc34a8ff8f48e/draft_rare_disease_therapies_regulatory_framework.pdf",
+   "has_deep": true
   },
   {
    "id": "d3bcfb6476f6",
@@ -15184,15 +15955,47 @@
    "excerpt": "Public consultation on the ICH E22 draft Guideline on General Considerations for Patient Preference Studies, released at Step 2b on 21 October 2025. Visit Page",
    "category": "Dự thảo lấy ý kiến",
    "status": "Draft",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [
     "E22"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "19c5deb00a1b",
    "is_primary": true,
    "updated": "2026-11-10",
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Lấy ý kiến công khai hướng dẫn ICH E22 về các cân nhắc chung cho nghiên cứu sở thích của bệnh nhân",
+   "title_en": "ICH E22 Public Consultation on General Considerations for Patient Preference Studies",
+   "summary_vi": "Văn bản này thông báo việc bản thảo hướng dẫn ICH E22 về Các cân nhắc chung cho Nghiên cứu Sở thích của Bệnh nhân đạt giai đoạn Step 2b vào ngày 21 tháng 10 năm 2025 và được phát hành để lấy ý kiến công khai. Mục đích của hướng dẫn là cung cấp các nguyên tắc chung về việc thiết kế, tiến hành và phân tích các nghiên cứu sở thích của bệnh nhân nhằm hỗ trợ quá trình ra quyết định trong phát triển và quản lý thuốc. Các cơ quan quản lý thành viên ICH đang tiến hành tham vấn khu vực của riêng họ với các thời hạn góp ý khác nhau kéo dài từ tháng 2 đến tháng 4 năm 2026. Tình trạng hiện tại của văn bản là dự thảo đang trong giai đoạn lấy ý kiến công khai. Phạm vi áp dụng hướng tới các bên liên quan tham gia nghiên cứu phát triển dược phẩm và đánh giá quản lý.",
+   "summary_en": "This document announces that the ICH E22 draft Guideline on General Considerations for Patient Preference Studies reached Step 2b of the ICH process on October 21, 2025, and was released for public consultation. The purpose of the guideline is to provide general principles on the design, conduct, and analysis of patient preference studies to support decision-making in drug development and regulation. Each ICH regulatory member is running its own regional consultation with varying comment deadlines spanning from February to April 2026. The current status of the document is a draft undergoing public consultation. The scope applies to stakeholders involved in pharmaceutical development and regulatory evaluation.",
+   "key_points_vi": [
+    "Dự thảo hướng dẫn ICH E22 đạt bước Step 2b vào ngày 21 tháng 10 năm 2025 và được đưa ra lấy ý kiến công khai.",
+    "Hướng dẫn tập trung vào các cân nhắc chung cho nghiên cứu sở thích của bệnh nhân trong phát triển và quản lý thuốc.",
+    "Mỗi cơ quan quản lý thành viên ICH tổ chức đợt tham vấn khu vực riêng với các thời hạn đóng góp ý kiến khác nhau.",
+    "Cơ quan EDA của Ai Cập có thời hạn góp ý sớm nhất vào ngày 21 tháng 2 năm 2026.",
+    "Cơ quan TFDA của Đài Loan có thời hạn góp ý vào ngày 31 tháng 3 năm 2026.",
+    "Cơ quan NMPA của Trung Quốc có thời hạn góp ý vào ngày 6 tháng 4 năm 2026.",
+    "Cơ quan FDA của Hoa Kỳ có thời hạn góp ý vào ngày 7 tháng 4 năm 2026.",
+    "Cơ quan MHLW/PMDA của Nhật Bản có thời hạn góp ý vào ngày 10 tháng 4 năm 2026.",
+    "Các cơ quan EC (Châu Âu), SFDA (Ả Rập Xê Út) và Swissmedic (Thụy Sĩ) có chung thời hạn góp ý vào ngày 12 tháng 4 năm 2026.",
+    "Cơ quan Health Canada có thời hạn góp ý vào ngày 16 tháng 4 năm 2026."
+   ],
+   "key_points_en": [
+    "The ICH E22 draft guideline reached Step 2b on October 21, 2025, and was released for public consultation.",
+    "The guideline focuses on general considerations for patient preference studies in drug development and regulation.",
+    "Each ICH regulatory member conducts its own regional consultation with specific comment deadlines.",
+    "The Egyptian Drug Authority (EDA) has a comment deadline of February 21, 2026.",
+    "Taiwan Food and Drug Administration (TFDA) has a comment deadline of March 31, 2026.",
+    "National Medical Products Administration (NMPA) of China has a comment deadline of April 6, 2026.",
+    "US FDA has a comment deadline of April 7, 2026.",
+    "MHLW/PMDA of Japan has a comment deadline of April 10, 2026.",
+    "EC (Europe), SFDA (Saudi Arabia), and Swissmedic (Switzerland) share a comment deadline of April 12, 2026.",
+    "Health Canada has a comment deadline of April 16, 2026."
+   ],
+   "deadline": "2026-04-16",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "cdebd2d2775f",
@@ -15248,25 +16051,6 @@
    "guideline_codes": [],
    "ai": false,
    "cluster_id": "3c1af3dc7f6d",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "9bdbf0516eaa",
-   "source_id": "who-pq-news",
-   "agency": "WHO",
-   "source_name": "WHO Prequalification news",
-   "first_seen": "2026-12-13T15:22:09+00:00",
-   "url": "https://extranet.who.int/prequal/news/who-expands-ivd-prequalification-scope-support-tb-diagnosis",
-   "title": "WHO Expands IVD Prequalification Scope to Support TB Diagnosis",
-   "published": "2025-10-02",
-   "excerpt": "WHO Expands IVD Prequalification Scope to Support TB Diagnosis largadov Thu, 10/02/2025 - 15:50 2 October, 2025 - 15:49 (CEST) TB and drug-resistant TB remain underdiagnosed globally. In response, WHO has expanded its Prequalification of in vitro diagnostics (IVDs) to include rapid diagnostic tests for detecting mycobacterial LAM antigen in urine —a key tool for diagnosing TB in people living with HIV and children. This aligns with updated WHO guidelines and supports access to quality-assured diagnostics for vulnerable populations. Manufacturers are invited to contact WHO at diagnostics@who.int for pre-submission guidance.",
-   "category": "Guideline/Guidance mới",
-   "status": "Không áp dụng",
-   "importance": 2,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "9bdbf0516eaa",
    "is_primary": true,
    "date_checked": true
   },
@@ -15358,14 +16142,44 @@
    "excerpt": "Public consultation on the ICH Q3E draft Guideline for Extractables and Leachables, released at Step 2b on 1 August 2025. Visit Page",
    "category": "Dự thảo lấy ý kiến",
    "status": "Draft",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [
     "Q3E"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "d8086ceeed24",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Tham vấn công khai hướng dẫn ICH Q3E về chất chiết xuất và chất rò rỉ (Extractables and Leachables)",
+   "title_en": "ICH Q3E Public Consultation on Guideline for Extractables and Leachables",
+   "summary_vi": "Văn bản thông báo bản dự thảo hướng dẫn ICH Q3E về Chất chiết xuất và chất rò rỉ (Extractables and Leachables) đã đạt bước 2b của quy trình ICH vào ngày 01 tháng 8 năm 2025 và được phát hành để lấy ý kiến công khai. Các Cơ quan Thành viên Quản lý của ICH tiến hành tham vấn khu vực của riêng họ với các thời hạn góp ý khác nhau. Mục đích của hướng dẫn là cung cấp các tiêu chuẩn thống nhất về đánh giá và kiểm soát chất chiết xuất và chất rò rỉ. Tình trạng hiện tại của văn bản là dự thảo đang được lấy ý kiến công khai tại các khu vực. Thời hạn góp ý cụ thể tùy thuộc vào từng cơ quan quản lý thành viên.",
+   "summary_en": "The document announces that the ICH Q3E draft Guideline for Extractables and Leachables reached Step 2b of the ICH process on 1 August 2025 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with varying deadlines for comments. The guideline aims to provide harmonized standards for the assessment and control of extractables and leachables. The current status of the document is a draft undergoing public consultation across different regions, with deadlines set by individual member regulatory agencies.",
+   "key_points_vi": [
+    "Dự thảo hướng dẫn ICH Q3E về Chất chiết xuất và chất rò rỉ đã đạt Bước 2b vào ngày 01 tháng 8 năm 2025.",
+    "Văn bản được phát hành để tổ chức tham vấn công khai tại các cơ quan quản lý thành viên ICH.",
+    "Cơ quan ANVISA (Brazil) nhận góp ý đến ngày 11 tháng 11 năm 2025.",
+    "Cơ quan FDA (Hoa Kỳ) nhận góp ý đến ngày 30 tháng 1 năm 2026.",
+    "Cơ quan HSA (Singapore) nhận góp ý đến ngày 30 tháng 11 năm 2025.",
+    "Cơ quan MFDS (Hàn Quốc) nhận góp ý đến ngày 19 tháng 12 năm 2025.",
+    "Cơ quan NMPA (Trung Quốc) nhận góp ý đến ngày 15 tháng 12 năm 2025.",
+    "Cơ quan SFDA (Ả Rập Xê Út) nhận góp ý đến ngày 15 tháng 12 năm 2025.",
+    "Cơ quan TFDA (Đài Loan, Trung Quốc) nhận góp ý đến ngày 25 tháng 11 năm 2025."
+   ],
+   "key_points_en": [
+    "The ICH Q3E draft Guideline for Extractables and Leachables reached Step 2b on 1 August 2025.",
+    "The document was released for public consultation across ICH regulatory member agencies.",
+    "ANVISA (Brazil) has a deadline for comments by 11 November 2025.",
+    "FDA (United States) has a deadline for comments by 30 January 2026.",
+    "HSA (Singapore) has a deadline for comments by 30 November 2025.",
+    "MFDS (Republic of Korea) has a deadline for comments by 19 December 2025.",
+    "NMPA (China) has a deadline for comments by 15 December 2025.",
+    "SFDA (Saudi Arabia) has a deadline for comments by 15 December 2025.",
+    "TFDA (Chinese Taipei) has a deadline for comments by 25 November 2025."
+   ],
+   "deadline": "2026-01-30",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "84fb19f4471f",
@@ -15474,14 +16288,40 @@
    "excerpt": "Public consultation on the ICH E20 draft Guideline on Adaptive Designs for Clinical Trials, released at Step 2b on 25 June 2025. Visit Page",
    "category": "Dự thảo lấy ý kiến",
    "status": "Draft",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [
     "E20"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3ffd56ed54b8",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Lấy ý kiến công chúng đối với dự thảo Hướng dẫn ICH E20 về Thiết kế thích ứng trong Thử nghiệm lâm sàng",
+   "title_en": "Public Consultation on ICH E20 Draft Guideline on Adaptive Designs for Clinical Trials",
+   "summary_vi": "Dự thảo Hướng dẫn ICH E20 về Thiết kế thích ứng cho các thử nghiệm lâm sàng (Adaptive Designs for Clinical Trials) đã đạt Bước 2b trong quy trình ICH vào ngày 25 tháng 6 năm 2025 và được công bố để lấy ý kiến đóng góp từ cộng đồng. Văn bản này áp dụng cho việc thiết kế và tiến hành các thử nghiệm lâm sàng có yếu tố thích ứng trong quá trình phát triển thuốc. Từng cơ quan quản lý thành viên của ICH đang triển khai các đợt tham vấn khu vực riêng biệt. Thời hạn nộp ý kiến góp ý thay đổi tùy theo từng cơ quan quản lý, bắt đầu từ ngày 25 tháng 9 năm 2025 (Health Canada) đến ngày 1 tháng 12 năm 2025 (US FDA).",
+   "summary_en": "The ICH E20 draft Guideline on Adaptive Designs for Clinical Trials reached Step 2b of the ICH process on 25 June 2025 and was released for public consultation. The guideline addresses adaptive designs implemented during clinical trials across drug development programs. Each ICH Regulatory Member is conducting its own regional consultation process with specific timelines. The deadlines for submitting public comments vary across regulatory authorities, ranging from 25 September 2025 (Health Canada) to 1 December 2025 (US FDA).",
+   "key_points_vi": [
+    "Dự thảo Hướng dẫn ICH E20 chính thức đạt Bước 2b trong quy trình ICH vào ngày 25/06/2025.",
+    "Nội dung hướng dẫn tập trung vào việc áp dụng thiết kế thích ứng (Adaptive Designs) trong các thử nghiệm lâm sàng.",
+    "Quá trình lấy ý kiến công chúng được tổ chức độc lập bởi từng cơ quan quản lý thành viên ICH tại từng khu vực.",
+    "Thời hạn lấy ý kiến sớm nhất là Health Canada (Canada) vào ngày 25/09/2025.",
+    "ANMAT (Argentina) và TFDA (Đài Bắc Trung Hoa) lần lượt có hạn chót vào ngày 08/10/2025 và 13/10/2025.",
+    "Hầu hết các cơ quan (EC, ANVISA, HSA, MHLW/PMDA, MHRA, NMPA, SFDA, Swissmedic) kết thúc lấy ý kiến vào ngày 30/11/2025.",
+    "US FDA (Hoa Kỳ) có hạn chót lấy ý kiến đóng góp là ngày 01/12/2025."
+   ],
+   "key_points_en": [
+    "The ICH E20 draft Guideline reached Step 2b of the ICH development process on 25 June 2025.",
+    "The guideline provides harmonization and standards on adaptive designs for clinical trials.",
+    "Public consultations are administered regionally by each individual ICH Regulatory Member.",
+    "Health Canada (Canada) has the earliest regional deadline for comments on 25 September 2025.",
+    "ANMAT (Argentina) and TFDA (Chinese Taipei) set consultation deadlines of 8 October 2025 and 13 October 2025, respectively.",
+    "Multiple regulatory bodies (EC, ANVISA, HSA, MHLW/PMDA, MHRA, NMPA, SFDA, Swissmedic) have set the consultation deadline for 30 November 2025.",
+    "US FDA (United States) set its deadline for public comments on 1 December 2025."
+   ],
+   "deadline": "2025-12-01",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "82f732bc8fd4",
@@ -15552,14 +16392,40 @@
    "excerpt": "Public consultation on the ICH M4Q(R2) draft Guideline, the revision of the CTD Quality module, released at Step 2b on 14 May 2025. Visit Page",
    "category": "Dự thảo lấy ý kiến",
    "status": "Draft",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [
     "M4Q(R2)"
    ],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6d5859a3f0ab",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Tham vấn cộng đồng đối với dự thảo hướng dẫn ICH M4Q(R2): Hồ sơ kỹ thuật chung (CTD) phần Chất lượng",
+   "title_en": "ICH M4Q(R2) Public Consultation: Common Technical Document for the Registration of Pharmaceuticals for Human Use - Quality",
+   "summary_vi": "Hội đồng Quốc tế về Hài hòa hóa (ICH) đã phát hành dự thảo hướng dẫn M4Q(R2) để lấy ý kiến rộng rãi sau khi đạt Bước 2b vào ngày 14/05/2025. Đây là văn bản sửa đổi hướng dẫn M4Q(R1), quy định cấu trúc và nội dung các phần về Chất lượng (Module 3) trong Hồ sơ kỹ thuật chung (CTD) dùng cho đăng ký thuốc dùng cho người. Dự thảo đang trong giai đoạn tham vấn cộng đồng độc lập tại từng cơ quan quản lý thành viên ICH. Thời hạn nộp ý kiến đóng góp được thiết lập riêng tại từng quốc gia/khu vực, dao động từ tháng 8/2025 đến tháng 3/2026. Sau giai đoạn tham vấn, các ý kiến sẽ được tổng hợp để hoàn thiện tài liệu trước khi tiến tới Bước 4.",
+   "summary_en": "The International Council for Harmonisation (ICH) released the draft guideline M4Q(R2) for public consultation after reaching Step 2b on 14 May 2025. This document is a revision of M4Q(R1), which defines the structure and content of the Quality section within the Common Technical Document (CTD) for human pharmaceuticals. The draft is currently undergoing regional public consultations hosted individually by ICH regulatory members. Consultation deadlines vary across jurisdictions, ranging from August 2025 through March 2026. Following these consultations, comments will be addressed toward finalization at Step 4.",
+   "key_points_vi": [
+    "Dự thảo hướng dẫn M4Q(R2) là bản sửa đổi thay thế cho M4Q(R1), cập nhật phần Chất lượng trong Hồ sơ kỹ thuật chung (CTD) đăng ký thuốc dùng cho người.",
+    "Tài liệu đã chính thức đạt Bước 2b trong quy trình ICH vào ngày 14/05/2025 và được công bố để lấy ý kiến công chúng.",
+    "Mỗi cơ quan quản lý thành viên ICH tự chủ trì đợt lấy ý kiến tham vấn khu vực với các mốc thời gian riêng biệt.",
+    "Cơ quan quản lý có hạn chót góp ý sớm nhất là TFDA (Đài Bắc Trung Hoa) vào ngày 29/08/2025, tiếp theo là Health Canada (Canada) vào ngày 25/09/2025.",
+    "Nhiều cơ quan quản lý lớn ấn định thời hạn góp ý vào tháng 10/2025, bao gồm ANVISA (Brazil), EC (Châu Âu), EDA (Ai Cập), MHRA (Vương quốc Anh), NMPA (Trung Quốc), SFDA (Ả Rập Xê Út), Swissmedic (Thụy Sĩ) và TITCK (Thổ Nhĩ Kỳ).",
+    "MFDS (Hàn Quốc) và MHLW/PMDA (Nhật Bản) có thời hạn tiếp nhận đóng góp đến ngày 21/11/2025; HSA (Singapore) nhận ý kiến đến ngày 30/11/2025.",
+    "FDA Hoa Kỳ là cơ quan có thời hạn tiếp nhận ý kiến đóng góp dài nhất, kéo dài đến ngày 23/03/2026."
+   ],
+   "key_points_en": [
+    "The draft guideline M4Q(R2) is a revision of M4Q(R1), covering the Quality sections of the Common Technical Document (CTD) for the registration of pharmaceuticals for human use.",
+    "The document officially reached Step 2b of the ICH process on 14 May 2025 and was released for public consultation.",
+    "Each ICH regulatory member conducts its own regional public consultation with specific deadlines.",
+    "The earliest consultation deadlines are set by TFDA (Chinese Taipei) on 29 August 2025 and Health Canada on 25 September 2025.",
+    "Multiple major authorities have set comment deadlines in October 2025, including ANVISA, EC, EDA, MHRA, NMPA, SFDA, Swissmedic, and TITCK.",
+    "MFDS (Republic of Korea) and MHLW/PMDA (Japan) established deadlines on 21 November 2025, while HSA (Singapore) accepts comments until 30 November 2025.",
+    "US FDA has the latest deadline for regional comments, closing on 23 March 2026."
+   ],
+   "deadline": "2026-03-23",
+   "relevant": true,
+   "detailed": false,
+   "has_deep": true
   },
   {
    "id": "49f7fc315dea",

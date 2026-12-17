@@ -1,0 +1,81 @@
+{
+ "background_vi": "Văn bản thông báo bản thảo hướng dẫn ICH E22 đạt mốc Step 2b vào ngày 21 tháng 10 năm 2025 và chính thức bước vào giai đoạn lấy ý kiến công khai từ các cơ quan quản lý và ngành dược toàn cầu. Việc ra đời hướng dẫn này nhằm giải quyết nhu cầu chuẩn hóa việc thực hiện và đánh giá các nghiên cứu sở thích của bệnh nhân trong vòng đời phát triển thuốc.",
+ "background_en": "The document announces that the ICH E22 draft guideline reached Step 2b on October 21, 2025, and officially entered the public consultation phase involving global regulatory agencies and the pharmaceutical industry. The creation of this guideline aims to address the need for standardizing the implementation and evaluation of patient preference studies across the drug development lifecycle.",
+ "details_vi": [
+  "Bản thảo hướng dẫn ICH E22 tập trung vào các cân nhắc chung cho nghiên cứu sở thích của bệnh nhân (General Considerations for Patient Preference Studies) và đã được phát hành tại Step 2b vào ngày 21 tháng 10 năm 2025.",
+  "Quy trình lấy ý kiến công khai được tổ chức độc lập bởi từng cơ quan quản lý thành viên ICH tại các khu vực khác nhau với các mốc thời gian cụ thể.",
+  "Khu vực Ai Cập thông qua EDA có thời hạn nhận ý kiến đóng góp kết thúc vào ngày 21 tháng 2 năm 2026.",
+  "Khu vực Đài Loan thông qua TFDA đặt thời hạn kết thúc nhận góp ý vào ngày 31 tháng 3 năm 2026.",
+  "Khu vực Trung Quốc thông qua NMPA yêu cầu gửi ý kiến trước ngày 6 tháng 4 năm 2026.",
+  "Khu vực Hoa Kỳ thông qua FDA có hạn chót nhận ý kiến vào ngày 7 tháng 4 năm 2026.",
+  "Khu vực Nhật Bản thông qua MHLW/PMDA quy định thời hạn góp ý vào ngày 10 tháng 4 năm 2026.",
+  "Các khu vực châu Âu (EC), Ả Rập Xê Út (SFDA) và Thụy Sĩ (Swissmedic) cùng có hạn chót góp ý vào ngày 12 tháng 4 năm 2026.",
+  "Khu vực Canada thông qua Health Canada có thời hạn nhận góp ý vào ngày 16 tháng 4 năm 2026."
+ ],
+ "details_en": [
+  "The ICH E22 draft guideline focuses on General Considerations for Patient Preference Studies and was released at Step 2b on October 21, 2025.",
+  "The public consultation process is run independently by each ICH regulatory member across different regions with specific timelines.",
+  "The Egyptian region through EDA has a comment deadline ending on February 21, 2026.",
+  "The Chinese Taipei region through TFDA sets the comment deadline for March 31, 2026.",
+  "The China region through NMPA requires comments to be submitted by April 6, 2026.",
+  "The United States region through FDA has a comment deadline of April 7, 2026.",
+  "The Japan region through MHLW/PMDA sets the comment deadline for April 10, 2026.",
+  "The European (EC), Saudi Arabia (SFDA), and Switzerland (Swissmedic) regions share a comment deadline of April 12, 2026.",
+  "The Canada region through Health Canada has a comment deadline of April 16, 2026."
+ ],
+ "affected_vi": "Đối tượng chịu tác động bao gồm các công ty dược phẩm đa quốc gia, các tổ chức nghiên cứu lâm sàng, hiệp hội ngành nghề và các cơ quan quản lý dược phẩm thuộc các khu vực thành viên ICH tham gia đợt tham vấn.",
+ "affected_en": "Affected parties include multinational pharmaceutical companies, clinical research organizations, industry associations, and regulatory authorities within participating ICH member regions.",
+ "timeline": [
+  {
+   "date": "2025-10-21",
+   "event_vi": "Bản thảo ICH E22 đạt giai đoạn Step 2b và được phát hành để lấy ý kiến công khai",
+   "event_en": "ICH E22 draft reached Step 2b and was released for public consultation"
+  },
+  {
+   "date": "2026-02-21",
+   "event_vi": "Hạn chót góp ý kiến của EDA (Ai Cập)",
+   "event_en": "Deadline for comments by EDA (Egypt)"
+  },
+  {
+   "date": "2026-03-31",
+   "event_vi": "Hạn chót góp ý kiến của TFDA (Đài Loan)",
+   "event_en": "Deadline for comments by TFDA (Chinese Taipei)"
+  },
+  {
+   "date": "2026-04-06",
+   "event_vi": "Hạn chót góp ý kiến của NMPA (Trung Quốc)",
+   "event_en": "Deadline for comments by NMPA (China)"
+  },
+  {
+   "date": "2026-04-07",
+   "event_vi": "Hạn chót góp ý kiến của FDA (Hoa Kỳ)",
+   "event_en": "Deadline for comments by FDA (United States)"
+  },
+  {
+   "date": "2026-04-10",
+   "event_vi": "Hạn chót góp ý kiến của MHLW/PMDA (Nhật Bản)",
+   "event_en": "Deadline for comments by MHLW/PMDA (Japan)"
+  },
+  {
+   "date": "2026-04-12",
+   "event_vi": "Hạn chót góp ý kiến của EC (Châu Âu), SFDA (Ả Rập Xê Út) và Swissmedic (Thụy Sĩ)",
+   "event_en": "Deadline for comments by EC (Europe), SFDA (Saudi Arabia), and Swissmedic (Switzerland)"
+  },
+  {
+   "date": "2026-04-16",
+   "event_vi": "Hạn chót góp ý kiến của Health Canada (Canada)",
+   "event_en": "Deadline for comments by Health Canada (Canada)"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký thuốc và nghiên cứu phát triển cần theo dõi nội dung bản thảo ICH E22 để nắm bắt xu hướng toàn cầu về nghiên cứu sở thích bệnh nhân.",
+  "Doanh nghiệp có chi nhánh hoặc đối tác tại các quốc gia thành viên ICH có thể xem xét tham gia đóng góp ý kiến thông qua các cơ quan khu vực trước thời hạn quy định.",
+  "Chuẩn bị nguồn lực và phương pháp luận phù hợp cho các nghiên cứu sở thích bệnh nhân khi hướng dẫn này chính thức tiến lên các bước tiếp theo của ICH."
+ ],
+ "implications_en": [
+  "Regulatory affairs and R&D departments should monitor the ICH E22 draft to understand global trends in patient preference studies.",
+  "Companies with affiliates or partners in ICH member countries may consider participating in public comments through regional agencies before the deadlines.",
+  "Prepare appropriate resources and methodologies for patient preference studies as this guideline progresses through the ICH adoption steps."
+ ],
+ "source_excerpt": "E22 Public Consultation E22 – General Considerations for Patient Preference Studies Closed The ICH E22 draft Guideline on General Considerations for Patient Preference Studies reached Step 2b of the ICH process on 21 October 2025 and was released for public consultation. Each ICH Regulatory Member runs its own regional consultation with the deadline listed below. Regional Consultations EC, Europe Deadline for comments by 12 April 2026 EDA, Egypt Deadline for comments by 21 February 2026 FDA, United States Deadline for comments by 7 April 2026 Health Canada, Canada Deadline for comments by 16 April 2026 MHLW/PMDA, Japan Deadline for comments by 10 April 2026 NMPA, China Deadline for comments by 6 April 2026 SFDA, Saudi Arabia Deadline for comments by 12 April 2026 Swissmedic, Switzerland Deadline for comments by 12 April 2026 TFDA, Chinese Taipei Deadline for comments by 31 March 2026"
+}
