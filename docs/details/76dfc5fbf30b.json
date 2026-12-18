@@ -1,0 +1,43 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) duy trì và cập nhật danh sách các tổ chức được phê duyệt (UK Approved Bodies) để thực hiện đánh giá sự phù hợp đối với trang thiết bị y tế. Việc này nhằm cung cấp thông tin chính xác về các tổ chức có thẩm quyền cấp chứng nhận tuân thủ quy định tại Anh Quốc theo các quy định hiện hành.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) maintains and updates the list of UK approved bodies authorized to conduct conformity assessments on medical devices. This is to provide accurate information regarding organizations with the authority to issue compliance certifications in the UK under current regulations.",
+ "details_vi": [
+  "MHRA đã cập nhật danh sách các tổ chức được phê duyệt (UK Approved Bodies) theo Quy định về Trang thiết bị Y tế năm 2002 (UK MDR 2002, SI 2002 số 618 đã sửa đổi).",
+  "Bản cập nhật gần đây nhất ghi nhận việc loại bỏ tệp đính kèm và thông tin của Eurofins E&E CML Limited khỏi danh sách tổ chức được phê duyệt.",
+  "Danh sách hiện tại bao gồm các tổ chức được cấp phép với phạm vi đánh giá khác nhau bao gồm thiết bị y tế tổng quát, thiết bị y tế cấy ghép chủ động, và thiết bị y tế chẩn đoán in-vitro (IVD).",
+  "Các tổ chức được liệt kê bao gồm BSI Assurance UK Ltd, Intertek Medical Notified Body UK Ltd, Scarlet NB UK Ltd, SGS United Kingdom Limited, TGA, TUV Rheinland UK Limited, TUV SUD BABT, và UL International (UK) Ltd.",
+  "Cập nhật cũng bao gồm việc thay đổi chi tiết liên hệ của các tổ chức được phê duyệt để đảm bảo tính minh bạch và khả năng tiếp cận cho các nhà sản xuất."
+ ],
+ "details_en": [
+  "The MHRA has updated the list of UK Approved Bodies under the Medical Devices Regulations 2002 (SI 2002 No 618, as amended) (UK MDR 2002).",
+  "The latest update records the removal of the attachment and details for Eurofins E&E CML Limited from the list of approved bodies.",
+  "The current list includes organizations designated with various conformity assessment scopes, covering general medical devices, active implantable medical devices, and in-vitro diagnostic (IVD) medical devices.",
+  "Listed organizations include BSI Assurance UK Ltd, Intertek Medical Notified Body UK Ltd, Scarlet NB UK Ltd, SGS United Kingdom Limited, TGA, TUV Rheinland UK Limited, TUV SUD BABT, and UL International (UK) Ltd.",
+  "The update also incorporates revised contact details for the approved bodies to ensure transparency and accessibility for manufacturers."
+ ],
+ "affected_vi": "Các nhà sản xuất trang thiết bị y tế và thiết bị chẩn đoán in-vitro (IVD) có nhu cầu thực hiện đánh giá sự phù hợp và xin cấp chứng nhận UKCA để lưu hành sản phẩm tại thị trường Anh Quốc.",
+ "affected_en": "Manufacturers of medical devices and in-vitro diagnostic (IVD) devices seeking conformity assessments and UKCA certification to market their products in Great Britain.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "Loại bỏ Eurofins E&E CML Limited khỏi danh sách tổ chức được phê duyệt và cập nhật thông tin liên hệ.",
+   "event_en": "Removed Eurofins E&E CML Limited from the approved bodies list and updated contact details."
+  },
+  {
+   "date": "2026-07-17",
+   "event_vi": "Cập nhật tài liệu phản ánh dịch vụ mới nhất của các tổ chức được phê duyệt và thêm phạm vi chỉ định mới.",
+   "event_en": "Updated document to reflect latest approved bodies services and added one new designation scope."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà sản xuất Việt Nam xuất khẩu thiết bị y tế sang Anh Quốc cần rà soát lại danh sách các tổ chức đánh giá sự phù hợp còn hiệu lực.",
+  "Cần lưu ý kiểm tra phạm vi chứng nhận (scope) cụ thể của từng Approved Body (như thiết bị tổng quát, IVD, hay thiết bị cấy ghép chủ động) trước khi nộp hồ sơ đánh giá.",
+  "Theo dõi sát các thay đổi về tình trạng hoạt động hoặc việc rút lui của các tổ chức được phê duyệt để tránh gián đoạn tiến độ chứng nhận sản phẩm."
+ ],
+ "implications_en": [
+  "Vietnamese manufacturers exporting medical devices to the UK should review the active list of approved bodies for conformity assessment.",
+  "It is essential to verify the specific designation scope of each Approved Body (such as general devices, IVDs, or active implantable devices) before submitting assessment applications.",
+  "Closely monitor changes regarding the operational status or withdrawal of approved bodies to avoid disruptions in product certification timelines."
+ ],
+ "source_excerpt": "Guidance Medical devices: list of UK approved bodies Details of the organisations that are currently approved to undertake conformity assessments on medical devices. From: Medicines and Healthcare products Regulatory Agency Published: 1 January 2021 Last updated: 17 December 2026 — See all updates Documents List of UK approved bodies for medical devices HTML BSI Assurance UK Ltd active implantable medical devices scope PDF , 116 KB , 2 pages This file may not be suitable for users of assistive technology. Request an accessible format If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email webupdates@mhra.gov.uk . Please tell us what format you need. It will help us if you say what assistive technology you use. BSI Assurance UK Ltd in-vitro diagnostics medical devices scope PDF , 141 KB , 3 pages This file may not be suitable for users of assistive technology. Request an accessible format If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email webupdates@mhra.gov.uk . Please tell us what format you need. It will help us if you say what assistive technology you use. BSI Assurance UK Ltd medical devices scope PDF , 157 KB , 4 pages This file may not be suitable for users of assistive technology. Request an accessible format If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email webupdates@mhra.gov.uk . Please tell us what format you need. It will help us if you say what assistive technology you use. Intertek Medical Notified Body UK Ltd medical devices scope PDF , 235 KB , 6 pages This file may not be suitable for users of assistive technology. Request an accessible format If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email webupdates@mhra.gov.uk . Please tell us what format you need. It will help us if you say what assistive technology you use. Scarlet NB UK Ltd medical devices scope PDF , 74 KB , 1 page This file may not be suitable for users of assistive technology. Request an accessible format If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email webupdates@mhra.gov.uk . Please tell us what format you need. It will help us if you say what assistive …"
+}

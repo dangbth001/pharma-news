@@ -1,0 +1,43 @@
+{
+ "background_vi": "Theo quy định tại 21 CFR 640.120(a), Giám đốc Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA có thẩm quyền phê duyệt các ngoại lệ hoặc quy trình thay thế đối với các yêu cầu quy chuẩn kỹ thuật đối với máu, thành phần máu và sản phẩm máu. Cơ chế này cho phép các cơ sở linh hoạt xử lý trong các tình huống đặc biệt hoặc khẩn cấp khi việc tuân thủ các quy định thông thường thuộc Tiểu chương F (Phần 600-680) gặp trở ngại.",
+ "background_en": "Under 21 CFR 640.120(a), the Director of the Center for Biologics Evaluation and Research (CBER) at the FDA is authorized to grant exceptions or alternative procedures to any regulatory requirements concerning blood, blood components, or blood products. This mechanism allows establishments operational flexibility during specific or difficult circumstances where standard compliance under Subchapter F (Parts 600-680) is not feasible.",
+ "details_vi": [
+  "Quyền hạn của Giám đốc CBER áp dụng cho bất kỳ yêu cầu nào thuộc Tiểu chương F (Sinh phẩm, Phần 600-680) của Chương I, Tiêu đề 21 CFR liên quan đến máu, thành phần máu hoặc sản phẩm máu.",
+  "Cả cơ sở huyết dịch đã được cấp phép (licensed) và chưa cấp phép (unlicensed) đều phải nộp đơn yêu cầu nếu muốn áp dụng ngoại lệ hoặc quy trình thay thế đối với các quy định từ Phần 600 đến 680.",
+  "Đối với các cơ sở đã được cấp phép, hồ sơ yêu cầu phải được nộp theo quy định tại 21 CFR 601.12 và có thể tham chiếu hướng dẫn 'Changes to an Approved Application: Biological Products: Human Blood and Blood Components Intended for Transfusion or for Further Manufacture' ban hành tháng 12/2014.",
+  "Yêu cầu phê duyệt ngoại lệ hoặc quy trình thay thế phải được thực hiện bằng văn bản. Tuy nhiên, trong các tình huống khó khăn khi việc nộp văn bản trước là không khả thi, cơ sở có thể gửi yêu cầu bằng lời nói và phải nộp văn bản bổ sung trong vòng 5 ngày làm việc.",
+  "Nếu Giám đốc CBER phê duyệt ngoại lệ hoặc quy trình thay thế qua hình thức nói miệng, CBER sẽ gửi văn bản thông báo chính thức sau đó.",
+  "Các yêu cầu xin ngoại lệ đều gắn liền với những tình huống cụ thể và có thể đòi hỏi cung cấp dữ liệu chứng minh đặc thù cho trường hợp đó; việc FDA công bố danh sách các phê duyệt này không đồng nghĩa rằng các ngoại lệ đó có thể tự động áp dụng chung cho các nhà sản xuất khác."
+ ],
+ "details_en": [
+  "The authority of the CBER Director extends to any requirement within Subchapter F (Biologics, Parts 600-680) of Chapter I, Title 21 of the Code of Federal Regulations concerning blood, blood components, or blood products.",
+  "Both licensed and unlicensed blood establishments must submit formal requests to be granted an exception or alternative procedure to requirements in Parts 600-680.",
+  "Licensed establishments must submit their requests pursuant to 21 CFR 601.12, referencing the guidance document 'Changes to an Approved Application: Biological Products: Human Blood and Blood Components Intended for Transfusion or for Further Manufacture' (December 2014).",
+  "Requests should ordinarily be made in writing; however, under difficult circumstances where written submission is not feasible, oral requests are permitted, provided they are followed by a formal written request within 5 working days.",
+  "If the CBER Director issues an exception or alternative procedure orally, a written follow-up notice will be provided by the Agency.",
+  "Requests for regulatory exceptions are circumstance-specific and may necessitate unique supporting data; publication of the approved list does not imply that these exceptions or alternatives can be generally applied to other manufacturers."
+ ],
+ "affected_vi": "Các cơ sở thu gom, sản xuất, chế biến và phân phối máu, thành phần máu và sản phẩm máu (cả đã cấp phép và chưa cấp phép) hoạt động dưới sự quản lý của US FDA CBER.",
+ "affected_en": "Blood establishments (both licensed and unlicensed) collecting, processing, manufacturing, or distributing human blood, blood components, and blood products regulated by US FDA CBER.",
+ "timeline": [
+  {
+   "date": "2014-12",
+   "event_vi": "FDA ban hành hướng dẫn về thay đổi đối với hồ sơ đăng ký đã phê duyệt cho máu và thành phần máu người.",
+   "event_en": "FDA issued guidance on changes to approved applications for human blood and blood components."
+  },
+  {
+   "date": "2026-12-17",
+   "event_vi": "FDA cập nhật thông tin về các ngoại lệ và quy trình thay thế được phê duyệt theo 21 CFR 640.120.",
+   "event_en": "FDA updated information regarding approved exceptions and alternative procedures under 21 CFR 640.120."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp nhập khẩu hoặc đăng ký lưu hành các chế phẩm sinh học có nguồn gốc từ huyết tương/máu từ Mỹ cần lưu ý rằng mọi phê duyệt ngoại lệ theo 21 CFR 640.120 là theo từng trường hợp cụ thể (case-by-case), không thể tự ý áp dụng chung vào hồ sơ kỹ thuật tại Việt Nam mà không có bằng chứng phê duyệt trực tiếp cho cơ sở sản xuất đó.",
+  "Trong trường hợp xảy ra khủng hoảng chuỗi cung ứng hoặc tình huống bất khả kháng, các cơ sở có thể học hỏi khung quản lý linh hoạt của US FDA (cho phép đề xuất khẩn cấp bằng lời nói và hoàn thiện hồ sơ văn bản trong 5 ngày) để chủ động trao đổi với Cục Quản lý Dược khi xin cơ chế đặc thù."
+ ],
+ "implications_en": [
+  "Companies registering or importing blood- and plasma-derived biologics from the US should note that exceptions under 21 CFR 640.120 are strictly case-specific and cannot be generalized across manufacturers without explicit individual authorization in regulatory filings.",
+  "The regulatory mechanism demonstrates how emergency flexibility (oral request followed by written submission within 5 working days) is formally managed by a stringent regulatory authority, serving as a benchmark for handling urgent supply disruptions."
+ ],
+ "source_excerpt": "Under title 21 of the Code of Federal Regulations 640.120 (a), the Director, Center for Biologics Evaluation and Research, may issue an exception or alternative to any requirement in subchapter F (Biologics, Parts 600-680) of Chapter I (Food and Drug Administration, Department of Health and Human Services) of title 21 of the Code of Federal Regulations regarding blood, blood components or blood products. Both licensed and unlicensed blood establishments must submit requests for an exception or alternative to the requirements in Parts 600-680. Licensed establishments must submit the request in accordance with 21 CFR 601.12 and may reference our guidance document entitled: Changes to an Approved Application: Biological Products: Human Blood and Blood Components Intended for Transfusion or for Further Manufacture (December 2014). Requests for such exceptions or alternative procedures should be made in writing; however, if there are difficult circumstances and submission of a written request is not feasible, such requests may be made orally, followed by a written request within 5 working days. If the Director issues an exception or alternative orally, the Director will follow up with a written notice. It should be noted that requests for exceptions or alternatives to the regulations include specific circumstances and may require submission of supporting data unique to the circumstance. Publication of this list does not necessarily mean that the exceptions or alternatives can be generally applied to other manufacturers. Related Information Exceptions and Alternative Procedures Approved Under 21 CFR 640.120 (a).(pdf)"
+}

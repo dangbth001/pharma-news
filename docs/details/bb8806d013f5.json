@@ -1,0 +1,36 @@
+{
+ "background_vi": "FDA cập nhật danh mục toàn diện các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV. Tài liệu này cung cấp bảng dữ liệu chi tiết cho từng loại xét nghiệm nhằm phục vụ công tác quản lý, kiểm định và thẩm định chất lượng sinh phẩm y tế. Danh mục bao gồm thông tin về các tác nhân như HBV, HCV, HIV, HTLV, T. cruzi, T. pallidum và các mầm bệnh khác.",
+ "background_en": "The FDA updated the complete list of donor screening assays for infectious agents and HIV diagnostic assays. This document provides detailed data tables for each assay type to support the management, verification, and quality validation of medical biological products. The list includes information regarding agents such as HBV, HCV, HIV, HTLV, T. cruzi, T. pallidum, and other pathogens.",
+ "details_vi": [
+  "Danh mục cung cấp bảng thông tin chi tiết cho từng loại xét nghiệm sàng lọc và chẩn đoán, bao gồm tên thương mại, tác nhân truyền nhiễm, định dạng xét nghiệm, loại mẫu phẩm, mục đích sử dụng, nhà sản xuất, ngày phê duyệt và mã số cấp phép (STN).",
+  "Đối với xét nghiệm viêm gan B (HBV), danh mục liệt kê các phương pháp phát hiện kháng nguyên bề mặt HBsAg, kháng thể kháng lõi Anti-HBc và xét nghiệm acid nucleic (HBV DNA) từ các nhà sản xuất như Abbott, Roche, Bio-Rad và Ortho-Clinical Diagnostics.",
+  "Đối với viêm gan C (HCV), tài liệu tổng hợp các xét nghiệm phát hiện kháng thể Anti-HCV và định lượng RNA HCV sử dụng kỹ thuật CMIA, ECLIA, EIA và PCR từ các hãng Abbott, Roche, Ortho và các trung tâm huyết học.",
+  "Các xét nghiệm HIV bao gồm phát hiện kháng thể kháng HIV-1/2, kháng nguyên p24, xét nghiệm khẳng định Western Blot, xét nghiệm nhanh (rapid test), bộ kit tự xét nghiệm tại nhà (home test kits) và các xét nghiệm acid nucleic (RNA) trên các hệ thống tự động của Roche, Abbott, Hologic.",
+  "Bên cạnh đó, danh mục còn bao gồm các xét nghiệm sàng lọc cho các tác nhân khác như virus hướng tế bào lympho T người (HTLV-I/II), Treponema pallidum (giang mai), Trypanosoma cruzi (Chagas), sốt rét, Babesia, virus Tây sông Nile (WNV), Zika và Cytomegalovirus (CMV), kèm theo các xét nghiệm dạng multiplex."
+ ],
+ "details_en": [
+  "The directory provides detailed information tables for each screening and diagnostic assay, including tradename, infectious agent, assay format, specimen type, intended use, manufacturer, approval date, and Biologics License / STN number.",
+  "For Hepatitis B Virus (HBV), the list details HBsAg surface antigen assays, Anti-HBc core antibody assays, and nucleic acid assays (HBV DNA) from manufacturers such as Abbott, Roche, Bio-Rad, and Ortho-Clinical Diagnostics.",
+  "For Hepatitis C Virus (HCV), the documentation compiles Anti-HCV antibody and HCV RNA assays utilizing CMIA, ECLIA, EIA, and PCR technologies from Abbott, Roche, Ortho, and blood centers.",
+  "HIV assays encompass HIV-1/2 antibody detection, p24 antigen testing, Western Blot confirmatory tests, rapid tests, over-the-counter home test kits, and nucleic acid (RNA) tests on automated systems from Roche, Abbott, and Hologic.",
+  "Additionally, the directory covers screening assays for other agents such as human T-lymphotropic virus (HTLV-I/II), Treponema pallidum (syphilis), Trypanosoma cruzi (Chagas), malaria, Babesia, West Nile Virus (WNV), Zika, and Cytomegalovirus (CMV), alongside multiplex assays."
+ ],
+ "affected_vi": "Các cơ sở sản xuất sinh phẩm chẩn đoán in vitro, ngân hàng máu, cơ sở thu gom mô và tế bào, cũng như các nhà phát triển hồ sơ đăng ký lưu hành thiết bị y tế và sinh phẩm.",
+ "affected_en": "In vitro diagnostic biological manufacturers, blood banks, tissue and cell collection facilities, and developers of marketing authorization dossiers for medical devices and biologics.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "FDA cập nhật trực tuyến danh mục đầy đủ các xét nghiệm sàng lọc người hiến tặng và chẩn đoán HIV.",
+   "event_en": "FDA updated the online complete list of donor screening assays and HIV diagnostic assays."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký sinh phẩm chẩn đoán tại Việt Nam có thể tham khảo danh mục chuẩn của FDA để đối chiếu tiêu chuẩn kỹ thuật và dữ liệu lâm sàng của các xét nghiệm sàng lọc máu.",
+  "Cần lưu ý các mốc phê duyệt và mã số STN của nhà sản xuất nước ngoài khi thực hiện hồ sơ công nhận hoặc nhập khẩu sinh phẩm kiểm tra huyết học."
+ ],
+ "implications_en": [
+  "Enterprises registering diagnostic biological products in Vietnam can reference the FDA standard list to compare technical standards and clinical data for blood screening assays.",
+  "It is necessary to take note of approval dates and STN license numbers of foreign manufacturers when preparing dossiers for recognition or import of hematological testing biologicals."
+ ],
+ "source_excerpt": "Alinity s Assay Alinity s Assay HBV HBsAg Assays - Hepatitis B Surface Antigen Anti-HBc Assays - Hepatitis B Virus Core Antigen HBV Nucleic Acid Assays - Hepatitis B Virus HCV Anti-HCV Assays - Hepatitis C Virus Encoded Antigen HCV Nucleic Acid Assays - Hepatitis C Virus HIV Anti-HIV-1 Assays - Human Immunodeficiency Virus Type 1 HIV-1 Nucleic Acid Assays - Human Immunodeficiency Virus Type 1 HIV-Syphilis Assay Anti-HIV Specimen Collection Devices, Testing Services, and Home Test Kits Anti-HIV-2 Assays - Human Immunodeficiency Virus Type 2 Anti-HIV-1/2 Assays - Human Immunodeficiency Virus Types 1 and 2 Anti-HIV-1/2 and HIV-1 Antigen Combo Assays HTLV Anti-HTLV-I/II Assays - Human T-Lymphotropic Virus Types I and II Elecsys HTLV- I/II Malaria Malaria Nucleic Acid Assay T. pallidum Anti-T. Pallidum Assays - Treponema pallidum (Syphilis) T. cruzi Anti- T. cruzi Assays - Trypanosoma cruzi (T. cruzi) Babesia Nucleic Acid Assay Babesia Nucleic Acid Assay Babesia antibody assay Babesia antibody assay WNV WNV Nucleic Acid Assays - West Nile Virus Zika Zika Nucleic Acid assay CMV Anti-CMV Assays - Cytomegalovirus Multiplex Multiplex Assays Alinity s Assay Tradename Infectious Agent Format Specimen Use Manufacturer Approval Date STN ABBOTT Alinity s HBsAg; ABBOTT Alinity s HBsAg Confirmatory HBV CMIA CMIA - specific antibody neutralization Serum/ Plasma/ Cadaveric Serum Donor Screening: Qualitative detection of HBsAg. Confirmatory: To confirm the presence of HBsAg in samples found to be repeatedly reactive by the ABBOTT Alinity s HBsAg assay. Abbott Ireland Diagnostics Division Sligo, Ireland US License 2094 6/14/2019 BL125674 ABBOTT Alinity s HTLV-I/II HTLV-I, HTLV-II CMIA Serum/ Plasma Donor Screening: Qualitative detection of antibodies to HTLV-I and HTLV-II. Abbott GbmH & Co KG Wiesbaden, Germany US License 2095 6/26/2019 BL125675 ABBOTT Alinity s HIV Ag/Ab Combo HIV-1, HIV-2 CMIA Plasma / Serum/ Cadaveric Serum Donor Screening: Simultaneous qualitative detection of HIV p24 antigen and antibodies to HIV-1 groups M and O and/or antibodies to HIV-2. Abbott GbmH & Co KG Wiesbaden, Germany US License 2095 7/23/2019 BL125679 ABBOTT Alinity s Anti-HCV HCV CMIA Plasma / Serum/ Cadaveric Serum Donor Screening: Qualitative detection of antibodies to hepatitis C virus. Abbott GbmH & Co KG Wiesbaden, Germany US License 2095 7/9/2019 BL125677 ABBOTT Alinity s Anti-HBc HBV CMIA Plasma / Serum/ Cadaveric Serum Donor Screening: Qualitative detection of antibody to hepatitis …"
+}

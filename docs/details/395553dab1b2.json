@@ -1,0 +1,38 @@
+{
+ "background_vi": "FDA, thông qua CBER, đang tích cực thực hiện các sáng kiến hiện đại hóa cơ quan nhằm đáp ứng tốc độ phát triển nhanh chóng của công nghệ và nâng cao hiệu quả quản lý dược phẩm. Việc hợp tác quốc tế được xác định là chiến lược cốt lõi để đảm bảo các sản phẩm y tế luôn an toàn, hiệu quả và đáp ứng kịp thời nhu cầu y tế công cộng trên toàn cầu.",
+ "background_en": "The FDA, through CBER, is implementing initiatives to modernize the agency to keep pace with rapid technological advancements and enhance regulatory efficiency. International engagement is a core strategy to ensure that medical products remain safe, effective, and capable of addressing global public health needs.",
+ "details_vi": [
+  "Về Trí tuệ siêu việt (SI/AI): FDA và EMA đã ban hành 'Guiding Principles of Good AI Practice in Drug Development' vào tháng 01/2026. CBER tập trung vào việc áp dụng AI trong dược cảnh giác và các thảo luận về quy định sinh phẩm tại ICMRA và IPRP.",
+  "Về phương pháp tiếp cận mới (NAMs): FDA đã ban hành quy định cuối cùng (final rule) cho phép sử dụng các phương pháp phi động vật để thử nghiệm an toàn trước giai đoạn lâm sàng. CBER đang tham gia vào các nhóm làm việc quốc tế như IMRWG3Rs và hỗ trợ chương trình BSP 148 của EDQM nhằm chuẩn hóa vaccine dại bằng phương pháp in vitro.",
+  "Về tính toàn vẹn dữ liệu và GCP: CBER ưu tiên thúc đẩy sự hài hòa hóa các tiêu chuẩn GCP toàn cầu để đảm bảo dữ liệu thử nghiệm lâm sàng chính xác và đầy đủ. Cơ quan này tham gia vào các cụm hợp tác GCP quốc tế và làm việc với nhóm MRCT của APEC để thúc đẩy áp dụng hướng dẫn ICH E17.",
+  "Về bệnh hiếm: CBER tăng cường hợp tác quốc tế để trao đổi thông tin khoa học, thúc đẩy các công cụ phát triển thuốc như biomarker và thiết kế thử nghiệm sáng tạo. Các chương trình như START và RDEA đang được triển khai để giải quyết thách thức cho các quần thể bệnh nhân nhỏ thông qua các cơ chế cơ chế hợp lý (Plausible Mechanism Framework)."
+ ],
+ "details_en": [
+  "Regarding Super Intelligence (SI/AI): FDA and EMA issued the 'Guiding Principles of Good AI Practice in Drug Development' in January 2026. CBER is focusing on integrating AI into pharmacovigilance and participating in regulatory discussions on biologics via ICMRA and IPRP forums.",
+  "Regarding New Approach Methodologies (NAMs): The FDA has issued a final rule allowing the use of non-animal testing methods for pre-clinical safety assessments. CBER supports the International Medicines Regulators’ Working Group on 3Rs (IMRWG3Rs) and contributes to EDQM's BSP 148 program to standardize in vitro potency assays for rabies vaccines.",
+  "Regarding Data Integrity and GCP: CBER emphasizes global alignment on GCP standards to ensure clinical trial data reliability. The center engages in GCP clusters and collaborates with the APEC RHSC MRCT working group to promote the implementation of ICH E17 principles.",
+  "Regarding Rare Diseases: CBER collaborates internationally to share scientific data and advance development tools such as novel biomarkers and innovative trial designs. Pilot programs like START and RDEA are being leveraged to accelerate access to therapies for rare diseases using the Plausible Mechanism Framework."
+ ],
+ "affected_vi": "Các nhà phát triển dược phẩm và sinh phẩm quốc tế, các đơn vị thực hiện thử nghiệm lâm sàng đa quốc gia, và các tổ chức nghiên cứu khoa học tham gia vào quy trình đăng ký thuốc với FDA.",
+ "affected_en": "International drug and biologics developers, entities conducting multi-regional clinical trials, and scientific research organizations involved in the FDA regulatory approval process.",
+ "timeline": [
+  {
+   "date": "2026-01",
+   "event_vi": "FDA và EMA cùng ban hành hướng dẫn 'Guiding Principles of Good AI Practice in Drug Development'.",
+   "event_en": "FDA and EMA jointly issued the 'Guiding Principles of Good AI Practice in Drug Development'."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp cần cập nhật các hướng dẫn mới nhất về AI trong phát triển thuốc để đảm bảo tính tuân thủ khi nộp hồ sơ tại Mỹ.",
+  "Rà soát các quy trình thử nghiệm tiền lâm sàng để ưu tiên áp dụng các phương pháp NAMs thay vì thử nghiệm trên động vật theo lộ trình của FDA.",
+  "Theo dõi chặt chẽ các cập nhật về hướng dẫn GCP và ICH E17 từ phía CBER để chuẩn bị cho các thử nghiệm lâm sàng đa quốc gia.",
+  "Tận dụng các chương trình hỗ trợ như START và RDEA nếu đơn vị đang nghiên cứu và phát triển thuốc cho bệnh hiếm."
+ ],
+ "implications_en": [
+  "Companies should update their internal processes regarding AI in drug development to ensure compliance with FDA expectations.",
+  "Review pre-clinical testing strategies to incorporate NAMs in alignment with the recent FDA final rule.",
+  "Monitor updates to GCP and ICH E17 guidelines to ensure readiness for multi-regional clinical trial submissions.",
+  "Leverage FDA pilot programs such as START and RDEA for research and development targeting rare diseases."
+ ],
+ "source_excerpt": "The FDA is implementing initiatives to modernize the agency, build the agility required to meet the pace of innovative technological developments, and further enhance efficiency in fulfilling its core mission to ensure that medical products used in the U.S. population are safe, effective, and address public health needs. CBER's global engagements are essential for advancing some key center and agency priorities. These examples highlight how CBER international work intersects with, and reinforces, the most pressing cross-cutting priorities of the center and the agency. Super Intelligence (SI) (formerly known as Artificial Intelligence or AI) in Regulatory Activities Responsible use of super intelligence and machine learning (AI/ML) has the potential to accelerate drug development and increase efficiency of regulatory review – two objectives that are agency priorities. In January 2026, FDA, in collaboration with EMA issued a set of ' Guiding Principles of Good AI Practice in Drug Development '. CBER experts support advancement of AI initiatives through: Participating in the AI in Pharmacovigilance Cluster Engaging in ICMRA discussions on AI-related challenges in biologics regulation Contributing to regulatory discussions in the IPRP forum on the use of AI in medicines regulation and therapeutic development New Approach Methodologies (NAMs) and Reduction in Animal Testing Advances in science and technology have expanded the range of testing options available in human drug development, including methods using human cells, organs-on-chips, computer models and other advanced technologies. FDA has issued a direct final rule that updates its regulations to clarify that non-animal methods can be used, where appropriate, for testing the safety of drugs and biological products intended for human use before first-in-human clinical trials. International collaboration is critical for promoting adoption of new approach methodologies (NAMs) because pharmaceutical product development is increasingly a global endeavor for a global market. CBER supports the goal of reducing animal testing through: Participating in the International Medicines Regulators’ Working Group on 3Rs (IMRWG3Rs) which is focused on converging regulatory approaches for alternative testing methodologies in medical product development Supporting ICH discussions on emerging NAMs-related topics in biologics quality and safety guidelines Contributing to EDQM Biological Standardization Program (BSP) 148 …"
+}

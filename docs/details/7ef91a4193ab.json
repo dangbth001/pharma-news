@@ -1,0 +1,47 @@
+{
+ "background_vi": "EMA thành lập Ban chuyên trách Phân tích Dữ liệu và Phương pháp (TDA) nhằm tăng cường năng lực xử lý, phân tích dữ liệu và các phương pháp nghiên cứu tiên tiến trong quản lý dược phẩm. Để đảm bảo việc cung cấp các hướng dẫn và tư vấn quy chế được quản lý và truyền thông nhất quán, EMA đã chuẩn hóa mô hình vận hành thông qua quy trình nghiệp vụ này. Văn bản BPD/TDA/022 định hình 7 cụm quy trình hoạt động của TDA, trong đó làm rõ lộ trình xây dựng và ban hành các tài liệu hướng dẫn quy chế.",
+ "background_en": "EMA established the Data Analytics and Methods Task Force (TDA) to strengthen the agency's capabilities in data analytics and advanced research methods across medicinal product regulation. To ensure that the provision of guidance and advice is adequately managed and communicated, EMA formalized this process within its operating model. Document BPD/TDA/022 defines one of the seven process clusters of TDA, delineating how regulatory guidance and scientific recommendations are developed and delivered.",
+ "details_vi": [
+  "Văn bản mã hiệu EMA/286750/2025 (BPD/TDA/022) do các Trưởng quy trình biên soạn, được nhà tài trợ cụm quy trình phê duyệt, có hiệu lực từ ngày 01/12/2025 và dự kiến rà soát vào ngày 01/12/2028.",
+  "Quy trình được kích hoạt (Bước 1) khi phát sinh nhu cầu về khuyến cáo quy chế bắt nguồn từ các bằng chứng khoa học mới, rà soát thực hành hiện hành hoặc nhận được đề nghị giải đáp từ bên liên quan thông qua tìm kiếm chủ động hoặc văn bản gửi đến.",
+  "Cơ chế phân luồng (Bước 2 - 3): Nếu nhiệm vụ không thuộc xử lý trực tiếp của nhân viên TDA, tổ chức sẽ xác định nhóm chủ trì (leading group) chịu trách nhiệm và áp dụng quy chế quản trị để chính thức chấp nhận hoặc từ chối yêu cầu.",
+  "Thiết lập nguồn lực (Bước 4 - 5): Trưởng dự án hoặc nhóm công tác được thành lập dựa trên yêu cầu chuyên môn, có thể phát động kêu gọi sự quan tâm từ nhóm chuyên gia sẵn có, sau đó tiến hành xác định ranh giới và tinh chỉnh phạm vi nhiệm vụ.",
+  "Soạn thảo và Hoàn thiện (Bước 6): Nhóm dự án xây dựng một hoặc nhiều dự thảo khuyến cáo, phối hợp theo chu trình lặp lại với các bên liên quan và có thể bổ sung thêm chuyên gia vào nhóm dự án khi cần thiết.",
+  "Thẩm quyền Thông qua (Bước 7 - 8): Đối với các nhiệm vụ do các Nhóm công tác (Working Party) thực hiện, tài liệu khuyến cáo bắt buộc phải được Ủy ban (Committee), Nhóm công tác hoặc Nhóm làm việc tương ứng thông qua trước khi phát hành công khai ra bên ngoài.",
+  "Truyền thông và Triển khai (Bước 9 - 10): Khuyến cáo được chia sẻ cho bên đề xuất và các bên liên quan; nhóm chủ trì chịu trách nhiệm kích hoạt việc thực thi, chia sẻ tri thức, đúc rút bài học kinh nghiệm và đánh giá tác động tiềm tàng đến hoạt động quản lý (như kế hoạch công tác của Mạng lưới Quy chế Thuốc Châu Âu - EMRN)."
+ ],
+ "details_en": [
+  "Document reference EMA/286750/2025 (BPD/TDA/022) was authored by Process Leads, approved by Process Cluster Sponsors, with an effective date of 1 December 2025 and a review date set for 1 December 2028.",
+  "The process is initiated (Step 1) when a need for regulatory recommendations arises from new scientific findings, review of existing practices, or stakeholder clarification requests, identified via proactive search or incoming requests.",
+  "Task triage (Steps 2 - 3): If the task is not handled internally by TDA staff, a responsible leading group is determined, which then decides whether to accept or reject the task based on governance protocols.",
+  "Resource allocation (Steps 4 - 5): A project lead or dedicated team is formed based on required expertise, potentially launching a call of interest among expert pools, followed by scoping and refining the exact objectives.",
+  "Drafting and Finalisation (Step 6): The project lead/team iteratively drafts and finalizes one or more recommendations, continuously consulting stakeholders and integrating additional expertise as necessary.",
+  "Adoption mechanism (Steps 7 - 8): For non-TDA internal tasks, formal adoption by the relevant Committee, Working Party, or Working Group is mandatory before any public release to external parties.",
+  "Communication and Impact Assessment (Steps 9 - 10): Recommendations are delivered to requestors and broader stakeholders, triggering implementation and knowledge sharing, while capturing lessons learned and evaluating regulatory impact on bodies such as the European Medicines Regulatory Network (EMRN)."
+ ],
+ "affected_vi": "Quy trình này tác động trực tiếp đến các đơn vị trực thuộc EMA, Ban chuyên trách Phân tích Dữ liệu và Phương pháp (TDA), các Nhóm công tác (Working Parties), các Ủy ban khoa học của EMA, cùng các chuyên gia và đơn vị đăng ký thuốc có đề xuất hoặc tham vấn về dữ liệu và phương pháp luận.",
+ "affected_en": "This process directly impacts EMA internal departments, the Data Analytics and Methods Task Force (TDA), EMA Working Parties, Scientific Committees, as well as external experts and pharmaceutical sponsors seeking regulatory advice or guidance on data and methodology.",
+ "timeline": [
+  {
+   "date": "2025-12-01",
+   "event_vi": "Quy trình nghiệp vụ BPD/TDA/022 chính thức có hiệu lực.",
+   "event_en": "Business process description BPD/TDA/022 officially takes effect."
+  },
+  {
+   "date": "2028-12-01",
+   "event_vi": "Mốc thời gian dự kiến rà soát định kỳ văn bản BPD/TDA/022.",
+   "event_en": "Scheduled review date for document BPD/TDA/022."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký thuốc cần nắm rõ quy trình nội bộ này của EMA để hiểu cách thức các hướng dẫn quy chế về phân tích dữ liệu và phương pháp khoa học được đề xuất, phê duyệt và ban hành.",
+  "Khi tiếp cận các tài liệu tư vấn khoa học hoặc hướng dẫn từ TDA/EMA, doanh nghiệp có thể theo dõi tính pháp lý dựa trên việc văn bản đó đã qua bước thông qua chính thức (Adoption) của các Ủy ban/Nhóm công tác liên quan hay chưa.",
+  "Theo dõi các hướng dẫn kỹ thuật mới từ TDA vì đây thường là nguồn tài liệu tham khảo quan trọng đối với các quy chuẩn dữ liệu số, nghiên cứu dữ liệu thực (RWD) và thống kê sinh học trong các hồ sơ đăng ký thuốc quốc tế."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should understand this internal EMA process to better anticipate how guidance on data analytics and scientific methodology is initiated, approved, and released.",
+  "When evaluating guidance or advice originating from TDA/EMA, sponsors should verify whether the document has undergone formal Committee/Working Party adoption before relying on it for regulatory submissions.",
+  "Monitor emerging TDA guidance outputs, as they frequently set regulatory standards for digital data, real-world data (RWD), and biostatistical methodologies referenced in global drug dossiers."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2025. Reproduction is authorised provided the source is acknowledged. Data Analytics and Methods Task Force EMA/286750/2025 Business process description Title: Guidance and advice Status: PUBLIC Document no.: BPD/TDA/022 Author: Process Leads Approver: Process cluster sponsors Effective date: 01-DEC-2025 Name: [on file] Name: [on file] Review date: 01-DEC-2028 Signature: [on file] Signature: [on file] Supersedes: N/A 1. Introduction The purpose of this document is to describe the high-level & end-to-end process for guidance and advice, within the remit of Data Analytics and Methods Task Force (TDA). This process is part of the Data Analytics and Methods Task Force’s business process map (image below), which provides a high-level overview of the seven process clusters within the operating model of the Data Analytics and Methods Task Force. The guidance and advice process ensures that provision of guidance and advice is adequately managed and communicated. It concerns the need for regulatory recommendations on a scientific or data- related topic or the need for scientific support during the lifecycle of a medicinal product. These regulatory recommendations are usually written in a document published by EMA and called regulatory guidance. The task is usually directed to a Working Party (WP) whose secretariat is provided by EMA’s Data Analytics and Methods Task Force but can also be directed to entities within TDA. Business process description - Public EMA/286750/2025 – BPD/TDA/022 Page 2/5 2. Changes since last revision New Business Process Description 3. Related documents n/a 4. Acronyms/Definitions EMA European Medicines Agency TDA Data Analytics and Methods Task Force WP Working Party Business process description - Public EMA/286750/2025 – BPD/TDA/022 Page 3/5 5. Process maps START 3. Identification of leading group and governance to accept/reject request 4. Establishment of project lead or team 5. Scoping and clarification 6. Drafting and finalisation 8. Approval 9. Communication, implementation and knowledge sharing 10. Lessons learned and impact assessment END Yes 2. Request directed to TDA 7. Request directed to TDA No Yes 1. Need for regulatory recommendation …"
+}

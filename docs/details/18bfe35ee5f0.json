@@ -1,0 +1,47 @@
+{
+ "background_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA thường xuyên cập nhật cổng thông tin điện tử để cung cấp các tài nguyên quan trọng cho ngành dược. Việc cập nhật này nhằm hỗ trợ các đơn vị nắm bắt kịp thời các hướng dẫn mới, tiêu chuẩn dữ liệu và công cụ quản lý thuốc dùng cho người.",
+ "background_en": "The Center for Drug Evaluation and Research (CDER) at the FDA regularly updates its information portal to provide critical resources to the pharmaceutical industry. These updates are intended to help stakeholders stay informed about new guidance, data standards, and drug management tools for human drugs.",
+ "details_vi": [
+  "FDA đã công bố danh mục cập nhật các tài nguyên mới trong tháng 12/2026 trên trang chủ tin tức về thuốc của CDER.",
+  "Tài liệu hướng dẫn mới bao gồm các cân nhắc về độ ổn định cho hoạt chất, thành phẩm thuốc và các tuyên bố ghi nhãn liên quan (Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements).",
+  "Danh mục tiêu chuẩn dữ liệu (Data Standards Catalog) đã được cập nhật để chuẩn hóa các yêu cầu nộp hồ sơ.",
+  "FDA cũng đã ban hành hướng dẫn về việc nộp báo cáo an toàn hậu mãi dưới định dạng điện tử (Providing Submissions in Electronic Format — Postmarketing Safety Reports).",
+  "Cổng thông tin duy trì quyền truy cập vào các cơ sở dữ liệu cốt lõi như Drugs@FDA, Orange Book và danh mục mã thuốc quốc gia (National Drug Code Directory).",
+  "Thông tin về các sự kiện, hội thảo của CDER và cơ sở dữ liệu về tình trạng thiếu hụt thuốc cũng được cập nhật định kỳ để hỗ trợ công tác quản lý chất lượng và cung ứng."
+ ],
+ "details_en": [
+  "The FDA has published an updated list of resources for December 2026 on the CDER drug news portal.",
+  "New guidance documents include considerations for the stability of drug substances, drug products, and associated labeling statements.",
+  "The Data Standards Catalog has been updated to standardize submission requirements.",
+  "The FDA also issued guidance on providing postmarketing safety reports in electronic format.",
+  "The portal maintains access to essential databases such as Drugs@FDA, the Orange Book, and the National Drug Code Directory.",
+  "Information regarding CDER events, workshops, and the drug shortages database are periodically updated to support quality management and supply chain transparency."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, bộ phận đăng ký thuốc, kiểm soát chất lượng và các bên liên quan thực hiện nộp hồ sơ đăng ký thuốc hoặc báo cáo an toàn hậu mãi lên FDA.",
+ "affected_en": "Pharmaceutical companies, regulatory affairs departments, quality control units, and other stakeholders submitting drug applications or postmarketing safety reports to the FDA.",
+ "timeline": [
+  {
+   "date": "2026-12-07",
+   "event_vi": "Cập nhật Danh mục tiêu chuẩn dữ liệu và hướng dẫn nộp báo cáo an toàn hậu mãi điện tử.",
+   "event_en": "Update of Data Standards Catalog and guidance for electronic postmarketing safety report submissions."
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "Phát hành tài liệu hướng dẫn về độ ổn định cho hoạt chất, thành phẩm và ghi nhãn.",
+   "event_en": "Release of guidance on stability considerations for drug substances, drug products, and labeling."
+  }
+ ],
+ "implications_vi": [
+  "Cán bộ đăng ký thuốc cần rà soát các hướng dẫn mới về độ ổn định để cập nhật tiêu chuẩn chất lượng (CMC) trong hồ sơ.",
+  "Đảm bảo các báo cáo an toàn hậu mãi đáp ứng đúng định dạng điện tử theo quy định mới nhất của FDA.",
+  "Thường xuyên theo dõi cổng thông tin CDER để nắm bắt các thay đổi về tiêu chuẩn dữ liệu nhằm tránh sai sót khi nộp hồ sơ.",
+  "Sử dụng Drugs@FDA và Orange Book làm tài liệu tham chiếu chính khi tra cứu thông tin dược lý và bằng chứng an toàn/hiệu quả cho các sản phẩm cạnh tranh."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should review the new stability guidance to update CMC sections in drug filings.",
+  "Ensure that postmarketing safety reports comply with the latest FDA electronic submission formats.",
+  "Monitor the CDER portal regularly for updates to data standards to avoid submission errors.",
+  "Use Drugs@FDA and the Orange Book as primary references for pharmacological information and safety/efficacy evidence for competitive products."
+ ],
+ "source_excerpt": "Resources for New Information Notable Drug Approvals Drug Alerts and Statements Drug Safety Communications What's New Related to Drugs Upcoming Events Meetings, conferences, and workshops sponsored or co-sponsored by FDA's Center for Drug Evaluation and Research (CDER) Sub-Topic Paragraphs Novel Drugs at FDA CDER’s New Molecular Entities and New Therapeutic Biological Products FDA Newsroom The latest news and events at the U.S. Food and Drug Administration (FDA) Advisory Committee Calendar Notices of advisory committee meetings CDER Small Business & Industry Assistance (SBIA) A comprehensive resource for information on human drug development in regulation Regulatory Science Impact Stories Stories illustrating how regulatory science impacts the lives and health of people Complex Generics News Up-to-date information on FDA’s actions on complex generics Center Dec 16 Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements Dec 07 Data Standards Catalog Dec 07 Providing Submissions in Electronic Format — Postmarketing Safety Reports FDA Guidance Search Drugs@FDA Find information about most FDA-approved prescription, generic, and over-the-counter drug products FDA Drug Shortages Database Find information about drug shortages caused by manufacturing and quality problems, delays, and discontinuations Orange Book The Orange Book identifies drug products approved by FDA on the basis of safety and effectiveness National Drug Code Directory Search Find information about finished drug products, unfinished drugs, and compounded drug products. Paragraph Header Contact FDA Contact Point Office of Drug Information U.S. Food and Drug Administration 10903 New Hampshire Avenue Building 51, Room 1109 Silver Spring, MD 20993 druginfo@fda.hhs.gov Toll Free (855) 543-3784 (301) 796-3400 Hours Available Center for Drug Evaluation and Research (CDER) For Latest Updates Follow Contact Point Twitter @FDAdrugs Your source for the latest drug information. Know the moment it happens."
+}

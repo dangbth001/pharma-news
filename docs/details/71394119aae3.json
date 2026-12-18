@@ -1,0 +1,79 @@
+{
+ "background_vi": "FDA đã phát hành trang thông tin tổng hợp về an toàn và tính sẵn có của các chế phẩm sinh học trong năm 2026. Trang web này cung cấp các thông báo quan trọng cho công chúng và các bên liên quan về các vấn đề an toàn, thu hồi và thay đổi nhãn của các sản phẩm sinh học.",
+ "background_en": "The FDA has published a comprehensive portal for safety and availability communications regarding biological products in 2026. This webpage provides the public and stakeholders with critical updates regarding safety issues, recalls, and labeling changes for biological products.",
+ "details_vi": [
+  "Vào tháng 12 năm 2026, FDA đã ban hành thông báo an toàn yêu cầu không sử dụng ống lấy máu chẩn đoán trong ống nghiệm (IVD) để chuẩn bị máu hoặc thành phần máu phục vụ việc truyền lại cho bệnh nhân.",
+  "Vào tháng 11 năm 2026, FDA tiến hành điều tra nguy cơ nghiêm trọng về u ác tính liên quan đến liệu pháp gen Zolgensma.",
+  "Cũng trong tháng 11 năm 2026, FDA cung cấp thông tin quan trọng cho các cơ sở hiến máu, dịch vụ truyền máu và nhà sản xuất thiết bị về việc báo cáo các phản ứng truyền máu nhiễm trùng do ô nhiễm vi khuẩn ở tiểu cầu.",
+  "Vào tháng 10 năm 2026, có các thay đổi quan trọng về thông tin liều lượng và cách dùng đối với lô số 8 của sản phẩm BabyBIG®, cập nhật thông tin về bệnh Ebola cho các cơ sở hiến máu và sản phẩm tế bào/mô (HCT/P).",
+  "Tháng 10 năm 2026 cũng ghi nhận việc thu hồi tự nguyện các lô Immune Globulin Intravenous (IGIV) và Immune Globulin Subcutaneous (IGSC) do gia tăng các báo cáo về phản ứng dị ứng/quá mẫn.",
+  "Vào tháng 9 năm 2026, FDA đã thực hiện hành động đối với cảnh báo hộp đen mới (Boxed Warning) cho liệu pháp thay thế enzyme Adzynma dùng trong điều trị bệnh ban xuất huyết giảm tiểu cầu huyết khối bẩm sinh (cTTP), tiếp theo các thư thông báo thay đổi nhãn an toàn (SLC) vào tháng 5 năm 2026.",
+  "Trong năm 2026, FDA đã ban hành các thông báo gia hạn hạn sử dụng cho huyết thanh kháng nọc rắn hổ mang san hô Bắc Mỹ (Micrurus fulvius) lô CL6814, lần lượt qua các tháng 3 và tháng 7 năm 2026.",
+  "Vào tháng 1 năm 2026, FDA đã ban hành các Thư thông báo thay đổi nhãn an toàn cho hàng loạt sản phẩm vaccine cúm bao gồm Fluzone, Flumist, Fluarix, Flulaval, Afluria và Flucelvax."
+ ],
+ "details_en": [
+  "In December 2026, the FDA issued a safety communication instructing not to use In Vitro Diagnostic (IVD) blood collection tubes to prepare blood or blood components for patient reinjection.",
+  "In November 2026, the FDA investigated a serious risk of malignancy linked to Zolgensma gene therapy.",
+  "Also in November 2026, the FDA provided important information for blood establishments, transfusion services, and device manufacturers regarding the reporting of septic transfusion reactions from bacterial contamination of platelets.",
+  "In October 2026, important changes were made to the dosage and administration information for BabyBIG® Lot 8, alongside updated Ebola disease information for blood and HCT/P establishments.",
+  "October 2026 also saw voluntary lot withdrawals of Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) due to increased reports of allergic/hypersensitivity reactions.",
+  "In September 2026, the FDA took action on a new Boxed Warning for Adzynma enzyme replacement therapy for congenital thrombotic thrombocytopenic purpura (cTTP), following safety labeling change notification letters in May 2026.",
+  "Throughout 2026, the FDA issued expiration date extensions for North American Coral Snake Antivenin (Micrurus fulvius) Lot CL6814 in March and July 2026.",
+  "In January 2026, the FDA issued safety labeling notification letters for multiple influenza vaccines including Fluzone, Flumist, Fluarix, Flulaval, Afluria, and Flucelvax."
+ ],
+ "affected_vi": "Nhà sản xuất chế phẩm sinh học, nhà sản xuất vaccine, cơ sở truyền máu, ngân hàng tế bào và mô (HCT/P), và các nhà quản lý an toàn dược phẩm.",
+ "affected_en": "Biological product manufacturers, vaccine manufacturers, blood establishments, human cell and tissue-based product (HCT/P) establishments, and drug safety regulators.",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "Phát hành thông báo an toàn về việc không sử dụng ống lấy máu IVD để chuẩn bị máu truyền lại.",
+   "event_en": "Issued safety communication on not using IVD blood collection tubes to prepare blood for reinjection."
+  },
+  {
+   "date": "2026-11",
+   "event_vi": "FDA điều tra nguy cơ u ác tính liên quan đến liệu pháp gen Zolgensma và thông tin về ô nhiễm vi khuẩn ở tiểu cầu.",
+   "event_en": "FDA investigated malignancy risks linked to Zolgensma and issued platelet bacterial contamination reporting info."
+  },
+  {
+   "date": "2026-10",
+   "event_vi": "Cập nhật liều dùng BabyBIG®, cập nhật thông tin về bệnh Ebola và thu hồi tự nguyện các lô IGIV/IGSC.",
+   "event_en": "Updated BabyBIG dosage, Ebola information updates, and voluntary lot withdrawals of IGIV and IGSC."
+  },
+  {
+   "date": "2026-09",
+   "event_vi": "Thực thi cảnh báo hộp đen mới cho liệu pháp thay thế enzyme Adzynma.",
+   "event_en": "Took action on a new Boxed Warning for Adzynma enzyme replacement therapy."
+  },
+  {
+   "date": "2026-07",
+   "event_vi": "Gia hạn hạn sử dụng cho huyết thanh kháng nọc rắn hổ mang san hô Bắc Mỹ lô CL6814 đến 2026-12-31.",
+   "event_en": "Extended expiration date for North American Coral Snake Antivenin Lot CL6814 through December 31, 2026."
+  },
+  {
+   "date": "2026-05",
+   "event_vi": "Ban hành Thư thông báo thay đổi nhãn an toàn (SLC) cho Adzynma.",
+   "event_en": "Issued Safety Labeling Change Order and SLC Notification Letter for Adzynma."
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "Gia hạn hạn sử dụng cho huyết thanh kháng nọc rắn hổ mang san hô Bắc Mỹ lô CL6814 đến 2026-06-30.",
+   "event_en": "Extended expiration date for North American Coral Snake Antivenin Lot CL6814 through June 30, 2026."
+  },
+  {
+   "date": "2026-01-09",
+   "event_vi": "Ban hành Thư thông báo thay đổi nhãn an toàn cho hàng loạt vaccine cúm (Fluzone, Flumist, Fluarix, Flulaval, Afluria, Flucelvax).",
+   "event_en": "Issued Safety Labeling Notification Letters for multiple influenza vaccines."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các cập nhật cảnh báo an toàn từ FDA đối với các chế phẩm sinh học đang được lưu hành hoặc có kế hoạch nộp hồ sơ đăng ký tại Việt Nam.",
+  "Rà soát thông tin nhãn an toàn, đặc biệt đối với các sản phẩm vaccine cúm và liệu pháp gen, sinh phẩm có chứa cảnh báo mới.",
+  "Lưu ý các yêu cầu về xử lý huyết tương, máu và sản phẩm tế bào mô khi có hướng dẫn cảnh báo kỹ thuật mới từ cơ quan quản lý."
+ ],
+ "implications_en": [
+  "Monitor FDA safety communication updates for biological products currently marketed or planned for submission in Vietnam.",
+  "Review safety labeling information, especially for influenza vaccines and gene therapies subject to new warnings.",
+  "Take note of technical handling requirements for blood, plasma, and cellular products when new regulatory safety warnings are issued."
+ ],
+ "source_excerpt": "This webpage was developed to provide the public with important information about the safety and availability of biological products. December 2026 Do Not Use In Vitro Diagnostic (IVD) Blood Collection Tubes to Prepare Blood or Blood Components for Patient Reinjection: FDA Safety Communication December 16, 2026 November 2026 FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy November 6, 2026 Important Information for Blood Establishments, Transfusion Services and Device Manufacturers Regarding FDA Reporting of Septic Transfusion Reactions from Bacterial Contamination of Platelets November 5, 2026 October 2026 Important Changes in BabyBIG® Lot 8 Dosage and Administration Information October 23, 2026 Important Information for Blood Establishments Regarding Ebola Disease and Blood Donation (Update) October 22, 2026 Voluntary Lot Withdrawals of Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) for Increased Reports of Allergic/Hypersensitivity Reactions October 7, 2026 September 2026 FDA Takes Action on New Boxed Warning for Adzynma Enzyme Replacement Therapy for Congenital Thrombotic Thrombocytopenic Purpura (cTTP) September 23, 2026 July 2026 Important Information for Human Cell, Tissue, and Cellular and Tissue-based Product (HCT/P) Establishments Regarding Ebola Disease and HCT/P Donation July 10, 2026 Expiration Date Extension for North American Coral Snake Antivenin (Micrurus fulvius) (Equine Origin) Lot CL6814 through December 31, 2026 July 1, 2026 June 2026 Important Information for Blood Establishments Regarding Ebola Disease and Blood Donation June 29, 2026 May 2026 May 20, 2026 Safety Labeling Change Order and SLC Notification Letter - ADZYNMA March 2026 Expiration Date Extension for North American Coral Snake Antivenin (Micrurus fulvius) (Equine Origin) Lot CL6814 through June 30, 2026 Patient and Consumer Warning about Potential Serious Risks of Harm following Use of Unapproved Products from Human Cells or Tissues January 2026 January 9, 2026 Safety Labeling Notification Letter - Fluzone January 9, 2026 Safety Labeling Notification Letter - Flumist January 9, 2026 Safety Labeling Notification Letter - Fluarix January 9, 2026 Safety Labeling Notification Letter - Flulaval January 9, 2026 Safety Labeling Notification Letter - Afluria January 9, 2026 Safety Labeling Notification Letter - Flucelvax"
+}

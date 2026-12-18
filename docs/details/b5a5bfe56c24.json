@@ -1,0 +1,44 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), thông qua Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), thực hiện trao đổi thông tin khoa học và quy định thường xuyên với các cơ quan quản lý quốc tế. Các hoạt động này nhằm giảm gánh nặng quản lý, hài hòa hóa các yêu cầu pháp lý và đạt được các thỏa thuận tương hỗ phù hợp theo đạo luật FDAMA 1997. Việc trao đổi thông tin tuân thủ chặt chẽ các cam kết bảo mật pháp lý theo quy định hiện hành.",
+ "background_en": "The U.S. Food and Drug Administration (FDA), through the Center for Biologics Evaluation and Research (CBER), engages in ongoing, structured exchanges of regulatory and scientific information with international regulatory counterparts. These activities aim to reduce regulatory burdens, harmonize requirements, and achieve reciprocal arrangements in accordance with FDAMA 1997, all while strictly adhering to legal confidentiality frameworks.",
+ "details_vi": [
+  "CBER thiết lập các cơ chế thảo luận khoa học và trao đổi thông tin với các đối tác nước ngoài dưới các cam kết bảo mật theo khung pháp lý rõ ràng, bao gồm việc chia sẻ thông tin phi công chức theo 21 C.F.R. § 20.89.",
+  "Việc chia sẻ thông tin thương mại mật hoặc bí mật thương mại đòi hỏi phải có sự cho phép rõ ràng bằng văn bản từ chủ sở hữu hoặc tuân thủ các yêu cầu của 21 U.S.C. § 379(c) liên quan đến thanh tra cơ sở sản xuất.",
+  "Các cuộc họp nhóm (Cluster) định kỳ được tổ chức với các đối tác chiến lược như EMA (Châu Âu), Health Canada, MHLW/PMDA (Nhật Bản), MHRA (Anh), Swissmedic (Thụy Sĩ) và TGA (Úc) về nhiều chủ đề chuyên môn.",
+  "Các chủ đề họp nhóm chuyên môn bao gồm: Liệu pháp nâng cao (ATMPs), Trí tuệ nhân tạo (AI) trong dược cảnh giác, Sản phẩm máu, Thực hành lâm sàng tốt (GCP), Thiếu hụt thuốc, Ung thư - Huyết học, Nhi khoa, Dược cảnh giác, Thai kỳ và cho con bú, Bệnh hiếm, Bằng chứng thế giới thực (RWE) và Vắc-xin.",
+  "Chương trình Tư vấn Khoa học Song song (PSA) phối hợp giữa FDA và EMA được thiết lập từ năm 2005, cho phép nhà tài trợ tìm kiếm ý kiến khoa học đồng thời từ cả hai cơ quan trong giai đoạn phát triển sản phẩm mới.",
+  "Mục tiêu của PSA là tăng cường đối thoại quy định sớm, thúc đẩy sự đồng thuận về yêu cầu, nâng cao hiệu quả và tránh thử nghiệm trùng lặp, đặc biệt có lợi cho các sản phẩm điều trị bệnh hiếm, đối tượng đặc biệt hoặc công nghệ mới.",
+  "Thỏa thuận Công nhận Lẫn nhau (MRA) cho phép các thanh tra viên dược phẩm dựa trên kết quả thanh tra của các quốc gia đối tác, áp dụng với Liên minh Châu Âu, Thụy Sĩ và Vương quốc Anh.",
+  "CBER hỗ trợ trao đổi báo cáo thanh tra và thông tin liên quan dưới các thỏa thuận MRA hiện hành theo phương pháp tiếp cận dựa trên rủi ro để tối ưu hóa nguồn lực thanh tra toàn cầu."
+ ],
+ "details_en": [
+  "CBER has established mechanisms for scientific and regulatory discussions and information exchanges with foreign counterparts under confidentiality commitments governed by a clear legal framework, including sharing non-public information pursuant to 21 C.F.R. § 20.89.",
+  "Sharing confidential commercial information or trade secrets requires explicit written permission from the owner or strict adherence to 21 U.S.C. § 379(c) regarding drug facility inspections.",
+  "Structured 'Cluster' meetings are held with strategic regulatory counterparts including EMA (Europe), Health Canada, MHLW/PMDA (Japan), MHRA (UK), Swissmedic (Switzerland), and TGA (Australia) across various specialized subject areas.",
+  "Cluster topics include: Advanced Therapy Medicinal Products (ATMPs), Artificial Intelligence (AI) in Pharmacovigilance, Blood Products, Good Clinical Practice (GCP), Drug Shortages, Oncology-Hematology, Pediatric Medicinal Products, Pharmacovigilance, Pregnancy and Breastfeeding, Rare Diseases, Real World Evidence (RWE), and Vaccines.",
+  "The Parallel Scientific Advice (PSA) program, established in 2005 between the FDA and EMA, allows sponsors to seek joint scientific advice concurrently from both agencies during the development of a new product.",
+  "The goals of PSA are to increase early regulatory dialogue, promote requirement convergence, enhance efficiency by avoiding duplicative testing, and benefit products targeting rare diseases, special populations, or utilizing novel platforms.",
+  "Mutual Recognition Agreements (MRA) allow drug inspectors to rely on inspection information from partner countries, with established arrangements involving the European Union, Switzerland, and the United Kingdom.",
+  "CBER facilitates the exchange of inspection reports and related data under existing MRAs utilizing a risk-based approach to avoid duplicate inspections and optimize global inspection resources."
+ ],
+ "affected_vi": "Các nhà phát triển dược phẩm sinh học, vắc-xin, liệu pháp nâng cao (ATMPs) có định hướng nộp hồ sơ tại nhiều thị trường quốc tế (Mỹ, EU, Anh, Nhật Bản, Canada, Úc, Thụy Sĩ); các cơ quan quản lý dược phẩm.",
+ "affected_en": "Biopharmaceutical, vaccine, and ATMP developers seeking regulatory approvals across multiple international markets (US, EU, UK, Japan, Canada, Australia, Switzerland); regulatory authorities.",
+ "timeline": [
+  {
+   "date": "2005",
+   "event_vi": "Chương trình Tư vấn Khoa học Song song (PSA) giữa FDA và EMA được thiết lập.",
+   "event_en": "The Parallel Scientific Advice (PSA) program between the FDA and EMA was established."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm sinh học và liệu pháp tế bào/gen có thể tận dụng cơ chế Tư vấn Khoa học Song song (PSA) giữa FDA và EMA để đồng bộ hóa chiến lược phát triển từ sớm.",
+  "Theo dõi sát các hướng dẫn và quan điểm đồng thuận từ các Nhóm công tác quốc tế (Clusters) đối với các lĩnh vực mới như AI trong dược cảnh giác, RWE hoặc ATMPs.",
+  "Lưu ý các tiêu chuẩn bảo mật dữ liệu thương mại và thông tin phi công nghệ khi các cơ quan quản lý chia sẻ báo cáo thanh tra hoặc dữ liệu giữa các khu vực MRA."
+ ],
+ "implications_en": [
+  "Biologics and cell/gene therapy developers can leverage the FDA-EMA Parallel Scientific Advice (PSA) mechanism to align global development strategies early on.",
+  "Monitor consensus guidelines and viewpoints emerging from international clusters regarding cutting-edge areas such as AI in pharmacovigilance, RWE, or ATMPs.",
+  "Take note of commercial confidentiality standards when regulatory agencies exchange inspection reports and data across MRA jurisdictions."
+ ],
+ "source_excerpt": "The U.S. Food and Drug Administration’s (FDA) mission, as amended in the Food and Drug Administration Modernization Act of 1997, includes the mandate to, “participate through appropriate processes with representatives of other countries to reduce the burden of regulation, harmonize regulatory requirements, and achieve appropriate reciprocal arrangements.” In support of this mission, the FDA’s Center for Biologics Evaluation and Research (CBER) engages in ongoing, structured exchanges of regulatory and scientific information with other regulators. CBER has established mechanisms for scientific and regulatory discussions and information exchanges with regulatory counterparts under confidentiality commitments governed by a clear legal framework. Non-public information may be disclosed to foreign government officials pursuant to 21 C.F.R. § 20.89 , which defines the conditions under which FDA may share non-public information with external parties. A Confidentiality Commitment must be in place before any confidential commercial information is shared with another regulatory authority or external organization. Sharing of trade secret information requires either the explicit written permission of the owner of the information or strictly meeting the requirements of 21 U.S.C. § 379(c) (Section 708(c) of the Federal Food, Drug, and Cosmetic Act) which grants FDA the authority to share certain trade secret information relevant to drug facility inspections with foreign government officials. A list of FDA Confidentiality Commitments is publicly available on the FDA website. Protecting confidential information from unauthorized disclosure is foundational to FDA’s mission and is essential for maintaining public trust. FDA’s commitment to confidentiality ensures that proprietary industry data are protected and patient privacy is safeguarded. Protecting confidential commercial information also prevents competitors from gaining an unfair advantage and maintains a stable marketplace. Cluster Meetings ‘Cluster’ meetings provide a structured, collaborative forum for critical scientific and regulatory discussions and exchange of information with strategic regulatory counterparts including the European Medicines Agency (EMA), Health Canada (HC), Japan’s Pharmaceutical Safety Bureau (PSB), Ministry of Health, Labour and Welfare (MHLW), and the Pharmaceuticals and Medical Devices Agency (PMDA), United Kingdom’s Medicines and Healthcare products Regulatory Agency (MHRA), …"
+}

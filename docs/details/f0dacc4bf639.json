@@ -1,0 +1,52 @@
+{
+ "background_vi": "Chương trình 'Accelerating Rare disease Cures' (ARC) của FDA (CDER) được khởi động từ tháng 5/2022 nhằm giải quyết các thách thức đặc thù trong phát triển thuốc cho bệnh hiếm. Báo cáo thường niên năm 2026 tổng kết các thành tựu khoa học, đổi mới quản lý và các sáng kiến chiến lược trong giai đoạn vừa qua.",
+ "background_en": "FDA's Center for Drug Evaluation and Research (CDER) launched the 'Accelerating Rare disease Cures' (ARC) Program in May 2022 to address unique challenges in rare disease drug development. The 2026 Annual Report summarizes the program's progress in scientific and regulatory innovation and its strategic initiatives.",
+ "details_vi": [
+  "FDA đã ban hành hướng dẫn M11 về giao thức thử nghiệm lâm sàng điện tử cấu trúc hài hòa, bao gồm tài liệu kỹ thuật và mẫu để hỗ trợ đánh giá giao thức.",
+  "Chương trình ARC đã phát hành 'Kế hoạch chiến lược 2025-2030', tập trung vào 3 mục tiêu: Đổi mới Khoa học và Quy định, Gắn kết và Giáo dục, và Vận hành.",
+  "Sáng kiến LEADER 3D đã công bố thêm 6 nghiên cứu điển hình (case studies) mới vào tháng 7/2026, nâng tổng số lên 12, nhằm hỗ trợ các nhà phát triển giải quyết thách thức về thiết kế thử nghiệm và dữ liệu trải nghiệm bệnh nhân.",
+  "Chương trình thí điểm Rare Disease Endpoint Advancement (RDEA) tiếp tục hỗ trợ phát triển các tiêu chí đánh giá hiệu quả (endpoint) mới cho các thuốc bệnh hiếm thông qua các buổi hội thảo và tư vấn chuyên gia.",
+  "Nhóm Khoa học Tịnh tiến (Translational Science Team - TST) đã thực hiện hơn 20 lượt tư vấn cho các đơn vị đánh giá thuốc, góp phần vào việc phê duyệt 3 loại thuốc mới, trong đó 2 thuốc được phê duyệt cấp tốc dựa trên các tiêu chí thay thế (surrogate endpoints).",
+  "FDA tiếp tục vận hành Rare Disease Cluster, một nhóm hợp tác quốc tế với EMA và Health Canada để trao đổi thông tin về chính sách và các rào cản quy định."
+ ],
+ "details_en": [
+  "FDA issued the M11 Clinical Electronic Structured Harmonised Protocol guidance, providing technical specifications and a template to facilitate digital clinical trial protocol assessments.",
+  "The ARC Program released its 2025-2030 Strategic Plan, focusing on three strategic goals: Scientific and Regulatory Innovation, Engagement and Education, and Operations.",
+  "The LEADER 3D initiative published six additional case studies in July 2026, bringing the total to 12, aimed at helping developers navigate challenges in trial design and patient experience data.",
+  "The Rare Disease Endpoint Advancement (RDEA) Pilot Program continues to support the development of novel efficacy endpoints for rare disease drugs through workshops and expert consultations.",
+  "The Translational Science Team (TST) has completed over 20 consultations, contributing to the approval of three drugs, two of which received accelerated approval based on biomarker-based endpoints.",
+  "FDA maintains the Rare Disease Cluster, an international collaborative forum with EMA and Health Canada, to exchange information on regulatory policies and rare disease development challenges."
+ ],
+ "affected_vi": "Các nhà phát triển thuốc (công ty dược phẩm, biotech), các nhóm vận động bệnh nhân và các đơn vị nghiên cứu phát triển thuốc điều trị bệnh hiếm tại CDER.",
+ "affected_en": "Drug developers (pharmaceutical companies, biotech firms), patient advocacy groups, and research entities involved in rare disease therapy development within the CDER remit.",
+ "timeline": [
+  {
+   "date": "2026-05-18",
+   "event_vi": "Tổ chức hội thảo về chương trình thí điểm RDEA tập trung vào các tiêu chí thay thế (surrogate endpoints).",
+   "event_en": "Held the RDEA Pilot Program workshop focusing on novel surrogate endpoints."
+  },
+  {
+   "date": "2026-07",
+   "event_vi": "Công bố các tài liệu giáo dục mới và 6 nghiên cứu điển hình thuộc sáng kiến LEADER 3D.",
+   "event_en": "Publication of new educational materials and six case studies under the LEADER 3D initiative."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "Tổ chức hội thảo trực tuyến về phát triển các tiêu chí đánh giá kết quả lâm sàng (COA) mới.",
+   "event_en": "Hosted a webinar on developing novel Clinical Outcome Assessments (COAs)."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị đăng ký thuốc tại Việt Nam cần theo dõi sát sao các tài liệu hướng dẫn mới về M11 và LEADER 3D để áp dụng các chuẩn mực quốc tế khi xây dựng hồ sơ phát triển thuốc.",
+  "Tận dụng các tài liệu giáo dục và case studies của ARC làm nguồn tham khảo cho các chiến lược thử nghiệm lâm sàng quy mô nhỏ.",
+  "Cập nhật các tiêu chí đánh giá endpoint mới từ chương trình RDEA khi xây dựng hồ sơ lâm sàng cho các thuốc điều trị bệnh hiếm.",
+  "Theo dõi các thông báo của FDA thông qua các kênh cập nhật ARC mới thay cho bản tin định kỳ để nhận tin kịp thời hơn."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should closely monitor new M11 guidance and LEADER 3D resources to align development strategies with international standards.",
+  "Utilize ARC educational materials and case studies as benchmarks for small-population clinical trial designs.",
+  "Incorporate novel endpoint criteria discussed in the RDEA program when preparing clinical dossiers for rare disease drugs.",
+  "Transition to tracking thematic ARC Program updates for more timely regulatory intelligence instead of relying solely on quarterly formats."
+ ],
+ "source_excerpt": "Table of Contents MESSAGE FROM THE DIRECTOR OF THE CENTER FOR DRUG EVALUATION AND RESEARCH ......................................................................... 3 ABOUT THE ARC PROGRAM ........................................................................... 5 ARC STRATEGIC PLAN ..................................................................................... 7 YEAR AT-A-GLANCE ......................................................................................... 8 ENGAGEMENT AND EDUCATION .................................................................... 9 Commitment to Collaboration and Engagement ........................................................... 9 Learning and Education to ADvance and Empower Rare Diseases Drug Developers (LEADER 3D) ............................................................................................................... 11 Patient-Focused Initiatives .......................................................................................... 12 ARC Online Presence and External Communications ................................................ 14 SCIENTIFIC AND REGULATORY INNOVATION .............................................. 16 Regulatory Science Research ..................................................................................... 17 Innovative Statistical Methodologies........................................................................... 19 Rare Disease Drug Development Design (RD4) .......................................................... 21 Clinical Pharmacology and Translational Medicine ..................................................... 22 Rare Disease Endpoint Advancement (RDEA) Pilot Program ..................................... 23 Accelerating Access to Critical Therapies for Amyotrophic Lateral Sclerosis (ALS) (Act for ALS) ........................................................................................................................ 24 Critical Path Institute (C-Path) Rare Disease Cures Accelerator-Data Analytics Platform (RDCA-DAP) .................................................................................................. 25 Support for Clinical Trials Advancing Rare disease Therapeutics (START) Pilot Program ....................................................................................................................... 26 Translational Science Team (TST) ................................................................................ 27 Rare Disease …"
+}

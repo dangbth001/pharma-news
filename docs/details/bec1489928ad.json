@@ -1,0 +1,47 @@
+{
+ "background_vi": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA đã xây dựng chương trình thông tin trực tuyến nhằm giải thích thẩm quyền giám sát đối với các sản phẩm sinh học tại Hoa Kỳ. Chương trình này được phát triển bởi các chuyên gia kỹ thuật của CBER dựa trên khóa đào tạo trực tiếp diễn ra vào tháng 10/2009 và đã được cập nhật vào năm 2019. Tài liệu tổng hợp này đóng vai trò là cẩm nang điều hướng nhanh đến các nguồn tài nguyên, bài giảng và thông tin pháp lý quan trọng của CBER.",
+ "background_en": "The FDA's Center for Biologics Evaluation and Research (CBER) developed a web-based informational program to explain its regulatory oversight of biological products in the United States. Developed by CBER technical experts, this production originated from a live training program held in October 2009 and was subsequently updated in 2019. This resource compilation serves as a quick guide to essential CBER web resources, training modules, and regulatory information.",
+ "details_vi": [
+  "CBER cung cấp chuỗi hội thảo trực tuyến (webinar series) giới thiệu về cơ cấu và chức năng giám sát pháp lý đối với các sản phẩm sinh học thuộc thẩm quyền, kèm theo tài liệu trình chiếu và kịch bản in ấn bằng tiếng Anh, tiếng Pháp, tiếng Tây Ban Nha và tiếng Trung Quốc.",
+  "Chương trình đào tạo đã được cập nhật năm 2019 để bổ sung các thay đổi về luật pháp và tổ chức phát sinh từ thời điểm khởi động; tuy nhiên, các thay đổi về mặt tổ chức của cơ quan sau năm 2019 chưa được phản ánh trong chương trình này.",
+  "Nội dung đào tạo bao gồm các bài trình bày từ nhiều đơn vị trực thuộc CBER: Văn phòng Nghiên cứu và Đánh giá Máu, Văn phòng Thống kê sinh học và Dịch tễ học, Văn phòng Tuân thủ và Chất lượng Sinh phẩm, Văn phòng Mô và Liệu pháp Tiên tiến, cùng Văn phòng Nghiên cứu và Đánh giá Vaccine.",
+  "Văn phòng Sản phẩm Điều trị (OTP) thuộc CBER triển khai chuỗi bài giảng trực tuyến 'OTP Learn Webinar Series' tập trung vào các sinh phẩm thuộc quyền quản lý của OTP như liệu pháp gen, vaccine trị khối u, sản phẩm ghép dị chủng, tế bào gốc, mô người dùng ghép, sản phẩm kết hợp, mô kỹ thuật sinh học và một số thiết bị y tế nhất định.",
+  "Trang tài nguyên cung cấp liên kết truy cập dữ liệu phê duyệt và cơ sở sản xuất được cấp phép bởi CBER, bao gồm các sản phẩm dị ứng, thiết bị y tế dùng trong xét nghiệm người hiến máu (PMA và HDE) cùng các loại vaccine.",
+  "Cẩm nang tổng hợp các hành động tuân thủ và cưỡng chế pháp lý của CBER, bao gồm Thư cảnh báo (Warning Letters), Thư không tiêu đề (Untitled Letters), Báo cáo sai lệch sản phẩm sinh học (Biological Product Deviations), các trường hợp tử vong liên quan đến truyền máu/hiến tặng, Thư đình chỉ, Thông báo dự định thu hồi và Lệnh liên quan đến HCT/P.",
+  "Người dùng có thể tra cứu thông tin về an toàn và khả năng cung ứng sinh phẩm (biến cố bất lợi của vaccine, thu hồi sinh phẩm, thuốc giả) cũng như quy trình phát triển và phê duyệt sản phẩm (hồ sơ IND, BLA, 510(k), PMA, NDA và quy định nộp hồ sơ định dạng điện tử)."
+ ],
+ "details_en": [
+  "CBER provides a web-based seminar series detailing its regulatory oversight of biological products under its jurisdiction, offering presentation slides and printable scripts in English, French, Spanish, and Chinese.",
+  "The training material was updated in 2019 to incorporate legislative and organizational changes that occurred since its inception; however, organizational changes that occurred after 2019 are not reflected in the online program.",
+  "The training encompasses presentations from multiple CBER offices, including the Office of Blood Research and Review, Office of Biostatistics and Epidemiology, Office of Compliance and Biologics Quality, Office of Tissues and Advanced Therapies, and Office of Vaccines Research and Review.",
+  "CBER's Office of Therapeutic Products (OTP) offers the 'OTP Learn Webinar Series', delivering short educational webinars on OTP-regulated biologics, including gene therapies, tumor vaccines, xenotransplantation products, stem cells, human tissue for transplantation, combination products, bioengineered tissues, and certain medical devices.",
+  "The portal serves as a gateway to CBER product approvals, clearances, and establishment licensing records, covering allergenics, blood donor testing devices (PMAs and HDEs), and vaccines.",
+  "The guide outlines CBER compliance and enforcement resources, such as Warning Letters, Untitled Letters, Biological Product Deviation Reports and Annual Summaries, transfusion/donation fatality reports, Suspension Letters, Notices of Intent to Revoke, and HCT/P orders.",
+  "Direct access is also provided for safety and availability topics (vaccine adverse events, biologics recalls, counterfeit medicines) and regulatory development pathways (IND, BLA, 510(k), PMA, NDA, and electronic regulatory submission requirements)."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu, phát triển, sản xuất và đăng ký lưu hành các sản phẩm sinh học, liệu pháp tế bào - gen, mô người, vaccine và thiết bị y tế liên quan đến xét nghiệm máu dự định hoặc đang nộp hồ sơ tại US FDA.",
+ "affected_en": "Sponsors, manufacturers, and regulatory professionals developing or registering biological products, cell and gene therapies, human tissues, vaccines, and blood donor testing devices subject to US FDA jurisdiction.",
+ "timeline": [
+  {
+   "date": "2009-10",
+   "event_vi": "CBER tổ chức chương trình đào tạo trực tiếp ban đầu, làm cơ sở xây dựng chuỗi hội thảo trực tuyến.",
+   "event_en": "CBER originally held the live training program that formed the foundation of the web-based seminar series."
+  },
+  {
+   "date": "2019",
+   "event_vi": "Cài đặt cập nhật tài liệu đào tạo để phản ánh các thay đổi về pháp lý và cơ cấu tổ chức.",
+   "event_en": "Training materials were updated to incorporate legislative and organizational changes."
+  }
+ ],
+ "implications_vi": [
+  "Nhân sự phụ trách RA mảng sinh phẩm và liệu pháp tiên tiến (ATMP) có thể khai thác các khóa học miễn phí từ OTP Learn để nắm bắt yêu cầu kỹ thuật và quan điểm thẩm định của FDA.",
+  "Các nhóm đăng ký hồ sơ sinh phẩm/vaccine theo định dạng điện tử (eCTD) nộp vào FDA có thể sử dụng trang này như danh mục điều hướng chính thức đến các hướng dẫn nộp hồ sơ IND/BLA.",
+  "Bộ phận đảm bảo chất lượng (QA) và PV có thể tham khảo mục Compliance Actions và Báo cáo sai lệch sản phẩm sinh học (BPD) để đánh giá các lỗi tuân thủ thường gặp khi làm việc với cơ quan quản lý quốc tế."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals working on biologics and advanced therapies can utilize the free OTP Learn series to align with FDA expectations and regulatory pathways.",
+  "Regulatory teams preparing electronic submissions (eCTD) for biologics or vaccines to the FDA can use this index as a primary navigation map for IND and BLA submission rules.",
+  "QA and pharmacovigilance teams can monitor CBER's Compliance Actions and Biological Product Deviation resources to understand common compliance pitfalls cited by the agency."
+ ],
+ "source_excerpt": "Web-Based Seminar Series on CBER's Regulation of Biologics The Center for Biologics Evaluation and Research (CBER) has developed a web-based informational program to explain CBER’s oversight of biological products in the United States. CBER technical experts developed this web-based production based on a live training program that was originally held in October, 2009. The training material was updated in 2019 to incorporate legislative and organizational changes that occurred since the program was first developed. Organizational changes since 2019 are not reflected in the online program. Many questions regarding CBER and its oversight of the products under its jurisdiction can be answered by viewing the program. Introduction and Overview of The Center for Biologics Evaluation and Research (CBER) Presentation Printable script Printable script also available en Français Printable script also available en Espanol Printable script also available en Chinese Regulatory and Organizational Updates (Updated in 2019) Presentation Printable script Printable script also available en Français Printable script also available en Espanol Printable script also available en Chinese CBER Office Presentations Regulatory Overview Office of Blood Research and Review Office of Biostatistics and Epidemiology Office of Compliance and Biologics Quality Office of Tissues and Advanced Therapies Office of Vaccines Research and Review CBER’s Office of Therapeutic Products (OTP) has developed online courses on OTP-regulated biologics which include gene therapies, tumor vaccines, xenotransplantation products, stem cells, human tissue for transplantation, combination products, bioengineered tissues and certain medical devices. OTP Learn Webinar Series: Short webinars on the regulation of cell and gene therapies Center for Biologics Evaluation and Research (CBER) Center for Biologics Evaluation and Research (CBER) CBER Product Approvals/Clearances and Establishments CBER's Licensed Products and Establishments Allergenics CBER Device Pre-Market Approvals (PMAs) and Humanitarian Device Exemptions (HDEs) [devices associated with blood donor testing] Vaccines More CBER Product Approvals/Clearances and Establishments Compliance Actions (Biologics) Enforcement Actions (CBER) Warning Letters Untitled Letters (CBER) Biological Product Deviations Biological Product Deviation Reports Annual Summaries Transfusion/Donation Fatalities Enforcement Reports Suspension Letters, Notice of Intent to Revoke, …"
+}

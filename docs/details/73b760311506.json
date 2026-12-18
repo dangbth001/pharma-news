@@ -1,0 +1,54 @@
+{
+ "background_vi": "Thornton & Ross Ltd (kinh doanh dưới tên STADA) đã báo cáo với Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) về nguy cơ xuất hiện các sợi (tiểu phân) nhìn thấy được trong lô dung dịch tiêm Bortezomib STADA 2.5 mg/ml. Khiếm khuyết này được phát hiện trong quá trình thử nghiệm độ ổn định định kỳ, và đến nay chưa ghi nhận báo cáo tác hại nào trên bệnh nhân. Do tình trạng thiếu hụt nghiêm trọng nguồn cung bortezomib trên thị trường, MHRA đã ban hành thông báo khiếm khuyết thuốc Cấp độ 4 nhằm kiểm soát phân phối đặc biệt thay vì thu hồi hoàn toàn khỏi thị trường.",
+ "background_en": "Thornton & Ross Ltd (trading as STADA) notified the MHRA of a potential risk of visible fibres (particles) in a batch of Bortezomib STADA 2.5 mg/ml Solution for Injection. The particles were identified during routine stability testing, and no reports of harm have been received to date. Due to a critical shortage of the product on the market, the MHRA issued a Class 4 Medicines Defect Notification to implement restricted distribution controls rather than an outright market recall.",
+ "details_vi": [
+  "Lô sản phẩm liên quan là lô 262068K của thuốc Bortezomib STADA 2.5 mg/ml Solution for Injection (PL: 00240/0432, quy cách lọ 1,4 mL, hoạt chất bortezomib), có hạn dùng 02/2030 và bắt đầu phân phối từ ngày 13/11/2026.",
+  "Đánh giá y khoa từ Thornton & Ross Ltd xác định rằng nguy cơ đối với đường tiêm dưới da ở mức thấp, trong khi nguy cơ tiềm ẩn đáng kể liên quan đến đường tiêm tĩnh mạch không thể loại trừ.",
+  "Để đảm bảo an toàn tối đa nhưng vẫn duy trì nguồn cung, lượng tồn dư của lô thuốc này sẽ chỉ được cung ứng độc quyền cho các cơ sở sản xuất pha chế vô trùng đặc biệt có giấy phép phù hợp (MS licence holders).",
+  "Các cơ sở pha chế này sẽ chịu trách nhiệm lọc dịch tiêm và dán nhãn lại thành phẩm đặc biệt để chỉ định riêng cho đường tiêm dưới da.",
+  "Tất cả các nhà thuốc và cơ sở cấp phát khác đang nắm giữ lô thuốc 262068K phải thực hiện biệt trữ toàn bộ số tồn kho còn lại và trả về cho nhà cung ứng theo quy trình đã được phê duyệt.",
+  "Lô thuốc này tuyệt đối không được dùng cho đường tiêm tĩnh mạch; nếu bệnh nhân cần tiêm tĩnh mạch, cơ sở y tế phải sử dụng các sản phẩm bortezomib thay thế từ nhà sản xuất khác.",
+  "Cán bộ y tế được nhắc nhở phải kiểm tra cảm quan dung dịch trước khi pha chế theo Mục 6.6 của Tóm tắt đặc tính sản phẩm (SmPC), và phải hủy bỏ ngay dung dịch nếu quan sát thấy bất kỳ hiện tượng đổi màu hoặc tiểu phân lạ nào."
+ ],
+ "details_en": [
+  "The affected product is batch 262068K of Bortezomib STADA 2.5 mg/ml Solution for Injection (PL: 00240/0432, 1.4 mL vial, active ingredient bortezomib), with an expiry date of 02/2030 and first distributed on 13/11/2026.",
+  "A medical assessment conducted by Thornton & Ross Ltd established that the risk associated with subcutaneous administration is low, whereas a potentially significant risk associated with intravenous administration cannot be excluded.",
+  "To maintain product supply while mitigating patient risk, remaining stock of this batch will be supplied exclusively to licensed aseptic compounding unlicensed specials manufacturers (MS licence holders).",
+  "These specials manufacturers will filter the solution and re-label the resulting unlicensed product strictly for subcutaneous administration only.",
+  "All other pharmacies and dispensaries holding stock of batch 262068K must quarantine any remaining units and return them to their supplier via approved procedures.",
+  "Batch 262068K must strictly not be administered intravenously; if intravenous administration is required, alternative bortezomib products from other manufacturers must be procured.",
+  "Healthcare professionals are reminded to visually inspect the solution for particulate matter and discolouration prior to administration as mandated by Section 6.6 of the SmPC, discarding the vial immediately if any defect is observed."
+ ],
+ "affected_vi": "Thông báo tác động đến các nhà thuốc bệnh viện, nhà thuốc cộng đồng, phòng khám cấp phát thuốc, chuyên khoa huyết học - ung bướu, các cơ sở pha chế vô trùng đặc biệt và nhân viên y tế sử dụng dung dịch tiêm bortezomib tại Vương quốc Anh.",
+ "affected_en": "The notification impacts hospital and community pharmacies, dispensing general practices, haematology and oncology departments, licensed aseptic compounding specials manufacturers, and healthcare professionals administering bortezomib injections in the UK.",
+ "timeline": [
+  {
+   "date": "2026-11-13",
+   "event_vi": "Lô thuốc Bortezomib STADA số 262068K bắt đầu được phân phối lần đầu ra thị trường Anh.",
+   "event_en": "Bortezomib STADA batch 262068K was first distributed on the UK market."
+  },
+  {
+   "date": "2026-12-17",
+   "event_vi": "MHRA ban hành thông báo khiếm khuyết thuốc Cấp độ 4 mã EL(26)A/57 đối với lô thuốc 262068K.",
+   "event_en": "MHRA published Class 4 Medicines Defect Notification EL(26)A/57 for batch 262068K."
+  },
+  {
+   "date": "2030-02",
+   "event_vi": "Hạn sử dụng của lô thuốc Bortezomib STADA số 262068K.",
+   "event_en": "Expiry date of Bortezomib STADA batch 262068K."
+  }
+ ],
+ "implications_vi": [
+  "Rà soát danh mục thuốc tiêm Bortezomib do STADA hoặc Thornton & Ross sản xuất/cung ứng đang lưu hành hoặc nhập khẩu vào Việt Nam để phát hiện sớm các nguy cơ tương tự về tiểu phân nhìn thấy được.",
+  "Lưu ý phương thức xử lý rủi ro trong quản lý dược: khi xảy ra nguy cơ thiếu hụt thuốc điều trị ung thư nghiêm trọng, cơ quan quản lý có thể cho phép lọc lại qua cơ sở pha chế vô trùng và giới hạn đường dùng (chỉ tiêm dưới da) thay vì đình chỉ lưu hành toàn diện.",
+  "Đội ngũ QA/QC cần theo dõi sát sao dữ liệu kiểm nghiệm độ ổn định dài hạn đối với các chỉ tiêu cảm quan và tiểu phân cơ học của chế phẩm dung dịch tiêm vô trùng.",
+  "Tăng cường khuyến cáo tại cơ sở y tế về việc tuân thủ quy trình kiểm tra cảm quan dung dịch thuốc tiêm trước khi thực hiện y lệnh tiêm truyền cho bệnh nhân theo đúng hướng dẫn sử dụng/SmPC."
+ ],
+ "implications_en": [
+  "Review local regulatory and inventory records for imported or distributed Bortezomib injection batches from Thornton & Ross Ltd / STADA to assess potential risks regarding visible foreign particulate matter.",
+  "Observe the risk-based regulatory precedent: during critical oncology medicine shortages, competent authorities may utilize specialized aseptic re-filtration and restrict the administration route (subcutaneous only) as a supply-preserving alternative to a total recall.",
+  "Prompt QA/QC departments to rigorously scrutinize ongoing long-term stability study data for visible particles and appearance in parenteral liquid dosage forms.",
+  "Reiterate guidance to clinical staff on mandatory visual inspection of all parenteral solutions for discoloration and foreign matter prior to preparation and administration in alignment with SmPC section 6.6."
+ ],
+ "source_excerpt": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57 Thornton & Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K. Due to a shortage of product on the market, this batch will remain available to aseptic unlicensed manufacturers only. From: Medicines and Healthcare products Regulatory Agency Published: 17 December 2026 Message type: Medicines recall/notification Medical specialty: Dispensing GP practices , Haematology and oncology and Pharmacy Issued: 17 December 2026 DMRC reference number DMRC-41743963 Marketing Authorisation Holder Thornton & Ross Ltd (trading as STADA) Medicine Details Bortezomib STADA 2.5 mg/ml Solution for Injection PL: 00240/0432 Active ingredient: bortezomib SNOMED code: 37476411000001108 GTIN: 5011309008418 Affected Lot Batch Numbers Skip past table 1 Batch No. Expiry Date Pack Size First Distributed 262068K 02/2030 1.4 mL vial 13/11/2026 Background Thornton & Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K. The particles were identified during routine stability testing and no reports of harm have been received due to this defect. Due to a critical shortage of product on the market, this batch will remain available to aseptic unlicensed manufacturers only. The Thornton & Ross Ltd Medical assessment considers the risk associated with subcutaneous administration low, while a potentially significant risk associated with intravenous administration cannot be excluded. Out of an abundance of caution further distribution of this batch will only be supplied to aseptic compounding unlicensed specials manufacturers who will filter the solution and label the unlicensed product for subcutaneous administration only. Other dispensaries with this product will be asked to return the stock and purchase the ready to use solution from the unlicensed manufacturers. Bortezomib treatment must be initiated under supervision of a physician experienced in the treatment of cancer patients, however bortezomib may be administered by a healthcare professional experienced in use of chemotherapeutic agents. Bortezomib must be prepared by a healthcare professional (see section 6.6 of the Summary of Product Characteristics ). Advice for Healthcare Professionals Bortezomib STADA 2.5 mg/ml …"
+}

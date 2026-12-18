@@ -1,0 +1,47 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), thông qua Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), tích cực tham gia vào các sáng kiến hòa hợp và hội tụ quy định quốc tế nhằm căn chỉnh các yêu cầu kỹ thuật cho việc phát triển và lưu hành dược phẩm. Văn bản này tổng hợp các tổ chức đa phương chính mà FDA/CBER tham gia để thúc đẩy tiêu chuẩn toàn cầu về chất lượng, an toàn và hiệu quả.",
+ "background_en": "The U.S. Food and Drug Administration (FDA), through the Center for Biologics Evaluation and Research (CBER), actively engages in international regulatory harmonization and convergence initiatives to align technical requirements for the development and marketing of pharmaceutical products. This document outlines the key multilateral organizations in which FDA/CBER participates to promote global standards for quality, safety, and effectiveness.",
+ "details_vi": [
+  "Hòa hợp quy định là quá trình các cơ quan quản lý căn chỉnh các yêu cầu kỹ thuật để đảm bảo sản phẩm đáp ứng các tiêu chuẩn toàn cầu về chất lượng và an toàn, trong khi hội tụ quy định là việc các nước làm cho tiêu chuẩn và thực tiễn trở nên tương đồng hơn.",
+  "Tại Hội đồng Quốc tế về Hòa hợp (ICH), FDA đóng vai trò là một trong ba cơ quan quản lý sáng lập, tham gia xây dựng các hướng dẫn khoa học và kỹ thuật hài hòa về chất lượng, an toàn, hiệu quả và các chủ đề xuyên suốt như MedDRA và tiêu chuẩn dữ liệu điện tử.",
+  "Chương trình Quản lý Dược phẩm Quốc tế (IPRP) là nền tảng quy tụ khoảng 26 cơ quan quản lý quốc gia và khu vực dành riêng cho các cơ quan quản lý để chia sẻ thông tin, thúc đẩy cách tiếp cận hội tụ và hỗ trợ việc áp dụng các hướng dẫn ICH.",
+  "Liên minh các Cơ quan Quản lý Dược phẩm Quốc tế (ICMRA) quy tụ người đứng đầu các cơ quan quản lý dược phẩm toàn cầu để cung cấp lãnh đạo chiến lược về các thách thức y tế công cộng; CBER tham gia các nhóm công tác về Bệnh hiếm, Đánh giá và Đánh giá Hợp tác Toàn cầu (GRACE) và Reliance.",
+  "Ủy ban Chỉ đạo Hòa hợp Quy định Diễn đàn Hợp tác Kinh tế Châu Á - Thái Bình Dương (APEC RHSC) thúc đẩy sự hội tụ quy định trong khu vực đến năm 2030, với các Trung tâm Xuất sắc về Khoa học Quy định (CoE) và các ưu tiên như Liệu pháp Tiên tiến, Dược sinh học và Tiêu chuẩn Dữ liệu Điện tử.",
+  "Hệ thống Hợp tác Thanh tra Dược phẩm (PIC/S) là thỏa thuận hợp tác không ràng buộc nhằm dẫn dắt việc phát triển các tiêu chuẩn Thực hành Sản xuất Tốt (GMP) hài hòa và hệ thống chất lượng của các cơ quan thanh tra với 57 cơ quan tham gia."
+ ],
+ "details_en": [
+  "Regulatory harmonization is the process where regulatory authorities align technical requirements to ensure products meet global standards for quality and safety, while regulatory convergence is the process where authorities make standards and practices more similar over time.",
+  "At the International Council for Harmonisation (ICH), the FDA acts as a founding regulatory member, participating in working groups to develop harmonized scientific and technical guidelines on safety, efficacy, quality, and cross-cutting topics such as MedDRA and electronic data standards.",
+  "The International Pharmaceutical Regulators Programme (IPRP) unites approximately 26 national and regional regulatory authorities exclusively for regulators to share information, foster convergence approaches, and support the implementation of ICH guidelines.",
+  "The International Coalition of Medicines Regulatory Authorities (ICMRA) brings together heads of global medicines regulatory authorities to provide strategic leadership on public health challenges; CBER contributes to working groups on Rare Diseases, Global Regulatory Assessment and Collaborative Evaluation (GRACE), and Reliance.",
+  "The Asia-Pacific Economic Cooperation Regulatory Harmonization Steering Committee (APEC RHSC) promotes regional regulatory convergence by 2030 through Centers of Excellence (CoE) for Regulatory Science and priority areas such as Advanced Therapy, Biotherapeutic Products, and Electronic Data Standards.",
+  "The Pharmaceutical Inspection Co-operation Scheme (PIC/S) is a non-binding cooperative arrangement leading the international development of harmonized Good Manufacturing Practice (GMP) standards and inspectorate quality systems, currently comprising 57 participating authorities."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà phát triển sản phẩm sinh học và vaccine, các cơ quan quản lý dược phẩm và các nhà sản xuất áp dụng tiêu chuẩn GMP quốc tế.",
+ "affected_en": "Pharmaceutical companies, developers of biological products and vaccines, regulatory authorities, and manufacturers implementing international GMP standards.",
+ "timeline": [
+  {
+   "date": "2011",
+   "event_vi": "FDA gia nhập Hệ thống Hợp tác Thanh tra Dược phẩm (PIC/S) với tư cách là thành viên.",
+   "event_en": "FDA joined PIC/S as a member."
+  },
+  {
+   "date": "2030",
+   "event_vi": "Mục tiêu đạt được sự hội tụ quy định lớn hơn trong khu vực APEC theo tầm nhìn của APEC RHSC.",
+   "event_en": "Target to achieve greater regulatory convergence across APEC economies under the RHSC vision."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc tại Việt Nam cần theo dõi sát các hướng dẫn kỹ thuật mới nhất từ ICH để chuẩn bị hồ sơ CMC, an toàn và hiệu quả phù hợp với chuẩn mực quốc tế.",
+  "Việc áp dụng các tiêu chuẩn GMP theo định hướng PIC/S giúp đơn giản hóa quy trình đánh giá và tương thích với các nguyên tắc thanh tra quốc tế.",
+  "Cần cập nhật các tiêu chuẩn về từ điển y vựng (MedDRA) và định dạng dữ liệu điện tử trong các hồ sơ nộp cơ quan quản lý.",
+  "Tận dụng các thông tin và lộ trình hội tụ từ APEC RHSC và IPRP để hiểu rõ hơn xu hướng tham chiếu và chia sẻ thông tin giữa các cơ quan quản lý."
+ ],
+ "implications_en": [
+  "Drug registration applicants in Vietnam should closely monitor the latest technical guidelines from ICH to prepare CMC, safety, and efficacy documentation aligned with international standards.",
+  "The application of GMP standards guided by PIC/S principles helps streamline evaluation processes and aligns with international inspection frameworks.",
+  "Applicants need to stay updated on MedDRA terminology standards and electronic data formats in regulatory submissions.",
+  "Leverage information and convergence roadmaps from APEC RHSC and IPRP to better understand reliance trends and information-sharing practices among regulatory agencies."
+ ],
+ "source_excerpt": "‘Regulatory harmonization’ is a process whereby regulatory authorities align technical requirements for the development and marketing of pharmaceutical products. One objective is to ensure that products consistently meet accepted global standards for quality and safety worldwide. ‘Regulatory convergence’ is a process whereby regulatory authorities in different countries or regions align their standards, technical requirements, and practices to become more similar over time. It does not necessarily represent the harmonization of laws and regulations, but increased alignment of technical requirements facilitates greater regulatory cooperation, including potential for countries to use reliance pathways to leverage the assessment work of another trusted regulatory authority for making regulatory decisions. CBER engages in a range of harmonization and convergence initiatives to support global development efforts and enhance adoption of FDA standards internationally for quality, safety, and effectiveness of pharmaceutical products. International Council for Harmonisation (ICH) The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) is a global initiative where regulators and industry work together to develop harmonized scientific and technical guidelines so drugs and biological products can be developed, licensed, and maintained on the market in the most resource-efficient manner. This global collaboration has produced many guidelines on safety, efficacy, quality, and cross-cutting topics, including electronic data standards for regulatory submissions. As part of its multidisciplinary scope, ICH also manages and continuously updates MedDRA (Medical Dictionary for Regulatory Activities), which provides standardized, clinically validated medical terminology that is available in 27 languages. FDA promotes global harmonization of technical requirements, where possible, to advance: Standardization of regulatory submissions and streamlining regulatory review processes Promoting innovation and accelerating patient access to new medicines Reducing patient burden by preventing unnecessary duplication of clinical trials and post-market clinical evaluations Increasing efficiency and decreasing cost by reducing unnecessary animal testing while ensuring that high standards for product safety and effectiveness are maintained As one of the three regulatory authorities that are founding members of ICH, FDA actively …"
+}

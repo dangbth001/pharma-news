@@ -1,0 +1,34 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành một dự thảo hướng dẫn mới có phạm vi rộng về thử nghiệm độ ổn định dược phẩm và dán nhãn. Tài liệu này nhằm cập nhật các yêu cầu tuân thủ hiện hành cho ngành công nghiệp dược phẩm.",
+ "background_en": "The US Food and Drug Administration (FDA) has issued a wide-ranging draft guidance on drug stability testing and labeling. This document aims to update current compliance requirements for the pharmaceutical industry.",
+ "details_vi": [
+  "FDA đã phát hành một dự thảo hướng dẫn có phạm vi rộng tập trung vào thử nghiệm độ ổn định của thuốc và dược chất, kèm theo một phần cụ thể về các tuyên bố trên nhãn sản phẩm.",
+  "Bên cạnh đó, FDA cũng đưa ra các cảnh báo (cites) đối với các công ty sản xuất thuốc không kê đơn (OTC) và thiết bị làm đẹp do vi phạm các vấn đề về CGMP.",
+  "Cụ thể, một nhà sản xuất thuốc OTC đã bị xử lý vì không tuân thủ các yêu cầu về Current Good Manufacturing Practice (CGMP), bao gồm việc thiếu sót trong quy trình xử lý có trách nhiệm đối với nguy cơ ô nhiễm kháng khuẩn tiềm ẩn.",
+  "Ngoài các vi phạm về CGMP, cơ quan quản lý cũng xử lý một nhà sản xuất thiết bị do tiếp thị các sản phẩm với các mục đích sử dụng chưa được các chuyên gia đánh giá của cơ quan này thẩm định."
+ ],
+ "details_en": [
+  "The FDA has issued a wide-ranging draft guidance focusing on drug and drug substance stability testing, along with a specific section addressing product labeling claims.",
+  "Additionally, the FDA cited over-the-counter (OTC) drug and beauty device firms for CGMP compliance issues.",
+  "Specifically, an OTC drugmaker was cited for failing to comply with current good manufacturing practice (CGMP) requirements, which included the responsible handling of potential antimicrobial contamination.",
+  "In addition to CGMP violations, the agency cited a device maker for marketing products for uses that had not been evaluated by its reviewers."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất thuốc không kê đơn (OTC), nhà sản xuất dược chất và dược phẩm, cũng như các công ty thiết bị liên quan.",
+ "affected_en": "Over-the-counter (OTC) drug manufacturers, drug substance and drug product makers, as well as related device companies.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "FDA phát hành dự thảo hướng dẫn về thử nghiệm độ ổn định và nhãn thuốc, đồng thời công bố các cảnh báo vi phạm CGMP.",
+   "event_en": "The FDA issued a draft guidance on drug stability testing and labeling, and cited firms for CGMP violations."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất thuốc OTC cần rà soát lại hệ thống CGMP, đặc biệt là quy trình kiểm soát ô nhiễm kháng khuẩn.",
+  "Cần theo dõi sát sao nội dung chi tiết của dự thảo hướng dẫn thử nghiệm độ ổn định và nhãn thuốc mới của FDA để chuẩn bị tuân thủ."
+ ],
+ "implications_en": [
+  "OTC drug manufacturers should review their CGMP systems, particularly regarding antimicrobial contamination control procedures.",
+  "Regulatory affairs professionals should closely monitor the details of the FDA's new draft guidance on stability testing and drug labeling for future compliance."
+ ],
+ "source_excerpt": "17 Dec 2026 FDA cites OTC drug, beauty device firms for CGMP issues, unauthorized marketing The US Food and Drug Administration (FDA) has cited an over-the-counter (OTC) drugmaker for failing to comply with current good manufacturing practice (CGMP) requirements, including the responsible handling of potential antimicrobial contamination. In addition to CGMP violations, the agency cited a device maker for marketing products for uses not evaluated by its reviewers. Regulatory News"
+}

@@ -1,0 +1,36 @@
+{
+ "background_vi": "CBER thuộc FDA quản lý chặt chẽ các xét nghiệm bệnh truyền nhiễm để đảm bảo an toàn cho nguồn cung cấp máu, mô và tế bào. Trang thông tin này được cập nhật nhằm cung cấp cho các nhà sản xuất chế phẩm sinh học cái nhìn tổng quan về các phương pháp chẩn đoán đã được phê duyệt.",
+ "background_en": "The FDA's CBER regulates infectious disease tests to ensure the safety of blood, tissue, and cellular product supplies. This information page is maintained to provide manufacturers of biological products with an overview of approved diagnostic methods.",
+ "details_vi": [
+  "Danh mục các xét nghiệm bệnh truyền nhiễm do CBER quản lý bao gồm nhiều loại tác nhân gây bệnh nghiêm trọng như HIV-1, HIV-1/2, viêm gan B, viêm gan C, và virus West Nile.",
+  "Trang thông tin cung cấp danh sách cụ thể các bộ xét nghiệm như Elecsys Chagas, Procleix Babesia Assay, Procleix Ultrio Elite Assay, và các xét nghiệm virus Zika.",
+  "Đối với các cơ sở sản xuất chế phẩm sinh học, hệ thống này hỗ trợ truy xuất tài liệu kỹ thuật đi kèm cho từng loại xét nghiệm.",
+  "Trang web tích hợp các liên kết trực tiếp đến danh sách đầy đủ các xét nghiệm sàng lọc người hiến tặng và quy định về kiểm tra tác nhân truyền nhiễm đối với các sản phẩm HCT/P (Human Cells, Tissues, and Cellular and Tissue Based Products)."
+ ],
+ "details_en": [
+  "The list of infectious disease tests regulated by CBER includes assays for serious pathogens such as HIV-1, HIV-1/2, Hepatitis B, Hepatitis C, and West Nile Virus.",
+  "The page provides specific details on diagnostic kits including Elecsys Chagas, Procleix Babesia Assay, Procleix Ultrio Elite Assay, and Zika virus assays.",
+  "For manufacturers of biological products, the system facilitates access to supporting technical documentation for each specific test.",
+  "The page incorporates direct links to the comprehensive list of donor screening assays and regulatory requirements regarding the testing of communicable disease agents for HCT/P products."
+ ],
+ "affected_vi": "Các nhà sản xuất chế phẩm sinh học, cơ sở thu gom máu, ngân hàng mô và các đơn vị phát triển thiết bị chẩn đoán in vitro (IVD) liên quan đến sàng lọc người hiến tặng.",
+ "affected_en": "Manufacturers of biological products, blood collection facilities, tissue banks, and entities developing in vitro diagnostic (IVD) devices related to donor screening.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "Cập nhật thông tin trên trang quản lý xét nghiệm bệnh truyền nhiễm của FDA.",
+   "event_en": "Update of information on the FDA's infectious disease tests management page."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị làm đăng ký thuốc tại Việt Nam nên tham khảo danh sách này khi đánh giá các tiêu chuẩn an toàn cho sản phẩm sinh học nhập khẩu có liên quan đến máu hoặc huyết tương.",
+  "Cần theo dõi các cập nhật trên trang của CBER để nắm bắt các thay đổi trong tiêu chuẩn kỹ thuật đối với xét nghiệm sàng lọc tác nhân truyền nhiễm được FDA công nhận.",
+  "Sử dụng thông tin làm cơ sở đối chiếu khi xây dựng hồ sơ kỹ thuật (dossier) cho các sản phẩm liên quan đến sàng lọc virus."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals in Vietnam should refer to this list when evaluating safety standards for imported biological products involving blood or plasma.",
+  "Monitor updates on the CBER page to stay informed of changes in technical standards for FDA-recognized infectious disease screening assays.",
+  "Use this information as a benchmark when compiling technical dossiers for products related to viral screening."
+ ],
+ "source_excerpt": "The following products are regulated as Infectious Disease Tests: Infectious Disease Tests with Supporting Documents Elecsys Chagas Hepatitis B Hepatitis C HIV-1 HIV-1/2 Human T-Lymphotropic Virus Types I & II Malaria Procleix Babesia Assay Procleix Ultrio Elite Assay Procleix West Nile Virus assay Procleix UltrioPlex W Assay Trypanosoma cruzi (T. cruzi) (Anti-T. cruzi Assay) West Nile Virus (WNV) Zika Related Information Complete List of Donor Screening Assays for Infectious Agents and HIV Diagnostic Assays Testing Human Cells, Tissues, and Cellular and Tissue Based Product (HCT/P) Donors for Relevant Communicable Disease Agents and Diseases"
+}

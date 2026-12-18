@@ -1,0 +1,47 @@
+{
+ "background_vi": "Trong nghiên cứu lâm sàng, việc thu thập mẫu sinh học truyền thống thường đòi hỏi thể tích lớn và can thiệp xâm lấn tại điểm nghiên cứu, gây bất tiện hoặc rào cản cho người tham gia. Để giải quyết vấn đề này, FDA phối hợp với Viện Chính sách Y tế Duke-Margolis tổ chức hội thảo khoa học nhằm khám phá các phương pháp tiếp cận lấy mẫu tập trung vào bệnh nhân (PCS), đặc biệt là kỹ thuật vi lấy mẫu (microsampling).",
+ "background_en": "In clinical research, conventional biological sample collection often requires large sample volumes and invasive procedures at trial sites, posing challenges and burdens for participants. To address this issue, the US FDA, in collaboration with the Duke-Margolis Institute for Health Policy, is hosting a public workshop to explore patient-centric sampling (PCS) approaches, with an emphasis on microsampling techniques.",
+ "details_vi": [
+  "Hội thảo công khai theo hình thức kết hợp (trực tiếp và trực tuyến) mang tên 'Lấy mẫu tập trung vào bệnh nhân trong thử nghiệm lâm sàng: Thách thức, cơ hội và các bước thực hành tiếp theo' sẽ diễn ra vào ngày 09/02/2027 từ 9:00 đến 16:15 ET tại National Press Club, Washington, DC.",
+  "Mục tiêu cốt lõi của các phương pháp tiếp cận PCS là đặt nhu cầu, sở thích và hoàn cảnh của người tham gia thử nghiệm vào trung tâm của hoạt động thu thập mẫu sinh học, đồng thời vẫn phải duy trì chất lượng và độ tin cậy của mẫu phục vụ nghiên cứu lâm sàng.",
+  "Các cuộc thảo luận sẽ tập trung sâu vào giải pháp vi lấy mẫu (microsampling - thu thập thể tích nhỏ mẫu sinh học) và ứng dụng kỹ thuật này trong đánh giá dược động học (PK) nhằm đo lường nồng độ thuốc theo thời gian.",
+  "Các phương pháp PCS có thể giúp giảm thể tích lấy mẫu, cung cấp các phương thức thu thập ít xâm lấn hơn, hoặc cho phép thu thập mẫu tại nhà và các địa điểm thuận tiện khác khi có sự hỗ trợ phù hợp.",
+  "Thông qua các tình huống thực tế và thảo luận, hội thảo sẽ xem xét cách tích hợp PCS vào thiết kế thử nghiệm lâm sàng, bao gồm hỗ trợ người tham gia, thẩm định phương pháp phân tích (analytical validation), quy trình xử lý và vận chuyển mẫu, cũng như quy trình làm việc tại điểm nghiên cứu và phòng xét nghiệm.",
+  "Hội thảo cũng phân tích các cân nhắc pháp lý đối với việc sử dụng dữ liệu thu được từ PCS trong quá trình phát triển thuốc. Việc xem xét thiết bị và xét nghiệm chỉ giới hạn trong bối cảnh nghiên cứu lâm sàng này; việc cấp phép thiết bị hoặc xét nghiệm cho mục đích chẩn đoán nằm ngoài phạm vi hội thảo.",
+  "Sự kiện mở cửa miễn phí cho công chúng nhưng yêu cầu đăng ký trước cho cả hai hình thức tham gia trực tiếp và trực tuyến."
+ ],
+ "details_en": [
+  "The hybrid public workshop titled 'Patient-Centric Sampling in Clinical Trials: Challenges, Opportunities, and Practical Next Steps' will be held on February 9, 2027, from 9:00 a.m. to 4:15 p.m. ET at the National Press Club, Washington, DC.",
+  "The core objective of PCS approaches is to place trial participants' needs, preferences, and circumstances at the center of biological sample collection while maintaining sample quality and reliability required for clinical research.",
+  "Discussions will emphasize microsampling (the collection of small volumes of biological samples) and its application to pharmacokinetic (PK) assessments, which measure drug concentrations over time.",
+  "PCS approaches may reduce collection volumes, offer less invasive methods, or enable sample collection at home or in other convenient settings with appropriate assistance.",
+  "Through case studies and discussions, participants will explore how to integrate PCS approaches into trial design, covering participant preferences, analytical validation, sample handling and transport, and site and laboratory workflows.",
+  "The workshop will also cover regulatory considerations for using PCS-derived data in drug development. Device and assay considerations will be discussed strictly within this clinical research context, while authorizations for diagnostic use remain outside the scope.",
+  "The workshop is free to attend, but prior registration is mandatory for both in-person and virtual attendees."
+ ],
+ "affected_vi": "Các đơn vị tài trợ thử nghiệm lâm sàng, tổ chức nghiên cứu theo hợp đồng (CRO), phòng xét nghiệm phân tích sinh học và các nhà phát triển thuốc quan tâm đến việc ứng dụng vi lấy mẫu hoặc thu thập mẫu phân tán trong thử nghiệm lâm sàng.",
+ "affected_en": "Clinical trial sponsors, contract research organizations (CROs), bioanalytical laboratories, and drug developers interested in implementing microsampling or decentralized sample collection in clinical trials.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "FDA công bố thông tin tổ chức hội thảo khoa học kết hợp cùng Viện Duke-Margolis.",
+   "event_en": "FDA announces the hybrid public workshop co-hosted with the Duke-Margolis Institute."
+  },
+  {
+   "date": "2027-02-09",
+   "event_vi": "Diễn ra hội thảo từ 9:00 đến 16:15 ET tại Washington, DC và qua nền tảng trực tuyến.",
+   "event_en": "Workshop takes place from 9:00 a.m. to 4:15 p.m. ET in Washington, DC, and online."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi các thảo luận và tài liệu từ hội thảo để nắm bắt xu hướng chấp thuận của FDA đối với dữ liệu PK thu thập qua vi lấy mẫu hoặc lấy mẫu tại nhà.",
+  "Bộ phận phát triển lâm sàng và thử nghiệm tương đương sinh học (BE) có thể nghiên cứu tính khả thi của phương pháp vi lấy mẫu để giảm gánh nặng lấy máu cho người tình nguyện, đặc biệt trên các đối tượng đặc biệt.",
+  "Lưu ý các yêu cầu về thẩm định phân tích sinh học (bioanalytical validation) và bảo quản/vận chuyển mẫu nếu doanh nghiệp dự định áp dụng phương pháp lấy mẫu phân tán trong đề cương nghiên cứu tương lai."
+ ],
+ "implications_en": [
+  "Monitor workshop proceedings and materials to understand FDA's perspective on the acceptability of PK data obtained via microsampling or home sampling.",
+  "Clinical development and bioequivalence (BE) teams may evaluate the feasibility of microsampling to minimize blood drawing burdens on study subjects, especially in vulnerable populations.",
+  "Take note of bioanalytical validation and sample transport/handling requirements if planning to incorporate decentralized sampling methods into future study protocols."
+ ],
+ "source_excerpt": "Date: February 9, 2027 Time: 9:00 a.m. - 4:15 p.m. ET Location: Event Location National Press Club Hybrid 529 14th Street NW Washington , DC 20045 United States Register for In Person Register for Virtual About This Event On February 9, 2027, the US. Food and Drug Administration (FDA), in collaboration with the Duke-Margolis Institute for Health Policy, will host a hybrid public workshop entitled “Patient-Centric Sampling in Clinical Trials: Challenges, Opportunities, and Practical Next Steps.” This one-day meeting will explore patient-centric sampling (PCS) approaches to study participants’ needs and preferences through options such as smaller sample volumes, less invasive collection, and collection in convenient settings. Discussions will emphasize microsampling (the collection of small volumes of biological samples) and its application to pharmacokinetic assessments, which measure drug concentrations over time. PCS approaches aim to place participants’ needs, preferences, and circumstances at the center of biological sample collection, while maintaining the sample quality and reliability needed for clinical research. These approaches may reduce collection volumes, offer less invasive methods, or allow collection at home or in other convenient settings, with appropriate assistance. Their value depends on how well they meet the needs of participants and the scientific requirements of a particular study. Through case studies and discussion, workshop participants will explore how to integrate PCS approaches into trial design. Topics will include trial participant preferences and support, analytical validation, sample handling and transport, site and laboratory workflows, and regulatory considerations for using the resulting data in drug development. Device and assay considerations will be discussed in this clinical research context; authorization of devices or assays for diagnostic use is outside the workshop’s scope. Workshop Objectives Gain a clear understanding of where PCS approaches may be useful Learn key considerations for incorporating PCS approaches into a study Discuss lessons learned from PCS implementation experience Identify near-term opportunities and longer-term evidence and implementation needs that could support appropriate use of PCS in clinical trials Meeting Information The workshop is free to attend; however, registration is required for both in-person and virtual attendance. For those who wish to attend in person, the workshop will …"
+}
