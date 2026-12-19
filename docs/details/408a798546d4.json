@@ -1,0 +1,38 @@
+{
+ "background_vi": "FDA công bố phân tích cảnh quan về các hồ sơ nộp có chứa công nghệ y tế kỹ thuật số (DHT) tại CDER, cùng với việc sửa đổi các biểu mẫu quản lý. Việc này nhằm thực hiện các cam kết theo Chương trình PDUFA VII nhằm theo dõi dữ liệu thu thập từ xa từ người tham gia thử nghiệm lâm sàng.",
+ "background_en": "FDA published a landscape analysis of Digital Health Technologies (DHTs) submissions received by CDER alongside revisions to regulatory forms. This is to fulfill PDUFA VII commitments aimed at tracking remotely collected data from clinical trial participants.",
+ "details_vi": [
+  "FDA đã công bố một phân tích cảnh quan về các hồ sơ nộp có chứa DHT nhận được bởi CDER và phát hành các ấn phẩm mới liên quan đến ba dự án minh họa DHT đã hoàn thành.",
+  "Các công nghệ y tế kỹ thuật số (DHT) bao gồm cảm biến điện tử, nền tảng điện toán và công nghệ thông tin, cho phép thu thập dữ liệu lâm sàng trực tiếp từ bệnh nhân tại nhà hoặc các địa điểm từ xa.",
+  "Để hỗ trợ các yêu cầu theo dõi hồ sơ liên quan đến DHT của PDUFA VII, FDA đã sửa đổi Biểu mẫu 356h (Đơn xin tiếp thị thuốc mới hoặc thuốc mới rút gọn, hoặc sinh phẩm) và Biểu mẫu 1571 (Đơn xin thử nghiệm thuốc mới - IND).",
+  "Trong mục tương ứng của biểu mẫu, các nhà tài trợ phải chọn 'Yes' nếu hồ sơ chứa hoặc đề xuất thu thập dữ liệu lâm sàng có được từ xa bằng cách sử dụng DHT, bao gồm cảm biến đeo được, cảm biến môi trường hoặc ứng dụng di động.",
+  "Nhà tài trợ cũng nên chỉ định rõ trong thư xin nộp hồ sơ (cover letter) nếu hồ sơ có chứa hoặc đề xuất thu thập dữ liệu lâm sàng thu thập từ xa bằng DHT."
+ ],
+ "details_en": [
+  "FDA published a landscape analysis of DHT submissions received by CDER and released new publications regarding three completed DHT demonstration projects.",
+  "Digital health technologies (DHTs) include electronic sensors, computing platforms, and IT, enabling the collection of clinical data directly from patients at home or remote locations.",
+  "To support PDUFA VII requirements to track DHT-related submissions, FDA has revised Form 356h (Application to Market a New or Abbreviated New Drug or Biologic for Human Use) and Form 1571 (Investigational New Drug Application - IND).",
+  "Sponsors must select 'Yes' in the respective form section if the submission contains or proposes to collect clinical data acquired remotely using a DHT, such as wearable sensors, environmental sensors, or mobile applications.",
+  "Sponsors should also explicitly indicate in the submission cover letter if a submission contains or proposes to collect clinical data acquired remotely from trial participants using a DHT."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà tài trợ thử nghiệm lâm sàng và tổ chức nghiên cứu thực hiện phát triển sản phẩm thuốc hoặc sinh phẩm có sử dụng dữ liệu thu thập từ xa qua các thiết bị y tế kỹ thuật số tại thị trường Hoa Kỳ.",
+ "affected_en": "Pharmaceutical companies, clinical trial sponsors, and research organizations developing drug or biological products utilizing remotely collected data via digital health technologies in the U.S. market.",
+ "timeline": [
+  {
+   "date": "2026-12-19",
+   "event_vi": "FDA công bố phân tích cảnh quan về các hồ sơ nộp chứa DHT và cập nhật các biểu mẫu liên quan.",
+   "event_en": "FDA published a landscape analysis of DHT submissions and updated related forms."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp nộp hồ sơ IND hoặc NDA/BLA/ANDA lên FDA cần rà soát quy trình thử nghiệm lâm sàng để xác định việc sử dụng thiết bị DHT thu thập dữ liệu từ xa.",
+  "Cần đảm bảo điền chính xác mục liên quan đến dữ liệu DHT trên Biểu mẫu FDA 356h và Biểu mẫu FDA 1571, đồng thời nêu rõ trong thư xin nộp hồ sơ (cover letter).",
+  "Theo dõi sát các hướng dẫn khung (Framework) tiếp theo của FDA về việc sử dụng DHT trong phát triển sản phẩm dược phẩm và sinh phẩm."
+ ],
+ "implications_en": [
+  "Companies submitting IND, NDA, BLA, or ANDA to the FDA should review clinical trial protocols to identify the use of DHT devices for remote data collection.",
+  "Ensure accurate completion of the DHT-related section on FDA Form 356h and FDA Form 1571, and explicitly state this information in the submission cover letter.",
+  "Closely monitor upcoming FDA framework guidelines on the use of DHTs in drug and biological product development."
+ ],
+ "source_excerpt": "Reset Form Export Data Import Data Next Page DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration APPLICATION TO MARKET A NEW OR ABBREVIATED NEW DRUG OR BIOLOGIC FOR HUMAN USE (Title 21, Code of Federal Regulations, Parts 314 & 601) Form FDA 356h (10/26) (PREVIOUS EDITION OBSOLETE) PSC Publishing Services (301) 443-6740 EF Form Approved: OMB No. 0910-0001 Expiration Date: 07/31/2027 See PRA Statement on page 4 1. Date of Submission (mm/dd/yyyy) APPLICANT INFORMATION 2. Name of Applicant 3. Telephone Number (Include country code if applicable and area code) 4. Facsimile (FAX) Number (Include country code if applicable and area code) 5. Applicant Address Address 1 (Street address, P.O. box, company name c/o) Address 2 (Apartment, suite, unit, building, floor, etc.) City State/Province/Region Country ZIP or Postal Code Email Address Applicant DUNS U.S. License Number if previously issued 6. Authorized U.S. Agent (Required for non-U.S. applicants) U.S. Agent Company First Name Middle Last Name Title Address 1 (Street address, P.O. box, company name c/o) Address 2 (Apartment, suite, unit, building, floor, etc.) City State ZIP Code Telephone Number (Include area code) FAX Number (Include area code) Email Address U.S. Agent DUNS PRODUCT DESCRIPTION 7. NDA, ANDA, or BLA Application Number 8. Supplement Number (If applicable) 9. Established Name (e.g., proper name, USP/USAN name) 10. Proprietary Name (Trade Name) (If any) 11. Chemical/Biochemical/Blood Product Name (If any) 12. Dosage Form 13. Strengths 14. Route of Administration 15A. Proposed Indication for Use Is this indication for a rare disease (prevalence <200,000 in U.S.)? Yes No Does this product have an FDA Orphan Designation for this indication? Yes No If yes, provide the Orphan Designation number for this indication: DRU-YYYY- 15B. Primary SNOMED CT Indication Term 15C. Secondary SNOMED CT Indication Term(s) Continuation Page for #15 Page 1 of Reset Form Export Data Import Data Previous Page Next Page APPLICATION INFORMATION 16. Application Type (Select one) New Drug Application (NDA) Abbreviated New Drug Application (ANDA) Biologics License Application (BLA) 17. If an NDA, identify the type 505(b)(1) 505(b)(2) 18. If a BLA, identify the type 351(a) 351(k) 19. If a 351(k), identify the biological reference product that is the basis for the submission. Name of Reference Product: Reference Product BLA Holder: Reference Product BLA Number: 20. If an ANDA, or 505(b)(2), identify the listed …"
+}

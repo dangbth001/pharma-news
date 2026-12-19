@@ -1,0 +1,73 @@
+{
+ "background_vi": "Kể từ khi bệnh đậu mùa (Variola virus) được thanh toán toàn cầu vào năm 1980, hai đợt tình trạng khẩn cấp về sức khỏe cộng đồng quốc tế (PHEIC) do virus mpox gây ra (nhánh clade IIb giai đoạn 2022-2023 và clade Ib giai đoạn 2024-2025) đã làm bùng phát trở lại nhu cầu cấp bách về phát triển vaccine phòng chi Orthopoxvirus. Hướng dẫn hiện hành của EU về vaccine virus vaccinia phòng bệnh đậu mùa (CPMP/1100/02) được xây dựng từ năm 2002 trong bối cảnh lo ngại khủng bố sinh học, chỉ tập trung vào vaccine sống thế hệ thứ hai có khả năng nhân bản. Kể từ đó, nhiều quan ngại an toàn đã thúc đẩy việc phát triển các chủng vaccine giảm độc lực thế hệ thứ ba, thứ tư (không hoặc nhân bản tối thiểu) cùng các công nghệ vaccine mới, đồng thời mpox cũng chứng minh khả năng lây truyền bền vững từ người sang người. Do đó, EMA cần một hướng dẫn hợp nhất và cập nhật để hỗ trợ phê duyệt các thế hệ vaccine mới.",
+ "background_en": "Following the eradication of smallpox in 1980, two Public Health Emergencies of International Concern (PHEIC) triggered by mpox (clade IIb in 2022-2023 and clade Ib in 2024-2025) have underscored the need for modernized orthopoxvirus vaccine development. The existing EU guideline (CPMP/1100/02) dates back to 2002 and was formulated under bioterrorism concerns, focusing solely on second-generation replication-competent vaccinia vaccines for smallpox. Since then, safety issues with replication-competent strains have spurred the creation of attenuated third- and fourth-generation non- or minimally replicating vaccines, as well as novel constructs, while mpox has established sustained human-to-human transmission. Consequently, EMA initiated this concept paper to establish an updated, consolidated regulatory framework addressing new technologies and broader orthopoxvirus indications.",
+ "details_vi": [
+  "Văn bản đề xuất xây dựng hướng dẫn hợp nhất bao quát các khía cạnh phát triển phi lâm sàng và lâm sàng đối với vaccine phòng ngừa bất kỳ tác nhân Orthopoxvirus nào có ý nghĩa y tế trên người. Các nội dung liên quan đến chất lượng (CMC) nằm ngoài phạm vi điều chỉnh của văn bản này.",
+  "Hướng dẫn sẽ thay thế hướng dẫn cũ ban hành năm 2002 (CPMP/1100/02) vốn chỉ giới hạn ở vaccine sống nhân bản thế hệ 2 phòng bệnh đậu mùa.",
+  "Phạm vi mầm bệnh được mở rộng đáng kể: không chỉ bao gồm Variola virus mà còn bao gồm mpox và các Orthopoxvirus có tiềm năng lây truyền từ động vật sang người (zoonotic) như cowpox, vaccinia, camelpox và buffalopox.",
+  "Phạm vi công nghệ vaccine bao gồm các vaccine dựa trên virus vaccinia không nhân bản hoặc nhân bản tối thiểu (thế hệ 3 và 4), các vaccine tiểu đơn vị (subunit vaccines) và các nền tảng công nghệ mới khác đang trong quá trình nghiên cứu phát triển.",
+  "Về cơ chế bảo vệ, tài liệu chỉ ra rằng các vaccine không nhân bản hiện nay không tạo ra vết tổn thương da sau tiêm ('take' lesion) - vốn từng được dùng làm dấu hiệu chỉ điểm hiệu lực ở thế hệ 1 và 2. Mặc dù kháng thể trung hòa, chức năng qua trung gian Fc và đáp ứng tế bào T đều tham gia bảo vệ, hiện vẫn chưa có tương quan bảo vệ miễn dịch (correlate of protection) được xác lập chính thức.",
+  "Do các đợt bùng phát Orthopoxvirus thường mang tính chất tản phát và gián đoạn, việc thực hiện các thử nghiệm hiệu lực lâm sàng trước cấp phép (pre-approval efficacy trials) thường không khả thi. Hướng dẫn mới sẽ cung cấp khung quy định chi tiết về việc sử dụng dữ liệu phi lâm sàng, mô hình thử thách trên động vật và phương pháp cầu nối miễn dịch (immunobridging) để suy diễn hiệu lực trên người.",
+  "Hướng dẫn cũng sẽ thảo luận về tính phản ứng chéo kháng nguyên (antigenic cross-reactivity) và tiềm năng bảo vệ chéo (cross-protection) của các vaccine mới đối với các virus khác nhau trong cùng chi Orthopoxvirus.",
+  "Tài liệu dự kiến sẽ bao gồm các cân nhắc chuyên biệt cho nghiên cứu lâm sàng trên trẻ em (paediatric considerations).",
+  "Về giai đoạn sau cấp phép, hướng dẫn sẽ đặt ra các yêu cầu giám sát tính bền vững của đáp ứng miễn dịch (durability of immune response) và việc thực hiện các nghiên cứu hiệu quả thực tế (vaccine effectiveness studies).",
+  "Quy trình xây dựng hướng dẫn do Nhóm Công tác Vaccine (VWP) và Đội Đặc nhiệm Khẩn cấp (ETF) chủ trì, phối hợp với các ban chuyên môn của EMA như PRAC, CHMP, PDCO, BWP và các bên liên quan bên ngoài."
+ ],
+ "details_en": [
+  "The concept paper proposes drafting a consolidated guideline covering specific non-clinical and clinical aspects for vaccines targeting any Orthopoxvirus infection of human relevance. Quality (CMC) aspects are formally excluded from this scope.",
+  "Once finalized, the guideline will supersede the 2002 'Note for guidance on the development of vaccinia virus-based vaccines against smallpox' (CPMP/1100/02).",
+  "The pathogen scope expands beyond Variola virus to include Monkeypox virus (mpox) and other zoonotic orthopoxviruses such as cowpox, vaccinia, camelpox, and buffalopox viruses.",
+  "The platform scope covers non- or minimally replicating vaccinia strains (third- and fourth-generation), subunit vaccines, and other emerging construct technologies currently in development.",
+  "Regarding mechanisms of protection, approved non- or minimally replicating vaccines do not induce the post-administration 'take' skin lesions used as efficacy indicators in first- and second-generation vaccines. While neutralizing antibodies, Fc-mediated functions, and T-cell immunity contribute to protection, no formal correlate of protection has been established.",
+  "Given the sporadic nature of orthopoxvirus outbreaks, pre-approval clinical efficacy trials are frequently not feasible. The upcoming guideline will define criteria for leveraging non-clinical data, translational animal models, and clinical immunobridging to infer efficacy in humans.",
+  "The document will address antigenic cross-reactivity and the potential for cross-protection against multiple orthopoxviruses when developing novel vaccine candidates.",
+  "Specific considerations regarding clinical development in paediatric populations will be incorporated.",
+  "Post-authorisation obligations will be outlined, focusing on evaluating the durability of immune responses and executing real-world vaccine effectiveness studies.",
+  "The drafting process will be undertaken by a joint group of VWP and ETF members, with anticipated adoption and publication planned for Q2 2027 following public consultation."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu, phát triển và sản xuất vaccine công nghệ sinh học; các đơn vị đăng ký lưu hành vaccine phòng bệnh đậu mùa, mpox và các bệnh do virus họ đậu (Orthopoxvirus); cơ quan quản lý và các nhóm nghiên cứu thử nghiệm lâm sàng.",
+ "affected_en": "Vaccine manufacturers and biopharmaceutical sponsors developing orthopoxvirus vaccines (smallpox, mpox, etc.); clinical trial investigators and regulatory affairs professionals managing infectious disease vaccine portfolios.",
+ "timeline": [
+  {
+   "date": "2026-09-18",
+   "event_vi": "Thảo luận đề cương tại Đội Đặc nhiệm Khẩn cấp (ETF)",
+   "event_en": "Discussion of the concept paper at the Emergency Task Force (ETF)"
+  },
+  {
+   "date": "2026-10",
+   "event_vi": "Nhóm Công tác Vaccine (VWP) và ETF thống nhất đề cương",
+   "event_en": "Agreed by Vaccine Working Party (VWP) and ETF"
+  },
+  {
+   "date": "2026-11-30",
+   "event_vi": "Ủy ban CHMP chính thức thông qua đề cương để lấy ý kiến",
+   "event_en": "Adopted by CHMP for release for consultation"
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "Bắt đầu thời gian tham vấn công chúng",
+   "event_en": "Start of public consultation"
+  },
+  {
+   "date": "2027-03-31",
+   "event_vi": "Hạn chót tiếp nhận ý kiến góp ý đối với đề cương",
+   "event_en": "End of public consultation (deadline for comments)"
+  },
+  {
+   "date": "2027-Q2",
+   "event_vi": "Thời điểm dự kiến thông qua và ban hành hướng dẫn chính thức",
+   "event_en": "Expected date for adoption and publication of the guideline"
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị phát triển vaccine phòng mpox/đậu mùa nên theo dõi chặt chẽ tiến trình ban hành hướng dẫn này của EMA để định hướng thiết kế nghiên cứu phi lâm sàng (mô hình động vật) và chiến lược cầu nối miễn dịch (immunobridging).",
+  "Cần chú ý rằng dữ liệu hiệu lực lâm sàng truyền thống có thể được thay thế bằng dữ liệu suy diễn từ kháng thể trung hòa, miễn dịch tế bào và mô hình động vật do tính chất dịch tản phát khó tổ chức thử nghiệm hiệu lực pha 3.",
+  "Cục Quản lý Dược Việt Nam (DAV) thường tham chiếu các hướng dẫn của EMA/WHO trong thẩm định hồ sơ vaccine phòng bệnh truyền nhiễm mới nổi; các doanh nghiệp dự kiến đăng ký vaccine mpox tại Việt Nam có thể chuẩn bị sẵn hồ sơ an toàn, dữ liệu miễn dịch bắc cầu và kế hoạch đánh giá hiệu quả sau cấp phép."
+ ],
+ "implications_en": [
+  "Sponsors developing mpox or other orthopoxvirus vaccines should closely monitor EMA's drafting process to align non-clinical animal challenge studies and clinical immunobridging strategies.",
+  "Regulatory teams should note that traditional pre-approval clinical efficacy endpoints may be supplemented or substituted by translational animal models and robust immunogenicity profiles given outbreak unpredictability.",
+  "Regulatory bodies in international markets often refer to EMA standards for emerging pathogen vaccines; dossiers should proactively plan for post-marketing durability assessments and real-world vaccine effectiveness monitoring."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 30 November 2026 1 EMA/CHMP/VWP/271573/2026 2 Committee for Medicinal Products for Human Use (CHMP) 3 Concept paper on the development of a guideline on non-4 clinical and clinical evaluation of vaccines against 5 Orthopoxviruses 6 7 Agreed by Vaccine Working Party and EMA Emergency Task Force (ETF) October 2026 Adopted by CHMP for release for consultation 30 November 2026 Start of public consultation 10 December 2026 End of consultation (deadline for comments) 31 March 2027 8 The proposed guideline will replace 'Note for guidance on the development if vaccinia virus-based 9 vaccines against smallpox’ (CPMP/1100/02). 10 11 Comments should be provided using this EUSurvey form. For any technical issues, please contact the EUSurvey Support . 12 Keywords Orthopox, mpox, guideline, vaccine 13 1. Introduction14 Since the eradication of smallpox (Variola virus) through the World Health Organisation (WHO) global 15 vaccination program in 1980, two public health emergencies of international concern (PHEIC) have 16 been caused by another orthopoxvirus, mpox (Monkeypox virus). The outbreak in 2022-2023 was 17 caused by mpox clade IIb, and the outbreak in 2024-2025 by mpox clade Ib. These PHEICs have 18 reignited the need for developing vaccines against orthopoxvirus infection. 19 A Note for Guidance on the development of vaccinia virus-based vaccines against smallpox was 20 developed in 2002 based on renewed interest in smallpox vaccines for emergency use due the 21 perception of possible bioterrorist threats. The Note for Guidance focused exclusively on ‘second 22 generation’ vaccines, i.e. live, replication-competent vaccinia virus-based vaccines propagated in tissue 23 culture systems or embryonated hens’ eggs, and only against smallpox. However, since then, safety 24 concerns relating to replication-competent vaccines have led to the development of attenuated ‘third 25 generation’ and ‘fourth generation’ vaccinia vaccine strains which are non- or minimally replicating. 26 Concept paper on the development of a guideline on non-clinical and clinical evaluation of vaccines against Orthopoxviruses …"
+}

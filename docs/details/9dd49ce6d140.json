@@ -1,0 +1,69 @@
+{
+ "background_vi": "Các văn bản hướng dẫn này được hoàn thiện sau khi FDA điều tra hai đợt bùng phát dịch bệnh lao diện rộng trên toàn quốc tại Hoa Kỳ vào các năm 2021 và 2023. Các đợt bùng phát này bắt nguồn từ những bệnh nhân được cấy ghép sản phẩm xương hiến tặng chứa tế bào sống, gây ra nhiều ca bệnh nặng, tử vong và lây nhiễm sang cả nhân viên y tế chăm sóc. Quá trình điều tra cũng phát hiện nhiều tổ chức đánh giá tiêu chuẩn người hiến chưa sàng lọc đúng mức nguy cơ nhiễm khuẩn huyết. Ban đầu, FDA đã ban hành bản chính thức vào tháng 1/2025, nhưng rút lại vào tháng 5/2025 để lấy ý kiến công chúng trước khi hoàn thiện bản cuối cùng vào tháng 12/2026.",
+ "background_en": "These final guidance documents were developed following FDA investigations into two nationwide outbreaks of tuberculosis in 2021 and 2023 linked to donated bone graft products containing viable cells. These outbreaks resulted in severe illnesses, patient fatalities, and transmission to treating healthcare personnel. Furthermore, investigations revealed that establishments responsible for donor eligibility had failed to properly screen donors for sepsis. Although FDA initially issued final guidances in January 2025, it withdrew them in May 2025 to collect public feedback before reissuing them as drafts and ultimately finalizing them in December 2026.",
+ "details_vi": [
+  "Văn bản thứ nhất cập nhật các khuyến nghị năm 2007 về sàng lọc người hiến tặng đối với tình trạng nhiễm khuẩn huyết. Nhiễm khuẩn huyết là hội chứng rối loạn chức năng cơ quan đe dọa tính mạng do đáp ứng mất điều hòa của cơ thể đối với nhiễm trùng vi khuẩn, nấm hoặc virus.",
+  "Theo hướng dẫn mới, người hiến tặng bắt buộc phải bị kết luận là không đủ điều kiện nếu hồ sơ bệnh án cho thấy có chẩn đoán nhiễm khuẩn huyết chưa được xác nhận đã điều trị khỏi trong đợt điều trị gần nhất tại bệnh viện hoặc cơ sở y tế trước khi lấy mô hiến tặng.",
+  "FDA quy định rõ ràng rằng một chẩn đoán nhiễm khuẩn huyết chưa được giải quyết dứt điểm được lưu trữ trong hồ sơ y tế tuyệt đối không được phép ghi đè hay bác bỏ để tiếp tục nhận mô.",
+  "Văn bản chính thức bãi bỏ việc sử dụng các tiêu chí Hội chứng đáp ứng viêm toàn thân (SIRS) trong quy trình đánh giá sàng lọc, đảm bảo tính thống nhất với các định nghĩa và tiêu chuẩn y khoa lâm sàng hiện hành.",
+  "Văn bản thứ hai chính thức định danh Mycobacterium tuberculosis (Mtb) là một tác nhân gây bệnh truyền nhiễm có liên quan theo quy chế của FDA, đưa việc đánh giá nguy cơ bệnh lao thành yêu cầu bắt buộc đối với tất cả các sản phẩm HCT/Ps.",
+  "Hướng dẫn đưa ra các tiêu chuẩn cụ thể và thuật toán ra quyết định theo từng bước, hướng dẫn chi tiết cách phát hiện và xử lý các trường hợp người hiến có tiền sử mắc lao, nhiễm lao tiềm ẩn (LTBI) hoặc có kết quả xét nghiệm lao dương tính.",
+  "FDA lưu ý rằng tại Hoa Kỳ năm 2025 có khoảng 10.260 ca mắc lao mới và ước tính 13,2 triệu người nhiễm lao tiềm ẩn; người mắc LTBI không có triệu chứng nhưng mầm bệnh có thể kích hoạt sau khi cấy ghép mô vào người nhận.",
+  "Hai văn bản áp dụng rộng rãi cho mọi cơ sở xác định tiêu chuẩn người hiến HCT/Ps, bao gồm ngân hàng mô, ngân hàng mắt, ngân hàng máu cuống rốn và ngân hàng mô sinh sản. Dù là hướng dẫn khuyến nghị không mang tính luật định trực tiếp, tài liệu này hỗ trợ các cơ sở tuân thủ nghĩa vụ theo 21 CFR part 1271."
+ ],
+ "details_en": [
+  "The first guidance updates FDA's 2007 donor screening recommendations for sepsis, a life-threatening clinical syndrome defined by organ dysfunction caused by a dysregulated host response to bacterial, fungal, or viral infections.",
+  "Under the revised policy, donors must be deemed ineligible if medical records document a diagnosis of sepsis that has not been confirmed as resolved during their most recent stay at a hospital or healthcare facility prior to tissue donation.",
+  "The agency explicitly states that an unresolved, documented sepsis diagnosis in the donor's medical history cannot be overridden by clinical judgment or facility discretion.",
+  "Systemic Inflammatory Response Syndrome (SIRS) criteria have been formally eliminated from sepsis donor screening protocols to align with updated clinical diagnostic standards.",
+  "The second guidance formally designates Mycobacterium tuberculosis (Mtb) as a relevant communicable disease agent under FDA regulations, establishing donor screening for TB and latent TB infection (LTBI) as a mandatory component for all HCT/Ps.",
+  "The guidance outlines clear ineligibility criteria and provides step-by-step screening algorithms to assist tissue facilities in evaluating donors with a history of TB, LTBI, or positive diagnostic tests.",
+  "The FDA highlighted that approximately 10,260 TB cases were provisionally reported in the U.S. in 2025 and an estimated 13.2 million individuals harbor LTBI, posing transmission risks through tissue grafts even when donors are asymptomatic.",
+  "The recommendations apply to all establishments evaluating donor eligibility under 21 CFR part 1271, including tissue, eye, cord blood, and reproductive tissue banks, and should be operationalized within six months of publication."
+ ],
+ "affected_vi": "Các cơ sở, ngân hàng mô, ngân hàng mắt, ngân hàng máu cuống rốn, ngân hàng mô sinh sản và các tổ chức đánh giá điều kiện người hiến, thu hồi, chế biến tế bào và mô người (HCT/Ps) tại Hoa Kỳ cũng như các đơn vị nhập khẩu các sản phẩm này.",
+ "affected_en": "Establishments responsible for donor eligibility determinations for HCT/Ps, including tissue banks, eye banks, cord blood banks, reproductive tissue banks, and processors of donated human cells and tissues.",
+ "timeline": [
+  {
+   "date": "2021",
+   "event_vi": "Đợt bùng phát bệnh lao diện rộng đầu tiên tại Hoa Kỳ liên quan đến sản phẩm ghép xương hiến tặng chứa tế bào sống.",
+   "event_en": "First nationwide TB outbreak in the U.S. linked to donated bone products containing live cells."
+  },
+  {
+   "date": "2023",
+   "event_vi": "Đợt bùng phát bệnh lao diện rộng thứ hai tại Hoa Kỳ liên quan đến mô ghép xương hiến tặng.",
+   "event_en": "Second nationwide TB outbreak in the U.S. linked to donated bone graft products."
+  },
+  {
+   "date": "2025-01",
+   "event_vi": "FDA lần đầu ban hành các văn bản hướng dẫn chính thức về sàng lọc Mtb và nhiễm khuẩn huyết.",
+   "event_en": "FDA first issued final versions of the Mtb and sepsis screening guidances."
+  },
+  {
+   "date": "2025-05",
+   "event_vi": "FDA thu hồi các văn bản chính thức và ban hành lại dưới dạng dự thảo để lấy ý kiến công chúng.",
+   "event_en": "FDA withdrew the final guidances and reissued them as drafts for public comment."
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "FDA chính thức ban hành hai văn bản hướng dẫn hoàn chỉnh.",
+   "event_en": "FDA finalized and published both guidance documents."
+  },
+  {
+   "date": "2027-02-17",
+   "event_vi": "FDA dự kiến tổ chức hội thảo trực tuyến (webinar) hướng dẫn triển khai cho các bên liên quan.",
+   "event_en": "FDA to host an informational webinar for stakeholders regarding guidance implementation."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký và đảm bảo chất lượng tại các đơn vị nhập khẩu hoặc phân phối chế phẩm sinh học, mô ghép từ Hoa Kỳ cần rà soát lại quy trình đánh giá hồ sơ người hiến của nhà cung cấp đối với vi khuẩn lao và nhiễm khuẩn huyết.",
+  "Cần lưu ý cập nhật SOP sàng lọc người hiến: loại bỏ tiêu chí SIRS và bắt buộc tuân thủ quy tắc không được ghi đè chẩn đoán nhiễm khuẩn huyết chưa giải quyết.",
+  "Đối với các hồ sơ sản phẩm tế bào, mô (HCT/Ps) nộp thẩm định tại Việt Nam, Cục Quản lý Dược thường tham chiếu các tiêu chuẩn an toàn sinh học của US FDA; việc nắm bắt các thuật toán sàng lọc Mtb sẽ giúp chứng minh tính an toàn truyền nhiễm của nguồn nguyên liệu sinh học."
+ ],
+ "implications_en": [
+  "Regulatory and quality personnel handling biological tissue grafts imported from the U.S. should verify that foreign tissue banks have implemented the updated screening protocols for Mtb and sepsis.",
+  "Establishments must review and update donor qualification SOPs, ensuring the elimination of SIRS criteria and adherence to the rule prohibiting overrides of unresolved sepsis diagnoses.",
+  "Regulatory professionals should utilize the step-by-step Mtb screening algorithms as robust technical references when demonstrating viral and bacterial transmission safety for cellular and tissue products submitted to regulatory authorities."
+ ],
+ "source_excerpt": "For Immediate Release: December 18, 2026 The U.S. Food and Drug Administration today announced it has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections. The guidance documents, respectively, address the risk of transmission of Mycobacterium tuberculosis ( Mtb ) -- the bacterium that causes tuberculosis (TB) -- and disease agents associated with sepsis, a life-threatening response to infection, through donated human cells, tissues, and cellular and tissue-based products (HCT/Ps). Examples of HCT/Ps include bone, skin, heart valves and corneas that are used in transplants and surgical procedures across the United States. The FDA first issued final versions of these guidances in January 2025, withdrew them in May 2025 to allow for public comment, and reissued them as drafts. Today’s final guidances incorporate feedback received on those drafts, including input from tissue establishments and professional organizations on clarity, feasibility, and tissue availability. \"The outbreaks of tuberculosis linked to donated bone products caused real harm — patients lost their lives, and the healthcare workers who cared for them were put at risk. This demands a clear, decisive response,” said Karim Mikhail, B. Pharm., M.S., Director of the Center for Biologics Evaluation and Research . “These guidance documents reflect our commitment to addressing the gaps identified in the wake of these tragedies. By formally designating Mycobacterium tuberculosis as a relevant communicable disease agent and updating our sepsis screening recommendations with clearer, more specific criteria, we are giving tissue establishments the tools they need to consistently protect the patients who depend on these products. The FDA will continue to exercise rigorous oversight of HCT/P safety, and we expect organizations to implement these recommendations without delay.\" The FDA worked to finalize these guidances after investigating two nationwide outbreaks of TB disease (2021 and 2023) in patients who received donated bone products containing live cells. The outbreaks caused serious illness and deaths. Healthcare workers who cared for those patients were also infected. Additionally, investigations found that the organizations responsible for evaluating donor eligibility had not appropriately screened donors for sepsis. The FDA determined that clearer, more specific guidance was needed to close those gaps. …"
+}

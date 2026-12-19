@@ -1,0 +1,48 @@
+{
+ "background_vi": "Để hỗ trợ các cơ sở hoạt động trong lĩnh vực tế bào và mô người (HCT/P) tuân thủ quy định và bảo đảm an toàn sinh học, FDA định kỳ cập nhật trang tổng hợp toàn bộ các hướng dẫn của cơ quan này. Nhóm sản phẩm HCT/P chịu sự quản lý của Luật Dịch vụ Y tế Công cộng (PHS Act) và các quy chuẩn theo 21 CFR Part 1271. Danh mục được cập nhật nhằm phản ánh các quy định kỹ thuật mới nhất, đặc biệt là các biện pháp ngăn ngừa nguy cơ lây truyền bệnh truyền nhiễm mới nổi và tái nổi.",
+ "background_en": "To support human cells, tissues, and cellular and tissue-based products (HCT/P) establishments in maintaining regulatory compliance and biosafety, FDA maintains and periodically updates a comprehensive guidance repository. HCT/Ps are regulated under the Public Health Service Act and 21 CFR Part 1271. This updated listing reflects current technical and regulatory recommendations, notably measures to prevent the transmission of emerging and re-emerging communicable disease agents.",
+ "details_vi": [
+  "Trang tổng hợp phân loại các tài liệu hướng dẫn theo từng giai đoạn thời gian từ năm 2002 đến năm 2026, cung cấp liên kết truy cập các văn bản hướng dẫn chính thức và dự thảo.",
+  "Vào tháng 12/2026, FDA bổ sung hai tài liệu hướng dẫn chính thức cho ngành: 'Khuyến cáo giảm nguy cơ lây truyền các tác nhân gây nhiễm khuẩn huyết qua HCT/P' và 'Khuyến cáo giảm nguy cơ lây truyền Mycobacterium tuberculosis (Mtb) qua HCT/P'.",
+  "Vào tháng 1/2025, FDA đã đưa ra bốn dự thảo hướng dẫn quan trọng cập nhật tiêu chuẩn xác định điều kiện người hiến tặng HCT/P, cùng các khuyến nghị chuyên biệt nhằm giảm rủi ro lây truyền HIV, virus viêm gan C (HCV) và virus viêm gan B (HBV).",
+  "Trước đó, vào tháng 5/2024, FDA đã chính thức loại trừ virus Zika khỏi danh sách các tác nhân bệnh truyền nhiễm liên quan đối với cơ sở HCT/P.",
+  "Danh mục cũng bao gồm các hướng dẫn kỹ thuật dài hạn như Thực hành mô tốt (CGTP - 12/2011), thẩm định quy trình xử lý mô (3/2002), các thỏa thuận sản xuất theo 21 CFR 1271.150(c)(1), và hướng dẫn ngoại lệ phẫu thuật tương tự (11/2017)."
+ ],
+ "details_en": [
+  "The repository categorizes guidance documents chronologically from 2002 to 2026, offering direct access to both final and draft guidance publications.",
+  "In December 2026, FDA added two new final guidances for industry: recommendations to reduce transmission risks of sepsis-associated pathogens and Mycobacterium tuberculosis (Mtb) via HCT/Ps.",
+  "In January 2025, FDA issued four major draft guidances updating donor eligibility determinations and establishing dedicated measures to mitigate transmission of HIV, HCV, and HBV through HCT/Ps.",
+  "Earlier in May 2024, FDA issued notification determining that Zika virus is no longer classified as a relevant communicable disease agent or disease for HCT/P facilities.",
+  "The listing retains longstanding regulatory foundations including Current Good Tissue Practice (CGTP - 12/2011), tissue processing validation (3/2002), manufacturing arrangements under 21 CFR 1271.150(c)(1), and the same surgical procedure exception (11/2017)."
+ ],
+ "affected_vi": "Các cơ sở thu nhận, sàng lọc, kiểm tra, chế biến, lưu giữ, dán nhãn và phân phối tế bào, mô và các sản phẩm từ mô tế bào người (HCT/P), cùng các đơn vị phát triển liệu pháp y học tái tạo.",
+ "affected_en": "Establishments that recover, screen, test, process, store, label, or distribute human cells, tissues, and cellular and tissue-based products (HCT/Ps), as well as developers of regenerative medicine therapies.",
+ "timeline": [
+  {
+   "date": "2026-12",
+   "event_vi": "FDA ban hành 02 hướng dẫn chính thức về giảm nguy cơ lây truyền tác nhân gây nhiễm khuẩn huyết và vi khuẩn lao (Mtb) qua HCT/P.",
+   "event_en": "FDA issues two final guidances on reducing transmission risks of sepsis-associated agents and Mycobacterium tuberculosis (Mtb) via HCT/Ps."
+  },
+  {
+   "date": "2025-01",
+   "event_vi": "FDA công bố các dự thảo hướng dẫn về xác định điều kiện người hiến tặng và phòng ngừa lây truyền HIV, HCV, HBV cho HCT/P.",
+   "event_en": "FDA releases draft guidances on donor eligibility determination and prevention of HIV, HCV, and HBV transmission in HCT/Ps."
+  },
+  {
+   "date": "2024-05",
+   "event_vi": "FDA ban hành văn bản xác định Zika không còn là tác nhân bệnh truyền nhiễm liên quan đối với cơ sở HCT/P.",
+   "event_en": "FDA issues document determining Zika virus is no longer a relevant communicable disease agent for HCT/P establishments."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận RA và Đảm bảo chất lượng (QA) cần rà soát lại quy trình sàng lọc người hiến tặng và tiêu chuẩn kiểm tra an toàn vi sinh đối với các sản phẩm có nguồn gốc tế bào/mô nhập khẩu hoặc đăng ký theo chuẩn FDA.",
+  "Cần theo dõi các yêu cầu mới về kiểm soát nhiễm khuẩn huyết (sepsis) và lao (Mtb) vừa được FDA chính thức hóa vào tháng 12/2026 để chuẩn bị hồ sơ CMC/lâm sàng phù hợp khi tiếp cận thị trường quốc tế.",
+  "Tại Việt Nam, các quy định đối với tế bào và mô ghép ngày càng được siết chặt; việc tham chiếu các tiêu chuẩn FDA (CGTP, 21 CFR 1271) là cơ sở kỹ thuật hữu ích để xây dựng hồ sơ chất lượng và đánh giá rủi ro nhiễm khuẩn."
+ ],
+ "implications_en": [
+  "Regulatory Affairs and QA teams should review donor screening procedures and microbiological safety testing standards for cell/tissue-based products intended for international registration or benchmarked against FDA rules.",
+  "Establishments should monitor newly finalized December 2026 requirements regarding sepsis and Mtb transmission to ensure CMC and biosafety documentation remains up to date.",
+  "In Vietnam, where cell and tissue therapy standards are progressively evolving, referencing FDA standards (CGTP, 21 CFR 1271) provides valuable technical benchmarks for dossier preparation and pathogen risk management."
+ ],
+ "source_excerpt": "Image Should you find a link that does not work within any Guidance document, Rule or other document posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Tissue Guidances by Year 2026 Recommendations to Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry 12/2026 Recommendations to Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry 12/2026 2025 Recommendations for Determining Eligibility of Donors of Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Draft Guidance for Industry 1/2025 Recommendations to Reduce the Risk of Transmission of Human Immunodeficiency Virus (HIV) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Draft Guidance for Industry 1/2025 Recommendations to Reduce the Risk of Transmission of Hepatitis C Virus (HCV) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Draft Guidance for Industry 1/2025 Recommendations to Reduce the Risk of Transmission of Hepatitis B Virus (HBV) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Draft Guidance for Industry 1/2025 2024 to 2011 Information for Human Cell, Tissue, and Cellular and Tissue-Based Product (HCT/P) Establishments Regarding FDA’s Determination that Zika Virus is no Longer a Relevant Communicable Disease Agent or Disease 5/2024 Voluntary Consensus Standards Recognition Program for Regenerative Medicine Therapies; Guidance for Industry 10/2023 (Updated November 27, 2023) Regulation of Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps) - Small Entity Compliance Guide; Guidance for Industry 11/2022 Regulatory Considerations for Human Cells, Tissues, and Cellular and Tissue-Based Products: Minimal Manipulation and Homologous Use; Guidance for Industry and Food and Drug Administration Staff 7/2020 Same Surgical Procedure Exception under 21 CFR 1271.15(b): Questions and Answers Regarding the Scope of the Exception; Guidance for Industry 11/2017 Deviation Reporting for Human Cells, Tissues, and Cellular and Tissue-Based Products Regulated Solely Under Section 361 of the Public Health Service Act and 21 CFR Part 1271; Guidance for Industry 9/2017 Use of Nucleic Acid …"
+}

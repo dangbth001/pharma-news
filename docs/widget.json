@@ -1,6 +1,326 @@
 {
- "updated_at": "2026-12-18T01:12:20+00:00",
+ "updated_at": "2026-12-19T01:15:42+00:00",
  "items": [
+  {
+   "id": "480a4f560f55",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-19",
+   "title": "FDA khuyến nghị tương tác sớm về Công nghệ Y tế số…",
+   "brief": "",
+   "summary": "FDA khuyến khích các nhà tài trợ dự định sử dụng Công nghệ Y tế số (DHT) hoặc thử nghiệm lâm sàng phi tập trung (DCT) nên chủ động liên hệ và làm việc sớm với Cơ quan quản lý, thông qua các bộ phận…",
+   "importance": 2
+  },
+  {
+   "id": "762f80507314",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-19",
+   "title": "Các dự án trình diễn Công nghệ Y tế số cho phát…",
+   "brief": "",
+   "summary": "FDA tiếp tục giám sát và hỗ trợ nhiều dự án trình diễn nghiên cứu về Công nghệ Y tế số (DHT) nhằm thúc đẩy học hỏi chung với các bên liên quan, bao gồm các nghiên cứu về bệnh xơ cứng teo cơ một bên…",
+   "importance": 1
+  },
+  {
+   "id": "408a798546d4",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-19",
+   "title": "Cập nhật về Công nghệ Y tế số (DHT) phục vụ phát…",
+   "brief": "",
+   "summary": "FDA công bố phân tích cảnh quan về các hồ sơ nộp có chứa DHT của CDER và sửa đổi các biểu mẫu 356h và 1571 nhằm phục vụ việc theo dõi dữ liệu thu thập từ xa bằng DHT theo yêu cầu PDUFA VII.",
+   "importance": 3
+  },
+  {
+   "id": "2d1350c63639",
+   "agency": "Tổng hợp",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "GAO báo cáo nhà sản xuất thuốc generic cần quy…",
+   "brief": "",
+   "summary": "Báo cáo của GAO nêu bật nhu cầu cải thiện dự báo nhu cầu tương lai để thúc đẩy sản xuất thuốc generic trong nước tại Mỹ và đề xuất FDA thiết lập quy định rõ ràng hơn về công nghệ sản xuất tiên tiến.",
+   "importance": 1
+  },
+  {
+   "id": "562be2c6ad13",
+   "agency": "Tổng hợp",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "Bản tin tuần của FDA: Đề xuất đại tu thử nghiệm…",
+   "brief": "",
+   "summary": "Bản tin tổng hợp tuần của RAPS ghi nhận các hoạt động lớn của FDA gồm đề xuất thay đổi khung pháp lý cho thử nghiệm lâm sàng, chọn người tham gia chương trình lâm sàng giai đoạn sớm và báo cáo của…",
+   "importance": 1
+  },
+  {
+   "id": "aa9e07d450d5",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "Đình chỉ lưu hành và thu hồi toàn quốc nhiều sản…",
+   "brief": "",
+   "summary": "Cục Quản lý Dược ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc nhiều sản phẩm mỹ phẩm do Công ty Gia Hỷ nhập khẩu do vi phạm quy định.",
+   "importance": 2
+  },
+  {
+   "id": "6d16ce3dd0e4",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "Cục Quản lý Dược yêu cầu thu hồi 51 sản phẩm mỹ…",
+   "brief": "Yêu cầu thu hồi tổng cộng 51 sản phẩm mỹ phẩm nhập khẩu.",
+   "summary": "Cục Quản lý Dược ban hành thông báo yêu cầu thu hồi trên toàn quốc 51 sản phẩm mỹ phẩm bao gồm dầu gội, sữa tắm, kem chống nắng do chưa được cơ quan có thẩm quyền công bố theo quy định.",
+   "importance": 2
+  },
+  {
+   "id": "f86cab95072d",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "Thu hồi toàn quốc 51 loại dầu gội, sữa tắm, kem…",
+   "brief": "",
+   "summary": "Cục Quản lý Dược yêu cầu ngừng ngay việc kinh doanh, sử dụng và tiến hành thu hồi trên phạm vi toàn quốc đối với 51 loại sản phẩm mỹ phẩm nhập khẩu gồm dầu gội, sữa tắm, kem chống nắng do vi phạm…",
+   "importance": 2
+  },
+  {
+   "id": "f63fd3d0e512",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "Thu hồi 51 loại dầu gội, sữa tắm, kem chống nắng…",
+   "brief": "",
+   "summary": "Các cơ quan báo chí và Cục Quản lý Dược thông tin về đợt thu hồi 51 sản phẩm mỹ phẩm nhập khẩu không đảm bảo tính pháp lý về công bố sản phẩm.",
+   "importance": 2
+  },
+  {
+   "id": "9beeecb73c72",
+   "agency": "PMDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "Hội thảo chung về hài hòa hóa chủ động các chuyên…",
+   "brief": "",
+   "summary": "PMDA, MHLW và EDQM thông báo tổ chức hội thảo chung nhằm chia sẻ tiến trình và định hướng hài hòa hóa tiêu chuẩn dược điển giữa Dược điển Châu Âu (Ph. Eur.) và Dược điển Nhật Bản (JP).",
+   "importance": 1
+  },
+  {
+   "id": "5e9f35a7be9b",
+   "agency": "MHRA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "MHRA phát Cảnh báo An toàn Người bệnh Quốc gia và…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Dược phẩm và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) ban hành Cảnh báo An toàn Người bệnh Quốc gia (NatPSA/2026/008/MHRA) và quyết định thu hồi thuốc Cấp 1 đối với 2 lô Uniphyllin…",
+   "importance": 3
+  },
+  {
+   "id": "9ea5cb556fd9",
+   "agency": "MHRA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "MHRA thông cáo báo chí về việc nâng cấp thu hồi…",
+   "brief": "",
+   "summary": "MHRA đã phát đi thông cáo báo chí xác nhận nâng mức độ thu hồi từ Cấp 2 lên Cấp 1 kèm theo Cảnh báo An toàn Người bệnh Quốc gia đối với 2 lô thuốc Uniphyllin 200mg (theophylline).",
+   "importance": 3
+  },
+  {
+   "id": "4e8153f2f51e",
+   "agency": "EMA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "Quyết định và ý kiến chuyên gia trong khuôn khổ…",
+   "brief": "",
+   "summary": "Văn bản này trình bày quyết định và ý kiến khoa học của hội đồng chuyên gia độc lập thuộc Chương trình chuyên gia về thiết bị y tế (Expamed) trong khuôn khổ thủ tục tư vấn đánh giá lâm sàng (CECP)…",
+   "importance": 3
+  },
+  {
+   "id": "a75446535ce6",
+   "agency": "EMA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-18",
+   "title": "EMA ban hành Hỏi - Đáp về Quy định (EU) 2025/1466…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành tài liệu Hỏi - Đáp (EMA/243145/2025 Rev.",
+   "importance": 2
+  },
+  {
+   "id": "7528fd3477a1",
+   "agency": "EMA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "EMA: Rút chỉ định thuốc mồ côi của chủng vi khuẩn…",
+   "brief": "",
+   "summary": "EMA thông báo chỉ định thuốc mồ côi dành cho chế phẩm Escherichia coli chủng Nissle 1917 (biểu hiện chất vận chuyển phenylalanine ái lực cao, phenylalanine ammonia lyase và L-amino acid deaminase)…",
+   "importance": 1
+  },
+  {
+   "id": "fa0c05e81af8",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-18",
+   "title": "FDA công bố các đơn vị tham gia Chương trình Thí…",
+   "brief": "",
+   "summary": "FDA đã công bố danh sách các cặp đơn vị tài trợ (Sponsor) và Viện nghiên cứu đủ điều kiện (QRI) tham gia Chương trình Thí điểm IND rút gọn thuộc sáng kiến HHS Operation TrialBlazer.",
+   "importance": 2
+  },
+  {
+   "id": "92a2172589e4",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-18",
+   "title": "FDA cảnh báo về các rủi ro an toàn từ thuốc GLP-1…",
+   "brief": "",
+   "summary": "FDA đưa ra cảnh báo về các nguy cơ an toàn đối với các phiên bản chưa được phê duyệt hoặc thuốc pha chế (compounded) của các thuốc chủ vận thụ thể GLP-1 (như semaglutide, tirzepatide) dùng để giảm…",
+   "importance": 2
+  },
+  {
+   "id": "49fd1aff01ee",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA CBER cập nhật trang thông tin hội thảo trực…",
+   "brief": "",
+   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA cập nhật cổng thông tin tổng hợp các hội thảo trực tuyến dành cho công chúng và doanh nghiệp.",
+   "importance": 1
+  },
+  {
+   "id": "0ff0e819e8e9",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA phát hành tài liệu hội thảo quốc tế về thẩm…",
+   "brief": "Nêu các yêu cầu IND và xem xét an toàn đối với tá dược trong vaccine phòng ngừa.",
+   "summary": "Văn phòng Nghiên cứu và Thẩm định Vaccine (OVRR) thuộc FDA đã công bố các bài thuyết trình và kịch bản song ngữ phục vụ hội thảo đào tạo pháp chế quốc tế.",
+   "importance": 1
+  },
+  {
+   "id": "e27756e78616",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA phát hành tài liệu tập huấn quản lý mô, tế bào…",
+   "brief": "",
+   "summary": "Văn phòng Mô và Liệu pháp Tiên tiến (OTAT) thuộc FDA CBER công bố tài liệu hội thảo quốc tế cung cấp cái nhìn toàn diện về quản lý liệu pháp tế bào, gen và sản phẩm từ huyết tương.",
+   "importance": 1
+  },
+  {
+   "id": "46bc2497bdcc",
+   "agency": "FDA",
+   "category": "GMP/Thanh tra",
+   "date": "2026-12-18",
+   "title": "FDA công bố tài liệu hội thảo quốc tế về tuân thủ…",
+   "brief": "Quy trình tiếp nhận, kiểm tra và cấp phép xuất xưởng lô tại CBER.",
+   "summary": "Văn phòng Tuân thủ và Chất lượng Sinh phẩm (OCBQ) thuộc FDA CBER đã đăng tải các tài liệu hội thảo chuyên đề về hệ thống chất lượng và thanh tra sinh phẩm.",
+   "importance": 1
+  },
+  {
+   "id": "14faa5dfed08",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA công bố tài liệu hội thảo về đánh giá an toàn…",
+   "brief": "Trình bày các phương pháp giám sát và theo dõi an toàn sinh phẩm tại CBER.",
+   "summary": "Văn phòng Thống kê Sinh học và Dịch tễ học (OBE) thuộc FDA CBER công bố tài liệu đào tạo về giám sát và đánh giá an toàn của sản phẩm sinh học trong toàn bộ vòng đời.",
+   "importance": 1
+  },
+  {
+   "id": "de247fd09198",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA công bố tài liệu tập huấn về quản lý máu và…",
+   "brief": "",
+   "summary": "Văn phòng Nghiên cứu và Đánh giá Máu (OBRR) thuộc FDA đã công bố các bài giảng đào tạo về khung quản lý máu, chế phẩm máu và các trang thiết bị chẩn đoán in vitro (IVD) dùng để sàng lọc máu.",
+   "importance": 1
+  },
+  {
+   "id": "1094bab853e4",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-18",
+   "title": "FDA phát hành tài liệu tổng quan về khung pháp lý…",
+   "brief": "",
+   "summary": "FDA đăng tải tài liệu hội thảo quốc tế giới thiệu tổng quan về khuôn khổ pháp lý của CBER, bao gồm lịch sử các đạo luật, quy trình ban hành quy chế và hướng dẫn (Good Guidance Practices).",
+   "importance": 1
+  },
+  {
+   "id": "973ddaa7b599",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-18",
+   "title": "FDA cập nhật phần mềm nộp hồ sơ điện tử eSubmitter…",
+   "brief": "Cập nhật cơ sở dữ liệu mã thiết bị nội bộ của CDRH.",
+   "summary": "FDA thông báo phát hành phiên bản cập nhật 3.110.00 cho phần mềm nộp hồ sơ eSubmitter vào ngày 17/12/2026.",
+   "importance": 1
+  },
+  {
+   "id": "9dd49ce6d140",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-18",
+   "title": "FDA ban hành hai hướng dẫn chính thức nhằm giảm…",
+   "brief": "",
+   "summary": "Ngày 18/12/2026, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã chính thức ban hành hai hướng dẫn nhằm tăng cường sàng lọc người hiến và bảo vệ bệnh nhân trước các bệnh nhiễm trùng nghiêm trọng.",
+   "importance": 3
+  },
+  {
+   "id": "6ed59488fee3",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-18",
+   "title": "FDA OTP cập nhật lịch sự kiện và hội thảo về phát…",
+   "brief": "",
+   "summary": "Văn phòng Sản phẩm Điều trị (OTP) thuộc CBER cập nhật danh mục các sự kiện, hội thảo khoa học và chuỗi Town Hall trao đổi chuyên môn.",
+   "importance": 1
+  },
+  {
+   "id": "1c148e477c41",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-18",
+   "title": "Hội thảo trực tuyến về hướng dẫn của OTP: Các tài…",
+   "brief": "",
+   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), Văn phòng Sản phẩm Trị liệu (OTP) tổ chức một buổi hội thảo trực tuyến công khai vào ngày 17 tháng…",
+   "importance": 2
+  },
+  {
+   "id": "b8429e53cf2a",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-18",
+   "title": "FDA cập nhật danh mục tài liệu hướng dẫn quản lý…",
+   "brief": "",
+   "summary": "Trang thông tin của Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) tổng hợp toàn bộ các văn bản hướng dẫn liên quan đến tế bào, mô và sản phẩm dựa trên tế bào, mô người (HCT/P) từ năm 2002 đến…",
+   "importance": 2
+  },
+  {
+   "id": "6cea0b05afb4",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-18",
+   "title": "Khuyến nghị nhằm giảm thiểu nguy cơ lây truyền các…",
+   "brief": "",
+   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), thông qua Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), đã ban hành hướng dẫn nhằm hỗ trợ các cơ sở thực hiện đánh giá tính đủ điều kiện của…",
+   "importance": 2
+  },
+  {
+   "id": "4cd89152b80c",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-18",
+   "title": "Khuyến nghị nhằm giảm thiểu nguy cơ lây truyền…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm hỗ trợ các cơ sở thực hiện đánh giá tính phù hợp của người hiến (donor eligibility - DE).",
+   "importance": 2
+  },
+  {
+   "id": "3aba32cb3f1c",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-18",
+   "title": "FDA đề xuất cải tổ toàn diện quy chế thử nghiệm…",
+   "brief": "Làm rõ trách nhiệm giám sát khi áp dụng các thiết kế thử nghiệm lâm sàng mới.",
+   "summary": "FDA đề xuất quy tắc mới nhằm hiện đại hóa và cải tổ khung pháp lý về thử nghiệm lâm sàng sau gần 40 năm, thuộc khuôn khổ sáng kiến Operation TrialBlazer.",
+   "importance": 3
+  },
   {
    "id": "03c409d796b6",
    "agency": "Tổng hợp",
@@ -10,16 +330,6 @@
    "brief": "Phạm vi áp dụng rộng hơn so với phiên bản trước",
    "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành một dự thảo hướng dẫn về thử nghiệm độ ổn định cho dược phẩm và dược chất.",
    "importance": 3
-  },
-  {
-   "id": "45ff5afef573",
-   "agency": "Tổng hợp",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-17",
-   "title": "FDA xử lý các công ty thuốc OTC và thiết bị làm…",
-   "brief": "Nhà sản xuất thuốc OTC vi phạm quy định CGMP về xử lý ô nhiễm",
-   "summary": "FDA đã xử phạt một nhà sản xuất thuốc không kê đơn (OTC) do không tuân thủ các yêu cầu thực hành tốt sản xuất thuốc (CGMP), bao gồm cả việc xử lý ô nhiễm vi khuẩn tiềm ẩn.",
-   "importance": 2
   },
   {
    "id": "2df9bb5c77f3",
@@ -40,16 +350,6 @@
    "brief": "Hơn 40.000 lọ thuốc huyết áp bị thu hồi",
    "summary": "Thông tin báo chí về việc hơn 40.000 lọ thuốc huyết áp tại Mỹ bị thu hồi do phát hiện chứa tạp chất có nguy cơ gây ung thư.",
    "importance": 3
-  },
-  {
-   "id": "5b7c64db4013",
-   "agency": "PMDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "PMDA thông báo về việc tự kiểm tra tờ hướng dẫn sử…",
-   "brief": "Áp dụng cho các trang thiết bị y tế chẩn đoán in vitro (IVD)",
-   "summary": "Cơ quan Thuốc và Thiết bị Y tế Nhật Bản (PMDA) đăng tải thông báo về việc tự kiểm tra tờ hướng dẫn sử dụng (package inserts) đối với các kit xét nghiệm Digoxin và các sản phẩm chẩn đoán in vitro…",
-   "importance": 2
   },
   {
    "id": "73b760311506",
@@ -212,6 +512,16 @@
    "importance": 1
   },
   {
+   "id": "8b82a20706be",
+   "agency": "DAV",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-16",
+   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
+   "brief": "",
+   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
+   "importance": 2
+  },
+  {
    "id": "808772b81368",
    "agency": "EMA",
    "category": "Guideline/Guidance mới",
@@ -290,316 +600,6 @@
    "brief": "",
    "summary": "FDA ban hành hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị phòng độc được NIOSH phê duyệt, bao gồm mặt nạ N95, PAPR và các loại mặt nạ tái sử dụng khác.",
    "importance": 2
-  },
-  {
-   "id": "5f9a2d667d9e",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-15",
-   "title": "Thông tin về chương trình GDUFA III (2022-2027)",
-   "brief": "Các ứng viên ANDA có thể liên hệ genericdrugs@fda.hhs.gov để được hỗ trợ.",
-   "summary": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III (tái phê duyệt ngày 30/9/2022, có hiệu lực đến 30/9/2027).",
-   "importance": 2
-  },
-  {
-   "id": "8486be96c019",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "Báo cáo hoạt động Chương trình thuốc Generic năm…",
-   "brief": "",
-   "summary": "FDA công bố báo cáo kết quả hoạt động năm tài chính 2026 về đánh giá hồ sơ ANDA, PAS và các cam kết cuộc họp theo khung chương trình GDUFA III.",
-   "importance": 1
-  },
-  {
-   "id": "18bfe35ee5f0",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "FDA cập nhật cổng tin tức và sự kiện dành cho…",
-   "brief": "",
-   "summary": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) của FDA cập nhật cổng tin tức và tài nguyên phục vụ công tác quản lý thuốc dùng cho người.",
-   "importance": 1
-  },
-  {
-   "id": "5d405d0b83ab",
-   "agency": "MHRA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-15",
-   "title": "MHRA công bố kế hoạch kinh doanh giai đoạn 2026-2027",
-   "brief": "Thúc đẩy quy định lấy người bệnh làm trung tâm.",
-   "summary": "MHRA đã ban hành kế hoạch kinh doanh cho năm tài chính 2026-2027, định hướng thực hiện chiến lược 2030 với trọng tâm là ứng dụng công nghệ mới như AI, tăng cường an toàn người bệnh và hiện đại hóa…",
-   "importance": 2
-  },
-  {
-   "id": "a2aa693b209e",
-   "agency": "FDA",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-15",
-   "title": "Đề xuất sửa đổi danh mục hoạt chất dạng rời (Bulk…",
-   "brief": "",
-   "summary": "FDA đề xuất sửa đổi danh mục các hoạt chất dạng rời (503A Bulks List) được phép sử dụng trong pha chế thuốc theo Mục 503A của Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act).",
-   "importance": 3
-  },
-  {
-   "id": "af5ad86dfccb",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Hướng dẫn thủ tục của EMA đối với thuốc dành riêng…",
-   "brief": "Áp dụng quy trình EU-M4all theo Điều 58",
-   "summary": "Tài liệu này hướng dẫn các thủ tục theo Điều 58 của Quy định (EC) số 726/2004 dành cho thuốc dự kiến xuất khẩu ngoài EU.",
-   "importance": 2
-  },
-  {
-   "id": "d026dbba2f99",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Hướng dẫn thủ tục hậu mãi của EMA cho quy trình…",
-   "brief": "Bắt buộc đăng ký địa điểm/tổ chức trên hệ thống OMS trước khi nộp hồ sơ",
-   "summary": "EMA cập nhật hướng dẫn cho chủ sở hữu giấy phép lưu hành (MAH) về các thủ tục sau khi thuốc được phê duyệt theo quy trình tập trung.",
-   "importance": 2
-  },
-  {
-   "id": "1ed7928b6d86",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Lời khuyên về thủ tục trước khi nộp hồ sơ cho…",
-   "brief": "Khuyến nghị tổ chức họp trước khi nộp hồ sơ khoảng 7 tháng.",
-   "summary": "Tài liệu cung cấp hướng dẫn thủ tục của EMA dành cho người nộp hồ sơ sử dụng quy trình tập trung trước khi nộp sản phẩm thuốc.",
-   "importance": 2
-  },
-  {
-   "id": "a4e93cfa9183",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Lời khuyên về thủ tục sau khi cấp phép cho người…",
-   "brief": "Cung cấp hướng dẫn cho các thủ tục trong giai đoạn sau khi cấp phép.",
-   "summary": "Tài liệu này cung cấp hướng dẫn của EMA về các thủ tục sau khi cấp phép đối với thuốc theo quy trình tập trung, bao gồm các thay đổi mới được cập nhật.",
-   "importance": 2
-  },
-  {
-   "id": "dee77c06d407",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Lời khuyên thủ tục trước khi cấp phép của EMA cho…",
-   "brief": "",
-   "summary": "Bản tài liệu tích hợp đánh dấu các thay đổi đối với hướng dẫn thủ tục trước khi cấp phép của EMA dành cho người dùng quy trình tập trung.",
-   "importance": 1
-  },
-  {
-   "id": "c1f8d565ccfd",
-   "agency": "EMA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "Báo cáo JIACRA V: Tầm quan trọng của việc giảm sử…",
-   "brief": "Tiêu thụ kháng sinh ở động vật thực phẩm giảm 45% (2015-2024).",
-   "summary": "Báo cáo chung lần thứ 5 (JIACRA V) từ EMA, ECDC, EFSA và EEA chỉ ra mối liên hệ trực tiếp giữa việc giảm tiêu thụ kháng sinh ở động vật chăn nuôi và giảm tình trạng kháng kháng sinh (AMR).",
-   "importance": 2
-  },
-  {
-   "id": "cd7474e8e838",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Công bố dữ liệu lâm sàng: Phát triển chính sách và…",
-   "brief": "",
-   "summary": "Văn bản tóm tắt quá trình phát triển Chính sách 0070 của EMA về việc công bố dữ liệu lâm sàng nhằm tăng cường tính minh bạch.",
-   "importance": 2
-  },
-  {
-   "id": "3417f03a9f60",
-   "agency": "EMA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "Phiên hỏi đáp (Q&A) về dịch vụ quản lý chất, tổ…",
-   "brief": "Sự kiện tập trung vào các dịch vụ quản lý dữ liệu chính (SPOR).",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) tổ chức phiên hỏi đáp trực tuyến về các dịch vụ quản lý dữ liệu chính (SPOR) bao gồm Substance, Organisation và Referentials Management Services.",
-   "importance": 1
-  },
-  {
-   "id": "394bd7d5591e",
-   "agency": "EMA",
-   "category": "Tin khác",
-   "date": "2026-12-15",
-   "title": "Buổi hỏi đáp về Dịch vụ Quản lý Chất, Tổ chức và…",
-   "brief": "Phiên hỏi đáp được tổ chức dưới hình thức trực tuyến vào ngày 10/02/2027.",
-   "summary": "EMA tổ chức buổi hỏi đáp trực tuyến nhằm hỗ trợ người dùng liên quan đến các Dịch vụ Quản lý Chất, Tổ chức và Danh mục tham chiếu (S,O,R).",
-   "importance": 1
-  },
-  {
-   "id": "4e533ba1f3e9",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-15",
-   "title": "Cập nhật hướng dẫn tiền cấp phép cho quy trình tập…",
-   "brief": "Cung cấp hướng dẫn về quy trình và pháp lý cho người nộp hồ sơ.",
-   "summary": "EMA cập nhật hướng dẫn tiền cấp phép (pre-authorisation) cho quy trình tập trung (centralised procedure).",
-   "importance": 2
-  },
-  {
-   "id": "952b5f3fe183",
-   "agency": "FDA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-15",
-   "title": "FDA phê duyệt thuốc điều trị bệnh Sjögren nặng",
-   "brief": "Khondaya là phương pháp điều trị sinh học đầu tiên cho bệnh này.",
-   "summary": "FDA đã phê duyệt Khondaya (ianalumab-bdux) là thuốc đầu tiên điều trị cho người lớn mắc bệnh Sjögren nặng. Thuốc hoạt động bằng cách làm giảm các tế bào miễn dịch B gây viêm và tổn thương mô.",
-   "importance": 3
-  },
-  {
-   "id": "d551eeb5bd49",
-   "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-15",
-   "title": "Thư cảnh báo của FDA gửi OL Pharma Tech LLC về vi…",
-   "brief": "Thiếu điều tra nguyên nhân gốc rễ cho các kết quả vi sinh và hóa học OOS.",
-   "summary": "FDA ban hành thư cảnh báo cho OL Pharma Tech LLC sau thanh tra từ ngày 01/07 đến 10/07/2026.",
-   "importance": 3
-  },
-  {
-   "id": "455c4c895aab",
-   "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-15",
-   "title": "Thư cảnh báo của FDA gửi Westwood Laboratories về…",
-   "brief": "Phân phối thuốc thú y chưa được phê duyệt.",
-   "summary": "FDA phát hành thư cảnh báo cho Westwood Laboratories do lưu hành thuốc thú y và thuốc người không được phê duyệt, cũng như vi phạm CGMP.",
-   "importance": 3
-  },
-  {
-   "id": "ec90e596aa50",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-15",
-   "title": "Cập nhật yêu cầu và biểu mẫu nộp ANDA của FDA",
-   "brief": "Bắt buộc nộp hồ sơ ở định dạng eCTD.",
-   "summary": "FDA cập nhật thông tin về quy trình nộp Hồ sơ đăng ký thuốc generic (ANDA), bao gồm các biểu mẫu yêu cầu, định dạng eCTD bắt buộc và các bảng tóm tắt dữ liệu tương đương sinh học mới.",
-   "importance": 2
-  },
-  {
-   "id": "b75148c27a71",
-   "agency": "FDA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-15",
-   "title": "FDA cảnh báo các công ty dịch vụ y tế từ xa về…",
-   "brief": "",
-   "summary": "FDA cảnh báo các công ty cung cấp dịch vụ y tế từ xa về việc quảng cáo các loại thuốc pha chế (bao gồm GLP-1) bằng những tuyên bố sai lệch hoặc gây hiểu lầm.",
-   "importance": 3
-  },
-  {
-   "id": "409f3905ba26",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-14",
-   "title": "Bộ Y tế thông tin liên quan đến vi phạm về thuốc…",
-   "brief": "",
-   "summary": "Bộ Y tế công bố thông tin liên quan đến các hành vi vi phạm về quy định quản lý thuốc đối với Công ty cổ phần Traphaco.",
-   "importance": 2
-  },
-  {
-   "id": "cf9501b32b00",
-   "agency": "DAV",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-14",
-   "title": "Bộ Y tế xử phạt Traphaco 160 triệu đồng liên quan…",
-   "brief": "",
-   "summary": "Bộ Y tế thông báo xử phạt Công ty Cổ phần Traphaco mức phạt 160 triệu đồng do các vi phạm liên quan đến việc sử dụng bột talc trong sản xuất thuốc.",
-   "importance": 2
-  },
-  {
-   "id": "99f0686f30f5",
-   "agency": "PMDA",
-   "category": "Tin khác",
-   "date": "2026-12-14",
-   "title": "Báo cáo Hội thảo PMDA-ATC về sản phẩm máu 2026 cho…",
-   "brief": "Tham gia bởi đại diện từ 10 quốc gia ASEAN và Ban thư ký ASEAN.",
-   "summary": "PMDA tổ chức hội thảo dành cho các cán bộ quản lý dược từ 10 quốc gia ASEAN, bao gồm Việt Nam, nhằm chia sẻ kinh nghiệm về quy định sản phẩm máu.",
-   "importance": 1
-  },
-  {
-   "id": "ad6e183d3d2a",
-   "agency": "PMDA",
-   "category": "Tin khác",
-   "date": "2026-12-14",
-   "title": "Báo cáo Hội thảo PMDA-ATC về thẩm định dược phẩm…",
-   "brief": "Nâng cao khả năng đánh giá thuốc mới và thúc đẩy cơ chế thẩm định chung ASEAN.",
-   "summary": "Hội thảo tập trung nâng cao năng lực thẩm định khoa học cho các cơ quan quản lý dược ASEAN.",
-   "importance": 1
-  },
-  {
-   "id": "90a4c833adb4",
-   "agency": "MHRA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-14",
-   "title": "Quy định mới về thiết bị y tế tại Anh nhằm tăng…",
-   "brief": "Cơ chế công nhận kết quả từ các cơ quan quản lý quốc tế (Úc, Canada, Mỹ).",
-   "summary": "Chính phủ Anh đã trình dự thảo quy định mới về thiết bị y tế lên Quốc hội nhằm thắt chặt yêu cầu an toàn, cải thiện khả năng truy xuất nguồn gốc (thông qua UDI) và cung cấp thông tin rõ ràng hơn cho…",
-   "importance": 3
-  },
-  {
-   "id": "63ec893ef515",
-   "agency": "MHRA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-14",
-   "title": "Vương quốc Anh dẫn đầu thế giới trong việc định…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã ban hành hướng dẫn pháp lý toàn diện cho các liệu pháp miễn dịch ung thư mRNA cá thể hóa.",
-   "importance": 3
-  },
-  {
-   "id": "b8d41f3935a6",
-   "agency": "MHRA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-14",
-   "title": "Cập nhật hướng dẫn tư vấn khoa học của MHRA",
-   "brief": "Bắt buộc nộp briefing book và danh mục câu hỏi tại thời điểm đăng ký.",
-   "summary": "MHRA cập nhật quy trình tư vấn khoa học, yêu cầu tổ chức nộp danh mục câu hỏi và tài liệu tóm tắt (briefing book) ngay tại thời điểm yêu cầu để tối ưu hóa quá trình xử lý.",
-   "importance": 2
-  },
-  {
-   "id": "51e8bc21aa88",
-   "agency": "MHRA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-14",
-   "title": "Hướng dẫn mới của MHRA về liệu pháp miễn dịch mRNA…",
-   "brief": "Hướng dẫn tập trung vào yêu cầu cấp phép (marketing authorisation) và sản xuất.",
-   "summary": "MHRA ban hành hướng dẫn cho các nhà phát triển và sản xuất về liệu pháp miễn dịch mRNA ung thư cá thể hóa.",
-   "importance": 2
-  },
-  {
-   "id": "cce2cd389038",
-   "agency": "MHRA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-14",
-   "title": "Thu hồi khẩn cấp thuốc Uniphyllin 200mg (MHRA)",
-   "brief": "Số lô bị thu hồi: 10029464 và 10029465.",
-   "summary": "MHRA thông báo thu hồi hai lô thuốc Uniphyllin 200mg (theophylline monohydrate) do thử nghiệm độ ổn định cho thấy tốc độ giải phóng dược chất nhanh hơn dự kiến.",
-   "importance": 3
-  },
-  {
-   "id": "1285a5164989",
-   "agency": "EMA",
-   "category": "Tin khác",
-   "date": "2026-12-14",
-   "title": "EMA kêu gọi chuyên gia khoa học tham gia PRAC",
-   "brief": "Tuyển chọn 6 thành viên chuyên gia khoa học độc lập.",
-   "summary": "Ủy ban Châu Âu kêu gọi các chuyên gia khoa học độc lập ứng tuyển vào Ủy ban Đánh giá Nguy cơ Cảnh giác Dược (PRAC) của EMA. Thời hạn nộp hồ sơ là ngày 8 tháng 1 năm 2027.",
-   "importance": 1
-  },
-  {
-   "id": "b396510c1aa4",
-   "agency": "EMA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-14",
-   "title": "EMA triển khai nộp thông tin sản phẩm điện tử…",
-   "brief": "",
-   "summary": "EMA, HMA và Ủy ban Châu Âu chính thức mở tiếp nhận nộp thông tin sản phẩm điện tử (ePI) tự nguyện đối với các vaccine cấp phép tập trung từ ngày 14/12/2026.",
-   "importance": 3
   }
  ]
 }

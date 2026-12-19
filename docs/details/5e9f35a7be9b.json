@@ -1,0 +1,65 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) ban hành Cảnh báo An toàn Người bệnh Quốc gia (NatPSA/2026/008/MHRA) và quyết định thu hồi thuốc Cấp 1 đối với 2 lô thuốc Uniphyllin 200mg (theophylline monohydrate) dạng viên nén giải phóng kéo dài do Ennogen IP Ltd sản xuất. Quyết định được đưa ra sau khi kết quả kiểm tra độ ổn định phát hiện tốc độ giải phóng hoạt chất nhanh hơn dự kiến, làm gia tăng nguy cơ quá liều hấp thu.",
+ "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) issued a National Patient Safety Alert (NatPSA/2026/008/MHRA) and a Class 1 medicines recall for two batches of Uniphyllin 200mg (theophylline monohydrate) prolonged-release tablets manufactured by Ennogen IP Ltd. This action was taken following stability testing that identified faster-than-expected drug release, increasing the risk of over-absorption.",
+ "details_vi": [
+  "Ennogen IP Ltd thực hiện thu hồi phòng ngừa đối với 2 lô thuốc Uniphyllin 200mg prolonged release tablets gồm lô 10029464 (hạn dùng 30/11/2028, phân phối từ 03/11/2026) và lô 10029465 (hạn dùng 30/11/2028, phân phối từ 24/11/2026).",
+  "Sản phẩm có số giấy phép lưu hành PL 55612/0063, mã SNOMED 2327911000001108 và mã GTIN 5056682201124, với khoảng 17.236 hộp đã được phân phối từ nhà bán buôn đến các nhà thuốc.",
+  "Lỗi chất lượng được xác định là tốc độ giải phóng dược chất nhanh hơn dự kiến, dẫn đến tăng tốc độ hấp thu theophylline và nguy cơ gây các tác dụng bất lợi nghiêm trọng như buồn nôn, nôn, run, hồi hộp, nặng hơn có thể gây loạn nhịp tim hoặc co giật.",
+  "MHRA ghi nhận các báo cáo an toàn bổ sung vào ngày 17/12/2026, bao gồm hai trường hợp tử vong ở bệnh nhân sử dụng theophylline, mặc dù hiện chưa đủ bằng chứng để thiết lập mối quan hệ nhân quả giữa các ca tử vong này với lỗi chất lượng của thuốc.",
+  "Các cơ sở y tế tuyến chăm sóc ban đầu và chuyên sâu, nhà thuốc, bác sĩ gia đình có hoạt động cấp phát thuốc phải dừng cung cấp ngay lập tức các lô bị ảnh hưởng, tiến hành biệt trữ toàn bộ tồn kho và hoàn trả theo quy trình của nhà cung cấp trước ngày 22/12/2026.",
+  "Dược sĩ và nhân viên y tế phải liên hệ ngay với bệnh nhân đã được cấp phát từ các lô bị lỗi (hoặc từ ngày 03/11/2026 nếu không rõ thông tin truy xuất) để sắp xếp đánh giá lại việc điều trị và cung cấp thuốc thay thế từ các lô không bị ảnh hưởng hoặc thuốc thay thế phù hợp."
+ ],
+ "details_en": [
+  "Ennogen IP Ltd is recalling two precautionary batches of Uniphyllin 200mg prolonged-release tablets: batch 10029464 (expiry 30/11/2028, first distributed 03/11/2026) and batch 10029465 (expiry 30/11/2028, first distributed 24/11/2026).",
+  "The affected product holds license number PL 55612/0063, SNOMED code 2327911000001108, and GTIN 5056682201124, with approximately 17,236 packs distributed from wholesalers to pharmacies.",
+  "The identified quality defect involves faster-than-expected drug release, which could increase the rate of theophylline absorption and the risk of severe adverse effects such as nausea, vomiting, tremors, palpitations, and potentially cardiac arrhythmias or seizures in severe cases.",
+  "The MHRA received further safety reports on 17 December 2026, including two fatalities involving patients receiving theophylline, though there is currently insufficient evidence to establish a causal association between these deaths and the quality defect.",
+  "Primary and secondary care settings, pharmacies, and dispensing general practices must immediately stop supplying the impacted batches, quarantine all remaining stock, and return them via the supplier's approved process by 22 December 2026.",
+  "Pharmacists and healthcare professionals must promptly identify and contact patients dispensed the affected batches (or dispensed from 03/11/2026 if traceability is unavailable) to arrange urgent treatment reviews and replacement supplies from unaffected batches or suitable alternatives."
+ ],
+ "affected_vi": "Các cơ sở khám chữa bệnh tuyến chăm sóc ban đầu và chuyên sâu, nhà thuốc cộng đồng, bác sĩ gia đình có hoạt động cấp phát thuốc, và bệnh nhân đang sử dụng thuốc Uniphyllin 200mg thuộc hai lô 10029464 và 10029465 tại Vương quốc Anh.",
+ "affected_en": "Primary and secondary care healthcare settings, community pharmacies, dispensing general practices, and patients prescribed or taking Uniphyllin 200mg batches 10029464 and 10029465 in the UK.",
+ "timeline": [
+  {
+   "date": "2026-11-03",
+   "event_vi": "Lô thuốc 10029464 bắt đầu được phân phối ra thị trường.",
+   "event_en": "Batch 10029464 was first distributed to the market."
+  },
+  {
+   "date": "2026-11-24",
+   "event_vi": "Lô thuốc 10029465 bắt đầu được phân phối ra thị trường.",
+   "event_en": "Batch 10029465 was first distributed to the market."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "MHRA ban hành thông báo thu hồi ban đầu đối với sản phẩm Uniphyllin 200mg.",
+   "event_en": "The MHRA issued the initial recall notification for Uniphyllin 200mg."
+  },
+  {
+   "date": "2026-12-17",
+   "event_vi": "MHRA nhận được thêm các báo cáo an toàn bổ sung, bao gồm 2 trường hợp tử vong liên quan đến bệnh nhân dùng theophylline.",
+   "event_en": "The MHRA received further safety reports, including two fatalities involving patients receiving theophylline."
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "MHRA phát hành Cảnh báo An toàn Người bệnh Quốc gia NatPSA/2026/008/MHRA, tăng cường biện pháp thu hồi Cấp 1.",
+   "event_en": "The MHRA published National Patient Safety Alert NatPSA/2026/008/MHRA, reinforcing the Class 1 recall."
+  },
+  {
+   "date": "2026-12-22",
+   "event_vi": "Thời hạn hoàn tất các hành động thu hồi, biệt trữ và liên hệ bệnh nhân theo cảnh báo.",
+   "event_en": "Deadline to complete recall actions, quarantine, and patient contact requirements under the alert."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát hoạt động kiểm soát chất lượng đối với các chế phẩm dạng viên nén giải phóng kéo dài (prolonged-release), đặc biệt là các thử nghiệm độ hòa tan và độ ổn định theo thời gian thực.",
+  "Lưu ý rủi ro liên quan đến hiện tượng giải phóng dược chất nhanh hơn dự kiến (dose dumping / faster drug release) đối với các hoạt chất có khoảng điều trị hẹp như theophylline.",
+  "Theo dõi chặt chẽ dữ liệu cảnh giác dược (pharmacovigilance) và các thông báo thu hồi quốc tế từ các cơ quan quản lý như MHRA, FDA hoặc EMA để chủ động kiểm tra các lô thuốc tương tự tại thị trường trong nước."
+ ],
+ "implications_en": [
+  "Conduct thorough quality control reviews for prolonged-release solid oral dosage forms, focusing particularly on dissolution testing and real-time stability studies.",
+  "Pay close attention to the risks associated with accelerated or faster-than-expected drug release profiles (such as dose dumping) for narrow therapeutic index active ingredients like theophylline.",
+  "Monitor global pharmacovigilance data and international drug recall alerts from agencies such as the MHRA, FDA, or EMA to proactively evaluate similar product batches in domestic markets."
+ ],
+ "source_excerpt": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release. From: Medicines and Healthcare products Regulatory Agency Published: 18 December 2026 Message type: National patient safety alert Medical specialty: Anaesthetics and intensive care , Cancer , Cardiovascular disease and lipidology , Care home staff and Critical care Show 26 more Dispensing GP practices , Ear, nose and throat , Emergency medicine , Endocrinology, diabetology and metabolism , General practice , General surgery , GI, hepatology and pancreatic disorders , Haematology and oncology , Immunology and vaccination , Immunosuppression and transplantation , Infection prevention , Infectious disease , Neurology , Orthopaedics , Paediatrics and neonatology , Pain management and palliation , Pathology , Pharmacy , Physiotherapy and occupational therapy , Pregnancy , Psychiatry , Respiratory disease and allergy , Rheumatology , Theatre practitioners , Urology and nephrology , and Vascular and cardiac surgery Issued: 18 December 2026 This alert is for action by: primary and secondary care, specifically those involved in GPs and pharmacy services, including dispensing general practices and those involved in specialist prescribing. Implementation should be coordinated by an executive leader (or equivalent role in organisations without executive boards) supported by Chief Pharmacists/Superintendents, as well as leaders in General Practice and community pharmacy. National Patient Safety Alert Reference Number NatPSA/2026/008/MHRA DMRC reference Number DMRC- 41763872 Licence Holder Ennogen IP Ltd. Medicine details UNIPHYLLIN 200mg prolonged release tablets PL 55612/0063 Active Ingredient: theophylline monohydrate SNOMED code: 2327911000001108 GTIN: 5056682201124 Affected Lot Batch Numbers Skip past table 1 Batch No. Expiry Date Pack Size First Distributed 10029464 30/11/2028 56 03/11/2026 10029465 30/11/2028 56 24/11/2026 Explanation of identified safety issue Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected …"
+}

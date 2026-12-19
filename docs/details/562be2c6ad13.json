@@ -1,0 +1,32 @@
+{
+ "background_vi": "Vào ngày 18/12/2026, Văn phòng Trách nhiệm Ngân sách Chính phủ Hoa Kỳ (GAO) đã công bố một báo cáo mới liên quan đến ngành dược phẩm. Báo cáo này tập trung vào các giải pháp thúc đẩy sản xuất thuốc generic trong nước tại Hoa Kỳ.",
+ "background_en": "On December 18, 2026, the US Government Accountability Office (GAO) released a new report focusing on the pharmaceutical industry. The report highlights solutions to boost the domestic production of generic pharmaceuticals in the United States.",
+ "details_vi": [
+  "Báo cáo mới của GAO nhấn mạnh nhu cầu cải thiện việc dự báo nhu cầu trong tương lai nhằm thúc đẩy sản xuất dược phẩm generic tại thị trường nội địa Hoa Kỳ.",
+  "Bên cạnh đó, báo cáo cũng đưa ra khuyến nghị đối với Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) về việc thiết lập các quy định rõ ràng hơn đối với công nghệ sản xuất tiên tiến.",
+  "Ngoài ra, GAO đề xuất cần thực hiện các nỗ lực nhằm giảm thiểu chi phí liên quan đến việc triển khai các phương pháp sản xuất tiên tiến này cho các nhà sản xuất."
+ ],
+ "details_en": [
+  "The new GAO report highlights the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US.",
+  "Additionally, the report recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology.",
+  "Furthermore, the GAO suggests that efforts be made to reduce the costs associated with implementing these advanced manufacturing methods for manufacturers."
+ ],
+ "affected_vi": "Các nhà sản xuất thuốc generic và các công ty dược phẩm đang hoặc có dự định triển khai công nghệ sản xuất tiên tiến tại Hoa Kỳ.",
+ "affected_en": "Generic drug manufacturers and pharmaceutical companies implementing or planning to implement advanced manufacturing technologies in the US.",
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "event_vi": "GAO công bố báo cáo mới về sản xuất thuốc generic tại Hoa Kỳ.",
+   "event_en": "GAO released a new report regarding generic drug manufacturing in the US."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các động thái tiếp theo của FDA trong việc xây dựng các quy định hướng dẫn về công nghệ sản xuất tiên tiến (advanced manufacturing technology).",
+  "Xem xét các xu hướng dự báo nhu cầu thị trường và áp dụng công nghệ sản xuất tiên tiến nếu định hướng xuất khẩu hoặc mở rộng sang thị trường Hoa Kỳ."
+ ],
+ "implications_en": [
+  "Monitor subsequent FDA actions regarding the establishment of clearer regulations on advanced manufacturing technology.",
+  "Evaluate market demand forecasting trends and advanced manufacturing adoption if targeting or expanding into the US market."
+ ],
+ "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+}

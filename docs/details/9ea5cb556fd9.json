@@ -1,0 +1,52 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Y tế Anh quốc (MHRA) đã phát hành thông báo thu hồi thuốc và Cảnh báo An toàn Người bệnh Quốc gia đối với 2 lô thuốc Uniphyllin 200 mg prolonged-release tablets. Quyết định này được đưa ra như một biện pháp phòng ngừa sau khi kết quả kiểm tra độ ổn định phát hiện tốc độ giải phóng dược chất nhanh hơn dự kiến. Tình trạng này có nguy cơ làm tăng tốc độ hấp thu theophylline và tiềm ẩn các tác dụng không mong muốn nghiêm trọng cho người bệnh.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a drug recall and a National Patient Safety Alert for two batches of Uniphyllin 200 mg prolonged-release tablets. This action was taken as a precautionary measure following stability testing that identified a faster-than-expected drug release rate, which could increase the rate of theophylline absorption and the risk of serious adverse effects.",
+ "details_vi": [
+  "Hai lô thuốc Uniphyllin 200 mg prolonged-release tablets bị thu hồi mang số lô 10029464 và 10029465.",
+  "Lỗi chất lượng được phát hiện qua thử nghiệm độ ổn định cho thấy thuốc giải phóng hoạt chất nhanh hơn dự kiến, dẫn đến nguy cơ tăng tốc độ hấp thu theophylline.",
+  "Các tác dụng không mong muốn có thể xảy ra bao gồm buồn nôn, nôn, run tay, hồi hộp đánh trống ngực, và trong trường hợp nặng có thể gây rối loạn nhịp tim hoặc co giật.",
+  "MHRA đã nhận được 5 báo cáo qua hệ thống Thẻ Vàng (Yellow Card) liên quan đến bệnh nhân được kê đơn hoặc cung cấp theophylline, trong đó có 2 trường hợp tử vong, tuy nhiên hiện chưa đủ bằng chứng để xác định các sự cố này liên quan đến thuốc hay lỗi chất lượng.",
+  "Nhàmanufacturer Ennogen IP Ltd xác nhận khoảng 17.236 hộp thuộc các lô bị ảnh hưởng đã được bán từ nhà phân phối đến các hiệu thuốc và số tồn kho còn lại sẽ không được phân phối tiếp.",
+  "MHRA đã nâng mức thu hồi từ Cấp 2 ban đầu lên Cấp 1 kèm theo Cảnh báo An toàn Người bệnh Quốc gia để đảm bảo nhân viên y tế thực hiện các hành động thích hợp.",
+  "Bệnh nhân đang sử dụng thuốc thuộc hai lô trên được hướng dẫn liên hệ ngay với dược sĩ để được đổi thuốc thay thế khẩn cấp, đồng thời tuyệt đối không tự ý ngừng thuốc đột ngột."
+ ],
+ "details_en": [
+  "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled.",
+  "The quality defect was identified during stability testing, which showed that the medicine released its active ingredient faster than expected, increasing the rate of theophylline absorption.",
+  "Potential risks include nausea, vomiting, tremors, palpitations, and in severe cases, cardiac arrhythmias or seizures.",
+  "The MHRA received five Yellow Card reports concerning patients prescribed or supplied theophylline, including two fatalities, though there is currently insufficient evidence to link these events directly to the medicine or quality defect.",
+  "The manufacturer, Ennogen IP Ltd, confirmed that approximately 17,236 packs of the affected batches were distributed from wholesalers to pharmacies, and remaining stock will not be distributed.",
+  "The MHRA reinforced the initial Class 2 recall by issuing a Class 1 Recall and a National Patient Safety Alert.",
+  "Patients taking the affected batches are advised to contact their pharmacist immediately for an urgent replacement while continuing to take their medication as prescribed without abrupt cessation."
+ ],
+ "affected_vi": "Doanh nghiệp sản xuất Ennogen IP Ltd, các cơ sở bán buôn và nhà thuốc tại Anh, cùng với bệnh nhân đang sử dụng thuốc Uniphyllin 200 mg để điều trị hen suyễn, các bệnh lý phổi mạn tính dài hạn và suy tim.",
+ "affected_en": "The manufacturer Ennogen IP Ltd, wholesalers and pharmacies in the UK, and patients using Uniphyllin 200 mg for asthma, long-term lung conditions, and certain types of heart failure.",
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "event_vi": "MHRA ban hành quyết định thu hồi Cấp 2 đối với sản phẩm.",
+   "event_en": "The MHRA issued a Class 2 recall for the product."
+  },
+  {
+   "date": "2026-12-17",
+   "event_vi": "MHRA nhận được 5 báo cáo qua hệ thống Thẻ Vàng liên quan đến bệnh nhân sử dụng theophylline.",
+   "event_en": "The MHRA received five Yellow Card reports concerning patients prescribed theophylline."
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "MHRA nâng mức thu hồi lên Cấp 1, ban hành Cảnh báo An toàn Người bệnh Quốc gia và phát thông cáo báo chí.",
+   "event_en": "The MHRA reinforced the recall to Class 1, issued a National Patient Safety Alert, and published a press release."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát danh mục các sản phẩm thuốc chứa theophylline dạng giải phóng kéo dài có cấu trúc tương tự tại thị trường liên quan về dữ liệu kiểm tra độ ổn định và tốc độ giải phóng dược chất.",
+  "Theo dõi chặt chẽ các thông tin cảnh báo an toàn từ các cơ quan quản lý quốc tế (MHRA, EMA, FDA) liên quan đến lỗi giải phóng hoạt chất đột ngột (dose dumping hoặc giải phóng nhanh ở các dạng bào chế phóng thích kéo dài).",
+  "Lưu ý các nhà sản xuất và đăng ký thuốc cần kiểm soát nghiêm ngặt các thông số kỹ thuật CMC trong thử nghiệm độ ổn định để tránh rủi ro thu hồi hàng loạt."
+ ],
+ "implications_en": [
+  "Review product portfolios of prolonged-release theophylline products for stability testing data regarding drug release rates.",
+  "Closely monitor safety alerts from international regulators (MHRA, EMA, FDA) regarding unexpected rapid drug release or dose-dumping issues in extended-release formulations.",
+  "Ensure strict adherence to CMC specifications during stability studies to mitigate the risk of batch recalls."
+ ],
+ "source_excerpt": "Press release Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug release. From: Medicines and Healthcare products Regulatory Agency Published: 18 December 2026 This could increase the rate of theophylline absorption and the risk of adverse effects, including nausea, vomiting, tremors, palpitations and, in severe cases, cardiac arrhythmias or seizures. Yesterday, 17 December, the Medicines and Healthcare products Regulatory Agency (MHRA) received five Yellow Card reports concerning patients who had been prescribed or supplied theophylline, two of which involved fatalities. At present, there is insufficient evidence to establish whether these events were associated with the medicine or the identified quality defect. The MHRA continues to evaluate all emerging reports of side effects of theophylline. The medicines regulator has today reinforced the Class 2 Recall of 14 December 2026 by issuing a Class 1 Recall and a National Patient Safety Alert to ensure healthcare professionals take appropriate action to minimise potential risks to patients. Uniphyllin 200 mg prolonged-release tablets are used to treat breathing problems associated with asthma and other long-term lung conditions, as well as certain types of heart failure. Dr. Stephanie Millican, Deputy Director for Benefit Risk Evaluation at the MHRA shared the following advice to people taking Uniphyllin 200mg prolonged release tablets: If you take Uniphyllin, and batch numbers 10029464 or 10029465 are printed on the carton or blister strip, speak to your pharmacist immediately to get an urgent replacement. In the meantime, it is important that you don’t stop taking your medicine abruptly but continue to take it as prescribed. Patients who experience new or worsening side effects, particularly nausea, vomiting, shaking, palpitations or a sudden deterioration in their condition, should seek urgent medical advice. Severe symptoms, including seizures or serious heart rhythm disturbances are an emergency requiring immediate medical attention. Patients who experience adverse reactions or have any questions about the medication should seek medical attention. Any suspected adverse reactions should also be reported via the MHRA Yellow Card scheme. The manufacturer, Ennogen IP Ltd has confirmed …"
+}
