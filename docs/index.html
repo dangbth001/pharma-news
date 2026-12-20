@@ -344,7 +344,7 @@ function card(it) {
     ${dateLine(it)}
     <h3>${esc(titleOf(it))}</h3>
     <p class="sum short">${esc(shortSum(it))}</p>
-    <div class="more">${n ? `${n} ${state.lang === "en" ? "key points" : "điểm chính"} · ` : ""}${state.lang === "en" ? "Read more" : "Xem chi tiết"} ›</div>
+    <div class="more">${n ? `${n} ${state.lang === "en" ? "key points" : "điểm chính"} · ` : ""}${(() => { const k = (byCluster[it.cluster_id] || []).length - 1; return k > 0 ? `+${k} ${state.lang === "en" ? (k > 1 ? "related reports" : "related report") : "bài cùng sự kiện"} · ` : ""; })()}${state.lang === "en" ? "Read more" : "Xem chi tiết"} ›</div>
   </article></div>`;
 }
 
@@ -376,8 +376,8 @@ function detail(it) {
   if (!it._gone) h += `<button class="btn2" type="button" id="dhide">${isHidden(it.id) ? (TOKEN ? "Khôi phục tin này" : en ? "Unhide" : "Bỏ ẩn tin này") : (TOKEN ? "Xóa khỏi trang" : en ? "Hide this item" : "Ẩn tin này")}</button>`;
   h += `</div>`;
   const others = (byCluster[it.cluster_id] || []).filter(m => m.id !== it.id);
-  if (others.length) h += `<div class="also">${en ? "Also published by" : "Cũng đăng tại"}: ${others.map(o =>
-    `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.agency)} – ${esc(o.source_name)} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
+  if (others.length) h += `<div class="also">${en ? "Also reported in" : "Bài cùng sự kiện"}: ${others.map(o =>
+    `<a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${o.agency === it.agency ? esc(o.title) : `${esc(o.agency)} – ${esc(o.source_name)}`} (${fmtDay(dayOf(o))})</a>`).join("<br>")}</div>`;
   return h;
 }
 
@@ -509,16 +509,20 @@ function bindHidBar() {
   };
 }
 
+// Ẩn/xóa một tin là ẩn/xóa cả sự kiện: mọi bài cùng cụm (cùng cluster_id) đi theo.
 function toggleHidden(id, hide, quiet) {
+  const ids = (byCluster[byId[id]?.cluster_id] || [{ id }]).map(m => m.id);
+  if (!ids.includes(id)) ids.push(id);
+  const n = ids.length;
   if (TOKEN) {
-    hide ? REMOVED.add(id) : (REMOVED.delete(id), HIDDEN.delete(id));
-    saveHidden(); commitRemoved(id, hide); render();
-    if (!quiet) toast(hide ? "Đã xóa 1 tin khỏi trang" : "Đã khôi phục 1 tin", () => toggleHidden(id, !hide, true));
+    for (const i of ids) { hide ? REMOVED.add(i) : (REMOVED.delete(i), HIDDEN.delete(i)); PENDING[i] = hide; }
+    saveHidden(); savePending(); flushRemoved(); render();
+    if (!quiet) toast(hide ? `Đã xóa ${n} tin khỏi trang` : `Đã khôi phục ${n} tin`, () => toggleHidden(id, !hide, true));
     return;
   }
-  hide ? HIDDEN.add(id) : HIDDEN.delete(id);
+  for (const i of ids) hide ? HIDDEN.add(i) : HIDDEN.delete(i);
   saveHidden(); render();
-  if (!quiet) toast(hide ? "Đã ẩn 1 tin" : "Đã bỏ ẩn 1 tin", () => toggleHidden(id, !hide, true));
+  if (!quiet) toast(hide ? `Đã ẩn ${n} tin` : `Đã bỏ ẩn ${n} tin`, () => toggleHidden(id, !hide, true));
 }
 
 // Widget iPhone: nút "Đồng bộ" mở #dongbo?xoa=id1,id2 để xóa trên trang các tin đã xóa trong widget.
