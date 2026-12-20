@@ -1,0 +1,50 @@
+{
+ "background_vi": "Mức phí áp dụng cho Chương trình Tiền thẩm định của WHO (WHO Prequalification Programme) đã được giữ nguyên kể từ năm 2017. Nhằm duy trì chất lượng và tính hiệu quả của các dịch vụ tiền thẩm định theo cơ chế bù đắp chi phí (cost-recovery), WHO đã ban hành thông báo điều chỉnh biểu phí và thay đổi chính sách hỗ trợ tài chính bắt đầu từ năm 2026.",
+ "background_en": "Applicable fees for the WHO Prequalification Programme have remained unchanged since 2017. As a cost-recovery measure essential to sustaining the quality and efficiency of its prequalification services, the World Health Organization (WHO) has announced fee adjustments and policy changes starting in 2026.",
+ "details_vi": [
+  "Kể từ ngày 01/01/2026, Chương trình Tiền thẩm định của WHO sẽ áp dụng mức tăng phí thường niên 10% đối với toàn bộ các khoản phí hiện hành vốn không đổi từ năm 2017.",
+  "Mức điều chỉnh tăng 10% này sẽ được áp dụng cho năm 2026 và tiếp tục tăng thêm 10% vào năm 2027 dựa trên mức cơ sở đã điều chỉnh của năm 2026.",
+  "Sau lộ trình điều chỉnh hai năm (2026 và 2027), biểu phí sẽ được định kỳ rà soát và đánh giá hai năm một lần.",
+  "Hệ thống miễn giảm phí (fee waiver) hiện tại sẽ chính thức dừng hoạt động kể từ ngày 01/01/2026.",
+  "Để thay thế cho cơ chế miễn giảm phí bị bãi bỏ, WHO đang phát triển một cơ chế nội bộ nhằm hỗ trợ các nhà sản xuất và tạo điều kiện tiếp cận các sản phẩm y tế thiết yếu trong các lĩnh vực cụ thể.",
+  "Hiện tại, các sản phẩm kiểm soát véc-tơ (Vector Control Products - VCPs) và huyết thanh kháng nọc rắn (snake antivenoms) vẫn tiếp tục được miễn nộp phí cho đến khi có thông báo mới. Bảng biểu phí chi tiết đã được cập nhật trên trang web WHO Prequalification."
+ ],
+ "details_en": [
+  "Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017.",
+  "This adjustment applies for both 2026 and 2027, with the 2027 adjustment representing an additional 10% increase over the 2026 baseline.",
+  "Following this period, fees will be systematically reviewed every two years.",
+  "In addition, the current fee waiver system will be discontinued as of 1 January 2026.",
+  "An internal WHO mechanism to support manufacturers and promote access to essential medical products in specific areas is under development to replace the discontinued waiver system.",
+  "At present, Vector Control Products (VCPs) and snake antivenoms continue to be exempt from fees until further notice. Updated fee tables have been published on the WHO Prequalification website."
+ ],
+ "affected_vi": "Các cơ sở sản xuất nộp mới hoặc đang duy trì hồ sơ tiền thẩm định với WHO (thuốc, sinh phẩm, chẩn đoán in vitro, vắc xin), ngoại trừ các đơn vị sản xuất sản phẩm kiểm soát véc-tơ và huyết thanh kháng nọc rắn.",
+ "affected_en": "Manufacturers applying for or maintaining prequalification status with WHO (medicines, vaccines, biotherapeutics, IVDs), with the current exception of Vector Control Products and snake antivenom manufacturers.",
+ "timeline": [
+  {
+   "date": "2025-12-17",
+   "event_vi": "WHO công bố thông báo điều chỉnh biểu phí chương trình tiền thẩm định",
+   "event_en": "WHO issues notice on fee adjustments for the Prequalification Programme"
+  },
+  {
+   "date": "2026-01-01",
+   "event_vi": "Bắt đầu tăng phí 10% đợt đầu và chính thức chấm dứt hệ thống miễn giảm phí (fee waiver)",
+   "event_en": "First 10% fee increase takes effect and current fee waiver system is discontinued"
+  },
+  {
+   "date": "2027",
+   "event_vi": "Áp dụng mức tăng thêm 10% dựa trên mức phí cơ sở năm 2026",
+   "event_en": "Additional 10% fee increase applies based on the 2026 baseline"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất đang nộp hoặc duy trì chứng nhận WHO PQ cần cập nhật ngay bảng phí mới để dự trù ngân sách nộp hồ sơ cho năm 2026 và 2027.",
+  "Các đơn vị từng dự kiến xin miễn giảm phí (fee waiver) cần lưu ý cơ chế này bị bãi bỏ từ đầu năm 2026 và chủ động theo dõi cơ chế hỗ trợ nội bộ thay thế của WHO.",
+  "Các cơ sở sản xuất huyết thanh kháng nọc rắn và sản phẩm kiểm soát véc-tơ vẫn được miễn phí tạm thời nhưng cần theo dõi sát các thông báo mới từ WHO để tránh bị động khi chính sách thay đổi."
+ ],
+ "implications_en": [
+  "Manufacturers planning or maintaining WHO PQ dossiers should immediately update their budget projections to reflect the fee increases scheduled for 2026 and 2027.",
+  "Applicants planning to request fee waivers should note the discontinuation of the waiver system from 1 January 2026 and monitor updates regarding the forthcoming internal support mechanism.",
+  "Manufacturers of snake antivenoms and Vector Control Products retain fee exemptions temporarily and should follow future WHO notices closely for any policy revisions."
+ ],
+ "source_excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme (Old) News 17 December, 2025 - 19:00 (CET) Alerts ID IVD IS M V VCP Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website."
+}

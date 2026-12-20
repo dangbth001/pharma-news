@@ -1,0 +1,38 @@
+{
+ "background_vi": "WHO Drug Information là ấn phẩm định kỳ của Tổ chức Y tế Thế giới nhằm phổ biến thông tin quy chuẩn quốc tế, tiêu chuẩn kiểm nghiệm và an toàn dược phẩm. Số 4 của Tập 39 (cho năm 2025) công bố các cập nhật về chuyên luận kỹ thuật, hệ thống phân loại thuốc và danh mục tên gốc quốc tế.",
+ "background_en": "WHO Drug Information is a regular publication by the World Health Organization that disseminates regulatory information, pharmacopoeial quality standards, and drug safety developments. Issue 4 of Volume 39 (for 2025) provides updates on technical monographs, therapeutic drug classifications, and international nonproprietary names.",
+ "details_vi": [
+  "Mục tin tức dược phẩm (Pharmaceutical News) giới thiệu bài viết về phương pháp sắc ký lớp mỏng (Thin-Layer Chromatography - TLC) như một công cụ hữu hiệu trong phòng chống thuốc giả và thuốc kém chất lượng.",
+  "Ấn phẩm công bố các tài liệu tham vấn chuyên luận chất lượng (Consultation Documents) gồm: Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) và viên nén Diethylcarbamazine (Diethylcarbamazine Tablets / diethylcarbamazini compressi).",
+  "Bên cạnh đó, danh mục tham vấn kỹ thuật còn có Cefiderocol dạng bột pha dung dịch đậm đặc để truyền (Cefiderocol Powder for Concentrate for Solution for Infusion) và hoạt chất Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum).",
+  "Về hệ thống phân loại Giải phẫu - Điều trị - Hóa học và Liều xác định hàng ngày (ATC/DDD), số này cập nhật cả danh sách phân loại ATC/DDD tạm thời (Temporary) và phân loại chính thức (Final).",
+  "Phần cuối của ấn phẩm là Danh mục tên gốc quốc tế đề xuất số 134 (Proposed INN List No. 134)."
+ ],
+ "details_en": [
+  "The Pharmaceutical News section features an article detailing Thin-Layer Chromatography (TLC) as a valuable tool in the fight against substandard and falsified medicines.",
+  "The publication releases monograph consultation documents for Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) and Diethylcarbamazine Tablets (diethylcarbamazini compressi).",
+  "Consultation documents also include quality monographs for Cefiderocol Powder for Concentrate for Solution for Infusion and Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum).",
+  "Regarding the Anatomical Therapeutic Chemical/Defined Daily Dose system, the issue includes both Temporary and Final ATC/DDD classifications.",
+  "The volume concludes with the International Nonproprietary Names (INN) Proposed List No. 134."
+ ],
+ "affected_vi": "Các cơ sở sản xuất, đăng ký, nghiên cứu phát triển và kiểm nghiệm thuốc liên quan đến các hoạt chất Tenofovir Alafenamide, Diethylcarbamazine và Cefiderocol; các chuyên viên phụ trách danh pháp thuốc và mã phân loại ATC.",
+ "affected_en": "Pharmaceutical manufacturers, regulatory affairs professionals, R&D, and quality control laboratories working with Tenofovir Alafenamide, Diethylcarbamazine, or Cefiderocol, as well as teams managing INN nomenclature and ATC classifications.",
+ "timeline": [
+  {
+   "date": "2026-01-30",
+   "event_vi": "WHO phát hành ấn phẩm WHO Drug Information Tập 39, Số 4 (2025)",
+   "event_en": "WHO releases WHO Drug Information Volume 39, Number 4 (for 2025)"
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận R&D và QC cần đối chiếu dự thảo tiêu chuẩn chuyên luận của Tenofovir Alafenamide, Diethylcarbamazine Tablets và Cefiderocol để kịp thời tham gia góp ý hoặc chuẩn bị nâng cấp tiêu chuẩn kiểm nghiệm cơ sở.",
+  "Bộ phận RA cần rà soát danh sách ATC/DDD mới (tạm thời và chính thức) để chuẩn bị thông tin hồ sơ đăng ký thuốc hoặc tra cứu phân loại nhóm điều trị chính xác.",
+  "Theo dõi Proposed INN List No. 134 để đảm bảo thống nhất việc đặt tên hoạt chất trong hồ sơ phát triển thuốc mới."
+ ],
+ "implications_en": [
+  "R&D and QC departments should review the consultation monographs for Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine Tablets, and Cefiderocol against in-house specifications.",
+  "RA teams should review the updated temporary and final ATC/DDD classifications to align product dossiers and pharmacotherapeutic classification.",
+  "Monitor Proposed INN List No. 134 for standardized international nomenclature relevant to pipeline products."
+ ],
+ "source_excerpt": "Download (8.5 MB) Overview The Fourth issue of volume 39 for 2025 includes: Pharmaceutical News - Thin-Layer Chromatography: A Valuable Tool in the Fight Against Substandard/Falsified Medicines Consultation Documents - Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) - Diethylcarbamazine Tablets (diethylcarbamazini compressi) - Cefiderocol Powder for Concentrate for Solution for Infusion (cefiderocoli pulvis pro concentrato pro solutione pro infusione) - Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum) Anatomical Therapeutic Chemical/Defined Daily Dose (ATC/DDD) Classification - ATC/DDD Classification (Temporary) - ATC/DDD Classification (Final) Volume 39, issue 4 concludes with the International Nonproprietary Names (INN) List - Proposed INN List No. 134 Editors World Health Organization Number of pages 366 Reference numbers ISBN: 978-92-4-012052-5 Copyright"
+}

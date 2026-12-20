@@ -1,106 +1,6 @@
 {
- "updated_at": "2026-12-20T01:05:18+00:00",
+ "updated_at": "2026-12-20T09:19:29+00:00",
  "items": [
-  {
-   "id": "d0abcef63fc1",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-21",
-   "title": "Phân loại hệ thống xét nghiệm hoạt tính ADAMTS13…",
-   "brief": "Xếp loại thiết bị: Loại II (có kiểm soát đặc biệt)",
-   "summary": "FDA quyết định xếp hệ thống xét nghiệm hoạt tính ADAMTS13 vào nhóm thiết bị loại II (có kiểm soát đặc biệt).",
-   "importance": 2
-  },
-  {
-   "id": "8daec991b166",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-21",
-   "title": "Khuyến nghị giảm thiểu nguy cơ lây truyền…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm hỗ trợ các cơ sở đánh giá điều kiện của người hiến tặng đối với các sản phẩm tế bào, mô và sản phẩm từ tế…",
-   "importance": 3
-  },
-  {
-   "id": "d7aa7134b9a5",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-21",
-   "title": "FDA ban hành hướng dẫn chính thức về giảm thiểu…",
-   "brief": "",
-   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức dành cho ngành mang tên 'Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis…",
-   "importance": 2
-  },
-  {
-   "id": "8d4e9eae5fb4",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-21",
-   "title": "Đăng ký cơ sở gia công pha chế thuốc người và các…",
-   "brief": "Nội dung: Đăng ký cơ sở gia công pha chế thuốc và phí liên quan",
-   "summary": "FDA thông báo đệ trình đề xuất thu thập thông tin về việc đăng ký các cơ sở gia công pha chế thuốc cho người và các khoản phí liên quan lên Văn phòng Quản lý và Ngân sách (OMB) để xin phê duyệt theo…",
-   "importance": 2
-  },
-  {
-   "id": "04c2ec6bdcc9",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-21",
-   "title": "Hoạt động thu thập thông tin: Đơn xin mở rộng thời…",
-   "brief": "Đối tượng: Sản phẩm thuốc không kê đơn (OTC)",
-   "summary": "FDA đệ trình đề xuất thu thập thông tin liên quan đến các đơn xin mở rộng thời gian và phạm vi sử dụng (Time and Extent Applications) đối với các sản phẩm thuốc không kê đơn (OTC) để OMB xem xét…",
-   "importance": 2
-  },
-  {
-   "id": "a2881e486cf2",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-21",
-   "title": "Hoạt động thu thập thông tin: Bảo vệ đối tượng…",
-   "brief": "Lĩnh vực: Thử nghiệm lâm sàng và bảo vệ con người tham gia nghiên cứu",
-   "summary": "FDA thông báo trình lên OMB đề xuất thu thập thông tin về quy định bảo vệ đối tượng tham gia nghiên cứu là con người và hoạt động của Hội đồng đánh giá thể chế (IRB) theo Đạo luật Giảm bớt Gánh nặng…",
-   "importance": 2
-  },
-  {
-   "id": "e59215df66c5",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-19",
-   "title": "Thu hồi và rà soát 97 sản phẩm mỹ phẩm do Công ty…",
-   "brief": "Số lượng sản phẩm: 97 sản phẩm mỹ phẩm",
-   "summary": "Bộ Y tế/Cơ quan quản lý yêu cầu thu hồi và rà soát tổng cộng 97 sản phẩm mỹ phẩm do Công ty Gia Hỷ nhập khẩu và phân phối, bao gồm nhiều loại dầu gội, sữa tắm và kem chống nắng.",
-   "importance": 3
-  },
-  {
-   "id": "45c394ca02cf",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-19",
-   "title": "Bộ Y tế yêu cầu thu hồi 97 sản phẩm mỹ phẩm do Gia…",
-   "brief": "Cơ quan ra lệnh: Bộ Y tế",
-   "summary": "Bộ Y tế ban hành yêu cầu thu hồi trên toàn quốc 97 sản phẩm mỹ phẩm do Công ty Gia Hỷ nhập khẩu và phân phối trên thị trường.",
-   "importance": 3
-  },
-  {
-   "id": "db912c6b8e2c",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-19",
-   "title": "Thu hồi trên toàn quốc loạt mỹ phẩm nhập khẩu do…",
-   "brief": "Phạm vi: Toàn quốc",
-   "summary": "Hàng loạt sản phẩm mỹ phẩm do Công ty Gia Hỷ nhập khẩu chính thức bị ra quyết định thu hồi trên phạm vi toàn quốc.",
-   "importance": 3
-  },
-  {
-   "id": "3464bd02e5c2",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-19",
-   "title": "Lý do thu hồi 51 loại dầu gội, sữa tắm và kem…",
-   "brief": "Sản phẩm liên quan: Dầu gội, sữa tắm, kem chống nắng nhập khẩu",
-   "summary": "Thông tin chi tiết về nguyên nhân Bộ Y tế tiến hành thu hồi các mặt hàng mỹ phẩm nhập khẩu bao gồm dầu gội, sữa tắm và kem chống nắng.",
-   "importance": 2
-  },
   {
    "id": "5ba3c3910a1d",
    "agency": "DAV",
@@ -179,26 +79,6 @@
    "title": "Cục Quản lý Dược yêu cầu thu hồi 51 sản phẩm mỹ…",
    "brief": "Yêu cầu thu hồi tổng cộng 51 sản phẩm mỹ phẩm nhập khẩu.",
    "summary": "Cục Quản lý Dược ban hành thông báo yêu cầu thu hồi trên toàn quốc 51 sản phẩm mỹ phẩm bao gồm dầu gội, sữa tắm, kem chống nắng do chưa được cơ quan có thẩm quyền công bố theo quy định.",
-   "importance": 2
-  },
-  {
-   "id": "f86cab95072d",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-18",
-   "title": "Thu hồi toàn quốc 51 loại dầu gội, sữa tắm, kem…",
-   "brief": "",
-   "summary": "Cục Quản lý Dược yêu cầu ngừng ngay việc kinh doanh, sử dụng và tiến hành thu hồi trên phạm vi toàn quốc đối với 51 loại sản phẩm mỹ phẩm nhập khẩu gồm dầu gội, sữa tắm, kem chống nắng do vi phạm…",
-   "importance": 2
-  },
-  {
-   "id": "f63fd3d0e512",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-18",
-   "title": "Thu hồi 51 loại dầu gội, sữa tắm, kem chống nắng…",
-   "brief": "",
-   "summary": "Các cơ quan báo chí và Cục Quản lý Dược thông tin về đợt thu hồi 51 sản phẩm mỹ phẩm nhập khẩu không đảm bảo tính pháp lý về công bố sản phẩm.",
    "importance": 2
   },
   {
@@ -600,6 +480,126 @@
    "brief": "Quản lý hoạt động quốc tế thông qua Văn phòng Giám đốc và Nhóm Quốc tế của CBER.",
    "summary": "CBER duy trì các hoạt động quốc tế tập trung vào 4 lĩnh vực chức năng cốt lõi: trao đổi thông tin quản lý với đối tác quốc tế, thúc đẩy hòa hợp và hội tụ quy định đa phương, hợp tác kỹ thuật song…",
    "importance": 1
+  },
+  {
+   "id": "2e21c1b7de68",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-17",
+   "title": "FDA cập nhật trang thông tin các xét nghiệm bệnh…",
+   "brief": "",
+   "summary": "Trang thông tin của CBER thuộc FDA liệt kê các xét nghiệm bệnh truyền nhiễm đang được quản lý, bao gồm các xét nghiệm sàng lọc người hiến tặng đối với HIV, viêm gan B, viêm gan C, Chagas, West Nile…",
+   "importance": 1
+  },
+  {
+   "id": "bb8806d013f5",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-17",
+   "title": "Danh mục đầy đủ các xét nghiệm sàng lọc người hiến…",
+   "brief": "",
+   "summary": "FDA cung cấp danh mục chi tiết các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV.",
+   "importance": 1
+  },
+  {
+   "id": "8b82a20706be",
+   "agency": "DAV",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-16",
+   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
+   "brief": "",
+   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
+   "importance": 2
+  },
+  {
+   "id": "808772b81368",
+   "agency": "EMA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
+   "importance": 2
+  },
+  {
+   "id": "f593c3a938ca",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-16",
+   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
+   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
+   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
+   "importance": 1
+  },
+  {
+   "id": "4ebe25d7d08e",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của…",
+   "brief": "",
+   "summary": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen.",
+   "importance": 3
+  },
+  {
+   "id": "090555f89a57",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào…",
+   "brief": "",
+   "summary": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER).",
+   "importance": 3
+  },
+  {
+   "id": "71394119aae3",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "FDA tổng hợp các thông báo an toàn và nguồn cung…",
+   "brief": "",
+   "summary": "FDA cập nhật cổng thông tin tổng hợp các thông báo an toàn và tính sẵn có của chế phẩm sinh học trong năm 2026.",
+   "importance": 2
+  },
+  {
+   "id": "1e7fe4a32b34",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "Cảnh báo an toàn: Không dùng ống lấy máu IVD để…",
+   "brief": "Nguy cơ cao về phản ứng nội độc tố (endotoxin) do không kiểm soát vô khuẩn.",
+   "summary": "FDA cảnh báo các cơ sở y tế không được sử dụng ống lấy máu xét nghiệm (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân trong các liệu pháp thẩm mỹ hoặc điều trị.",
+   "importance": 3
+  },
+  {
+   "id": "060c8a79014d",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-16",
+   "title": "FDA ban hành dự thảo hướng dẫn về độ ổn định cho…",
+   "brief": "",
+   "summary": "US FDA thông báo ban hành dự thảo hướng dẫn cho ngành công nghiệp có tiêu đề 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements'.",
+   "importance": 3
+  },
+  {
+   "id": "c868aba009fe",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Ban hành hướng dẫn về chính sách tuân thủ cho một…",
+   "brief": "",
+   "summary": "FDA ban hành hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị phòng độc được NIOSH phê duyệt, bao gồm mặt nạ N95, PAPR và các loại mặt nạ tái sử dụng khác.",
+   "importance": 2
+  },
+  {
+   "id": "5f9a2d667d9e",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-15",
+   "title": "Thông tin về chương trình GDUFA III (2022-2027)",
+   "brief": "Các ứng viên ANDA có thể liên hệ genericdrugs@fda.hhs.gov để được hỗ trợ.",
+   "summary": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III (tái phê duyệt ngày 30/9/2022, có hiệu lực đến 30/9/2027).",
+   "importance": 2
   }
  ]
 }

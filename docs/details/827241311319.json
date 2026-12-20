@@ -1,0 +1,46 @@
+{
+ "background_vi": "Cổng thông tin ePQS Portal là giao diện đối ngoại dựa trên nền tảng Salesforce Community thuộc hệ thống ePQS mới của Cơ quan Tiền thẩm định Tổ chức Y tế Thế giới (WHO Prequalification Unit). Hệ thống này được xây dựng để xử lý thông tin tiền thẩm định cho nhiều nhóm sản phẩm y tế và hoạt động kiểm tra, đánh giá. Sau khi được mở thử nghiệm vào tháng 5/2025 và nhận được các phản hồi tích cực, WHO triển khai bước tiếp theo nhằm đưa cổng này vào áp dụng bắt buộc.",
+ "background_en": "The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. It serves as a centralized platform for processing prequalification information across multiple health product streams and assessment activities. Following its launch in May 2025 and receipt of positive feedback, WHO is moving forward with the next implementation phase to make the portal mandatory.",
+ "details_vi": [
+  "Hệ thống ePQS phục vụ việc xử lý thông tin tiền thẩm định (Prequalification Information) đối với thuốc (medicines), sinh phẩm chẩn đoán (diagnostics), sản phẩm kiểm soát véc-tơ (vector control products), vaccine, thiết bị tiêm chủng (immunization devices), phòng kiểm nghiệm chất lượng (quality control laboratories) và hoạt động thanh tra/kiểm tra (inspections).",
+  "Cổng thông tin ePQS Portal chính thức mở từ tháng 5/2025. Theo kế hoạch triển khai liên tục của WHO, việc sử dụng cổng ePQS Portal sẽ trở thành yêu cầu bắt buộc kể từ ngày 11/05/2026.",
+  "WHO khuyến cáo các đơn vị nộp hồ sơ (applicants) cần chủ động đảm bảo đã hoàn tất đăng ký tài khoản trước thời hạn ngày 11/05/2026 để tránh mọi nguy cơ gián đoạn trong quá trình nộp và xử lý hồ sơ.",
+  "Đối với các hồ sơ liên quan đến thiết bị tránh thai (contraceptive devices) và huyết thanh kháng nọc rắn (snake venom antidotes), các đơn vị được hướng dẫn liên hệ trực tiếp qua các đầu mối email tương ứng là diagnostics@who.int và antivenoms@who.int."
+ ],
+ "details_en": [
+  "ePQS is a platform dedicated to processing Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories, and inspections.",
+  "The ePQS portal was originally opened in May 2025. As part of its phased implementation, the use of the ePQS portal will become mandatory starting on 11 May 2026.",
+  "Applicants are advised to ensure that they are fully registered on the portal prior to 11 May 2026 to avoid any disruption to their submissions and operations.",
+  "For applications specifically pertaining to contraceptive devices and snake venom antidotes, applicants should contact diagnostics@who.int and antivenoms@who.int, respectively."
+ ],
+ "affected_vi": "Các cơ sở sản xuất, đơn vị đăng ký nộp hồ sơ tiền thẩm định WHO (WHO Prequalification) đối với thuốc, vaccine, sinh phẩm chẩn đoán, thiết bị tiêm chủng, sản phẩm kiểm soát véc-tơ, cùng các phòng kiểm nghiệm chất lượng và cơ sở thuộc diện thanh tra của WHO.",
+ "affected_en": "Manufacturers and applicants seeking WHO Prequalification for medicines, vaccines, diagnostics, immunization devices, vector control products, as well as quality control laboratories and sites subject to WHO inspections.",
+ "timeline": [
+  {
+   "date": "2025-05",
+   "event_vi": "Cổng thông tin ePQS Portal chính thức mở tiếp nhận người dùng",
+   "event_en": "ePQS portal opened to users"
+  },
+  {
+   "date": "2026-02-10",
+   "event_vi": "WHO thông báo thời hạn bắt buộc sử dụng ePQS Portal",
+   "event_en": "WHO announces mandatory use date for ePQS Portal"
+  },
+  {
+   "date": "2026-05-11",
+   "event_vi": "Việc sử dụng ePQS Portal trở thành bắt buộc đối với các đơn vị nộp hồ sơ",
+   "event_en": "Use of the ePQS Portal becomes mandatory for applicants"
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược và đơn vị tại Việt Nam đang có sản phẩm hoặc dự định nộp hồ sơ WHO Prequalification (thuốc, vaccine, phòng kiểm nghiệm...) cần rà soát và tạo tài khoản trên ePQS Portal trước ngày 11/05/2026.",
+  "Chủ động làm quen với giao diện và quy trình nộp hồ sơ trên nền tảng Salesforce Community mới của WHO để tránh phát sinh lỗi kỹ thuật làm chậm tiến độ thẩm định.",
+  "Lưu ý các trường hợp hồ sơ đặc thù như thiết bị tránh thai hoặc huyết thanh kháng nọc rắn cần liên hệ qua kênh email chỉ định của WHO."
+ ],
+ "implications_en": [
+  "Pharmaceutical manufacturers and organizations in Vietnam pursuing or holding WHO Prequalification (medicines, vaccines, QC labs) should review requirements and register on the ePQS Portal well before 11 May 2026.",
+  "Familiarize relevant regulatory personnel with the new Salesforce Community-based interface to prevent technical bottlenecks during submission.",
+  "Note the specific submission instructions for contraceptive devices and snake venom antidotes via designated email channels."
+ ],
+ "source_excerpt": "ePQS Mandatory Use announced – 11 May 2026 News 10 February, 2026 - 08:00 (CET) Alerts ID IVD IS M V VCP The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. ePQS is a platform for the processing of Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories and inspections. The ePQS portal was opened in May 2025 and positive feedback has been received. As part of continued implementation the ePQS portal will become mandatory on 11 May 2026. Applicants are therefore advised to ensure they are registered before this date to avoid any disruption. Information on the portal is availed on this webpage https://extranet.who.int/prequal/epqs/epqs-portal For applications pertaining to contraceptive devices and snake venom antidotes please contact diagnostics@who.int and antivenoms@who.int , respectively. Links ePQS Portal"
+}

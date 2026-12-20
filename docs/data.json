@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T01:05:18+00:00",
-  "new_this_run": 17,
-  "total": 590,
+  "updated_at": "2026-12-20T09:19:29+00:00",
+  "new_this_run": 3,
+  "total": 579,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,208 +176,208 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:34+00:00"
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "federal-register": {
     "ok": true,
     "found": 18,
-    "new": 9,
-    "at": "2026-12-20T00:41:34+00:00"
+    "new": 0,
+    "at": "2026-12-20T08:55:23+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-20T00:41:35+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-20T00:41:35+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-20T00:41:35+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 15,
     "new": 0,
-    "at": "2026-12-20T00:41:35+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-20T00:41:36+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-20T00:41:36+00:00"
+    "at": "2026-12-20T08:55:24+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-20T00:41:36+00:00"
+    "at": "2026-12-20T08:55:25+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-20T00:41:39+00:00"
+    "at": "2026-12-20T08:55:27+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-20T00:41:41+00:00"
+    "at": "2026-12-20T08:55:28+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-20T00:41:42+00:00"
+    "at": "2026-12-20T08:55:28+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-20T00:41:42+00:00"
+    "at": "2026-12-20T08:55:28+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:28+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 4,
-    "at": "2026-12-20T00:41:45+00:00"
+    "new": 2,
+    "at": "2026-12-20T08:55:31+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-20T00:41:46+00:00"
+    "at": "2026-12-20T08:55:32+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 3,
-    "at": "2026-12-20T00:41:47+00:00"
+    "new": 0,
+    "at": "2026-12-20T08:55:33+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 54,
-    "detailed": 4,
-    "deep": 12,
+    "done": 50,
+    "detailed": 0,
+    "deep": 10,
     "errors": [],
-    "pending_after": 150,
-    "at": "2026-12-20T01:05:18+00:00"
+    "pending_after": 103,
+    "at": "2026-12-20T09:19:29+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-20T00:41:37+00:00"
+    "at": "2026-12-20T08:55:25+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-20T00:41:37+00:00"
+    "at": "2026-12-20T08:55:26+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-20T00:41:37+00:00"
+    "at": "2026-12-20T08:55:26+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-20T00:41:38+00:00"
+    "at": "2026-12-20T08:55:26+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 8,
-    "at": "2026-12-20T00:41:45+00:00"
+    "new": 3,
+    "at": "2026-12-20T08:55:32+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:29+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:29+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:29+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:29+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-20T00:41:43+00:00"
+    "at": "2026-12-20T08:55:30+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 67,
     "new": 0,
-    "at": "2026-12-20T00:41:44+00:00"
+    "at": "2026-12-20T08:55:31+00:00"
    }
   }
  },
@@ -704,8 +704,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "e59215df66c5",
-   "is_primary": true
+   "cluster_id": "aa9e07d450d5",
+   "is_primary": false
   },
   {
    "id": "45c394ca02cf",
@@ -739,8 +739,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "45c394ca02cf",
-   "is_primary": true
+   "cluster_id": "aa9e07d450d5",
+   "is_primary": false
   },
   {
    "id": "db912c6b8e2c",
@@ -774,8 +774,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "db912c6b8e2c",
-   "is_primary": true
+   "cluster_id": "aa9e07d450d5",
+   "is_primary": false
   },
   {
    "id": "3464bd02e5c2",
@@ -807,8 +807,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3464bd02e5c2",
-   "is_primary": true
+   "cluster_id": "6d16ce3dd0e4",
+   "is_primary": false
   },
   {
    "id": "5ba3c3910a1d",
@@ -1081,8 +1081,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f86cab95072d",
-   "is_primary": true
+   "cluster_id": "6d16ce3dd0e4",
+   "is_primary": false
   },
   {
    "id": "f63fd3d0e512",
@@ -1108,8 +1108,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f63fd3d0e512",
-   "is_primary": true
+   "cluster_id": "6d16ce3dd0e4",
+   "is_primary": false
   },
   {
    "id": "9beeecb73c72",
@@ -3860,8 +3860,8 @@
    "importance": 1,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "105b65bbae6d",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
    "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
    "summary_vi": "Báo chí phản ánh thông tin Công ty Cổ phần Traphaco gửi thông điệp trấn an đối tác liên quan đến chất lượng sản phẩm và mức độ tuân thủ quy định quản lý dược sau vụ việc liên quan đến nguyên liệu sản xuất. Tin tức đề cập đến trách nhiệm tuân thủ quy chuẩn chất lượng của doanh nghiệp.",
@@ -4905,6 +4905,39 @@
    "has_deep": true
   },
   {
+   "id": "d0f319149fe1",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-20T08:55:32+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNam1vdlRiQktrZGMySVJfWlFfb0Z6cnJqdmIwaHBFX29wSE9oZE1zQUtFX01PVUQ2R2R2VkZZV2pLa3d5MXBaNnlNNUVNeWZ5V2E1cGpnYlhRZUttaktPQ0hic0hvaEkzT29lX1lXREZMRWpNV3hleHZXbUU0WjRlZE9qOHEzWEJVVjhTYnFrMHNaT3U0TWJxUEZ3SmM3SnZYMGlhUEdMZzV6cGlHb1hSTkZKTU5lWDhpcmxyWTZyX1Vzb3ZLTTZUdQ?oc=5",
+   "title": "Bộ Y tế: 1.347 lô thuốc Traphaco dùng bột Talc 'chưa phát hiện không đạt chất lượng'",
+   "published": "2026-12-14",
+   "excerpt": "Nguồn: https://www.24h.com.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Bộ Y tế: 1.347 lô thuốc Traphaco dùng bột Talc chưa phát hiện không đạt chất lượng",
+   "title_en": "Ministry of Health: 1,347 batches of Traphaco drugs using Talc powder have not been found to be substandard",
+   "summary_vi": "Bộ Y tế cho biết chưa phát hiện 1.347 lô thuốc của Traphaco sử dụng bột Talc không đạt chất lượng.",
+   "summary_en": "The Ministry of Health stated that no substandard quality has been detected among 1,347 batches of Traphaco drugs using Talc powder.",
+   "key_points_vi": [
+    "Liên quan đến 1.347 lô thuốc Traphaco dùng bột Talc",
+    "Chưa phát hiện không đạt chất lượng"
+   ],
+   "key_points_en": [
+    "Relates to 1,347 batches of Traphaco drugs using Talc powder",
+    "No substandard quality detected so far"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
+  },
+  {
    "id": "409f3905ba26",
    "source_id": "dav-press",
    "agency": "DAV",
@@ -4934,8 +4967,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "409f3905ba26",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "cf9501b32b00",
@@ -4965,8 +4998,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "cf9501b32b00",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "99f0686f30f5",
@@ -5362,8 +5395,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "603a533d6ae2",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "4aef97426efc",
@@ -5395,8 +5428,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "4aef97426efc",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "afbb337f8629",
@@ -5426,8 +5459,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "afbb337f8629",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "79469267cc5e",
@@ -5457,8 +5490,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "79469267cc5e",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "99a3b909c05c",
@@ -5519,8 +5552,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "88be9ea21969",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "574c697985bf",
@@ -5552,8 +5585,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "574c697985bf",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "927f557f97dc",
@@ -5585,8 +5618,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "927f557f97dc",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "d30221115ea1",
@@ -6545,8 +6578,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "1e665d0b5d57",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "4ae6a88cfbb2",
@@ -6572,8 +6605,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "4ae6a88cfbb2",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "d77bea98cd14",
@@ -6599,8 +6632,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d77bea98cd14",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "b14a599946ed",
@@ -6626,8 +6659,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b14a599946ed",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "9a31572c5cda",
@@ -6692,8 +6725,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b6849126e938",
-   "is_primary": true
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false
   },
   {
    "id": "c9e6bd9f6bbf",
@@ -6753,8 +6786,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "927cfd25b676",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6784,8 +6817,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d79fa2ea860c",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6815,8 +6848,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "c085e8085a63",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6848,8 +6881,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "0c76326bb4bd",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6879,8 +6912,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "850acf883839",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6910,8 +6943,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "192b344551c6",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -6941,8 +6974,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "167350ed9d67",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -7005,7 +7038,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "1e665d0b5d57",
+   "cluster_id": "99b2484e8fca",
    "is_primary": false,
    "date_checked": true
   },
@@ -7038,8 +7071,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f3e2372b3dc1",
-   "is_primary": true,
+   "cluster_id": "99b2484e8fca",
+   "is_primary": false,
    "date_checked": true
   },
   {
@@ -7104,7 +7137,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b6849126e938",
+   "cluster_id": "99b2484e8fca",
    "is_primary": false,
    "date_checked": true
   },
@@ -7778,8 +7811,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b31cdf2b9203",
-   "is_primary": true
+   "cluster_id": "bb843e8f996c",
+   "is_primary": false
   },
   {
    "id": "99b2484e8fca",
@@ -10707,6 +10740,37 @@
    "deadline": "2026-01-13",
    "relevant": true,
    "detailed": false
+  },
+  {
+   "id": "a5ff1a16346c",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-20T08:55:32+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pVGlaMXliN1RRcmluN0ZXMmsxbGFrWGwyaXBpN0RSNmdRUlBEYngwWHJfUmRFM1Nrdk50MU5yVnlRa2pIM21Sa2dBeFJuZ3VINnR0aVJpbXBCaHlhR183UFgtazV1cWc3TlNnbm83Z1hBYVpVV2pN?oc=5",
+   "title": "Dược Phúc Vinh bị Bộ Y tế xử phạt",
+   "published": "2026-12-08",
+   "excerpt": "Nguồn: https://vietnamnet.vn",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Dược Phúc Vinh bị Bộ Y tế xử phạt",
+   "title_en": "Phuc Vinh Pharma penalized by the Ministry of Health",
+   "summary_vi": "Cục Quản lý Dược / Bộ Y tế ban hành quyết định xử phạt vi phạm hành chính đối với Công ty cổ phần Dược phẩm Phúc Vinh.",
+   "summary_en": "The Drug Administration of Vietnam / Ministry of Health issued an administrative penalty decision against Phuc Vinh Pharmaceutical Joint Stock Company.",
+   "key_points_vi": [
+    "Xử phạt vi phạm hành chính công ty Dược Phúc Vinh"
+   ],
+   "key_points_en": [
+    "Administrative penalty imposed on Phuc Vinh Pharma"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a5ff1a16346c",
+   "is_primary": true
   },
   {
    "id": "9f168e7a72f0",
@@ -14015,8 +14079,8 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "452bce984579",
-   "is_primary": true,
+   "cluster_id": "6227e0d572cd",
+   "is_primary": false,
    "title_vi": "Sở Y tế Hà Nội yêu cầu thu hồi nước muối sinh lý SATBB 550ml",
    "title_en": "Hanoi Department of Health orders recall of SATBB saline 550ml",
    "summary_vi": "Sở Y tế Hà Nội đã ban hành lệnh thu hồi sản phẩm nước muối sinh lý SATBB quy cách 550ml do vấn đề chất lượng.",
@@ -14104,8 +14168,8 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "ccc571c26ba9",
-   "is_primary": true,
+   "cluster_id": "6227e0d572cd",
+   "is_primary": false,
    "title_vi": "Thu hồi toàn quốc lô nước muối sinh lý kém chất lượng",
    "title_en": "Nationwide recall of substandard saline solution batch",
    "summary_vi": "Cục Quản lý Dược ra quyết định thu hồi toàn quốc một lô nước muối sinh lý do không đảm bảo yêu cầu chất lượng.",
@@ -18552,13 +18616,30 @@
    "published": "2026-04-30",
    "excerpt": "There have been reports of worsening nasal congestion (rebound congestion) when the effects of nasal decongestant sprays or drops containing xylometazoline hydrochloride and oxymetazoline hydrochloride, wear off.",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "64256c59de5b",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Cập nhật an toàn thuốc MHRA: Nguy cơ sung huyết hồi ứng, viêm mũi do thuốc và quen thuốc khi lạm dụng xịt/nhỏ mũi chứa xylometazoline/oxymetazoline",
+   "title_en": "MHRA Drug Safety Update: Increased risk of rebound congestion, rhinitis medicamentosa, and tachyphylaxis with overuse of nasal sprays and drops containing xylometazoline hydrochloride / oxymetazoline hydrochloride",
+   "summary_vi": "MHRA cảnh báo việc lạm dụng thuốc xịt và nhỏ mũi chứa xylometazoline hoặc oxymetazoline quá 5 ngày liên tục có thể gây sung huyết hồi ứng, viêm mũi do thuốc (rhinitis medicamentosa) và hiện tượng quen thuốc (tachyphylaxis). Nhân viên y tế cần tư vấn bệnh nhân không dùng quá liều hoặc dùng kéo dài, đồng thời thông tin sản phẩm sẽ được cập nhật cảnh báo mạnh mẽ hơn.",
+   "summary_en": "The MHRA warns that overuse of nasal sprays and drops containing xylometazoline or oxymetazoline for more than 5 consecutive days can cause rebound congestion, rhinitis medicamentosa, and tachyphylaxis. Healthcare professionals should advise patients not to exceed the recommended dose or duration, and product information will be updated with strengthened warnings.",
+   "key_points_vi": [
+    "Chỉ sử dụng tối đa trong 5 ngày liên tục, không vượt quá liều khuyến cáo hàng ngày.",
+    "Nguy cơ chính gồm sung huyết hồi ứng, viêm mũi do thuốc (rhinitis medicamentosa) và giảm tác dụng nhanh (tachyphylaxis).",
+    "Thông tin sản phẩm sẽ được chuyển đổi để tăng cường cảnh báo trong vài tháng tới."
+   ],
+   "key_points_en": [
+    "For short-term use only, not to exceed 5 consecutive days and the recommended daily dose.",
+    "Main risks include rebound congestion, rhinitis medicamentosa, and tachyphylaxis.",
+    "Product information will transition over the coming months to include strengthened warnings."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "07a615ea33bb",
@@ -18570,14 +18651,28 @@
    "title": "Use of AI Agents leads to the first FDA Warning Letter relating to AI - ECA Academy - GMP-Compliance.org",
    "published": "2026-04-22",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "07a615ea33bb",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Sử dụng tác nhân AI dẫn đến Thư cảnh cáo đầu tiên của FDA liên quan đến Trí tuệ nhân tạo",
+   "title_en": "Use of AI Agents leads to the first FDA Warning Letter relating to AI",
+   "summary_vi": "ECA Academy đưa tin về việc FDA ban hành Thư cảnh cáo (Warning Letter) đầu tiên liên quan đến việc sử dụng các tác nhân Trí tuệ nhân tạo (AI Agents) trong ngành dược.",
+   "summary_en": "ECA Academy reports that the FDA has issued its first Warning Letter related to the use of Artificial Intelligence (AI) agents in the pharmaceutical industry.",
+   "key_points_vi": [
+    "Thư cảnh cáo đầu tiên của FDA liên quan đến AI",
+    "Cảnh báo về việc ứng dụng tác nhân AI trong hoạt động dược phẩm"
+   ],
+   "key_points_en": [
+    "First FDA Warning Letter relating to AI",
+    "Focuses on the use of AI agents in pharmaceutical operations"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "426350ea3e91",
@@ -18593,10 +18688,22 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "426350ea3e91",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Quy định GMP đối với quá trình phát triển thuốc là gì?",
+   "title_en": "What are the GMP Requirements for Drug Development?",
+   "summary_vi": "Bài viết tổng quan từ ECA Academy về các yêu cầu Thực hành sản xuất tốt (GMP) áp dụng trong quá trình phát triển dược phẩm.",
+   "summary_en": "An overview article from ECA Academy detailing Good Manufacturing Practice (GMP) requirements applicable to drug development processes.",
+   "key_points_vi": [
+    "Tổng quan yêu cầu GMP cho phát triển thuốc"
+   ],
+   "key_points_en": [
+    "Overview of GMP requirements for drug development"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "fda1745e79d6",
@@ -18612,10 +18719,22 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "fda1745e79d6",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Yêu cầu GMP đối với vật liệu bao bì dược phẩm là gì?",
+   "title_en": "What are the GMP Requirements for Pharmaceutical Packaging Materials?",
+   "summary_vi": "ECA Academy cung cấp thông tin chi tiết về các tiêu chuẩn và yêu cầu GMP tuân thủ đối với vật liệu bao bì dùng trong dược phẩm.",
+   "summary_en": "ECA Academy provides detailed information on standards and GMP compliance requirements for pharmaceutical packaging materials.",
+   "key_points_vi": [
+    "Các yêu cầu GMP cho vật liệu bao bì dược phẩm"
+   ],
+   "key_points_en": [
+    "GMP requirements for pharmaceutical packaging materials"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "a3e469094124",
@@ -18631,10 +18750,22 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "a3e469094124",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Yêu cầu GMP đối với cần sa y tế là gì?",
+   "title_en": "What are the GMP Requirements for Medical Cannabis?",
+   "summary_vi": "Bài viết từ ECA Academy tổng hợp các tiêu chuẩn và yêu cầu tuân thủ GMP đặc thù đối với sản phẩm cần sa y tế.",
+   "summary_en": "An article from ECA Academy summarizing specific GMP compliance standards and requirements for medical cannabis products.",
+   "key_points_vi": [
+    "Tiêu chuẩn GMP đối với cần sa y tế"
+   ],
+   "key_points_en": [
+    "GMP standards for medical cannabis"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "7a17f51a4aef",
@@ -18646,14 +18777,26 @@
    "title": "New EMA GMP Guidelines in the next three Years - GMP-Compliance.org",
    "published": "2026-04-01",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "7a17f51a4aef",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Các Hướng dẫn GMP mới của EMA trong ba năm tới",
+   "title_en": "New EMA GMP Guidelines in the next three Years",
+   "summary_vi": "ECA Academy thông báo về kế hoạch ban hành và cập nhật các hướng dẫn Thực hành sản xuất tốt (GMP) mới của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) trong vòng ba năm tới.",
+   "summary_en": "ECA Academy reports on the European Medicines Agency's (EMA) plan to issue and update new Good Manufacturing Practice (GMP) guidelines over the next three years.",
+   "key_points_vi": [
+    "Lộ trình hướng dẫn GMP mới của EMA trong 3 năm tới"
+   ],
+   "key_points_en": [
+    "EMA roadmap for new GMP guidelines over the next 3 years"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "8f1c0ba61bf5",
@@ -18665,14 +18808,28 @@
    "title": "Volume 40, Number 1",
    "published": "2026-03-31",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "8f1c0ba61bf5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thông tin Thuốc WHO: Tập 40, Số 1",
+   "title_en": "WHO Drug Information: Volume 40, Number 1",
+   "summary_vi": "Tổ chức Y tế Thế giới (WHO) xuất bản Bản tin Thông tin Thuốc Tập 40, Số 1 (2026), bao gồm tài liệu lấy ý kiến tham vấn về Dapsone, viên nén Dapsone và Danh mục Tên quốc tế không độc quyền (INN) được khuyến nghị số 95.",
+   "summary_en": "The World Health Organization (WHO) published Drug Information Volume 40, Number 1 (2026), featuring consultation documents on Dapsone, Dapsone tablets, and Recommended International Nonproprietary Names (INN) List No. 95.",
+   "key_points_vi": [
+    "Tài liệu tham vấn: Dapsone và viên nén Dapsone",
+    "Danh mục Tên quốc tế không độc quyền (INN) số 95"
+   ],
+   "key_points_en": [
+    "Consultation documents: Dapsone and Dapsone tablets",
+    "Recommended INN List No. 95"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "74af4ac6ccbd",
@@ -18688,10 +18845,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "74af4ac6ccbd",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Điều chỉnh quy mô GMP và tính tuân thủ",
+   "title_en": "Right-sizing GMP and Compliance",
+   "summary_vi": "Bài viết từ ECA GMP News thảo luận về việc điều chỉnh quy mô tiêu chuẩn GMP và mức độ tuân thủ cho phù hợp với hoạt động sản xuất dược phẩm.",
+   "summary_en": "An ECA GMP News article discussing the right-sizing of GMP standards and compliance levels for pharmaceutical manufacturing operations.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "fa67e0e12f05",
@@ -18707,10 +18872,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "fa67e0e12f05",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thực hành phân phối tốt (GDP) là gì?",
+   "title_en": "What is Good Distribution Practice (GDP)?",
+   "summary_vi": "Tổng quan về các tiêu chuẩn Thực hành phân phối tốt (GDP) trong chuỗi cung ứng dược phẩm từ ECA GMP News.",
+   "summary_en": "An overview of Good Distribution Practice (GDP) standards in the pharmaceutical supply chain from ECA GMP News.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6d8f18f6c244",
@@ -18726,10 +18899,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6d8f18f6c244",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Ý nghĩa của các phương pháp FIFO, FEFO, LIFO trong kho dược phẩm",
+   "title_en": "FIFO, FEFO, LIFO: What is the meaning?",
+   "summary_vi": "Bài viết giải thích định nghĩa và ý nghĩa của các nguyên tắc quản lý kho FIFO, FEFO và LIFO theo tiêu chuẩn ngành dược.",
+   "summary_en": "An article explaining the definitions and meanings of warehouse management principles FIFO, FEFO, and LIFO according to pharmaceutical industry standards.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "e6f87366b267",
@@ -18742,13 +18923,30 @@
    "published": "2026-03-16",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "e6f87366b267",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cảnh báo thiết bị y tế chẩn đoán in vitro (IVD) của WHO đối với Meril Diagnostics",
+   "title_en": "WHO Medical Product Alert for In Vitro Diagnostics (IVDs) manufactured by Meril Diagnostics",
+   "summary_vi": "WHO phát thông báo cảnh báo và thông tin cho cơ quan quản lý quốc gia cũng như người sử dụng về các sản phẩm chẩn đoán nhanh sốt rét, HIV và HIV/syphilis do Meril Diagnostics sản xuất tại Ấn Độ, sau khi phát hiện các sự không tuân thủ nghiêm trọng trong hệ thống quản lý chất lượng (QMS) qua đợt thanh tra tháng 10 năm 2025.",
+   "summary_en": "WHO issued an information notice and medical product alert to national regulatory authorities and users regarding malaria, HIV, and HIV/syphilis rapid diagnostic tests manufactured by Meril Diagnostics in India, following critical QMS nonconformities identified during an inspection in October 2025.",
+   "key_points_vi": [
+    "Phát hiện các điểm không tuân thủ nghiêm trọng trong hệ thống quản lý chất lượng tại hai cơ sở sản xuất của Meril Diagnostics ở Ấn Độ.",
+    "Các sản phẩm chẩn đoán in vitro (IVD) đã tiền thẩm định của hãng này đã bị rút khỏi danh sách tiền thẩm định của WHO vào ngày 05/01/2026.",
+    "Khuyến nghị các cơ quan quản lý và đơn vị sử dụng cân nhắc chuyển sang các sản phẩm thay thế nếu có sẵn trong chuỗi cung ứng."
+   ],
+   "key_points_en": [
+    "Critical nonconformities were identified in the quality management system across two manufacturing sites of Meril Diagnostics in India.",
+    "Prequalified IVD products from this manufacturer were delisted from WHO's prequalified list on 05 January 2026.",
+    "Users and regulatory authorities are advised to consider switching to alternative products if available in the supply chain."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "a96b385259c2",
@@ -18760,14 +18958,22 @@
    "title": "EU Pharma Package: Final Texts officially published - ECA Academy - GMP-Compliance.org",
    "published": "2026-03-11",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "a96b385259c2",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Gói cải cách dược phẩm EU: Văn bản chính thức được công bố",
+   "title_en": "EU Pharma Package: Final Texts officially published",
+   "summary_vi": "ECA Academy đưa tin về việc các văn bản cuối cùng của Gói cải cách dược phẩm Liên minh Châu Âu (EU Pharma Package) đã được công bố chính thức.",
+   "summary_en": "ECA Academy reports on the official publication of the final texts for the European Union Pharma Package.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "679504a41814",
@@ -18781,12 +18987,20 @@
    "excerpt": "Nguồn: https://dav.gov.vn",
    "date_checked": true,
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "679504a41814",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Kế hoạch đánh giá GMP, GLP năm 2026 của Cục Quản lý Dược",
+   "title_en": "DAV 2026 GMP and GLP Inspection Plan",
+   "summary_vi": "Cục Quản lý Dược (DAV) công bố kế hoạch triển khai đánh giá Thực hành tốt sản xuất thuốc (GMP) và Thực hành tốt phòng kiểm nghiệm thuốc (GLP) trong năm 2026.",
+   "summary_en": "The Drug Administration of Vietnam (DAV) announces the implementation plan for assessing Good Manufacturing Practice (GMP) and Good Laboratory Practice (GLP) in 2026.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "65530e4204d8",
@@ -18798,14 +19012,22 @@
    "title": "What triggers the recent Changes in EU GMP? - GMP-Compliance.org",
    "published": "2026-03-04",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "65530e4204d8",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Nguyên nhân dẫn đến các thay đổi gần đây trong EU GMP",
+   "title_en": "What triggers the recent Changes in EU GMP?",
+   "summary_vi": "Bài viết phân tích các yếu tố thúc đẩy những thay đổi gần đây đối với các hướng dẫn Thực hành tốt sản xuất thuốc của Liên minh Châu Âu (EU GMP).",
+   "summary_en": "An article analyzing the driving factors behind recent changes to the European Union Good Manufacturing Practice (EU GMP) guidelines.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "2d6663a61abd",
@@ -18817,14 +19039,22 @@
    "title": "Revision of EU-GMP Annex 15: Increased Focus on Deviation Management - GMP-Compliance.org",
    "published": "2026-02-25",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "2d6663a61abd",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Sửa đổi Phụ lục 15 EU-GMP: Tăng cường tập trung vào quản lý sai lệch",
+   "title_en": "Revision of EU-GMP Annex 15: Increased Focus on Deviation Management",
+   "summary_vi": "Bản tin cập nhật về nội dung sửa đổi Phụ lục 15 của EU-GMP, nhấn mạnh vào yêu cầu siết chặt và nâng cao quản lý các sự cố sai lệch (deviation) trong quá trình sản xuất.",
+   "summary_en": "An update on the revision of EU-GMP Annex 15, emphasizing increased requirements and focus on deviation management during manufacturing processes.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "3df982a82148",
@@ -18838,12 +19068,29 @@
    "excerpt": "A falsified version of Mounjaro (tirzepatide) KwikPen 15mg solution for injection has been found supplied through one online pharmacy in the UK. The falsified product is labelled with batch D873576 and applies to Mounjaro Kw…",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "3df982a82148",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Cảnh báo thuốc giả Mounjaro KwikPen 15mg dạng bút tiêm bơm sẵn",
+   "title_en": "Falsified Mounjaro KwikPen 15mg pre-filled pens",
+   "summary_vi": "MHRA phát cảnh báo về các bút tiêm dung dịch tiêm Mounjaro (tirzepatide) KwikPen 15mg giả mạo mang số lô D873576 được phân phối qua một nhà thuốc trực tuyến tại Anh. Sản phẩm giả có lỗi cơ học (nút vặn liều bị rơi ra khi sử dụng) dù thành phần bên trong có thể là tirzepatide nhưng không đạt tiêu chuẩn chất lượng và an toàn.",
+   "summary_en": "The MHRA issued a safety alert regarding falsified Mounjaro (tirzepatide) KwikPen 15mg pre-filled pens bearing batch number D873576 supplied through an online pharmacy in the UK due to mechanical defects and safety risks.",
+   "key_points_vi": [
+    "Lô bị ảnh hưởng: D873576 đối với hàm lượng 15mg (đây là số lô hợp pháp của hàm lượng 7.5mg).",
+    "Sản phẩm được phát hiện tại một nhà thuốc trực tuyến duy nhất tại Birmingham (The Private Pharmacy Clinic).",
+    "Yêu cầu nhân viên y tế và bệnh nhân kiểm tra số lô, ngừng sử dụng ngay lập tức nếu trùng khớp, cách ly tồn kho và báo cáo cho MHRA."
+   ],
+   "key_points_en": [
+    "Affected batch: D873576 for the 15mg strength (which is a legitimate batch number for genuine 7.5mg pens).",
+    "Identified products were distributed through a single online pharmacy in Birmingham (The Private Pharmacy Clinic).",
+    "Healthcare professionals and patients are instructed to check batch numbers, quarantine or stop using matching products, and report to the MHRA."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "6912cc66f7d7",
@@ -18855,14 +19102,22 @@
    "title": "New EU GMP Requirements for Veterinary Medicinal Products: What Companies Should Consider before 16 July 2026 - GMP-Compliance.org",
    "published": "2026-02-18",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6912cc66f7d7",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Yêu cầu EU GMP mới đối với thuốc thú y: Các điểm doanh nghiệp cần lưu ý trước ngày 16/07/2026",
+   "title_en": "New EU GMP Requirements for Veterinary Medicinal Products: What Companies Should Consider before 16 July 2026",
+   "summary_vi": "Bài viết tổng hợp các yêu cầu pháp lý và tiêu chuẩn EU GMP mới áp dụng riêng cho sản phẩm thuốc thú y, lưu ý các doanh nghiệp chuẩn bị tuân thủ trước mốc thời gian 16/07/2026.",
+   "summary_en": "An article outlining new legal and EU GMP requirements specifically applicable to veterinary medicinal products, highlighting compliance considerations for companies ahead of the 16 July 2026 deadline.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "2026-07-16",
+   "relevant": true
   },
   {
    "id": "ca41876e91a7",
@@ -18875,13 +19130,30 @@
    "published": "2026-02-11",
    "excerpt": "The Commission on Human Medicines (CHM) has temporarily restricted use of the IXCHIQ Chikungunya vaccine in people aged 65 years and over following very rare fatal reactions reported globally. This is a precautionary measure…",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ca41876e91a7",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "MHRA: Tạm dừng sử dụng vaccine Chikungunya (IXCHIQ) ở người từ 65 tuổi trở lên (thông tin cũ)",
+   "title_en": "MHRA: Temporary suspension of Chikungunya vaccine (IXCHIQ) in people aged 65 years or older",
+   "summary_vi": "MHRA và Ủy ban Thuốc dùng cho Người (CHM) đã tạm thời hạn chế sử dụng vaccine Chikungunya sống giảm độc lực IXCHIQ cho người từ 65 tuổi trở lên sau các báo cáo về phản ứng tử vong rất hiếm gặp trên toàn cầu. Đây là biện pháp phòng ngừa trong khi MHRA thực hiện rà soát an toàn. Lưu ý rằng thông tin này đã được thay thế bởi hướng dẫn cập nhật ban hành vào tháng 2/2026.",
+   "summary_en": "The MHRA and the Commission on Human Medicines (CHM) temporarily restricted the use of the live attenuated Chikungunya vaccine IXCHIQ in people aged 65 and older following rare fatal reactions reported globally. This precautionary suspension was introduced pending a safety review. Note that this advice has been superseded by an updated safety communication published in February 2026.",
+   "key_points_vi": [
+    "Tạm dừng tiêm IXCHIQ cho người từ 65 tuổi trở lên trong thời gian rà soát dữ liệu an toàn",
+    "Vaccine đã chống chỉ định ở người suy giảm miễn dịch hoặc ức chế miễn dịch (bao gồm thiếu hụt IgA)",
+    "Đã được thay thế bởi bản cập nhật an toàn mới hơn của MHRA vào tháng 2/2026"
+   ],
+   "key_points_en": [
+    "Temporary suspension of IXCHIQ in individuals aged 65 and older during the safety review",
+    "Already contraindicated in individuals with immunodeficiency or immunosuppression, including IgA deficiency",
+    "Superseded by updated MHRA guidance published in February 2026"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "1bcb70f36fb8",
@@ -18894,13 +19166,32 @@
    "published": "2026-02-11",
    "excerpt": "Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicate…",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "1bcb70f36fb8",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "MHRA: Cập nhật hạn chế sử dụng vaccine Chikungunya IXCHIQ sau rà soát an toàn",
+   "title_en": "MHRA: Updates to restrictions of use for Chikungunya vaccine IXCHIQ following safety review",
+   "summary_vi": "Sau khi hoàn thành rà soát an toàn, MHRA và CHM quyết định vaccine IXCHIQ không còn được chỉ định cho người từ 60 tuổi trở lên và chống chỉ định ở người mắc tăng huyết áp, bệnh tim mạch, đái tháo đường hoặc bệnh thận mạn. Quyết định được đưa ra sau các báo cáo về phản ứng nghiêm trọng và tử vong rất hiếm gặp trên thế giới. Ngoài ra, vaccine phải được tiêm muộn nhất 30 ngày trước khi di chuyển.",
+   "summary_en": "Following a safety review, MHRA and CHM announced that IXCHIQ is no longer indicated for adults aged 60 and over, and is contraindicated in individuals with hypertension, cardiovascular disease, diabetes mellitus, or chronic kidney disease. This follows global reports of very rare fatal and serious adverse reactions. In addition, the vaccine must be administered no later than 30 days prior to travel.",
+   "key_points_vi": [
+    "Không còn chỉ định cho người từ 60 tuổi trở lên",
+    "Chống chỉ định ở bệnh nhân tăng huyết áp, bệnh tim mạch, đái tháo đường và bệnh thận mạn",
+    "Phải tiêm muộn nhất 30 ngày trước khi khởi hành; cần đánh giá toàn diện lợi ích - nguy cơ trước khi tiêm",
+    "Thông tin sản phẩm sẽ được cập nhật và có thư gửi nhân viên y tế (DHPC)"
+   ],
+   "key_points_en": [
+    "No longer indicated for adults aged 60 years or older",
+    "Contraindicated in all patients with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease",
+    "Must be administered no later than 30 days prior to travel; comprehensive benefit-risk assessment required",
+    "Product information will be updated and a Direct Healthcare Professional Communication will be circulated"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "04b06a93a5e3",
@@ -18916,10 +19207,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "04b06a93a5e3",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Nhiệm vụ và chức năng của Qualified Person (QP) theo GMP",
+   "title_en": "What are the Tasks and Functions of the Qualified Person (QP)?",
+   "summary_vi": "Bài viết thảo luận về vai trò, nhiệm vụ và chức năng của Qualified Person (QP) trong đảm bảo chất lượng và tuân thủ GMP dược phẩm. Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+   "summary_en": "The article addresses the roles, tasks, and functions of the Qualified Person (QP) in pharmaceutical quality assurance and GMP compliance; detailed page text is not available in the source data.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "827241311319",
@@ -18931,14 +19230,31 @@
    "title": "ePQS Mandatory Use announced – 11 May 2026",
    "published": "2026-02-09",
    "excerpt": "ePQS Mandatory Use announced – 11 May 2026 LopesA@who.int Mon, 02/09/2026 - 10:22 10 February, 2026 - 08:00 (CET) The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. ePQS is a platform for the processing of Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories and inspections. The ePQS portal was opened in May 2025 and positive feedback has been received. As part of continued implementation the ePQS portal will become mandatory on 11 May 2026. Applicants are therefore advised to ensure they are registered before this date to avoid any disruption. Information on the portal is availed on this webpage https://extranet.who.int/prequal/epqs/epqs-portal For applications pertaining to contraceptive devices and snake venom antidotes please contact diagnostics@who.int and antivenoms@who.int , respectively. Links ePQS Portal",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "827241311319",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO thông báo bắt buộc sử dụng cổng ePQS từ ngày 11/05/2026",
+   "title_en": "WHO announces mandatory use of ePQS portal from 11 May 2026",
+   "summary_vi": "Cơ quan Tiền thẩm định của WHO (WHO Prequalification Unit) thông báo việc sử dụng cổng ePQS Portal sẽ trở thành bắt buộc từ ngày 11/05/2026. Đây là nền tảng xử lý hồ sơ tiền thẩm định cho thuốc, sinh phẩm chẩn đoán, vaccine, thiết bị tiêm chủng và phòng kiểm nghiệm. Các đơn vị nộp hồ sơ được khuyến cáo đăng ký tài khoản trước mốc thời gian này để tránh gián đoạn.",
+   "summary_en": "The WHO Prequalification Unit announced that the ePQS Portal will become mandatory starting 11 May 2026. The platform handles prequalification information for medicines, diagnostics, vaccines, immunization devices, vector control products, and quality control laboratories. Applicants are advised to complete registration prior to this date to prevent submission disruptions.",
+   "key_points_vi": [
+    "Bắt buộc sử dụng cổng ePQS Portal từ ngày 11/05/2026",
+    "Áp dụng cho hồ sơ tiền thẩm định thuốc, vaccine, sinh phẩm chẩn đoán, thiết bị và phòng kiểm nghiệm",
+    "Hồ sơ thiết bị tránh thai và huyết thanh kháng nọc rắn tiếp tục liên hệ qua email chuyên trách"
+   ],
+   "key_points_en": [
+    "Mandatory use of the ePQS Portal effective 11 May 2026",
+    "Applies to PQ submissions for medicines, vaccines, diagnostics, devices, and QC laboratories",
+    "Applications for contraceptive devices and snake antivenoms should continue via dedicated emails"
+   ],
+   "deadline": "2026-05-11",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "90b2caa25fb2",
@@ -18951,13 +19267,30 @@
    "published": "2026-02-03",
    "excerpt": "New measles stand-alone vaccine prequalified LopesA@who.int Tue, 02/03/2026 - 12:00 3 February, 2026 WHO has added the Measles Vaccine (Live) (Attenuated, Freeze-Dried) to its list of prequalified vaccines . In January 2026, WHO recommended its use for the prevention of measles in children. The vaccine is produced from prequalified bulk manufactured by PT Biofarma (Persero), Indonesia. Through a technology transfer the vaccine is filled by Biological E. Ltd., India in 5 - and 10 - dose presentations and has a shelf-life of 24 months at 2-8 0 Celsius . The prequalification adds a third measles stand-alone vaccine to the list of PQed vaccines to ensure sufficient supply and larger access for countries to vaccinate children against measles or to be used in catch-up campaigns targeting the prevention of measles specifically. Several combination vaccines (measles, mumps, rubella and/or varicella) have also been prequalified by the WHO. Links List of Prequalified Vaccines",
    "category": "Phê duyệt thuốc mới",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "90b2caa25fb2",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO tiền thẩm định vaccine sởi đơn liều mới do Biological E. đóng lọ",
+   "title_en": "WHO prequalifies new stand-alone measles vaccine filled by Biological E.",
+   "summary_vi": "WHO đã bổ sung vaccine sởi đơn giá sống giảm độc lực đông khô vào danh sách vaccine tiền thẩm định (PQ) để phòng bệnh sởi ở trẻ em. Vaccine sử dụng bán thành phẩm (bulk) từ PT Biofarma (Indonesia) và được đóng lọ theo chuyển giao công nghệ tại Biological E. Ltd. (Ấn Độ) với quy cách 5 và 10 liều. Đây là vaccine sởi đơn liều thứ ba đạt tiền thẩm định của WHO.",
+   "summary_en": "WHO has added a freeze-dried live attenuated measles vaccine to its prequalified vaccines list for measles prevention in children. The vaccine uses prequalified bulk from PT Biofarma (Indonesia) and is filled via technology transfer by Biological E. Ltd. (India) in 5- and 10-dose presentations. This marks the third stand-alone measles vaccine prequalified by WHO to support global supply.",
+   "key_points_vi": [
+    "Vaccine sởi sống giảm độc lực đông khô được WHO tiền thẩm định vào tháng 02/2026",
+    "Bán thành phẩm từ PT Biofarma (Indonesia), đóng lọ tại Biological E. Ltd. (Ấn Độ)",
+    "Quy cách đóng gói 5 và 10 liều, hạn dùng 24 tháng ở điều kiện bảo quản 2-8°C"
+   ],
+   "key_points_en": [
+    "Freeze-dried live attenuated measles vaccine prequalified by WHO in February 2026",
+    "Produced from PT Biofarma bulk (Indonesia) and filled by Biological E. Ltd. (India)",
+    "Supplied in 5- and 10-dose presentations with a 24-month shelf-life at 2-8°C"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "5cfdbae11a79",
@@ -18970,13 +19303,30 @@
    "published": "2026-01-30",
    "excerpt": "",
    "category": "Tin khác",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "5cfdbae11a79",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information: Phát hành Tập 39, Số 4",
+   "title_en": "WHO Drug Information: Publication of Volume 39, Number 4",
+   "summary_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn phẩm WHO Drug Information Tập 39, Số 4 (2025). Nội dung bao gồm các tài liệu tham vấn chuyên luận (Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine Tablets, Cefiderocol), phân loại mã ATC/DDD tạm thời và chính thức, cùng Danh sách tên gốc quốc tế đề xuất (Proposed INN List No. 134).",
+   "summary_en": "The World Health Organization published WHO Drug Information Volume 39, Issue 4 (2025). This issue features consultation documents for monographs (Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, Cefiderocol formulations), temporary and final ATC/DDD classifications, and the Proposed INN List No. 134.",
+   "key_points_vi": [
+    "Dự thảo chuyên luận tham vấn: Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, Cefiderocol",
+    "Cập nhật danh mục phân loại ATC/DDD (tạm thời và chính thức)",
+    "Công bố danh sách tên gốc quốc tế Proposed INN List No. 134"
+   ],
+   "key_points_en": [
+    "Monograph consultation documents for Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, and Cefiderocol",
+    "Updated temporary and final ATC/DDD classifications",
+    "Release of Proposed INN List No. 134"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "939735ec82e1",
@@ -18992,10 +19342,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "939735ec82e1",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Yêu cầu hệ thống chất lượng đối với cơ quan thanh tra dược phẩm",
+   "title_en": "Quality System Requirements for Pharmaceutical Inspectorates",
+   "summary_vi": "Bài viết đề cập đến các yêu cầu đối với hệ thống quản lý chất lượng dành cho các cơ quan thanh tra dược phẩm theo chuẩn mực GMP. Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+   "summary_en": "The article covers quality management system requirements for pharmaceutical inspectorates conducting GMP audits; full content is not provided in the source excerpt.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "c37d3ac5d261",
@@ -19007,14 +19365,22 @@
    "title": "Annex 2 Stability testing of active pharmaceutical ingredients and finished pharmaceutical products - GMP-Compliance.org",
    "published": "2025-12-21",
    "excerpt": "Nguồn: https://academy.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
+   "category": "Guideline/Guidance mới",
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "c37d3ac5d261",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Phụ lục 2: Thử nghiệm độ ổn định của hoạt chất và thành phẩm thuốc",
+   "title_en": "Annex 2: Stability Testing of Active Pharmaceutical Ingredients and Finished Pharmaceutical Products",
+   "summary_vi": "Tài liệu liên quan đến hướng dẫn Phụ lục 2 về thử nghiệm độ ổn định cho hoạt chất (API) và thành phẩm thuốc (FPP). Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+   "summary_en": "The document references Annex 2 guidance regarding stability testing requirements for active pharmaceutical ingredients and finished pharmaceutical products; source text details are not available.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "36bb24ed7567",
@@ -19028,12 +19394,29 @@
    "excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme (Old) LopesA@who.int Wed, 12/17/2025 - 14:48 17 December, 2025 - 19:00 (CET) Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website.",
    "date_checked": true,
    "category": "Văn bản pháp quy/Thủ tục",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "36bb24ed7567",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "WHO: Thông báo điều chỉnh tăng phí chương trình tiền thẩm định từ 01/01/2026",
+   "title_en": "Notice on Fee Adjustments for the WHO Prequalification Programme",
+   "summary_vi": "Từ ngày 01/01/2026, Chương trình Tiền thẩm định của WHO (Prequalification Programme) sẽ tăng 10% hàng năm đối với tất cả các loại phí hiện hành cho năm 2026 và 2027 (tăng tiếp 10% dựa trên mức phí năm 2026). Đồng thời, cơ chế miễn giảm phí (fee waiver) hiện tại sẽ bị bãi bỏ từ ngày 01/01/2026. Các sản phẩm kiểm soát véc-tơ (VCP) và huyết thanh kháng nọc rắn tiếp tục được miễn phí cho đến khi có thông báo mới.",
+   "summary_en": "Effective 1 January 2026, the WHO Prequalification Programme is implementing an annual 10% fee increase across all applicable fees for 2026 and 2027 (an additional 10% on the 2026 baseline), with biennial reviews thereafter. Additionally, the existing fee waiver system will be discontinued as of 1 January 2026. Vector Control Products and snake antivenoms remain exempt until further notice.",
+   "key_points_vi": [
+    "Tăng 10% mức phí tiền thẩm định áp dụng từ 01/01/2026 và tiếp tục tăng 10% vào năm 2027",
+    "Chính thức bãi bỏ cơ chế xét miễn giảm phí (fee waiver) từ ngày 01/01/2026",
+    "Sản phẩm kiểm soát véc-tơ và huyết thanh kháng nọc rắn tiếp tục được miễn phí"
+   ],
+   "key_points_en": [
+    "10% annual increase in prequalification fees effective 1 January 2026, followed by another 10% in 2027",
+    "Discontinuation of the fee waiver system from 1 January 2026",
+    "Vector control products and snake antivenoms remain fee-exempt until further notice"
+   ],
+   "deadline": "2026-01-01",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "ef837cb3a3eb",
@@ -19046,13 +19429,30 @@
    "published": "2025-12-17",
    "excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme LopesA@who.int Wed, 12/17/2025 - 14:48 17 December, 2025 - 19:00 (CET) Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website.",
    "category": "Văn bản pháp quy/Thủ tục",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ef837cb3a3eb",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO: Thông báo điều chỉnh tăng phí tiền thẩm định cho năm 2027",
+   "title_en": "Notice on Fee Adjustments for the WHO Prequalification Programme (2027 Baseline)",
+   "summary_vi": "WHO thông báo từ ngày 01/01/2027, Chương trình Tiền thẩm định sẽ tiếp tục tăng 10% mức phí áp dụng dựa trên mức cơ sở năm 2026 nhằm bù đắp chi phí vận hành dịch vụ. Các sản phẩm kiểm soát véc-tơ (VCP) và huyết thanh kháng nọc rắn vẫn tiếp tục được miễn trừ phí cho đến khi có thông báo mới.",
+   "summary_en": "WHO announced that effective 1 January 2027, the Prequalification Programme will apply a 10% fee increase on the 2026 baseline. This cost-recovery measure sustains service quality and efficiency. Vector Control Products and snake antivenoms continue to be exempt from fees until further notice.",
+   "key_points_vi": [
+    "Hiệu lực từ ngày 01/01/2027: tăng 10% phí dựa trên mức phí cơ sở năm 2026",
+    "Biểu phí mới đã được cập nhật kèm tài liệu đính kèm Prequalification_Fees_2026_2027.pdf",
+    "VCP và huyết thanh kháng nọc rắn tiếp tục được miễn phí"
+   ],
+   "key_points_en": [
+    "Effective 1 January 2027: 10% fee increase based on 2026 baseline",
+    "Updated fee schedule published in attached Prequalification_Fees_2026_2027.pdf",
+    "VCPs and snake antivenoms remain exempt until further notice"
+   ],
+   "deadline": "2027-01-01",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "32f1d399294f",
@@ -19066,12 +19466,28 @@
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
    "status": "Không áp dụng",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "32f1d399294f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cảnh báo thuốc giả IBRANCE (palbociclib)",
+   "title_en": "WHO Medical Product Alert N°7/2025: Falsified IBRANCE (palbociclib)",
+   "summary_vi": "WHO phát cảnh báo Medical Product Alert N°7/2025 liên quan đến 9 lô thuốc IBRANCE (palbociclib) giả được phát hiện tại Bờ Biển Ngà, Ai Cập, Lebanon, Libya và Thổ Nhĩ Kỳ. Nhà sản xuất chính hãng xác nhận các mẫu kiểm tra không chứa hoạt chất, đồng thời phát hiện nhiều bất thường về nhãn mác, bao bì và in ấn trên nang. Việc sử dụng sản phẩm giả mạo này gây nguy cơ thất bại điều trị và tiến triển bệnh ung thư không kiểm soát.",
+   "summary_en": "WHO issued Medical Product Alert N°7/2025 regarding nine lots of falsified IBRANCE (palbociclib) identified in Cote d'Ivoire, Egypt, Lebanon, Libya, and Türkiye. Laboratory testing by the genuine manufacturer confirmed the absence of any active pharmaceutical ingredient, along with packaging and serialization anomalies. The use of these counterfeit medicines presents severe patient risks, including uncontrolled breast cancer progression and treatment failure.",
+   "key_points_vi": [
+    "Các lô được xác định giả mạo hoàn toàn gồm FS5173, GS4328, LV1850 và TS2190; các lô nghi ngờ gồm GK2981, GR6491, GT5817, HJ8710 và HJ8715.",
+    "Sản phẩm giả mạo được phân phối qua các nền tảng trực tuyến trực tiếp đến người bệnh và được phát hiện tại cấp nhà thuốc.",
+    "Kiểm nghiệm mẫu của nhà sản xuất chính hãng khẳng định sản phẩm không chứa bất kỳ hoạt chất palbociclib nào."
+   ],
+   "key_points_en": [
+    "Confirmed falsified lot numbers include FS5173, GS4328, LV1850, and TS2190; suspicious lots include GK2981, GR6491, GT5817, HJ8710, and HJ8715.",
+    "Counterfeit products have been supplied directly to consumers via online platforms and identified at retail pharmacies.",
+    "Testing confirmed the complete absence of active pharmaceutical ingredient in the analyzed falsified samples."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "555616013a4e",
@@ -19085,50 +19501,28 @@
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
    "status": "Không áp dụng",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "555616013a4e",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "00abcc404fdc",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSE5MYTd6bmgtZ0NCV0M5Q1dybGdiRmg0WE5SWkNTOEk4NXFseXZTeFNwRFRMTEdWVUlISXlwUXhlNkF0Q1hHZjlMN1B3QjZMT1Q3dXItQzE1SFh1YkV6RU1wUDVjOVNKN19IeVZZcnl3R1c3NlBJeGYyQ1N2ekZ0T2dEaW4teDg0M2w5aWF3U1hQMnRRbEowS1NfVWlUa1B4OVVqWGlVdFUxeG85eWRGaTZB?oc=5",
-   "title": "What are GMP Audits and what Qualifications do GMP Auditors need to have? - ECA Academy - GMP-Compliance.org",
-   "published": "2025-12-03",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "00abcc404fdc",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "6a2ec799e5db",
-   "source_id": "mhra-consultations",
-   "agency": "MHRA",
-   "source_name": "MHRA Policy papers & consultations",
-   "first_seen": "2026-12-15T16:05:56+00:00",
-   "url": "https://www.gov.uk/government/calls-for-evidence/health-institution-exemption-stakeholder-survey",
-   "title": "Health Institution Exemption – stakeholder survey",
-   "published": "2025-11-21",
-   "excerpt": "The MHRA invites health institutions in Great Britain to share their experience of the health institution exemption (sometimes referred to as an in-house manufacturing exemption).",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "6a2ec799e5db",
-   "is_primary": true
+   "title_vi": "WHO cảnh báo thuốc tiêm giả SIMULECT (basiliximab)",
+   "title_en": "WHO Medical Product Alert N°6/2025: Falsified SIMULECT (basiliximab) for Injection",
+   "summary_vi": "WHO phát cảnh báo Medical Product Alert N°6/2025 về thuốc tiêm giả SIMULECT (basiliximab) phát hiện tại Rwanda, Bulgaria và Thổ Nhĩ Kỳ. Mẫu kiểm nghiệm bởi nhà sản xuất chính hãng cho thấy thuốc không chứa hoạt chất basiliximab mà chứa acid ascorbic, kèm theo nhiều sai lệch trên bao bì. Đây là thuốc ức chế miễn dịch dùng để ngừa thải ghép thận cấp, do đó thuốc giả có nguy cơ đe dọa trực tiếp đến tính mạng người bệnh.",
+   "summary_en": "WHO released Medical Product Alert N°6/2025 regarding falsified SIMULECT (basiliximab) for injection detected in Rwanda, Bulgaria, and Türkiye. Forensic testing by the genuine manufacturer revealed that the product contained ascorbic acid instead of the active substance basiliximab, along with multiple packaging discrepancies. The product poses life-threatening risks including acute kidney graft rejection and unsterile injection hazards.",
+   "key_points_vi": [
+    "Lô SFYD2 được khẳng định là giả mạo do không phải số lô hợp lệ của SIMULECT chính hãng.",
+    "Kiểm nghiệm pháp y cho thấy sản phẩm hoàn toàn không chứa hoạt chất mà chứa acid ascorbic.",
+    "Nhãn có sai lệch như hiển thị mã NDC của Mỹ nhưng ghi hàm lượng là 'MG' (thay vì 'mg') và xuất xứ là 'Product of Switzerland or France'."
+   ],
+   "key_points_en": [
+    "Batch number SFYD2 is confirmed falsified as it is not a valid lot number for authentic SIMULECT.",
+    "Forensic testing showed no active pharmaceutical ingredient, containing ascorbic acid instead.",
+    "Packaging discrepancies include listing US NDC codes while displaying dose as 'MG' instead of 'mg' and stating origin as 'Product of Switzerland or France'."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "19c5deb00a1b",
@@ -19196,12 +19590,28 @@
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
    "status": "Không áp dụng",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "cdebd2d2775f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cảnh báo siro uống nhiễm độc Diethylene Glycol tại Ấn Độ",
+   "title_en": "WHO Medical Product Alert N°5/2025: Substandard (contaminated) Oral Liquid Medicines",
+   "summary_vi": "WHO ban hành cảnh báo Medical Product Alert N°5/2025 liên quan đến 3 sản phẩm thuốc uống dạng lỏng trị ho và cảm cúm bị nhiễm độc chất Diethylene Glycol (DEG) tại Ấn Độ, gây ngộ độc nặng và tử vong ở trẻ em. Các sản phẩm bị ảnh hưởng gồm COLDRIF, Respifresh TR và ReLife sản xuất bởi Sresan Pharmaceutical, Rednex Pharmaceuticals và Shape Pharma. Cơ quan quản lý Ấn Độ đã đình chỉ sản xuất, thu hồi giấy phép sản phẩm và tiến hành thu hồi trên thị trường.",
+   "summary_en": "WHO issued Medical Product Alert N°5/2025 regarding three oral liquid medicines in India contaminated with Diethylene Glycol (DEG), linked to clusters of acute illness and pediatric deaths. The affected products are specific batches of COLDRIF, Respifresh TR, and ReLife manufactured by Sresan Pharmaceutical, Rednex Pharmaceuticals, and Shape Pharma. Indian authorities have halted manufacturing at the sites, suspended product authorizations, and initiated recalls.",
+   "key_points_vi": [
+    "Phát hiện Diethylene Glycol (DEG) - chất độc có thể gây suy thận cấp và tử vong ở trẻ em tiêu thụ các siro thuốc cảm, ho.",
+    "Các sản phẩm bị ảnh hưởng gồm các lô cụ thể của COLDRIF, Respifresh TR và ReLife.",
+    "Cơ quan quản lý CDSCO Ấn Độ đã đình chỉ sản xuất tại các nhà máy liên quan và khẳng định các lô thuốc chưa được xuất khẩu chính ngạch."
+   ],
+   "key_points_en": [
+    "Diethylene Glycol (DEG) contamination was detected in pediatric cough and cold oral liquids, causing acute illness and fatalities.",
+    "Affected products comprise specific batches of COLDRIF, Respifresh TR, and ReLife from three Indian manufacturers.",
+    "India's CDSCO suspended site production and product licenses; currently, there is no evidence of official export."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6a55a9f51919",
@@ -19213,71 +19623,30 @@
    "title": "Volume 39, Number 3",
    "published": "2025-10-03",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6a55a9f51919",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "3c1af3dc7f6d",
-   "source_id": "who-pq-news",
-   "agency": "WHO",
-   "source_name": "WHO Prequalification news",
-   "first_seen": "2026-12-13T15:22:09+00:00",
-   "url": "https://extranet.who.int/prequal/news/pq-ivds-newsletter-q3-2025",
-   "title": "PQ IVDs Newsletter Q3 2025",
-   "published": "2025-10-03",
-   "excerpt": "PQ IVDs Newsletter Q3 2025 largadov Fri, 10/03/2025 - 14:53 3 October, 2025 - 14:48 (CEST) We are pleased to announce that the PQ IVDs Newsletter Issue 50 - Q3 2025 has just been released today. It contains updates, highlights, and important information that we are excited to share with you. Click here to access the newsletter",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "3c1af3dc7f6d",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "830be64d5934",
-   "source_id": "who-pq-news",
-   "agency": "WHO",
-   "source_name": "WHO Prequalification news",
-   "first_seen": "2026-12-13T15:22:09+00:00",
-   "url": "https://extranet.who.int/prequal/news/whos-announcement-pq-performance-evaluations-hpv-assays",
-   "title": "WHO's announcement on PQ performance evaluations for HPV assays",
-   "published": "2025-10-01",
-   "excerpt": "WHO's announcement on PQ performance evaluations for HPV assays largadov Wed, 10/01/2025 - 12:41 1 October, 2025 - 12:27 (CEST) WHO adopting the fulfilment of Meijer’s 2009 criteria in independent evaluations as WHO’s prequalification independent performance evaluation component for HPV nucleic acid tests. Click here for more information",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "830be64d5934",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "ced8b55cd655",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAybS0wcEJRVnhmZThIVXJmbnhUQS0xRU50QURrUzZtQ0h6Rzh0Q2FoTVE3Z0Qzb3N0ejMtSFp1TlNCR2RkWTJaN1ZqME5WTWJDNFR0ZjZpWHlqRzhUU2h2MUtLa1owT3NMaDQ4TjBsZnNsVTdUamxKQ2lrRUg0SGM?oc=5",
-   "title": "Who is allowed to perform Sampling? - GMP-Compliance.org",
-   "published": "2025-09-18",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "ced8b55cd655",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO công bố ấn phẩm WHO Drug Information (Tập 39, Số 3 năm 2025)",
+   "title_en": "WHO Drug Information: Volume 39, Number 3 (2025)",
+   "summary_vi": "WHO phát hành ấn bản WHO Drug Information Tập 39, Số 3 gồm nhiều dự thảo chuyên luận dược điển và phương pháp kiểm nghiệm lấy ý kiến tham vấn. Tài liệu bao gồm dự thảo chuyên luận cho Cefiderocol, Gliclazide viên nén giải phóng kéo dài, phương pháp định lượng Diethylene Glycol/Ethylene Glycol bằng HPTLC và soát xét phép đo Karl Fischer. Ấn phẩm cũng cập nhật phân loại ATC/DDD và danh sách tên chung quốc tế Recommended INN List 94.",
+   "summary_en": "WHO published WHO Drug Information Volume 39, Issue 3, which includes consultation documents for pharmacopoeial monographs and analytical methods. Key items include draft monographs for cefiderocol and gliclazide sustained-release tablets, HPTLC determination of DEG and ethylene glycol in oral liquids, and revisions to Karl Fischer water determination, alongside ATC/DDD updates and Recommended INN List 94.",
+   "key_points_vi": [
+    "Lấy ý kiến dự thảo chuyên luận cho Cefiderocol sulfate tosilate, Cefiderocol bột pha tiêm truyền và Gliclazide viên nén giải phóng kéo dài.",
+    "Công bố dự thảo phương pháp HPTLC xác định tạp chất Diethylene Glycol và Ethylene Glycol trong chế phẩm lỏng dùng đường uống.",
+    "Cập nhật danh mục phân loại mã ATC/DDD và công bố danh mục tên thuốc gốc Recommended INN List No. 94."
+   ],
+   "key_points_en": [
+    "Consultation documents for Cefiderocol sulfate tosilate, Cefiderocol powder for infusion, and Gliclazide sustained-release tablets monographs.",
+    "Draft analytical methodology for HPTLC determination of Diethylene Glycol and Ethylene Glycol in oral liquid formulations.",
+    "Inclusion of temporary/final ATC/DDD classifications and Recommended INN List No. 94."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "b7a164266d41",
@@ -19291,12 +19660,28 @@
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
    "status": "Không áp dụng",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "b7a164266d41",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cảnh báo thuốc tiêm FENTANILO HLB (fentanyl citrate) nhiễm khuẩn tại Argentina",
+   "title_en": "WHO Medical Product Alert N°4/2025: Substandard (contaminated) FENTANILO HLB (fentanyl citrate)",
+   "summary_vi": "WHO ban hành cảnh báo Medical Product Alert N°4/2025 liên quan đến 6 lô thuốc tiêm FENTANILO HLB (fentanyl citrate) bị nhiễm khuẩn đa kháng Klebsiella pneumoniae và Ralstonia pickettii tại Argentina. Vụ việc bắt nguồn từ một đợt bùng phát nhiễm khuẩn gây tử vong ở bệnh nhân phẫu thuật và hồi sức. Cơ quan quản lý Argentina (ANMAT) đã đình chỉ nhà máy sản xuất Laboratorios Ramallo S.A. vì vi phạm nghiêm trọng GMP và cấm lưu hành toàn bộ sản phẩm của HLB Pharma Group S.A.",
+   "summary_en": "WHO issued Medical Product Alert N°4/2025 regarding six lots of substandard FENTANILO HLB (fentanyl citrate) injection in Argentina found contaminated with drug-resistant Klebsiella pneumoniae and Ralstonia pickettii. The contamination led to a fatal bacterial infection outbreak among surgical and ventilated patients. Argentine authority ANMAT suspended manufacturer Laboratorios Ramallo S.A. for critical GMP deficiencies and banned all products from marketing authorization holder HLB Pharma Group S.A.",
+   "key_points_vi": [
+    "Lô 31202 cùng 5 lô khác của FENTANILO HLB bị phát hiện nhiễm vi khuẩn kháng thuốc Klebsiella pneumoniae và Ralstonia pickettii.",
+    "ANMAT đã đình chỉ hoạt động sản xuất của Laboratorios Ramallo S.A. từ tháng 2/2025 do các vi phạm GMP nghiêm trọng và cấm lưu hành toàn bộ thuốc của HLB Pharma.",
+    "Khuyến cáo thận trọng đối với tất cả các chế phẩm tiêm truyền do Laboratorios Ramallo S.A. hoặc HLB Pharma sản xuất, phân phối từ sau tháng 2/2022."
+   ],
+   "key_points_en": [
+    "Lot 31202 and multiple other lots were confirmed contaminated with multidrug-resistant Klebsiella pneumoniae and Ralstonia pickettii, linked to patient deaths.",
+    "ANMAT suspended Laboratorios Ramallo S.A. for critical and serious GMP violations and banned distribution of all products from HLB Pharma Group S.A.",
+    "Extreme caution is advised for any injectable or parenteral products manufactured or distributed by these entities after February 2022."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "9cd73b6491de",
@@ -19312,10 +19697,24 @@
    "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9cd73b6491de",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Dự thảo EU GMP Chương 4 (2025): Tài liệu hồ sơ",
+   "title_en": "EU GMP Chapter 4 (Draft 2025): Documentation",
+   "summary_vi": "ECA thông tin về dự thảo sửa đổi Chương 4 trong Hướng dẫn EU GMP liên quan đến các yêu cầu về hệ thống tài liệu hồ sơ GMP. Văn bản hướng tới các cơ sở sản xuất và quản lý chất lượng thuốc tuân thủ quy định châu Âu.",
+   "summary_en": "ECA reports on the 2025 draft revision of EU GMP Chapter 4 regarding documentation requirements. The document applies to pharmaceutical manufacturers and quality management systems subject to EU GMP rules.",
+   "key_points_vi": [
+    "Sửa đổi các nguyên tắc và yêu cầu về hệ thống tài liệu hồ sơ theo EU GMP Chương 4",
+    "Áp dụng cho các nhà sản xuất dược phẩm thuộc phạm vi hướng dẫn EU GMP"
+   ],
+   "key_points_en": [
+    "Revision of documentation principles and requirements under EU GMP Chapter 4",
+    "Applicable to pharmaceutical manufacturers subject to EU GMP regulations"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "d8086ceeed24",
@@ -19382,10 +19781,24 @@
    "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "84fb19f4471f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Phân tích ban đầu về dự thảo Phụ lục 11 EU GMP",
+   "title_en": "First Analysis of EU GMP Annex 11 Draft",
+   "summary_vi": "Bài viết cung cấp những đánh giá và phân tích ban đầu đối với dự thảo Phụ lục 11 (Hệ thống máy tính hóa) của Hướng dẫn EU GMP. Nội dung tập trung vào các điểm mới và ảnh hưởng đối với hệ thống quản lý dữ liệu số trong sản xuất dược phẩm.",
+   "summary_en": "The article presents an initial analysis of the draft EU GMP Annex 11 (Computerised Systems). It focuses on updated expectations and impacts on computerized and data systems in pharmaceutical manufacturing.",
+   "key_points_vi": [
+    "Đánh giá các nội dung sửa đổi chính trong dự thảo Phụ lục 11 EU GMP",
+    "Tập trung vào hệ thống máy tính hóa và toàn vẹn dữ liệu trong môi trường GMP"
+   ],
+   "key_points_en": [
+    "Assessment of key proposed changes in draft EU GMP Annex 11",
+    "Focus on computerized systems and data integrity in GMP environments"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "94350819a469",
@@ -19397,14 +19810,28 @@
    "title": "EMA: Chapter 4 - new Requirements for GMP Documentation? - GMP-Compliance.org",
    "published": "2025-07-30",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "94350819a469",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA: Các yêu cầu mới đối với tài liệu hồ sơ GMP tại Chương 4",
+   "title_en": "EMA: New Requirements for GMP Documentation under Chapter 4?",
+   "summary_vi": "Tin tức thảo luận về các đề xuất và định hướng yêu cầu mới của EMA đối với tài liệu hồ sơ GMP trong dự thảo sửa đổi Chương 4 EU GMP. Thông tin nhằm hỗ trợ các cơ sở sản xuất chuẩn bị cho những thay đổi về quản lý tài liệu trong tương lai.",
+   "summary_en": "The article discusses proposed new requirements by EMA for GMP documentation under the revision of EU GMP Chapter 4. It aims to inform manufacturers preparing for upcoming procedural changes in documentation management.",
+   "key_points_vi": [
+    "Thảo luận về các yêu cầu mới tiềm năng trong quản lý tài liệu hồ sơ GMP",
+    "Liên quan đến tiến trình rà soát và cập nhật hướng dẫn của EMA"
+   ],
+   "key_points_en": [
+    "Discussion on potential new requirements for GMP documentation management",
+    "Related to EMA's revision process of GMP guidelines"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "7068ffec70b4",
@@ -19416,14 +19843,32 @@
    "title": "Volume 39, Number 2",
    "published": "2025-07-11",
    "excerpt": "",
-   "category": "Tin khác",
+   "category": "Văn bản pháp quy/Thủ tục",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "7068ffec70b4",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO xuất bản Tạp chí Thông tin Thuốc (Tập 39, Số 2)",
+   "title_en": "WHO Drug Information: Volume 39, Number 2",
+   "summary_vi": "Tổ chức Y tế Thế giới (WHO) phát hành ấn phẩm Thông tin Thuốc Tập 39 Số 2 năm 2025 bao gồm nhiều tài liệu lấy ý kiến về kiểm nghiệm và chất chuẩn, cùng danh sách đề xuất tên chung quốc tế (INN) số 133. Tài liệu áp dụng cho các cơ quan quản lý dược, phòng kiểm nghiệm chất lượng và các nhà sản xuất.",
+   "summary_en": "The World Health Organization published Drug Information Vol. 39, No. 2 (2025), containing consultation documents on quality control, reference substances, and Proposed INN List No. 133. It applies to national regulatory authorities, quality control laboratories, and manufacturers.",
+   "key_points_vi": [
+    "Dự thảo hướng dẫn IAEA/WHO về Thực hành tốt kiểm nghiệm thuốc phóng xạ",
+    "Hướng dẫn thiết lập, duy trì và phân phối chất chuẩn đối chiếu hóa học (CRS)",
+    "Quy trình đánh giá các phòng kiểm nghiệm chất lượng (QC labs) phục vụ mua sắm của Liên Hợp Quốc",
+    "Công bố danh sách tên chung quốc tế đề xuất (Proposed INN List No. 133)"
+   ],
+   "key_points_en": [
+    "IAEA/WHO consultation document on Good Practices for Quality Control of Radiopharmaceutical Products",
+    "WHO General Guidelines for the Establishment, Maintenance and Distribution of Chemical Reference Substances",
+    "Procedure for assessing the acceptability of Quality Control Laboratories for UN agencies",
+    "Publication of Proposed International Nonproprietary Names (INN) List No. 133"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6bfa26645ee2",
@@ -19439,29 +19884,24 @@
    "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "6bfa26645ee2",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "cac3b0d742a5",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-15T00:20:51+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWWTFKQ3VsbnZnS3lKWnhDNHhiN3hVUVFhMGNQYUJIN09CdnZSQVFrZjA1d1d6aWFMRkJRSzhFeVVkTG5fV2Z3?oc=5",
-   "title": "Home - ECA ATMP Group",
-   "published": "2025-06-27",
-   "excerpt": "Nguồn: https://atmp.gmp-compliance.org",
    "date_checked": true,
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "cac3b0d742a5",
-   "is_primary": true
+   "title_vi": "Lấy ý kiến dự thảo Phụ lục 11, Phụ lục 22 và Chương 4 của Hướng dẫn EU GMP",
+   "title_en": "Drafts of EU GMP Annex 11, Annex 22 and Chapter 4 Released for Comment",
+   "summary_vi": "Các dự thảo sửa đổi gồm Phụ lục 11 (Hệ thống máy tính hóa), Phụ lục 22 và Chương 4 (Tài liệu hồ sơ) của Hướng dẫn EU GMP đã chính thức được công bố để lấy ý kiến đóng góp từ các bên liên quan. Đây là các tài liệu then chốt tác động rộng rãi đến các cơ sở sản xuất và kiểm nghiệm dược phẩm áp dụng chuẩn EU GMP.",
+   "summary_en": "Draft revisions of EU GMP Annex 11 (Computerised Systems), Annex 22, and Chapter 4 (Documentation) have been released for public consultation. These are critical documents with significant implications for pharmaceutical manufacturing and testing facilities complying with EU GMP.",
+   "key_points_vi": [
+    "Đồng thời công bố lấy ý kiến đóng góp cho Phụ lục 11, Phụ lục 22 và Chương 4",
+    "Tác động lớn đến quản lý dữ liệu, hệ thống máy tính và hồ sơ tài liệu sản xuất"
+   ],
+   "key_points_en": [
+    "Simultaneous public consultation on draft Annex 11, Annex 22, and Chapter 4",
+    "Broad impact on data governance, computerized systems, and manufacturing documentation"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "3ffd56ed54b8",
@@ -19521,32 +19961,27 @@
    "published": "2025-06-24",
    "excerpt": "Nguồn: https://dav.gov.vn",
    "date_checked": true,
-   "category": "Tin khác",
+   "category": "Phê duyệt thuốc mới",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "82f732bc8fd4",
-   "is_primary": true
-  },
-  {
-   "id": "d4ced711ff72",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ma1JFa3pIb25mTUFzZ3FzTmN1Z0xKUExjNFQ5MExzOGNqelFFWHBfSG10YnFucFNjd2dPMlVFb2daOE1ZYUp1VVFVbE45RWNCYXc?oc=5",
-   "title": "Home - Pharmaceutical Microbiology Group",
-   "published": "2025-06-06",
-   "excerpt": "Nguồn: https://microbiology.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "d4ced711ff72",
    "is_primary": true,
-   "date_checked": true
+   "title_vi": "Cục Quản lý Dược: Báo cáo đánh giá vắc xin Shingrix",
+   "title_en": "DAV: Assessment Report for Shingrix Vaccine",
+   "summary_vi": "Cục Quản lý Dược (Bộ Y tế Việt Nam) công bố báo cáo đánh giá đối với vắc xin Shingrix. Đây là tài liệu tóm tắt dữ liệu lâm sàng, tiền lâm sàng và chất lượng trong hồ sơ đăng ký lưu hành vắc xin tại Việt Nam.",
+   "summary_en": "The Drug Administration of Vietnam (DAV) published the assessment report for the Shingrix vaccine. This document summarizes clinical, non-clinical, and quality evaluation data regarding marketing authorization in Vietnam.",
+   "key_points_vi": [
+    "Báo cáo thẩm định chuyên môn đối với vắc xin Shingrix do Cục Quản lý Dược công bố",
+    "Cung cấp thông tin minh bạch về đánh giá hiệu quả, an toàn và chất lượng vắc xin"
+   ],
+   "key_points_en": [
+    "Regulatory assessment report for Shingrix vaccine published by DAV",
+    "Provides transparent information on safety, efficacy, and quality evaluation"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "c839c5d7e96f",
@@ -19558,14 +19993,28 @@
    "title": "EMA Proposes Revisions to GMP Guideline for ATMPs - GMP-Compliance.org",
    "published": "2025-05-22",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "c839c5d7e96f",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EMA đề xuất sửa đổi hướng dẫn GMP cho các sản phẩm trị liệu tiên tiến (ATMP)",
+   "title_en": "EMA Proposes Revisions to GMP Guideline for ATMPs",
+   "summary_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đưa ra đề xuất rà soát, sửa đổi hướng dẫn Thực hành tốt sản xuất thuốc (GMP) đối với các sản phẩm trị liệu tiên tiến (ATMPs). Mục tiêu là cập nhật các yêu cầu sản xuất và kiểm soát chất lượng phù hợp với tiến bộ khoa học kỹ thuật.",
+   "summary_en": "The European Medicines Agency (EMA) has proposed revisions to the Good Manufacturing Practice (GMP) guideline for Advanced Therapy Medicinal Products (ATMPs). The revision aims to update manufacturing and quality control standards in line with scientific developments.",
+   "key_points_vi": [
+    "Đề xuất rà soát và cập nhật hướng dẫn GMP chuyên biệt cho ATMPs",
+    "Áp dụng cho các nhà sản xuất sản phẩm trị liệu gen, tế bào và kỹ thuật mô"
+   ],
+   "key_points_en": [
+    "Proposed revision of the dedicated GMP guideline for ATMPs",
+    "Applies to manufacturers of gene therapy, cell therapy, and tissue-engineered products"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6d5859a3f0ab",
@@ -19626,12 +20075,28 @@
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
    "status": "Không áp dụng",
-   "importance": 2,
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "49f7fc315dea",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cảnh báo WHO N°3/2025: Phát hiện thuốc tiêm IMFINZI (durvalumab) 500mg/10ml giả mạo",
+   "title_en": "WHO Medical Product Alert N°3/2025: Falsified IMFINZI (durvalumab) injection 500mg/10ml",
+   "summary_vi": "Tổ chức Y tế Thế giới (WHO) phát cảnh báo về ba lô thuốc tiêm IMFINZI (durvalumab) 500mg/10ml giả mạo được phát hiện tại Iran và Thổ Nhĩ Kỳ. Nhà sản xuất AstraZeneca đã xác nhận sản phẩm bị làm giả bao bì, sai lệch nhãn và có lô mang số lô không tồn tại. Sản phẩm giả tiềm ẩn nguy cơ đe dọa tính mạng người bệnh do không đạt hiệu quả điều trị hoặc gây biến cố có hại.",
+   "summary_en": "WHO issued an alert regarding three falsified batches of IMFINZI (durvalumab) injection 500mg/10ml detected in Iran and Türkiye. AstraZeneca confirmed the products are falsified, showing packaging discrepancies or unrecognized lot numbers. Use of these falsified injections is unsafe and potentially life-threatening due to delayed or ineffective treatment.",
+   "key_points_vi": [
+    "Phát hiện 3 lô giả mạo gồm BAZR (chỉ dành cho Ấn Độ), BBEG (chỉ dành cho Ai Cập) và AVZT (số lô không có trong hệ thống nhà sản xuất)",
+    "AstraZeneca xác nhận có nhiều sai khác trực quan trên nhãn và thiết kế bao bì",
+    "Khuyến cáo cơ quan quản lý và nhân viên y tế tăng cường giám sát chuỗi cung ứng và báo cáo ngay các trường hợp nghi ngờ"
+   ],
+   "key_points_en": [
+    "Three falsified lots identified: BAZR (India market only), BBEG (Egypt market only), and AVZT (unrecognized lot number)",
+    "AstraZeneca confirmed multiple visual discrepancies in artwork, missing texts, or unrecognized batch numbering",
+    "Regulators and healthcare professionals advised to increase surveillance and immediately quarantine suspect units"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "76770d9816ba",

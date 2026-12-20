@@ -704,8 +704,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "e59215df66c5",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "45c394ca02cf",
@@ -740,8 +740,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "45c394ca02cf",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "db912c6b8e2c",
@@ -776,8 +776,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "db912c6b8e2c",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "3464bd02e5c2",
@@ -810,8 +810,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3464bd02e5c2",
-  "is_primary": true
+  "cluster_id": "6d16ce3dd0e4",
+  "is_primary": false
  },
  {
   "id": "5ba3c3910a1d",
@@ -1271,8 +1271,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f86cab95072d",
-  "is_primary": true
+  "cluster_id": "6d16ce3dd0e4",
+  "is_primary": false
  },
  {
   "id": "f63fd3d0e512",
@@ -1299,8 +1299,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f63fd3d0e512",
-  "is_primary": true
+  "cluster_id": "6d16ce3dd0e4",
+  "is_primary": false
  },
  {
   "id": "9beeecb73c72",
@@ -5844,8 +5844,8 @@
   "importance": 1,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "105b65bbae6d",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
   "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
   "summary_vi": "Báo chí phản ánh thông tin Công ty Cổ phần Traphaco gửi thông điệp trấn an đối tác liên quan đến chất lượng sản phẩm và mức độ tuân thủ quy định quản lý dược sau vụ việc liên quan đến nguyên liệu sản xuất. Tin tức đề cập đến trách nhiệm tuân thủ quy chuẩn chất lượng của doanh nghiệp.",
@@ -8067,6 +8067,40 @@
   "is_primary": true
  },
  {
+  "id": "d0f319149fe1",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-20T08:55:32+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNam1vdlRiQktrZGMySVJfWlFfb0Z6cnJqdmIwaHBFX29wSE9oZE1zQUtFX01PVUQ2R2R2VkZZV2pLa3d5MXBaNnlNNUVNeWZ5V2E1cGpnYlhRZUttaktPQ0hic0hvaEkzT29lX1lXREZMRWpNV3hleHZXbUU0WjRlZE9qOHEzWEJVVjhTYnFrMHNaT3U0TWJxUEZ3SmM3SnZYMGlhUEdMZzV6cGlHb1hSTkZKTU5lWDhpcmxyWTZyX1Vzb3ZLTTZUdQ?oc=5",
+  "title": "Bộ Y tế: 1.347 lô thuốc Traphaco dùng bột Talc 'chưa phát hiện không đạt chất lượng'",
+  "published": "2026-12-14",
+  "excerpt": "Nguồn: https://www.24h.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Bộ Y tế: 1.347 lô thuốc Traphaco dùng bột Talc chưa phát hiện không đạt chất lượng",
+  "title_en": "Ministry of Health: 1,347 batches of Traphaco drugs using Talc powder have not been found to be substandard",
+  "summary_vi": "Bộ Y tế cho biết chưa phát hiện 1.347 lô thuốc của Traphaco sử dụng bột Talc không đạt chất lượng.",
+  "summary_en": "The Ministry of Health stated that no substandard quality has been detected among 1,347 batches of Traphaco drugs using Talc powder.",
+  "key_points_vi": [
+   "Liên quan đến 1.347 lô thuốc Traphaco dùng bột Talc",
+   "Chưa phát hiện không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Relates to 1,347 batches of Traphaco drugs using Talc powder",
+   "No substandard quality detected so far"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
+ },
+ {
   "id": "409f3905ba26",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -8097,8 +8131,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "409f3905ba26",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "cf9501b32b00",
@@ -8128,8 +8162,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "cf9501b32b00",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "99f0686f30f5",
@@ -8899,8 +8933,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "603a533d6ae2",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "4aef97426efc",
@@ -8933,8 +8967,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "4aef97426efc",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "afbb337f8629",
@@ -8965,8 +8999,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "afbb337f8629",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "79469267cc5e",
@@ -8997,8 +9031,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "79469267cc5e",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "99a3b909c05c",
@@ -9061,8 +9095,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "88be9ea21969",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "574c697985bf",
@@ -9095,8 +9129,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "574c697985bf",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "927f557f97dc",
@@ -9129,8 +9163,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "927f557f97dc",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "d30221115ea1",
@@ -10881,8 +10915,8 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "1e665d0b5d57",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "4ae6a88cfbb2",
@@ -10908,8 +10942,8 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "4ae6a88cfbb2",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "d77bea98cd14",
@@ -10936,8 +10970,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "d77bea98cd14",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "b14a599946ed",
@@ -10964,8 +10998,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "b14a599946ed",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "9a31572c5cda",
@@ -11030,8 +11064,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "b6849126e938",
-  "is_primary": true
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false
  },
  {
   "id": "c9e6bd9f6bbf",
@@ -11091,8 +11125,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "927cfd25b676",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11122,8 +11156,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "d79fa2ea860c",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11153,8 +11187,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "c085e8085a63",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11186,8 +11220,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "0c76326bb4bd",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11217,8 +11251,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "850acf883839",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11248,8 +11282,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "192b344551c6",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11279,8 +11313,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "167350ed9d67",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11343,7 +11377,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "1e665d0b5d57",
+  "cluster_id": "99b2484e8fca",
   "is_primary": false,
   "date_checked": true
  },
@@ -11376,8 +11410,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "f3e2372b3dc1",
-  "is_primary": true,
+  "cluster_id": "99b2484e8fca",
+  "is_primary": false,
   "date_checked": true
  },
  {
@@ -11442,7 +11476,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "b6849126e938",
+  "cluster_id": "99b2484e8fca",
   "is_primary": false,
   "date_checked": true
  },
@@ -12116,8 +12150,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "b31cdf2b9203",
-  "is_primary": true
+  "cluster_id": "bb843e8f996c",
+  "is_primary": false
  },
  {
   "id": "99b2484e8fca",
@@ -15528,6 +15562,38 @@
   "deadline": "2026-01-13",
   "relevant": true,
   "detailed": false
+ },
+ {
+  "id": "a5ff1a16346c",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-20T08:55:32+00:00",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pVGlaMXliN1RRcmluN0ZXMmsxbGFrWGwyaXBpN0RSNmdRUlBEYngwWHJfUmRFM1Nrdk50MU5yVnlRa2pIM21Sa2dBeFJuZ3VINnR0aVJpbXBCaHlhR183UFgtazV1cWc3TlNnbm83Z1hBYVpVV2pN?oc=5",
+  "title": "Dược Phúc Vinh bị Bộ Y tế xử phạt",
+  "published": "2026-12-08",
+  "excerpt": "Nguồn: https://vietnamnet.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Dược Phúc Vinh bị Bộ Y tế xử phạt",
+  "title_en": "Phuc Vinh Pharma penalized by the Ministry of Health",
+  "summary_vi": "Cục Quản lý Dược / Bộ Y tế ban hành quyết định xử phạt vi phạm hành chính đối với Công ty cổ phần Dược phẩm Phúc Vinh.",
+  "summary_en": "The Drug Administration of Vietnam / Ministry of Health issued an administrative penalty decision against Phuc Vinh Pharmaceutical Joint Stock Company.",
+  "key_points_vi": [
+   "Xử phạt vi phạm hành chính công ty Dược Phúc Vinh"
+  ],
+  "key_points_en": [
+   "Administrative penalty imposed on Phuc Vinh Pharma"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "a5ff1a16346c",
+  "is_primary": true
  },
  {
   "id": "9f168e7a72f0",
@@ -20986,8 +21052,8 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "452bce984579",
-  "is_primary": true,
+  "cluster_id": "6227e0d572cd",
+  "is_primary": false,
   "title_vi": "Sở Y tế Hà Nội yêu cầu thu hồi nước muối sinh lý SATBB 550ml",
   "title_en": "Hanoi Department of Health orders recall of SATBB saline 550ml",
   "summary_vi": "Sở Y tế Hà Nội đã ban hành lệnh thu hồi sản phẩm nước muối sinh lý SATBB quy cách 550ml do vấn đề chất lượng.",
@@ -21075,8 +21141,8 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "ccc571c26ba9",
-  "is_primary": true,
+  "cluster_id": "6227e0d572cd",
+  "is_primary": false,
   "title_vi": "Thu hồi toàn quốc lô nước muối sinh lý kém chất lượng",
   "title_en": "Nationwide recall of substandard saline solution batch",
   "summary_vi": "Cục Quản lý Dược ra quyết định thu hồi toàn quốc một lô nước muối sinh lý do không đảm bảo yêu cầu chất lượng.",
@@ -27123,13 +27189,74 @@
   "published": "2026-04-30",
   "excerpt": "There have been reports of worsening nasal congestion (rebound congestion) when the effects of nasal decongestant sprays or drops containing xylometazoline hydrochloride and oxymetazoline hydrochloride, wear off.",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "64256c59de5b",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Cập nhật an toàn thuốc MHRA: Nguy cơ sung huyết hồi ứng, viêm mũi do thuốc và quen thuốc khi lạm dụng xịt/nhỏ mũi chứa xylometazoline/oxymetazoline",
+  "title_en": "MHRA Drug Safety Update: Increased risk of rebound congestion, rhinitis medicamentosa, and tachyphylaxis with overuse of nasal sprays and drops containing xylometazoline hydrochloride / oxymetazoline hydrochloride",
+  "summary_vi": "MHRA cảnh báo việc lạm dụng thuốc xịt và nhỏ mũi chứa xylometazoline hoặc oxymetazoline quá 5 ngày liên tục có thể gây sung huyết hồi ứng, viêm mũi do thuốc (rhinitis medicamentosa) và hiện tượng quen thuốc (tachyphylaxis). Nhân viên y tế cần tư vấn bệnh nhân không dùng quá liều hoặc dùng kéo dài, đồng thời thông tin sản phẩm sẽ được cập nhật cảnh báo mạnh mẽ hơn.",
+  "summary_en": "The MHRA warns that overuse of nasal sprays and drops containing xylometazoline or oxymetazoline for more than 5 consecutive days can cause rebound congestion, rhinitis medicamentosa, and tachyphylaxis. Healthcare professionals should advise patients not to exceed the recommended dose or duration, and product information will be updated with strengthened warnings.",
+  "key_points_vi": [
+   "Chỉ sử dụng tối đa trong 5 ngày liên tục, không vượt quá liều khuyến cáo hàng ngày.",
+   "Nguy cơ chính gồm sung huyết hồi ứng, viêm mũi do thuốc (rhinitis medicamentosa) và giảm tác dụng nhanh (tachyphylaxis).",
+   "Thông tin sản phẩm sẽ được chuyển đổi để tăng cường cảnh báo trong vài tháng tới."
+  ],
+  "key_points_en": [
+   "For short-term use only, not to exceed 5 consecutive days and the recommended daily dose.",
+   "Main risks include rebound congestion, rhinitis medicamentosa, and tachyphylaxis.",
+   "Product information will transition over the coming months to include strengthened warnings."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã ghi nhận các báo cáo về tình trạng nghẹt mũi tái phát và trầm trọng hơn (sung huyết hồi ứng) sau khi tác dụng của thuốc xịt hoặc nhỏ mũi chứa xylometazoline hydrochloride và oxymetazoline hydrochloride hết hiệu lực. Tình trạng này thường xuất hiện khi người bệnh dùng thuốc kéo dài hơn thời gian khuyến cáo, dẫn tới nguy cơ biến đổi niêm mạc mạn tính (viêm mũi do thuốc - rhinitis medicamentosa) và giảm nhanh hiệu lực của thuốc (tachyphylaxis). Sau khi xem xét các bằng chứng an toàn và báo cáo phản ứng có hại từ các nhóm chuyên gia tư vấn (CDRRA EAG và PEAG) thuộc Ủy ban Thuốc dùng cho Người (CHM), MHRA đã đưa ra hướng dẫn an toàn và yêu cầu cập nhật thông tin sản phẩm.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has noted reports of worsening nasal congestion (rebound congestion) as the effects of nasal decongestant sprays or drops containing xylometazoline hydrochloride and oxymetazoline hydrochloride wear off. This typically occurs when these medicines are used beyond the recommended duration, leading to potentially chronic mucosal changes (rhinitis medicamentosa) and rapid tolerance (tachyphylaxis). Following an evidence review by expert advisory groups (CDRRA EAG and PEAG) of the Commission on Human Medicines (CHM), the MHRA has issued safety guidance and announced upcoming updates to product information.",
+   "details_vi": [
+    "MHRA yêu cầu điều chỉnh thời gian sử dụng tối đa của thuốc xịt và nhỏ mũi chứa xylometazoline hoặc oxymetazoline từ 7 ngày xuống còn 5 ngày liên tục đối với người lớn và trẻ em từ 12 tuổi trở lên, nhằm thống nhất giới hạn sử dụng trên mọi nhóm đối tượng chỉ định.",
+    "Bệnh nhân và người chăm sóc cần được hướng dẫn không dùng quá liều khuyến cáo hàng ngày, tuân thủ khoảng cách tối thiểu giữa các lần dùng và tuyệt đối không sử dụng liên tục quá 5 ngày.",
+    "Việc sử dụng kéo dài có thể gây ra hiện tượng sung huyết hồi ứng (rebound congestion), khiến bệnh nhân nhầm tưởng triệu chứng bệnh chưa khỏi và tiếp tục dùng thuốc, tạo thành vòng lặp lạm dụng và lệ thuộc thuốc.",
+    "Biến chứng nghiêm trọng nhất được ghi nhận là viêm mũi do thuốc (rhinitis medicamentosa), một tình trạng mạn tính đặc trưng bởi nghẹt mũi dai dẳng, biến đổi cấu trúc niêm mạc mũi bên trong, ngứa mũi, hắt hơi và chảy nước mũi; các trường hợp nặng có thể để lại tổn thương không hồi phục và phải can thiệp phẫu thuật.",
+    "Thuốc cũng có nguy cơ gây hiện tượng dung nạp thuốc cấp (tachyphylaxis), xuất hiện sau vài liều và biểu hiện rõ sau 5 ngày sử dụng liên tục, làm giảm nhanh hiệu quả giảm nghẹt mũi và thôi thúc người dùng tăng liều hoặc tăng tần suất xịt.",
+    "Cơ quan quản lý nhấn mạnh việc sử dụng thuốc xịt hoặc nhỏ mũi chứa xylometazoline/oxymetazoline là chống chỉ định đồng thời với các thuốc co mạch giao cảm đường uống hoặc đường mũi khác, bao gồm pseudoephedrine, phenylephrine hoặc ephedrine.",
+    "Nhân viên y tế được khuyến cáo chủ động rà soát những bệnh nhân có dấu hiệu lệ thuộc thuốc và hướng dẫn họ ngừng thuốc từ từ; việc ngừng đột ngột có thể khiến triệu chứng nghẹt mũi nặng thêm, nhưng người bệnh thường hồi phục hoàn toàn trong vòng 3 tháng nếu được phát hiện và can thiệp kịp thời.",
+    "Thông tin sản phẩm bao gồm Tóm tắt đặc tính sản phẩm (SmPC), Tờ thông tin cho bệnh nhân (PIL) và nhãn bao bì ngoài của các thuốc này tại Anh sẽ được chuyển đổi và cập nhật trong vài tháng tới nhằm bổ sung cảnh báo mạnh mẽ về các tác dụng không mong muốn nói trên và nhấn mạnh giới hạn sử dụng tối đa 5 ngày."
+   ],
+   "details_en": [
+    "The MHRA has recommended reducing the maximum duration of use for xylometazoline and oxymetazoline nasal sprays and drops from 7 days to 5 consecutive days in adults and children aged 12 years and over, aligning the duration across all indicated patient populations.",
+    "Patients and caregivers must be advised strictly not to exceed the recommended daily dose, to adhere to minimum dosing intervals, and not to use the medication for more than 5 consecutive days.",
+    "Prolonged use can trigger rebound congestion, which patients may mistakenly interpret as a continuation of their original illness, thereby driving a vicious cycle of overuse and dependence.",
+    "Rhinitis medicamentosa represents the most severe reported outcome, manifesting as chronic, persistent nasal congestion with visible structural alterations to the nasal mucosa; severe cases may cause irreversible tissue damage necessitating surgical intervention.",
+    "Repeated overuse also causes tachyphylaxis, where rapid drug tolerance noticeably diminishes therapeutic efficacy after 5 continuous days, prompting patients to escalate dose frequency or volume.",
+    "Concomitant use of nasal sprays or drops containing xylometazoline or oxymetazoline is contraindicated in patients taking other oral or nasal sympathomimetic decongestants, such as pseudoephedrine, phenylephrine, or ephedrine.",
+    "Healthcare professionals are advised to identify patients who have become reliant on these decongestants and support them in gradually tapering off the medication, as abrupt cessation may worsen congestion, while full recovery is typically achievable within 3 months under proper management.",
+    "Over the coming months, UK product information—including the Summary of Product Characteristics (SmPC), Patient Information Leaflets (PIL), and outer packaging labels—will be updated to reinforce warnings and clearly state the 5-day maximum duration of use."
+   ],
+   "affected_vi": "Các cơ sở đăng ký, nhà sản xuất thuốc xịt và nhỏ mũi chứa xylometazoline hoặc oxymetazoline (đơn thành phần hoặc phối hợp); nhân viên y tế (bác sĩ tai mũi họng, bác sĩ gia đình, dược sĩ bán lẻ) và người bệnh tự điều trị nghẹt mũi do cảm lạnh, cúm hoặc viêm mũi xoang.",
+   "affected_en": "Marketing authorisation holders and manufacturers of xylometazoline- and oxymetazoline-containing nasal sprays and drops (single active or combinations); healthcare professionals (GPs, ENT specialists, community pharmacists); and patients using over-the-counter decongestants for colds, flu, or sinusitis.",
+   "timeline": [
+    {
+     "date": "2026-04-30",
+     "event_vi": "MHRA ban hành bản tin Drug Safety Update cảnh báo nguy cơ sung huyết hồi ứng, viêm mũi do thuốc và quen thuốc do lạm dụng xylometazoline và oxymetazoline, đồng thời công bố kế hoạch cập nhật nhãn thuốc.",
+     "event_en": "MHRA published a Drug Safety Update warning of rebound congestion, rhinitis medicamentosa, and tachyphylaxis from overuse of xylometazoline and oxymetazoline, announcing upcoming product information updates."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp đăng ký các sản phẩm nhỏ/xịt mũi chứa xylometazoline hoặc oxymetazoline tại Việt Nam nên chủ động rà soát tờ Hướng dẫn sử dụng (HDSD/SmPC) và nhãn thương phẩm, lưu ý khuyến cáo giới hạn sử dụng không quá 5 ngày liên tục.",
+    "Bộ phận Cảnh giác Dược (PV) cần theo dõi các báo cáo biến cố bất lợi liên quan đến hiện tượng lệ thuộc thuốc, sung huyết dội ngược hoặc viêm mũi do thuốc từ các sản phẩm co mạch tại chỗ trên thị trường.",
+    "Theo dõi động thái từ Cục Quản lý Dược (DAV), vì cơ quan quản lý Việt Nam thường tham chiếu cảnh báo an toàn và cập nhật nhãn từ MHRA/EMA để yêu cầu sửa đổi mục Liều dùng - Cách dùng, Thận trọng và Chống chỉ định của nhóm thuốc co mạch mũi OTC."
+   ],
+   "implications_en": [
+    "Regulatory affairs teams holding registrations for topical xylometazoline or oxymetazoline products in Vietnam should proactively review package inserts (SmPC/PIL) and carton labeling regarding duration of use, noting the 5-day restriction.",
+    "Pharmacovigilance units should monitor local adverse event reports regarding dependence, rebound congestion, or rhinitis medicamentosa associated with topical nasal decongestants.",
+    "Monitor future safety communications from the Drug Administration of Vietnam (DAV), as national authorities frequently reference MHRA/EMA safety alerts to mandate label harmonisation across OTC nasal decongestants."
+   ],
+   "source_excerpt": "Nasal decongestant sprays and drops containing xylometazoline hydrochloride / oxymetazoline hydrochloride: increased risk of rebound congestion, rhinitis medicamentosa, and tachyphylaxis with overuse There have been reports of worsening nasal congestion (rebound congestion) when the effects of nasal decongestant sprays or drops containing xylometazoline hydrochloride and oxymetazoline hydrochloride, wear off. From: Medicines and Healthcare products Regulatory Agency Published: 30 April 2026 Therapeutic area: Dispensing GP practices , Ear, nose and throat , Emergency medicine , General practice , Pharmacy and Respiratory disease and allergy Published: 30 April 2026 Summary There have been reports of worsening nasal congestion (rebound congestion) when the effects of nasal decongestant sprays or drops containing xylometazoline hydrochloride and oxymetazoline hydrochloride, referred to hereafter as ‘xylometazoline’ and ‘oxymetazoline’, wear off. This typically occurs when these medicines are used for longer than recommended. Continued use can also lead to more serious and longer-lasting changes to the lining and structures of the nose (rhinitis medicamentosa). In addition, repeated use will result in a rapid and noticeable reduction in the medicine’s effectiveness (tachyphylaxis). Patients and caregivers should be informed not to exceed the recommended dose and not to use for more than 5 consecutive days. Continuous use of these medicines for more than 5 days can lead to an increased risk of side effects. Medical advice should be sought if symptoms of nasal congestion persist, worsen or do not improve after 5 days, as alternative treatment may be required. Advice for Healthcare Professionals: rebound congestion, rhinitis medicamentosa, and tachyphylaxis through overuse are recognised side effects with nasal sprays and drops containing xylometazoline or oxymetazoline when used beyond the maximum recommended duration patients may mistakenly interpret a rebound congestion effect as a continuation of the original congestion when it is a response to prolonged use of the product advise patients and their caregivers that xylometazoline and oxymetazoline are for short term use only and advise against prolonged or extended use beyond 5 days advise patients and their caregivers not to exceed the daily recommended dose and to take note of the minimum dosing interval stated in the product information if the symptoms of nasal congestion persist, worsen or do not improve …"
+  }
  },
  {
   "id": "07a615ea33bb",
@@ -27141,14 +27268,29 @@
   "title": "Use of AI Agents leads to the first FDA Warning Letter relating to AI - ECA Academy - GMP-Compliance.org",
   "published": "2026-04-22",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "07a615ea33bb",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Sử dụng tác nhân AI dẫn đến Thư cảnh cáo đầu tiên của FDA liên quan đến Trí tuệ nhân tạo",
+  "title_en": "Use of AI Agents leads to the first FDA Warning Letter relating to AI",
+  "summary_vi": "ECA Academy đưa tin về việc FDA ban hành Thư cảnh cáo (Warning Letter) đầu tiên liên quan đến việc sử dụng các tác nhân Trí tuệ nhân tạo (AI Agents) trong ngành dược.",
+  "summary_en": "ECA Academy reports that the FDA has issued its first Warning Letter related to the use of Artificial Intelligence (AI) agents in the pharmaceutical industry.",
+  "key_points_vi": [
+   "Thư cảnh cáo đầu tiên của FDA liên quan đến AI",
+   "Cảnh báo về việc ứng dụng tác nhân AI trong hoạt động dược phẩm"
+  ],
+  "key_points_en": [
+   "First FDA Warning Letter relating to AI",
+   "Focuses on the use of AI agents in pharmaceutical operations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "426350ea3e91",
@@ -27164,10 +27306,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "426350ea3e91",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Quy định GMP đối với quá trình phát triển thuốc là gì?",
+  "title_en": "What are the GMP Requirements for Drug Development?",
+  "summary_vi": "Bài viết tổng quan từ ECA Academy về các yêu cầu Thực hành sản xuất tốt (GMP) áp dụng trong quá trình phát triển dược phẩm.",
+  "summary_en": "An overview article from ECA Academy detailing Good Manufacturing Practice (GMP) requirements applicable to drug development processes.",
+  "key_points_vi": [
+   "Tổng quan yêu cầu GMP cho phát triển thuốc"
+  ],
+  "key_points_en": [
+   "Overview of GMP requirements for drug development"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "fda1745e79d6",
@@ -27183,10 +27338,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "fda1745e79d6",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu GMP đối với vật liệu bao bì dược phẩm là gì?",
+  "title_en": "What are the GMP Requirements for Pharmaceutical Packaging Materials?",
+  "summary_vi": "ECA Academy cung cấp thông tin chi tiết về các tiêu chuẩn và yêu cầu GMP tuân thủ đối với vật liệu bao bì dùng trong dược phẩm.",
+  "summary_en": "ECA Academy provides detailed information on standards and GMP compliance requirements for pharmaceutical packaging materials.",
+  "key_points_vi": [
+   "Các yêu cầu GMP cho vật liệu bao bì dược phẩm"
+  ],
+  "key_points_en": [
+   "GMP requirements for pharmaceutical packaging materials"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "a3e469094124",
@@ -27202,10 +27370,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "a3e469094124",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu GMP đối với cần sa y tế là gì?",
+  "title_en": "What are the GMP Requirements for Medical Cannabis?",
+  "summary_vi": "Bài viết từ ECA Academy tổng hợp các tiêu chuẩn và yêu cầu tuân thủ GMP đặc thù đối với sản phẩm cần sa y tế.",
+  "summary_en": "An article from ECA Academy summarizing specific GMP compliance standards and requirements for medical cannabis products.",
+  "key_points_vi": [
+   "Tiêu chuẩn GMP đối với cần sa y tế"
+  ],
+  "key_points_en": [
+   "GMP standards for medical cannabis"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "7a17f51a4aef",
@@ -27217,14 +27398,27 @@
   "title": "New EMA GMP Guidelines in the next three Years - GMP-Compliance.org",
   "published": "2026-04-01",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "7a17f51a4aef",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Các Hướng dẫn GMP mới của EMA trong ba năm tới",
+  "title_en": "New EMA GMP Guidelines in the next three Years",
+  "summary_vi": "ECA Academy thông báo về kế hoạch ban hành và cập nhật các hướng dẫn Thực hành sản xuất tốt (GMP) mới của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) trong vòng ba năm tới.",
+  "summary_en": "ECA Academy reports on the European Medicines Agency's (EMA) plan to issue and update new Good Manufacturing Practice (GMP) guidelines over the next three years.",
+  "key_points_vi": [
+   "Lộ trình hướng dẫn GMP mới của EMA trong 3 năm tới"
+  ],
+  "key_points_en": [
+   "EMA roadmap for new GMP guidelines over the next 3 years"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "8f1c0ba61bf5",
@@ -27236,14 +27430,29 @@
   "title": "Volume 40, Number 1",
   "published": "2026-03-31",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "8f1c0ba61bf5",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thông tin Thuốc WHO: Tập 40, Số 1",
+  "title_en": "WHO Drug Information: Volume 40, Number 1",
+  "summary_vi": "Tổ chức Y tế Thế giới (WHO) xuất bản Bản tin Thông tin Thuốc Tập 40, Số 1 (2026), bao gồm tài liệu lấy ý kiến tham vấn về Dapsone, viên nén Dapsone và Danh mục Tên quốc tế không độc quyền (INN) được khuyến nghị số 95.",
+  "summary_en": "The World Health Organization (WHO) published Drug Information Volume 40, Number 1 (2026), featuring consultation documents on Dapsone, Dapsone tablets, and Recommended International Nonproprietary Names (INN) List No. 95.",
+  "key_points_vi": [
+   "Tài liệu tham vấn: Dapsone và viên nén Dapsone",
+   "Danh mục Tên quốc tế không độc quyền (INN) số 95"
+  ],
+  "key_points_en": [
+   "Consultation documents: Dapsone and Dapsone tablets",
+   "Recommended INN List No. 95"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "74af4ac6ccbd",
@@ -27259,10 +27468,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "74af4ac6ccbd",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Điều chỉnh quy mô GMP và tính tuân thủ",
+  "title_en": "Right-sizing GMP and Compliance",
+  "summary_vi": "Bài viết từ ECA GMP News thảo luận về việc điều chỉnh quy mô tiêu chuẩn GMP và mức độ tuân thủ cho phù hợp với hoạt động sản xuất dược phẩm.",
+  "summary_en": "An ECA GMP News article discussing the right-sizing of GMP standards and compliance levels for pharmaceutical manufacturing operations.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "fa67e0e12f05",
@@ -27278,10 +27496,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "fa67e0e12f05",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thực hành phân phối tốt (GDP) là gì?",
+  "title_en": "What is Good Distribution Practice (GDP)?",
+  "summary_vi": "Tổng quan về các tiêu chuẩn Thực hành phân phối tốt (GDP) trong chuỗi cung ứng dược phẩm từ ECA GMP News.",
+  "summary_en": "An overview of Good Distribution Practice (GDP) standards in the pharmaceutical supply chain from ECA GMP News.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "6d8f18f6c244",
@@ -27297,10 +27524,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6d8f18f6c244",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Ý nghĩa của các phương pháp FIFO, FEFO, LIFO trong kho dược phẩm",
+  "title_en": "FIFO, FEFO, LIFO: What is the meaning?",
+  "summary_vi": "Bài viết giải thích định nghĩa và ý nghĩa của các nguyên tắc quản lý kho FIFO, FEFO và LIFO theo tiêu chuẩn ngành dược.",
+  "summary_en": "An article explaining the definitions and meanings of warehouse management principles FIFO, FEFO, and LIFO according to pharmaceutical industry standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "e6f87366b267",
@@ -27313,13 +27549,91 @@
   "published": "2026-03-16",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "e6f87366b267",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Cảnh báo thiết bị y tế chẩn đoán in vitro (IVD) của WHO đối với Meril Diagnostics",
+  "title_en": "WHO Medical Product Alert for In Vitro Diagnostics (IVDs) manufactured by Meril Diagnostics",
+  "summary_vi": "WHO phát thông báo cảnh báo và thông tin cho cơ quan quản lý quốc gia cũng như người sử dụng về các sản phẩm chẩn đoán nhanh sốt rét, HIV và HIV/syphilis do Meril Diagnostics sản xuất tại Ấn Độ, sau khi phát hiện các sự không tuân thủ nghiêm trọng trong hệ thống quản lý chất lượng (QMS) qua đợt thanh tra tháng 10 năm 2025.",
+  "summary_en": "WHO issued an information notice and medical product alert to national regulatory authorities and users regarding malaria, HIV, and HIV/syphilis rapid diagnostic tests manufactured by Meril Diagnostics in India, following critical QMS nonconformities identified during an inspection in October 2025.",
+  "key_points_vi": [
+   "Phát hiện các điểm không tuân thủ nghiêm trọng trong hệ thống quản lý chất lượng tại hai cơ sở sản xuất của Meril Diagnostics ở Ấn Độ.",
+   "Các sản phẩm chẩn đoán in vitro (IVD) đã tiền thẩm định của hãng này đã bị rút khỏi danh sách tiền thẩm định của WHO vào ngày 05/01/2026.",
+   "Khuyến nghị các cơ quan quản lý và đơn vị sử dụng cân nhắc chuyển sang các sản phẩm thay thế nếu có sẵn trong chuỗi cung ứng."
+  ],
+  "key_points_en": [
+   "Critical nonconformities were identified in the quality management system across two manufacturing sites of Meril Diagnostics in India.",
+   "Prequalified IVD products from this manufacturer were delisted from WHO's prequalified list on 05 January 2026.",
+   "Users and regulatory authorities are advised to consider switching to alternative products if available in the supply chain."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Trong khuôn khổ quy trình rà soát tiền thẩm định và sau tiền thẩm định sản phẩm, Đơn vị Tiền thẩm định của WHO (WHO Prequalification Unit) đã tiến hành thanh tra đột xuất có lý do (for-cause inspection) hệ thống quản lý chất lượng (QMS) tại các cơ sở sản xuất của Meril Diagnostics Pvt. Ltd ở Ấn Độ từ ngày 14 đến 16 tháng 10 năm 2025. Đợt thanh tra đã phát hiện các điểm không phù hợp nghiêm trọng trong toàn bộ hệ thống QMS, có thể gây rủi ro đối với an toàn của người bệnh. Do đó, WHO đã ban hành Thông báo quan ngại (Notice of Concern) vào tháng 12 năm 2025, rút tên các sản phẩm khỏi danh sách tiền thẩm định vào tháng 1 năm 2026 và phát hành Thông báo thông tin 2026/01 vào ngày 16 tháng 3 năm 2026.",
+   "background_en": "As part of the pre- and post-prequalification product review process, WHO's Prequalification Unit conducted a for-cause inspection of the quality management system (QMS) at Meril Diagnostics Pvt. Ltd's manufacturing sites in India from 14 to 16 October 2025. The inspection identified critical nonconformities across the QMS that may pose risks to patient safety. Consequently, WHO issued a Notice of Concern in December 2025, delisted the prequalified products in January 2026, and published Information Notice 2026/01 on 16 March 2026.",
+   "details_vi": [
+    "Đợt thanh tra có lý do được tiến hành tại hai cơ sở sản xuất của Meril Diagnostics Pvt. Ltd tại Vapi, Ấn Độ (Cơ sở 1 tại Meril Park, Chala và Cơ sở 2 tại Meril Academy, Balitha), phát hiện các sự không tuân thủ mức độ nghiêm trọng (critical nonconformities) trong hệ thống QMS liên quan đến các sinh phẩm chẩn đoán in vitro (IVD).",
+    "Ngày 19 tháng 12 năm 2025, WHO đã ban hành Thông báo quan ngại (Notice of Concern) đối với Meril Diagnostics. Văn bản này sẽ duy trì hiệu lực trên trang web của WHO cho đến khi cơ sở đáp ứng đầy đủ tất cả yêu cầu áp dụng đối với Tiền thẩm định IVD của WHO.",
+    "Ngày 5 tháng 1 năm 2026, các sản phẩm của Meril Diagnostics từng đạt tiền thẩm định đã chính thức bị rút tên (delisted) khỏi danh sách IVD tiền thẩm định của WHO.",
+    "Bên cạnh kết quả thanh tra, Phòng thử nghiệm lô test nhanh sốt rét (RDT) của WHO tại Viện Nghiên cứu Y học Nhiệt đới (RITM) ở Philippines đã đánh giá 29 lô test nhanh sốt rét của Meril Diagnostics trong năm qua và không ghi nhận lô nào thất bại.",
+    "Danh mục các sản phẩm bị ảnh hưởng tại Phụ lục 1 bao gồm các bộ test nhanh sốt rét (One Step test for Malaria Pf/Pv Ag, MERISCREEN Malaria Pf/Pv Ag, One Step test for Malaria Pf HRP-II Ag, MERISCREEN Malaria Pf HRP-II Ag, One Step test for Malaria Pf/Pan Ag, MERISCREEN Malaria Pf/Pan Ag, Meriscreen Malaria Pf HRP-ll/pLDH Ag) và test nhanh chẩn đoán HIV, HIV/giang mai (MERISCREEN HIV 1-2 WB, Meriscreen HIV+ Syphilis Antibody Test, HIVFIND Whole Blood HIV 1/2 Antibody Detection Self-Test).",
+    "WHO khuyến cáo các đơn vị sử dụng cân nhắc chuyển sang sản phẩm thay thế phù hợp nếu có sẵn trong chuỗi cung ứng nội địa đối với các sản phẩm đang có tại cơ sở y tế, đang trong nước nhưng chưa triển khai, hoặc đang đặt hàng, sản xuất, vận chuyển.",
+    "Người sử dụng cần báo cáo ngay các lỗi sản phẩm (bao bì hư hỏng, nhãn thiếu/không đọc được, lỗi phụ kiện, tỷ lệ kết quả không hợp lệ tăng bất thường) và biến cố bất lợi (kết quả âm tính giả, chuỗi kết quả dương tính giả, kết quả không lặp lại) về Meril Diagnostics (diagnostics@merillife.com) và đồng thời gửi cho WHO (rapidalert@who.int).",
+    "Đối với các sản phẩm xét nghiệm sốt rét tại các quốc gia không có sẵn sản phẩm thay thế, WHO đề xuất xem xét yêu cầu kiểm tra lô (lot testing) trước hoặc sau triển khai; trường hợp tiếp tục sử dụng, nếu kết quả test âm tính nhưng triệu chứng xấu đi, cần hướng dẫn bệnh nhân quay lại đánh giá/xét nghiệm lại, đồng thời điều trị theo kinh nghiệm các ca nghi ngờ sốt rét nặng và coi vạch mờ/yếu là kết quả dương tính.",
+    "WHO khuyến nghị các cơ quan quản lý quốc gia (NRA) rà soát Thông báo quan ngại, đánh giá việc thực hiện giám sát thị trường, tăng cường theo dõi, áp dụng các biện pháp hạn chế tạm thời hoặc yêu cầu nhà sản xuất giải trình tùy theo quy định pháp lý quốc gia."
+   ],
+   "details_en": [
+    "A for-cause inspection conducted at two manufacturing sites of Meril Diagnostics Pvt. Ltd in Vapi, India (Site 1 at Meril Park, Chala and Site 2 at Meril Academy, Balitha) revealed critical nonconformities across the QMS affecting in vitro diagnostic medical devices (IVDs).",
+    "On 19 December 2025, WHO issued a Notice of Concern regarding Meril Diagnostics, which remains active on the WHO website until all applicable requirements for WHO Prequalification of IVDs are confirmed to be met.",
+    "On 5 January 2026, products manufactured by Meril Diagnostics that had been prequalified by WHO were formally delisted from the list of prequalified IVDs.",
+    "In addition to the inspection findings, the WHO Malaria RDT Lot Testing Laboratory at the Research Institute for Tropical Medicine (RITM) in the Philippines evaluated 29 lots of Meril Diagnostics malaria RDTs over the past year and reported no failures.",
+    "Implicated products listed in Annex 1 include malaria rapid tests (One Step test for Malaria Pf/Pv Ag, MERISCREEN Malaria Pf/Pv Ag, One Step test for Malaria Pf HRP-II Ag, MERISCREEN Malaria Pf HRP-II Ag, One Step test for Malaria Pf/Pan Ag, MERISCREEN Malaria Pf/Pan Ag, Meriscreen Malaria Pf HRP-ll/pLDH Ag) and HIV or HIV/syphilis tests (MERISCREEN HIV 1-2 WB, Meriscreen HIV+ Syphilis Antibody Test, HIVFIND Whole Blood HIV 1/2 Antibody Detection Self-Test).",
+    "WHO advises users, after risk-benefit assessment, to strongly consider switching to suitable alternative products if available in-country within the supply chain for tests in health facilities, stored in-country, or currently on order/in transit.",
+    "Users are instructed to immediately report product problems (damaged packaging, inadequate labelling, defective components, unexpected invalid results) and adverse events (confirmed false negatives, series of false positives, non-reproducible results) to Meril Diagnostics (diagnostics@merillife.com) with a copy to WHO (rapidalert@who.int).",
+    "For malaria products in countries lacking alternatives, users should consider requesting WHO lot testing; if continued use is warranted, patients with negative results whose symptoms worsen should return for re-evaluation, suspected severe malaria should be treated empirically, and faint test lines should be treated as positive.",
+    "National regulatory authorities (NRAs) are urged to review the Notice of Concern, evaluate market surveillance, and determine whether regulatory actions such as enhanced monitoring, temporary restrictions, or clarification requests to the manufacturer are warranted."
+   ],
+   "affected_vi": "Cơ quan quản lý trang thiết bị y tế/IVD quốc gia, các nhà quản lý chương trình phòng chống sốt rét, HIV và STI, các đối tác thực hiện, cơ quan mua sắm, các phòng xét nghiệm lâm sàng và người sử dụng các bộ kit xét nghiệm chẩn đoán nhanh mang nhãn hiệu Meril Diagnostics sản xuất tại hai cơ sở ở Vapi, Ấn Độ.",
+   "affected_en": "National regulatory authorities for IVDs/medical devices, national malaria, HIV, and STI control programme managers, implementing partners, procurement agencies, clinical testing sites, and users of Meril Diagnostics rapid diagnostic tests manufactured at the two sites in Vapi, India.",
+   "timeline": [
+    {
+     "date": "2025-10-14",
+     "event_vi": "WHO Prequalification Unit bắt đầu đợt thanh tra QMS đột xuất tại hai cơ sở sản xuất của Meril Diagnostics ở Vapi, Ấn Độ (kéo dài đến 16/10/2025).",
+     "event_en": "WHO Prequalification Unit commenced a for-cause QMS inspection at Meril Diagnostics' two sites in Vapi, India (concluded on 16 October 2025)."
+    },
+    {
+     "date": "2025-12-19",
+     "event_vi": "WHO ban hành Thông báo quan ngại (Notice of Concern) đối với Meril Diagnostics do các lỗi không tuân thủ nghiêm trọng trong QMS.",
+     "event_en": "WHO issued a Notice of Concern to Meril Diagnostics following the identification of critical QMS nonconformities."
+    },
+    {
+     "date": "2026-01-05",
+     "event_vi": "WHO chính thức rút tên các sản phẩm của Meril Diagnostics khỏi danh sách IVD đạt tiền thẩm định.",
+     "event_en": "WHO officially delisted Meril Diagnostics products from the list of prequalified IVDs."
+    },
+    {
+     "date": "2026-03-16",
+     "event_vi": "WHO phát hành Thông báo thông tin cho người sử dụng IVD (WHO Information Notice for IVD Users 2026/01).",
+     "event_en": "WHO published the Medical Product Alert / WHO Information Notice for IVD Users 2026/01."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp nhập khẩu và đơn vị đấu thầu trang thiết bị y tế/IVD tại Việt Nam cần rà soát danh mục kit test nhanh sốt rét, HIV và giang mai đang lưu hành hoặc đang chào thầu xem có thuộc các mã sản phẩm và cơ sở sản xuất bị cảnh báo của Meril Diagnostics hay không.",
+    "Cần lưu ý trạng thái tiền thẩm định WHO (WHO-PQ) đã bị hủy đối với các sản phẩm này, điều này có thể ảnh hưởng trực tiếp đến điều kiện kỹ thuật và tính hợp lệ trong các gói thầu mua sắm y tế dựa trên tiêu chí tiền thẩm định WHO.",
+    "Cán bộ quản lý chất lượng và cơ sở xét nghiệm cần tăng cường giám sát chất lượng các lô kit test nhanh Meril Diagnostics hiện có, kiểm tra tình trạng bao bì, tỷ lệ kết quả không hợp lệ và báo cáo ngay sự cố bất lợi nếu phát hiện kết quả nghi ngờ sai lệch."
+   ],
+   "implications_en": [
+    "Medical device/IVD importers and procurement officers in Vietnam should review their portfolios of rapid diagnostic tests for malaria, HIV, and syphilis to identify any products originating from the flagged Meril Diagnostics manufacturing sites.",
+    "Regulatory affairs professionals should note that the WHO prequalification status of these products has been delisted, which may directly impact technical compliance and eligibility in procurement tenders requiring WHO-PQ.",
+    "Quality assurance teams and testing facilities should enhance post-market surveillance on existing batches of Meril Diagnostics RDTs, monitoring for packaging defects, invalid test rates, and promptly reporting any adverse events or discrepant results."
+   ],
+   "source_excerpt": "Products: In vitro diagnostic medical devices (IVDs) manufactured by Meril Diagnostics Pvt. Ltd at the Manufacturing Sites (as defined below) and listed in Annex 1, (collectively the “Products”). WHO-identifier: 2026/01-02 Type of action: Information for national regulatory authorities (NRAs), and users [1] including control programmes, their implementing partners and procurement agencies (collectively the “Users”). Date : 16 March 2026 Attention : National malaria, HIV, and sexually transmitted infection (STI) control programme managers and their implementing partners, procurement agencies, national regulatory authorities for IVDs and clinical testing sites. Purpose: To alert Users and NRAs of malaria, HIV, and HIV/syphilis rapid diagnostic tests (RDTs) of concerns for Products manufactured by Meril Diagnostics Pvt. Ltd. at specified Manufacturing Sites located at: D1-D3, Meril Park, Survey No: 135/2/B & 174/2, Muktanand Marg, Chala, Vapi, 396191 India (site 1) and Meril Academy, Block No- MD1, Survey No.- 1231, 1232 & 1228, Muktanand Marg, Balitha, Vapi, 396191 India (site 2) (collectively, the “Manufacturing Sites”). Description of the situation: As part of the WHO pre- and post-prequalification product review process [2] , WHO’s Prequalification Unit conducted a special (for-cause) inspection of the quality management system (QMS) at the Manufacturing Sites from 14 to 16 October 2025. A for‑cause inspection is a non-routine inspection triggered by specific concerns or evidence of potential non‑compliance or product quality issues. During that inspection, critical nonconformities across the QMS at the Manufacturing Sites were identified that may pose a risk to patient safety for the Products. As a result: WHO issued a Notice of Concern on 19 December 2025, which is available at: https://extranet.who.int/prequal/sites/default/files/document_files/NOC_MerilDiagnostics_19December2025.pdf . The Notice of Concern will remain active on the WHO website until WHO confirms that all applicable requirements for WHO Prequalification of In Vitro Diagnostics have been met. Products that had been prequalified by WHO were subsequently delisted from the list of prequalified IVDs on 5 January 2026.: https://extranet.who.int/prequal/vitro-diagnostics/prequalified/in-vitro-diagnostics . In addition to the WHO Prequalification Unit inspection findings, the WHO Malaria Rapid Diagnostic Test (RDT) Lot Testing Laboratory at the Research Institute for Tropical Medicine in the …"
+  }
  },
  {
   "id": "a96b385259c2",
@@ -27331,14 +27645,23 @@
   "title": "EU Pharma Package: Final Texts officially published - ECA Academy - GMP-Compliance.org",
   "published": "2026-03-11",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "a96b385259c2",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Gói cải cách dược phẩm EU: Văn bản chính thức được công bố",
+  "title_en": "EU Pharma Package: Final Texts officially published",
+  "summary_vi": "ECA Academy đưa tin về việc các văn bản cuối cùng của Gói cải cách dược phẩm Liên minh Châu Âu (EU Pharma Package) đã được công bố chính thức.",
+  "summary_en": "ECA Academy reports on the official publication of the final texts for the European Union Pharma Package.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "679504a41814",
@@ -27352,12 +27675,21 @@
   "excerpt": "Nguồn: https://dav.gov.vn",
   "date_checked": true,
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "679504a41814",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Kế hoạch đánh giá GMP, GLP năm 2026 của Cục Quản lý Dược",
+  "title_en": "DAV 2026 GMP and GLP Inspection Plan",
+  "summary_vi": "Cục Quản lý Dược (DAV) công bố kế hoạch triển khai đánh giá Thực hành tốt sản xuất thuốc (GMP) và Thực hành tốt phòng kiểm nghiệm thuốc (GLP) trong năm 2026.",
+  "summary_en": "The Drug Administration of Vietnam (DAV) announces the implementation plan for assessing Good Manufacturing Practice (GMP) and Good Laboratory Practice (GLP) in 2026.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "65530e4204d8",
@@ -27369,14 +27701,23 @@
   "title": "What triggers the recent Changes in EU GMP? - GMP-Compliance.org",
   "published": "2026-03-04",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "65530e4204d8",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Nguyên nhân dẫn đến các thay đổi gần đây trong EU GMP",
+  "title_en": "What triggers the recent Changes in EU GMP?",
+  "summary_vi": "Bài viết phân tích các yếu tố thúc đẩy những thay đổi gần đây đối với các hướng dẫn Thực hành tốt sản xuất thuốc của Liên minh Châu Âu (EU GMP).",
+  "summary_en": "An article analyzing the driving factors behind recent changes to the European Union Good Manufacturing Practice (EU GMP) guidelines.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "2d6663a61abd",
@@ -27388,14 +27729,23 @@
   "title": "Revision of EU-GMP Annex 15: Increased Focus on Deviation Management - GMP-Compliance.org",
   "published": "2026-02-25",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "2d6663a61abd",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Sửa đổi Phụ lục 15 EU-GMP: Tăng cường tập trung vào quản lý sai lệch",
+  "title_en": "Revision of EU-GMP Annex 15: Increased Focus on Deviation Management",
+  "summary_vi": "Bản tin cập nhật về nội dung sửa đổi Phụ lục 15 của EU-GMP, nhấn mạnh vào yêu cầu siết chặt và nâng cao quản lý các sự cố sai lệch (deviation) trong quá trình sản xuất.",
+  "summary_en": "An update on the revision of EU-GMP Annex 15, emphasizing increased requirements and focus on deviation management during manufacturing processes.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "3df982a82148",
@@ -27409,12 +27759,75 @@
   "excerpt": "A falsified version of Mounjaro (tirzepatide) KwikPen 15mg solution for injection has been found supplied through one online pharmacy in the UK. The falsified product is labelled with batch D873576 and applies to Mounjaro Kw…",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "3df982a82148",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Cảnh báo thuốc giả Mounjaro KwikPen 15mg dạng bút tiêm bơm sẵn",
+  "title_en": "Falsified Mounjaro KwikPen 15mg pre-filled pens",
+  "summary_vi": "MHRA phát cảnh báo về các bút tiêm dung dịch tiêm Mounjaro (tirzepatide) KwikPen 15mg giả mạo mang số lô D873576 được phân phối qua một nhà thuốc trực tuyến tại Anh. Sản phẩm giả có lỗi cơ học (nút vặn liều bị rơi ra khi sử dụng) dù thành phần bên trong có thể là tirzepatide nhưng không đạt tiêu chuẩn chất lượng và an toàn.",
+  "summary_en": "The MHRA issued a safety alert regarding falsified Mounjaro (tirzepatide) KwikPen 15mg pre-filled pens bearing batch number D873576 supplied through an online pharmacy in the UK due to mechanical defects and safety risks.",
+  "key_points_vi": [
+   "Lô bị ảnh hưởng: D873576 đối với hàm lượng 15mg (đây là số lô hợp pháp của hàm lượng 7.5mg).",
+   "Sản phẩm được phát hiện tại một nhà thuốc trực tuyến duy nhất tại Birmingham (The Private Pharmacy Clinic).",
+   "Yêu cầu nhân viên y tế và bệnh nhân kiểm tra số lô, ngừng sử dụng ngay lập tức nếu trùng khớp, cách ly tồn kho và báo cáo cho MHRA."
+  ],
+  "key_points_en": [
+   "Affected batch: D873576 for the 15mg strength (which is a legitimate batch number for genuine 7.5mg pens).",
+   "Identified products were distributed through a single online pharmacy in Birmingham (The Private Pharmacy Clinic).",
+   "Healthcare professionals and patients are instructed to check batch numbers, quarantine or stop using matching products, and report to the MHRA."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Mounjaro (tirzepatide) là chất đồng vận kép thụ thể GLP-1/GIP dạng bút tiêm được cấp phép điều trị đái tháo đường týp 2 và quản lý cân nặng. Cơ quan Quản lý Dược phẩm và Sản phẩm Y tế Anh (MHRA) đã phát cảnh báo an toàn sau khi phát hiện các bút tiêm Mounjaro KwikPen 15mg giả mạo được cung cấp qua nhà thuốc trực tuyến The Private Pharmacy Clinic tại Birmingham. Sự việc được phát hiện bắt nguồn từ phản ánh của người dùng về các lỗi cơ học nghiêm trọng của bút tiêm trong quá trình sử dụng.",
+   "background_en": "Mounjaro (tirzepatide) is a dual GLP-1/GIP receptor agonist authorised for type 2 diabetes mellitus and weight management. The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a safety alert after identifying falsified Mounjaro KwikPen 15mg pre-filled pens supplied through an online pharmacy, The Private Pharmacy Clinic in Birmingham. The issue was initially flagged due to recurring mechanical defects reported by users during pen operation.",
+   "details_vi": [
+    "MHRA và nhà sản xuất Eli Lilly xác nhận đã phát hiện 5 bút tiêm Mounjaro KwikPen 15mg giả mạo được phân phối tại Anh thông qua một nhà thuốc trực tuyến duy nhất là The Private Pharmacy Clinic ở Birmingham.",
+    "Các sản phẩm giả mạo mang nhãn Mounjaro KwikPen 15mg dung dịch tiêm đóng sẵn trong bút tiêm với số lô D873576. Cơ quan quản lý lưu ý hạn dùng ghi trên bao bì (10/26) không có giá trị phân biệt, người kiểm tra chỉ cần đối chiếu số lô và hàm lượng.",
+    "Hãng Eli Lilly xác nhận rằng số lô D873576 thực tế là số lô hợp pháp thuộc về sản phẩm Mounjaro KwikPen chính hãng hàm lượng 7.5mg, và các bút tiêm 7.5mg chính hãng mang số lô này không bị ảnh hưởng.",
+    "Tất cả các bút tiêm giả được phát hiện đều gặp trục trặc về cơ chế cơ học, trong đó gần như toàn bộ các trường hợp đều bị rơi nút vặn chỉnh liều (dose knob) khi đang thao tác sử dụng.",
+    "Kết quả kiểm nghiệm các mẫu bút giả mạo thu hồi được xác nhận bên trong dung dịch có chứa hoạt chất tirzepatide.",
+    "Mặc dù có chứa hoạt chất, do điều kiện sản xuất không được kiểm soát và không rõ nguồn gốc, độ vô khuẩn của thuốc tiêm không được đảm bảo, tiềm ẩn nguy cơ nhiễm khuẩn nghiêm trọng, nhiễm trùng huyết hoặc phản ứng dị ứng cho bệnh nhân.",
+    "MHRA yêu cầu các cán bộ y tế ngừng ngay lập tức việc cấp phát Mounjaro KwikPen 15mg mang số lô D873576, tiến hành biệt trữ toàn bộ lượng tồn kho và trả lại nhà cung ứng.",
+    "Bệnh nhân đang sở hữu bút tiêm 15mg thuộc lô D873576 được hướng dẫn dừng sử dụng ngay, tuyệt đối không tìm cách rút thuốc từ bút bị hỏng, giữ lại sản phẩm để MHRA thu hồi và theo dõi các triệu chứng bất thường.",
+    "Hội đồng Dược phẩm Tổng hợp Anh (GPhC) đã ban hành thông báo áp đặt điều kiện hoạt động đối với nhà thuốc trực tuyến liên quan, trong khi MHRA tiếp tục tiến hành điều tra."
+   ],
+   "details_en": [
+    "The MHRA and Eli Lilly confirmed that five falsified Mounjaro KwikPen 15mg pre-filled pens have been identified to date, supplied in the UK exclusively through one online pharmacy: The Private Pharmacy Clinic in Birmingham.",
+    "The falsified pens are labelled as Mounjaro KwikPen 15mg solution for injection in pre-filled pens and bear batch number D873576. MHRA highlighted that the printed expiry date (10/26) is not relevant, and checking the batch number and dose is sufficient for identification.",
+    "Eli Lilly confirmed that batch number D873576 is an authentic batch number corresponding to genuine Mounjaro KwikPen 7.5mg pens, which are not impacted by this falsification issue.",
+    "All identified falsified pens exhibited mechanical failures, with the dose knob detaching during use in all but one recorded case.",
+    "Laboratory analysis of the retrieved falsified pens confirmed that they do contain the active pharmaceutical ingredient tirzepatide.",
+    "However, because the manufacturing conditions are unverified, sterility cannot be confirmed; administering non-sterile injectables presents severe risks of infection, sepsis, and hypersensitivity reactions.",
+    "Healthcare professionals are instructed to immediately cease dispensing Mounjaro KwikPen 15mg pens with batch D873576, quarantine remaining inventory, and return units to suppliers.",
+    "Patients holding 15mg pens from batch D873576 must immediately stop using them, avoid extracting doses from defective devices, retain the pens for MHRA collection, and seek medical attention if adverse symptoms arise.",
+    "The General Pharmaceutical Council (GPhC) has served a notice of conditions on the involved pharmacy, while the MHRA's formal investigation remains ongoing."
+   ],
+   "affected_vi": "Nhân viên y tế, nhà thuốc, bệnh nhân đang sử dụng bút tiêm Mounjaro (tirzepatide) KwikPen 15mg số lô D873576, và chuỗi cung ứng dược phẩm liên quan tại Anh.",
+   "affected_en": "Healthcare professionals, pharmacies, patients using Mounjaro (tirzepatide) KwikPen 15mg pre-filled pens batch D873576, and the related pharmaceutical supply chain in the UK.",
+   "timeline": [
+    {
+     "date": "2026-02-24",
+     "event_vi": "MHRA phát hành cảnh báo an toàn thuốc về bút tiêm Mounjaro KwikPen 15mg giả mạo mang số lô D873576.",
+     "event_en": "MHRA issues Drug Safety Update regarding falsified Mounjaro KwikPen 15mg pre-filled pens bearing batch number D873576."
+    }
+   ],
+   "implications_vi": [
+    "Các thuốc nhóm GLP-1/GIP (như tirzepatide, semaglutide) có nhu cầu cao trên thị trường nên đối mặt với nguy cơ làm giả rất lớn, đặc biệt qua các kênh thương mại điện tử và hàng xách tay.",
+    "Cán bộ phụ trách bảo đảm chất lượng (QA) và cảnh giác dược (PV) cần chú ý các dấu hiệu nghi ngờ hàng giả tinh vi như việc đối tượng làm giả mượn số lô của hàm lượng hợp pháp này (7.5mg) để dán lên hàm lượng khác (15mg).",
+    "Cần tuyên truyền cảnh báo người bệnh không sử dụng thuốc tiêm mua trôi nổi qua mạng và không cố gắng hút thuốc từ các bút tiêm có lỗi cơ học hoặc nghi ngờ bất thường."
+   ],
+   "implications_en": [
+    "High-demand GLP-1/GIP agonists like tirzepatide face elevated global counterfeiting risks, notably across informal online pharmacies and unregulated distribution routes.",
+    "Regulatory and QA/PV professionals should monitor for sophisticated falsification tactics, such as counterfeiters misappropriating legitimate batch numbers from one product strength (7.5mg) onto another (15mg).",
+    "Healthcare and vigilance systems should reinforce warnings against purchasing injectable pens online and instruct patients never to extract doses from mechanically compromised devices."
+   ],
+   "source_excerpt": "Falsified Mounjaro KwikPen 15mg pre-filled pens A falsified version of Mounjaro (tirzepatide) KwikPen 15mg solution for injection has been found supplied through one online pharmacy in the UK. The falsified product is labelled with batch D873576 and applies to Mounjaro KwikPen 15mg solution for injection in pre-filled pen only. From: Medicines and Healthcare products Regulatory Agency Published: 24 February 2026 Therapeutic area: Dispensing GP practices , Emergency medicine , Endocrinology, diabetology and metabolism , General practice , Nutrition and dietetics and Pharmacy Published: 24 February 2026 The issue was identified due to faults with the pens, where in all but one case the dose knob came off while in use. We have provided advice for healthcare professionals and patients as a precautionary measure who may be in possession of a 15mg pen with this batch number. Advice for Healthcare Professionals: falsified Mounjaro (tirzepatide) KwikPen 15mg solution for injection in pre-filled pens have been identified. They have been supplied in the UK through one online pharmacy - The Private Pharmacy Clinic, located in Birmingham. To date 5 affected pens have been identified do not supply Mounjaro KwikPen 15mg solution for injection in pre-filled pens with batch number D873576, all 15mg pens with this batch number are falsified (see pictures of product below) this is a legitimate batch number for genuine Mounjaro KwikPen 7.5mg, and pens at this strength are not impacted quarantine all remaining stock that has the affected dose and batch number and return it to your supplier it is likely that the substance in the pens is tirzepatide, however the pens are not of the quality and safety standards of legitimate pens and are not safe to use all pens identified to date have had a faulty mechanism if a patient reports a faulty 15mg pen, ask them to check the batch number and instruct them to discontinue use of the pen if it matches the above-mentioned batch number and contact the MHRA. Patients should always be advised not to try and extract doses from any defective pen the MHRA has not received any reports of patient harm that required treatment after taking this falsified medicine patients should be advised on signs and symptoms of allergic reactions, infection or sepsis to look out for and any treatment should be provided accordingly patients may require replacement medication in order to continue their course of treatment The General Pharmaceutical Council have …"
+  }
  },
  {
   "id": "6912cc66f7d7",
@@ -27426,14 +27839,23 @@
   "title": "New EU GMP Requirements for Veterinary Medicinal Products: What Companies Should Consider before 16 July 2026 - GMP-Compliance.org",
   "published": "2026-02-18",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6912cc66f7d7",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu EU GMP mới đối với thuốc thú y: Các điểm doanh nghiệp cần lưu ý trước ngày 16/07/2026",
+  "title_en": "New EU GMP Requirements for Veterinary Medicinal Products: What Companies Should Consider before 16 July 2026",
+  "summary_vi": "Bài viết tổng hợp các yêu cầu pháp lý và tiêu chuẩn EU GMP mới áp dụng riêng cho sản phẩm thuốc thú y, lưu ý các doanh nghiệp chuẩn bị tuân thủ trước mốc thời gian 16/07/2026.",
+  "summary_en": "An article outlining new legal and EU GMP requirements specifically applicable to veterinary medicinal products, highlighting compliance considerations for companies ahead of the 16 July 2026 deadline.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "2026-07-16",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "ca41876e91a7",
@@ -27446,13 +27868,84 @@
   "published": "2026-02-11",
   "excerpt": "The Commission on Human Medicines (CHM) has temporarily restricted use of the IXCHIQ Chikungunya vaccine in people aged 65 years and over following very rare fatal reactions reported globally. This is a precautionary measure…",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "ca41876e91a7",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "MHRA: Tạm dừng sử dụng vaccine Chikungunya (IXCHIQ) ở người từ 65 tuổi trở lên (thông tin cũ)",
+  "title_en": "MHRA: Temporary suspension of Chikungunya vaccine (IXCHIQ) in people aged 65 years or older",
+  "summary_vi": "MHRA và Ủy ban Thuốc dùng cho Người (CHM) đã tạm thời hạn chế sử dụng vaccine Chikungunya sống giảm độc lực IXCHIQ cho người từ 65 tuổi trở lên sau các báo cáo về phản ứng tử vong rất hiếm gặp trên toàn cầu. Đây là biện pháp phòng ngừa trong khi MHRA thực hiện rà soát an toàn. Lưu ý rằng thông tin này đã được thay thế bởi hướng dẫn cập nhật ban hành vào tháng 2/2026.",
+  "summary_en": "The MHRA and the Commission on Human Medicines (CHM) temporarily restricted the use of the live attenuated Chikungunya vaccine IXCHIQ in people aged 65 and older following rare fatal reactions reported globally. This precautionary suspension was introduced pending a safety review. Note that this advice has been superseded by an updated safety communication published in February 2026.",
+  "key_points_vi": [
+   "Tạm dừng tiêm IXCHIQ cho người từ 65 tuổi trở lên trong thời gian rà soát dữ liệu an toàn",
+   "Vaccine đã chống chỉ định ở người suy giảm miễn dịch hoặc ức chế miễn dịch (bao gồm thiếu hụt IgA)",
+   "Đã được thay thế bởi bản cập nhật an toàn mới hơn của MHRA vào tháng 2/2026"
+  ],
+  "key_points_en": [
+   "Temporary suspension of IXCHIQ in individuals aged 65 and older during the safety review",
+   "Already contraindicated in individuals with immunodeficiency or immunosuppression, including IgA deficiency",
+   "Superseded by updated MHRA guidance published in February 2026"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Vaccine IXCHIQ (vaccine virus Chikungunya sống giảm độc lực do Valneva sản xuất) đã được Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) cấp phép lưu hành vào tháng 2/2025 và bắt đầu cung ứng tại thị trường Anh từ ngày 18/6/2025. Sau khi ghi nhận các biến cố bất lợi nghiêm trọng trên toàn cầu, Ủy ban Thuốc dùng cho Người (CHM) đã khuyến nghị tạm thời đình chỉ sử dụng vaccine này cho người từ 65 tuổi trở lên như một biện pháp phòng ngừa trong khi tiến hành rà soát an toàn.",
+   "background_en": "IXCHIQ, a live attenuated Chikungunya vaccine developed by Valneva, was authorized by the UK MHRA in February 2025 and introduced to the UK market on 18 June 2025. Following global reports of serious adverse reactions, the Commission on Human Medicines (CHM) advised a temporary suspension of its use in individuals aged 65 years and older as a precautionary measure while a comprehensive safety review was being conducted.",
+   "details_vi": [
+    "MHRA và CHM quyết định tạm thời đình chỉ tiêm vaccine IXCHIQ cho người từ 65 tuổi trở lên để phục vụ quá trình rà soát an toàn chuyên sâu.",
+    "Quyết định hạn chế dựa trên dữ liệu an toàn toàn cầu ghi nhận 23 trường hợp gặp phản ứng bất lợi nghiêm trọng, trong đó có 2 trường hợp tử vong.",
+    "Các nghiên cứu lâm sàng của IXCHIQ chủ yếu được thực hiện trên người dưới 65 tuổi, trong khi đại đa số các biến cố bất lợi nghiêm trọng thực tế lại tập trung ở người từ 65 tuổi trở lên.",
+    "Không có thay đổi nào đối với chỉ định và khuyến cáo tiêm vaccine IXCHIQ cho người trong độ tuổi từ 18 đến 64 tuổi.",
+    "Vaccine IXCHIQ vốn đã chống chỉ định ở tất cả những người suy giảm miễn dịch hoặc đang dùng thuốc ức chế miễn dịch, bao gồm cả người bị thiếu hụt IgA.",
+    "Do chứa chủng virus sống giảm độc lực, vaccine có thể gây ra các phản ứng nghiêm trọng nhưng rất hiếm gặp tương tự nhiễm virus Chikungunya (viraemia) như đau khớp nặng hoặc biến chứng thần kinh bao gồm viêm não (encephalopathy).",
+    "Thông tin sản phẩm (SmPC/PIL) không thay đổi ngay tại thời điểm tạm đình chỉ, nhưng nhà sản xuất (Valneva) đã gửi Thư thông báo trực tiếp cho cán bộ y tế (DHPC) để phổ biến các hạn chế này.",
+    "MHRA đã ghi chú cập nhật vào ngày 11/02/2026 rằng thông báo này đã được thay thế bởi hướng dẫn cập nhật mới ban hành vào tháng 2/2026."
+   ],
+   "details_en": [
+    "The MHRA and the CHM temporarily restricted the use of the IXCHIQ vaccine in individuals aged 65 years and over pending the outcome of a full safety review.",
+    "The restriction was prompted by global post-marketing safety data reporting 23 serious adverse reactions, including two fatal cases.",
+    "Clinical trials supporting IXCHIQ primarily included participants under 65 years of age, whereas the vast majority of reported serious cases occurred in individuals aged 65 and older.",
+    "Recommendations for vaccination with IXCHIQ in adults aged 18 to 64 years remained unchanged.",
+    "The vaccine remains contraindicated in individuals with immunodeficiency or immunosuppression due to underlying disease or medical therapy, including IgA deficiency.",
+    "Because IXCHIQ contains a live attenuated strain, rare but life-threatening adverse reactions resembling Chikungunya infection can occur, including severe viraemia symptoms, arthralgia, and neurological manifestations such as encephalopathy.",
+    "Product information was not immediately amended during the interim suspension; however, the manufacturer (Valneva) circulated a Direct Healthcare Professional Communication (DHPC) letter alongside this safety update.",
+    "The MHRA added a post-publication note on 11 February 2026 clarifying that updated guidance issued in February 2026 supersedes this initial safety update."
+   ],
+   "affected_vi": "Cán bộ y tế (chuyên khoa truyền nhiễm, tiêm chủng và y học du lịch), nhà sản xuất Valneva, và người từ 65 tuổi trở lên có nhu cầu tiêm phòng virus Chikungunya trước khi đi du lịch.",
+   "affected_en": "Healthcare professionals (specifically in travel medicine and vaccination clinics), marketing authorisation holder Valneva, and individuals aged 65 years or older seeking Chikungunya vaccination.",
+   "timeline": [
+    {
+     "date": "2025-02",
+     "event_vi": "MHRA phê duyệt cấp phép lưu hành cho vaccine IXCHIQ.",
+     "event_en": "MHRA approves marketing authorization for the IXCHIQ vaccine."
+    },
+    {
+     "date": "2025-06-18",
+     "event_vi": "Vaccine IXCHIQ chính thức lưu hành tại Anh; MHRA công bố văn bản tạm dừng tiêm cho người từ 65 tuổi trở lên.",
+     "event_en": "IXCHIQ becomes available on the UK market; MHRA publishes the temporary suspension for individuals aged 65 and older."
+    },
+    {
+     "date": "2026-02-11",
+     "event_vi": "MHRA cập nhật thông báo, xác nhận văn bản đã được thay thế bởi hướng dẫn an toàn mới ban hành vào tháng 2/2026.",
+     "event_en": "MHRA updates the page with a post-publication note stating the advice has been superseded by an updated February 2026 guidance."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp đăng ký vaccine sống giảm độc lực (đặc biệt là vaccine phòng bệnh do arbovirus) tại Việt Nam cần đặc biệt chú trọng dữ liệu lâm sàng và an toàn trên quần thể người cao tuổi (từ 65 tuổi trở lên).",
+    "Cần chuẩn bị kỹ Kế hoạch quản lý nguy cơ (RMP) và tài liệu an toàn để kiểm soát các nguy cơ hội chứng giống nhiễm virus thực thụ (viraemia) hoặc biến chứng thần kinh ở người có hệ miễn dịch suy yếu.",
+    "Cần rà soát và cập nhật hướng dẫn mới nhất ban hành vào tháng 2/2026 của MHRA cũng như các cơ quan tham chiếu (EMA, FDA) khi chuẩn bị hồ sơ cập nhật an toàn hoặc hồ sơ đăng ký mới tại Cục Quản lý Dược (DAV)."
+   ],
+   "implications_en": [
+    "Sponsors and regulatory teams handling live attenuated vaccines (particularly against arboviral infections) in Vietnam must rigorously evaluate safety profiles and clinical trial representations for elderly populations aged 65 and older.",
+    "Risk Management Plans (RMPs) should detail precautions and early signs of adverse reactions resembling wild-type viraemia or severe neurological complications like encephalopathy in vulnerable groups.",
+    "Regulatory professionals should review the subsequent February 2026 updated guidance from the MHRA and corresponding reference authorities (EMA/FDA) to prepare appropriate safety and labeling documentation for DAV review."
+   ],
+   "source_excerpt": "IXCHIQ Chikungunya vaccine: temporary suspension in people aged 65 years or older The Commission on Human Medicines (CHM) has temporarily restricted use of the IXCHIQ Chikungunya vaccine in people aged 65 years and over following very rare fatal reactions reported globally. This is a precautionary measure while the MHRA conducts a safety review. The IXCHIQ vaccine will be available on the UK market from 18 June 2025. From: Medicines and Healthcare products Regulatory Agency Published: 18 June 2025 Last updated: 11 February 2026 — See all updates Therapeutic area: Immunology and vaccination , Infection prevention and Infectious disease Published: 18 June 2025 Post-publication note – February 2026 Following this article, the MHRA published updated advice on restrictions for use of the IXCHIQ Chikungunya vaccine which supersedes this article. Please therefore consult the February 2026 Drug Safety Update instead of this article when prescribing the IXCHIQ Chikungunya vaccine. Advice for Healthcare Professionals: Chikungunya vaccine (IXCHIQ) is a vaccine to protect against life-threatening Chikungunya virus infection; strict adherence to contraindications and precautions is essential to reduce the risk of very rare but potentially fatal adverse reactions following a review of the benefits and risks of the vaccine, CHM has made a recommendation to restrict use of this vaccine in individuals aged 65 years and older, while data is reviewed from global cases do not use this vaccine in people aged over 65 years for the period of the suspension the product information for the vaccine will not change during this suspension, but a letter for healthcare professionals will be circulated from the company in addition to this Drug Safety Update, to advise of the restrictions on those aged 65 and above IXCHIQ vaccine is already contraindicated in all individuals with immunodeficiency or immunosuppression as a result of disease or medical therapy, this includes IgA deficiency patients who have received the vaccine should be advised to seek emergency medical attention if they develop signs or symptoms associated with viraemia, including arthralgia, or neurological symptoms including encephalopathy all patients who have received the vaccine should receive the manufacturer’s patient information leaflet as part of the travel consultation further communications will be circulated to inform of the outcome of the review report suspected adverse reactions associated with the IXCHIQ …"
+  }
  },
  {
   "id": "1bcb70f36fb8",
@@ -27465,13 +27958,83 @@
   "published": "2026-02-11",
   "excerpt": "Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicate…",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "1bcb70f36fb8",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "MHRA: Cập nhật hạn chế sử dụng vaccine Chikungunya IXCHIQ sau rà soát an toàn",
+  "title_en": "MHRA: Updates to restrictions of use for Chikungunya vaccine IXCHIQ following safety review",
+  "summary_vi": "Sau khi hoàn thành rà soát an toàn, MHRA và CHM quyết định vaccine IXCHIQ không còn được chỉ định cho người từ 60 tuổi trở lên và chống chỉ định ở người mắc tăng huyết áp, bệnh tim mạch, đái tháo đường hoặc bệnh thận mạn. Quyết định được đưa ra sau các báo cáo về phản ứng nghiêm trọng và tử vong rất hiếm gặp trên thế giới. Ngoài ra, vaccine phải được tiêm muộn nhất 30 ngày trước khi di chuyển.",
+  "summary_en": "Following a safety review, MHRA and CHM announced that IXCHIQ is no longer indicated for adults aged 60 and over, and is contraindicated in individuals with hypertension, cardiovascular disease, diabetes mellitus, or chronic kidney disease. This follows global reports of very rare fatal and serious adverse reactions. In addition, the vaccine must be administered no later than 30 days prior to travel.",
+  "key_points_vi": [
+   "Không còn chỉ định cho người từ 60 tuổi trở lên",
+   "Chống chỉ định ở bệnh nhân tăng huyết áp, bệnh tim mạch, đái tháo đường và bệnh thận mạn",
+   "Phải tiêm muộn nhất 30 ngày trước khi khởi hành; cần đánh giá toàn diện lợi ích - nguy cơ trước khi tiêm",
+   "Thông tin sản phẩm sẽ được cập nhật và có thư gửi nhân viên y tế (DHPC)"
+  ],
+  "key_points_en": [
+   "No longer indicated for adults aged 60 years or older",
+   "Contraindicated in all patients with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease",
+   "Must be administered no later than 30 days prior to travel; comprehensive benefit-risk assessment required",
+   "Product information will be updated and a Direct Healthcare Professional Communication will be circulated"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Sau khi hoàn thành rà soát an toàn về các báo cáo phản ứng bất lợi nghiêm trọng và tử vong rất hiếm gặp trên toàn cầu vào năm trước, Cơ quan quản lý thuốc và sản phẩm y tế Vương quốc Anh (MHRA) cùng Ủy ban về Y dược con người (CHM) đã ban hành các cập nhật quan trọng về hạn chế sử dụng đối với vaccine phòng bệnh do virus Chikungunya là IXCHIQ. Văn bản này nhằm giảm thiểu rủi ro cho các nhóm đối tượng có nguy cơ cao khi sử dụng vaccine sống giảm độc lực.",
+   "background_en": "Following the completion of a safety review regarding global reports of serious adverse reactions and very rare fatal outcomes last year, the UK Medicines and Healthcare products Regulatory Agency (MHRA) and the Commission on Human Medicines (CHM) have issued important updates on restrictions of use for the Chikungunya vaccine, IXCHIQ. This action aims to minimize risks for high-risk populations when using the live attenuated vaccine.",
+   "details_vi": [
+    "Vaccine IXCHIQ không còn được chỉ định sử dụng cho người trưởng thành từ 60 tuổi trở lên.",
+    "Vaccine bị chống chỉ định ở tất cả những cám nhân mắc tăng huyết áp, bệnh tim mạch, đái tháo đường và/hoặc bệnh thận mạn.",
+    "Chống chỉ định hiện hành tiếp tục được duy trì đối với người suy giảm miễn dịch hoặc mất khả năng miễn dịch do bệnh lý hoặc điều trị, bao gồm thiếu hụt IgA, tiền sử rối loạn tuyến ức hoặc đã cắt bỏ tuyến ức.",
+    "CHM khuyến cáo vaccine phải được tiêm muộn nhất là 30 ngày trước khi người dân có kế hoạch di chuyển.",
+    "Cần thận trọng khi cân nhắc tiêm chủng cho các cá nhân có từ hai bệnh lý nền trở lên.",
+    "Chuyên gia y tế được đào tạo về đánh giá lợi ích - nguy cơ của vaccine sống phải tiến hành đánh giá toàn diện trước khi tiêm.",
+    "Thông tin sản phẩm của vaccine sẽ được cập nhật và công ty sẽ gửi thư thông báo đến các cán bộ y tế.",
+    "Bệnh nhân đã tiêm vaccine cần được hướng dẫn tìm kiếm chăm sóc y tế khẩn cấp nếu xuất hiện triệu chứng liên quan đến virus trong máu như đau khớp hoặc triệu chứng thần kinh có thể chỉ báo viêm não.",
+    "Cán bộ y tế được yêu cầu báo cáo các phản ứng có hại nghi ngờ liên quan đến vaccine IXCHIQ thông qua hệ thống Yellow Card."
+   ],
+   "details_en": [
+    "The IXCHIQ vaccine is no longer indicated for use in adults aged 60 years and over.",
+    "The vaccine is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease.",
+    "Existing contraindications remain for individuals with immunodeficiency or immunosuppression due to disease or medical therapy, including IgA deficiency, history of thymus disorder, or thymectomy.",
+    "The CHM advises that the vaccine should be administered no later than 30 days prior to travel.",
+    "Precaution is advised when considering vaccination in individuals with two or more underlying health conditions.",
+    "A comprehensive benefit-risk assessment must be conducted prior to vaccination by a healthcare professional trained in the benefit-risk assessment of live vaccines.",
+    "The product information will be updated to reflect these changes, and a direct healthcare professional letter will be circulated by the company.",
+    "Vaccinated patients should be advised to seek emergency medical attention if they develop signs of viraemia such as arthralgia or neurological symptoms indicating encephalitis.",
+    "Healthcare professionals are urged to report suspected adverse reactions associated with IXCHIQ via the Yellow Card scheme."
+   ],
+   "affected_vi": "Doναnh nghiệp phân phối vaccine, các chuyên gia y tế thực hiện tư vấn du lịch và tiêm chủng, cùng người trưởng thành có kế hoạch đi du lịch đến các vùng có lưu hành virus Chikungunya.",
+   "affected_en": "Vaccine marketing authorization holders, healthcare professionals conducting travel and vaccination consultations, and adults planning to travel to regions where the Chikungunya virus is present.",
+   "timeline": [
+    {
+     "date": "2025-06-18",
+     "event_vi": "Vaccine sống giảm độc lực IXCHIQ chính thức có mặt trên thị trường Vương quốc Anh.",
+     "event_en": "The live attenuated Chikungunya vaccine IXCHIQ first became available on the UK market."
+    },
+    {
+     "date": "2026-02-11",
+     "event_vi": "MHRA công bố cập nhật hạn chế sử dụng và chống chỉ định mới cho vaccine IXCHIQ trên bản tin Drug Safety Update.",
+     "event_en": "MHRA published updates on use restrictions and new contraindications for the IXCHIQ vaccine in the Drug Safety Update."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi sát các quyết định thay đổi chỉ định và chống chỉ định của cơ quan quản lý dược quốc tế đối với các vaccine sống giảm độc lực.",
+    "Doanh nghiệp phân phối và các cơ sở tiêm chủng cần cập nhật thông tin tờ hướng dẫn sử dụng (PIL/SmPC) và phổ biến kịp thời đến nhân viên y tế.",
+    "Lưu ý các tiêu chí chống chỉ định nghiêm ngặt trên nhóm bệnh nhân có bệnh nền tim mạch, thận, đái tháo đường, tăng huyết áp khi đánh giá an toàn sản phẩm."
+   ],
+   "implications_en": [
+    "Monitor international regulatory updates regarding indication changes and contraindications for live attenuated vaccines.",
+    "Distributors and vaccination centers should update Product Information (SmPC/PIL) and promptly disseminate safety communications to healthcare staff.",
+    "Pay close attention to strict contraindication criteria in patient groups with underlying cardiovascular, renal, diabetic, and hypertensive conditions during product safety evaluations."
+   ],
+   "source_excerpt": "IXCHIQ Chikungunya vaccine: updates to restrictions of use following safety review Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease. From: Medicines and Healthcare products Regulatory Agency Published: 11 February 2026 Therapeutic area: Immunology and vaccination , Infection prevention and Infectious disease Published: 11 February 2026 Summary Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease. This action follows very rare fatal reactions, and other serious adverse reactions reported globally last year. In addition, the CHM have advised that the IXCHIQ vaccine should be given no later than 30 days prior to travel. Advice for Healthcare Professionals: Chikungunya vaccine (IXCHIQ) is a vaccine to protect against severe Chikungunya virus infection; strict adherence to contraindications and precautions is essential to reduce the risk of very rare but potentially fatal adverse reactions a live attenuated Chikungunya vaccine, IXCHIQ, first became available on the UK market on 18 June 2025 IXCHIQ vaccine is already contraindicated in all individuals with immunodeficiency or immunosuppression as a result of disease or medical therapy, this includes IgA deficiency, history of thymus disorder or thymectomy following a review of the benefits and risks of the vaccine, the CHM has the following further recommendations: do not use this vaccine in adults aged 60 years or over, or in individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease the vaccine should be given no later than 30 days prior to travel in addition, a comprehensive benefit risk assessment must be conducted prior to vaccination by a healthcare professional trained in the benefit risk assessment of live vaccines precaution is advised when considering vaccination in individuals with two or more underlying health conditions the product information for the vaccine will be updated to reflect these …"
+  }
  },
  {
   "id": "04b06a93a5e3",
@@ -27487,10 +28050,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "04b06a93a5e3",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Nhiệm vụ và chức năng của Qualified Person (QP) theo GMP",
+  "title_en": "What are the Tasks and Functions of the Qualified Person (QP)?",
+  "summary_vi": "Bài viết thảo luận về vai trò, nhiệm vụ và chức năng của Qualified Person (QP) trong đảm bảo chất lượng và tuân thủ GMP dược phẩm. Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+  "summary_en": "The article addresses the roles, tasks, and functions of the Qualified Person (QP) in pharmaceutical quality assurance and GMP compliance; detailed page text is not available in the source data.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "827241311319",
@@ -27502,14 +28074,77 @@
   "title": "ePQS Mandatory Use announced – 11 May 2026",
   "published": "2026-02-09",
   "excerpt": "ePQS Mandatory Use announced – 11 May 2026 LopesA@who.int Mon, 02/09/2026 - 10:22 10 February, 2026 - 08:00 (CET) The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. ePQS is a platform for the processing of Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories and inspections. The ePQS portal was opened in May 2025 and positive feedback has been received. As part of continued implementation the ePQS portal will become mandatory on 11 May 2026. Applicants are therefore advised to ensure they are registered before this date to avoid any disruption. Information on the portal is availed on this webpage https://extranet.who.int/prequal/epqs/epqs-portal For applications pertaining to contraceptive devices and snake venom antidotes please contact diagnostics@who.int and antivenoms@who.int , respectively. Links ePQS Portal",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "827241311319",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO thông báo bắt buộc sử dụng cổng ePQS từ ngày 11/05/2026",
+  "title_en": "WHO announces mandatory use of ePQS portal from 11 May 2026",
+  "summary_vi": "Cơ quan Tiền thẩm định của WHO (WHO Prequalification Unit) thông báo việc sử dụng cổng ePQS Portal sẽ trở thành bắt buộc từ ngày 11/05/2026. Đây là nền tảng xử lý hồ sơ tiền thẩm định cho thuốc, sinh phẩm chẩn đoán, vaccine, thiết bị tiêm chủng và phòng kiểm nghiệm. Các đơn vị nộp hồ sơ được khuyến cáo đăng ký tài khoản trước mốc thời gian này để tránh gián đoạn.",
+  "summary_en": "The WHO Prequalification Unit announced that the ePQS Portal will become mandatory starting 11 May 2026. The platform handles prequalification information for medicines, diagnostics, vaccines, immunization devices, vector control products, and quality control laboratories. Applicants are advised to complete registration prior to this date to prevent submission disruptions.",
+  "key_points_vi": [
+   "Bắt buộc sử dụng cổng ePQS Portal từ ngày 11/05/2026",
+   "Áp dụng cho hồ sơ tiền thẩm định thuốc, vaccine, sinh phẩm chẩn đoán, thiết bị và phòng kiểm nghiệm",
+   "Hồ sơ thiết bị tránh thai và huyết thanh kháng nọc rắn tiếp tục liên hệ qua email chuyên trách"
+  ],
+  "key_points_en": [
+   "Mandatory use of the ePQS Portal effective 11 May 2026",
+   "Applies to PQ submissions for medicines, vaccines, diagnostics, devices, and QC laboratories",
+   "Applications for contraceptive devices and snake antivenoms should continue via dedicated emails"
+  ],
+  "deadline": "2026-05-11",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cổng thông tin ePQS Portal là giao diện đối ngoại dựa trên nền tảng Salesforce Community thuộc hệ thống ePQS mới của Cơ quan Tiền thẩm định Tổ chức Y tế Thế giới (WHO Prequalification Unit). Hệ thống này được xây dựng để xử lý thông tin tiền thẩm định cho nhiều nhóm sản phẩm y tế và hoạt động kiểm tra, đánh giá. Sau khi được mở thử nghiệm vào tháng 5/2025 và nhận được các phản hồi tích cực, WHO triển khai bước tiếp theo nhằm đưa cổng này vào áp dụng bắt buộc.",
+   "background_en": "The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. It serves as a centralized platform for processing prequalification information across multiple health product streams and assessment activities. Following its launch in May 2025 and receipt of positive feedback, WHO is moving forward with the next implementation phase to make the portal mandatory.",
+   "details_vi": [
+    "Hệ thống ePQS phục vụ việc xử lý thông tin tiền thẩm định (Prequalification Information) đối với thuốc (medicines), sinh phẩm chẩn đoán (diagnostics), sản phẩm kiểm soát véc-tơ (vector control products), vaccine, thiết bị tiêm chủng (immunization devices), phòng kiểm nghiệm chất lượng (quality control laboratories) và hoạt động thanh tra/kiểm tra (inspections).",
+    "Cổng thông tin ePQS Portal chính thức mở từ tháng 5/2025. Theo kế hoạch triển khai liên tục của WHO, việc sử dụng cổng ePQS Portal sẽ trở thành yêu cầu bắt buộc kể từ ngày 11/05/2026.",
+    "WHO khuyến cáo các đơn vị nộp hồ sơ (applicants) cần chủ động đảm bảo đã hoàn tất đăng ký tài khoản trước thời hạn ngày 11/05/2026 để tránh mọi nguy cơ gián đoạn trong quá trình nộp và xử lý hồ sơ.",
+    "Đối với các hồ sơ liên quan đến thiết bị tránh thai (contraceptive devices) và huyết thanh kháng nọc rắn (snake venom antidotes), các đơn vị được hướng dẫn liên hệ trực tiếp qua các đầu mối email tương ứng là diagnostics@who.int và antivenoms@who.int."
+   ],
+   "details_en": [
+    "ePQS is a platform dedicated to processing Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories, and inspections.",
+    "The ePQS portal was originally opened in May 2025. As part of its phased implementation, the use of the ePQS portal will become mandatory starting on 11 May 2026.",
+    "Applicants are advised to ensure that they are fully registered on the portal prior to 11 May 2026 to avoid any disruption to their submissions and operations.",
+    "For applications specifically pertaining to contraceptive devices and snake venom antidotes, applicants should contact diagnostics@who.int and antivenoms@who.int, respectively."
+   ],
+   "affected_vi": "Các cơ sở sản xuất, đơn vị đăng ký nộp hồ sơ tiền thẩm định WHO (WHO Prequalification) đối với thuốc, vaccine, sinh phẩm chẩn đoán, thiết bị tiêm chủng, sản phẩm kiểm soát véc-tơ, cùng các phòng kiểm nghiệm chất lượng và cơ sở thuộc diện thanh tra của WHO.",
+   "affected_en": "Manufacturers and applicants seeking WHO Prequalification for medicines, vaccines, diagnostics, immunization devices, vector control products, as well as quality control laboratories and sites subject to WHO inspections.",
+   "timeline": [
+    {
+     "date": "2025-05",
+     "event_vi": "Cổng thông tin ePQS Portal chính thức mở tiếp nhận người dùng",
+     "event_en": "ePQS portal opened to users"
+    },
+    {
+     "date": "2026-02-10",
+     "event_vi": "WHO thông báo thời hạn bắt buộc sử dụng ePQS Portal",
+     "event_en": "WHO announces mandatory use date for ePQS Portal"
+    },
+    {
+     "date": "2026-05-11",
+     "event_vi": "Việc sử dụng ePQS Portal trở thành bắt buộc đối với các đơn vị nộp hồ sơ",
+     "event_en": "Use of the ePQS Portal becomes mandatory for applicants"
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp dược và đơn vị tại Việt Nam đang có sản phẩm hoặc dự định nộp hồ sơ WHO Prequalification (thuốc, vaccine, phòng kiểm nghiệm...) cần rà soát và tạo tài khoản trên ePQS Portal trước ngày 11/05/2026.",
+    "Chủ động làm quen với giao diện và quy trình nộp hồ sơ trên nền tảng Salesforce Community mới của WHO để tránh phát sinh lỗi kỹ thuật làm chậm tiến độ thẩm định.",
+    "Lưu ý các trường hợp hồ sơ đặc thù như thiết bị tránh thai hoặc huyết thanh kháng nọc rắn cần liên hệ qua kênh email chỉ định của WHO."
+   ],
+   "implications_en": [
+    "Pharmaceutical manufacturers and organizations in Vietnam pursuing or holding WHO Prequalification (medicines, vaccines, QC labs) should review requirements and register on the ePQS Portal well before 11 May 2026.",
+    "Familiarize relevant regulatory personnel with the new Salesforce Community-based interface to prevent technical bottlenecks during submission.",
+    "Note the specific submission instructions for contraceptive devices and snake venom antidotes via designated email channels."
+   ],
+   "source_excerpt": "ePQS Mandatory Use announced – 11 May 2026 News 10 February, 2026 - 08:00 (CET) Alerts ID IVD IS M V VCP The ePQS Portal is the externally-facing Salesforce Community site of the WHO Prequalification Unit’s new ePQS system. ePQS is a platform for the processing of Prequalification Information for medicines, diagnostics, vector control products, vaccines, immunization devices, quality control laboratories and inspections. The ePQS portal was opened in May 2025 and positive feedback has been received. As part of continued implementation the ePQS portal will become mandatory on 11 May 2026. Applicants are therefore advised to ensure they are registered before this date to avoid any disruption. Information on the portal is availed on this webpage https://extranet.who.int/prequal/epqs/epqs-portal For applications pertaining to contraceptive devices and snake venom antidotes please contact diagnostics@who.int and antivenoms@who.int , respectively. Links ePQS Portal"
+  }
  },
  {
   "id": "90b2caa25fb2",
@@ -27522,13 +28157,75 @@
   "published": "2026-02-03",
   "excerpt": "New measles stand-alone vaccine prequalified LopesA@who.int Tue, 02/03/2026 - 12:00 3 February, 2026 WHO has added the Measles Vaccine (Live) (Attenuated, Freeze-Dried) to its list of prequalified vaccines . In January 2026, WHO recommended its use for the prevention of measles in children. The vaccine is produced from prequalified bulk manufactured by PT Biofarma (Persero), Indonesia. Through a technology transfer the vaccine is filled by Biological E. Ltd., India in 5 - and 10 - dose presentations and has a shelf-life of 24 months at 2-8 0 Celsius . The prequalification adds a third measles stand-alone vaccine to the list of PQed vaccines to ensure sufficient supply and larger access for countries to vaccinate children against measles or to be used in catch-up campaigns targeting the prevention of measles specifically. Several combination vaccines (measles, mumps, rubella and/or varicella) have also been prequalified by the WHO. Links List of Prequalified Vaccines",
   "category": "Phê duyệt thuốc mới",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "90b2caa25fb2",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO tiền thẩm định vaccine sởi đơn liều mới do Biological E. đóng lọ",
+  "title_en": "WHO prequalifies new stand-alone measles vaccine filled by Biological E.",
+  "summary_vi": "WHO đã bổ sung vaccine sởi đơn giá sống giảm độc lực đông khô vào danh sách vaccine tiền thẩm định (PQ) để phòng bệnh sởi ở trẻ em. Vaccine sử dụng bán thành phẩm (bulk) từ PT Biofarma (Indonesia) và được đóng lọ theo chuyển giao công nghệ tại Biological E. Ltd. (Ấn Độ) với quy cách 5 và 10 liều. Đây là vaccine sởi đơn liều thứ ba đạt tiền thẩm định của WHO.",
+  "summary_en": "WHO has added a freeze-dried live attenuated measles vaccine to its prequalified vaccines list for measles prevention in children. The vaccine uses prequalified bulk from PT Biofarma (Indonesia) and is filled via technology transfer by Biological E. Ltd. (India) in 5- and 10-dose presentations. This marks the third stand-alone measles vaccine prequalified by WHO to support global supply.",
+  "key_points_vi": [
+   "Vaccine sởi sống giảm độc lực đông khô được WHO tiền thẩm định vào tháng 02/2026",
+   "Bán thành phẩm từ PT Biofarma (Indonesia), đóng lọ tại Biological E. Ltd. (Ấn Độ)",
+   "Quy cách đóng gói 5 và 10 liều, hạn dùng 24 tháng ở điều kiện bảo quản 2-8°C"
+  ],
+  "key_points_en": [
+   "Freeze-dried live attenuated measles vaccine prequalified by WHO in February 2026",
+   "Produced from PT Biofarma bulk (Indonesia) and filled by Biological E. Ltd. (India)",
+   "Supplied in 5- and 10-dose presentations with a 24-month shelf-life at 2-8°C"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã mở rộng danh mục vắc xin tiền thẩm định (Prequalification - PQ) nhằm tăng cường chuỗi cung ứng toàn cầu phục vụ phòng chống bệnh sởi. Trước đó, vào tháng 1 năm 2026, WHO đã ban hành khuyến cáo sử dụng vắc xin sởi sống giảm độc lực đông khô để phòng ngừa bệnh sởi ở đối tượng trẻ em. Quyết định tiền thẩm định này bổ sung thêm một lựa chọn vắc xin đơn giá quan trọng cho các chương trình tiêm chủng thường quy và các chiến dịch tiêm bù quy mô lớn.",
+   "background_en": "The World Health Organization (WHO) has expanded its list of prequalified vaccines to bolster the global supply chain for measles prevention. In January 2026, the WHO recommended the use of this live attenuated, freeze-dried measles vaccine for preventing measles in children. This prequalification provides an additional critical stand-alone option for routine pediatric immunization programs and large-scale catch-up campaigns.",
+   "details_vi": [
+    "Vắc xin vừa được bổ sung vào danh mục tiền thẩm định của WHO là Measles Vaccine (Live) (Attenuated, Freeze-Dried) - vắc xin sởi sống giảm độc lực dạng đông khô.",
+    "Quy trình sản xuất vắc xin được thực hiện qua cơ chế chuyển giao công nghệ: bán thành phẩm (bulk) đạt chuẩn tiền thẩm định do công ty PT Biofarma (Persero) tại Indonesia sản xuất, sau đó được thực hiện công đoạn đóng ống/lọ tại cơ sở Biological E. Ltd. ở Ấn Độ.",
+    "Sản phẩm được phê duyệt tiền thẩm định ở hai quy cách đóng gói đa liều gồm lọ 5 liều và lọ 10 liều.",
+    "Điều kiện bảo quản được phê duyệt là ở nhiệt độ từ 2 đến 8 độ C, với hạn dùng xác lập là 24 tháng.",
+    "Đây là vắc xin sởi đơn giá thứ ba được công nhận đạt chuẩn tiền thẩm định của WHO, giúp bảo đảm an ninh nguồn cung và mở rộng tiếp cận cho các quốc gia trong các chiến dịch tiêm chủng hoặc tiêm vét phòng bệnh sởi chuyên biệt.",
+    "Bên cạnh vắc xin đơn giá, WHO cho biết hiện tại cũng đã tiền thẩm định nhiều loại vắc xin phối hợp khác phòng bệnh sởi, quai bị, rubella và/hoặc thủy đậu."
+   ],
+   "details_en": [
+    "The product added to the WHO list of prequalified vaccines is the Measles Vaccine (Live) (Attenuated, Freeze-Dried).",
+    "Production relies on a technology transfer arrangement where prequalified bulk manufactured by PT Biofarma (Persero) in Indonesia is filled by Biological E. Ltd. in India.",
+    "The prequalification status covers two multi-dose presentations: 5-dose and 10-dose vials.",
+    "The vaccine has an approved shelf-life of 24 months when stored at 2-8°C.",
+    "This addition marks the third stand-alone measles vaccine on the WHO prequalification list, intended to secure sufficient supply and broader access for countries during routine childhood vaccination and targeted catch-up campaigns.",
+    "The WHO also highlighted that several combination vaccines covering measles, mumps, rubella, and/or varicella have previously achieved prequalification."
+   ],
+   "affected_vi": "Các tổ chức mua sắm y tế quốc tế (như UNICEF, PAHO), các chương trình tiêm chủng mở rộng tại các quốc gia đang phát triển, cùng các nhà sản xuất Biological E. Ltd. và PT Biofarma (Persero).",
+   "affected_en": "International public health procurement agencies (such as UNICEF and PAHO), national immunization programs, and the manufacturers Biological E. Ltd. and PT Biofarma (Persero).",
+   "timeline": [
+    {
+     "date": "2026-01",
+     "event_vi": "WHO khuyến cáo sử dụng vắc xin sởi sống giảm độc lực đông khô để phòng bệnh sởi ở trẻ em",
+     "event_en": "WHO recommended the use of the live attenuated freeze-dried measles vaccine for the prevention of measles in children"
+    },
+    {
+     "date": "2026-02-03",
+     "event_vi": "WHO chính thức công bố tiền thẩm định vắc xin sởi đơn giá của Biological E. Ltd. / PT Biofarma",
+     "event_en": "WHO officially announced the prequalification of the new stand-alone measles vaccine from Biological E. Ltd. / PT Biofarma"
+    }
+   ],
+   "implications_vi": [
+    "Chuyên viên đăng ký thuốc và cung ứng vắc xin tại Việt Nam có thêm một nguồn cung vắc xin sởi đơn giá đạt chuẩn WHO PQ để cân nhắc tham chiếu trong các hồ sơ nhập khẩu hoặc đấu thầu cung ứng phòng chống dịch/tiêm chủng mở rộng.",
+    "Tư cách tiền thẩm định (WHO PQ) là căn cứ kỹ thuật quan trọng thường được cơ quan quản lý (Cục Quản lý Dược) xem xét tạo điều kiện thuận lợi hoặc ưu tiên trong đánh giá hồ sơ lưu hành vắc xin nhập khẩu.",
+    "Cần lưu ý mô hình sản xuất chia sẻ qua chuyển giao công nghệ (bulk từ PT Biofarma, đóng lọ bởi Biological E. Ltd.) để chuẩn bị đầy đủ hồ sơ pháp lý và tài liệu chất lượng (CMC/GMP) từ cả hai cơ sở sản xuất khi đăng ký."
+   ],
+   "implications_en": [
+    "Regulatory affairs and procurement professionals in Vietnam gain an additional WHO-prequalified source for stand-alone measles vaccine to consider for national tenders or import licensing.",
+    "WHO PQ status serves as a critical technical reference that may facilitate streamlined dossier review by regulatory authorities such as the Drug Administration of Vietnam (DAV).",
+    "RA teams should note the tech-transfer supply model (bulk from PT Biofarma, filled by Biological E. Ltd.) to ensure appropriate GMP and CMC documentation covering both manufacturing sites is prepared for submission."
+   ],
+   "source_excerpt": "New measles stand-alone vaccine prequalified News 3 February, 2026 Announcement V WHO has added the Measles Vaccine (Live) (Attenuated, Freeze-Dried) to its list of prequalified vaccines . In January 2026, WHO recommended its use for the prevention of measles in children. The vaccine is produced from prequalified bulk manufactured by PT Biofarma (Persero), Indonesia. Through a technology transfer the vaccine is filled by Biological E. Ltd., India in 5 - and 10 - dose presentations and has a shelf-life of 24 months at 2-8 0 Celsius . The prequalification adds a third measles stand-alone vaccine to the list of PQed vaccines to ensure sufficient supply and larger access for countries to vaccinate children against measles or to be used in catch-up campaigns targeting the prevention of measles specifically. Several combination vaccines (measles, mumps, rubella and/or varicella) have also been prequalified by the WHO. Links List of Prequalified Vaccines"
+  }
  },
  {
   "id": "5cfdbae11a79",
@@ -27541,13 +28238,68 @@
   "published": "2026-01-30",
   "excerpt": "",
   "category": "Tin khác",
-  "status": "Không áp dụng",
+  "status": "Final",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "5cfdbae11a79",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information: Phát hành Tập 39, Số 4",
+  "title_en": "WHO Drug Information: Publication of Volume 39, Number 4",
+  "summary_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn phẩm WHO Drug Information Tập 39, Số 4 (2025). Nội dung bao gồm các tài liệu tham vấn chuyên luận (Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine Tablets, Cefiderocol), phân loại mã ATC/DDD tạm thời và chính thức, cùng Danh sách tên gốc quốc tế đề xuất (Proposed INN List No. 134).",
+  "summary_en": "The World Health Organization published WHO Drug Information Volume 39, Issue 4 (2025). This issue features consultation documents for monographs (Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, Cefiderocol formulations), temporary and final ATC/DDD classifications, and the Proposed INN List No. 134.",
+  "key_points_vi": [
+   "Dự thảo chuyên luận tham vấn: Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, Cefiderocol",
+   "Cập nhật danh mục phân loại ATC/DDD (tạm thời và chính thức)",
+   "Công bố danh sách tên gốc quốc tế Proposed INN List No. 134"
+  ],
+  "key_points_en": [
+   "Monograph consultation documents for Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine, and Cefiderocol",
+   "Updated temporary and final ATC/DDD classifications",
+   "Release of Proposed INN List No. 134"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "WHO Drug Information là ấn phẩm định kỳ của Tổ chức Y tế Thế giới nhằm phổ biến thông tin quy chuẩn quốc tế, tiêu chuẩn kiểm nghiệm và an toàn dược phẩm. Số 4 của Tập 39 (cho năm 2025) công bố các cập nhật về chuyên luận kỹ thuật, hệ thống phân loại thuốc và danh mục tên gốc quốc tế.",
+   "background_en": "WHO Drug Information is a regular publication by the World Health Organization that disseminates regulatory information, pharmacopoeial quality standards, and drug safety developments. Issue 4 of Volume 39 (for 2025) provides updates on technical monographs, therapeutic drug classifications, and international nonproprietary names.",
+   "details_vi": [
+    "Mục tin tức dược phẩm (Pharmaceutical News) giới thiệu bài viết về phương pháp sắc ký lớp mỏng (Thin-Layer Chromatography - TLC) như một công cụ hữu hiệu trong phòng chống thuốc giả và thuốc kém chất lượng.",
+    "Ấn phẩm công bố các tài liệu tham vấn chuyên luận chất lượng (Consultation Documents) gồm: Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) và viên nén Diethylcarbamazine (Diethylcarbamazine Tablets / diethylcarbamazini compressi).",
+    "Bên cạnh đó, danh mục tham vấn kỹ thuật còn có Cefiderocol dạng bột pha dung dịch đậm đặc để truyền (Cefiderocol Powder for Concentrate for Solution for Infusion) và hoạt chất Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum).",
+    "Về hệ thống phân loại Giải phẫu - Điều trị - Hóa học và Liều xác định hàng ngày (ATC/DDD), số này cập nhật cả danh sách phân loại ATC/DDD tạm thời (Temporary) và phân loại chính thức (Final).",
+    "Phần cuối của ấn phẩm là Danh mục tên gốc quốc tế đề xuất số 134 (Proposed INN List No. 134)."
+   ],
+   "details_en": [
+    "The Pharmaceutical News section features an article detailing Thin-Layer Chromatography (TLC) as a valuable tool in the fight against substandard and falsified medicines.",
+    "The publication releases monograph consultation documents for Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) and Diethylcarbamazine Tablets (diethylcarbamazini compressi).",
+    "Consultation documents also include quality monographs for Cefiderocol Powder for Concentrate for Solution for Infusion and Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum).",
+    "Regarding the Anatomical Therapeutic Chemical/Defined Daily Dose system, the issue includes both Temporary and Final ATC/DDD classifications.",
+    "The volume concludes with the International Nonproprietary Names (INN) Proposed List No. 134."
+   ],
+   "affected_vi": "Các cơ sở sản xuất, đăng ký, nghiên cứu phát triển và kiểm nghiệm thuốc liên quan đến các hoạt chất Tenofovir Alafenamide, Diethylcarbamazine và Cefiderocol; các chuyên viên phụ trách danh pháp thuốc và mã phân loại ATC.",
+   "affected_en": "Pharmaceutical manufacturers, regulatory affairs professionals, R&D, and quality control laboratories working with Tenofovir Alafenamide, Diethylcarbamazine, or Cefiderocol, as well as teams managing INN nomenclature and ATC classifications.",
+   "timeline": [
+    {
+     "date": "2026-01-30",
+     "event_vi": "WHO phát hành ấn phẩm WHO Drug Information Tập 39, Số 4 (2025)",
+     "event_en": "WHO releases WHO Drug Information Volume 39, Number 4 (for 2025)"
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận R&D và QC cần đối chiếu dự thảo tiêu chuẩn chuyên luận của Tenofovir Alafenamide, Diethylcarbamazine Tablets và Cefiderocol để kịp thời tham gia góp ý hoặc chuẩn bị nâng cấp tiêu chuẩn kiểm nghiệm cơ sở.",
+    "Bộ phận RA cần rà soát danh sách ATC/DDD mới (tạm thời và chính thức) để chuẩn bị thông tin hồ sơ đăng ký thuốc hoặc tra cứu phân loại nhóm điều trị chính xác.",
+    "Theo dõi Proposed INN List No. 134 để đảm bảo thống nhất việc đặt tên hoạt chất trong hồ sơ phát triển thuốc mới."
+   ],
+   "implications_en": [
+    "R&D and QC departments should review the consultation monographs for Tenofovir Alafenamide Hemifumarate, Diethylcarbamazine Tablets, and Cefiderocol against in-house specifications.",
+    "RA teams should review the updated temporary and final ATC/DDD classifications to align product dossiers and pharmacotherapeutic classification.",
+    "Monitor Proposed INN List No. 134 for standardized international nomenclature relevant to pipeline products."
+   ],
+   "source_excerpt": "Download (8.5 MB) Overview The Fourth issue of volume 39 for 2025 includes: Pharmaceutical News - Thin-Layer Chromatography: A Valuable Tool in the Fight Against Substandard/Falsified Medicines Consultation Documents - Tenofovir Alafenamide Hemifumarate (tenofoviri alafenamidi hemifumaras) - Diethylcarbamazine Tablets (diethylcarbamazini compressi) - Cefiderocol Powder for Concentrate for Solution for Infusion (cefiderocoli pulvis pro concentrato pro solutione pro infusione) - Cefiderocol Sulfate Tosilate (cefiderocoli sulfas tosilatum) Anatomical Therapeutic Chemical/Defined Daily Dose (ATC/DDD) Classification - ATC/DDD Classification (Temporary) - ATC/DDD Classification (Final) Volume 39, issue 4 concludes with the International Nonproprietary Names (INN) List - Proposed INN List No. 134 Editors World Health Organization Number of pages 366 Reference numbers ISBN: 978-92-4-012052-5 Copyright"
+  }
  },
  {
   "id": "939735ec82e1",
@@ -27563,10 +28315,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "939735ec82e1",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu hệ thống chất lượng đối với cơ quan thanh tra dược phẩm",
+  "title_en": "Quality System Requirements for Pharmaceutical Inspectorates",
+  "summary_vi": "Bài viết đề cập đến các yêu cầu đối với hệ thống quản lý chất lượng dành cho các cơ quan thanh tra dược phẩm theo chuẩn mực GMP. Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+  "summary_en": "The article covers quality management system requirements for pharmaceutical inspectorates conducting GMP audits; full content is not provided in the source excerpt.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "c37d3ac5d261",
@@ -27578,14 +28339,23 @@
   "title": "Annex 2 Stability testing of active pharmaceutical ingredients and finished pharmaceutical products - GMP-Compliance.org",
   "published": "2025-12-21",
   "excerpt": "Nguồn: https://academy.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
+  "category": "Guideline/Guidance mới",
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "c37d3ac5d261",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Phụ lục 2: Thử nghiệm độ ổn định của hoạt chất và thành phẩm thuốc",
+  "title_en": "Annex 2: Stability Testing of Active Pharmaceutical Ingredients and Finished Pharmaceutical Products",
+  "summary_vi": "Tài liệu liên quan đến hướng dẫn Phụ lục 2 về thử nghiệm độ ổn định cho hoạt chất (API) và thành phẩm thuốc (FPP). Tuy nhiên nội dung chi tiết không có sẵn trong dữ liệu nguồn.",
+  "summary_en": "The document references Annex 2 guidance regarding stability testing requirements for active pharmaceutical ingredients and finished pharmaceutical products; source text details are not available.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "36bb24ed7567",
@@ -27599,12 +28369,79 @@
   "excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme (Old) LopesA@who.int Wed, 12/17/2025 - 14:48 17 December, 2025 - 19:00 (CET) Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website.",
   "date_checked": true,
   "category": "Văn bản pháp quy/Thủ tục",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "36bb24ed7567",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "WHO: Thông báo điều chỉnh tăng phí chương trình tiền thẩm định từ 01/01/2026",
+  "title_en": "Notice on Fee Adjustments for the WHO Prequalification Programme",
+  "summary_vi": "Từ ngày 01/01/2026, Chương trình Tiền thẩm định của WHO (Prequalification Programme) sẽ tăng 10% hàng năm đối với tất cả các loại phí hiện hành cho năm 2026 và 2027 (tăng tiếp 10% dựa trên mức phí năm 2026). Đồng thời, cơ chế miễn giảm phí (fee waiver) hiện tại sẽ bị bãi bỏ từ ngày 01/01/2026. Các sản phẩm kiểm soát véc-tơ (VCP) và huyết thanh kháng nọc rắn tiếp tục được miễn phí cho đến khi có thông báo mới.",
+  "summary_en": "Effective 1 January 2026, the WHO Prequalification Programme is implementing an annual 10% fee increase across all applicable fees for 2026 and 2027 (an additional 10% on the 2026 baseline), with biennial reviews thereafter. Additionally, the existing fee waiver system will be discontinued as of 1 January 2026. Vector Control Products and snake antivenoms remain exempt until further notice.",
+  "key_points_vi": [
+   "Tăng 10% mức phí tiền thẩm định áp dụng từ 01/01/2026 và tiếp tục tăng 10% vào năm 2027",
+   "Chính thức bãi bỏ cơ chế xét miễn giảm phí (fee waiver) từ ngày 01/01/2026",
+   "Sản phẩm kiểm soát véc-tơ và huyết thanh kháng nọc rắn tiếp tục được miễn phí"
+  ],
+  "key_points_en": [
+   "10% annual increase in prequalification fees effective 1 January 2026, followed by another 10% in 2027",
+   "Discontinuation of the fee waiver system from 1 January 2026",
+   "Vector control products and snake antivenoms remain fee-exempt until further notice"
+  ],
+  "deadline": "2026-01-01",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Mức phí áp dụng cho Chương trình Tiền thẩm định của WHO (WHO Prequalification Programme) đã được giữ nguyên kể từ năm 2017. Nhằm duy trì chất lượng và tính hiệu quả của các dịch vụ tiền thẩm định theo cơ chế bù đắp chi phí (cost-recovery), WHO đã ban hành thông báo điều chỉnh biểu phí và thay đổi chính sách hỗ trợ tài chính bắt đầu từ năm 2026.",
+   "background_en": "Applicable fees for the WHO Prequalification Programme have remained unchanged since 2017. As a cost-recovery measure essential to sustaining the quality and efficiency of its prequalification services, the World Health Organization (WHO) has announced fee adjustments and policy changes starting in 2026.",
+   "details_vi": [
+    "Kể từ ngày 01/01/2026, Chương trình Tiền thẩm định của WHO sẽ áp dụng mức tăng phí thường niên 10% đối với toàn bộ các khoản phí hiện hành vốn không đổi từ năm 2017.",
+    "Mức điều chỉnh tăng 10% này sẽ được áp dụng cho năm 2026 và tiếp tục tăng thêm 10% vào năm 2027 dựa trên mức cơ sở đã điều chỉnh của năm 2026.",
+    "Sau lộ trình điều chỉnh hai năm (2026 và 2027), biểu phí sẽ được định kỳ rà soát và đánh giá hai năm một lần.",
+    "Hệ thống miễn giảm phí (fee waiver) hiện tại sẽ chính thức dừng hoạt động kể từ ngày 01/01/2026.",
+    "Để thay thế cho cơ chế miễn giảm phí bị bãi bỏ, WHO đang phát triển một cơ chế nội bộ nhằm hỗ trợ các nhà sản xuất và tạo điều kiện tiếp cận các sản phẩm y tế thiết yếu trong các lĩnh vực cụ thể.",
+    "Hiện tại, các sản phẩm kiểm soát véc-tơ (Vector Control Products - VCPs) và huyết thanh kháng nọc rắn (snake antivenoms) vẫn tiếp tục được miễn nộp phí cho đến khi có thông báo mới. Bảng biểu phí chi tiết đã được cập nhật trên trang web WHO Prequalification."
+   ],
+   "details_en": [
+    "Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017.",
+    "This adjustment applies for both 2026 and 2027, with the 2027 adjustment representing an additional 10% increase over the 2026 baseline.",
+    "Following this period, fees will be systematically reviewed every two years.",
+    "In addition, the current fee waiver system will be discontinued as of 1 January 2026.",
+    "An internal WHO mechanism to support manufacturers and promote access to essential medical products in specific areas is under development to replace the discontinued waiver system.",
+    "At present, Vector Control Products (VCPs) and snake antivenoms continue to be exempt from fees until further notice. Updated fee tables have been published on the WHO Prequalification website."
+   ],
+   "affected_vi": "Các cơ sở sản xuất nộp mới hoặc đang duy trì hồ sơ tiền thẩm định với WHO (thuốc, sinh phẩm, chẩn đoán in vitro, vắc xin), ngoại trừ các đơn vị sản xuất sản phẩm kiểm soát véc-tơ và huyết thanh kháng nọc rắn.",
+   "affected_en": "Manufacturers applying for or maintaining prequalification status with WHO (medicines, vaccines, biotherapeutics, IVDs), with the current exception of Vector Control Products and snake antivenom manufacturers.",
+   "timeline": [
+    {
+     "date": "2025-12-17",
+     "event_vi": "WHO công bố thông báo điều chỉnh biểu phí chương trình tiền thẩm định",
+     "event_en": "WHO issues notice on fee adjustments for the Prequalification Programme"
+    },
+    {
+     "date": "2026-01-01",
+     "event_vi": "Bắt đầu tăng phí 10% đợt đầu và chính thức chấm dứt hệ thống miễn giảm phí (fee waiver)",
+     "event_en": "First 10% fee increase takes effect and current fee waiver system is discontinued"
+    },
+    {
+     "date": "2027",
+     "event_vi": "Áp dụng mức tăng thêm 10% dựa trên mức phí cơ sở năm 2026",
+     "event_en": "Additional 10% fee increase applies based on the 2026 baseline"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất đang nộp hoặc duy trì chứng nhận WHO PQ cần cập nhật ngay bảng phí mới để dự trù ngân sách nộp hồ sơ cho năm 2026 và 2027.",
+    "Các đơn vị từng dự kiến xin miễn giảm phí (fee waiver) cần lưu ý cơ chế này bị bãi bỏ từ đầu năm 2026 và chủ động theo dõi cơ chế hỗ trợ nội bộ thay thế của WHO.",
+    "Các cơ sở sản xuất huyết thanh kháng nọc rắn và sản phẩm kiểm soát véc-tơ vẫn được miễn phí tạm thời nhưng cần theo dõi sát các thông báo mới từ WHO để tránh bị động khi chính sách thay đổi."
+   ],
+   "implications_en": [
+    "Manufacturers planning or maintaining WHO PQ dossiers should immediately update their budget projections to reflect the fee increases scheduled for 2026 and 2027.",
+    "Applicants planning to request fee waivers should note the discontinuation of the waiver system from 1 January 2026 and monitor updates regarding the forthcoming internal support mechanism.",
+    "Manufacturers of snake antivenoms and Vector Control Products retain fee exemptions temporarily and should follow future WHO notices closely for any policy revisions."
+   ],
+   "source_excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme (Old) News 17 December, 2025 - 19:00 (CET) Alerts ID IVD IS M V VCP Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website."
+  }
  },
  {
   "id": "ef837cb3a3eb",
@@ -27617,13 +28454,78 @@
   "published": "2025-12-17",
   "excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme LopesA@who.int Wed, 12/17/2025 - 14:48 17 December, 2025 - 19:00 (CET) Effective 1 January 2026, the WHO Prequalification Programme will introduce an annual 10% increase on all applicable fees that have remained unchanged since 2017. This adjustment will apply for 2026 and 2027 (an additional 10% on the 2026 baseline). Thereafter, fees will be reviewed every two years. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. In addition, the current fee waiver system will be discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and access to essential medical products in specific areas is under development and will replace the waiver system. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website.",
   "category": "Văn bản pháp quy/Thủ tục",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "ef837cb3a3eb",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO: Thông báo điều chỉnh tăng phí tiền thẩm định cho năm 2027",
+  "title_en": "Notice on Fee Adjustments for the WHO Prequalification Programme (2027 Baseline)",
+  "summary_vi": "WHO thông báo từ ngày 01/01/2027, Chương trình Tiền thẩm định sẽ tiếp tục tăng 10% mức phí áp dụng dựa trên mức cơ sở năm 2026 nhằm bù đắp chi phí vận hành dịch vụ. Các sản phẩm kiểm soát véc-tơ (VCP) và huyết thanh kháng nọc rắn vẫn tiếp tục được miễn trừ phí cho đến khi có thông báo mới.",
+  "summary_en": "WHO announced that effective 1 January 2027, the Prequalification Programme will apply a 10% fee increase on the 2026 baseline. This cost-recovery measure sustains service quality and efficiency. Vector Control Products and snake antivenoms continue to be exempt from fees until further notice.",
+  "key_points_vi": [
+   "Hiệu lực từ ngày 01/01/2027: tăng 10% phí dựa trên mức phí cơ sở năm 2026",
+   "Biểu phí mới đã được cập nhật kèm tài liệu đính kèm Prequalification_Fees_2026_2027.pdf",
+   "VCP và huyết thanh kháng nọc rắn tiếp tục được miễn phí"
+  ],
+  "key_points_en": [
+   "Effective 1 January 2027: 10% fee increase based on 2026 baseline",
+   "Updated fee schedule published in attached Prequalification_Fees_2026_2027.pdf",
+   "VCPs and snake antivenoms remain exempt until further notice"
+  ],
+  "deadline": "2027-01-01",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Chương trình Tiền thẩm định của Tổ chức Y tế Thế giới (WHO Prequalification Programme) thông báo điều chỉnh mức phí sau thời gian dài giữ nguyên kể từ năm 2017. Biện pháp thu hồi chi phí này nhằm duy trì chất lượng và hiệu quả của các dịch vụ đánh giá, thẩm định do WHO cung cấp.",
+   "background_en": "The WHO Prequalification Programme has announced fee adjustments after keeping applicable fees unchanged since 2017. This cost-recovery measure is considered essential to maintain the quality and efficiency of assessment and evaluation services provided by WHO.",
+   "details_vi": [
+    "Kể từ ngày 01/01/2026, Chương trình Tiền thẩm định của WHO áp dụng mức tăng 10% hàng năm đối với tất cả các khoản phí hiện hành đã được giữ nguyên từ năm 2017.",
+    "Việc điều chỉnh này được áp dụng liên tục cho hai năm 2026 và 2027, trong đó năm 2027 sẽ tăng thêm 10% so với mức cơ sở của năm 2026. Sau giai đoạn này, các mức phí sẽ được định kỳ xem xét lại 2 năm một lần.",
+    "Hệ thống miễn giảm phí (fee waiver system) hiện tại bị bãi bỏ kể từ ngày 01/01/2026. WHO đang xây dựng một cơ chế nội bộ nhằm hỗ trợ các nhà sản xuất và khả năng tiếp cận các sản phẩm y tế thiết yếu trong các lĩnh vực cụ thể để thay thế hệ thống miễn giảm cũ.",
+    "Hiện tại, các sản phẩm kiểm soát véc-tơ (Vector Control Products - VCP) và huyết thanh kháng nọc rắn tiếp tục được miễn nộp phí tiền thẩm định cho đến khi có thông báo mới.",
+    "Các bảng phí chi tiết liên quan cho giai đoạn 2026–2027 đã được cập nhật và đăng tải trên trang thông tin điện tử của WHO Prequalification."
+   ],
+   "details_en": [
+    "Effective 1 January 2026, the WHO Prequalification Programme introduces an annual 10% increase on all applicable fees that have remained unchanged since 2017.",
+    "This adjustment applies for 2026 and 2027, with the 2027 fees increasing by an additional 10% on the 2026 baseline. Thereafter, fees will be reviewed every two years.",
+    "The existing fee waiver system is discontinued as of 1 January 2026. An internal WHO mechanism to support manufacturers and facilitate access to essential medical products in specific areas is under development to replace the waiver system.",
+    "Vector Control Products (VCPs) and snake antivenoms currently remain exempt from fees until further notice.",
+    "The relevant fee schedules for 2026-2027 have been updated and published on the WHO Prequalification website."
+   ],
+   "affected_vi": "Các nhà sản xuất thuốc, sinh phẩm y tế, vắc xin, thiết bị chẩn đoán in vitro (IVD) và các sản phẩm y tế nộp hồ sơ hoặc duy trì tiền thẩm định tại WHO, ngoại trừ nhà sản xuất sản phẩm kiểm soát véc-tơ và huyết thanh kháng nọc rắn.",
+   "affected_en": "Manufacturers of medicines, vaccines, in vitro diagnostics (IVDs), and medical products submitting or maintaining WHO prequalification dossiers, excluding manufacturers of vector control products and snake antivenoms.",
+   "timeline": [
+    {
+     "date": "2025-12-17",
+     "event_vi": "WHO công bố thông báo về việc điều chỉnh mức phí của Chương trình Tiền thẩm định.",
+     "event_en": "WHO issues the notice regarding fee adjustments for the WHO Prequalification Programme."
+    },
+    {
+     "date": "2026-01-01",
+     "event_vi": "Mức phí tiền thẩm định tăng 10% đầu tiên có hiệu lực; chính thức bãi bỏ hệ thống miễn giảm phí cũ.",
+     "event_en": "First 10% fee increase takes effect; discontinuation of the existing fee waiver system."
+    },
+    {
+     "date": "2027-01-01",
+     "event_vi": "Mức phí tiếp tục tăng thêm 10% dựa trên mức cơ sở năm 2026.",
+     "event_en": "Fees increase by an additional 10% on the 2026 baseline."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp dược trong nước có kế hoạch nộp hồ sơ WHO PQ cần cập nhật biểu phí mới để dự trù kinh phí chính xác cho ngân sách đăng ký.",
+    "Các đơn vị trước đây phụ thuộc vào cơ chế miễn giảm phí (fee waiver) cần lưu ý cơ chế này đã chấm dứt từ đầu năm 2026 và phải theo dõi cơ chế hỗ trợ nội bộ mới của WHO.",
+    "Nhà sản xuất các mặt hàng huyết thanh kháng nọc rắn và kiểm soát véc-tơ cần theo dõi các thông báo tiếp theo từ WHO để nắm thời điểm áp dụng biểu phí khi chính sách miễn phí thay đổi."
+   ],
+   "implications_en": [
+    "Manufacturers planning to submit WHO PQ applications should review the updated fee schedules to accurately adjust regulatory budgets.",
+    "Applicants previously relying on fee waivers must note the discontinuation of this system as of early 2026 and monitor the rollout of WHO's upcoming internal support mechanism.",
+    "Manufacturers of snake antivenoms and vector control products should track future WHO notices regarding the duration of their fee exemption."
+   ],
+   "source_excerpt": "Notice on Fee Adjustments for the WHO Prequalification Programme News 1 January, 2027 Announcement ID IVD IS MD M V VCP Effective 1 January 2027 , the WHO Prequalification Programme will increase all applicable fees by 10% on the 2026 baseline. This cost-recovery measure is essential to sustain the quality and efficiency of services provided by the WHO Prequalification Programme. At present, Vector Control Products (VCPs) and snake antivenoms will continue to be exempt from fees until further notice. The relevant fee tables have been updated on the WHO Prequalification website. Attached files Prequalification_Fees_2026_2027.pdf"
+  }
  },
  {
   "id": "32f1d399294f",
@@ -27637,12 +28539,28 @@
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
   "status": "Không áp dụng",
-  "importance": 2,
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "32f1d399294f",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cảnh báo thuốc giả IBRANCE (palbociclib)",
+  "title_en": "WHO Medical Product Alert N°7/2025: Falsified IBRANCE (palbociclib)",
+  "summary_vi": "WHO phát cảnh báo Medical Product Alert N°7/2025 liên quan đến 9 lô thuốc IBRANCE (palbociclib) giả được phát hiện tại Bờ Biển Ngà, Ai Cập, Lebanon, Libya và Thổ Nhĩ Kỳ. Nhà sản xuất chính hãng xác nhận các mẫu kiểm tra không chứa hoạt chất, đồng thời phát hiện nhiều bất thường về nhãn mác, bao bì và in ấn trên nang. Việc sử dụng sản phẩm giả mạo này gây nguy cơ thất bại điều trị và tiến triển bệnh ung thư không kiểm soát.",
+  "summary_en": "WHO issued Medical Product Alert N°7/2025 regarding nine lots of falsified IBRANCE (palbociclib) identified in Cote d'Ivoire, Egypt, Lebanon, Libya, and Türkiye. Laboratory testing by the genuine manufacturer confirmed the absence of any active pharmaceutical ingredient, along with packaging and serialization anomalies. The use of these counterfeit medicines presents severe patient risks, including uncontrolled breast cancer progression and treatment failure.",
+  "key_points_vi": [
+   "Các lô được xác định giả mạo hoàn toàn gồm FS5173, GS4328, LV1850 và TS2190; các lô nghi ngờ gồm GK2981, GR6491, GT5817, HJ8710 và HJ8715.",
+   "Sản phẩm giả mạo được phân phối qua các nền tảng trực tuyến trực tiếp đến người bệnh và được phát hiện tại cấp nhà thuốc.",
+   "Kiểm nghiệm mẫu của nhà sản xuất chính hãng khẳng định sản phẩm không chứa bất kỳ hoạt chất palbociclib nào."
+  ],
+  "key_points_en": [
+   "Confirmed falsified lot numbers include FS5173, GS4328, LV1850, and TS2190; suspicious lots include GK2981, GR6491, GT5817, HJ8710, and HJ8715.",
+   "Counterfeit products have been supplied directly to consumers via online platforms and identified at retail pharmacies.",
+   "Testing confirmed the complete absence of active pharmaceutical ingredient in the analyzed falsified samples."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "555616013a4e",
@@ -27656,50 +28574,28 @@
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
   "status": "Không áp dụng",
-  "importance": 2,
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "555616013a4e",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "00abcc404fdc",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSE5MYTd6bmgtZ0NCV0M5Q1dybGdiRmg0WE5SWkNTOEk4NXFseXZTeFNwRFRMTEdWVUlISXlwUXhlNkF0Q1hHZjlMN1B3QjZMT1Q3dXItQzE1SFh1YkV6RU1wUDVjOVNKN19IeVZZcnl3R1c3NlBJeGYyQ1N2ekZ0T2dEaW4teDg0M2w5aWF3U1hQMnRRbEowS1NfVWlUa1B4OVVqWGlVdFUxeG85eWRGaTZB?oc=5",
-  "title": "What are GMP Audits and what Qualifications do GMP Auditors need to have? - ECA Academy - GMP-Compliance.org",
-  "published": "2025-12-03",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "00abcc404fdc",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "6a2ec799e5db",
-  "source_id": "mhra-consultations",
-  "agency": "MHRA",
-  "source_name": "MHRA Policy papers & consultations",
-  "first_seen": "2026-12-15T16:05:56+00:00",
-  "url": "https://www.gov.uk/government/calls-for-evidence/health-institution-exemption-stakeholder-survey",
-  "title": "Health Institution Exemption – stakeholder survey",
-  "published": "2025-11-21",
-  "excerpt": "The MHRA invites health institutions in Great Britain to share their experience of the health institution exemption (sometimes referred to as an in-house manufacturing exemption).",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "6a2ec799e5db",
-  "is_primary": true
+  "title_vi": "WHO cảnh báo thuốc tiêm giả SIMULECT (basiliximab)",
+  "title_en": "WHO Medical Product Alert N°6/2025: Falsified SIMULECT (basiliximab) for Injection",
+  "summary_vi": "WHO phát cảnh báo Medical Product Alert N°6/2025 về thuốc tiêm giả SIMULECT (basiliximab) phát hiện tại Rwanda, Bulgaria và Thổ Nhĩ Kỳ. Mẫu kiểm nghiệm bởi nhà sản xuất chính hãng cho thấy thuốc không chứa hoạt chất basiliximab mà chứa acid ascorbic, kèm theo nhiều sai lệch trên bao bì. Đây là thuốc ức chế miễn dịch dùng để ngừa thải ghép thận cấp, do đó thuốc giả có nguy cơ đe dọa trực tiếp đến tính mạng người bệnh.",
+  "summary_en": "WHO released Medical Product Alert N°6/2025 regarding falsified SIMULECT (basiliximab) for injection detected in Rwanda, Bulgaria, and Türkiye. Forensic testing by the genuine manufacturer revealed that the product contained ascorbic acid instead of the active substance basiliximab, along with multiple packaging discrepancies. The product poses life-threatening risks including acute kidney graft rejection and unsterile injection hazards.",
+  "key_points_vi": [
+   "Lô SFYD2 được khẳng định là giả mạo do không phải số lô hợp lệ của SIMULECT chính hãng.",
+   "Kiểm nghiệm pháp y cho thấy sản phẩm hoàn toàn không chứa hoạt chất mà chứa acid ascorbic.",
+   "Nhãn có sai lệch như hiển thị mã NDC của Mỹ nhưng ghi hàm lượng là 'MG' (thay vì 'mg') và xuất xứ là 'Product of Switzerland or France'."
+  ],
+  "key_points_en": [
+   "Batch number SFYD2 is confirmed falsified as it is not a valid lot number for authentic SIMULECT.",
+   "Forensic testing showed no active pharmaceutical ingredient, containing ascorbic acid instead.",
+   "Packaging discrepancies include listing US NDC codes while displaying dose as 'MG' instead of 'mg' and stating origin as 'Product of Switzerland or France'."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "19c5deb00a1b",
@@ -27847,12 +28743,28 @@
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
   "status": "Không áp dụng",
-  "importance": 2,
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "cdebd2d2775f",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cảnh báo siro uống nhiễm độc Diethylene Glycol tại Ấn Độ",
+  "title_en": "WHO Medical Product Alert N°5/2025: Substandard (contaminated) Oral Liquid Medicines",
+  "summary_vi": "WHO ban hành cảnh báo Medical Product Alert N°5/2025 liên quan đến 3 sản phẩm thuốc uống dạng lỏng trị ho và cảm cúm bị nhiễm độc chất Diethylene Glycol (DEG) tại Ấn Độ, gây ngộ độc nặng và tử vong ở trẻ em. Các sản phẩm bị ảnh hưởng gồm COLDRIF, Respifresh TR và ReLife sản xuất bởi Sresan Pharmaceutical, Rednex Pharmaceuticals và Shape Pharma. Cơ quan quản lý Ấn Độ đã đình chỉ sản xuất, thu hồi giấy phép sản phẩm và tiến hành thu hồi trên thị trường.",
+  "summary_en": "WHO issued Medical Product Alert N°5/2025 regarding three oral liquid medicines in India contaminated with Diethylene Glycol (DEG), linked to clusters of acute illness and pediatric deaths. The affected products are specific batches of COLDRIF, Respifresh TR, and ReLife manufactured by Sresan Pharmaceutical, Rednex Pharmaceuticals, and Shape Pharma. Indian authorities have halted manufacturing at the sites, suspended product authorizations, and initiated recalls.",
+  "key_points_vi": [
+   "Phát hiện Diethylene Glycol (DEG) - chất độc có thể gây suy thận cấp và tử vong ở trẻ em tiêu thụ các siro thuốc cảm, ho.",
+   "Các sản phẩm bị ảnh hưởng gồm các lô cụ thể của COLDRIF, Respifresh TR và ReLife.",
+   "Cơ quan quản lý CDSCO Ấn Độ đã đình chỉ sản xuất tại các nhà máy liên quan và khẳng định các lô thuốc chưa được xuất khẩu chính ngạch."
+  ],
+  "key_points_en": [
+   "Diethylene Glycol (DEG) contamination was detected in pediatric cough and cold oral liquids, causing acute illness and fatalities.",
+   "Affected products comprise specific batches of COLDRIF, Respifresh TR, and ReLife from three Indian manufacturers.",
+   "India's CDSCO suspended site production and product licenses; currently, there is no evidence of official export."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "6a55a9f51919",
@@ -27864,71 +28776,30 @@
   "title": "Volume 39, Number 3",
   "published": "2025-10-03",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6a55a9f51919",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "3c1af3dc7f6d",
-  "source_id": "who-pq-news",
-  "agency": "WHO",
-  "source_name": "WHO Prequalification news",
-  "first_seen": "2026-12-13T15:22:09+00:00",
-  "url": "https://extranet.who.int/prequal/news/pq-ivds-newsletter-q3-2025",
-  "title": "PQ IVDs Newsletter Q3 2025",
-  "published": "2025-10-03",
-  "excerpt": "PQ IVDs Newsletter Q3 2025 largadov Fri, 10/03/2025 - 14:53 3 October, 2025 - 14:48 (CEST) We are pleased to announce that the PQ IVDs Newsletter Issue 50 - Q3 2025 has just been released today. It contains updates, highlights, and important information that we are excited to share with you. Click here to access the newsletter",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "3c1af3dc7f6d",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "830be64d5934",
-  "source_id": "who-pq-news",
-  "agency": "WHO",
-  "source_name": "WHO Prequalification news",
-  "first_seen": "2026-12-13T15:22:09+00:00",
-  "url": "https://extranet.who.int/prequal/news/whos-announcement-pq-performance-evaluations-hpv-assays",
-  "title": "WHO's announcement on PQ performance evaluations for HPV assays",
-  "published": "2025-10-01",
-  "excerpt": "WHO's announcement on PQ performance evaluations for HPV assays largadov Wed, 10/01/2025 - 12:41 1 October, 2025 - 12:27 (CEST) WHO adopting the fulfilment of Meijer’s 2009 criteria in independent evaluations as WHO’s prequalification independent performance evaluation component for HPV nucleic acid tests. Click here for more information",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "830be64d5934",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "ced8b55cd655",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAybS0wcEJRVnhmZThIVXJmbnhUQS0xRU50QURrUzZtQ0h6Rzh0Q2FoTVE3Z0Qzb3N0ejMtSFp1TlNCR2RkWTJaN1ZqME5WTWJDNFR0ZjZpWHlqRzhUU2h2MUtLa1owT3NMaDQ4TjBsZnNsVTdUamxKQ2lrRUg0SGM?oc=5",
-  "title": "Who is allowed to perform Sampling? - GMP-Compliance.org",
-  "published": "2025-09-18",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "ced8b55cd655",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO công bố ấn phẩm WHO Drug Information (Tập 39, Số 3 năm 2025)",
+  "title_en": "WHO Drug Information: Volume 39, Number 3 (2025)",
+  "summary_vi": "WHO phát hành ấn bản WHO Drug Information Tập 39, Số 3 gồm nhiều dự thảo chuyên luận dược điển và phương pháp kiểm nghiệm lấy ý kiến tham vấn. Tài liệu bao gồm dự thảo chuyên luận cho Cefiderocol, Gliclazide viên nén giải phóng kéo dài, phương pháp định lượng Diethylene Glycol/Ethylene Glycol bằng HPTLC và soát xét phép đo Karl Fischer. Ấn phẩm cũng cập nhật phân loại ATC/DDD và danh sách tên chung quốc tế Recommended INN List 94.",
+  "summary_en": "WHO published WHO Drug Information Volume 39, Issue 3, which includes consultation documents for pharmacopoeial monographs and analytical methods. Key items include draft monographs for cefiderocol and gliclazide sustained-release tablets, HPTLC determination of DEG and ethylene glycol in oral liquids, and revisions to Karl Fischer water determination, alongside ATC/DDD updates and Recommended INN List 94.",
+  "key_points_vi": [
+   "Lấy ý kiến dự thảo chuyên luận cho Cefiderocol sulfate tosilate, Cefiderocol bột pha tiêm truyền và Gliclazide viên nén giải phóng kéo dài.",
+   "Công bố dự thảo phương pháp HPTLC xác định tạp chất Diethylene Glycol và Ethylene Glycol trong chế phẩm lỏng dùng đường uống.",
+   "Cập nhật danh mục phân loại mã ATC/DDD và công bố danh mục tên thuốc gốc Recommended INN List No. 94."
+  ],
+  "key_points_en": [
+   "Consultation documents for Cefiderocol sulfate tosilate, Cefiderocol powder for infusion, and Gliclazide sustained-release tablets monographs.",
+   "Draft analytical methodology for HPTLC determination of Diethylene Glycol and Ethylene Glycol in oral liquid formulations.",
+   "Inclusion of temporary/final ATC/DDD classifications and Recommended INN List No. 94."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "b7a164266d41",
@@ -27942,12 +28813,28 @@
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
   "status": "Không áp dụng",
-  "importance": 2,
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "b7a164266d41",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cảnh báo thuốc tiêm FENTANILO HLB (fentanyl citrate) nhiễm khuẩn tại Argentina",
+  "title_en": "WHO Medical Product Alert N°4/2025: Substandard (contaminated) FENTANILO HLB (fentanyl citrate)",
+  "summary_vi": "WHO ban hành cảnh báo Medical Product Alert N°4/2025 liên quan đến 6 lô thuốc tiêm FENTANILO HLB (fentanyl citrate) bị nhiễm khuẩn đa kháng Klebsiella pneumoniae và Ralstonia pickettii tại Argentina. Vụ việc bắt nguồn từ một đợt bùng phát nhiễm khuẩn gây tử vong ở bệnh nhân phẫu thuật và hồi sức. Cơ quan quản lý Argentina (ANMAT) đã đình chỉ nhà máy sản xuất Laboratorios Ramallo S.A. vì vi phạm nghiêm trọng GMP và cấm lưu hành toàn bộ sản phẩm của HLB Pharma Group S.A.",
+  "summary_en": "WHO issued Medical Product Alert N°4/2025 regarding six lots of substandard FENTANILO HLB (fentanyl citrate) injection in Argentina found contaminated with drug-resistant Klebsiella pneumoniae and Ralstonia pickettii. The contamination led to a fatal bacterial infection outbreak among surgical and ventilated patients. Argentine authority ANMAT suspended manufacturer Laboratorios Ramallo S.A. for critical GMP deficiencies and banned all products from marketing authorization holder HLB Pharma Group S.A.",
+  "key_points_vi": [
+   "Lô 31202 cùng 5 lô khác của FENTANILO HLB bị phát hiện nhiễm vi khuẩn kháng thuốc Klebsiella pneumoniae và Ralstonia pickettii.",
+   "ANMAT đã đình chỉ hoạt động sản xuất của Laboratorios Ramallo S.A. từ tháng 2/2025 do các vi phạm GMP nghiêm trọng và cấm lưu hành toàn bộ thuốc của HLB Pharma.",
+   "Khuyến cáo thận trọng đối với tất cả các chế phẩm tiêm truyền do Laboratorios Ramallo S.A. hoặc HLB Pharma sản xuất, phân phối từ sau tháng 2/2022."
+  ],
+  "key_points_en": [
+   "Lot 31202 and multiple other lots were confirmed contaminated with multidrug-resistant Klebsiella pneumoniae and Ralstonia pickettii, linked to patient deaths.",
+   "ANMAT suspended Laboratorios Ramallo S.A. for critical and serious GMP violations and banned distribution of all products from HLB Pharma Group S.A.",
+   "Extreme caution is advised for any injectable or parenteral products manufactured or distributed by these entities after February 2022."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "9cd73b6491de",
@@ -27963,10 +28850,24 @@
   "status": "Draft",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "9cd73b6491de",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Dự thảo EU GMP Chương 4 (2025): Tài liệu hồ sơ",
+  "title_en": "EU GMP Chapter 4 (Draft 2025): Documentation",
+  "summary_vi": "ECA thông tin về dự thảo sửa đổi Chương 4 trong Hướng dẫn EU GMP liên quan đến các yêu cầu về hệ thống tài liệu hồ sơ GMP. Văn bản hướng tới các cơ sở sản xuất và quản lý chất lượng thuốc tuân thủ quy định châu Âu.",
+  "summary_en": "ECA reports on the 2025 draft revision of EU GMP Chapter 4 regarding documentation requirements. The document applies to pharmaceutical manufacturers and quality management systems subject to EU GMP rules.",
+  "key_points_vi": [
+   "Sửa đổi các nguyên tắc và yêu cầu về hệ thống tài liệu hồ sơ theo EU GMP Chương 4",
+   "Áp dụng cho các nhà sản xuất dược phẩm thuộc phạm vi hướng dẫn EU GMP"
+  ],
+  "key_points_en": [
+   "Revision of documentation principles and requirements under EU GMP Chapter 4",
+   "Applicable to pharmaceutical manufacturers subject to EU GMP regulations"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "d8086ceeed24",
@@ -28104,10 +29005,24 @@
   "status": "Draft",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "84fb19f4471f",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Phân tích ban đầu về dự thảo Phụ lục 11 EU GMP",
+  "title_en": "First Analysis of EU GMP Annex 11 Draft",
+  "summary_vi": "Bài viết cung cấp những đánh giá và phân tích ban đầu đối với dự thảo Phụ lục 11 (Hệ thống máy tính hóa) của Hướng dẫn EU GMP. Nội dung tập trung vào các điểm mới và ảnh hưởng đối với hệ thống quản lý dữ liệu số trong sản xuất dược phẩm.",
+  "summary_en": "The article presents an initial analysis of the draft EU GMP Annex 11 (Computerised Systems). It focuses on updated expectations and impacts on computerized and data systems in pharmaceutical manufacturing.",
+  "key_points_vi": [
+   "Đánh giá các nội dung sửa đổi chính trong dự thảo Phụ lục 11 EU GMP",
+   "Tập trung vào hệ thống máy tính hóa và toàn vẹn dữ liệu trong môi trường GMP"
+  ],
+  "key_points_en": [
+   "Assessment of key proposed changes in draft EU GMP Annex 11",
+   "Focus on computerized systems and data integrity in GMP environments"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "94350819a469",
@@ -28119,14 +29034,28 @@
   "title": "EMA: Chapter 4 - new Requirements for GMP Documentation? - GMP-Compliance.org",
   "published": "2025-07-30",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "94350819a469",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EMA: Các yêu cầu mới đối với tài liệu hồ sơ GMP tại Chương 4",
+  "title_en": "EMA: New Requirements for GMP Documentation under Chapter 4?",
+  "summary_vi": "Tin tức thảo luận về các đề xuất và định hướng yêu cầu mới của EMA đối với tài liệu hồ sơ GMP trong dự thảo sửa đổi Chương 4 EU GMP. Thông tin nhằm hỗ trợ các cơ sở sản xuất chuẩn bị cho những thay đổi về quản lý tài liệu trong tương lai.",
+  "summary_en": "The article discusses proposed new requirements by EMA for GMP documentation under the revision of EU GMP Chapter 4. It aims to inform manufacturers preparing for upcoming procedural changes in documentation management.",
+  "key_points_vi": [
+   "Thảo luận về các yêu cầu mới tiềm năng trong quản lý tài liệu hồ sơ GMP",
+   "Liên quan đến tiến trình rà soát và cập nhật hướng dẫn của EMA"
+  ],
+  "key_points_en": [
+   "Discussion on potential new requirements for GMP documentation management",
+   "Related to EMA's revision process of GMP guidelines"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "7068ffec70b4",
@@ -28138,14 +29067,32 @@
   "title": "Volume 39, Number 2",
   "published": "2025-07-11",
   "excerpt": "",
-  "category": "Tin khác",
+  "category": "Văn bản pháp quy/Thủ tục",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "7068ffec70b4",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO xuất bản Tạp chí Thông tin Thuốc (Tập 39, Số 2)",
+  "title_en": "WHO Drug Information: Volume 39, Number 2",
+  "summary_vi": "Tổ chức Y tế Thế giới (WHO) phát hành ấn phẩm Thông tin Thuốc Tập 39 Số 2 năm 2025 bao gồm nhiều tài liệu lấy ý kiến về kiểm nghiệm và chất chuẩn, cùng danh sách đề xuất tên chung quốc tế (INN) số 133. Tài liệu áp dụng cho các cơ quan quản lý dược, phòng kiểm nghiệm chất lượng và các nhà sản xuất.",
+  "summary_en": "The World Health Organization published Drug Information Vol. 39, No. 2 (2025), containing consultation documents on quality control, reference substances, and Proposed INN List No. 133. It applies to national regulatory authorities, quality control laboratories, and manufacturers.",
+  "key_points_vi": [
+   "Dự thảo hướng dẫn IAEA/WHO về Thực hành tốt kiểm nghiệm thuốc phóng xạ",
+   "Hướng dẫn thiết lập, duy trì và phân phối chất chuẩn đối chiếu hóa học (CRS)",
+   "Quy trình đánh giá các phòng kiểm nghiệm chất lượng (QC labs) phục vụ mua sắm của Liên Hợp Quốc",
+   "Công bố danh sách tên chung quốc tế đề xuất (Proposed INN List No. 133)"
+  ],
+  "key_points_en": [
+   "IAEA/WHO consultation document on Good Practices for Quality Control of Radiopharmaceutical Products",
+   "WHO General Guidelines for the Establishment, Maintenance and Distribution of Chemical Reference Substances",
+   "Procedure for assessing the acceptability of Quality Control Laboratories for UN agencies",
+   "Publication of Proposed International Nonproprietary Names (INN) List No. 133"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "6bfa26645ee2",
@@ -28161,29 +29108,24 @@
   "status": "Draft",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6bfa26645ee2",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "cac3b0d742a5",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-15T00:20:51+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWWTFKQ3VsbnZnS3lKWnhDNHhiN3hVUVFhMGNQYUJIN09CdnZSQVFrZjA1d1d6aWFMRkJRSzhFeVVkTG5fV2Z3?oc=5",
-  "title": "Home - ECA ATMP Group",
-  "published": "2025-06-27",
-  "excerpt": "Nguồn: https://atmp.gmp-compliance.org",
   "date_checked": true,
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "cac3b0d742a5",
-  "is_primary": true
+  "title_vi": "Lấy ý kiến dự thảo Phụ lục 11, Phụ lục 22 và Chương 4 của Hướng dẫn EU GMP",
+  "title_en": "Drafts of EU GMP Annex 11, Annex 22 and Chapter 4 Released for Comment",
+  "summary_vi": "Các dự thảo sửa đổi gồm Phụ lục 11 (Hệ thống máy tính hóa), Phụ lục 22 và Chương 4 (Tài liệu hồ sơ) của Hướng dẫn EU GMP đã chính thức được công bố để lấy ý kiến đóng góp từ các bên liên quan. Đây là các tài liệu then chốt tác động rộng rãi đến các cơ sở sản xuất và kiểm nghiệm dược phẩm áp dụng chuẩn EU GMP.",
+  "summary_en": "Draft revisions of EU GMP Annex 11 (Computerised Systems), Annex 22, and Chapter 4 (Documentation) have been released for public consultation. These are critical documents with significant implications for pharmaceutical manufacturing and testing facilities complying with EU GMP.",
+  "key_points_vi": [
+   "Đồng thời công bố lấy ý kiến đóng góp cho Phụ lục 11, Phụ lục 22 và Chương 4",
+   "Tác động lớn đến quản lý dữ liệu, hệ thống máy tính và hồ sơ tài liệu sản xuất"
+  ],
+  "key_points_en": [
+   "Simultaneous public consultation on draft Annex 11, Annex 22, and Chapter 4",
+   "Broad impact on data governance, computerized systems, and manufacturing documentation"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "3ffd56ed54b8",
@@ -28309,32 +29251,27 @@
   "published": "2025-06-24",
   "excerpt": "Nguồn: https://dav.gov.vn",
   "date_checked": true,
-  "category": "Tin khác",
+  "category": "Phê duyệt thuốc mới",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "82f732bc8fd4",
-  "is_primary": true
- },
- {
-  "id": "d4ced711ff72",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ma1JFa3pIb25mTUFzZ3FzTmN1Z0xKUExjNFQ5MExzOGNqelFFWHBfSG10YnFucFNjd2dPMlVFb2daOE1ZYUp1VVFVbE45RWNCYXc?oc=5",
-  "title": "Home - Pharmaceutical Microbiology Group",
-  "published": "2025-06-06",
-  "excerpt": "Nguồn: https://microbiology.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "d4ced711ff72",
   "is_primary": true,
-  "date_checked": true
+  "title_vi": "Cục Quản lý Dược: Báo cáo đánh giá vắc xin Shingrix",
+  "title_en": "DAV: Assessment Report for Shingrix Vaccine",
+  "summary_vi": "Cục Quản lý Dược (Bộ Y tế Việt Nam) công bố báo cáo đánh giá đối với vắc xin Shingrix. Đây là tài liệu tóm tắt dữ liệu lâm sàng, tiền lâm sàng và chất lượng trong hồ sơ đăng ký lưu hành vắc xin tại Việt Nam.",
+  "summary_en": "The Drug Administration of Vietnam (DAV) published the assessment report for the Shingrix vaccine. This document summarizes clinical, non-clinical, and quality evaluation data regarding marketing authorization in Vietnam.",
+  "key_points_vi": [
+   "Báo cáo thẩm định chuyên môn đối với vắc xin Shingrix do Cục Quản lý Dược công bố",
+   "Cung cấp thông tin minh bạch về đánh giá hiệu quả, an toàn và chất lượng vắc xin"
+  ],
+  "key_points_en": [
+   "Regulatory assessment report for Shingrix vaccine published by DAV",
+   "Provides transparent information on safety, efficacy, and quality evaluation"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "c839c5d7e96f",
@@ -28346,14 +29283,28 @@
   "title": "EMA Proposes Revisions to GMP Guideline for ATMPs - GMP-Compliance.org",
   "published": "2025-05-22",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "c839c5d7e96f",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EMA đề xuất sửa đổi hướng dẫn GMP cho các sản phẩm trị liệu tiên tiến (ATMP)",
+  "title_en": "EMA Proposes Revisions to GMP Guideline for ATMPs",
+  "summary_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đưa ra đề xuất rà soát, sửa đổi hướng dẫn Thực hành tốt sản xuất thuốc (GMP) đối với các sản phẩm trị liệu tiên tiến (ATMPs). Mục tiêu là cập nhật các yêu cầu sản xuất và kiểm soát chất lượng phù hợp với tiến bộ khoa học kỹ thuật.",
+  "summary_en": "The European Medicines Agency (EMA) has proposed revisions to the Good Manufacturing Practice (GMP) guideline for Advanced Therapy Medicinal Products (ATMPs). The revision aims to update manufacturing and quality control standards in line with scientific developments.",
+  "key_points_vi": [
+   "Đề xuất rà soát và cập nhật hướng dẫn GMP chuyên biệt cho ATMPs",
+   "Áp dụng cho các nhà sản xuất sản phẩm trị liệu gen, tế bào và kỹ thuật mô"
+  ],
+  "key_points_en": [
+   "Proposed revision of the dedicated GMP guideline for ATMPs",
+   "Applies to manufacturers of gene therapy, cell therapy, and tissue-engineered products"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "6d5859a3f0ab",
@@ -28503,12 +29454,28 @@
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
   "status": "Không áp dụng",
-  "importance": 2,
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "49f7fc315dea",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Cảnh báo WHO N°3/2025: Phát hiện thuốc tiêm IMFINZI (durvalumab) 500mg/10ml giả mạo",
+  "title_en": "WHO Medical Product Alert N°3/2025: Falsified IMFINZI (durvalumab) injection 500mg/10ml",
+  "summary_vi": "Tổ chức Y tế Thế giới (WHO) phát cảnh báo về ba lô thuốc tiêm IMFINZI (durvalumab) 500mg/10ml giả mạo được phát hiện tại Iran và Thổ Nhĩ Kỳ. Nhà sản xuất AstraZeneca đã xác nhận sản phẩm bị làm giả bao bì, sai lệch nhãn và có lô mang số lô không tồn tại. Sản phẩm giả tiềm ẩn nguy cơ đe dọa tính mạng người bệnh do không đạt hiệu quả điều trị hoặc gây biến cố có hại.",
+  "summary_en": "WHO issued an alert regarding three falsified batches of IMFINZI (durvalumab) injection 500mg/10ml detected in Iran and Türkiye. AstraZeneca confirmed the products are falsified, showing packaging discrepancies or unrecognized lot numbers. Use of these falsified injections is unsafe and potentially life-threatening due to delayed or ineffective treatment.",
+  "key_points_vi": [
+   "Phát hiện 3 lô giả mạo gồm BAZR (chỉ dành cho Ấn Độ), BBEG (chỉ dành cho Ai Cập) và AVZT (số lô không có trong hệ thống nhà sản xuất)",
+   "AstraZeneca xác nhận có nhiều sai khác trực quan trên nhãn và thiết kế bao bì",
+   "Khuyến cáo cơ quan quản lý và nhân viên y tế tăng cường giám sát chuỗi cung ứng và báo cáo ngay các trường hợp nghi ngờ"
+  ],
+  "key_points_en": [
+   "Three falsified lots identified: BAZR (India market only), BBEG (Egypt market only), and AVZT (unrecognized lot number)",
+   "AstraZeneca confirmed multiple visual discrepancies in artwork, missing texts, or unrecognized batch numbering",
+   "Regulators and healthcare professionals advised to increase surveillance and immediately quarantine suspect units"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "76770d9816ba",

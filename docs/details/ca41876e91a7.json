@@ -1,0 +1,54 @@
+{
+ "background_vi": "Vaccine IXCHIQ (vaccine virus Chikungunya sống giảm độc lực do Valneva sản xuất) đã được Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) cấp phép lưu hành vào tháng 2/2025 và bắt đầu cung ứng tại thị trường Anh từ ngày 18/6/2025. Sau khi ghi nhận các biến cố bất lợi nghiêm trọng trên toàn cầu, Ủy ban Thuốc dùng cho Người (CHM) đã khuyến nghị tạm thời đình chỉ sử dụng vaccine này cho người từ 65 tuổi trở lên như một biện pháp phòng ngừa trong khi tiến hành rà soát an toàn.",
+ "background_en": "IXCHIQ, a live attenuated Chikungunya vaccine developed by Valneva, was authorized by the UK MHRA in February 2025 and introduced to the UK market on 18 June 2025. Following global reports of serious adverse reactions, the Commission on Human Medicines (CHM) advised a temporary suspension of its use in individuals aged 65 years and older as a precautionary measure while a comprehensive safety review was being conducted.",
+ "details_vi": [
+  "MHRA và CHM quyết định tạm thời đình chỉ tiêm vaccine IXCHIQ cho người từ 65 tuổi trở lên để phục vụ quá trình rà soát an toàn chuyên sâu.",
+  "Quyết định hạn chế dựa trên dữ liệu an toàn toàn cầu ghi nhận 23 trường hợp gặp phản ứng bất lợi nghiêm trọng, trong đó có 2 trường hợp tử vong.",
+  "Các nghiên cứu lâm sàng của IXCHIQ chủ yếu được thực hiện trên người dưới 65 tuổi, trong khi đại đa số các biến cố bất lợi nghiêm trọng thực tế lại tập trung ở người từ 65 tuổi trở lên.",
+  "Không có thay đổi nào đối với chỉ định và khuyến cáo tiêm vaccine IXCHIQ cho người trong độ tuổi từ 18 đến 64 tuổi.",
+  "Vaccine IXCHIQ vốn đã chống chỉ định ở tất cả những người suy giảm miễn dịch hoặc đang dùng thuốc ức chế miễn dịch, bao gồm cả người bị thiếu hụt IgA.",
+  "Do chứa chủng virus sống giảm độc lực, vaccine có thể gây ra các phản ứng nghiêm trọng nhưng rất hiếm gặp tương tự nhiễm virus Chikungunya (viraemia) như đau khớp nặng hoặc biến chứng thần kinh bao gồm viêm não (encephalopathy).",
+  "Thông tin sản phẩm (SmPC/PIL) không thay đổi ngay tại thời điểm tạm đình chỉ, nhưng nhà sản xuất (Valneva) đã gửi Thư thông báo trực tiếp cho cán bộ y tế (DHPC) để phổ biến các hạn chế này.",
+  "MHRA đã ghi chú cập nhật vào ngày 11/02/2026 rằng thông báo này đã được thay thế bởi hướng dẫn cập nhật mới ban hành vào tháng 2/2026."
+ ],
+ "details_en": [
+  "The MHRA and the CHM temporarily restricted the use of the IXCHIQ vaccine in individuals aged 65 years and over pending the outcome of a full safety review.",
+  "The restriction was prompted by global post-marketing safety data reporting 23 serious adverse reactions, including two fatal cases.",
+  "Clinical trials supporting IXCHIQ primarily included participants under 65 years of age, whereas the vast majority of reported serious cases occurred in individuals aged 65 and older.",
+  "Recommendations for vaccination with IXCHIQ in adults aged 18 to 64 years remained unchanged.",
+  "The vaccine remains contraindicated in individuals with immunodeficiency or immunosuppression due to underlying disease or medical therapy, including IgA deficiency.",
+  "Because IXCHIQ contains a live attenuated strain, rare but life-threatening adverse reactions resembling Chikungunya infection can occur, including severe viraemia symptoms, arthralgia, and neurological manifestations such as encephalopathy.",
+  "Product information was not immediately amended during the interim suspension; however, the manufacturer (Valneva) circulated a Direct Healthcare Professional Communication (DHPC) letter alongside this safety update.",
+  "The MHRA added a post-publication note on 11 February 2026 clarifying that updated guidance issued in February 2026 supersedes this initial safety update."
+ ],
+ "affected_vi": "Cán bộ y tế (chuyên khoa truyền nhiễm, tiêm chủng và y học du lịch), nhà sản xuất Valneva, và người từ 65 tuổi trở lên có nhu cầu tiêm phòng virus Chikungunya trước khi đi du lịch.",
+ "affected_en": "Healthcare professionals (specifically in travel medicine and vaccination clinics), marketing authorisation holder Valneva, and individuals aged 65 years or older seeking Chikungunya vaccination.",
+ "timeline": [
+  {
+   "date": "2025-02",
+   "event_vi": "MHRA phê duyệt cấp phép lưu hành cho vaccine IXCHIQ.",
+   "event_en": "MHRA approves marketing authorization for the IXCHIQ vaccine."
+  },
+  {
+   "date": "2025-06-18",
+   "event_vi": "Vaccine IXCHIQ chính thức lưu hành tại Anh; MHRA công bố văn bản tạm dừng tiêm cho người từ 65 tuổi trở lên.",
+   "event_en": "IXCHIQ becomes available on the UK market; MHRA publishes the temporary suspension for individuals aged 65 and older."
+  },
+  {
+   "date": "2026-02-11",
+   "event_vi": "MHRA cập nhật thông báo, xác nhận văn bản đã được thay thế bởi hướng dẫn an toàn mới ban hành vào tháng 2/2026.",
+   "event_en": "MHRA updates the page with a post-publication note stating the advice has been superseded by an updated February 2026 guidance."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký vaccine sống giảm độc lực (đặc biệt là vaccine phòng bệnh do arbovirus) tại Việt Nam cần đặc biệt chú trọng dữ liệu lâm sàng và an toàn trên quần thể người cao tuổi (từ 65 tuổi trở lên).",
+  "Cần chuẩn bị kỹ Kế hoạch quản lý nguy cơ (RMP) và tài liệu an toàn để kiểm soát các nguy cơ hội chứng giống nhiễm virus thực thụ (viraemia) hoặc biến chứng thần kinh ở người có hệ miễn dịch suy yếu.",
+  "Cần rà soát và cập nhật hướng dẫn mới nhất ban hành vào tháng 2/2026 của MHRA cũng như các cơ quan tham chiếu (EMA, FDA) khi chuẩn bị hồ sơ cập nhật an toàn hoặc hồ sơ đăng ký mới tại Cục Quản lý Dược (DAV)."
+ ],
+ "implications_en": [
+  "Sponsors and regulatory teams handling live attenuated vaccines (particularly against arboviral infections) in Vietnam must rigorously evaluate safety profiles and clinical trial representations for elderly populations aged 65 and older.",
+  "Risk Management Plans (RMPs) should detail precautions and early signs of adverse reactions resembling wild-type viraemia or severe neurological complications like encephalopathy in vulnerable groups.",
+  "Regulatory professionals should review the subsequent February 2026 updated guidance from the MHRA and corresponding reference authorities (EMA/FDA) to prepare appropriate safety and labeling documentation for DAV review."
+ ],
+ "source_excerpt": "IXCHIQ Chikungunya vaccine: temporary suspension in people aged 65 years or older The Commission on Human Medicines (CHM) has temporarily restricted use of the IXCHIQ Chikungunya vaccine in people aged 65 years and over following very rare fatal reactions reported globally. This is a precautionary measure while the MHRA conducts a safety review. The IXCHIQ vaccine will be available on the UK market from 18 June 2025. From: Medicines and Healthcare products Regulatory Agency Published: 18 June 2025 Last updated: 11 February 2026 — See all updates Therapeutic area: Immunology and vaccination , Infection prevention and Infectious disease Published: 18 June 2025 Post-publication note – February 2026 Following this article, the MHRA published updated advice on restrictions for use of the IXCHIQ Chikungunya vaccine which supersedes this article. Please therefore consult the February 2026 Drug Safety Update instead of this article when prescribing the IXCHIQ Chikungunya vaccine. Advice for Healthcare Professionals: Chikungunya vaccine (IXCHIQ) is a vaccine to protect against life-threatening Chikungunya virus infection; strict adherence to contraindications and precautions is essential to reduce the risk of very rare but potentially fatal adverse reactions following a review of the benefits and risks of the vaccine, CHM has made a recommendation to restrict use of this vaccine in individuals aged 65 years and older, while data is reviewed from global cases do not use this vaccine in people aged over 65 years for the period of the suspension the product information for the vaccine will not change during this suspension, but a letter for healthcare professionals will be circulated from the company in addition to this Drug Safety Update, to advise of the restrictions on those aged 65 and above IXCHIQ vaccine is already contraindicated in all individuals with immunodeficiency or immunosuppression as a result of disease or medical therapy, this includes IgA deficiency patients who have received the vaccine should be advised to seek emergency medical attention if they develop signs or symptoms associated with viraemia, including arthralgia, or neurological symptoms including encephalopathy all patients who have received the vaccine should receive the manufacturer’s patient information leaflet as part of the travel consultation further communications will be circulated to inform of the outcome of the review report suspected adverse reactions associated with the IXCHIQ …"
+}

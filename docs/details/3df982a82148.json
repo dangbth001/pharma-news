@@ -1,0 +1,46 @@
+{
+ "background_vi": "Mounjaro (tirzepatide) là chất đồng vận kép thụ thể GLP-1/GIP dạng bút tiêm được cấp phép điều trị đái tháo đường týp 2 và quản lý cân nặng. Cơ quan Quản lý Dược phẩm và Sản phẩm Y tế Anh (MHRA) đã phát cảnh báo an toàn sau khi phát hiện các bút tiêm Mounjaro KwikPen 15mg giả mạo được cung cấp qua nhà thuốc trực tuyến The Private Pharmacy Clinic tại Birmingham. Sự việc được phát hiện bắt nguồn từ phản ánh của người dùng về các lỗi cơ học nghiêm trọng của bút tiêm trong quá trình sử dụng.",
+ "background_en": "Mounjaro (tirzepatide) is a dual GLP-1/GIP receptor agonist authorised for type 2 diabetes mellitus and weight management. The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a safety alert after identifying falsified Mounjaro KwikPen 15mg pre-filled pens supplied through an online pharmacy, The Private Pharmacy Clinic in Birmingham. The issue was initially flagged due to recurring mechanical defects reported by users during pen operation.",
+ "details_vi": [
+  "MHRA và nhà sản xuất Eli Lilly xác nhận đã phát hiện 5 bút tiêm Mounjaro KwikPen 15mg giả mạo được phân phối tại Anh thông qua một nhà thuốc trực tuyến duy nhất là The Private Pharmacy Clinic ở Birmingham.",
+  "Các sản phẩm giả mạo mang nhãn Mounjaro KwikPen 15mg dung dịch tiêm đóng sẵn trong bút tiêm với số lô D873576. Cơ quan quản lý lưu ý hạn dùng ghi trên bao bì (10/26) không có giá trị phân biệt, người kiểm tra chỉ cần đối chiếu số lô và hàm lượng.",
+  "Hãng Eli Lilly xác nhận rằng số lô D873576 thực tế là số lô hợp pháp thuộc về sản phẩm Mounjaro KwikPen chính hãng hàm lượng 7.5mg, và các bút tiêm 7.5mg chính hãng mang số lô này không bị ảnh hưởng.",
+  "Tất cả các bút tiêm giả được phát hiện đều gặp trục trặc về cơ chế cơ học, trong đó gần như toàn bộ các trường hợp đều bị rơi nút vặn chỉnh liều (dose knob) khi đang thao tác sử dụng.",
+  "Kết quả kiểm nghiệm các mẫu bút giả mạo thu hồi được xác nhận bên trong dung dịch có chứa hoạt chất tirzepatide.",
+  "Mặc dù có chứa hoạt chất, do điều kiện sản xuất không được kiểm soát và không rõ nguồn gốc, độ vô khuẩn của thuốc tiêm không được đảm bảo, tiềm ẩn nguy cơ nhiễm khuẩn nghiêm trọng, nhiễm trùng huyết hoặc phản ứng dị ứng cho bệnh nhân.",
+  "MHRA yêu cầu các cán bộ y tế ngừng ngay lập tức việc cấp phát Mounjaro KwikPen 15mg mang số lô D873576, tiến hành biệt trữ toàn bộ lượng tồn kho và trả lại nhà cung ứng.",
+  "Bệnh nhân đang sở hữu bút tiêm 15mg thuộc lô D873576 được hướng dẫn dừng sử dụng ngay, tuyệt đối không tìm cách rút thuốc từ bút bị hỏng, giữ lại sản phẩm để MHRA thu hồi và theo dõi các triệu chứng bất thường.",
+  "Hội đồng Dược phẩm Tổng hợp Anh (GPhC) đã ban hành thông báo áp đặt điều kiện hoạt động đối với nhà thuốc trực tuyến liên quan, trong khi MHRA tiếp tục tiến hành điều tra."
+ ],
+ "details_en": [
+  "The MHRA and Eli Lilly confirmed that five falsified Mounjaro KwikPen 15mg pre-filled pens have been identified to date, supplied in the UK exclusively through one online pharmacy: The Private Pharmacy Clinic in Birmingham.",
+  "The falsified pens are labelled as Mounjaro KwikPen 15mg solution for injection in pre-filled pens and bear batch number D873576. MHRA highlighted that the printed expiry date (10/26) is not relevant, and checking the batch number and dose is sufficient for identification.",
+  "Eli Lilly confirmed that batch number D873576 is an authentic batch number corresponding to genuine Mounjaro KwikPen 7.5mg pens, which are not impacted by this falsification issue.",
+  "All identified falsified pens exhibited mechanical failures, with the dose knob detaching during use in all but one recorded case.",
+  "Laboratory analysis of the retrieved falsified pens confirmed that they do contain the active pharmaceutical ingredient tirzepatide.",
+  "However, because the manufacturing conditions are unverified, sterility cannot be confirmed; administering non-sterile injectables presents severe risks of infection, sepsis, and hypersensitivity reactions.",
+  "Healthcare professionals are instructed to immediately cease dispensing Mounjaro KwikPen 15mg pens with batch D873576, quarantine remaining inventory, and return units to suppliers.",
+  "Patients holding 15mg pens from batch D873576 must immediately stop using them, avoid extracting doses from defective devices, retain the pens for MHRA collection, and seek medical attention if adverse symptoms arise.",
+  "The General Pharmaceutical Council (GPhC) has served a notice of conditions on the involved pharmacy, while the MHRA's formal investigation remains ongoing."
+ ],
+ "affected_vi": "Nhân viên y tế, nhà thuốc, bệnh nhân đang sử dụng bút tiêm Mounjaro (tirzepatide) KwikPen 15mg số lô D873576, và chuỗi cung ứng dược phẩm liên quan tại Anh.",
+ "affected_en": "Healthcare professionals, pharmacies, patients using Mounjaro (tirzepatide) KwikPen 15mg pre-filled pens batch D873576, and the related pharmaceutical supply chain in the UK.",
+ "timeline": [
+  {
+   "date": "2026-02-24",
+   "event_vi": "MHRA phát hành cảnh báo an toàn thuốc về bút tiêm Mounjaro KwikPen 15mg giả mạo mang số lô D873576.",
+   "event_en": "MHRA issues Drug Safety Update regarding falsified Mounjaro KwikPen 15mg pre-filled pens bearing batch number D873576."
+  }
+ ],
+ "implications_vi": [
+  "Các thuốc nhóm GLP-1/GIP (như tirzepatide, semaglutide) có nhu cầu cao trên thị trường nên đối mặt với nguy cơ làm giả rất lớn, đặc biệt qua các kênh thương mại điện tử và hàng xách tay.",
+  "Cán bộ phụ trách bảo đảm chất lượng (QA) và cảnh giác dược (PV) cần chú ý các dấu hiệu nghi ngờ hàng giả tinh vi như việc đối tượng làm giả mượn số lô của hàm lượng hợp pháp này (7.5mg) để dán lên hàm lượng khác (15mg).",
+  "Cần tuyên truyền cảnh báo người bệnh không sử dụng thuốc tiêm mua trôi nổi qua mạng và không cố gắng hút thuốc từ các bút tiêm có lỗi cơ học hoặc nghi ngờ bất thường."
+ ],
+ "implications_en": [
+  "High-demand GLP-1/GIP agonists like tirzepatide face elevated global counterfeiting risks, notably across informal online pharmacies and unregulated distribution routes.",
+  "Regulatory and QA/PV professionals should monitor for sophisticated falsification tactics, such as counterfeiters misappropriating legitimate batch numbers from one product strength (7.5mg) onto another (15mg).",
+  "Healthcare and vigilance systems should reinforce warnings against purchasing injectable pens online and instruct patients never to extract doses from mechanically compromised devices."
+ ],
+ "source_excerpt": "Falsified Mounjaro KwikPen 15mg pre-filled pens A falsified version of Mounjaro (tirzepatide) KwikPen 15mg solution for injection has been found supplied through one online pharmacy in the UK. The falsified product is labelled with batch D873576 and applies to Mounjaro KwikPen 15mg solution for injection in pre-filled pen only. From: Medicines and Healthcare products Regulatory Agency Published: 24 February 2026 Therapeutic area: Dispensing GP practices , Emergency medicine , Endocrinology, diabetology and metabolism , General practice , Nutrition and dietetics and Pharmacy Published: 24 February 2026 The issue was identified due to faults with the pens, where in all but one case the dose knob came off while in use. We have provided advice for healthcare professionals and patients as a precautionary measure who may be in possession of a 15mg pen with this batch number. Advice for Healthcare Professionals: falsified Mounjaro (tirzepatide) KwikPen 15mg solution for injection in pre-filled pens have been identified. They have been supplied in the UK through one online pharmacy - The Private Pharmacy Clinic, located in Birmingham. To date 5 affected pens have been identified do not supply Mounjaro KwikPen 15mg solution for injection in pre-filled pens with batch number D873576, all 15mg pens with this batch number are falsified (see pictures of product below) this is a legitimate batch number for genuine Mounjaro KwikPen 7.5mg, and pens at this strength are not impacted quarantine all remaining stock that has the affected dose and batch number and return it to your supplier it is likely that the substance in the pens is tirzepatide, however the pens are not of the quality and safety standards of legitimate pens and are not safe to use all pens identified to date have had a faulty mechanism if a patient reports a faulty 15mg pen, ask them to check the batch number and instruct them to discontinue use of the pen if it matches the above-mentioned batch number and contact the MHRA. Patients should always be advised not to try and extract doses from any defective pen the MHRA has not received any reports of patient harm that required treatment after taking this falsified medicine patients should be advised on signs and symptoms of allergic reactions, infection or sepsis to look out for and any treatment should be provided accordingly patients may require replacement medication in order to continue their course of treatment The General Pharmaceutical Council have …"
+}

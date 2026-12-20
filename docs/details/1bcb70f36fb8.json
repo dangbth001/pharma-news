@@ -1,0 +1,51 @@
+{
+ "background_vi": "Sau khi hoàn thành rà soát an toàn về các báo cáo phản ứng bất lợi nghiêm trọng và tử vong rất hiếm gặp trên toàn cầu vào năm trước, Cơ quan quản lý thuốc và sản phẩm y tế Vương quốc Anh (MHRA) cùng Ủy ban về Y dược con người (CHM) đã ban hành các cập nhật quan trọng về hạn chế sử dụng đối với vaccine phòng bệnh do virus Chikungunya là IXCHIQ. Văn bản này nhằm giảm thiểu rủi ro cho các nhóm đối tượng có nguy cơ cao khi sử dụng vaccine sống giảm độc lực.",
+ "background_en": "Following the completion of a safety review regarding global reports of serious adverse reactions and very rare fatal outcomes last year, the UK Medicines and Healthcare products Regulatory Agency (MHRA) and the Commission on Human Medicines (CHM) have issued important updates on restrictions of use for the Chikungunya vaccine, IXCHIQ. This action aims to minimize risks for high-risk populations when using the live attenuated vaccine.",
+ "details_vi": [
+  "Vaccine IXCHIQ không còn được chỉ định sử dụng cho người trưởng thành từ 60 tuổi trở lên.",
+  "Vaccine bị chống chỉ định ở tất cả những cám nhân mắc tăng huyết áp, bệnh tim mạch, đái tháo đường và/hoặc bệnh thận mạn.",
+  "Chống chỉ định hiện hành tiếp tục được duy trì đối với người suy giảm miễn dịch hoặc mất khả năng miễn dịch do bệnh lý hoặc điều trị, bao gồm thiếu hụt IgA, tiền sử rối loạn tuyến ức hoặc đã cắt bỏ tuyến ức.",
+  "CHM khuyến cáo vaccine phải được tiêm muộn nhất là 30 ngày trước khi người dân có kế hoạch di chuyển.",
+  "Cần thận trọng khi cân nhắc tiêm chủng cho các cá nhân có từ hai bệnh lý nền trở lên.",
+  "Chuyên gia y tế được đào tạo về đánh giá lợi ích - nguy cơ của vaccine sống phải tiến hành đánh giá toàn diện trước khi tiêm.",
+  "Thông tin sản phẩm của vaccine sẽ được cập nhật và công ty sẽ gửi thư thông báo đến các cán bộ y tế.",
+  "Bệnh nhân đã tiêm vaccine cần được hướng dẫn tìm kiếm chăm sóc y tế khẩn cấp nếu xuất hiện triệu chứng liên quan đến virus trong máu như đau khớp hoặc triệu chứng thần kinh có thể chỉ báo viêm não.",
+  "Cán bộ y tế được yêu cầu báo cáo các phản ứng có hại nghi ngờ liên quan đến vaccine IXCHIQ thông qua hệ thống Yellow Card."
+ ],
+ "details_en": [
+  "The IXCHIQ vaccine is no longer indicated for use in adults aged 60 years and over.",
+  "The vaccine is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease.",
+  "Existing contraindications remain for individuals with immunodeficiency or immunosuppression due to disease or medical therapy, including IgA deficiency, history of thymus disorder, or thymectomy.",
+  "The CHM advises that the vaccine should be administered no later than 30 days prior to travel.",
+  "Precaution is advised when considering vaccination in individuals with two or more underlying health conditions.",
+  "A comprehensive benefit-risk assessment must be conducted prior to vaccination by a healthcare professional trained in the benefit-risk assessment of live vaccines.",
+  "The product information will be updated to reflect these changes, and a direct healthcare professional letter will be circulated by the company.",
+  "Vaccinated patients should be advised to seek emergency medical attention if they develop signs of viraemia such as arthralgia or neurological symptoms indicating encephalitis.",
+  "Healthcare professionals are urged to report suspected adverse reactions associated with IXCHIQ via the Yellow Card scheme."
+ ],
+ "affected_vi": "Doναnh nghiệp phân phối vaccine, các chuyên gia y tế thực hiện tư vấn du lịch và tiêm chủng, cùng người trưởng thành có kế hoạch đi du lịch đến các vùng có lưu hành virus Chikungunya.",
+ "affected_en": "Vaccine marketing authorization holders, healthcare professionals conducting travel and vaccination consultations, and adults planning to travel to regions where the Chikungunya virus is present.",
+ "timeline": [
+  {
+   "date": "2025-06-18",
+   "event_vi": "Vaccine sống giảm độc lực IXCHIQ chính thức có mặt trên thị trường Vương quốc Anh.",
+   "event_en": "The live attenuated Chikungunya vaccine IXCHIQ first became available on the UK market."
+  },
+  {
+   "date": "2026-02-11",
+   "event_vi": "MHRA công bố cập nhật hạn chế sử dụng và chống chỉ định mới cho vaccine IXCHIQ trên bản tin Drug Safety Update.",
+   "event_en": "MHRA published updates on use restrictions and new contraindications for the IXCHIQ vaccine in the Drug Safety Update."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi sát các quyết định thay đổi chỉ định và chống chỉ định của cơ quan quản lý dược quốc tế đối với các vaccine sống giảm độc lực.",
+  "Doanh nghiệp phân phối và các cơ sở tiêm chủng cần cập nhật thông tin tờ hướng dẫn sử dụng (PIL/SmPC) và phổ biến kịp thời đến nhân viên y tế.",
+  "Lưu ý các tiêu chí chống chỉ định nghiêm ngặt trên nhóm bệnh nhân có bệnh nền tim mạch, thận, đái tháo đường, tăng huyết áp khi đánh giá an toàn sản phẩm."
+ ],
+ "implications_en": [
+  "Monitor international regulatory updates regarding indication changes and contraindications for live attenuated vaccines.",
+  "Distributors and vaccination centers should update Product Information (SmPC/PIL) and promptly disseminate safety communications to healthcare staff.",
+  "Pay close attention to strict contraindication criteria in patient groups with underlying cardiovascular, renal, diabetic, and hypertensive conditions during product safety evaluations."
+ ],
+ "source_excerpt": "IXCHIQ Chikungunya vaccine: updates to restrictions of use following safety review Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease. From: Medicines and Healthcare products Regulatory Agency Published: 11 February 2026 Therapeutic area: Immunology and vaccination , Infection prevention and Infectious disease Published: 11 February 2026 Summary Following the completion of a safety review and the recommendations of the Commission on Human Medicines (CHM), the IXCHIQ Chikungunya vaccine is no longer indicated for adults over the age of 60 years, and is contraindicated in all individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease. This action follows very rare fatal reactions, and other serious adverse reactions reported globally last year. In addition, the CHM have advised that the IXCHIQ vaccine should be given no later than 30 days prior to travel. Advice for Healthcare Professionals: Chikungunya vaccine (IXCHIQ) is a vaccine to protect against severe Chikungunya virus infection; strict adherence to contraindications and precautions is essential to reduce the risk of very rare but potentially fatal adverse reactions a live attenuated Chikungunya vaccine, IXCHIQ, first became available on the UK market on 18 June 2025 IXCHIQ vaccine is already contraindicated in all individuals with immunodeficiency or immunosuppression as a result of disease or medical therapy, this includes IgA deficiency, history of thymus disorder or thymectomy following a review of the benefits and risks of the vaccine, the CHM has the following further recommendations: do not use this vaccine in adults aged 60 years or over, or in individuals with hypertension, cardiovascular disease, diabetes mellitus, and/or chronic kidney disease the vaccine should be given no later than 30 days prior to travel in addition, a comprehensive benefit risk assessment must be conducted prior to vaccination by a healthcare professional trained in the benefit risk assessment of live vaccines precaution is advised when considering vaccination in individuals with two or more underlying health conditions the product information for the vaccine will be updated to reflect these …"
+}
