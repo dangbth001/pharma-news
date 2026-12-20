@@ -1,0 +1,52 @@
+{
+ "background_vi": "Theo quy định của Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act), các thiết bị y tế mới lưu hành sau ngày 28/05/1976 sẽ tự động bị xếp vào nhóm loại III (Class III) trừ khi được FDA phân loại lại hoặc phân loại qua lộ trình De Novo. Hãng Technoclone Herstellung von Diagnostika und Arzneimitteln GmbH đã nộp yêu cầu phân loại De Novo cho thiết bị Technozym ADAMTS13 Activity. FDA xác định rằng các biện pháp kiểm soát chung kết hợp cùng kiểm soát đặc biệt (special controls) đủ đảm bảo tính an toàn và hiệu quả, từ đó xếp hệ thống xét nghiệm này vào nhóm loại II (Class II) nhằm giảm bớt gánh nặng pháp lý và gia tăng cơ hội tiếp cận công nghệ cho người bệnh.",
+ "background_en": "Under the FD&C Act, new medical devices not in commercial distribution prior to May 28, 1976, are automatically categorized as class III unless classified or reclassified by FDA, including via the De Novo process. Technoclone Herstellung von Diagnostika und Arzneimitteln GmbH submitted a De Novo classification request for its Technozym ADAMTS13 Activity device. FDA determined that general controls combined with special controls provide reasonable assurance of device safety and effectiveness, classifying the device into class II to reduce regulatory burdens and facilitate patient access.",
+ "details_vi": [
+  "FDA chính thức ban hành lệnh cuối cùng sửa đổi và bổ sung Điều 21 CFR 864.7297, chính thức mã hóa việc xếp hệ thống xét nghiệm hoạt tính ADAMTS13 vào nhóm thiết bị y tế loại II (Class II) kèm các kiểm soát đặc biệt.",
+  "Hệ thống xét nghiệm hoạt tính ADAMTS13 được định danh là thiết bị chẩn đoán in vitro (IVD) định tính hoặc định lượng, dùng để phát hiện hoạt tính ADAMTS13 trong mẫu máu người thu thập từ bệnh nhân đang được đánh giá bệnh vi mạch huyết khối (thrombotic microangiopathy).",
+  "Thiết bị được chỉ định để hỗ trợ chẩn đoán và quản lý bệnh nhân đang được đánh giá ban xuất huyết giảm tiểu cầu huyết khối (TTP), khi kết hợp cùng các dấu hiệu lâm sàng và kết quả xét nghiệm khác.",
+  "FDA xác định các nguy cơ sức khỏe chính gồm: kết quả dương tính giả có thể dẫn đến can thiệp không phù hợp hoặc điều trị không cần thiết; kết quả âm tính giả có thể làm chậm trễ chẩn đoán, chẩn đoán sai hoặc ngừng điều trị giữa chừng.",
+  "Các biện pháp kiểm soát đặc biệt về thẩm tra và xác nhận thiết kế yêu cầu: hồ sơ dữ liệu hiệu năng lâm sàng chi tiết cho toàn bộ mục đích sử dụng; dữ liệu chứng minh kết quả không bị nhiễu lâm sàng bởi các yếu tố nội sinh, ngoại sinh hoặc kỹ thuật xét nghiệm; và đánh giá độ chụm (precision) trên các mức hoạt tính khác nhau bao gồm gần các điểm cắt quyết định y khoa.",
+  "Quy định kiểm soát đặc biệt về nhãn (theo 21 CFR 809.10(b)) bắt buộc phải có các tuyên bố giới hạn: chỉ được sử dụng kết hợp với các dữ kiện lâm sàng và xét nghiệm khác; thiết bị chưa được đánh giá để theo dõi hay hướng dẫn điều trị TTP; và nồng độ hoạt tính trên ngưỡng chẩn đoán không loại trừ hoàn toàn TTP ở người bệnh có nghi ngờ lâm sàng cao.",
+  "Thiết bị loại này không được miễn trừ thông báo tiền tiếp thị (premarket notification 510(k)), do đó các nhà sản xuất tiếp theo có thể nộp hồ sơ theo quy trình 510(k) dựa trên thiết bị tương đương gốc thay vì phải nộp hồ sơ De Novo hay PMA."
+ ],
+ "details_en": [
+  "FDA issued a final order codifying the classification of the ADAMTS13 activity test system into class II (special controls) under 21 CFR 864.7297.",
+  "The generic device type is defined as a qualitative or quantitative in vitro diagnostic device intended to detect ADAMTS13 activity in human blood specimens from patients evaluated for thrombotic microangiopathy.",
+  "The device is indicated to aid in the diagnosis and management of patients evaluated for thrombotic thrombocytopenic purpura (TTP), in conjunction with other clinical and laboratory findings.",
+  "FDA identified health risks including clinical actions based on false positive results leading to inappropriate patient management or unnecessary treatments, and false negative results leading to delayed diagnosis, misdiagnosis, or treatment discontinuation.",
+  "Special controls for design verification and validation mandate comprehensive clinical performance data, documentation proving lack of clinically significant interference from endogenous and exogenous interferents, and precision evaluation across expected ranges including near medical decision points.",
+  "Mandatory labeling under 21 CFR 809.10(b) requires limiting statements indicating the device must only be used with other clinical/laboratory findings, has not been evaluated to guide monitoring or treatment of TTP, and activity levels above the diagnostic cut-off do not rule out TTP in patients with high clinical suspicion.",
+  "The device type is not exempt from premarket notification under section 510(m), allowing future manufacturers of substantially equivalent devices to utilize the 510(k) pathway instead of submitting PMA or De Novo requests."
+ ],
+ "affected_vi": "Các nhà sản xuất thiết bị chẩn đoán in vitro (IVD) phát triển sinh phẩm/kit xét nghiệm huyết học liên quan đến ADAMTS13, các phòng xét nghiệm lâm sàng và bệnh nhân nghi ngờ mắc bệnh ban xuất huyết giảm tiểu cầu huyết khối (TTP).",
+ "affected_en": "Manufacturers of in vitro diagnostic (IVD) devices developing ADAMTS13 assays, clinical hematology laboratories, and patients evaluated for thrombotic thrombocytopenic purpura (TTP).",
+ "timeline": [
+  {
+   "date": "2023-04-06",
+   "event_vi": "FDA tiếp nhận yêu cầu phân loại De Novo đối với thiết bị Technozym ADAMTS13 Activity từ Technoclone Herstellung von Diagnostika und Arzneimitteln GmbH.",
+   "event_en": "FDA received Technoclone Herstellung von Diagnostika und Arzneimitteln GmbH's De Novo classification request for the Technozym ADAMTS13 Activity device."
+  },
+  {
+   "date": "2024-02-28",
+   "event_vi": "FDA ban hành lệnh phân loại thiết bị vào Class II (ngày áp dụng phân loại).",
+   "event_en": "FDA issued an order classifying the device into class II (applicable date of classification)."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "Lệnh cuối cùng có hiệu lực và được chính thức mã hóa trên Federal Register.",
+   "event_en": "Final order becomes effective and is codified in the Federal Register."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký IVD tại Việt Nam cần lưu ý FDA đã thiết lập mã phân loại chính thức 21 CFR 864.7297 và hệ thống kiểm soát đặc biệt (special controls) cho test xét nghiệm hoạt tính ADAMTS13.",
+  "Các hãng phát triển sản phẩm tương đương có thể viện dẫn Technozym ADAMTS13 Activity làm thiết bị so sánh (predicate device) để đi theo quy trình 510(k) thuận lợi hơn.",
+  "Cần lưu ý kiểm tra đầy đủ dữ liệu thử nghiệm nhiễu (interferents) và xây dựng nội dung nhãn/hướng dẫn sử dụng chứa đầy đủ các câu tuyên bố giới hạn bắt buộc theo tiêu chuẩn kiểm soát đặc biệt của FDA."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals handling IVD submissions should note the establishment of 21 CFR 864.7297 and associated special controls for ADAMTS13 activity test systems.",
+  "Future manufacturers can now reference this De Novo cleared device as a predicate for less burdensome 510(k) premarket notification submissions.",
+  "Ensure technical documentation covers rigorous interferent testing and that product labeling incorporates all mandatory limitation statements required by the special controls."
+ ],
+ "source_excerpt": "83968 Federal Register / Vol. 91, No. 243 / Monday, December 21, 2026 / Rules and Regulations (e) If a producer or handler pays allowable costs during a program year but does not receive their initial organic certification until after the OCCSP deadline for that program year, the deadline for the producer or handler to apply through an FSA county office is 30 days after receiving their organic certification, subject to the availability of funding. Applications will not be accepted by participating State agencies after: (1) March 31, 2027, for the 2025 and 2026 program years; and (2) December 31 following the end of the program year for 2027 and subsequent program years. * * * * * William Beam, Executive Vice President, Commodity Credit Corporation. [FR Doc. 2026–25913 Filed 12–18–26; 8:45 am] BILLING CODE 3411–E2–P DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration 21 CFR Part 864 [Docket No. FDA–2026–N–14788] Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System AGENCY: Food and Drug Administration, HHS. ACTION: Final amendment; final order. SUMMARY: The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients’ access to beneficial innovative devices, in part by reducing regulatory burdens. DATES: This order is effective December 21, 2026. The classification was applicable on February 28, 2024. FOR FURTHER INFORMATION CONTACT: Megan Martino, Center for Devices and Radiological Health, Food and Drug Administration, 10903 New Hampshire Ave., Bldg. 66, Rm. 3448, Silver Spring, MD 20993–0002, 301–796–9574, Megan.Martino@fda.hhs.gov. SUPPLEMENTARY INFORMATION: I. Background Upon request, FDA (the Agency or we) has classified the ADAMTS13 activity test system into class II (special controls), which we have determined will provide a reasonable assurance of the safety and …"
+}

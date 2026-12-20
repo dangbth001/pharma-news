@@ -1,0 +1,58 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) đã ban hành thông báo lỗi thuốc mức độ 4 (Class 4) đối với các sản phẩm Levetiracetam Neuraxpharm dạng cốm pha dung dịch uống đóng gói trong túi (sachet) do công ty Neuraxpharm UK Limited phân phối. Việc rà soát đã phát hiện Tờ thông tin bệnh nhân (PIL) và Tóm tắt đặc tính sản phẩm (SmPC) hiện hành có sai lệch và thiếu một số thông tin an toàn so với sản phẩm đối chứng. Do sản phẩm này được xác định là thiết yếu cho bệnh nhân không thể nuốt dạng viên nén, các lô thuốc bị ảnh hưởng vẫn tiếp tục được lưu hành mà không cần thu hồi hay đóng gói lại.",
+ "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) issued a Class 4 Medicines Defect Notification for Levetiracetam Neuraxpharm granules for oral solution in sachet distributed by Neuraxpharm UK Limited. A review identified that the current Patient Information Leaflet (PIL) and Summary of Product Characteristics (SmPC) contain discrepancies and lack certain safety information compared to reference product information. Because these products are considered critical for patients unable to swallow tablet formulations, the affected batches will continue to be supplied without recall or repackaging.",
+ "details_vi": [
+  "Thông báo áp dụng cho nhiều hàm lượng khác nhau của Levetiracetam Neuraxpharm dạng cốm pha dung dịch uống trong túi, bao gồm các hàm lượng 250mg (PL 49718/0073), 500mg (PL 49718/0074), 750mg (PL 49718/0075), 1000mg (PL 49718/0076) và 1500mg (PL 49718/0077) với nhiều số lô và hạn dùng khác nhau.",
+  "Các điểm thông tin thiếu sót chính trong PIL hiện tại bao gồm: chỉ định sử dụng cho trẻ sơ sinh từ 1 tháng tuổi trở lên (trước đây chỉ ghi cho người lớn, thanh thiếu niên và trẻ em); thông tin về nguy cơ động kinh khởi phát sớm liên quan đến đột biến gen SCN8A khi có hiện tượng kém hiệu quả hoặc diễn nặng.",
+  "Bổ sung cảnh báo về khả năng người Nhật Bản có tiền sử mẫn cảm với hội chứng ác tính do thuốc an thần (NMS); nguy cơ rất hiếm gặp về chứng rối loạn ám ảnh cưỡng chế (OCD); và phản ứng quá mẫn đa cơ quan (DRESS) có thể xảy ra từ 2 đến 8 tuần sau khi bắt đầu điều trị.",
+  "Do tính thiết yếu của dạng bào chế này đối với người bệnh không thể uống viên nén, toàn bộ các lô hàng hiện tại và sắp tới vẫn được tiếp tục cung cấp bình thường mà không cần tiến hành đóng gói lại hay thu hồi.",
+  "Công ty Neuraxpharm Limited sẽ cung cấp kèm theo thư bổ sung thông tin còn thiếu trong mỗi lần phân phối sản phẩm, đồng thời cam kết tất cả các hộp thuốc xuất xưởng từ tháng 6 năm 2027 sẽ chính thức chứa tờ PIL đã được cập nhật đầy đủ."
+ ],
+ "details_en": [
+  "The notification covers multiple strengths of Levetiracetam Neuraxpharm granules for oral solution in sachets, including 250mg (PL 49718/0073), 500mg (PL 49718/0074), 750mg (PL 49718/0075), 1000mg (PL 49718/0076), and 1500mg (PL 49718/0077) across various affected batch numbers and expiry dates.",
+  "Key missing safety information in the current PIL includes: indication for use in infants from one month of age (previously stated only for adults, adolescents, and children); and lack of efficacy or seizure worsening associated with SCN8A mutations.",
+  "Additions include a possible predisposition of the Japanese population to neuroleptic malignant syndrome (NMS), very rare cases of obsessive-compulsive disorder (OCD), and multiorgan hypersensitivity reactions (DRESS) developing 2 to 8 weeks post-treatment.",
+  "Due to the critical nature of this dosage form for patients unable to take tablets, all current and upcoming affected batches will continue to be supplied without the need for repackaging or recalls.",
+  "Neuraxpharm Limited will provide a supplementary letter containing the missing information with each product delivery, and confirmed that all packs distributed from June 2027 will contain the updated and correct PIL."
+ ],
+ "affected_vi": "Các cơ sở khám chữa bệnh, bác sĩ kê đơn, dược sĩ nhà thuốc, các nhóm chăm sóc sức khỏe cộng đồng tại Anh Quốc và bệnh nhân đang sử dụng các lô thuốc Levetiracetam Neuraxpharm dạng cốm pha dung dịch uống.",
+ "affected_en": "Healthcare professionals, general practitioners, independent prescribers, pharmacy teams, community care staff in the UK, and patients utilizing the affected batches of Levetiracetam Neuraxpharm granules for oral solution.",
+ "timeline": [
+  {
+   "date": "2025-09-25",
+   "event_vi": "Lô thuốc hàm lượng 750mg đầu tiên được phân phối.",
+   "event_en": "First distribution date for the 750mg strength batch."
+  },
+  {
+   "date": "2026-03-26",
+   "event_vi": "Lô thuốc hàm lượng 250mg đầu tiên được phân phối.",
+   "event_en": "First distribution date for the 250mg strength batch."
+  },
+  {
+   "date": "2026-06-03",
+   "event_vi": "Lô thuốc hàm lượng 500mg đầu tiên được phân phối.",
+   "event_en": "First distribution date for the 500mg strength batch."
+  },
+  {
+   "date": "2026-10-01",
+   "event_vi": "MHRA chính thức ban hành thông báo lỗi thuốc mức độ 4 (Class 4).",
+   "event_en": "MHRA formally issued the Class 4 Medicines Defect Notification."
+  },
+  {
+   "date": "2027-06",
+   "event_vi": "Thời điểm dự kiến các hộp thuốc xuất xưởng sẽ chứa tờ PIL đã được cập nhật chính xác.",
+   "event_en": "Anticipated date when distributed packs will contain the updated and correct PIL."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát các sản phẩm dược phẩm tương tự tại thị trường trong nước để đảm bảo sự đồng bộ hoàn toàn giữa nội dung Tờ hướng dẫn sử dụng (PIL) và Tóm tắt đặc tính sản phẩm (SmPC) đã được phê duyệt.",
+  "Đối với các sản phẩm dạng cốm hoặc dung dịch uống thay thế dạng viên, cần lưu ý cập nhật đầy đủ các cảnh báo an toàn mới như hội chứng DRESS, rối loạn ám ảnh cưỡng chế (OCD) hoặc đột biến SCN8A nếu có tham chiếu theo các cơ quan quản lý dược lớn như EMA hay MHRA.",
+  "Theo dõi sát sao cách xử lý lỗi thông tin nhãn/PIL mà không gây gián đoạn nguồn cung thuốc thiết yếu của cơ quan quản lý nước ngoài để áp dụng kinh nghiệm quản lý tương tự."
+ ],
+ "implications_en": [
+  "Review local pharmaceutical products to ensure complete alignment between the approved Patient Information Leaflet (PIL) and Summary of Product Characteristics (SmPC).",
+  "Ensure that granule or oral solution formulations incorporate emerging safety warnings such as DRESS syndrome, obsessive-compulsive disorder (OCD), or SCN8A mutation risks when referencing major regulatory agencies like EMA or MHRA.",
+  "Monitor foreign regulatory strategies for handling labeling discrepancies without causing supply disruptions for critical medicines."
+ ],
+ "source_excerpt": "Class 4 Medicines Defect Notification: Neuraxpharm UK Limited, Levetiracetam Neuraxpharm granules for oral solution in sachet, EL(26)A/40 Neuraxpharm UK Limited have informed the MHRA that a review of the approved Patient Information Leaflet (PIL) has identified discrepancies between the current Neuraxpharm product safety information and the corresponding reference product information. From: Medicines and Healthcare products Regulatory Agency Published: 1 October 2026 Message type: Medicines recall/notification Medical specialty: Anaesthetics and intensive care , Care home staff , Critical care , Dispensing GP practices and Emergency medicine Show 6 more General practice , General surgery , Neurology , Paediatrics and neonatology , Pharmacy , and Psychiatry Issued: 1 October 2025 DMRC reference number DMRC- 40741691 Marketing Authorisation Holder Neuraxpharm UK Limited Medicine Details Levetiracetam Neuraxpharm 250mg granules for oral solution in sachet PL: 49718/0073 Active Ingredient: levetiracetam SNOMED code: 42426311000001104 GTIN: 5060673110623 Affected Lot Batch Numbers Batch No. Expiry Date Pack Size First Distributed 2153678 09/2027 60 26/03/2026 2184895 02/2028 60 Not yet distributed. Levetiracetam Neuraxpharm 500mg granules for oral solution in sachet PL: 49718/0074 Active Ingredient: levetiracetam SNOMED code: 42426611000001109 GTIN: 5060673110630 Batch No. Expiry Date Pack Size First Distributed 2184908 02/2028 60 03/06/2026 2194807 04/2028 60 Not yet distributed. Levetiracetam Neuraxpharm 750mg granules for oral solution in sachet PL: 49718/0075 Active Ingredient: levetiracetam SNOMED code: 41543411000001107 GTIN: 5060673110647 Batch No. Expiry Date Pack Size First Distributed 2185161 02/2028 60 29/09/2025 2194917 04/2028 60 25/09/2025 Levetiracetam Neuraxpharm 1000mg granules for oral solution in sachet PL: 49718/0076 Active Ingredient: levetiracetam SNOMED code: 42426811000001108 GTIN: 5060673110654 Batch No. Expiry Date Pack Size First Distributed 231350 01/2027 60 29/05/2024 2145725 05/2027 60 13/12/2024 2154064 10/2027 60 Not yet distributed. 2204270 04/2028 60 Not yet distributed. Levetiracetam Neuraxpharm 1500mg granules for oral solution in sachet PL: 49718/0077 Active Ingredient: levetiracetam SNOMED code: 41544811000001107 GTIN: 5060673110661 Batch No. Expiry Date Pack Size First Distributed 231175 01/2027 60 13/12/2024 231591 02/2027 60 19/08/2026 2248690 06/2029 60 Not yet distributed. Background Neuraxpharm UK Limited have …"
+}

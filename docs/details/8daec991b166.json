@@ -1,0 +1,59 @@
+{
+ "background_vi": "Trong các năm 2021 và 2023, tại Hoa Kỳ đã xảy ra các đợt bùng phát Mtb đa tiểu bang liên quan trực tiếp đến hoạt động cấy ghép mảnh ghép xương đồng loại (bone allografts) có chứa tế bào sống, dẫn đến tỉ lệ mắc bệnh và tử vong đáng kể. Tình trạng lây nhiễm Mtb có thể bắt nguồn từ người hiến HCT/Ps mang mầm bệnh lao tiềm ẩn hoặc chưa được nhận diện, đòi hỏi phải nâng cao cảnh giác và siết chặt quy trình sàng lọc người hiến. Trước tình hình này, FDA đã ban hành dự thảo hướng dẫn vào ngày 05/05/2025 và sau quá trình lấy ý kiến đóng góp, cơ quan này chính thức ban hành văn bản hoàn chỉnh nhằm bổ sung cho các quy định hiện hành về sàng lọc người hiến mô, tế bào.",
+ "background_en": "In 2021 and 2023, multistate outbreaks of Mycobacterium tuberculosis (Mtb) in the United States were linked to the transplantation of bone allografts containing live cells, resulting in significant morbidity and mortality. Transmission can occur from HCT/P donors with unrecognized and undiagnosed tuberculosis infections, demanding heightened awareness during donor screening. In response, the FDA issued a draft guidance on May 5, 2025, and subsequently incorporated stakeholder feedback to publish this final guidance supplementing existing HCT/P donor eligibility standards.",
+ "details_vi": [
+  "Hướng dẫn công nhận Mycobacterium tuberculosis (Mtb) là một RCDAD theo quy định tại 21 CFR 1271.3(r)(2), đặt ra các yêu cầu pháp lý và khuyến nghị cụ thể cho các cơ sở HCT/Ps nhằm giảm thiểu nguy cơ lây lan bệnh lao qua cấy ghép.",
+  "Văn bản chính thức hoàn thiện bản dự thảo ngày 05/05/2025 và đưa ra một số thay đổi kỹ thuật quan trọng dựa trên các phản hồi nhận được từ các cơ sở y tế và doanh nghiệp.",
+  "Tiêu chuẩn sàng lọc người hiến tặng đã được tăng cường, tập trung vào việc nhận diện kỹ lưỡng các triệu chứng lâm sàng và các tiền sử có nguy cơ phơi nhiễm cao.",
+  "So với bản dự thảo trước đó, việc thực hiện xét nghiệm nuôi cấy trực khuẩn kháng cồn kháng toan (AFB) trên mẫu HCT/Ps để tìm Mtb nay đã được chuyển thành biện pháp tùy chọn thay vì yêu cầu bắt buộc.",
+  "Các hướng dẫn đã làm rõ quy trình đánh giá đối với người hiến các sản phẩm HCT/Ps được thiết kế để giữ lại các tế bào sống hoặc còn hoạt tính sinh học.",
+  "Cung cấp các ngưỡng định lượng và định tính rõ ràng hơn đối với yếu tố phơi nhiễm qua lịch sử di chuyển/du lịch đến các vùng dịch tễ, cũng như các yếu tố nguy cơ khiến bệnh lao tiềm ẩn tái hoạt động.",
+  "FDA cũng quy định việc liên hệ hoặc tham vấn với bác sĩ điều trị của người hiến tặng là biện pháp tùy chọn nhằm tạo sự linh hoạt trong quá trình xác định tính hợp lệ của người hiến.",
+  "Đặc biệt, hướng dẫn tích hợp thêm các sơ đồ thuật toán sàng lọc (screening algorithms) chi tiết nhằm hỗ trợ các cơ sở triển khai đồng bộ, chính xác và nhất quán trên thực tế."
+ ],
+ "details_en": [
+  "The guidance identifies Mycobacterium tuberculosis (Mtb) as an RCDAD pursuant to 21 CFR 1271.3(r)(2), setting specific regulatory expectations and recommendations for HCT/P establishments to reduce tuberculosis transmission risks.",
+  "The document finalizes the draft issued on May 5, 2025, incorporating significant technical modifications based on public and industry feedback.",
+  "Donor screening criteria have been strengthened to ensure comprehensive evaluation of clinical indicators and high-risk exposure history.",
+  "In a notable change from the draft, performing acid-fast bacillus (AFB) cultures of HCT/P specimens to detect Mtb is now designated as optional rather than mandatory.",
+  "Requirements and recommendations tailored for donors of HCT/Ps intended to retain viable or living cells have been clarified.",
+  "Clearer thresholds and criteria have been added regarding travel-related exposures and risk factors associated with tuberculosis reactivation.",
+  "Direct communication with the donor's treating physician has been made optional to allow operational flexibility during donor eligibility determination.",
+  "Screening algorithms were newly introduced to guide establishments in the uniform and consistent practical application of the screening process."
+ ],
+ "affected_vi": "Các cơ sở, ngân hàng mô và tổ chức thu thập, xử lý, đánh giá điều kiện người hiến tặng tế bào, mô và các sản phẩm từ tế bào và mô người (HCT/Ps), đặc biệt là các đơn vị cung ứng mô ghép xương hoặc sản phẩm chứa tế bào sống.",
+ "affected_en": "Establishments, tissue banks, and entities responsible for donor eligibility determinations and processing of human cells, tissues, and cellular and tissue-based products (HCT/Ps), particularly those handling bone allografts or products containing viable cells.",
+ "timeline": [
+  {
+   "date": "2021",
+   "event_vi": "Ghi nhận đợt bùng phát Mtb đa tiểu bang tại Hoa Kỳ do ghép mảnh xương đồng loại chứa tế bào sống.",
+   "event_en": "Multistate Mtb outbreak occurred in the US linked to bone allografts containing live cells."
+  },
+  {
+   "date": "2023",
+   "event_vi": "Đợt bùng phát Mtb thứ hai liên quan đến mảnh ghép xương đồng loại được ghi nhận tại Hoa Kỳ.",
+   "event_en": "Second multistate Mtb outbreak linked to bone allografts reported in the US."
+  },
+  {
+   "date": "2025-05-05",
+   "event_vi": "FDA công bố bản dự thảo hướng dẫn về giảm thiểu nguy cơ lây truyền Mtb qua HCT/Ps (90 FR 18984).",
+   "event_en": "FDA released draft guidance on reducing Mtb transmission risk via HCT/Ps (90 FR 18984)."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA chính thức ban hành văn bản hướng dẫn hoàn thiện (Docket No. FDA-2024-D-3863).",
+   "event_en": "FDA published the final guidance document (Docket No. FDA-2024-D-3863)."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị nghiên cứu, nhập khẩu hoặc đăng ký liệu pháp tế bào, mô ghép tại Việt Nam cần cập nhật tiêu chuẩn Mtb như một tác nhân truyền nhiễm trọng yếu trong bộ tiêu chí chấp thuận nguồn nguyên liệu mô/tế bào người.",
+  "Rà soát lại quy trình chuẩn (SOP) sàng lọc người hiến tặng theo thuật toán mới của FDA, đặc biệt đối với các tiêu chí về lịch sử dịch tễ di chuyển và tiền sử bệnh lý suy giảm miễn dịch có nguy cơ tái hoạt bệnh lao.",
+  "Lưu ý đối với các sản phẩm bảo tồn tế bào sống: dù xét nghiệm nuôi cấy AFB là tùy chọn, cơ sở cần xây dựng chiến lược kiểm soát rủi ro vi sinh thích hợp dựa trên đánh giá nguy cơ lâm sàng."
+ ],
+ "implications_en": [
+  "Entities importing, developing, or registering cell therapies and allografts in Vietnam should recognize Mtb as a key infectious agent in their donor qualification protocols.",
+  "Standard Operating Procedures (SOPs) for donor screening should be benchmarked against FDA's new algorithms, focusing on travel history and reactivation risk factors.",
+  "For products retaining viable cells, while AFB culture is optional, establishments must maintain robust risk-based microbiological controls based on clinical risk assessments."
+ ],
+ "source_excerpt": "84142 Federal Register / Vol. 91, No. 243 / Monday, December 21, 2026 / Notices Based on available data, there are approximately 2,520 IRBs overseeing FDA-regulated clinical research. We have organized the table summarizing estimated annual reporting burden to list only one requirement per row recognizing that some provisions may also include recordkeeping or third- party disclosure tasks. We believe we have accounted for all burden cumulatively across the information collection activity tables and invite comments on our estimates. TABLE 2—ESTIMATED ANNUAL RECORDKEEPING BURDEN 1 21 CFR section Number of recordkeepers Number of records per recordkeeper Total annual records Average burden per recordkeeping Total hours 50.24; exceptions from informed consent for emer- gency research. 8 3 24 1 ............................ 24 50.27; documentation of informed consent .................. 2,520 40 100,800 0.5 ......................... (30 minutes) .......... 50,400 56.115; IRB records (documentation of IRB activities), including waiver request reviews.. 2,520 14.6 36,792 40 .......................... 1,471,680 Total ...................................................................... ........................ ........................ ........................ ............................... 1,522,104 1 There are no capital costs or operating and maintenance costs associated with this collection of information. We characterize activities associated with §§ 50.24 and 50.27 as recordkeeping burden. We assume each of the 2,520 IRBs meets an average of 14.6 times annually and assume 40 hours of person-time per meeting are required to meet the IRB recordkeeping requirements of § 56.115. We also assume most recordkeeping is completed electronically. TABLE 3—ESTIMATED ANNUAL THIRD-PARTY DISCLOSURE BURDEN 1 21 CFR section Number of respondents Number of disclosures per respondent Total annual disclosures Average burden per disclosure Total hours 50.25; elements of informed consent ........................... 2,520 40 100,800 0.5 ......................... (30 minutes) .......... 50,400 56.109(d); written statement about minimal risk re- search when documentation of informed consent is waived. 2,520 2 5,040 0.5 ......................... (30 minutes) .......... 2,520 56.109(e); written notification to approve or dis- approve research. 2,520 40 100,800 0.5 ......................... (30 minutes) .......... 50,400 56.109(g); IRB written statement about public disclo- sures to …"
+}

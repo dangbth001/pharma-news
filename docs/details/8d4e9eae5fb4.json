@@ -1,0 +1,60 @@
+{
+ "background_vi": "Theo Mục 503B và Mục 744K của Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm Hoa Kỳ (FD&C Act), các cơ sở gia công pha chế thuốc cho người (outsourcing facilities) có thể tự nguyện đăng ký với FDA và phải nộp các khoản phí liên quan. FDA đã đệ trình đề xuất gia hạn thủ tục thu thập thông tin này (OMB Control No. 0910-0776) lên Văn phòng Quản lý và Ngân sách (OMB) để xem xét và thông qua theo Đạo luật Giảm bớt Gánh nặng Giấy tờ năm 1995. Thông báo này được công bố nhằm lấy ý kiến rộng rãi của công chúng trước khi OMB phê duyệt gia hạn.",
+ "background_en": "Under sections 503B and 744K of the FD&C Act, facilities that compound human drugs may elect to register with the FDA as outsourcing facilities and are subject to associated fees. The FDA has submitted a proposed extension of this information collection (OMB Control Number 0910-0776) to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995. This notice solicits public comments on the proposed information collection before final clearance by OMB.",
+ "details_vi": [
+  "Theo quy định tại Mục 503B của Đạo luật FD&C, các cơ sở pha chế thuốc tự nguyện đăng ký làm cơ sở gia công phải thực hiện đăng ký hàng năm trong khoảng thời gian từ ngày 01 tháng 10 đến ngày 31 tháng 12.",
+  "Thông tin đăng ký bắt buộc bao gồm tên cơ sở, địa điểm kinh doanh, mã định danh cơ sở duy nhất (unique facility identifier), cùng thông tin liên hệ (email và số điện thoại) của đầu mối chịu trách nhiệm.",
+  "Cơ sở cũng phải khai báo cụ thể việc có dự định pha chế các thuốc nằm trong danh mục thiếu thuốc của FDA theo Mục 506E trong năm tiếp theo hay không, và có sử dụng nguyên liệu dược chất thô (bulk drug substances) để pha chế thuốc vô trùng hoặc không vô trùng hay không.",
+  "Cơ sở đã đăng ký phải nộp báo cáo danh mục sản phẩm thuốc khi đăng ký ban đầu và định kỳ hai lần mỗi năm vào tháng 6 và tháng 12 đối với các sản phẩm sản xuất trong khoảng thời gian 6 tháng trước đó, bằng định dạng dán nhãn sản phẩm có cấu trúc (SPL) qua cổng điện tử.",
+  "Nếu đáp ứng đầy đủ các yêu cầu của Mục 503B, thuốc pha chế tại cơ sở gia công sẽ được miễn trừ khỏi các yêu cầu phê duyệt thuốc mới theo Mục 505, yêu cầu về hướng dẫn sử dụng đầy đủ theo Mục 502(f)(1), và các yêu cầu về an ninh chuỗi cung ứng theo Mục 582 của Đạo luật FD&C.",
+  "Về chi phí, các cơ sở phải nộp phí cơ sở thường niên theo Mục 744K; cơ sở sẽ không được công nhận là đã đăng ký cho đến khi hoàn tất thanh toán phí cho năm tài chính tương ứng.",
+  "Doanh nghiệp nhỏ có thể nộp Đơn Form FDA 3908 trước ngày 30 tháng 4 của năm tài chính liền trước để xin giảm phí cơ sở hàng năm (ví dụ nộp trước 30/04/2026 cho năm tài chính FY 2027).",
+  "Các cơ sở cũng phải chịu phí tái kiểm tra nếu FDA phát hiện các vi phạm về tuân thủ trong đợt thanh tra trước đó và cần phải tiến hành tái thanh tra.",
+  "Trường hợp không đồng thuận với quyết định về phí của FDA, cơ sở có quyền yêu cầu xem xét lại nội bộ hoặc khiếu nại theo quy định tại 21 CFR 10.75 gửi tới Phòng Quản lý Phí người dùng (Division of User Fee Management).",
+  "FDA ước tính có khoảng 100 cơ sở nộp đăng ký SPL hàng năm (trung bình 4,5 giờ/lần), khoảng 90 cơ sở nộp phí thường niên, 8 cơ sở nộp đơn giảm phí doanh nghiệp nhỏ, và 12 cơ sở phải chịu phí tái thanh tra."
+ ],
+ "details_en": [
+  "Under section 503B of the FD&C Act, compounding facilities electing to register with the FDA as outsourcing facilities must complete an annual registration between October 1 and December 31.",
+  "Required registration information includes the facility's name, place of business, unique facility identifier, and contact person's email address and telephone number.",
+  "The facility must also indicate whether it intends to compound any drug appearing on the FDA shortage list under section 506E in the upcoming calendar year, and whether it compounds sterile or nonsterile drugs from bulk drug substances.",
+  "Registered facilities must submit drug product reports upon initial registration and biannually in June and December for products produced during the previous 6 months, using the Structured Product Labeling (SPL) electronic format unless a waiver is granted.",
+  "Compounded drugs from registered outsourcing facilities qualify for exemptions from FDA approval requirements under section 505, adequate directions for use under section 502(f)(1), and drug supply chain security requirements under section 582, provided section 503B criteria are met.",
+  "Under section 744K, establishments are assessed an annual establishment fee and will not be considered officially registered until full payment is remitted for the given fiscal year.",
+  "Eligible small businesses may request an annual fee reduction by submitting Form FDA 3908 by April 30 of the preceding fiscal year (e.g., by April 30, 2026, for FY 2027 fee reduction).",
+  "Facilities requiring reinspection due to noncompliance identified during an earlier inspection will incur reinspection fees to reimburse the Agency.",
+  "Disputes regarding fee determinations can be addressed through reconsideration requests and appeals pursuant to 21 CFR 10.75 submitted to the Division of User Fee Management.",
+  "The FDA estimates approximately 100 annual SPL registration submissions (4.5 hours each), 90 fee remissions, 8 small business fee reduction requests, and 12 reinspection fee assessments annually."
+ ],
+ "affected_vi": "Các cơ sở thực hiện gia công pha chế thuốc cho người (outsourcing facilities) theo Mục 503B tại Hoa Kỳ hoặc cung cấp vào thị trường Hoa Kỳ, bao gồm các doanh nghiệp nhỏ nộp hồ sơ xin giảm phí và các cơ sở thuộc diện bị tái kiểm tra.",
+ "affected_en": "Human drug compounding outsourcing facilities operating under section 503B in the U.S. or supplying the U.S. market, including small businesses requesting fee reductions and facilities subject to reinspections.",
+ "timeline": [
+  {
+   "date": "2026-08-31",
+   "event_vi": "FDA công bố thông báo 60 ngày trên Federal Register (91 FR 55857) lấy ý kiến về việc thu thập thông tin.",
+   "event_en": "FDA published a 60-day notice in the Federal Register (91 FR 55857) soliciting comments on the proposed information collection."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA công bố thông báo đệ trình hồ sơ lên OMB để xin phê duyệt gia hạn.",
+   "event_en": "FDA published the notice of submission to OMB for clearance."
+  },
+  {
+   "date": "2027-01-20",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp bằng văn bản gửi tới OMB.",
+   "event_en": "Deadline for submitting written comments to OMB."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp sản xuất hoặc gia công thuốc tại Việt Nam có định hướng đăng ký cơ sở pha chế 503B tại Mỹ cần lưu ý mốc thời gian nộp đăng ký SPL (từ 01/10 đến 31/12 hàng năm) và báo cáo sản phẩm định kỳ vào tháng 6 và tháng 12.",
+  "Cần lưu ý thời hạn nộp hồ sơ xin miễn giảm phí cho doanh nghiệp nhỏ (Form FDA 3908) trước ngày 30/4 của năm tài khóa trước đó để tối ưu hóa chi phí duy trì cơ sở.",
+  "Cơ sở cần duy trì tuân thủ nghiêm ngặt cGMP/tiêu chuẩn pha chế vì việc phát hiện vi phạm dẫn đến tái kiểm tra sẽ phát sinh thêm khoản phí tái thanh tra (reinspection fee).",
+  "Cán bộ đăng ký thuốc tại Việt Nam có thể tham khảo mô hình quản lý và phân loại cơ sở pha chế tập trung (outsourcing facility) của US-FDA khi nghiên cứu các mô hình bảo đảm nguồn cung thuốc thiếu và kiểm soát chất lượng thuốc pha chế."
+ ],
+ "implications_en": [
+  "Manufacturers or compounders considering registration under section 503B in the U.S. should monitor annual SPL registration windows (October 1 to December 31) and biannual drug reporting deadlines in June and December.",
+  "Entities seeking small business fee reductions must ensure timely submission of Form FDA 3908 by April 30 of the preceding fiscal year to minimize annual operating costs.",
+  "Facilities must maintain robust cGMP and quality compliance, as noncompliance triggering an FDA reinspection results in mandatory reinspection fee liability.",
+  "Vietnamese regulatory affairs professionals can reference FDA's 503B regulatory framework for insights into managing compounded medications and handling drug shortages."
+ ],
+ "source_excerpt": "Legal Status This site displays a prototype of a “Web 2.0” version of the daily Federal Register. It is not an official legal edition of the Federal Register, and does not replace the official print version or the official electronic version on GPO’s govinfo.gov. The documents posted on this site are XML renditions of published Federal Register documents. Each document posted on the site includes a link to the corresponding official PDF file on govinfo.gov. This prototype edition of the daily Federal Register on FederalRegister.gov will remain an unofficial informational resource until the Administrative Committee of the Federal Register (ACFR) issues a regulation granting it official legal status. For complete information about, and access to, our official publications and services, go to About the Federal Register on NARA's archives.gov. The OFR/GPO partnership is committed to presenting accurate and reliable regulatory information on FederalRegister.gov with the objective of establishing the XML-based Federal Register as an ACFR-sanctioned publication in the future. While every effort has been made to ensure that the material on FederalRegister.gov is accurately displayed, consistent with the official SGML-based PDF version on govinfo.gov, those relying on it for legal research should verify their results against an official edition of the Federal Register. Until the ACFR grants it official status, the XML rendition of the daily Federal Register on FederalRegister.gov does not provide legal notice to the public or judicial notice to the courts. Legal Status Notice Enter a search term or FR citation e.g. 88 FR 382 30 FR 7878 2024-13208 USDA 09/05/24 RULE 0503-AA39 SORN Choosing an item from full text search results will bring you to those results. Pressing enter in the search box will also bring you to search results. Choosing an item from suggestions will bring you directly to the content. Background and more details are available in the Search & Navigation guide. Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fees A Notice by the Food and Drug Administration on 12/21/2026 This document has a comment period that ends in 32 days. (01/20/2027) View Comment Instructions Thank you for taking the time to create a comment. Your input is important. Once you have filled in …"
+}

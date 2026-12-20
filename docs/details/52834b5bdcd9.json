@@ -1,0 +1,46 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) cùng Văn phòng Đổi mới Quy chế (RIO) đang triển khai đợt thu thập ý kiến về việc ứng dụng trí tuệ nhân tạo (AI) trong phát triển thuốc. Động thái này nhằm cụ thể hóa định hướng thiết lập 'regulatory sandbox' (mô hình thử nghiệm quy định) cho an toàn thuốc đã được công bố vào tháng 6/2026.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) and the Regulatory Innovation Office (RIO) have launched a call for evidence on the use of artificial intelligence (AI) in medicines development. This initiative aims to support the development of the 'Beyond ADMET: AI for medicines safety' regulatory sandbox, which was originally announced in June 2026.",
+ "details_vi": [
+  "Khảo sát tập trung vào tiềm năng của AI trong việc cải thiện đánh giá an toàn thuốc, đặc biệt là dự đoán ADMET (hấp thu, phân bố, chuyển hóa, thải trừ và độc tính).",
+  "MHRA mong muốn hiểu rõ cách thức các tổ chức hiện đang phát triển hoặc ứng dụng AI, cũng như những thách thức trong quá trình thẩm định, truy cập dữ liệu và các rào cản về quy định.",
+  "Dữ liệu thu thập sẽ là cơ sở để định hình cơ chế vận hành 'regulatory sandbox', hỗ trợ xây dựng lộ trình quy định trong tương lai và thiết lập các chương trình tương tác với giới nghiên cứu.",
+  "Đối tượng được mời gọi tham gia bao gồm các đơn vị tham gia vào toàn bộ chuỗi phát triển thuốc: độc chất học, nghiên cứu tiền lâm sàng và lâm sàng, khoa học đời sống, công nghệ sinh học và các công ty công nghệ AI.",
+  "Người tham gia không bắt buộc phải đang sử dụng AI trong thực tế mà có thể chia sẻ về các kế hoạch tương lai hoặc các nhu cầu chưa được đáp ứng trong lĩnh vực này."
+ ],
+ "details_en": [
+  "The survey focuses on AI's potential to improve medicines safety evaluation, particularly in predicting ADMET (absorption, distribution, metabolism, excretion, and toxicity) profiles.",
+  "MHRA aims to gain insights into how organizations are currently developing or utilizing AI, including identified challenges in model validation, data access, and regulatory considerations.",
+  "The findings will directly inform the development of the 'Beyond ADMET: AI for medicines safety' regulatory sandbox and guide future regulatory work and engagement with innovators.",
+  "The call for evidence targets organizations across the entire medicines development pathway, spanning toxicology, preclinical/clinical research, life sciences, biotechnology, and AI sectors.",
+  "Organizations are encouraged to provide input even if they are not currently using AI, as feedback on future plans and unmet needs is also highly valued."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, tổ chức nghiên cứu tiền lâm sàng/lâm sàng, công ty công nghệ sinh học và các nhà phát triển AI trong lĩnh vực y tế.",
+ "affected_en": "Pharmaceutical companies, preclinical and clinical research organizations, biotechnology firms, and AI developers within the health and life sciences sectors.",
+ "timeline": [
+  {
+   "date": "2026-06",
+   "event_vi": "Công bố kế hoạch xây dựng 'regulatory sandbox'.",
+   "event_en": "Announcement of the 'regulatory sandbox' initiative."
+  },
+  {
+   "date": "2026-09-22",
+   "event_vi": "Bắt đầu mở cổng thu thập ý kiến (call for evidence).",
+   "event_en": "Launch of the call for evidence."
+  },
+  {
+   "date": "2026-12-22",
+   "event_vi": "Hạn chót hoàn thành bảng câu hỏi khảo sát.",
+   "event_en": "Deadline for survey questionnaire submission."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị dược phẩm tại Việt Nam có định hướng phát triển AI nên theo dõi sát sao kết quả khảo sát này vì đây là tiền đề cho các hướng dẫn quốc tế (ICH) trong tương lai.",
+  "Việc hiểu cách MHRA xây dựng sandbox sẽ giúp các chuyên viên RA chuẩn bị hồ sơ hoặc tiếp cận các tiêu chuẩn mới khi ứng dụng dữ liệu AI vào hồ sơ đăng ký thuốc."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies in Vietnam with AI-driven research interests should monitor the survey outcomes, as these findings will likely influence future international guidelines (ICH).",
+  "Understanding the structure of the MHRA's sandbox will assist Regulatory Affairs professionals in preparing submissions and aligning with emerging global standards for AI-integrated drug development."
+ ],
+ "source_excerpt": "Open call for evidence Beyond ADMET: AI for medicines safety - survey From: Medicines and Healthcare products Regulatory Agency Published: 22 September 2026 Summary The MHRA and the Regulatory Innovation Office (RIO) invite organisations to share their views on the use of artificial intelligence (AI) in medicines development. This call for evidence closes at 5pm on 22 December 2026 Call for evidence description AI has the potential to improve medicines safety evaluation, including the prediction and assessment of a medicine’s absorption, distribution, metabolism, excretion and toxicity (ADMET), by integrating traditional preclinical data with clinical and real-world data which reflects the variability across populations, disease states and clinical conditions. This could provide new ways to predict how medicines behave in the body and perform in real-world settings, across different populations and clinical conditions, and help identify potential safety risks earlier. We are interested in understanding how organisations are currently using, developing or planning to use AI based approaches, as well as the barriers or challenges they face. This includes areas such as model development, validation, access to data, data sharing and regulatory considerations. The findings will inform the development of the ‘Beyond ADMET: AI for medicines safety’ regulatory sandbox, announced in June 2026 , and support future regulatory work in this area. They will also help shape future engagement with innovators and researchers, including workshops and other opportunities to explore key issues in more detail. Our request We welcome views from organisations involved across the medicines development pathway, including toxicology, preclinical and clinical research and testing, as well as life sciences, biotechnology, AI and other related sectors. Please share perspectives and experiences that are relevant to your organisation. Where possible, provide examples to help us understand current practice, challenges and priorities. You do not need to be using AI for medicines safety-related approaches today to respond. We are also interested in future plans and areas of unmet need. Survey deadline The deadline for completing the questionnaire is 11:59pm (UK time) Tuesday 22 December 2026. Survey link https://www.surveys.mhra.gov.uk/6a96d31d5f8f3771f000f83a Ways to respond Respond online Share this page The following links open in a new tab Share on Facebook (opens in new tab) Share on …"
+}

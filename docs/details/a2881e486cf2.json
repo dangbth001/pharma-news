@@ -1,0 +1,54 @@
+{
+ "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã thông báo trình lên Văn phòng Quản lý và Ngân sách (OMB) một đề xuất thu thập thông tin để gia hạn lệnh phê duyệt theo Đạo luật Giảm bớt Gánh nặng Giấy tờ năm 1995. Đề xuất này liên quan trực tiếp đến các quy định về bảo vệ đối tượng nghiên cứu là con người, sự đồng thuận sau khi được cung cấp thông tin (informed consent) và hoạt động của Hội đồng đánh giá thể chế (IRB) theo 21 CFR phần 50 và 56. Trước đó, FDA đã công bố thông báo lấy ý kiến trong 60 ngày vào ngày 29/09/2026 và nhận được một ý kiến đóng góp góp ý về ước tính gánh nặng hành chính.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) has announced that a proposed information collection has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995. This proposal directly relates to regulations concerning the protection of human subjects, informed consent, and institutional review board (IRB) responsibilities under 21 CFR parts 50 and 56. Previously, FDA published a 60-day comment notice on September 29, 2026, and received one comment regarding burden hour assumptions.",
+ "details_vi": [
+  "Văn bản thông báo về việc gia hạn hoạt động thu thập thông tin mang số hiệu OMB Control Number 0910-0130, áp dụng cho các quy định tại 21 CFR phần 50 (Bảo vệ đối tượng nghiên cứu là con người) và phần 56 (Hội đồng đánh giá thể chế).",
+  "Phạm vi áp dụng bao gồm tất cả các thử nghiệm lâm sàng do FDA quản lý theo mục 505(i) và 520(g) của Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm, cũng như các nghiên cứu hỗ trợ hồ sơ xin phép nghiên cứu hoặc tiếp thị sản phẩm.",
+  "Nội dung thu thập thông tin bao gồm các yêu cầu về tài liệu đồng thuận sau khi được cung cấp thông tin (informed consent) theo 21 CFR 50.25 và 50.27, ngoại lệ cho nghiên cứu khẩn cấp theo 21 CFR 50.24, và các ngoại lệ đối với trẻ em theo tiểu phần D.",
+  "Hoạt động của IRB theo 21 CFR phần 56 bao gồm việc duy trì hồ sơ, quy trình viết tay, biên bản cuộc họp, thành phần ủy ban và các hành động hành chính đối với việc không tuân thủ quy định hoặc đình chỉ nghiên cứu.",
+  "Đề xuất cũng ghi nhận gánh nặng hành chính từ việc yêu cầu cấp Giấy chứng nhận bảo mật thông tin (Certificates of Confidentiality - CoC) tùy ý theo Mục 2012 của Đạo luật 21st Century Cures Act và hướng dẫn tháng 11/2020 của FDA.",
+  "Ước tính gánh nặng báo cáo thường niên bao gồm các hoạt động đình chỉ/chấm dứt nghiên cứu (2.520 người trả lời), phản hồi hành động hành chính (7 người trả lời), phục hồi IRB (1 người trả lời) và xin cấp CoC tùy ý (28 người trả lời).",
+  "Ước tính gánh nặng lưu trữ hồ sơ thường niên bao gồm ngoại lệ đồng thuận nghiên cứu khẩn cấp (8 cơ sở), tài liệu đồng thuận (2.520 cơ sở với 100.800 bản ghi), và lưu trữ hồ sơ IRB theo 56.115 (2.520 cơ sở, trung bình 14,6 cuộc họp/năm, 40 giờ/cuộc họp).",
+  "Ước tính gánh nặng công bố bên thứ ba bao gồm các yếu tố đồng thuận thông tin (50.25) và tuyên bố bằng văn bản về rủi ro tối thiểu (56.109(d))."
+ ],
+ "details_en": [
+  "The notice announces the submission for extension of an information collection under OMB Control Number 0910-0130, covering regulations in 21 CFR part 50 (Protection of Human Subjects) and part 56 (Institutional Review Boards).",
+  "The regulations apply to all FDA-regulated clinical investigations under sections 505(i) and 520(g) of the Federal Food, Drug, and Cosmetic Act, as well as clinical investigations supporting research or marketing permit applications.",
+  "Information collection activities cover informed consent requirements under 21 CFR 50.25 and 50.27, exceptions from informed consent for emergency research under 21 CFR 50.24, and additional safeguards for children under subpart D.",
+  "IRB administrative activities under 21 CFR part 56 include recordkeeping of written procedures, proposals reviewed, committee membership, meeting minutes, actions taken, and administrative actions for noncompliance or suspension.",
+  "The information collection also accounts for burdens attributable to requesting discretionary Certificates of Confidentiality (CoC) pursuant to section 2012 of the 21st Century Cures Act and the November 2020 FDA guidance.",
+  "Estimated annual reporting burdens cover suspension or termination of research (2,520 respondents), responses to lesser administrative actions (7 respondents), IRB reinstatement (1 respondent), and discretionary CoC requests (28 respondents).",
+  "Estimated annual recordkeeping burdens cover emergency research consent exceptions (8 entities), documentation of informed consent (2,520 entities with 100,800 records), and IRB recordkeeping under 56.115 (2,520 entities meeting 14.6 times annually at 40 hours per meeting).",
+  "Estimated annual third-party disclosure burdens encompass elements of informed consent (50.25) and written statements about minimal risk (56.109(d))."
+ ],
+ "affected_vi": "Các Hội đồng đánh giá thể chế (IRB) xem xét và phê duyệt nghiên cứu lâm sàng do FDA quản lý, cùng các nhà nghiên cứu lâm sàng thực hiện việc lấy sự đồng thuận sau khi được cung cấp thông tin của đối tượng tham gia nghiên cứu.",
+ "affected_en": "Institutional Review Boards (IRBs) that review and approve FDA-regulated clinical investigations, and clinical investigators who obtain informed consent from human subjects prior to research participation.",
+ "timeline": [
+  {
+   "date": "2026-09-29",
+   "event_vi": "FDA công bố thông báo lấy ý kiến 60 ngày trên Federal Register về việc thu thập thông tin bảo vệ đối tượng con người và IRB.",
+   "event_en": "FDA published a 60-day comment notice in the Federal Register regarding the information collection for human subject protection and IRBs."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA thông báo chính thức nộp hồ sơ lên OMB để xem xét và phê duyệt theo Đạo luật Giảm bớt Gánh nặng Giấy tờ năm 1995.",
+   "event_en": "FDA announced the submission of the proposed information collection to OMB for review and clearance under the Paperwork Reduction Act of 1995."
+  },
+  {
+   "date": "2027-01-20",
+   "event_vi": "Hạn chót để công chúng và các bên liên quan gửi ý kiến đóng góp văn bản về hoạt động thu thập thông tin.",
+   "event_en": "Deadline for the public and stakeholders to submit written comments on the information collection."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các yêu cầu tuân thủ nghiêm ngặt về đồng thuận sau khi được cung cấp thông tin (informed consent) và hoạt động của IRB khi thực hiện thử nghiệm lâm sàng tham chiếu tiêu chuẩn FDA.",
+  "Lưu ý việc áp dụng công nghệ lưu trữ điện tử tuân thủ 21 CFR Part 11 đối với các tài liệu nghiên cứu và hồ sơ IRB.",
+  "Cập nhật các quy định liên quan đến Giấy chứng nhận bảo mật thông tin (CoC) khi tiến hành các nghiên cứu có thu thập thông tin nhạy cảm định danh."
+ ],
+ "implications_en": [
+  "Monitor strict compliance requirements regarding informed consent and IRB operations when conducting clinical trials referencing FDA standards.",
+  "Note the adoption of electronic recordkeeping technologies compliant with 21 CFR Part 11 for clinical study documents and IRB records.",
+  "Stay updated on requirements regarding Certificates of Confidentiality (CoC) when conducting studies involving the collection of identifiable sensitive information."
+ ],
+ "source_excerpt": "Legal Status This site displays a prototype of a “Web 2.0” version of the daily Federal Register. It is not an official legal edition of the Federal Register, and does not replace the official print version or the official electronic version on GPO’s govinfo.gov. The documents posted on this site are XML renditions of published Federal Register documents. Each document posted on the site includes a link to the corresponding official PDF file on govinfo.gov. This prototype edition of the daily Federal Register on FederalRegister.gov will remain an unofficial informational resource until the Administrative Committee of the Federal Register (ACFR) issues a regulation granting it official legal status. For complete information about, and access to, our official publications and services, go to About the Federal Register on NARA's archives.gov. The OFR/GPO partnership is committed to presenting accurate and reliable regulatory information on FederalRegister.gov with the objective of establishing the XML-based Federal Register as an ACFR-sanctioned publication in the future. While every effort has been made to ensure that the material on FederalRegister.gov is accurately displayed, consistent with the official SGML-based PDF version on govinfo.gov, those relying on it for legal research should verify their results against an official edition of the Federal Register. Until the ACFR grants it official status, the XML rendition of the daily Federal Register on FederalRegister.gov does not provide legal notice to the public or judicial notice to the courts. Legal Status Notice Enter a search term or FR citation e.g. 88 FR 382 30 FR 7878 2024-13208 USDA 09/05/24 RULE 0503-AA39 SORN Choosing an item from full text search results will bring you to those results. Pressing enter in the search box will also bring you to search results. Choosing an item from suggestions will bring you directly to the content. Background and more details are available in the Search & Navigation guide. You may be interested in this older document that published on 09/29/2026 with action 'Notice.' View Document Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards A Notice by the Food and Drug Administration on 12/21/2026 This document has a comment period that ends in 32 days. (01/20/2027) View Comment Instructions Thank you for taking the time to create a comment. Your …"
+}

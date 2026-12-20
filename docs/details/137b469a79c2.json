@@ -1,0 +1,42 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã tiến hành rà soát các hướng dẫn liên quan đến việc sử dụng màng lọc khi truyền dinh dưỡng ngoài đường tiêu hóa (Parenteral Nutrition - PN). Động thái này diễn ra sau các sự cố bất lợi, bao gồm cả một trường hợp thuyên tắc mạch dẫn đến tử vong, cũng như phát hiện ra sự thiếu nhất quán trong các khuyến nghị trước đây có thể gây ra biến động trong thực hành lâm sàng.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) undertook a review of guidance associated with filter use during parenteral nutrition (PN) administration. This follows adverse incidents, including a fatal embolism, and the identification of inconsistencies in previous recommendations that could lead to variability in clinical practice.",
+ "details_vi": [
+  "MHRA ra khuyến cáo bắt buộc sử dụng màng lọc tích hợp hoặc màng lọc rời khi truyền dung dịch dinh dưỡng ngoài đường tiêu hóa cho bệnh nhân ở mọi cơ sở chăm sóc.",
+  "Tất cả các dung dịch dinh dưỡng ngoài đường tiêu hóa phải được truyền qua màng lọc có kích thước lỗ không lớn hơn 1,2 µm.",
+  "Đối với dung dịch nước hoặc không chứa lipid, việc sử dụng màng lọc 0,2 µm được khuyến khích là thực hành tốt nhất khi có sẵn.",
+  "Màng lọc và dây truyền phải được thay thế theo mỗi bình đựng dịch mới, dựa trên hạn sử dụng của dịch truyền, chính sách kiểm soát nhiễm khuẩn tại cơ sở và hạn sử dụng của màng lọc.",
+  "Ưu tiên sử dụng các màng lọc được tích hợp sẵn trong bộ dây truyền, trong đó màng lọc rời là một giải pháp thay thế phù hợp nếu tuân thủ các hướng dẫn kiểm soát nhiễm khuẩn.",
+  "MHRA đã yêu cầu tất cả các nhà cung cấp sản phẩm dinh dưỡng ngoài đường tiêu hóa cập nhật thông tin sản phẩm để bao gồm các yêu cầu về màng lọc nhằm bảo vệ bệnh nhân khỏi tình trạng thuyên tắc khí hoặc các hạt tiểu phân."
+ ],
+ "details_en": [
+  "The MHRA advises healthcare professionals to use integrated or add-on filters during the administration of parenteral nutrition for patients in all care settings.",
+  "All parenteral nutrition solutions must be administered via a filter with a pore size no larger than 1.2µm.",
+  "Where available, it is good practice to administer aqueous or lipid-free parenteral nutrition solutions with a 0.2µm filter.",
+  "Filters and administration sets should be changed with each new parenteral nutrition container, based on the product shelf-life, local infection control policies, and filter shelf-life.",
+  "The use of filters integrated into administration sets is preferred, but add-on filters are a suitable alternative provided infection control guidelines are followed.",
+  "The MHRA has requested all parenteral nutrition product providers to align their product information to include filter requirements to protect patients from air emboli or particulate matter."
+ ],
+ "affected_vi": "Nhân viên y tế, bệnh nhân và người chăm sóc tại mọi cơ sở chăm sóc y tế (bao gồm cả chăm sóc tại nhà), cũng như các nhà cung cấp và nhà sản xuất sản phẩm dinh dưỡng ngoài đường tiêu hóa.",
+ "affected_en": "Healthcare professionals, patients, and caregivers across all care settings including home care, as well as providers and manufacturers of parenteral nutrition products.",
+ "timeline": [
+  {
+   "date": "2026-09-02",
+   "event_vi": "MHRA công bố bản tin Cập nhật An toàn Thuốc (Drug Safety Update) yêu cầu sử dụng màng lọc khi truyền dung dịch dinh dưỡng ngoài đường tiêu hóa.",
+   "event_en": "The MHRA published a Drug Safety Update requiring filters during the administration of parenteral nutrition."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát lại các hướng dẫn và quy trình thao tác chuẩn (SOP) tại cơ sở khám chữa bệnh về việc sử dụng màng lọc khi truyền dung dịch dinh dưỡng ngoài đường tiêu hóa.",
+  "Đảm bảo các nhà sản xuất và phân phối dịch truyền dinh dưỡng cập nhật thông tin hướng dẫn sử dụng và nhãn sản phẩm tuân thủ yêu cầu kích thước màng lọc.",
+  "Tăng cường đào tạo cho nhân viên y tế và bệnh nhân/người nhà bệnh nhân tự chăm sóc tại nhà về cách lắp đặt, sử dụng màng lọc và thay thế bộ dây truyền đúng quy định.",
+  "Theo dõi các phản ứng có hại hoặc sự cố liên quan đến truyền dịch để báo cáo qua hệ thống giám sát an toàn."
+ ],
+ "implications_en": [
+  "Review local clinical protocols and standard operating procedures (SOPs) regarding filter usage during parenteral nutrition administration.",
+  "Ensure manufacturers and distributors update product information and labelling to reflect specific filter size requirements.",
+  "Enhance training for healthcare professionals and home-care patients/caregivers on the correct setup, use, and replacement of filtered administration sets.",
+  "Monitor and report any suspected adverse reactions or incidents related to parenteral nutrition administration through appropriate safety reporting channels."
+ ],
+ "source_excerpt": "Filters should be used during the administration of Parenteral Nutrition for patients in all care settings Administration of parenteral nutrition without a filter has been associated with a number of adverse incidents including an embolism which resulted in a fatal outcome. From: Medicines and Healthcare products Regulatory Agency Published: 2 September 2026 Therapeutic area: Anaesthesia and intensive care , Cancer , Care home staff , Critical care and Emergency medicine Show 8 more General practice , General surgery , GI, hepatology and pancreatic disorders , Haematology and oncology , Nutrition and dietetics , Paediatrics and neonatology , Pain management and palliation , and Pharmacy Summary Administration of parenteral nutrition without a filter has been associated with a number of adverse incidents including an embolism which resulted in a fatal outcome. Healthcare professionals are advised to use integrated or add-on filters during the administration of parenteral nutrition for patients in all care settings. All parenteral nutrition solutions should be administered via a filter with a pore size no larger than 1.2μm. Where available, it is good practice to administer aqueous/lipid-free parenteral nutrition solutions with a 0.2μm filter. Advice for Healthcare Professionals: parenteral nutrition is used to provide nutrients directly into the bloodstream bypassing the patient’s digestive system administration of parenteral nutrition without a filter has been associated with adverse incidents, including an embolism which resulted in a fatal outcome ensure all parenteral nutrition solutions are administered using a filter with a pore size no larger than 1.2µm where the solution is aqueous/lipid free, it is good practice to use a filter with a pore size of 0.2µm during administration filters and administration sets should be changed with each new parenteral nutrition container, based on the parenteral nutrition shelf-life, local infection control policies, and filter shelf-life use of filters integrated into administration sets are preferred but add-on filters are a suitable alternative providing infection control guidelines are followed report suspected adverse reactions associated with parenteral nutrition on a Yellow Card Advice for Healthcare Professionals to Provide to Patients: parenteral nutrition is used to provide nutrients directly into the bloodstream while avoiding the digestive system it is usually administered by a healthcare professional but …"
+}

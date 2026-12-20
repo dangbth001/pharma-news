@@ -1,0 +1,55 @@
+{
+ "background_vi": "Thông báo này của FDA liên quan đến hoạt động thu thập thông tin theo Đạo luật Giảm bớt Gánh nặng Giấy tờ (PRA) đối với các Đơn xin mở rộng thời gian và phạm vi sử dụng (Time and Extent Applications - TEA) cho thuốc không kê đơn (OTC), thuộc mã kiểm soát OMB số 0910-0688. Quy định tại 21 CFR 330.14 và 330.15 cùng hướng dẫn tháng 9/2011 từng cho phép các thuốc OTC lưu hành sau năm 1972 hoặc chưa có kinh nghiệm lưu hành tại Mỹ được xem xét đưa vào hệ thống chuyên luận OTC nếu đáp ứng các tiêu chuẩn về thời gian và phạm vi. Tuy nhiên, Đạo luật CARES năm 2020 đã bổ sung Mục 505G vào Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act), cải tổ toàn diện quy trình rà soát và sửa đổi chuyên luận thuốc OTC.",
+ "background_en": "This notice announces that FDA has submitted a proposed information collection to OMB for review and clearance under the Paperwork Reduction Act of 1995 regarding Time and Extent Applications (TEAs) for nonprescription (OTC) drug products (OMB Control No. 0910-0688). Regulations in 21 CFR 330.14 and 330.15, supported by a September 2011 guidance, established criteria for evaluating OTC drugs introduced after 1972 or lacking U.S. marketing experience under the OTC monograph system. However, the Coronavirus Aid, Relief, and Economic Security Act (CARES Act) of 2020 added section 505G to the FD&C Act, fundamentally reforming the OTC monograph review process.",
+ "details_vi": [
+  "FDA thông báo trình OMB đề xuất gia hạn thủ tục thu thập thông tin số 0910-0688 liên quan đến các đơn TEA theo quy định tại 21 CFR 330.14 và 330.15.",
+  "Do Đạo luật CARES đã thiết lập các thủ tục pháp lý mới theo Mục 505G của Đạo luật FD&C để xử lý các thay đổi và bổ sung trong chuyên luận OTC, FDA dự kiến sẽ không còn hồ sơ nào nộp theo điều khoản 21 CFR 330.14.",
+  "Cơ quan này cho biết theo kế hoạch phù hợp với Mục 505G(k)(3) của Đạo luật FD&C, FDA sẽ bãi bỏ các quy định về TEA trong 21 CFR phần 330 và thu hồi văn bản hướng dẫn ban hành tháng 9/2011 có tiêu đề 'Time and Extent Applications for Nonprescription Drug Products'.",
+  "Khi các quy định và hướng dẫn trên chính thức bị bãi bỏ, FDA cũng sẽ tiến hành thủ tục hủy bỏ mã phê duyệt thu thập thông tin OMB số 0910-0688.",
+  "Trước đó, vào ngày 26/06/2026, FDA đã công bố thông báo lấy ý kiến 60 ngày trên Federal Register (91 FR 38724) nhưng không nhận được ý kiến đóng góp nào từ công chúng.",
+  "Trong đợt gia hạn mang tính chất tạm thời (placeholder) này, FDA vẫn ước tính tải lượng báo cáo tượng trưng là 1 cơ sở nộp đơn với tổng thời gian thực hiện ước tính là 1.112 giờ hàng năm cho toàn bộ các hoạt động giải trình dữ liệu an toàn, hiệu quả và trao đổi với cơ quan quản lý.",
+  "Ý kiến đóng góp bằng văn bản cho đợt rà soát của OMB được tiếp nhận đến hết ngày 20/01/2027 thông qua cổng reginfo.gov."
+ ],
+ "details_en": [
+  "FDA is announcing the submission of an information collection extension request to OMB under OMB Control Number 0910-0688, covering TEA submissions under 21 CFR 330.14 and 330.15.",
+  "Because the CARES Act established reformed procedures under section 505G of the FD&C Act for considering additions or changes to OTC monographs, FDA anticipates receiving zero new submissions under § 330.14.",
+  "Consistent with section 505G(k)(3) of the FD&C Act, FDA plans to withdraw the TEA regulations codified in 21 CFR part 330 and formally discontinue the related September 2011 guidance titled 'Time and Extent Applications for Nonprescription Drug Products'.",
+  "Once the regulations and guidance are withdrawn, the Agency will request the discontinuation of the information collection approval under OMB control number 0910-0688.",
+  "FDA previously published a 60-day notice requesting public comment on June 26, 2026 (91 FR 38724), for which no comments were received.",
+  "For administrative burden calculation purposes, FDA maintained a placeholder estimate of 1 respondent with an annual reporting burden of 1,112 hours across the submission of safety, effectiveness, compendial data, and agency correspondence.",
+  "Public comments and recommendations regarding this information collection must be submitted to OMB via reginfo.gov by January 20, 2027."
+ ],
+ "affected_vi": "Các đơn vị sản xuất, kinh doanh dược phẩm không kê đơn (OTC) có ý định bổ sung hoạt chất hoặc điều kiện sử dụng mới vào hệ thống chuyên luận OTC của Hoa Kỳ.",
+ "affected_en": "Manufacturers and sponsors of nonprescription (OTC) drug products seeking to introduce new active ingredients or conditions of use into the U.S. OTC monograph system.",
+ "timeline": [
+  {
+   "date": "2020-03-27",
+   "event_vi": "Đạo luật CARES được ban hành, bổ sung Mục 505G cải tổ cơ chế quản lý chuyên luận OTC.",
+   "event_en": "The CARES Act was signed into law, adding section 505G to reform the OTC monograph system."
+  },
+  {
+   "date": "2026-06-26",
+   "event_vi": "FDA công bố thông báo 60 ngày lấy ý kiến công chúng trên Federal Register (91 FR 38724).",
+   "event_en": "FDA published a 60-day notice in the Federal Register (91 FR 38724) soliciting public comments."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA đăng thông báo trình OMB và mở đợt lấy ý kiến 30 ngày trên Federal Register.",
+   "event_en": "FDA published the Federal Register notice submitting the collection to OMB and opening a comment window."
+  },
+  {
+   "date": "2027-01-20",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp cho đề xuất thu thập thông tin gửi OMB.",
+   "event_en": "Deadline for submitting written comments on the information collection to OMB."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp Việt Nam xuất khẩu hoặc có kế hoạch tiếp cận thị trường OTC Hoa Kỳ cần lưu ý thủ tục TEA theo 21 CFR 330.14 không còn được áp dụng; các đề xuất mới về hoạt chất hay chỉ định phải đi theo quy trình sửa đổi chuyên luận theo Mục 505G (cổng OTC Monographs@FDA).",
+  "Cần theo dõi thông báo chính thức tiếp theo của FDA về việc bãi bỏ quy chế 21 CFR phần 330 và việc hủy bỏ văn bản hướng dẫn TEA năm 2011 để cập nhật đúng căn cứ pháp lý trong hồ sơ kỹ thuật."
+ ],
+ "implications_en": [
+  "Sponsors and exporters aiming for the U.S. OTC market must note that the legacy TEA pathway under 21 CFR 330.14 is obsolete and being phased out in favor of the reformed OTC monograph order process under section 505G via the OTC Monographs@FDA portal.",
+  "Regulatory affairs teams should monitor upcoming FDA actions regarding the formal withdrawal of 21 CFR part 330 TEA provisions and the cancellation of the 2011 guidance to maintain accurate regulatory references."
+ ],
+ "source_excerpt": "Legal Status This site displays a prototype of a “Web 2.0” version of the daily Federal Register. It is not an official legal edition of the Federal Register, and does not replace the official print version or the official electronic version on GPO’s govinfo.gov. The documents posted on this site are XML renditions of published Federal Register documents. Each document posted on the site includes a link to the corresponding official PDF file on govinfo.gov. This prototype edition of the daily Federal Register on FederalRegister.gov will remain an unofficial informational resource until the Administrative Committee of the Federal Register (ACFR) issues a regulation granting it official legal status. For complete information about, and access to, our official publications and services, go to About the Federal Register on NARA's archives.gov. The OFR/GPO partnership is committed to presenting accurate and reliable regulatory information on FederalRegister.gov with the objective of establishing the XML-based Federal Register as an ACFR-sanctioned publication in the future. While every effort has been made to ensure that the material on FederalRegister.gov is accurately displayed, consistent with the official SGML-based PDF version on govinfo.gov, those relying on it for legal research should verify their results against an official edition of the Federal Register. Until the ACFR grants it official status, the XML rendition of the daily Federal Register on FederalRegister.gov does not provide legal notice to the public or judicial notice to the courts. Legal Status Notice Enter a search term or FR citation e.g. 88 FR 382 30 FR 7878 2024-13208 USDA 09/05/24 RULE 0503-AA39 SORN Choosing an item from full text search results will bring you to those results. Pressing enter in the search box will also bring you to search results. Choosing an item from suggestions will bring you directly to the content. Background and more details are available in the Search & Navigation guide. You may be interested in this older document that published on 06/26/2026 with action 'Notice.' View Document Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products A Notice by the Food and Drug Administration on 12/21/2026 This document has a comment period that ends in 32 days. (01/20/2027) View Comment Instructions Thank you for taking the time to create a comment. Your …"
+}

@@ -1,0 +1,54 @@
+{
+ "background_vi": "Vào tháng 8 năm 2007, FDA đã ban hành hướng dẫn xác định điều kiện đối với người hiến HCT/Ps, trong đó xác định nhiễm khuẩn huyết là một bệnh hoặc tác nhân truyền nhiễm liên quan (RCDAD) theo 21 CFR 1271.3(r)(2). Đến ngày 05/05/2025, FDA đã công bố bản dự thảo hướng dẫn chuyên biệt nhằm cập nhật các khuyến nghị phòng ngừa lây truyền bệnh liên quan đến nhiễm khuẩn huyết. Sau quá trình tiếp nhận và đánh giá ý kiến đóng góp từ các bên liên quan, FDA chính thức ban hành văn bản hướng dẫn hoàn chỉnh để thay thế các nội dung về nhiễm khuẩn huyết trong tài liệu năm 2007.",
+ "background_en": "In August 2007, FDA issued guidance on eligibility determination for donors of HCT/Ps, which classified sepsis as a relevant communicable disease agent or disease (RCDAD) pursuant to 21 CFR 1271.3(r)(2). On May 5, 2025, the Agency released a dedicated draft guidance to update recommendations on reducing the transmission risk of sepsis-associated pathogens. Following review of public feedback, FDA published this finalized guidance to supersede the sepsis portion of the 2007 document.",
+ "details_vi": [
+  "FDA ban hành hướng dẫn chính thức nhằm cung cấp cho các cơ sở sản xuất, thu thập HCT/Ps những tiêu chuẩn và khuyến nghị mới nhất trong việc sàng lọc và xác định tính đủ điều kiện của người hiến tặng.",
+  "Văn bản chính thức này thay thế hoàn toàn phần nội dung liên quan đến nhiễm khuẩn huyết trong hướng dẫn cũ tháng 8 năm 2007 có tiêu đề 'Eligibility Determination for Donors of Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)'.",
+  "FDA tái khẳng định vị thế của nhiễm khuẩn huyết là một RCDAD chiếu theo điều khoản 21 CFR 1271.3(r)(2), đồng thời duy trì việc kiểm soát chặt chẽ nguy cơ này trong chuỗi cung ứng mô và tế bào.",
+  "Một quy định cụ thể được làm rõ là trường hợp người hiến tặng có chẩn đoán nhiễm khuẩn huyết bằng văn bản chưa được giải quyết (unresolved) trong lần lưu trú gần nhất tại cơ sở y tế thì người đó phải bị coi là không đủ điều kiện hiến.",
+  "Trong bản chính thức, FDA đã tiếp thu phản hồi công chúng bằng cách loại bỏ các tiêu chí liên quan đến hội chứng đáp ứng viêm toàn thân (SIRS) do tính chất không đặc hiệu trong thực hành lâm sàng đối với người hiến tặng.",
+  "Cơ quan quản lý cũng đã lược bỏ ngôn từ mang tính chủ quan trong văn bản và điều chỉnh yêu cầu giao tiếp/xác nhận từ bác sĩ điều trị thành một bước tùy chọn thay vì bắt buộc.",
+  "Hướng dẫn bổ sung các thuật ngữ rõ ràng hơn và hướng dẫn về các phương pháp xét nghiệm vi sinh thường quy áp dụng tại bệnh viện/cơ sở y tế để phát hiện các mầm bệnh có thể dẫn đến nhiễm khuẩn huyết.",
+  "Các yêu cầu liên quan đến hồ sơ, lưu trữ dữ liệu, báo cáo biến cố bất lợi và phương pháp tại cơ sở HCT/Ps vẫn tuân thủ các phê duyệt thu thập thông tin theo OMB control number 0910-0543 quy định tại 21 CFR 1271."
+ ],
+ "details_en": [
+  "FDA issued this final guidance to equip establishments performing donor eligibility determinations with up-to-date recommendations to prevent transmission of sepsis-related infectious agents via HCT/Ps.",
+  "The finalized guidance completely supersedes the sepsis-related provisions previously set forth in the Agency's August 2007 guidance titled 'Eligibility Determination for Donors of Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps)'.",
+  "The Agency retains sepsis as a relevant communicable disease agent or disease (RCDAD) under 21 CFR 1271.3(r)(2), maintaining strict oversight of this risk factor across the tissue and cell supply chain.",
+  "FDA clarified that prospective donors with a documented, unresolved diagnosis of sepsis from their most recent healthcare facility stay must be determined ineligible for donation.",
+  "In response to docket comments, FDA removed systemic inflammatory response syndrome (SIRS) criteria, which were viewed as non-specific for screening tissue and cell donors.",
+  "Subjective wording was excised throughout the text, and direct communication with a donor's attending physician was modified from an expectation to an optional measure.",
+  "The guidance incorporates refined terminology along with practical guidance on routine healthcare testing methods that may detect pathogens capable of causing sepsis.",
+  "Information collection requirements covering recordkeeping, donor testing, screening, and adverse action reporting continue under OMB Control Number 0910-0543 pursuant to 21 CFR part 1271."
+ ],
+ "affected_vi": "Các cơ sở thu thập, xử lý, lưu trữ, phân phối và đánh giá tính đủ điều kiện của người hiến tặng tế bào, mô và các sản phẩm từ mô, tế bào người (HCT/Ps).",
+ "affected_en": "Establishments responsible for donor eligibility determination, recovery, screening, testing, processing, and distribution of human cells, tissues, and cellular and tissue-based products (HCT/Ps).",
+ "timeline": [
+  {
+   "date": "2007-08",
+   "event_vi": "FDA ban hành hướng dẫn xác định điều kiện người hiến HCT/Ps, lần đầu xác định sepsis là RCDAD.",
+   "event_en": "FDA issued guidance on HCT/P donor eligibility determination, classifying sepsis as an RCDAD."
+  },
+  {
+   "date": "2025-05-05",
+   "event_vi": "FDA phát hành dự thảo hướng dẫn về giảm thiểu nguy cơ lây truyền tác nhân liên quan nhiễm khuẩn huyết qua HCT/Ps.",
+   "event_en": "FDA released the draft guidance on reducing risk of transmission of sepsis-associated disease agents by HCT/Ps."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA công bố thông báo ban hành hướng dẫn chính thức trên Federal Register.",
+   "event_en": "FDA published the notice of availability for the final guidance in the Federal Register."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp hoạt động trong lĩnh vực HCT/Ps hoặc liệu pháp tế bào nhập khẩu từ Mỹ cần rà soát lại quy trình chuẩn (SOP) sàng lọc bệnh sử người hiến, loại bỏ tiêu chí SIRS và cập nhật tiêu chí loại trừ đối với chẩn đoán sepsis chưa giải quyết.",
+  "Cần kiểm tra sự phù hợp của các xét nghiệm vi sinh thường quy tại cơ sở y tế theo các hướng dẫn mới của FDA để đối chiếu hồ sơ người hiến.",
+  "Chuyên viên đăng ký và chất lượng cần theo dõi cập nhật hồ sơ kỹ thuật (CMC/Donor Eligibility dossier) đối với các chế phẩm sinh học nguồn gốc tế bào mô khi làm việc với các đối tác chuyển giao công nghệ từ Hoa Kỳ."
+ ],
+ "implications_en": [
+  "Establishments handling HCT/Ps or cell-based therapies imported from or registered in the US should revise donor screening SOPs, removing SIRS criteria and adopting the explicit exclusion of unresolved sepsis.",
+  "Regulatory and quality teams should evaluate routine hospital microbiological test records against FDA's updated recommendations during donor chart reviews.",
+  "Regulatory affairs professionals should ensure that technical dossiers (CMC/Donor Eligibility) for cellular therapies reflect these finalized donor qualification standards."
+ ],
+ "source_excerpt": "84145 Federal Register / Vol. 91, No. 243 / Monday, December 21, 2026 / Notices drug products that have been discontinued from marketing for reasons other than safety or effectiveness. ANDAs that refer to these drug products may be approved by the Agency as long as they meet all other legal and regulatory requirements for the approval of ANDAs. If FDA determines that labeling for these drug products should be revised to meet current standards, the Agency will advise ANDA applicants to submit such labeling. Grace R. Graham, Deputy Commissioner for Policy, Legislation, and International Affairs. [FR Doc. 2026–25923 Filed 12–18–26; 8:45 am] BILLING CODE 4164–01–P DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration [Docket No. FDA–2024–D–3067] Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability AGENCY: Food and Drug Administration, HHS. ACTION: Notice of availability. SUMMARY: The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled ‘‘Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).’’ FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by HCT/Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025. DATES: The announcement of the guidance is published in the Federal Register on December 21, 2026. ADDRESSES: You may submit either electronic or written comments on Agency guidances at any time as follows: Electronic Submissions Submit electronic comments in the following way: • Federal eRulemaking Portal: https://www.regulations.gov. Follow the instructions for submitting comments. Comments submitted electronically, including attachments, to https:// www.regulations.gov will be posted to the docket unchanged. Because your comment will be made public, you are solely responsible for ensuring that your comment does not include any confidential information that you or a third party may not wish to be posted, such as medical information, your or anyone else’s Social Security number, or confidential business information, such as a manufacturing …"
+}
