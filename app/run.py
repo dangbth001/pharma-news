@@ -155,7 +155,8 @@ def main():
         # Bài chi tiết: ưu tiên tin trong 60 ngày gần nhất, quan trọng trước, mới trước.
         recent = (datetime.now(timezone.utc) - timedelta(days=60)).date().isoformat()
         deep_q = [it for it in items if it.get("ai") and not it.get("deep") and it.get("deep_tried", 0) < 2
-                  and it.get("relevant", True) and (it.get("published") or it["first_seen"][:10]) >= recent]
+                  and it.get("relevant", True) and it.get("is_primary", True)
+                  and (it.get("published") or it["first_seen"][:10]) >= recent]
         deep_q.sort(key=lambda x: (x.get("published") or x["first_seen"][:10]), reverse=True)
         deep_q.sort(key=lambda x: x.get("importance") or 1, reverse=True)
         ai_report = summarize(pending, provider, deep_q)
@@ -164,7 +165,7 @@ def main():
 
     items = [it for it in items if it.get("relevant", True)
              and len(it["title"]) >= 12 and not re.match(r"(?i)^(documents|view all)", it["title"])]
-    assign_clusters(items)
+    assign_clusters(items, removed)
     items.sort(key=lambda x: (x.get("published") or x["first_seen"][:10], x["first_seen"]), reverse=True)
 
     status.update(report)
