@@ -1,0 +1,50 @@
+{
+ "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành Cảnh báo Sản phẩm Y tế Số 3/2024 sau khi phát hiện một lô sản phẩm giả mạo nhãn hiệu Oxymorphone Hydrochloride 40mg tại Phần Lan vào tháng 7/2024. Cơ quan Dược phẩm Phần Lan (FIMEA) là đơn vị đã báo cáo sự việc này cho WHO sau khi phát hiện sản phẩm trong chuỗi cung ứng không được quản lý.",
+ "background_en": "The World Health Organization (WHO) issued Medical Product Alert N°3/2024 following the detection of a batch of falsified Oxymorphone Hydrochloride 40mg in Finland in July 2024. The Finnish Medicines Agency (FIMEA) reported this finding to WHO after the product was detected within the unregulated supply chain.",
+ "details_vi": [
+  "Sản phẩm bị làm giả là Oxymorphone Hydrochloride 40mg, vốn là một loại thuốc giảm đau thuộc nhóm opioid bán tổng hợp dùng để điều trị đau từ trung bình đến nặng.",
+  "Kết quả kiểm nghiệm phòng thí nghiệm cho thấy các viên thuốc bị làm giả không chứa hoạt chất đúng nhãn mà chứa chất metonitazene, một loại chất dạng thuốc phiện tổng hợp cực mạnh không có công dụng y tế được công nhận chính thức.",
+  "Metonitazene là chất nằm dưới sự kiểm soát quốc tế theo danh mục Schedule I theo khuyến nghị của Ủy ban Chuyên gia WHO về Sự phụ thuộc vào Thuốc năm 2021, có nguy cơ gây suy hô hấp, an thần nặng, nghiện và tử vong do quá liều ngay cả với liều nhỏ.",
+  "Sản phẩm giả mạo cố ý mạo danh sản phẩm của công ty AUROLIFE PHARMA LLC. Nhà sản xuất chính hãng đã xác nhận họ không sản xuất lô sản phẩm này.",
+  "Đặc điểm nhận diện sản phẩm giả bao gồm: nhãn trên chai không có mã vạch, hàm lượng ghi trên nhãn là 40mg trong khi sản phẩm thật của hãng AUROLIFE PHARMA chỉ có hàm lượng 5mg và 10mg.",
+  "Viên thuốc giả không có các chữ cái hoặc số dập nổi trên bề mặt và nhãn sản phẩm thiếu Mã thuốc quốc gia Hoa Kỳ (National Drug Code)."
+ ],
+ "details_en": [
+  "The falsified product is Oxymorphone Hydrochloride 40mg, a semi-synthetic opioid pain medication used to treat moderate to severe pain.",
+  "Laboratory analysis revealed that the falsified tablets did not contain the labeled active ingredient but instead contained metonitazene, a potent synthetic opioid drug with no officially recognized therapeutic use.",
+  "Metonitazene is under international control as a Schedule I narcotic drug following recommendations by the WHO Expert Committee on Drug Dependence in 2021, carrying risks of respiratory depression, severe sedation, addiction, and fatal overdose even at small doses.",
+  "The falsified product deliberately misrepresents products marketed by AUROLIFE PHARMA LLC., who confirmed they did not manufacture the questioned batch.",
+  "Identifying features of the falsified version include a label without a barcode on the bottle, and a declared strength of 40mg while genuine AUROLIFE PHARMA Oxymorphone Hydrochloride is only available in 5mg and 10mg doses.",
+  "The falsified tablets lack embossed letters or numbers, and the product label is missing the United States National Drug Code."
+ ],
+ "affected_vi": "Đối tượng chịu tác động bao gồm các cơ quan quản lý quốc gia, chuyên gia y tế, chuỗi cung ứng dược phẩm và bệnh nhân có nguy cơ tiếp xúc với thuốc giả mạo tại các thị trường không được quản lý.",
+ "affected_en": "The affected parties include national regulatory authorities, healthcare professionals, pharmaceutical supply chains, and patients at risk of exposure to falsified products within unregulated markets.",
+ "timeline": [
+  {
+   "date": "2021",
+   "event_vi": "Metonitazene được đưa vào diện kiểm soát quốc tế như một chất ma túy thuộc Danh mục I theo khuyến nghị của Ủy ban Chuyên gia WHO.",
+   "event_en": "Metonitazene was placed under international control as a Schedule I narcotic drug following recommendations of the WHO Expert Committee on Drug Dependence."
+  },
+  {
+   "date": "2024-07",
+   "event_vi": "Cơ quan Dược phẩm Phần Lan (FIMEA) phát hiện sản phẩm giả mạo trong chuỗi cung ứng không được quản lý và báo cáo cho WHO.",
+   "event_en": "The Finnish Medicines Agency (FIMEA) detected the falsified product in the unregulated supply chain and reported it to WHO."
+  },
+  {
+   "date": "2024-08-05",
+   "event_vi": "WHO chính thức phát hành Cảnh báo Sản phẩm Y tế Số 3/2024.",
+   "event_en": "WHO officially issued Medical Product Alert N°3/2024."
+  }
+ ],
+ "implications_vi": [
+  "Các cơ quan quản lý và nhà thuốc tại Việt Nam cần tăng cường giám sát chuỗi cung ứng dược phẩm, đặc biệt là các nguồn cung không chính thống hoặc thị trường trôi nổi.",
+  "Cán bộ y tế cần lưu ý báo cáo ngay các trường hợp gặp tác dụng bất lợi hoặc nghi ngờ thuốc giả cho cơ quan quản lý dược.",
+  "Doanh nghiệp nhập khẩu và phân phối cần kiểm tra kỹ tính toàn vẹn của chuỗi cung ứng và các đặc điểm nhận dạng của nhà sản xuất gốc đối với các thuốc chứa opioid."
+ ],
+ "implications_en": [
+  "Regulatory authorities and pharmacies in Vietnam should increase surveillance of pharmaceutical supply chains, particularly informal or unregulated markets.",
+  "Healthcare professionals should remain vigilant to report any adverse events or suspected falsified products to national regulatory authorities.",
+  "Importers and distributors should thoroughly verify supply chain integrity and original manufacturer packaging features for opioid-containing products."
+ ],
+ "source_excerpt": "Alert Summary This WHO Medical Product Alert refers to one batch of falsified Oxymorphone Hydrochloride 40mg. The falsified product was detected in the unregulated supply chain in Finland and reported to WHO in July 2024 by the Finnish Medicines Agency (FIMEA). Oxymorphone Hydrochloride is a semi-synthetic opioid used to treat moderate to severe pain. Laboratory analysis of samples of the falsified product, however, found that the tablets contained metonitazene instead. Metonitazene is a potent psychoactive synthetic opioid drug, with no officially recognized or authorized medicinal or therapeutic use. It is under international control as a Schedule I narcotic drug following recommendations of the WHO Expert Committee on Drug Dependance in 2021. Small doses can result in serious adverse effects such as respiratory depression, severe sedation, addiction, and an overdose may be fatal. How to identify this falsified product This product is confirmed as falsified because it deliberately misrepresents its identity, composition, and source. The falsified product imitates Oxymorphone Hydrochloride marketed by AUROLIFE PHARMA LLC., who have confirmed that the product, subject of this Alert, is falsified and was not produced by their company. To identify this falsified product check for the following: The falsified version label does not have a barcode on the bottle. The falsified version is labelled 40mg. AUROLIFE PHARMA Oxymorphone Hydrochloride is only available as 5mg and 10mg doses. The falsified versions of the tablets lack embossed letters/numbers. The falsified product’s label is missing the National Drug Code of the United States of America. Please refer to the Annex of this Alert for full details of the falsified product. Risks This falsified product may have been intentionally designed to mimic products authorized by the U.S. Food and Drug Administration and marketed by AUROLIFE PHARMA LLC as Oxymorphone Hydrochloride. However, it contains undeclared metonitazene, which poses a significant risk to users due to the high likelihood of adverse events, even in small doses. Metonitazene produces effects similar to other opioids. Its high potency carries a high risk of overdose and death. Use of this falsified product may be life-threatening. Advice to healthcare professionals, regulatory authorities and the public Healthcare professionals should report any incident of adverse effects, lack of expected effects or suspected falsification to the National …"
+}

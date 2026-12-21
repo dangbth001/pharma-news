@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T09:19:29+00:00",
-  "new_this_run": 3,
-  "total": 579,
+  "updated_at": "2026-12-21T01:23:22+00:00",
+  "new_this_run": 2,
+  "total": 563,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,208 +176,208 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:51+00:00"
    },
    "federal-register": {
     "ok": true,
     "found": 18,
     "new": 0,
-    "at": "2026-12-20T08:55:23+00:00"
+    "at": "2026-12-21T01:11:52+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:52+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 15,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-20T08:55:24+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-20T08:55:25+00:00"
+    "at": "2026-12-21T01:11:53+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-20T08:55:27+00:00"
+    "at": "2026-12-21T01:11:57+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-20T08:55:28+00:00"
+    "at": "2026-12-21T01:11:59+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-20T08:55:28+00:00"
+    "at": "2026-12-21T01:11:59+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-20T08:55:28+00:00"
+    "at": "2026-12-21T01:12:01+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-20T08:55:28+00:00"
+    "at": "2026-12-21T01:12:01+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
     "new": 2,
-    "at": "2026-12-20T08:55:31+00:00"
+    "at": "2026-12-21T01:12:04+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-20T08:55:32+00:00"
+    "at": "2026-12-21T01:12:05+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
     "new": 0,
-    "at": "2026-12-20T08:55:33+00:00"
+    "at": "2026-12-21T01:12:05+00:00"
    },
    "_ai": {
     "provider": "gemini",
     "done": 50,
     "detailed": 0,
-    "deep": 10,
+    "deep": 11,
     "errors": [],
-    "pending_after": 103,
-    "at": "2026-12-20T09:19:29+00:00"
+    "pending_after": 55,
+    "at": "2026-12-21T01:23:22+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-20T08:55:25+00:00"
+    "at": "2026-12-21T01:11:54+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-20T08:55:26+00:00"
+    "at": "2026-12-21T01:11:55+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-20T08:55:26+00:00"
+    "at": "2026-12-21T01:11:55+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-20T08:55:26+00:00"
+    "at": "2026-12-21T01:11:55+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 3,
-    "at": "2026-12-20T08:55:32+00:00"
+    "new": 2,
+    "at": "2026-12-21T01:12:04+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:29+00:00"
+    "at": "2026-12-21T01:12:01+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:29+00:00"
+    "at": "2026-12-21T01:12:02+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-20T08:55:29+00:00"
+    "at": "2026-12-21T01:12:02+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-20T08:55:29+00:00"
+    "at": "2026-12-21T01:12:02+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-20T08:55:30+00:00"
+    "at": "2026-12-21T01:12:02+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 67,
     "new": 0,
-    "at": "2026-12-20T08:55:31+00:00"
+    "at": "2026-12-21T01:12:03+00:00"
    }
   }
  },
@@ -671,6 +671,39 @@
    "cluster_id": "a2881e486cf2",
    "is_primary": true,
    "has_deep": true
+  },
+  {
+   "id": "b449d4d8194d",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-21T01:12:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb29ZTkJrbEtlSEg5emF4TzVrSndjYkNNS1dTOXRxTkYzdkpEQjBhdVlCbS1UWTJTbUw3SXJndzBTdzBPZnBtVExSZmFZNnhxZHdabm5RNnVTMUdUNXJMSGRZQmFXckQ2a2pua0txRkhtRFh3aHo2OEkzS3BKcmlWOWk3dnlxQ1ZxWWNfSzl0NHJrSzgyMy1oam8wamZEUXlJbF9MeHg5c1dMRGJ3YURHX1ptVUJkQQ?oc=5",
+   "title": "Dược Trung ương 3: Nhiều lần bị xử phạt, dấu hỏi về trách nhiệm quản trị",
+   "published": "2026-12-19",
+   "excerpt": "Nguồn: https://thuongtruong.com.vn",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Phản ánh báo chí về các lần xử phạt hành chính đối với Dược Trung ương 3",
+   "title_en": "Press Report on Regulatory Penalties Issued to Central Pharmaceutical JSC No. 3",
+   "summary_vi": "Báo chí phản ánh tình trạng Công ty Cổ phần Dược phẩm Trung ương 3 nhiều lần bị cơ quan chức năng xử phạt, đặt ra các câu hỏi về trách nhiệm quản trị doanh nghiệp. Tin tức này mang tính chất báo chí phản ánh, không phải quyết định xử phạt hay thông báo nghiệp vụ trực tiếp từ cơ quan quản lý.",
+   "summary_en": "Media reports highlight multiple administrative penalties imposed on Central Pharmaceutical JSC No. 3 and question corporate governance accountability. This is a press reflection rather than an official regulatory circular.",
+   "key_points_vi": [
+    "Báo chí phản ánh việc Dược Trung ương 3 nhiều lần bị xử phạt",
+    "Nêu vấn đề trách nhiệm quản trị trong sản xuất kinh doanh dược phẩm"
+   ],
+   "key_points_en": [
+    "Press report detailing repeated penalties against Central Pharmaceutical JSC No. 3",
+    "Highlights corporate governance concerns in pharmaceutical operations"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "b449d4d8194d",
+   "is_primary": true
   },
   {
    "id": "e59215df66c5",
@@ -20109,13 +20142,30 @@
    "published": "2025-04-23",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "76770d9816ba",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cảnh báo thuốc giả HEALMOXY (Amoxicillin) viên nang 500mg tại Cameroon và CH Trung Phi",
+   "title_en": "WHO Medical Product Alert N°2/2025: Falsified HEALMOXY (Amoxicillin) Capsules 500mg",
+   "summary_vi": "WHO phát cảnh báo về 4 lô thuốc giả viên nang HEALMOXY 500mg được phát hiện tại Cameroon và Cộng hòa Trung Phi vào tháng 3/2025. Kết quả kiểm nghiệm cho thấy sản phẩm không chứa hoạt chất amoxicillin và có sai lệch về định dạng ngày sản xuất/hạn dùng. WHO khuyến cáo tăng cường giám sát chuỗi cung ứng và không sử dụng các lô thuốc này.",
+   "summary_en": "WHO has issued Medical Product Alert N°2/2025 concerning four batches of falsified HEALMOXY Capsules 500mg identified in Cameroon and the Central African Republic. Laboratory analysis revealed the capsules contained no amoxicillin. WHO advises increased vigilance across supply chains and immediate discontinuation of use.",
+   "key_points_vi": [
+    "Phát hiện 4 lô HEALMOXY 500mg giả tại Cameroon và Cộng hòa Trung Phi",
+    "Kiểm nghiệm xác định sản phẩm hoàn toàn không chứa amoxicillin",
+    "Ngày sản xuất và hạn dùng in sai định dạng 8 chữ số (ngày/tháng/năm)"
+   ],
+   "key_points_en": [
+    "Four falsified batches of HEALMOXY 500mg detected in Cameroon and Central African Republic",
+    "Laboratory analysis confirmed complete absence of amoxicillin",
+    "Manufacture and expiry dates display an inconsistent 8-digit format (DD/MM/YYYY)"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "39eaae404195",
@@ -20127,33 +20177,31 @@
    "title": "Volume 39, Number 1",
    "published": "2025-04-16",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "39eaae404195",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "dd1f6eb7ea1d",
-   "source_id": "who-product-alerts",
-   "agency": "WHO",
-   "source_name": "WHO Medical Product Alerts",
-   "first_seen": "2026-12-13T15:22:11+00:00",
-   "url": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1",
-   "title": "31 March 2025 Medical product alert WHO information notice for users of malaria IVDs 2025/1",
-   "published": "2025-03-31",
-   "excerpt": "",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "dd1f6eb7ea1d",
+   "ai": true,
+   "cluster_id": "39eaae404195",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 39, Số 1 năm 2025: Dự thảo chuyên luận và hướng dẫn kỹ thuật",
+   "title_en": "WHO Drug Information Volume 39, Number 1 (2025): Draft Monographs and Technical Guidance",
+   "summary_vi": "Tập san WHO Drug Information phát hành số 1 năm 2025 bao gồm các tài liệu tham vấn kỹ thuật cho hoạt chất Aminosalicylate natri, viên nén Ethambutol dihydrochloride, hướng dẫn xây dựng công thức thuốc cho trẻ em và sản xuất liên tục (continuous manufacturing). Ấn phẩm cũng công bố danh mục tên chung quốc tế chính thức Danh sách khuyến nghị INN số 93.",
+   "summary_en": "WHO Drug Information Volume 39, Number 1 includes consultation documents for Aminosalicylate sodium, Ethambutol dihydrochloride tablets, formulation of paediatric medicines, and continuous manufacturing. It also features Recommended INN List No. 93.",
+   "key_points_vi": [
+    "Dự thảo chuyên luận: Aminosalicylate sodium dihydrate, viên giải phóng muộn aminosalicylate, viên ethambutol",
+    "Tài liệu tham vấn: Điểm cần lưu ý về công thức thuốc nhi khoa và sản xuất liên tục (continuous manufacturing)",
+    "Công bố danh mục INN khuyến nghị số 93 (Recommended INN List No. 93)"
+   ],
+   "key_points_en": [
+    "Draft monographs for Aminosalicylate sodium and Ethambutol dihydrochloride tablets",
+    "Points to consider on paediatric formulation and continuous pharmaceutical manufacturing",
+    "Publication of Recommended INN List No. 93"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "80edabc08271",
@@ -20166,32 +20214,30 @@
    "published": "2025-03-12",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "80edabc08271",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "dc1bf8d0b5f3",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFhJalRzTEt5QVBwSXhJZVd4NE96SkZ4UF9BVHVUYlc2am9uNzNTZzNWaTJzSXhjWkNnVTRyVnRmX0tvbnduM2Q4Z3NiNEZEdnpUa216Sm0yWllPbFpNMVFDZXZfXzBaMkgtcHJTVHNFRVZFX3NvMHlsRTNkWE9iRXdFN3lJaUZHcm9lYzBHVVoxMUdCTnU2MVljUQ?oc=5",
-   "title": "SAP - Validation and GMP Compliance - Live Online Training - GMP-Compliance.org",
-   "published": "2025-02-19",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "dc1bf8d0b5f3",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cảnh báo thuốc giả OXYCONTIN 80mg nhiễm opioid tổng hợp nitazene cực mạnh",
+   "title_en": "WHO Medical Product Alert N°1/2025: Falsified (Contaminated) OXYCONTIN 80mg",
+   "summary_vi": "WHO phát cảnh báo về một lô thuốc giả OXYCONTIN 80mg (oxycodone hydrochloride) nhái nhãn mác của hãng MUNDIPHARMA tại Thụy Sĩ. Kết quả kiểm nghiệm cho thấy viên thuốc không chứa oxycodone mà chứa dẫn xuất nitazene - nhóm opioid tổng hợp có hiệu lực cực mạnh cao hơn hàng trăm lần oxycodone, gây nguy cơ quá liều và tử vong rất cao.",
+   "summary_en": "WHO Medical Product Alert N°1/2025 alerts on a batch of falsified OXYCONTIN 80mg detected in Switzerland imitating genuine Mundipharma Polish market stock. Testing showed zero oxycodone; instead, tablets contained nitazene derivatives, a class of potent synthetic opioids carrying an extreme risk of lethal overdose.",
+   "key_points_vi": [
+    "Thuốc giả nhái OXYCONTIN 80mg của Mundipharma lưu hành tại thị trường không chính thức ở Thụy Sĩ",
+    "Không chứa oxycodone, bị pha trộn dẫn chất nitazene có độc tính và nguy cơ quá liều tử vong đặc biệt cao",
+    "Sai khác bao bì: vị trí số lô và hạn dùng in ở mặt trước vỉ thay vì mặt sau như thuốc thật"
+   ],
+   "key_points_en": [
+    "Falsified product imitates Mundipharma OXYCONTIN 80mg in the Swiss unregulated market",
+    "Contains potent synthetic nitazene compounds instead of oxycodone, posing fatal overdose risks",
+    "Packaging discrepancy: batch and expiry date are printed on the front of the blister rather than the back"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "9594c333d61e",
@@ -20203,33 +20249,31 @@
    "title": "Volume 38, Number 4",
    "published": "2025-02-14",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9594c333d61e",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "d4ff8269c9e4",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fQ2NCZWdrWHpLRG9pdGtHck5aeGdRZDYyR0RJTDlvNEdoRUYycjVkZmtuRnVmaGtwejM4aWt3U1R4b3ptelE?oc=5",
-   "title": "Welcome to the European GDP Association",
-   "published": "2025-01-09",
-   "excerpt": "Nguồn: https://gdp.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "d4ff8269c9e4",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 38, Số 4: Báo cáo hội nghị ICDRA và chuyên luận Biowaiver BCS",
+   "title_en": "WHO Drug Information Volume 38, Number 4: ICDRA Proceedings and BCS-Based Biowaiver Monograph",
+   "summary_vi": "Ấn phẩm tập san WHO Drug Information công bố kỷ yếu hội nghị ICDRA lần thứ 19, chuyên luận miễn thử tương đương sinh học (biowaiver) dựa trên BCS cho Hydrochlorothiazide và kết quả đánh giá thử nghiệm hiệu lực huyết thanh học vaccine ho gà toàn tế bào. Tập san kèm theo phân loại mã ATC/DDD và danh sách tên chung quốc tế đề xuất Proposed INN List 132.",
+   "summary_en": "WHO Drug Information Volume 38, Number 4 includes proceedings of the 19th ICDRA, a BCS-based biowaiver monograph for hydrochlorothiazide, and evaluation of pertussis vaccine potency testing. The issue also provides ATC/DDD classifications and Proposed INN List No. 132.",
+   "key_points_vi": [
+    "Công bố chuyên luận miễn thử tương đương sinh học (BCS-based Biowaiver Monograph) cho Hydrochlorothiazide",
+    "Đánh giá liên phòng thử nghiệm xác định hiệu lực huyết thanh học vaccine ho gà toàn tế bào",
+    "Công bố danh mục đề xuất tên chung quốc tế Proposed INN List No. 132 và cập nhật mã ATC/DDD"
+   ],
+   "key_points_en": [
+    "Publication of the BCS-based biowaiver monograph for Hydrochlorothiazide",
+    "Inter-laboratory assessment results for whole-cell pertussis vaccine serological potency testing",
+    "Release of Proposed INN List No. 132 and ATC/DDD classification updates"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "98e5dce2eebb",
@@ -20242,32 +20286,30 @@
    "published": "2024-12-23",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "98e5dce2eebb",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "6c0a19c9dd10",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJRlhPYnQ0RDBRSlpOQlduV20wZVF3d1lCUUI0UXAweDhoWkU0WE1LMDFMMGNhZXhJV2t2U0dOYnZCd090c240RHN2MWhLRzQ?oc=5",
-   "title": "The ECA Analytical Quality Control Group",
-   "published": "2024-12-14",
-   "excerpt": "Nguồn: https://analytical.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "6c0a19c9dd10",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO cập nhật cảnh báo thuốc sinh học giả IMFINZI (durvalumab) 500mg/10ml",
+   "title_en": "WHO Medical Product Alert N°5/2024 (Updated): Falsified IMFINZI (durvalumab) Injection 500mg/10ml",
+   "summary_vi": "WHO cập nhật cảnh báo về thuốc sinh học điều trị ung thư IMFINZI (durvalumab) 500mg/10ml giả mạo lô BAVX, được ghi nhận tại nhiều quốc gia bao gồm Lebanon, Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan và Uzbekistan. Kết quả kiểm nghiệm từ AstraZeneca xác nhận một số lọ thuốc giả hoàn toàn không có hoạt chất. Nhân viên y tế và cơ quan quản lý được khuyến cáo tăng cường kiểm tra bao bì và chuỗi cung ứng.",
+   "summary_en": "WHO updated Medical Product Alert N°5/2024 regarding falsified oncology biologic IMFINZI (durvalumab) 500mg/10ml (batch BAVX) identified in Lebanon, Armenia, Türkiye, India, Pakistan, and Uzbekistan. AstraZeneca confirmed that tested vials contained zero active pharmaceutical ingredient, posing severe life-threatening risks to cancer patients.",
+   "key_points_vi": [
+    "Thuốc giả IMFINZI lô BAVX phát hiện tại Lebanon, Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan, Uzbekistan",
+    "Kiểm nghiệm của hãng AstraZeneca xác nhận nhiều lọ không chứa hoạt chất durvalumab",
+    "Dấu hiệu nhận biết: mã 2D data matrix đặt ở giữa hộp, ô hiển thị hàm lượng màu xanh nhạt, niêm phong nắp chai bị nhăn"
+   ],
+   "key_points_en": [
+    "Falsified IMFINZI lot BAVX detected in Lebanon, Armenia, Türkiye, India, Pakistan, and Uzbekistan",
+    "AstraZeneca laboratory testing confirmed vials contained no active ingredient",
+    "Visual discrepancies include centrally positioned 2D matrix, pale green strength box, and creased vial crimps"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "8e29fbb855c6",
@@ -20279,14 +20321,28 @@
    "title": "Volume 38, Number 3",
    "published": "2024-12-02",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "8e29fbb855c6",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information: Tập 38, Số 3",
+   "title_en": "WHO Drug Information: Volume 38, Number 3",
+   "summary_vi": "Tạp chí WHO Drug Information Tập 38 Số 3 bao gồm Tài liệu tham vấn về thực hành tốt của cơ quan quản lý quốc gia trong việc thực hiện thủ tục đăng ký phối hợp cho các sản phẩm y tế, và Danh sách tên quốc tế không độc quyền (INN) được khuyến nghị số 92.",
+   "summary_en": "WHO Drug Information Volume 38 Number 3 includes a consultation document on good practices of national regulatory authorities in implementing collaborative registration procedures for medical products, and International Nonproprietary Names (INN) Recommended List No. 92.",
+   "key_points_vi": [
+    "Bao gồm tài liệu tham vấn về thủ tục đăng ký phối hợp cho sản phẩm y tế.",
+    "Công bố Danh sách INN được khuyến nghị số 92."
+   ],
+   "key_points_en": [
+    "Includes consultation document on collaborative registration procedures for medical products.",
+    "Publishes INN Recommended List No. 92."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "e4c663fc825e",
@@ -20298,52 +20354,28 @@
    "title": "Volume 38, Number 2",
    "published": "2024-12-02",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "e4c663fc825e",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "56b7fd019267",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-15T00:20:51+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EOERjUFkxemNrZ2JweGRhUENqWWQ3Uk02RG1JaGZyWmZ0b0ttY0lHTXVDRWRidDY2MG5RRUlLVGY0SUFYWHBuWTlCblFjWm5XZnRnSmhWY28?oc=5",
-   "title": "Welcome to the ECA Visual Inspection Group",
-   "published": "2024-10-24",
-   "excerpt": "Nguồn: https://visual-inspection.gmp-compliance.org",
    "date_checked": true,
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "56b7fd019267",
-   "is_primary": true
-  },
-  {
-   "id": "967f8f1d5c42",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JX2JhTXFJamliWVdKeHVPZmtXZEw1bTVXQmJiNzFpOVNqdGt4WFRWRWFPWEVhREJLbWRfb2Y3Z2U5QTI3bG5vUjlB?oc=5",
-   "title": "Welcome to the ECA DI & IT Compliance Group - GMP-Compliance.org",
-   "published": "2024-10-17",
-   "excerpt": "Nguồn: https://di-itc.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "967f8f1d5c42",
-   "is_primary": true,
-   "date_checked": true
+   "title_vi": "WHO Drug Information: Tập 38, Số 2",
+   "title_en": "WHO Drug Information: Volume 38, Number 2",
+   "summary_vi": "Tạp chí WHO Drug Information Tập 38 Số 2 bao gồm Tài liệu tham vấn về thực hành tốt của cơ quan quản lý quốc gia trong việc thực hiện thủ tục đăng ký phối hợp cho các sản phẩm y tế và Danh sách tên quốc tế không độc quyền (INN) được khuyến nghị số 92.",
+   "summary_en": "WHO Drug Information Volume 38 Number 2 includes a consultation document on good practices of national regulatory authorities in implementing collaborative registration procedures for medical products and International Nonproprietary Names (INN) Recommended List No. 92.",
+   "key_points_vi": [
+    "Bao gồm tài liệu tham vấn về thủ tục đăng ký phối hợp cho sản phẩm y tế.",
+    "Cung cấp danh sách INN được khuyến nghị số 92."
+   ],
+   "key_points_en": [
+    "Includes consultation document on collaborative registration procedures for medical products.",
+    "Provides INN Recommended List No. 92."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "f830da8b4d11",
@@ -20356,32 +20388,30 @@
    "published": "2024-10-10",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "f830da8b4d11",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "e7a455c2d778",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52MnZZaHdLMUFTbjJxRTQ2a0VjVE1rSFk4TnlsTnZ6RlZfcEdLRXYzYjVHV29MUVRWN2FWQ1U3bUtrWnlkR1FPejNLZmNvdVdrTG9PVzZ1NzBjZFZkR3VJWUhQWFl6RkxFQWY2NGkzOA?oc=5",
-   "title": "Annex 2 - GMP-Compliance.org",
-   "published": "2024-08-25",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "e7a455c2d778",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cảnh báo sản phẩm y tế số 4/2024: Propylene Glycol USP/EP giả mạo",
+   "title_en": "Medical Product Alert N°4/2024: Falsified USP/EP PROPYLENE GLYCOL",
+   "summary_vi": "WHO cảnh báo về các lô Propylene Glycol USP/EP mang nhãn hiệu DOW giả mạo được phát hiện tại Pakistan vào tháng 8/2024, bị nhiễm chất độc hại Ethylene Glycol. Nguyên liệu này được sử dụng làm tá dược trong sản xuất thuốc uống dạng lỏng và có nguy cơ phân phối rộng rãi qua thị trường không chính thức. WHO khuyến cáo các nhà sản xuất phải kiểm tra nguyên liệu đầu vào trước khi sử dụng.",
+   "summary_en": "WHO alerts about falsified DOW USP/EP PROPYLENE GLYCOL batches detected in Pakistan in August 2024, contaminated with Ethylene Glycol. This raw material is used as an excipient in oral liquid medicines and risks distribution through informal markets. WHO advises manufacturers to test all incoming raw material batches before use.",
+   "key_points_vi": [
+    "Phát hiện 3 lô Propylene Glycol giả mạo nhãn hiệu DOW tại Pakistan bị nhiễm Ethylene Glycol.",
+    "Nguy cơ gây tổn thương thận cấp tính và tử vong khi sử dụng trong thuốc uống dạng lỏng.",
+    "Nhà sản xuất cần mua nguyên liệu từ nhà cung cấp đã phê duyệt và kiểm tra từng lô nguyên liệu đầu vào."
+   ],
+   "key_points_en": [
+    "Three falsified batches of DOW-labeled Propylene Glycol detected in Pakistan contaminated with Ethylene Glycol.",
+    "Risk of acute kidney injury and death when used in oral liquid medicines.",
+    "Manufacturers must source from approved suppliers and test each incoming raw material batch."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "2ab1ae14f4b7",
@@ -20394,13 +20424,30 @@
    "published": "2024-08-05",
    "excerpt": "",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 2,
+   "status": "Final",
+   "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "2ab1ae14f4b7",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Cảnh báo sản phẩm y tế số 3/2024: Oxymorphone Hydrochloride 40mg giả mạo bị nhiễm độc",
+   "title_en": "Medical Product Alert N°3/2024: Falsified (contaminated) Oxymorphone Hydrochloride 40mg",
+   "summary_vi": "WHO cảnh báo về một lô sản phẩm giả mạo nhãn hiệu Oxymorphone Hydrochloride 40mg được phát hiện tại Phần Lan vào tháng 7/2024. Kết quả kiểm nghiệm cho thấy sản phẩm chứa chất metonitazene (một chất dạng thuốc phiện tổng hợp cực mạnh thuộc danh mục kiểm soát quốc tế) thay vì hoạt chất chính, gây nguy cơ quá liều và tử vong cao.",
+   "summary_en": "WHO alerts regarding a falsified batch of Oxymorphone Hydrochloride 40mg detected in Finland in July 2024. Laboratory analysis revealed the tablets contained metonitazene (a highly potent synthetic opioid under international control) instead of the active ingredient, posing a high risk of overdose and death.",
+   "key_points_vi": [
+    "Sản phẩm giả mạo mạo danh nhà sản xuất AUROLIFE PHARMA LLC nhưng chứa metonitazene không được khai báo.",
+    "Sản phẩm giả mạo có dạng hàm lượng 40mg (trong khi nhà sản xuất chính hãng chỉ có loại 5mg và 10mg) và thiếu mã vạch.",
+    "Metonitazene có lực tác dụng mạnh gây ức chế hô hấp và tử vong."
+   ],
+   "key_points_en": [
+    "Falsified product misrepresents AUROLIFE PHARMA LLC and contains undeclared metonitazene.",
+    "The falsified version is labeled 40mg (authentic is only 5mg and 10mg) and lacks a barcode.",
+    "Metonitazene carries a high potency causing respiratory depression and fatality."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "db134f47fc8a",
@@ -20413,13 +20460,21 @@
    "published": "2024-08-01",
    "excerpt": "Nguồn: https://academy.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "db134f47fc8a",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Quy trình xử lý thông tin vi phạm GMP nghiêm trọng từ cơ quan nước thứ ba hoặc tổ chức quốc tế",
+   "title_en": "Procedure for dealing with serious GMP non-compliance information originating from third country authorities or international organisations",
+   "summary_vi": "Thông tin về quy trình xử lý các trường hợp vi phạm GMP nghiêm trọng xuất phát từ cơ quan quản lý nước ngoài hoặc các tổ chức quốc tế.",
+   "summary_en": "Information on the procedure for addressing serious GMP non-compliance cases originating from third-country authorities or international organizations.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "a906a608afed",
@@ -20432,13 +20487,21 @@
    "published": "2024-08-01",
    "excerpt": "Nguồn: https://academy.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "a906a608afed",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Tuyên bố không tuân thủ GMP",
+   "title_en": "Statement of non-compliance with GMP",
+   "summary_vi": "Thông báo hoặc tuyên bố chính thức về việc không tuân thủ các tiêu chuẩn Thực hành tốt sản xuất thuốc (GMP).",
+   "summary_en": "Official statement or notification regarding non-compliance with Good Manufacturing Practice (GMP) standards.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "fce2f649afc4",
@@ -20454,10 +20517,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "fce2f649afc4",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Định dạng Liên minh cho Giấy chứng nhận GMP",
+   "title_en": "Union format for a GMP certificate",
+   "summary_vi": "Cập nhật từ ECA GMP News về định dạng chung của Liên minh Châu Âu đối với giấy chứng nhận GMP.",
+   "summary_en": "An update from ECA GMP News regarding the union format for a GMP certificate in the EU.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "e1f4f819a9d8",
@@ -20470,13 +20541,21 @@
    "published": "2024-07-10",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "e1f4f819a9d8",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EU GMP Annex 1 (2022) và tiểu phân 5 µm ở cấp độ A và B",
+   "title_en": "The EU GMP Annex 1 (2022) and the 5 µm Particles in Grade A & B",
+   "summary_vi": "Thông tin từ ECA Academy về các yêu cầu liên quan đến tiểu phân 5 µm trong khu vực cấp độ A và B theo EU GMP Annex 1 phiên bản 2022.",
+   "summary_en": "Information from ECA Academy regarding requirements for 5 µm particles in Grade A and B areas under EU GMP Annex 1 (2022).",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "34225f8cf9c5",
@@ -20488,14 +20567,31 @@
    "title": "Volume 38, Number 1",
    "published": "2024-07-04",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "34225f8cf9c5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 38, Số 1",
+   "title_en": "WHO Drug Information Volume 38, Number 1",
+   "summary_vi": "Tập tài liệu của Tổ chức Y tế Thế giới (WHO) bao gồm các tài liệu tham vấn về fludeoxyglucose (18F) injection, phân loại ATC/DDD và Danh sách Tên quốc tế không độc quyền (INN) được khuyến nghị số 91.",
+   "summary_en": "World Health Organization publication featuring consultation documents on fludeoxyglucose (18F) injection, ATC/DDD classification, and Recommended International Nonproprietary Names (INN) List No. 91.",
+   "key_points_vi": [
+    "Tài liệu tham vấn cho fluodeoxyglucose (18F) injection",
+    "Phân loại ATC/DDD",
+    "Danh sách INN được khuyến nghị số 91"
+   ],
+   "key_points_en": [
+    "Consultation documents for fluodeoxyglucose (18F) injection",
+    "ATC/DDD Classification",
+    "Recommended INN List No. 91"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "4fc59aa75e4e",
@@ -20511,29 +20607,18 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "4fc59aa75e4e",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "38ed4d71096d",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5heTVuYWk5NjNvTU9PQjNRV01QdWtZSzZKcUFqVVkwVUt2MUJnY1JxbktVTzY3eEhmZS1jU2FRTWs3cldCbWUyMHRaVWkzaWV5T0wyRndFVXhiRmlDZ0FHZ2RHSTF5RTRpQXROWmh0aVZkQVFnbnVN?oc=5",
-   "title": "ECP PR - GMP-Compliance.org",
-   "published": "2024-05-20",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "38ed4d71096d",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn PIC/S GMP (Các Phụ lục)",
+   "title_en": "PICS GMP Guide (Annexes)",
+   "summary_vi": "Thông tin cập nhật từ ECA GMP News về hệ thống phụ lục trong Bộ hướng dẫn GMP của PIC/S.",
+   "summary_en": "An update from ECA GMP News regarding the annexes within the PIC/S GMP Guide.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "712c37cc424c",
@@ -20545,33 +20630,22 @@
    "title": "Checklist for Implementation of GDP Principles - Part 6: Complaints, Returns, suspected falsified Medicinal Products and Medicinal Product Recalls",
    "published": "2024-04-15",
    "excerpt": "Nguồn: https://gdp.gmp-compliance.org",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "category": "GMP/Thanh tra",
+   "status": "Final",
    "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "712c37cc424c",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "d078ceabdd54",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfZ1VNcEpBUDZaSkc1cjFYVFk5SzRLZWZubFhEQUVjeHkybjdCYnRsSzhpTXRuNEpKcUlMWWNaZUpBTVJ1UVZpczFDVTdoQmxL?oc=5",
-   "title": "Home - GMP Auditor Association",
-   "published": "2024-02-08",
-   "excerpt": "Nguồn: https://gmp-auditor.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "d078ceabdd54",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Checklist thực hiện nguyên tắc GDP - Phần 6: Khiếu nại, thu hồi, thuốc nghi ngờ giả và thu hồi thuốc",
+   "title_en": "Checklist for Implementation of GDP Principles - Part 6: Complaints, Returns, suspected falsified Medicinal Products and Medicinal Product Recalls",
+   "summary_vi": "Tài liệu kiểm tra từ ECA GDP hướng dẫn chi tiết về việc thực hiện các nguyên tắc Phân phối thuốc tốt (GDP) liên quan đến khiếu nại, hàng trả về, thuốc nghi ngờ giả và quy trình thu hồi thuốc.",
+   "summary_en": "A checklist from ECA GDP providing guidance on implementing Good Distribution Practice (GDP) principles concerning complaints, returns, suspected falsified medicinal products, and recalls.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "61599dddb16b",
@@ -20583,14 +20657,31 @@
    "title": "Volume 37, Number 4",
    "published": "2023-10-13",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "61599dddb16b",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 37, Số 4",
+   "title_en": "WHO Drug Information Volume 37, Number 4",
+   "summary_vi": "Tài liệu của WHO bao gồm các tài liệu tham vấn về GMP cho bộ chuẩn bị phóng xạ lạnh trong nhà, dự án miễn trừ thử nghiệm sinh học (Biowaiver) của WHO, fludeoxyglucose (18F), phân loại ATC/DDD và Danh sách INN đề xuất số 130.",
+   "summary_en": "WHO publication featuring consultation documents on GMP for in-house cold kits for radiopharmaceuticals, the WHO biowaiver project, fludeoxyglucose (18F), ATC/DDD classification, and Proposed INN List No. 130.",
+   "key_points_vi": [
+    "GMP cho bộ chuẩn bị phóng xạ lạnh",
+    "Dự án Biowaiver của WHO cho chu kỳ VI (2024) và kết quả chu kỳ V (2023)",
+    "Danh sách INN đề xuất số 130"
+   ],
+   "key_points_en": [
+    "GMP for in-house cold kits for radiopharmaceuticals",
+    "WHO biowaiver project prioritization for cycle VI (2024) and preliminary results for cycle V (2023)",
+    "Proposed INN List No. 130"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "bf941a7f11f0",
@@ -20602,14 +20693,31 @@
    "title": "Volume 37, Number 3",
    "published": "2023-10-13",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "bf941a7f11f0",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 37, Số 3",
+   "title_en": "WHO Drug Information Volume 37, Number 3",
+   "summary_vi": "Tài liệu của WHO bao gồm các tài liệu tham vấn cho nhiều hoạt chất (Albendazole, Efavirenz, Ethambutol, Molnupiravir, Nirmatrelvir, Tenofovir...), hướng dẫn về biowaiver dựa trên BCS, thử nghiệm kiểm tra DEG và EG trong chế phẩm lỏng uống, cùng Danh sách INN được khuyến nghị số 90.",
+   "summary_en": "WHO publication featuring consultation documents for various active ingredients (Albendazole, Efavirenz, Ethambutol, Molnupiravir, Nirmatrelvir, Tenofovir, etc.), BCS-based biowaiver guidelines, tests for diethylene glycol and ethylene glycol, and Recommended INN List No. 90.",
+   "key_points_vi": [
+    "Tài liệu tham vấn cho nhiều hoạt chất và dạng bào chế khác nhau",
+    "Hướng dẫn WHO về biowaiver dựa trên hệ thống phân loại sinh dược học (BCS)",
+    "Kiểm nghiệm diethylene glycol và ethylene glycol trong chế phẩm lỏng uống"
+   ],
+   "key_points_en": [
+    "Consultation documents for various APIs and dosage forms",
+    "WHO guideline on biopharmaceutics classification system-based biowaivers",
+    "Test for diethylene glycol and ethylene glycol in liquid oral preparations"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "c5e22018d529",
@@ -20622,13 +20730,29 @@
    "published": "2023-08-21",
    "excerpt": "Nguồn: https://dav.gov.vn",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
+   "status": "Final",
    "importance": 3,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "c5e22018d529",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thông báo thu hồi thuốc vi phạm mức độ 3: Viên nang cứng H-inzole",
+   "title_en": "Notice of level 3 drug violation recall: H-inzole hard capsules",
+   "summary_vi": "Cục Quản lý Dược ra công văn số 9058/QLD-CL thông báo thu hồi toàn quốc thuốc Viên nang cứng H-inzole do vi phạm mức độ 3. Số GĐKLH: VN-18555-14, Số lô: HT4-51, NSX: 18/10/2022, HD: 17/10/2024.",
+   "summary_en": "The Drug Administration of Vietnam issued official letter No. 9058/QLD-CL announcing a nationwide recall of H-inzole hard capsules due to a level 3 violation. Registration number: VN-18555-14, Batch number: HT4-51, Mfg date: 18/10/2022, Exp date: 17/10/2024.",
+   "key_points_vi": [
+    "Tên thuốc: Viên nang cứng H-inzole",
+    "Số GĐKLH: VN-18555-14, Số lô: HT4-51",
+    "Mức độ vi phạm: Mức độ 3"
+   ],
+   "key_points_en": [
+    "Drug name: H-inzole hard capsules",
+    "Registration no.: VN-18555-14, Batch no.: HT4-51",
+    "Violation level: Level 3"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "cbfdcd2681c9",
@@ -20640,14 +20764,30 @@
    "title": "Volume 37, Number 2",
    "published": "2023-08-04",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "cbfdcd2681c9",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 37 Số 2",
+   "title_en": "WHO Drug Information Volume 37 Number 2",
+   "summary_vi": "Tài liệu này bao gồm các tin tức dược phẩm về bảo vệ INN và đảm bảo an toàn cho bệnh nhân, các tài liệu tham khảo lấy ý kiến về Thực hành sản xuất tốt (GMP) cho tá dược, phân loại ATC/DDD, và danh sách tên quốc tế không độc quyền (INN) đề xuất số 129.",
+   "summary_en": "This issue includes pharmaceutical news on INN protection and patient safety, consultation documents on Good Manufacturing Practices for excipients, ATC/DDD classification, and Proposed International Nonproprietary Names (INN) List No. 129.",
+   "key_points_vi": [
+    "Bảo vệ INN và An toàn Bệnh nhân",
+    "Tài liệu lấy ý kiến GMP cho tá dược",
+    "Danh sách INN đề xuất số 129 bao gồm phụ lục COVID-19"
+   ],
+   "key_points_en": [
+    "Protection of INN and Patient Safety",
+    "Consultation document on GMP for excipients",
+    "Proposed INN List No. 129 including COVID-19 addendum"
+   ],
+   "deadline": "2023-12-03",
+   "relevant": true
   },
   {
    "id": "ea3fa6e87248",
@@ -20659,14 +20799,28 @@
    "title": "Volume 37, Number 1",
    "published": "2023-03-31",
    "excerpt": "",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "ea3fa6e87248",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "WHO Drug Information Tập 37 Số 1",
+   "title_en": "WHO Drug Information Volume 37 Number 1",
+   "summary_vi": "Ấn bản số 1 của Tập 37 bao gồm các tài liệu lấy ý kiến về Miltefosine (dạng viên nang và hoạt chất) và Zidovudine, cùng với Danh sách số 89 về Tên quốc tế không độc quyền được khuyến nghị (INN) cho các chất dược phẩm.",
+   "summary_en": "The first issue of Volume 37 includes consultation documents on Miltefosine capsules and substance, Zidovudine, and List No. 89 of Recommended International Nonproprietary Names (INN) for pharmaceutical substances.",
+   "key_points_vi": [
+    "Tài liệu lấy ý kiến cho Miltefosine và Zidovudine",
+    "Danh sách số 89 Tên quốc tế không độc quyền được khuyến nghị (INN)"
+   ],
+   "key_points_en": [
+    "Consultation documents for Miltefosine and Zidovudine",
+    "Recommended International Nonproprietary Names (INN) List No. 89"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "58ad2ef99390",
@@ -20679,146 +20833,25 @@
    "published": "2023-02-08",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "58ad2ef99390",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "98ff0f922dcd",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KZnd6Z0FST205SXJBWWJWeHJTdVBKc25kQVhkbmJ3NVVCMXhxTENDQUstQWs1VnZHUnR1WENweFE4NGFMbTlBVDVLMjFuZURJZ1NrdA?oc=5",
-   "title": "What is GMP? - GMP-Compliance.org",
-   "published": "2023-02-08",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "98ff0f922dcd",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "2fb27035672a",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-15T00:20:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWGl3S1FBSV9pRFhhUXBtZC01ZDZyandTQTRFRmdZZDdLRGxMRkdXYmJTTW9JeDFMWlhXdmJoTDY4WkRjWWF6MTBqejZXbXRTcml1dE9ISkNiYlVaMHhxbEhwNlpUNFpEcXJr?oc=5",
-   "title": "Công ty Cổ phần dược phẩm OPV",
-   "published": "2022-10-08",
-   "excerpt": "Nguồn: https://dav.gov.vn",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "2fb27035672a",
-   "is_primary": true
-  },
-  {
-   "id": "01c2abf76854",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-14T00:09:26+00:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNnB5LUllSzBwY1UzZHV2WVRCb1dYdGtERVBGMmJBTEtaYjFiZGljT1dRajlYZjdnRUhTODR4Wk95TnRNUUx4cVNCdHBYUnc2OVlvVjlmYWh2OTdDcjN2b2x4STV4cFBFLTB5ZFA1MHM?oc=5",
-   "title": "Công ty Cổ phần dược phẩm Bến Tre",
-   "published": "2022-10-08",
-   "excerpt": "Nguồn: https://dav.gov.vn",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "01c2abf76854",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "dd60504651aa",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-13T16:31:04+00:00",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtdGZyRk9GeTNSQWNjYlhVMkFkdHFQVFNsU3J0dVhqWHdGLUdodXhlUE11elRESC1MY0R1eUZWbU5nQUNGOWFhZnFYcGFEMi1ndnd2eENlREtvNml3Nk1ROVYwckRqZjlQVjl2bEpSc3B4Yy1aQTMw?oc=5",
-   "title": "Công ty Cổ phần dược phẩm Ampharco U.S.A",
-   "published": "2022-10-08",
-   "excerpt": "Nguồn: https://dav.gov.vn",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "dd60504651aa",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "d9a4f420eb59",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-15T16:05:58+00:00",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vMWF5SUNyZnJCYS1vMXd6X2FEWlNwcWZQdXhvWXF4ZzJZSTZOai1YWTh2dkJobG1nTDJUbHlPSjk0bmxWV3JZMVppX2piTTRUc0k1YWpScGIzaks0NVdTWVNCdE9Ob1pwMlpYRFA4U2lQeFdobmpN?oc=5",
-   "title": "Công ty TNHH Dược Phẩm TTBYT Hoàng Đức",
-   "published": "2022-10-04",
-   "excerpt": "Nguồn: https://dav.gov.vn",
-   "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "d9a4f420eb59",
-   "is_primary": true
-  },
-  {
-   "id": "df32981a8c48",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-13T16:31:04+00:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rSjBZTDVfU05aWTNNZnoxSWlrQ1psMVA4M2pnWExRUDROcGJNQ2lMbE9WUnFtVzBwWWI1TG1Wb3JMN1pzb3Y4UHhaTGNwY3hVc2VNbjJkaktMa29RdWh0cUlMcHcwZUtrVTdhbE4zWEwyZw?oc=5",
-   "title": "Công ty cổ phần dược phẩm Sao Kim",
-   "published": "2022-10-03",
-   "excerpt": "Nguồn: https://dav.gov.vn",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "df32981a8c48",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "b9146d66cd03",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclpQLVNkU2gtMnRaZ2FtdXhILUxVUXpwSnBBV3h2dUVoZUNvZmxWTml4OWNjSXBMY1pzckp5Z1VTdFhZTHBsc1JMQm94MDVSaldpdUZKVDBNdWsxUG45aTNsd2RPb25qU2QwNHp5TnpWRE5FZnhJaWhUb2NVaDVYSTlR?oc=5",
-   "title": "Organisation & Contact",
-   "published": "2022-09-12",
-   "excerpt": "Nguồn: https://qualificationvalidation.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "b9146d66cd03",
-   "is_primary": true,
-   "date_checked": true
+   "title_vi": "Kiểm tra độ nguyên vẹn trước khi sử dụng sau tiệt trùng (PUPSIT) trong Phụ lục 1 EU GMP mới",
+   "title_en": "Pre-Use Post Sterilisation Integrity Testing (PUPSIT) in the new EU GMP Annex 1",
+   "summary_vi": "Bài viết từ ECA Academy thảo luận về yêu cầu Kiểm tra độ nguyên vẹn trước khi sử dụng sau tiệt trùng (PUPSIT) theo Phụ lục 1 GMP của Liên minh Châu Âu mới.",
+   "summary_en": "An article from ECA Academy discussing Pre-Use Post Sterilisation Integrity Testing (PUPSIT) requirements under the new EU GMP Annex 1.",
+   "key_points_vi": [
+    "Đề cập đến PUPSIT trong Phụ lục 1 EU GMP mới"
+   ],
+   "key_points_en": [
+    "Covers PUPSIT in the new EU GMP Annex 1"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "1269561c99a0",
@@ -20832,12 +20865,26 @@
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "1269561c99a0",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "EU GMP Phụ lục 1: Sản xuất thuốc vô trùng",
+   "title_en": "EU GMP Annex 1: Manufacture of Sterile Medicinal Products",
+   "summary_vi": "Bài viết từ ECA Academy cung cấp thông tin về EU GMP Phụ lục 1 liên quan đến việc sản xuất các sản phẩm thuốc vô trùng. Nội dung tập trung vào các tiêu chuẩn và yêu cầu quản lý chất lượng trong quá trình sản xuất sản phẩm vô trùng. Tài liệu hỗ trợ các cơ sở sản xuất tuân thủ quy định hiện hành tại EU.",
+   "summary_en": "An article from ECA Academy providing information on EU GMP Annex 1 regarding the manufacture of sterile medicinal products. The content focuses on standards and quality management requirements during the production of sterile items. The document helps manufacturing facilities comply with current EU regulations.",
+   "key_points_vi": [
+    "Đề cập đến tiêu chuẩn EU GMP Phụ lục 1",
+    "Áp dụng cho sản xuất thuốc vô trùng"
+   ],
+   "key_points_en": [
+    "Covers EU GMP Annex 1 standards",
+    "Applies to sterile drug manufacturing"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "391552132048",
@@ -20850,13 +20897,27 @@
    "published": "2022-01-14",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "391552132048",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thực hành tốt của PIC/S về Quản lý và Tính toàn vẹn dữ liệu trong môi trường GMP/GDP được quản lý (PI 041-1)",
+   "title_en": "PIC/S Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments (PI 041-1)",
+   "summary_vi": "Tài liệu PI 041-1 của PIC/S cung cấp hướng dẫn về thực hành tốt cho quản lý dữ liệu và tính toàn vẹn dữ liệu trong môi trường GMP và GDP. Văn bản này hỗ trợ các tổ chức duy trì độ tin cậy của dữ liệu tuân thủ quy định. Nội dung hướng đến các cơ sở sản xuất và phân phối dược phẩm.",
+   "summary_en": "The PIC/S document PI 041-1 provides guidance on good practices for data management and data integrity within regulated GMP and GDP environments. This document helps organizations maintain regulatory-compliant data reliability. The content targets pharmaceutical manufacturing and distribution facilities.",
+   "key_points_vi": [
+    "Mã tài liệu PI 041-1 từ PIC/S",
+    "Tập trung vào tính toàn vẹn dữ liệu trong GMP và GDP"
+   ],
+   "key_points_en": [
+    "PIC/S document code PI 041-1",
+    "Focuses on data integrity in GMP and GDP"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "f6dc4911fed9",
@@ -20903,10 +20964,24 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "53cbbbb32478",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Thanh tra quốc tế: TGA và việc quản lý các tín hiệu tuân thủ GMP",
+   "title_en": "International Inspections: TGA and the Management of GMP Compliance Signals",
+   "summary_vi": "Bài viết từ ECA Academy thảo luận về cách Cơ quan Quản lý Sản phẩm Trị liệu Úc (TGA) quản lý các tín hiệu tuân thủ GMP trong quá trình thanh tra quốc tế. Nội dung cung cấp cái nhìn về cách cơ quan quản lý phát hiện và xử lý rủi ro tuân thủ. Tài liệu có ích cho các nhà sản xuất dược phẩm chịu sự giám sát của TGA.",
+   "summary_en": "An article from ECA Academy discussing how the Therapeutic Goods Administration (TGA) manages GMP compliance signals during international inspections. The content provides insight into how regulatory agencies detect and handle compliance risks. The material is useful for pharmaceutical manufacturers overseen by the TGA.",
+   "key_points_vi": [
+    "Đề cập đến hoạt động quản lý tín hiệu tuân thủ GMP của TGA",
+    "Liên quan đến thanh tra quốc tế"
+   ],
+   "key_points_en": [
+    "Covers TGA's management of GMP compliance signals",
+    "Related to international inspections"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "cff406ec2743",
@@ -20922,10 +20997,24 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "cff406ec2743",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Bản sao trong môi trường GMP / Bản sao chính xác",
+   "title_en": "Copies in the GMP Environment / True Copies",
+   "summary_vi": "Bài viết trên ECA GMP News bàn về các quy định và yêu cầu đối với việc lập bản sao tài liệu (true copies) trong môi trường GMP. Hướng dẫn giúp các cơ sở tuân thủ việc quản lý tài liệu sao chép hợp lệ. Nội dung hỗ trợ bộ phận đảm bảo chất lượng và tuân thủ.",
+   "summary_en": "An article on ECA GMP News discussing regulations and requirements for generating true copies of documents within a GMP environment. The guidance helps facilities comply with valid copy documentation management. The content supports quality assurance and compliance departments.",
+   "key_points_vi": [
+    "Quy định về bản sao tài liệu trong GMP",
+    "Yêu cầu về tính xác thực của bản sao"
+   ],
+   "key_points_en": [
+    "Regulations on document copies in GMP",
+    "Requirements for copy authenticity"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "10f498f726f5",
@@ -20939,12 +21028,26 @@
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
    "status": "Không áp dụng",
-   "importance": 1,
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "10f498f726f5",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "ALCOA+ - Ý nghĩa của các nguyên tắc là gì?",
+   "title_en": "ALCOA+ - What does it mean?",
+   "summary_vi": "Bài viết giải thích chi tiết về bộ nguyên tắc ALCOA+ trong việc đảm bảo tính toàn vẹn dữ liệu tại các cơ sở dược phẩm. Nguyên tắc này áp dụng cho mọi hoạt động ghi chép dữ liệu liên quan đến GMP và GDP. Đây là tiêu chuẩn cơ bản để đánh giá độ tin cậy của hồ sơ sản xuất và kiểm nghiệm.",
+   "summary_en": "The article explains in detail the ALCOA+ principles for ensuring data integrity in pharmaceutical facilities. These principles apply to all GMP and GDP-related data recording activities. This is a fundamental standard for evaluating the reliability of manufacturing and testing records.",
+   "key_points_vi": [
+    "Giải thích chi tiết bộ nguyên tắc ALCOA+",
+    "Áp dụng cho quản lý và tính toàn vẹn dữ liệu"
+   ],
+   "key_points_en": [
+    "Detailed explanation of ALCOA+ principles",
+    "Applied to data management and integrity"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "dd633fe8cb91",
@@ -20960,10 +21063,24 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "dd633fe8cb91",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "GMP: Có tồn tại các sai lệch 'được lên kế hoạch' không?",
+   "title_en": "GMP: Are there 'planned' Deviations?",
+   "summary_vi": "Bài viết thảo luận về khái niệm sai lệch được lên kế hoạch (planned deviations) trong hệ thống quản lý chất lượng theo chuẩn GMP. Nội dung phân tích cách xử lý và quản lý các trường hợp sai lệch có chủ đích trong sản xuất dược phẩm. Tài liệu phục vụ cho đội ngũ quản lý chất lượng và sản xuất.",
+   "summary_en": "The article discusses the concept of planned deviations within GMP-quality management systems. The content analyzes how to handle and manage intentional deviation cases in pharmaceutical manufacturing. The material serves quality management and manufacturing teams.",
+   "key_points_vi": [
+    "Bàn về sai lệch được lên kế hoạch trong GMP",
+    "Hướng dẫn quản lý quy trình sai lệch có chủ đích"
+   ],
+   "key_points_en": [
+    "Discusses planned deviations in GMP",
+    "Guides the management of intentional deviation processes"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "41d67e02eb46",
@@ -20975,14 +21092,28 @@
    "title": "Online Training - Technical Information - ECA Academy - GMP-Compliance.org",
    "published": "2021-02-04",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
+   "category": "Tin khác",
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "41d67e02eb46",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Đào tạo trực tuyến - Thông tin kỹ thuật từ ECA Academy",
+   "title_en": "Online Training - Technical Information - ECA Academy",
+   "summary_vi": "Thông tin về các chương trình đào tạo trực tuyến và thông tin kỹ thuật do ECA Academy cung cấp cho nhân sự ngành dược. Nội dung cập nhật các khóa học và hội thảo chuyên đề về tuân thủ quy định dược phẩm. Hỗ trợ cập nhật kiến thức chuyên môn cho người làm công tác quản lý quy định và chất lượng.",
+   "summary_en": "Information on online training programs and technical details provided by ECA Academy for pharmaceutical personnel. The content updates courses and thematic seminars on pharmaceutical regulatory compliance. It assists regulatory and quality professionals in updating professional knowledge.",
+   "key_points_vi": [
+    "Thông tin đào tạo trực tuyến từ ECA Academy",
+    "Cung cấp thông tin kỹ thuật tuân thủ dược phẩm"
+   ],
+   "key_points_en": [
+    "Online training info from ECA Academy",
+    "Provides pharmaceutical compliance technical information"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "4d2a65c5f95f",
@@ -20995,13 +21126,27 @@
    "published": "2021-01-20",
    "excerpt": "Nguồn: https://dichvucong.dav.gov.vn",
    "date_checked": true,
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "4d2a65c5f95f",
-   "is_primary": true
+   "is_primary": true,
+   "title_vi": "Tên tá dược, vỏ nang",
+   "title_en": "Excipient Names and Capsule Shells",
+   "summary_vi": "Thông báo từ Cục Quản lý Dược (DAV) liên quan đến tên các tá dược và vỏ nang trong đăng ký thuốc. Văn bản hướng dẫn các doanh nghiệp dược trong việc khai báo và sử dụng chính xác tên tá dược, vỏ nang. Áp dụng cho các đơn vị nộp hồ sơ đăng ký lưu hành thuốc.",
+   "summary_en": "A notification from the Drug Administration of Vietnam (DAV) regarding the names of excipients and capsule shells in drug registrations. The document guides pharmaceutical companies in accurately declaring and using excipient and capsule shell names. It applies to entities submitting drug marketing authorization dossiers.",
+   "key_points_vi": [
+    "Thông báo hướng dẫn từ Cục Quản lý Dược",
+    "Quy định về tên tá dược và vỏ nang trong hồ sơ"
+   ],
+   "key_points_en": [
+    "Guidance notification from DAV",
+    "Regulations on excipient and capsule shell names in dossiers"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "5dcafa22edf3",
@@ -21013,14 +21158,28 @@
    "title": "ECA Certified GDP Compliance Manager - GMP-Compliance.org",
    "published": "2020-07-15",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
+   "category": "Tin khác",
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "5dcafa22edf3",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Chương trình chứng nhận Quản lý tuân thủ GDP được chứng nhận bởi ECA",
+   "title_en": "ECA Certified GDP Compliance Manager",
+   "summary_vi": "Giới thiệu chương trình đào tạo và cấp chứng nhận Quản lý tuân thủ GDP của ECA Academy. Chương trình nhằm nâng cao năng lực cho nhân sự quản lý chuỗi cung ứng và phân phối dược phẩm. Nội dung tập trung vào các yêu cầu tuân thủ Thực hành tốt phân phối thuốc (GDP).",
+   "summary_en": "Introduction to the GDP Compliance Manager training and certification program by ECA Academy. The program aims to enhance competencies for pharmaceutical supply chain and distribution management personnel. The content focuses on Good Distribution Practice (GDP) compliance requirements.",
+   "key_points_vi": [
+    "Chương trình chứng nhận Quản lý tuân thủ GDP từ ECA",
+    "Dành cho nhân sự quản lý phân phối dược phẩm"
+   ],
+   "key_points_en": [
+    "GDP Compliance Manager certification program from ECA",
+    "Targeted at pharmaceutical distribution management personnel"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "b3848c84f477",
@@ -21032,14 +21191,28 @@
    "title": "GMP and GDP Certification Programme - GMP-Compliance.org",
    "published": "2020-07-15",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
+   "category": "Tin khác",
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "b3848c84f477",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Chương trình chứng nhận GMP và GDP",
+   "title_en": "GMP and GDP Certification Programme",
+   "summary_vi": "Thông tin về chương trình đào tạo và cấp chứng nhận tuân thủ GMP và GDP do ECA Academy tổ chức. Chương trình cung cấp kiến thức toàn diện về tiêu chuẩn sản xuất và phân phối thuốc. Hỗ trợ nâng cao năng lực chuyên môn cho nhân sự ngành dược.",
+   "summary_en": "Information on the GMP and GDP compliance training and certification program organized by ECA Academy. The program provides comprehensive knowledge of drug manufacturing and distribution standards. It helps enhance professional capabilities for pharmaceutical personnel.",
+   "key_points_vi": [
+    "Chương trình chứng nhận tuân thủ GMP và GDP",
+    "Tổ chức bởi ECA Academy"
+   ],
+   "key_points_en": [
+    "GMP and GDP compliance certification program",
+    "Organized by ECA Academy"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "4c57c5ac59bb",

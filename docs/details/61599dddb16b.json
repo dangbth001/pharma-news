@@ -1,0 +1,38 @@
+{
+ "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn bản Volume 37, Number 4 của tạp chí WHO Drug Information. Ấn bản này tổng hợp các tài liệu tham vấn quan trọng, các dự án về sinh dược học, thông tin chuyên khảo về thuốc và danh sách tên quốc tế không độc quyền (INN). Đây là nguồn thông tin thường lệ giúp các cơ quan quản lý và nhà sản xuất cập nhật các tiêu chuẩn quốc tế mới nhất.",
+ "background_en": "The World Health Organization (WHO) has published Volume 37, Number 4 of the WHO Drug Information. This issue compiles important consultation documents, biopharmaceutics projects, monograph information, and International Nonproprietary Names (INN). It serves as a regular resource for regulatory authorities and manufacturers to update on the latest international standards.",
+ "details_vi": [
+  "Ấn bản bao gồm tài liệu tham vấn về Thực hành sản xuất tốt (GMP) do IAEA và WHO phối hợp xây dựng dành cho bộ chuẩn bị phóng xạ lạnh trong nhà (in-house cold kits for radiopharmaceutical preparations).",
+  "Đưa ra các nội dung về dự án miễn trừ thử nghiệm sinh học (Biowaiver) của WHO, bao gồm bài tập ưu tiên các Hoạt chất (API) cho chu kỳ VI (2024) và kết quả sơ bộ cho chu kỳ V (2023).",
+  "Cung cấp thông tin chuyên khảo về thuốc tiêm Fludeoxyglucose (18F) (Fludeoxyglucosi (18F) solution injectabilis).",
+  "Cập nhật phân loại ATC/DDD với các trạng thái phân loại tạm thời (Temporary) và chính thức (Final).",
+  "Khép lại ấn bản là Danh sách Tên quốc tế không độc quyền (INN) đề xuất số 130 (Proposed List No. 130)."
+ ],
+ "details_en": [
+  "The issue includes consultation documents on Good Manufacturing Practices (GMP) jointly developed by IAEA and WHO for in-house cold kits for radiopharmaceutical preparations.",
+  "It presents the WHO Biowaiver project, covering the prioritization exercise of Active Pharmaceutical Ingredients for cycle VI (2024) and preliminary results for cycle V (2023).",
+  "It provides monograph information on Fludeoxyglucose (18F) injection (Fludeoxyglucosi (18F) solution injectabilis).",
+  "It updates the ATC/DDD classification with both temporary and final classification statuses.",
+  "The issue concludes with the International Nonproprietary Names (INN) Proposed List No. 130."
+ ],
+ "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia, nhà sản xuất dược phẩm, nhà phát triển thuốc phóng xạ và các nhà nghiên cứu liên quan đến thử nghiệm sinh học và phân loại ATC/DDD.",
+ "affected_en": "National regulatory authorities, pharmaceutical manufacturers, radiopharmaceutical developers, and researchers involved in biowaivers and ATC/DDD classification.",
+ "timeline": [
+  {
+   "date": "2023-10-13",
+   "event_vi": "WHO phát hành ấn bản Volume 37, Number 4 của WHO Drug Information.",
+   "event_en": "WHO published Volume 37, Number 4 of WHO Drug Information."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các tài liệu tham vấn GMP đối với thuốc phóng xạ để cập nhật tiêu chuẩn sản xuất và kiểm nghiệm.",
+  "Rà soát danh sách ưu tiên Biowaiver chu kỳ V và VI để nắm bắt cơ hội miễn thử nghiệm tương đương sinh học cho các sản phẩm tương ứng.",
+  "Cập nhật các mã phân loại ATC/DDD mới và Danh sách INN đề xuất số 130 trong công tác đăng ký và lập hồ sơ thuốc."
+ ],
+ "implications_en": [
+  "Monitor the GMP consultation documents for radiopharmaceuticals to update manufacturing and testing standards.",
+  "Review the Biowaiver prioritization lists for cycles V and VI to identify opportunities for bioequivalence study waivers for relevant products.",
+  "Update new ATC/DDD classification codes and INN Proposed List No. 130 in drug registration and dossier compilation."
+ ],
+ "source_excerpt": "Download (4.5 MB) Overview The fourth issue of Volume 37, includes Consultation Documents: IAEA/WHO Good manufacturing practices for in-house cold kits for radiopharmaceutical preparations WHO Biowaiver project – prioritization exercise of Active Pharmaceutical Ingredients for cycle VI (2024) and preliminary results for cycle V (2023) Fludeoxyglucose (18F) injection (Fludeoxyglucosi (18F) solution injectabilis) ATC/DDD Classification: ATC/DDD Classification (Temporary) ATC/DDD Classification (Final) The fourth issue of Volume 37, concludes with: International Nonproprietary Names (INN) Proposed List No. 130 Editors World Health Organization Number of pages 362 Reference numbers ISBN: 978-92-4-008996-9 Copyright"
+}

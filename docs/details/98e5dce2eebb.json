@@ -1,0 +1,50 @@
+{
+ "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành bản cập nhật cho Thông báo sản phẩm y tế số 5/2024 (Medical Product Alert N°5/2024) liên quan đến các sản phẩm thuốc sinh học giả mạo mang nhãn hiệu IMFINZI (durvalumab) dung dịch tiêm 500mg/10ml. Văn bản này được ban hành nhằm cảnh báo các cơ quan quản lý, nhân viên y tế và bệnh nhân về sự lưu hành của các lô thuốc giả không chứa hoạt chất, có nguy cơ đe dọa tính mạng người bệnh. Ban đầu được phát hiện tại một số quốc gia vào cuối năm 2024, thông báo tiếp tục được cập nhật vào năm 2025 sau khi ghi nhận thêm các quốc gia mới xuất hiện sản phẩm này.",
+ "background_en": "The World Health Organization (WHO) issued an update to Medical Product Alert N°5/2024 regarding falsified biological products labeled as IMFINZI (durvalumab) 500mg/10ml injection. This alert was published to warn regulatory authorities, healthcare professionals, and patients about the circulation of falsified products lacking active ingredients, posing life-threatening risks to patients. Initially detected in several countries in late 2024, the alert was updated in 2025 following the identification of the product in additional new countries.",
+ "details_vi": [
+  "WHO đã phát đi cảnh báo về các sản phẩm giả mạo nhãn hiệu IMFINZI (durvalumab) dạng dung dịch đậm đặc để pha truyền, chứa hoạt chất đơn dòng (monoclonal antibody) dùng trong điều trị ung thư biểu mô tuyến phổi không tế bào nhỏ (NSCLC) và các loại ung thư khác.",
+  "Các sản phẩm giả mạo này bị phát hiện tại cả chuỗi cung ứng được quản lý (tại Lebanon) và chuỗi cung ứng không được quản lý (tại Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan và Uzbekistan).",
+  "Nhà sản xuất chính hãng AstraZeneca đã xác nhận các sản phẩm bị nêu trong cảnh báo là giả mạo và kết quả kiểm nghiệm phòng thí nghiệm cho thấy một số lọ hoàn toàn không chứa hoạt chất dược phẩm (API).",
+  "Lô thuốc chính hãng IMFINZI mang mã BAVX tương ứng với ngày sản xuất 10-2021 và hạn dùng 09-2024; bất kỳ sự kết hợp nào khác giữa số lô và ngày tháng đều đáng ngờ.",
+  "Đặc điểm nhận diện sản phẩm giả bao gồm: mã ma trận dữ liệu 2D nằm ở giữa thay vì góc trên cùng bên phải của hộp; mặt chứa mã 2D, số lô, ngày sản xuất và hạn dùng có màu đen và trắng thay vì hoàn toàn màu đen; hình chữ nhật hiển thị hàm lượng có màu xanh lá cây nhạt thay vì xanh đậm; phần niêm phong bằng kim loại ở cổ lọ không có nếp nhăn.",
+  "Việc sử dụng thuốc giả này không an toàn, có thể đe dọa tính mạng, dẫn đến việc điều trị bị chậm trễ hoặc kém hiệu quả."
+ ],
+ "details_en": [
+  "WHO issued an alert regarding falsified products branded as IMFINZI (durvalumab) sterile concentrate for infusion, containing a monoclonal antibody active ingredient used to treat Non-Small Cell Lung Cancer (NSCLC) and other cancers.",
+  "These falsified products were detected within both the regulated supply chain (in Lebanon) and unregulated supply chains (in Armenia, Türkiye, India, Pakistan, and Uzbekistan).",
+  "The genuine manufacturer, AstraZeneca, confirmed that the products identified in the alert are falsified, and laboratory testing showed that some vials contained no active pharmaceutical ingredient (API).",
+  "Genuine IMFINZI lot BAVX is associated with a manufacturing date of 10-2021 and an expiry date of 09-2024; any other combination of dates or lot numbers should be considered suspicious.",
+  "Identification features of the falsified products include: the 2D data matrix is displayed in the middle instead of the upper-right of the box; the face showing the 2D data matrix, lot number, manufacturing and expiry dates is black and white rather than totally black; the strength rectangle is a paler green instead of dark green; and the metal neck crimp of the vial has no creases.",
+  "The use of these falsified products is unsafe, potentially life-threatening, and can lead to ineffective or delayed treatment."
+ ],
+ "affected_vi": "Các cơ quan quản lý quốc gia, nhân viên y tế, bệnh nhân ung thư sử dụng thuốc sinh học IMFINZI (durvalumab), cùng các nhà phân phối chuỗi cung ứng dược phẩm tại các quốc gia bị ảnh hưởng và khu vực lân cận.",
+ "affected_en": "National regulatory authorities, healthcare professionals, cancer patients using the biologic medicine IMFINZI (durvalumab), and pharmaceutical supply chain distributors in affected countries and surrounding regions.",
+ "timeline": [
+  {
+   "date": "2024-11",
+   "event_vi": "Sản phẩm giả mạo được báo cáo lên WHO từ Lebanon, Armenia và Thổ Nhĩ Kỳ.",
+   "event_en": "Falsified products were reported to WHO from Lebanon, Armenia, and Türkiye."
+  },
+  {
+   "date": "2024-12-23",
+   "event_vi": "WHO ban hành Thông báo sản phẩm y tế số 5/2024.",
+   "event_en": "WHO issued Medical Product Alert N°5/2024."
+  },
+  {
+   "date": "2025-08-26",
+   "event_vi": "WHO cập nhật thông báo dựa trên thông tin bổ sung xác định thêm các quốc gia mới gồm Ấn Độ, Pakistan và Uzbekistan.",
+   "event_en": "WHO updated the alert based on additional information identifying three new countries: India, Pakistan, and Uzbekistan."
+  }
+ ],
+ "implications_vi": [
+  "Cơ quan quản lý và các đơn vị nhập khẩu cần tăng cường giám sát chuỗi cung ứng, đặc biệt lưu ý kiểm tra các lô thuốc IMFINZI có mã số và bao bì đáng ngờ.",
+  "Nhân viên y tế và dược sĩ nhà thuốc cần kiểm tra kỹ lưỡng các đặc điểm nhận diện bao bì như mã ma trận 2D, màu sắc hộp và phần niêm phong lọ thuốc trước khi sử dụng.",
+  "Cần lập tức thông báo cho cơ quan chức năng hoặc trung tâm cảnh giác dược nếu phát hiện các sản phẩm nghi ngờ giả mạo hoặc có dấu hiệu bất thường về hiệu quả điều trị."
+ ],
+ "implications_en": [
+  "Regulatory authorities and importers should enhance supply chain surveillance, paying close attention to verifying IMFINZI batches with suspicious lot numbers and packaging.",
+  "Healthcare professionals and hospital pharmacists must thoroughly check packaging identifiers such as the 2D data matrix, box color, and vial metal crimp prior to administration.",
+  "Any suspected falsified products or unexpected lack of therapeutic efficacy should be immediately reported to national regulatory authorities or pharmacovigilance centers."
+ ],
+ "source_excerpt": "UPDATE to Medical Product Alert N°5/2024 Alert Summary This WHO Medical Product Alert refers to one batch of falsified IMFINZI (durvalumab) injection 500mg/10ml. The falsified products have been detected in the regulated supply chain in Lebanon, and the unregulated supply chain in Armenia and Türkiye, and were reported to WHO in November 2024. This update (26 August 2025) is based on additional information provided to WHO in 2025, which identified falsified IMFINZI, in three new countries - India, Pakistan and Uzbekistan. WHO also issued Medical Product N°3/2025 identifying three other batches of falsified IMFINZI. IMFINZI is a sterile concentrate for infusion. It contains the active pharmaceutical ingredient durvalumab which is a monoclonal antibody. As monotherapy, it is indicated for the treatment of Non-Small Cell Lung Cancer (NSCLC) in adults. It is also used in combination with other medicines to treat other types of cancer. Information provided to WHO by AstraZeneca, the genuine manufacturer of IMFINZI, has confirmed that the products identified in this Alert are falsified. Laboratory analysis of samples of the falsified IMFINZI have been carried out by AstraZeneca. The analysis confirmed that some vials of the falsified product contained no active pharmaceutical ingredient. How to identify this falsified product These products are falsified because they deliberately misrepresent their identity, composition, and source. To identify these falsified products, check for the following: Genuine IMFINZI lot BAVX is associated with the manufacturing date of 10-2021 and an expiry date of 09-2024. A combination of any other dates or lot number should be considered suspicious. The 2D data matrix is displayed in the middle instead of the upper-right of the box. The face where the 2D data matrix, lot number, manufacturing and expiry dates are displayed should be in black and white, not totally black. The rectangle, displaying the strength of the medicine, should be in a paler green colour rather than dark green. The metal crimp of the closure around the neck of the vial should not be creased. Risks These falsified products should be considered unsafe, and their use may be life threatening in some circumstances. The use of these falsified IMFINZI products may lead to ineffective or delayed treatment. It is important to detect and remove any falsified IMFINZI (durvalumab) injections from circulation so as to prevent harm to patients. Advice to healthcare …"
+}

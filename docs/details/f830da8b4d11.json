@@ -1,0 +1,69 @@
+{
+ "background_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế số 4/2024 sau khi phát hiện ba lô nguyên liệu Propylene Glycol USP/EP mang nhãn hiệu DOW giả mạo tại Pakistan vào tháng 8/2024. Các nguyên liệu này bị nhiễm chất độc hại Ethylene Glycol và có liên quan đến nguy cơ sản xuất thuốc uống dạng lỏng độc hại. Sự việc này tiếp nối cảnh báo số 1/2024 được đưa ra vào tháng 4/2024 về tình trạng tương tự.",
+ "background_en": "WHO issued Medical Product Alert N°4/2024 following the detection of three new falsified batches of DOW USP/EP PROPYLENE GLYCOL in Pakistan in August 2024. These raw materials were found to be contaminated with toxic Ethylene Glycol and present risks to oral liquid medicines manufacturing, following a previous alert in April 2024.",
+ "details_vi": [
+  "WHO phát đi cảnh báo về ba lô nguyên liệu Propylene Glycol USP/EP giả mạo mang nhãn hiệu DOW được phát hiện tại Pakistan vào tháng 8/2024 và thông báo cho WHO vào tháng 9/2024.",
+  "Tập đoàn DOW đã xác nhận các vật liệu này là giả mạo, không do DOW sản xuất hoặc cung cấp, đồng thời tất cả các số lô trên nhãn và giấy chứng nhận phân tích đều bị làm giả.",
+  "Kết quả kiểm nghiệm phòng thí nghiệm ngày 8/10/2024 bởi Cơ quan Quản lý Dược phẩm Pakistan (DRAP) đối với lô F8900L8PPD6 xác nhận bị nhiễm Ethylene Glycol với tỷ lệ 0.7624% v/v.",
+  "Các nguyên liệu giả mạo này có thể đã được chào bán trực tuyến và phân phối sang các quốc gia khác thông qua thị trường không chính thức hoặc không được quản lý.",
+  "Nguyên liệu nhiễm độc có thể gây ra các triệu chứng ngộ độc nghiêm trọng như đau bụng, nôn mửa, tiêu chảy, bí tiểu, đau đầu, thay đổi trạng thái tâm thần và tổn thương thận cấp tính dẫn đến tử vong.",
+  "WHO yêu cầu các nhà sản xuất thuốc uống dạng lỏng kiểm tra từng lô nguyên liệu đầu vào (đặc biệt là propylene glycol, sorbitol, glycerin/glycerol) đối với tạp chất ethylene glycol và diethylene glycol trước khi sử dụng.",
+  "Phương pháp sắc ký khí (Gas Chromatography - GC) được khuyến nghị sử dụng; trong trường hợp không có GC, có thể áp dụng phương pháp sắc ký lớp mỏng (TLC) bán định lượng theo Dược điển Quốc tế để sàng lọc trước khi xác nhận bằng GC."
+ ],
+ "details_en": [
+  "WHO issued an alert regarding three new falsified batches of DOW USP/EP PROPYLENE GLYCOL detected in Pakistan in August 2024 and reported to WHO in September 2024.",
+  "DOW confirmed that these materials are falsified and were not manufactured or supplied by DOW, noting that all batch numbers and certificates of analysis on the containers are fraudulent.",
+  "Laboratory analysis conducted by the Drug Regulatory Authority of Pakistan (DRAP) on 8 October 2024 confirmed that falsified batch F8900L8PPD6 was contaminated with Ethylene Glycol at 0.7624% v/v.",
+  "These falsified materials may have been offered for sale online and distributed internationally through informal or unregulated markets.",
+  "Consumption of these contaminants can cause severe toxic effects including abdominal pain, vomiting, diarrhea, inability to pass urine, headache, altered mental state, and acute kidney injury leading to death.",
+  "WHO urges manufacturers of oral liquid medicines to test every batch of incoming raw materials at risk (such as propylene glycol, sorbitol, and glycerin/glycerol) for ethylene glycol and diethylene glycol before use.",
+  "Gas Chromatography (GC) is recommended as a primary analytical technique, or alternatively, a two-level approach using semi-quantitative thin-layer chromatography (TLC) for initial screening followed by GC confirmation."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm (đặc biệt là thuốc uống dạng lỏng sử dụng tá dược propylene glycol, sorbitol, glycerin/glycerol), nhà phân phối, cơ quan quản lý dược quốc gia và bệnh nhân sử dụng thuốc uống dạng lỏng.",
+ "affected_en": "Pharmaceutical manufacturers (particularly of oral liquid medicines using excipients like propylene glycol, sorbitol, and glycerin/glycerol), distributors, national regulatory authorities, and patients consuming oral liquid medicines.",
+ "timeline": [
+  {
+   "date": "2024-04",
+   "event_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế số 1/2024 liên quan đến 5 lô propylene glycol giả mạo bị nhiễm ethylene glycol tại Pakistan.",
+   "event_en": "WHO issued Medical Product Alert No.1/2024 regarding five batches of falsified propylene glycol contaminated with ethylene glycol in Pakistan."
+  },
+  {
+   "date": "2024-08-22",
+   "event_vi": "Cơ quan Quản lý Dược phẩm Pakistan (DRAP) ban hành cảnh báo nhanh quốc gia về các lô propylene glycol giả mạo mới.",
+   "event_en": "The Drug Regulatory Authority of Pakistan (DRAP) issued a national rapid alert detailing the new falsified propylene glycol batches."
+  },
+  {
+   "date": "2024-08",
+   "event_vi": "Phát hiện 3 lô propylene glycol giả mạo mới mang nhãn hiệu DOW tại Pakistan.",
+   "event_en": "Three new falsified batches of DOW propylene glycol were detected in Pakistan."
+  },
+  {
+   "date": "2024-09",
+   "event_vi": "Tập đoàn DOW xác nhận các nguyên liệu trong cảnh báo là giả mạo; thông tin được thông báo cho WHO.",
+   "event_en": "DOW confirmed the materials detailed in the alert were falsified; information was notified to WHO."
+  },
+  {
+   "date": "2024-10-08",
+   "event_vi": "DRAP xác nhận kết quả kiểm nghiệm phòng thí nghiệm cho thấy mẫu giả mạo bị nhiễm Ethylene Glycol ở mức 0.7624% v/v.",
+   "event_en": "DRAP confirmed laboratory analysis results showing the falsified sample was contaminated with Ethylene Glycol at 0.7624% v/v."
+  },
+  {
+   "date": "2024-10-10",
+   "event_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế N°4/2024 về tá dược Propylene Glycol giả mạo.",
+   "event_en": "WHO published Medical Product Alert N°4/2024 regarding falsified Propylene Glycol excipient."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp sản xuất dược phẩm tại Việt Nam sử dụng tá dược Propylene Glycol, Glycerin, Sorbitol cần kiểm soát chặt chẽ chuỗi cung ứng, chỉ mua hàng từ các nhà cung cấp đã được phê duyệt và có uy tín.",
+  "Phòng kiểm nghiệm chất lượng của nhà máy cần tuân thủ nghiêm ngặt việc kiểm tra định tính và định lượng hàm lượng Ethylene Glycol/Diethylene Glycol trên từng lô nguyên liệu đầu vào trước khi đưa vào sản xuất thuốc uống dạng lỏng.",
+  "Cơ quan quản lý và các đơn vị kiểm nghiệm có thể tham khảo phương pháp sắc ký khí (GC) hoặc phương pháp sắc ký lớp mỏng (TLC) để sàng lọc tạp chất độc hại theo khuyến cáo của WHO.",
+  "Tăng cường rà soát các nguồn cung ứng trôi nổi hoặc qua thị trường không chính thức nhằm phòng ngừa nguy cơ nguyên liệu giả mạo xâm nhập vào dây chuyền sản xuất trong nước."
+ ],
+ "implications_en": [
+  "Pharmaceutical manufacturers in Vietnam utilizing excipients such as Propylene Glycol, Glycerin, and Sorbitol must strictly control supply chains and source materials exclusively from qualified and approved suppliers.",
+  "Quality control laboratories should strictly implement incoming raw material testing for Ethylene Glycol and Diethylene Glycol on every batch prior to manufacturing oral liquid formulations.",
+  "Regulatory bodies and testing laboratories may adopt Gas Chromatography (GC) or thin-layer chromatography (TLC) screening methods as recommended by WHO to detect toxic contaminants.",
+  "Enhance surveillance on informal or unregulated markets to prevent falsified raw materials from entering domestic manufacturing supply chains."
+ ],
+ "source_excerpt": "Alert Summary This WHO Alert refers to falsified DOW USP/EP PROPYLENE GLYCOL detected in Pakistan in August 2024 and notified to WHO in September 2024. Authentic DOW USP/EP PROPYLENE GLYCOL is a raw material (excipient) utilized in pharmaceutical and other manufacturing processes, adhering to the standards of the United States and European Pharmacopoeias (USP/EP) for medicinal use. Background In April 2024, WHO also issued Medical Product Alert No.1/2024 concerning the detection of five batches of falsified and contaminated DOW USP/EP PROPYLENE GLYCOL which had been detected in Pakistan and linked to the manufacture of contaminated oral liquid medicines. The falsified PROPYLENE GLYCOL had been found to be contaminated with ethylene glycol. WHO has now received information concerning three new falsified batches of DOW USP/EP PROPYLENE GLYCOL which were detected in Pakistan in August 2024. WHO shared this information with the Drug Regulatory Authority of Pakistan (DRAP) which issued a national rapid alert on 22 August 2024, detailing these new falsified batches of DOW USP/EP PROPYLENE GLYCOL. See DRAP ALERT No: I/S/8-24-29 . On 6 September 2024, DRAP issued a further rapid alert concerning contamination with ethylene glycol and diethylene glycol in five locally produced oral liquid medicines. See DRAP ALERT No: I/S/9-24-32 . In September 2024, DOW confirmed that the materials detailed in the DRAP alert and identified in this WHO alert are falsified and were not manufactured or supplied by DOW. All three batch numbers listed on the labels of the containers are also falsified. At least one falsified DOW certificate of analysis for one of the batches was also identified. On 8 October 2024, DRAP confirmed to WHO that laboratory analysis of the falsified DOW Propylene Glycol USP/EP, batch F8900L8PPD6, found it was contaminated with Ethylene Glycol at 0.7624% v/v. The PROPYLENE GLYCOL materials identified in this alert have been deliberately and fraudulently falsified to misrepresent their identity and source. The quality and safety of these falsified materials cannot be assured. The falsified materials may have also been offered for sale online and have been distributed to other countries, including through informal or unregulated markets. Manufacturers of oral liquid medicines may have purchased these contaminated raw materials, which may still be in their storage facilities. Please refer to Annex 1 of this alert for full details of the affected products and …"
+}

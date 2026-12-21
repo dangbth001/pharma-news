@@ -1,0 +1,38 @@
+{
+ "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn phẩm WHO Drug Information Volume 37, Number 3 nhằm cập nhật các tiêu chuẩn chất lượng thuốc quốc tế. Tài liệu này cung cấp các tài liệu tham vấn chuyên môn, hướng dẫn kỹ thuật và danh sách tên quốc tế không độc quyền (INN) mới nhất. Việc công bố nhằm hỗ trợ các cơ quan quản lý dược phẩm và nhà sản xuất trong việc chuẩn hóa chất lượng dược phẩm.",
+ "background_en": "The World Health Organization (WHO) has published WHO Drug Information Volume 37, Number 3 to update international pharmaceutical quality standards. This document provides technical consultation documents, regulatory guidelines, and the latest International Nonproprietary Names (INN) list. The publication aims to support regulatory authorities and manufacturers in standardizing pharmaceutical quality.",
+ "details_vi": [
+  "Ấn phẩm bao gồm các tài liệu tham vấn (Consultation Documents) cho nhiều hoạt chất và chế phẩm quan trọng bao gồm Albendazole, Efavirenz, Ethambutol, Estradiol valerate and norethisterone enantate injection, Molnupiravir, Nirmatrelvir và Tenofovir disoproxil fumarate.",
+  "Tài liệu giới thiệu hướng dẫn mới của WHO về miễn trừ thử nghiệm tương đương sinh học dựa trên hệ thống phân loại sinh dược học (WHO guideline on biopharmaceutics classification system-based biowaivers).",
+  "Đưa ra phương pháp kiểm nghiệm phát hiện diethylene glycol và ethylene glycol trong các chế phẩm lỏng dùng đường uống (Test for diethylene glycol and ethylene glycol in liquid preparations for oral use).",
+  "Bổ sung các phương pháp phân tích kỹ thuật gồm xác định nhiệt độ nóng chảy và khoảng nóng chảy (1.2.1 Melting temperature and melting range) cùng phương pháp vi lượng xác định hàm lượng nước bằng phương pháp Karl Fischer (2.11 Micro determination of water by the Karl Fischer method).",
+  "Ấn phẩm kết thúc bằng Danh sách INN được khuyến nghị số 90 (International Nonproprietary Names (INN) Recommended List No. 90)."
+ ],
+ "details_en": [
+  "The publication includes consultation documents for various key active substances and preparations, including Albendazole, Efavirenz, Ethambutol, Estradiol valerate and norethisterone enantate injection, Molnupiravir, Nirmatrelvir, and Tenofovir disoproxil fumarate.",
+  "It introduces the WHO guideline on biopharmaceutics classification system-based biowaivers.",
+  "It outlines testing procedures for diethylene glycol and ethylene glycol in liquid preparations for oral use.",
+  "It includes technical analysis methods covering melting temperature and melting range (1.2.1) and micro determination of water by the Karl Fischer method (2.11).",
+  "The issue concludes with the International Nonproprietary Names (INN) Recommended List No. 90."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm, các cơ quan quản lý dược và các phòng thí nghiệm kiểm nghiệm chất lượng thuốc có liên quan đến các hoạt chất, chế phẩm lỏng đường uống và tiêu chuẩn INN.",
+ "affected_en": "Pharmaceutical manufacturers, regulatory authorities, and drug quality control laboratories dealing with the specified active substances, oral liquid preparations, and INN standards.",
+ "timeline": [
+  {
+   "date": "2023-10-13",
+   "event_vi": "WHO phát hành ấn phẩm WHO Drug Information Volume 37, Number 3",
+   "event_en": "WHO published WHO Drug Information Volume 37, Number 3"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất cần theo dõi các tiêu chuẩn chuyên khảo và tài liệu tham vấn đối với các hoạt chất như Molnupiravir, Nirmatrelvir, Tenofovir...",
+  "Các đơn vị sản xuất thuốc nước đường uống cần chú ý cập nhật thử nghiệm kiểm tra tạp chất diethylene glycol và ethylene glycol.",
+  "Tham khảo hướng dẫn mới của WHO về BCS-based biowaivers khi xây dựng chiến lược chứng minh tương đương sinh học."
+ ],
+ "implications_en": [
+  "Manufacturers should monitor monograph standards and consultation documents for active ingredients such as Molnupiravir, Nirmatrelvir, and Tenofovir.",
+  "Manufacturers of oral liquid medications should pay attention to updating tests for diethylene glycol and ethylene glycol impurities.",
+  "Reference the new WHO guidelines on BCS-based biowaivers when developing bioequivalence demonstration strategies."
+ ],
+ "source_excerpt": "Download (5.5 MB) Overview The third issue of Volume 37, includes Consultation Documents: Albendazole (Albendazolum) Albendazole tablets (Albendazoli compressi) Albendazole chewable tablets (Albendazoli compressi manducabili) Efavirenz (Efavirenzum) Ethambutol dihydrochloride (Ethambutoli dihydrochloridum) Ethambutol dihydrochloride dispersible tablets (Ethambutoli dihydrochloridi compressi dispersibili) Estradiol valerate and norethisterone enantate injection (Estradioli valeras et norethisteroni enantas injectio) Molnupiravir (Molnupiravirum) Molnupiravir capsules (Molnupiraviri capsulae) Nirmatrelvir (Nirmatrelvirum) Nirmatrelvir tablets (Nirmatrelviri compressi) Tenofovir disoproxil fumarate (Tenofoviri disproxili fumaras) WHO guideline on biopharmaceutics classification system-based biowaivers Test for diethylene glycol and ethylene glycol in liquid preparations for oral use 1.2.1 Melting temperature and melting range 2.11 Micro determination of water by the Karl Fischer method The third issue of Volume 37, concludes with: International Nonproprietary Names (INN) Recommended List No. 90 Editors World Health Organization Number of pages 343 Reference numbers ISBN: 978-92-4-008139-0 Copyright"
+}

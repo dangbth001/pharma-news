@@ -1,0 +1,43 @@
+{
+ "background_vi": "WHO đã phát hành Cảnh báo Sản phẩm Y tế số 2/2025 sau khi phát hiện các lô thuốc giả mạo mang nhãn hiệu HEALMOXY (Amoxicillin) Capsules 500mg tại Cameroon và Cộng hòa Trung Phi vào tháng 3/2025. Sản phẩm giả mạo này xuyên tạc về danh tính, thành phần và nguồn gốc, gây rủi ro nghiêm trọng cho sức khỏe cộng đồng.",
+ "background_en": "WHO has issued Medical Product Alert N°2/2025 following the detection of falsified HEALMOXY (Amoxicillin) Capsules 500mg batches in Cameroon and the Central African Republic in March 2025. These falsified products misrepresent their identity, composition, and source, posing significant public health risks.",
+ "details_vi": [
+  "Sản phẩm bị làm giả là viên nang HEALMOXY Capsules 500mg, chứa hoạt chất gốc là amoxicillin dùng để điều trị các nhiễm trùng do vi khuẩn.",
+  "Kết quả phân tích mẫu cho thấy các viên nang giả hoàn toàn không chứa hoạt chất amoxicillin.",
+  "Ít nhất hai sản phẩm giả mạo có định dạng ngày sản xuất và hạn dùng không nhất quán, được hiển thị theo định dạng ngày/tháng/năm gồm tám chữ số (ví dụ: 10/01/2027).",
+  "Sản phẩm giả mạo không có hiệu quả điều trị, có thể làm cho tình trạng nhiễm trùng trở nên tồi tệ hơn hoặc lan rộng, gây nguy hiểm cho người bệnh đặc biệt là trong các trường hợp nhiễm trùng nặng.",
+  "WHO khuyến cáo tăng cường giám sát trong chuỗi cung ứng và thị trường không chính thức/không được quản lý, đồng thời yêu cầu thông báo ngay nếu phát hiện sản phẩm giả."
+ ],
+ "details_en": [
+  "The falsified product is HEALMOXY Capsules 500mg, for which the genuine active pharmaceutical ingredient is amoxicillin used to treat bacterial infections.",
+  "Sample analysis revealed that the falsified capsules did not contain the stated active ingredient, amoxicillin.",
+  "At least two of the falsified products displayed inconsistent formats for manufacture and expiry dates, shown as day/month/year in eight digits (e.g., 10/01/2027).",
+  "These falsified products lack efficacy and can lead to worsening or spreading of infections, posing severe risks to patients, especially those with serious conditions.",
+  "WHO advises increased supply chain and informal market surveillance, and requests immediate notification if these falsified products are detected."
+ ],
+ "affected_vi": "Cán bộ y tế, cơ quan quản lý quốc gia, cơ quan thực thi pháp luật và cộng đồng người bệnh tại các khu vực có nguy cơ bị ảnh hưởng bởi sản phẩm giả mạo.",
+ "affected_en": "Health-care professionals, national regulatory authorities, law enforcement agencies, and patients in regions vulnerable to these falsified products.",
+ "timeline": [
+  {
+   "date": "2025-03",
+   "event_vi": "Phát hiện các sản phẩm HEALMOXY giả mạo tại Cameroon và Cộng hòa Trung Phi và báo cáo cho WHO.",
+   "event_en": "Falsified HEALMOXY products were detected in Cameroon and the Central African Republic and reported to WHO."
+  },
+  {
+   "date": "2025-04-23",
+   "event_vi": "WHO chính thức ban hành Cảnh báo Sản phẩm Y tế N°2/2025.",
+   "event_en": "WHO officially issued Medical Product Alert N°2/2025."
+  }
+ ],
+ "implications_vi": [
+  "Các cơ quan quản lý và doanh nghiệp phân phối cần rà soát chuỗi cung ứng kháng sinh chứa amoxicillin để ngăn chặn nguy cơ thuốc giả xâm nhập.",
+  "Cán bộ y tế cần lưu ý các dấu hiệu bất thường về định dạng ngày tháng trên nhãn (dạng 8 chữ số DD/MM/YYYY) và báo cáo ngay khi phát hiện sản phẩm nghi ngờ.",
+  "Khuyến cáo người sử dụng chỉ mua thuốc từ các nhà cung cấp được cấp phép hợp pháp."
+ ],
+ "implications_en": [
+  "Regulatory authorities and distributors should review the supply chains of amoxicillin-containing antibiotics to prevent the infiltration of falsified medicines.",
+  "Healthcare professionals should be vigilant about atypical date formatting on labels (8-digit DD/MM/YYYY) and report suspected products immediately.",
+  "Patients and consumers are advised to obtain all medical products solely from authorized and licensed suppliers."
+ ],
+ "source_excerpt": "Alert Summary This WHO Medical Product Alert refers to four batches of falsified HEALMOXY Capsules 500mg. The falsified products have been detected in Cameroon and the Central African Republic and were reported to the WHO in March 2025. The active pharmaceutical ingredient in genuine HEALMOXY capsules is amoxicillin: it is an antibiotic used to treat a variety of bacterial infections, including middle ear infections, pneumonia, skin infections, dental infections, and urinary tract infections. How to identify these falsified products These products are falsified as they deliberately misrepresent their identity, composition, and source. Analysis of samples of the falsified HEALMOXY found the capsules did not contain the stated active ingredient, specifically amoxicillin. At least two of the falsified products display inconsistent formats for manufacture and expiry dates. Dates on these falsified products are displayed as day/month/year in eight digits (e.g., 10/01/2027). Please refer to the Annex of this alert for full details of the falsified products. Risks These falsified products are unsafe and may pose significant health risks, particularly for severe infections or vulnerable individuals. The falsified HEALMOXY is not efficacious and should not be used to manage bacterial infections. Amoxicillin is an antibiotic that works by killing bacteria or preventing their growth. Without the active ingredient, these products would not be effective in treating the infection, which could lead to the infection worsening or spreading. It is crucial to detect and remove any falsified HEALMOXY from circulation to prevent harm to patients. Advice to healthcare professionals, regulatory authorities and the public Health-care professionals should report any incident of adverse effects, lack of therapeutic effect or suspected falsification to the National Regulatory Authorities or National Pharmacovigilance Centre. WHO advises increased surveillance and diligence within the supply chains of countries and regions likely to be affected by these falsified products. Increased surveillance of the informal/unregulated market is also advised. National regulatory authorities/health authorities/law enforcement are advised to immediately notify WHO if falsified products are detected in their country. If you are in possession of any of these products, WHO recommends that you do not use them. If you, or someone you know, has, or may have used, these products, or suffered an adverse …"
+}

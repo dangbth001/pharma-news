@@ -672,6 +672,40 @@
   "is_primary": true
  },
  {
+  "id": "b449d4d8194d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-21T01:12:04+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb29ZTkJrbEtlSEg5emF4TzVrSndjYkNNS1dTOXRxTkYzdkpEQjBhdVlCbS1UWTJTbUw3SXJndzBTdzBPZnBtVExSZmFZNnhxZHdabm5RNnVTMUdUNXJMSGRZQmFXckQ2a2pua0txRkhtRFh3aHo2OEkzS3BKcmlWOWk3dnlxQ1ZxWWNfSzl0NHJrSzgyMy1oam8wamZEUXlJbF9MeHg5c1dMRGJ3YURHX1ptVUJkQQ?oc=5",
+  "title": "Dược Trung ương 3: Nhiều lần bị xử phạt, dấu hỏi về trách nhiệm quản trị",
+  "published": "2026-12-19",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Phản ánh báo chí về các lần xử phạt hành chính đối với Dược Trung ương 3",
+  "title_en": "Press Report on Regulatory Penalties Issued to Central Pharmaceutical JSC No. 3",
+  "summary_vi": "Báo chí phản ánh tình trạng Công ty Cổ phần Dược phẩm Trung ương 3 nhiều lần bị cơ quan chức năng xử phạt, đặt ra các câu hỏi về trách nhiệm quản trị doanh nghiệp. Tin tức này mang tính chất báo chí phản ánh, không phải quyết định xử phạt hay thông báo nghiệp vụ trực tiếp từ cơ quan quản lý.",
+  "summary_en": "Media reports highlight multiple administrative penalties imposed on Central Pharmaceutical JSC No. 3 and question corporate governance accountability. This is a press reflection rather than an official regulatory circular.",
+  "key_points_vi": [
+   "Báo chí phản ánh việc Dược Trung ương 3 nhiều lần bị xử phạt",
+   "Nêu vấn đề trách nhiệm quản trị trong sản xuất kinh doanh dược phẩm"
+  ],
+  "key_points_en": [
+   "Press report detailing repeated penalties against Central Pharmaceutical JSC No. 3",
+   "Highlights corporate governance concerns in pharmaceutical operations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "b449d4d8194d",
+  "is_primary": true
+ },
+ {
   "id": "e59215df66c5",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -29488,13 +29522,73 @@
   "published": "2025-04-23",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
+  "status": "Final",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "76770d9816ba",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cảnh báo thuốc giả HEALMOXY (Amoxicillin) viên nang 500mg tại Cameroon và CH Trung Phi",
+  "title_en": "WHO Medical Product Alert N°2/2025: Falsified HEALMOXY (Amoxicillin) Capsules 500mg",
+  "summary_vi": "WHO phát cảnh báo về 4 lô thuốc giả viên nang HEALMOXY 500mg được phát hiện tại Cameroon và Cộng hòa Trung Phi vào tháng 3/2025. Kết quả kiểm nghiệm cho thấy sản phẩm không chứa hoạt chất amoxicillin và có sai lệch về định dạng ngày sản xuất/hạn dùng. WHO khuyến cáo tăng cường giám sát chuỗi cung ứng và không sử dụng các lô thuốc này.",
+  "summary_en": "WHO has issued Medical Product Alert N°2/2025 concerning four batches of falsified HEALMOXY Capsules 500mg identified in Cameroon and the Central African Republic. Laboratory analysis revealed the capsules contained no amoxicillin. WHO advises increased vigilance across supply chains and immediate discontinuation of use.",
+  "key_points_vi": [
+   "Phát hiện 4 lô HEALMOXY 500mg giả tại Cameroon và Cộng hòa Trung Phi",
+   "Kiểm nghiệm xác định sản phẩm hoàn toàn không chứa amoxicillin",
+   "Ngày sản xuất và hạn dùng in sai định dạng 8 chữ số (ngày/tháng/năm)"
+  ],
+  "key_points_en": [
+   "Four falsified batches of HEALMOXY 500mg detected in Cameroon and Central African Republic",
+   "Laboratory analysis confirmed complete absence of amoxicillin",
+   "Manufacture and expiry dates display an inconsistent 8-digit format (DD/MM/YYYY)"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "WHO đã phát hành Cảnh báo Sản phẩm Y tế số 2/2025 sau khi phát hiện các lô thuốc giả mạo mang nhãn hiệu HEALMOXY (Amoxicillin) Capsules 500mg tại Cameroon và Cộng hòa Trung Phi vào tháng 3/2025. Sản phẩm giả mạo này xuyên tạc về danh tính, thành phần và nguồn gốc, gây rủi ro nghiêm trọng cho sức khỏe cộng đồng.",
+   "background_en": "WHO has issued Medical Product Alert N°2/2025 following the detection of falsified HEALMOXY (Amoxicillin) Capsules 500mg batches in Cameroon and the Central African Republic in March 2025. These falsified products misrepresent their identity, composition, and source, posing significant public health risks.",
+   "details_vi": [
+    "Sản phẩm bị làm giả là viên nang HEALMOXY Capsules 500mg, chứa hoạt chất gốc là amoxicillin dùng để điều trị các nhiễm trùng do vi khuẩn.",
+    "Kết quả phân tích mẫu cho thấy các viên nang giả hoàn toàn không chứa hoạt chất amoxicillin.",
+    "Ít nhất hai sản phẩm giả mạo có định dạng ngày sản xuất và hạn dùng không nhất quán, được hiển thị theo định dạng ngày/tháng/năm gồm tám chữ số (ví dụ: 10/01/2027).",
+    "Sản phẩm giả mạo không có hiệu quả điều trị, có thể làm cho tình trạng nhiễm trùng trở nên tồi tệ hơn hoặc lan rộng, gây nguy hiểm cho người bệnh đặc biệt là trong các trường hợp nhiễm trùng nặng.",
+    "WHO khuyến cáo tăng cường giám sát trong chuỗi cung ứng và thị trường không chính thức/không được quản lý, đồng thời yêu cầu thông báo ngay nếu phát hiện sản phẩm giả."
+   ],
+   "details_en": [
+    "The falsified product is HEALMOXY Capsules 500mg, for which the genuine active pharmaceutical ingredient is amoxicillin used to treat bacterial infections.",
+    "Sample analysis revealed that the falsified capsules did not contain the stated active ingredient, amoxicillin.",
+    "At least two of the falsified products displayed inconsistent formats for manufacture and expiry dates, shown as day/month/year in eight digits (e.g., 10/01/2027).",
+    "These falsified products lack efficacy and can lead to worsening or spreading of infections, posing severe risks to patients, especially those with serious conditions.",
+    "WHO advises increased supply chain and informal market surveillance, and requests immediate notification if these falsified products are detected."
+   ],
+   "affected_vi": "Cán bộ y tế, cơ quan quản lý quốc gia, cơ quan thực thi pháp luật và cộng đồng người bệnh tại các khu vực có nguy cơ bị ảnh hưởng bởi sản phẩm giả mạo.",
+   "affected_en": "Health-care professionals, national regulatory authorities, law enforcement agencies, and patients in regions vulnerable to these falsified products.",
+   "timeline": [
+    {
+     "date": "2025-03",
+     "event_vi": "Phát hiện các sản phẩm HEALMOXY giả mạo tại Cameroon và Cộng hòa Trung Phi và báo cáo cho WHO.",
+     "event_en": "Falsified HEALMOXY products were detected in Cameroon and the Central African Republic and reported to WHO."
+    },
+    {
+     "date": "2025-04-23",
+     "event_vi": "WHO chính thức ban hành Cảnh báo Sản phẩm Y tế N°2/2025.",
+     "event_en": "WHO officially issued Medical Product Alert N°2/2025."
+    }
+   ],
+   "implications_vi": [
+    "Các cơ quan quản lý và doanh nghiệp phân phối cần rà soát chuỗi cung ứng kháng sinh chứa amoxicillin để ngăn chặn nguy cơ thuốc giả xâm nhập.",
+    "Cán bộ y tế cần lưu ý các dấu hiệu bất thường về định dạng ngày tháng trên nhãn (dạng 8 chữ số DD/MM/YYYY) và báo cáo ngay khi phát hiện sản phẩm nghi ngờ.",
+    "Khuyến cáo người sử dụng chỉ mua thuốc từ các nhà cung cấp được cấp phép hợp pháp."
+   ],
+   "implications_en": [
+    "Regulatory authorities and distributors should review the supply chains of amoxicillin-containing antibiotics to prevent the infiltration of falsified medicines.",
+    "Healthcare professionals should be vigilant about atypical date formatting on labels (8-digit DD/MM/YYYY) and report suspected products immediately.",
+    "Patients and consumers are advised to obtain all medical products solely from authorized and licensed suppliers."
+   ],
+   "source_excerpt": "Alert Summary This WHO Medical Product Alert refers to four batches of falsified HEALMOXY Capsules 500mg. The falsified products have been detected in Cameroon and the Central African Republic and were reported to the WHO in March 2025. The active pharmaceutical ingredient in genuine HEALMOXY capsules is amoxicillin: it is an antibiotic used to treat a variety of bacterial infections, including middle ear infections, pneumonia, skin infections, dental infections, and urinary tract infections. How to identify these falsified products These products are falsified as they deliberately misrepresent their identity, composition, and source. Analysis of samples of the falsified HEALMOXY found the capsules did not contain the stated active ingredient, specifically amoxicillin. At least two of the falsified products display inconsistent formats for manufacture and expiry dates. Dates on these falsified products are displayed as day/month/year in eight digits (e.g., 10/01/2027). Please refer to the Annex of this alert for full details of the falsified products. Risks These falsified products are unsafe and may pose significant health risks, particularly for severe infections or vulnerable individuals. The falsified HEALMOXY is not efficacious and should not be used to manage bacterial infections. Amoxicillin is an antibiotic that works by killing bacteria or preventing their growth. Without the active ingredient, these products would not be effective in treating the infection, which could lead to the infection worsening or spreading. It is crucial to detect and remove any falsified HEALMOXY from circulation to prevent harm to patients. Advice to healthcare professionals, regulatory authorities and the public Health-care professionals should report any incident of adverse effects, lack of therapeutic effect or suspected falsification to the National Regulatory Authorities or National Pharmacovigilance Centre. WHO advises increased surveillance and diligence within the supply chains of countries and regions likely to be affected by these falsified products. Increased surveillance of the informal/unregulated market is also advised. National regulatory authorities/health authorities/law enforcement are advised to immediately notify WHO if falsified products are detected in their country. If you are in possession of any of these products, WHO recommends that you do not use them. If you, or someone you know, has, or may have used, these products, or suffered an adverse …"
+  }
  },
  {
   "id": "39eaae404195",
@@ -29506,33 +29600,67 @@
   "title": "Volume 39, Number 1",
   "published": "2025-04-16",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "39eaae404195",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "dd1f6eb7ea1d",
-  "source_id": "who-product-alerts",
-  "agency": "WHO",
-  "source_name": "WHO Medical Product Alerts",
-  "first_seen": "2026-12-13T15:22:11+00:00",
-  "url": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1",
-  "title": "31 March 2025 Medical product alert WHO information notice for users of malaria IVDs 2025/1",
-  "published": "2025-03-31",
-  "excerpt": "",
-  "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "dd1f6eb7ea1d",
+  "ai": true,
+  "cluster_id": "39eaae404195",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 39, Số 1 năm 2025: Dự thảo chuyên luận và hướng dẫn kỹ thuật",
+  "title_en": "WHO Drug Information Volume 39, Number 1 (2025): Draft Monographs and Technical Guidance",
+  "summary_vi": "Tập san WHO Drug Information phát hành số 1 năm 2025 bao gồm các tài liệu tham vấn kỹ thuật cho hoạt chất Aminosalicylate natri, viên nén Ethambutol dihydrochloride, hướng dẫn xây dựng công thức thuốc cho trẻ em và sản xuất liên tục (continuous manufacturing). Ấn phẩm cũng công bố danh mục tên chung quốc tế chính thức Danh sách khuyến nghị INN số 93.",
+  "summary_en": "WHO Drug Information Volume 39, Number 1 includes consultation documents for Aminosalicylate sodium, Ethambutol dihydrochloride tablets, formulation of paediatric medicines, and continuous manufacturing. It also features Recommended INN List No. 93.",
+  "key_points_vi": [
+   "Dự thảo chuyên luận: Aminosalicylate sodium dihydrate, viên giải phóng muộn aminosalicylate, viên ethambutol",
+   "Tài liệu tham vấn: Điểm cần lưu ý về công thức thuốc nhi khoa và sản xuất liên tục (continuous manufacturing)",
+   "Công bố danh mục INN khuyến nghị số 93 (Recommended INN List No. 93)"
+  ],
+  "key_points_en": [
+   "Draft monographs for Aminosalicylate sodium and Ethambutol dihydrochloride tablets",
+   "Points to consider on paediatric formulation and continuous pharmaceutical manufacturing",
+   "Publication of Recommended INN List No. 93"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành tập san WHO Drug Information, Volume 39, Number 1 vào ngày 16/04/2025. Ấn phẩm này cung cấp các tài liệu tham vấn kỹ thuật mới về tiêu chuẩn chất lượng dược phẩm, hướng dẫn phát triển thuốc và danh mục tên chung quốc tế.",
+   "background_en": "The World Health Organization (WHO) has released the WHO Drug Information, Volume 39, Number 1 on April 16, 2025. This publication provides new technical consultation documents on pharmaceutical quality standards, drug development guidelines, and international nonproprietary names.",
+   "details_vi": [
+    "Ấn phẩm công bố các tài liệu tham vấn kỹ thuật cho các hoạt chất và chế phẩm gồm Aminosalicylate sodium dihydrate, Aminosalicylate sodium delayed-release tablets, và Ethambutol dihydrochloride tablets.",
+    "Tập san bao gồm tài liệu hướng dẫn về phát triển thuốc cho trẻ em với tiêu đề 'Development of paediatric medicines: points to consider in formulation'.",
+    "Một tài liệu quan trọng khác là 'WHO points to consider in continuous manufacturing of pharmaceutical products' tập trung vào sản xuất liên tục các sản phẩm dược phẩm.",
+    "Cuối ấn phẩm là Danh sách khuyến nghị INN số 93 (Recommended International Nonproprietary Names List No. 93) công bố các tên chung quốc tế chính thức."
+   ],
+   "details_en": [
+    "The publication announces consultation documents for active substances and preparations including Aminosalicylate sodium dihydrate, Aminosalicylate sodium delayed-release tablets, and Ethambutol dihydrochloride tablets.",
+    "The issue includes a guidance document on pediatric drug development entitled 'Development of paediatric medicines: points to consider in formulation'.",
+    "Another key document is 'WHO points to consider in continuous manufacturing of pharmaceutical products' focusing on the continuous manufacturing of pharmaceutical products.",
+    "The issue concludes with the Recommended International Nonproprietary Names (INN) List No. 93 announcing official international nonproprietary names."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm, các cơ quan quản lý dược, các nhà nghiên cứu và phát triển thuốc, đặc biệt là các đơn vị liên quan đến thuốc trẻ em, sản xuất liên tục và tiêu chuẩn chất lượng hoạt chất.",
+   "affected_en": "Pharmaceutical manufacturers, regulatory authorities, drug researchers and developers, especially entities involved in pediatric medicines, continuous manufacturing, and active substance quality standards.",
+   "timeline": [
+    {
+     "date": "2025-04-16",
+     "event_vi": "Phát hành tập san WHO Drug Information Volume 39, Number 1",
+     "event_en": "Publication of WHO Drug Information Volume 39, Number 1"
+    }
+   ],
+   "implications_vi": [
+    "Rà soát các tài liệu tham vấn kỹ thuật đối với Aminosalicylate natri và Ethambutol dihydrochloride để cập nhật tiêu chuẩn chất lượng.",
+    "Theo dõi hướng dẫn về phát triển công thức thuốc trẻ em và sản xuất liên tục để áp dụng cho các dự án nghiên cứu R&D.",
+    "Cập nhật Danh sách khuyến nghị INN số 93 để tra cứu tên chung quốc tế khi thực hiện hồ sơ đăng ký thuốc."
+   ],
+   "implications_en": [
+    "Review technical consultation documents for Aminosalicylate sodium and Ethambutol dihydrochloride to update quality standards.",
+    "Monitor guidelines on pediatric medicine formulation development and continuous manufacturing for application in R&D projects.",
+    "Update with the Recommended INN List No. 93 to reference international nonproprietary names during drug registration dossier compilation."
+   ],
+   "source_excerpt": "Download (3.9 MB) Overview The first issue of volume 39 for 2025 includes: Consultation Documents: - \"Aminosalicylate sodium dihydrate ( aminosalicylatum natricum dihydricus )\" - \"Aminosalicylate sodium delayed-release tablets ( aminosalicylati natrii compressi ad tardatam liberationem )\" - \"Ethambutol dihydrochloride tablets ( ethambutoli dihydrochloridi compressi )\" - \"Development of paediatric medicines: points to consider in formulation\" - \"WHO points to consider in continuous manufacturing of pharmaceutical products\". The issue concludes with the \" Recommended International Nonproprietary Names (INN) List No. 93 \". Editors World Health Organization Number of pages 339 Reference numbers ISBN: 978-92-4-010910-0 Copyright"
+  }
  },
  {
   "id": "80edabc08271",
@@ -29545,32 +29673,75 @@
   "published": "2025-03-12",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "80edabc08271",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "dc1bf8d0b5f3",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFhJalRzTEt5QVBwSXhJZVd4NE96SkZ4UF9BVHVUYlc2am9uNzNTZzNWaTJzSXhjWkNnVTRyVnRmX0tvbnduM2Q4Z3NiNEZEdnpUa216Sm0yWllPbFpNMVFDZXZfXzBaMkgtcHJTVHNFRVZFX3NvMHlsRTNkWE9iRXdFN3lJaUZHcm9lYzBHVVoxMUdCTnU2MVljUQ?oc=5",
-  "title": "SAP - Validation and GMP Compliance - Live Online Training - GMP-Compliance.org",
-  "published": "2025-02-19",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "dc1bf8d0b5f3",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cảnh báo thuốc giả OXYCONTIN 80mg nhiễm opioid tổng hợp nitazene cực mạnh",
+  "title_en": "WHO Medical Product Alert N°1/2025: Falsified (Contaminated) OXYCONTIN 80mg",
+  "summary_vi": "WHO phát cảnh báo về một lô thuốc giả OXYCONTIN 80mg (oxycodone hydrochloride) nhái nhãn mác của hãng MUNDIPHARMA tại Thụy Sĩ. Kết quả kiểm nghiệm cho thấy viên thuốc không chứa oxycodone mà chứa dẫn xuất nitazene - nhóm opioid tổng hợp có hiệu lực cực mạnh cao hơn hàng trăm lần oxycodone, gây nguy cơ quá liều và tử vong rất cao.",
+  "summary_en": "WHO Medical Product Alert N°1/2025 alerts on a batch of falsified OXYCONTIN 80mg detected in Switzerland imitating genuine Mundipharma Polish market stock. Testing showed zero oxycodone; instead, tablets contained nitazene derivatives, a class of potent synthetic opioids carrying an extreme risk of lethal overdose.",
+  "key_points_vi": [
+   "Thuốc giả nhái OXYCONTIN 80mg của Mundipharma lưu hành tại thị trường không chính thức ở Thụy Sĩ",
+   "Không chứa oxycodone, bị pha trộn dẫn chất nitazene có độc tính và nguy cơ quá liều tử vong đặc biệt cao",
+   "Sai khác bao bì: vị trí số lô và hạn dùng in ở mặt trước vỉ thay vì mặt sau như thuốc thật"
+  ],
+  "key_points_en": [
+   "Falsified product imitates Mundipharma OXYCONTIN 80mg in the Swiss unregulated market",
+   "Contains potent synthetic nitazene compounds instead of oxycodone, posing fatal overdose risks",
+   "Packaging discrepancy: batch and expiry date are printed on the front of the blister rather than the back"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "WHO đã phát hành Cảnh báo sản phẩm y tế số 1/2025 liên quan đến một lô thuốc giả OXYCONTIN 80mg chứa hoạt chất độc hại. Sản phẩm giả mạo này được phát hiện tại thị trường không quản lý ở Thụy Sĩ và được nhà sản xuất chính hãng MUNDIPHARMA báo cáo cho WHO vào tháng 02 năm 2025. Sản phẩm giả mạo nhái theo thuốc OXYCONTIN 80mg chính hãng được cấp phép tại Ba Lan.",
+   "background_en": "WHO has issued Medical Product Alert No. 1/2025 regarding a batch of falsified OXYCONTIN 80mg containing dangerous substances. This falsified product was detected in the unregulated market in Switzerland and reported to WHO in February 2025 by the genuine manufacturer MUNDIPHARMA, imitating genuine OXYCONTIN 80mg authorized in Poland.",
+   "details_vi": [
+    "Sản phẩm giả mạo mang nhãn OXYCONTIN 80mg (oxycodone hydrochloride), là thuốc giảm đau opioid bán tổng hợp dùng cho đau từ trung bình đến nặng.",
+    "Kết quả kiểm nghiệm của Trung tâm Thông tin Thuốc Thành phố Zurich (DIZ) tại Thụy Sĩ cho thấy các viên thuốc giả không chứa oxycodone mà chứa hợp chất nitazene, một loại opioid tổng hợp có hiệu lực cao hơn hàng trăm lần so với oxycodone.",
+    "Các dẫn xuất nitazene có tiềm năng gây nghiện cao, nguy cơ quá liều nghiêm trọng và tử vong ngay cả với liều lượng nhỏ, đặc biệt nguy hiểm khi kết hợp với rượu hoặc chất ức chế thần kinh khác.",
+    "Sản phẩm giả mạo nhái theo thuốc do MUNDIPHARMA sản xuất và tiếp thị tại thị trường Ba Lan; hãng MUNDIPHARMA đã xác nhận sản phẩm này không phải do công ty sản xuất.",
+    "Điểm khác biệt nhận diện trên vỉ thuốc giả: vị trí số lô và hạn sử dụng được in ở mặt trước vỉ thuốc, trong khi thuốc thật có ở mặt sau; trên vỉ giả, hạn sử dụng nằm bên trái và số lô nằm bên phải, ngược lại với thuốc thật có số lô bên trái và hạn sử dụng bên phải.",
+    "Sản phẩm giả mạo OXYCONTIN trước đây cũng từng được báo cáo tại Ba Lan, Thụy Sĩ, Thụy Điển và Ireland."
+   ],
+   "details_en": [
+    "The falsified product is labeled as OXYCONTIN 80mg (oxycodone hydrochloride), a semi-synthetic opioid indicated for moderate to severe pain.",
+    "Laboratory testing by the Drug Information Centre of the City of Zurich (DIZ) in Switzerland revealed that the falsified tablets did not contain oxycodone, but instead contained a synthetic opioid likely to be a nitazene compound, which is hundreds of times stronger than oxycodone.",
+    "Nitazene derivatives carry a high addiction potential, extreme overdose risk, and potential death even in small doses, posing severe dangers when combined with alcohol or other depressants.",
+    "The falsified product imitates OXYCONTIN manufactured and marketed by MUNDIPHARMA in Poland, which confirmed that the product is falsified and not produced by their company.",
+    "Visible discrepancies on the falsified blister strip include the batch and expiry date placed on the front side instead of the back; on the falsified version, the expiry date is on the left and batch number on the right, whereas genuine products have the batch number on the left and expiry date on the right.",
+    "Falsified OXYCONTIN has previously been reported to WHO from Poland, Switzerland, Sweden, and Ireland."
+   ],
+   "affected_vi": "Người bệnh, người sử dụng thuốc qua thị trường không chính thống/không quản lý, nhân viên y tế và cơ quan quản lý dược tại các quốc gia có nguy cơ ảnh hưởng.",
+   "affected_en": "Patients, individuals obtaining medicines through informal/unregulated markets, health-care professionals, and national regulatory authorities in potentially affected countries.",
+   "timeline": [
+    {
+     "date": "2025-02",
+     "event_vi": "Nhà sản xuất MUNDIPHARMA báo cáo sản phẩm giả mạo cho WHO.",
+     "event_en": "Genuine manufacturer MUNDIPHARMA reported the falsified product to WHO."
+    },
+    {
+     "date": "2025-03-12",
+     "event_vi": "WHO chính thức phát hành Cảnh báo sản phẩm y tế số 1/2025.",
+     "event_en": "WHO formally issued Medical Product Alert No. 1/2025."
+    }
+   ],
+   "implications_vi": [
+    "Cần tăng cường giám sát chuỗi cung ứng dược phẩm và thị trường không chính thức để phát hiện kịp thời các sản phẩm giả mạo tương tự.",
+    "Cán bộ y tế và cơ quan quản lý cần nâng cao cảnh giác với các ca quá liều opioid có thể do ngộ độc nitazene từ thuốc trôi nổi.",
+    "Khuyến cáo người dân chỉ mua thuốc từ các nhà cung cấp được cấp phép hợp pháp."
+   ],
+   "implications_en": [
+    "Increase surveillance of pharmaceutical supply chains and informal markets to promptly detect similar falsified products.",
+    "Health-care professionals and regulatory authorities should be vigilant regarding potential opioid overdoses caused by nitazene poisoning from unregulated products.",
+    "Advise the public to obtain all medical products solely from authorized and licensed suppliers."
+   ],
+   "source_excerpt": "Alert Summary This WHO Medical Product Alert refers to one batch of falsified OXYCONTIN 80mg (oxycodone hydrochloride). The falsified product was detected in the unregulated market in Switzerland and reported to WHO in February 2025 by the genuine manufacturer MUNDIPHARMA. The falsified product imitates genuine OXYCONTIN 80mg authorized in Poland. OXYCONTIN (oxycodone hydrochloride) is a semi-synthetic opioid indicated for the treatment of moderate to severe pain. Laboratory testing of samples of the falsified product was conducted by the Drug Information Centre of the City of Zurich (DIZ), Switzerland. DIZ’s drug checking service determined that the tablets did not contain oxycodone, but a synthetic opioid likely to be a nitazene compound. Nitazene derivatives (e.g., metonitazene, isotonitazene, fluonitazene) are potent synthetic opioids, primarily used in research due to their high addiction potential and severe side-effects. These substances can be hundreds of times stronger than oxycodone, posing a high overdose risk. Limited information is available on their risks, toxicity, side-effects, and long-term consequences. How to identify this falsified product This product is confirmed as falsified because it deliberately misrepresents its identity, composition, and source. The falsified product imitates OXYCONTIN 80mg manufactured and marketed by MUNDIPHARMA in the Polish market. MUNDIPHARMA has confirmed that the product, subject of this alert, is falsified and was not produced by their company In identifying this product as falsified, the following visible discrepancies were noted The placement of the batch and expiry date on the falsified product is incorrect. On the falsified product the batch and expiry date are visible on the front side of the blister strip. Genuine OXYCONTIN has the batch and expiry date visible on the back of the blister strip. On the falsified product the expiry date is on the left and the batch number on the right. Genuine OXYCONTIN has the batch number on the left and the expiry date on the right. Please refer to the Annex of this Alert for full details of the falsified product. Risks This falsified product has been found to contain undeclared nitazene compounds, which pose a significant risk due to the high likelihood of adverse events, even in small doses. Nitazenes produce effects similar to other opioids. Their high potency carries a high risk of overdose and death. Using nitazene derivatives has been linked to several …"
+  }
  },
  {
   "id": "9594c333d61e",
@@ -29582,33 +29753,71 @@
   "title": "Volume 38, Number 4",
   "published": "2025-02-14",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "9594c333d61e",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "d4ff8269c9e4",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fQ2NCZWdrWHpLRG9pdGtHck5aeGdRZDYyR0RJTDlvNEdoRUYycjVkZmtuRnVmaGtwejM4aWt3U1R4b3ptelE?oc=5",
-  "title": "Welcome to the European GDP Association",
-  "published": "2025-01-09",
-  "excerpt": "Nguồn: https://gdp.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "d4ff8269c9e4",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 38, Số 4: Báo cáo hội nghị ICDRA và chuyên luận Biowaiver BCS",
+  "title_en": "WHO Drug Information Volume 38, Number 4: ICDRA Proceedings and BCS-Based Biowaiver Monograph",
+  "summary_vi": "Ấn phẩm tập san WHO Drug Information công bố kỷ yếu hội nghị ICDRA lần thứ 19, chuyên luận miễn thử tương đương sinh học (biowaiver) dựa trên BCS cho Hydrochlorothiazide và kết quả đánh giá thử nghiệm hiệu lực huyết thanh học vaccine ho gà toàn tế bào. Tập san kèm theo phân loại mã ATC/DDD và danh sách tên chung quốc tế đề xuất Proposed INN List 132.",
+  "summary_en": "WHO Drug Information Volume 38, Number 4 includes proceedings of the 19th ICDRA, a BCS-based biowaiver monograph for hydrochlorothiazide, and evaluation of pertussis vaccine potency testing. The issue also provides ATC/DDD classifications and Proposed INN List No. 132.",
+  "key_points_vi": [
+   "Công bố chuyên luận miễn thử tương đương sinh học (BCS-based Biowaiver Monograph) cho Hydrochlorothiazide",
+   "Đánh giá liên phòng thử nghiệm xác định hiệu lực huyết thanh học vaccine ho gà toàn tế bào",
+   "Công bố danh mục đề xuất tên chung quốc tế Proposed INN List No. 132 và cập nhật mã ATC/DDD"
+  ],
+  "key_points_en": [
+   "Publication of the BCS-based biowaiver monograph for Hydrochlorothiazide",
+   "Inter-laboratory assessment results for whole-cell pertussis vaccine serological potency testing",
+   "Release of Proposed INN List No. 132 and ATC/DDD classification updates"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành tập san WHO Drug Information, Volume 38, Number 4. Ấn phẩm này tổng hợp các tin tức quản lý dược, chuyên luận khoa học và các danh sách phân loại quốc tế mới nhất.",
+   "background_en": "The World Health Organization (WHO) has released the WHO Drug Information, Volume 38, Number 4. This publication compiles the latest regulatory news, scientific monographs, and international classification lists.",
+   "details_vi": [
+    "Ấn bản thứ tư và cũng là cuối cùng của tập 38 bao gồm phần Tin tức quản lý dược với kỷ yếu và khuyến nghị từ Hội nghị Quốc tế các Cơ quan Quản lý Dược phẩm lần thứ 19 (ICDRA).",
+    "Phần Tin tức dược phẩm công bố việc thiết lập Giá trị hấp thụ riêng cho Albendazole và Atazanavir Sulfate cùng ứng dụng trong kiểm nghiệm chất lượng thuốc.",
+    "Báo cáo về Chương trình Đảm bảo Chất lượng Ngoại vi của WHO - Giai đoạn 11 và đánh giá chất lượng viên nén Hydrochlorothiazide giải phóng tức thời tại Nam Phi được trình bày chi tiết.",
+    "Ấn phẩm cung cấp Chuyên luận miễn thử tương đương sinh học (biowaiver) dựa trên Hệ thống Phân loại Sinh dược học (BCS) cho hoạt chất Hydrochlorothiazide.",
+    "Kết quả đánh giá đa phòng thí nghiệm đối với Thử nghiệm hiệu lực huyết thanh học vaccine ho gà trong việc kiểm tra hiệu lực vaccine chứa thành phần ho gà toàn tế bào cũng được cập nhật.",
+    "Phần thứ hai của tập san chứa Danh sách Phân loại ATC/DDD (Tạm thời và Chính thức) và kết thúc với Danh sách Tên chung quốc tế đề xuất (Proposed INN List 132)."
+   ],
+   "details_en": [
+    "The fourth and final issue of volume 38 includes Regulatory News featuring proceedings and recommendations from the 19th International Conference of Drug Regulatory Authorities (ICDRA).",
+    "The Pharmaceutical News section publishes the Establishment of Specific Absorbance Values for Albendazole and Atazanavir Sulfate and their application in quality control testing of medicines.",
+    "A report on the World Health Organization External Quality Assurance Scheme - Phase 11 and a quality assessment of immediate release solid oral Hydrochlorothiazide tablets in South Africa are detailed.",
+    "The publication provides a BCS-Based Biowaiver Monograph for Hydrochlorothiazide.",
+    "Results of a multilaboratory assessment of the pertussis serological potency test for potency testing of whole-cell pertussis-containing vaccines are also updated.",
+    "The second part of the issue contains the ATC/DDD Classification (Temporary and Final) List and concludes with the Proposed International Nonproprietary Names (INN) List No. 132."
+   ],
+   "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia, nhà sản xuất dược phẩm, các phòng thí nghiệm kiểm nghiệm chất lượng thuốc và các nhà phát triển sản phẩm thuốc generic hoặc vaccine.",
+   "affected_en": "National drug regulatory authorities, pharmaceutical manufacturers, drug quality control laboratories, and developers of generic drugs or vaccines.",
+   "timeline": [
+    {
+     "date": "2025-02-14",
+     "event_vi": "WHO phát hành tập san WHO Drug Information Volume 38, Number 4",
+     "event_en": "WHO published WHO Drug Information Volume 38, Number 4"
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi chuyên luận BCS-based biowaiver cho Hydrochlorothiazide để tham khảo khi xây dựng hồ sơ miễn thử tương đương sinh học.",
+    "Cập nhật các giá trị hấp thụ riêng của Albendazole và Atazanavir Sulfate để áp dụng vào công tác kiểm nghiệm chất lượng và tiêu chuẩn kỹ thuật.",
+    "Rà soát danh sách Proposed INN List 132 và phân loại ATC/DDD để cập nhật tên gọi và mã số quốc tế cho các sản phẩm đang phát triển."
+   ],
+   "implications_en": [
+    "Monitor the BCS-based biowaiver monograph for Hydrochlorothiazide as a reference when preparing biowaiver dossiers.",
+    "Update the specific absorbance values for Albendazole and Atazanavir Sulfate to apply in quality control testing and technical specifications.",
+    "Review Proposed INN List 132 and ATC/DDD classifications to update international names and codes for products under development."
+   ],
+   "source_excerpt": "Download (7.9 MB) Overview The fourth and last issue of volume 38 includes: Regulatory News: \" 19th International Conference of Drug Regulatory Authorities (ICDRA) proceedings and recommendations \" Pharmaceutical News: \" Establishment of the Specific Absorbance Values for Albendazole and Atazanavir Sulfate and the Application thereof in the QC Testing of Medicines \" \" World Health Organization External Quality Assurance Scheme - Phase 11 \" \" Quality of Immediate Release Solid Oral Hydrochlorothiazide Tablets in South Africa \" \" BCS-Based Biowaiver Monograph for Hydrochlorothiazide \" \" Potency Testing of Whole-Cell Pertussis-Containing Vaccines: Results of Multilaboratory Assessment of the Pertussis Serological Potency Test \". The second part of the issue , contains the \" ATC/DDD Classification (Temporary and Final) List \" and concludes with the \" Proposed International Nonproprietary Names (INN) List No. 13 2 \". Editors World Health Organization Number of pages 460 Reference numbers ISBN: 978-92-4-010703-8 Copyright"
+  }
  },
  {
   "id": "98e5dce2eebb",
@@ -29621,32 +29830,80 @@
   "published": "2024-12-23",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "98e5dce2eebb",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "6c0a19c9dd10",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJRlhPYnQ0RDBRSlpOQlduV20wZVF3d1lCUUI0UXAweDhoWkU0WE1LMDFMMGNhZXhJV2t2U0dOYnZCd090c240RHN2MWhLRzQ?oc=5",
-  "title": "The ECA Analytical Quality Control Group",
-  "published": "2024-12-14",
-  "excerpt": "Nguồn: https://analytical.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "6c0a19c9dd10",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO cập nhật cảnh báo thuốc sinh học giả IMFINZI (durvalumab) 500mg/10ml",
+  "title_en": "WHO Medical Product Alert N°5/2024 (Updated): Falsified IMFINZI (durvalumab) Injection 500mg/10ml",
+  "summary_vi": "WHO cập nhật cảnh báo về thuốc sinh học điều trị ung thư IMFINZI (durvalumab) 500mg/10ml giả mạo lô BAVX, được ghi nhận tại nhiều quốc gia bao gồm Lebanon, Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan và Uzbekistan. Kết quả kiểm nghiệm từ AstraZeneca xác nhận một số lọ thuốc giả hoàn toàn không có hoạt chất. Nhân viên y tế và cơ quan quản lý được khuyến cáo tăng cường kiểm tra bao bì và chuỗi cung ứng.",
+  "summary_en": "WHO updated Medical Product Alert N°5/2024 regarding falsified oncology biologic IMFINZI (durvalumab) 500mg/10ml (batch BAVX) identified in Lebanon, Armenia, Türkiye, India, Pakistan, and Uzbekistan. AstraZeneca confirmed that tested vials contained zero active pharmaceutical ingredient, posing severe life-threatening risks to cancer patients.",
+  "key_points_vi": [
+   "Thuốc giả IMFINZI lô BAVX phát hiện tại Lebanon, Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan, Uzbekistan",
+   "Kiểm nghiệm của hãng AstraZeneca xác nhận nhiều lọ không chứa hoạt chất durvalumab",
+   "Dấu hiệu nhận biết: mã 2D data matrix đặt ở giữa hộp, ô hiển thị hàm lượng màu xanh nhạt, niêm phong nắp chai bị nhăn"
+  ],
+  "key_points_en": [
+   "Falsified IMFINZI lot BAVX detected in Lebanon, Armenia, Türkiye, India, Pakistan, and Uzbekistan",
+   "AstraZeneca laboratory testing confirmed vials contained no active ingredient",
+   "Visual discrepancies include centrally positioned 2D matrix, pale green strength box, and creased vial crimps"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành bản cập nhật cho Thông báo sản phẩm y tế số 5/2024 (Medical Product Alert N°5/2024) liên quan đến các sản phẩm thuốc sinh học giả mạo mang nhãn hiệu IMFINZI (durvalumab) dung dịch tiêm 500mg/10ml. Văn bản này được ban hành nhằm cảnh báo các cơ quan quản lý, nhân viên y tế và bệnh nhân về sự lưu hành của các lô thuốc giả không chứa hoạt chất, có nguy cơ đe dọa tính mạng người bệnh. Ban đầu được phát hiện tại một số quốc gia vào cuối năm 2024, thông báo tiếp tục được cập nhật vào năm 2025 sau khi ghi nhận thêm các quốc gia mới xuất hiện sản phẩm này.",
+   "background_en": "The World Health Organization (WHO) issued an update to Medical Product Alert N°5/2024 regarding falsified biological products labeled as IMFINZI (durvalumab) 500mg/10ml injection. This alert was published to warn regulatory authorities, healthcare professionals, and patients about the circulation of falsified products lacking active ingredients, posing life-threatening risks to patients. Initially detected in several countries in late 2024, the alert was updated in 2025 following the identification of the product in additional new countries.",
+   "details_vi": [
+    "WHO đã phát đi cảnh báo về các sản phẩm giả mạo nhãn hiệu IMFINZI (durvalumab) dạng dung dịch đậm đặc để pha truyền, chứa hoạt chất đơn dòng (monoclonal antibody) dùng trong điều trị ung thư biểu mô tuyến phổi không tế bào nhỏ (NSCLC) và các loại ung thư khác.",
+    "Các sản phẩm giả mạo này bị phát hiện tại cả chuỗi cung ứng được quản lý (tại Lebanon) và chuỗi cung ứng không được quản lý (tại Armenia, Thổ Nhĩ Kỳ, Ấn Độ, Pakistan và Uzbekistan).",
+    "Nhà sản xuất chính hãng AstraZeneca đã xác nhận các sản phẩm bị nêu trong cảnh báo là giả mạo và kết quả kiểm nghiệm phòng thí nghiệm cho thấy một số lọ hoàn toàn không chứa hoạt chất dược phẩm (API).",
+    "Lô thuốc chính hãng IMFINZI mang mã BAVX tương ứng với ngày sản xuất 10-2021 và hạn dùng 09-2024; bất kỳ sự kết hợp nào khác giữa số lô và ngày tháng đều đáng ngờ.",
+    "Đặc điểm nhận diện sản phẩm giả bao gồm: mã ma trận dữ liệu 2D nằm ở giữa thay vì góc trên cùng bên phải của hộp; mặt chứa mã 2D, số lô, ngày sản xuất và hạn dùng có màu đen và trắng thay vì hoàn toàn màu đen; hình chữ nhật hiển thị hàm lượng có màu xanh lá cây nhạt thay vì xanh đậm; phần niêm phong bằng kim loại ở cổ lọ không có nếp nhăn.",
+    "Việc sử dụng thuốc giả này không an toàn, có thể đe dọa tính mạng, dẫn đến việc điều trị bị chậm trễ hoặc kém hiệu quả."
+   ],
+   "details_en": [
+    "WHO issued an alert regarding falsified products branded as IMFINZI (durvalumab) sterile concentrate for infusion, containing a monoclonal antibody active ingredient used to treat Non-Small Cell Lung Cancer (NSCLC) and other cancers.",
+    "These falsified products were detected within both the regulated supply chain (in Lebanon) and unregulated supply chains (in Armenia, Türkiye, India, Pakistan, and Uzbekistan).",
+    "The genuine manufacturer, AstraZeneca, confirmed that the products identified in the alert are falsified, and laboratory testing showed that some vials contained no active pharmaceutical ingredient (API).",
+    "Genuine IMFINZI lot BAVX is associated with a manufacturing date of 10-2021 and an expiry date of 09-2024; any other combination of dates or lot numbers should be considered suspicious.",
+    "Identification features of the falsified products include: the 2D data matrix is displayed in the middle instead of the upper-right of the box; the face showing the 2D data matrix, lot number, manufacturing and expiry dates is black and white rather than totally black; the strength rectangle is a paler green instead of dark green; and the metal neck crimp of the vial has no creases.",
+    "The use of these falsified products is unsafe, potentially life-threatening, and can lead to ineffective or delayed treatment."
+   ],
+   "affected_vi": "Các cơ quan quản lý quốc gia, nhân viên y tế, bệnh nhân ung thư sử dụng thuốc sinh học IMFINZI (durvalumab), cùng các nhà phân phối chuỗi cung ứng dược phẩm tại các quốc gia bị ảnh hưởng và khu vực lân cận.",
+   "affected_en": "National regulatory authorities, healthcare professionals, cancer patients using the biologic medicine IMFINZI (durvalumab), and pharmaceutical supply chain distributors in affected countries and surrounding regions.",
+   "timeline": [
+    {
+     "date": "2024-11",
+     "event_vi": "Sản phẩm giả mạo được báo cáo lên WHO từ Lebanon, Armenia và Thổ Nhĩ Kỳ.",
+     "event_en": "Falsified products were reported to WHO from Lebanon, Armenia, and Türkiye."
+    },
+    {
+     "date": "2024-12-23",
+     "event_vi": "WHO ban hành Thông báo sản phẩm y tế số 5/2024.",
+     "event_en": "WHO issued Medical Product Alert N°5/2024."
+    },
+    {
+     "date": "2025-08-26",
+     "event_vi": "WHO cập nhật thông báo dựa trên thông tin bổ sung xác định thêm các quốc gia mới gồm Ấn Độ, Pakistan và Uzbekistan.",
+     "event_en": "WHO updated the alert based on additional information identifying three new countries: India, Pakistan, and Uzbekistan."
+    }
+   ],
+   "implications_vi": [
+    "Cơ quan quản lý và các đơn vị nhập khẩu cần tăng cường giám sát chuỗi cung ứng, đặc biệt lưu ý kiểm tra các lô thuốc IMFINZI có mã số và bao bì đáng ngờ.",
+    "Nhân viên y tế và dược sĩ nhà thuốc cần kiểm tra kỹ lưỡng các đặc điểm nhận diện bao bì như mã ma trận 2D, màu sắc hộp và phần niêm phong lọ thuốc trước khi sử dụng.",
+    "Cần lập tức thông báo cho cơ quan chức năng hoặc trung tâm cảnh giác dược nếu phát hiện các sản phẩm nghi ngờ giả mạo hoặc có dấu hiệu bất thường về hiệu quả điều trị."
+   ],
+   "implications_en": [
+    "Regulatory authorities and importers should enhance supply chain surveillance, paying close attention to verifying IMFINZI batches with suspicious lot numbers and packaging.",
+    "Healthcare professionals and hospital pharmacists must thoroughly check packaging identifiers such as the 2D data matrix, box color, and vial metal crimp prior to administration.",
+    "Any suspected falsified products or unexpected lack of therapeutic efficacy should be immediately reported to national regulatory authorities or pharmacovigilance centers."
+   ],
+   "source_excerpt": "UPDATE to Medical Product Alert N°5/2024 Alert Summary This WHO Medical Product Alert refers to one batch of falsified IMFINZI (durvalumab) injection 500mg/10ml. The falsified products have been detected in the regulated supply chain in Lebanon, and the unregulated supply chain in Armenia and Türkiye, and were reported to WHO in November 2024. This update (26 August 2025) is based on additional information provided to WHO in 2025, which identified falsified IMFINZI, in three new countries - India, Pakistan and Uzbekistan. WHO also issued Medical Product N°3/2025 identifying three other batches of falsified IMFINZI. IMFINZI is a sterile concentrate for infusion. It contains the active pharmaceutical ingredient durvalumab which is a monoclonal antibody. As monotherapy, it is indicated for the treatment of Non-Small Cell Lung Cancer (NSCLC) in adults. It is also used in combination with other medicines to treat other types of cancer. Information provided to WHO by AstraZeneca, the genuine manufacturer of IMFINZI, has confirmed that the products identified in this Alert are falsified. Laboratory analysis of samples of the falsified IMFINZI have been carried out by AstraZeneca. The analysis confirmed that some vials of the falsified product contained no active pharmaceutical ingredient. How to identify this falsified product These products are falsified because they deliberately misrepresent their identity, composition, and source. To identify these falsified products, check for the following: Genuine IMFINZI lot BAVX is associated with the manufacturing date of 10-2021 and an expiry date of 09-2024. A combination of any other dates or lot number should be considered suspicious. The 2D data matrix is displayed in the middle instead of the upper-right of the box. The face where the 2D data matrix, lot number, manufacturing and expiry dates are displayed should be in black and white, not totally black. The rectangle, displaying the strength of the medicine, should be in a paler green colour rather than dark green. The metal crimp of the closure around the neck of the vial should not be creased. Risks These falsified products should be considered unsafe, and their use may be life threatening in some circumstances. The use of these falsified IMFINZI products may lead to ineffective or delayed treatment. It is important to detect and remove any falsified IMFINZI (durvalumab) injections from circulation so as to prevent harm to patients. Advice to healthcare …"
+  }
  },
  {
   "id": "8e29fbb855c6",
@@ -29658,14 +29915,29 @@
   "title": "Volume 38, Number 3",
   "published": "2024-12-02",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "8e29fbb855c6",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information: Tập 38, Số 3",
+  "title_en": "WHO Drug Information: Volume 38, Number 3",
+  "summary_vi": "Tạp chí WHO Drug Information Tập 38 Số 3 bao gồm Tài liệu tham vấn về thực hành tốt của cơ quan quản lý quốc gia trong việc thực hiện thủ tục đăng ký phối hợp cho các sản phẩm y tế, và Danh sách tên quốc tế không độc quyền (INN) được khuyến nghị số 92.",
+  "summary_en": "WHO Drug Information Volume 38 Number 3 includes a consultation document on good practices of national regulatory authorities in implementing collaborative registration procedures for medical products, and International Nonproprietary Names (INN) Recommended List No. 92.",
+  "key_points_vi": [
+   "Bao gồm tài liệu tham vấn về thủ tục đăng ký phối hợp cho sản phẩm y tế.",
+   "Công bố Danh sách INN được khuyến nghị số 92."
+  ],
+  "key_points_en": [
+   "Includes consultation document on collaborative registration procedures for medical products.",
+   "Publishes INN Recommended List No. 92."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "e4c663fc825e",
@@ -29677,52 +29949,29 @@
   "title": "Volume 38, Number 2",
   "published": "2024-12-02",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "e4c663fc825e",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "56b7fd019267",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-15T00:20:51+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EOERjUFkxemNrZ2JweGRhUENqWWQ3Uk02RG1JaGZyWmZ0b0ttY0lHTXVDRWRidDY2MG5RRUlLVGY0SUFYWHBuWTlCblFjWm5XZnRnSmhWY28?oc=5",
-  "title": "Welcome to the ECA Visual Inspection Group",
-  "published": "2024-10-24",
-  "excerpt": "Nguồn: https://visual-inspection.gmp-compliance.org",
   "date_checked": true,
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "56b7fd019267",
-  "is_primary": true
- },
- {
-  "id": "967f8f1d5c42",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JX2JhTXFJamliWVdKeHVPZmtXZEw1bTVXQmJiNzFpOVNqdGt4WFRWRWFPWEVhREJLbWRfb2Y3Z2U5QTI3bG5vUjlB?oc=5",
-  "title": "Welcome to the ECA DI & IT Compliance Group - GMP-Compliance.org",
-  "published": "2024-10-17",
-  "excerpt": "Nguồn: https://di-itc.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "967f8f1d5c42",
-  "is_primary": true,
-  "date_checked": true
+  "title_vi": "WHO Drug Information: Tập 38, Số 2",
+  "title_en": "WHO Drug Information: Volume 38, Number 2",
+  "summary_vi": "Tạp chí WHO Drug Information Tập 38 Số 2 bao gồm Tài liệu tham vấn về thực hành tốt của cơ quan quản lý quốc gia trong việc thực hiện thủ tục đăng ký phối hợp cho các sản phẩm y tế và Danh sách tên quốc tế không độc quyền (INN) được khuyến nghị số 92.",
+  "summary_en": "WHO Drug Information Volume 38 Number 2 includes a consultation document on good practices of national regulatory authorities in implementing collaborative registration procedures for medical products and International Nonproprietary Names (INN) Recommended List No. 92.",
+  "key_points_vi": [
+   "Bao gồm tài liệu tham vấn về thủ tục đăng ký phối hợp cho sản phẩm y tế.",
+   "Cung cấp danh sách INN được khuyến nghị số 92."
+  ],
+  "key_points_en": [
+   "Includes consultation document on collaborative registration procedures for medical products.",
+   "Provides INN Recommended List No. 92."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "f830da8b4d11",
@@ -29735,32 +29984,99 @@
   "published": "2024-10-10",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "f830da8b4d11",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "e7a455c2d778",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52MnZZaHdLMUFTbjJxRTQ2a0VjVE1rSFk4TnlsTnZ6RlZfcEdLRXYzYjVHV29MUVRWN2FWQ1U3bUtrWnlkR1FPejNLZmNvdVdrTG9PVzZ1NzBjZFZkR3VJWUhQWFl6RkxFQWY2NGkzOA?oc=5",
-  "title": "Annex 2 - GMP-Compliance.org",
-  "published": "2024-08-25",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "e7a455c2d778",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Cảnh báo sản phẩm y tế số 4/2024: Propylene Glycol USP/EP giả mạo",
+  "title_en": "Medical Product Alert N°4/2024: Falsified USP/EP PROPYLENE GLYCOL",
+  "summary_vi": "WHO cảnh báo về các lô Propylene Glycol USP/EP mang nhãn hiệu DOW giả mạo được phát hiện tại Pakistan vào tháng 8/2024, bị nhiễm chất độc hại Ethylene Glycol. Nguyên liệu này được sử dụng làm tá dược trong sản xuất thuốc uống dạng lỏng và có nguy cơ phân phối rộng rãi qua thị trường không chính thức. WHO khuyến cáo các nhà sản xuất phải kiểm tra nguyên liệu đầu vào trước khi sử dụng.",
+  "summary_en": "WHO alerts about falsified DOW USP/EP PROPYLENE GLYCOL batches detected in Pakistan in August 2024, contaminated with Ethylene Glycol. This raw material is used as an excipient in oral liquid medicines and risks distribution through informal markets. WHO advises manufacturers to test all incoming raw material batches before use.",
+  "key_points_vi": [
+   "Phát hiện 3 lô Propylene Glycol giả mạo nhãn hiệu DOW tại Pakistan bị nhiễm Ethylene Glycol.",
+   "Nguy cơ gây tổn thương thận cấp tính và tử vong khi sử dụng trong thuốc uống dạng lỏng.",
+   "Nhà sản xuất cần mua nguyên liệu từ nhà cung cấp đã phê duyệt và kiểm tra từng lô nguyên liệu đầu vào."
+  ],
+  "key_points_en": [
+   "Three falsified batches of DOW-labeled Propylene Glycol detected in Pakistan contaminated with Ethylene Glycol.",
+   "Risk of acute kidney injury and death when used in oral liquid medicines.",
+   "Manufacturers must source from approved suppliers and test each incoming raw material batch."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế số 4/2024 sau khi phát hiện ba lô nguyên liệu Propylene Glycol USP/EP mang nhãn hiệu DOW giả mạo tại Pakistan vào tháng 8/2024. Các nguyên liệu này bị nhiễm chất độc hại Ethylene Glycol và có liên quan đến nguy cơ sản xuất thuốc uống dạng lỏng độc hại. Sự việc này tiếp nối cảnh báo số 1/2024 được đưa ra vào tháng 4/2024 về tình trạng tương tự.",
+   "background_en": "WHO issued Medical Product Alert N°4/2024 following the detection of three new falsified batches of DOW USP/EP PROPYLENE GLYCOL in Pakistan in August 2024. These raw materials were found to be contaminated with toxic Ethylene Glycol and present risks to oral liquid medicines manufacturing, following a previous alert in April 2024.",
+   "details_vi": [
+    "WHO phát đi cảnh báo về ba lô nguyên liệu Propylene Glycol USP/EP giả mạo mang nhãn hiệu DOW được phát hiện tại Pakistan vào tháng 8/2024 và thông báo cho WHO vào tháng 9/2024.",
+    "Tập đoàn DOW đã xác nhận các vật liệu này là giả mạo, không do DOW sản xuất hoặc cung cấp, đồng thời tất cả các số lô trên nhãn và giấy chứng nhận phân tích đều bị làm giả.",
+    "Kết quả kiểm nghiệm phòng thí nghiệm ngày 8/10/2024 bởi Cơ quan Quản lý Dược phẩm Pakistan (DRAP) đối với lô F8900L8PPD6 xác nhận bị nhiễm Ethylene Glycol với tỷ lệ 0.7624% v/v.",
+    "Các nguyên liệu giả mạo này có thể đã được chào bán trực tuyến và phân phối sang các quốc gia khác thông qua thị trường không chính thức hoặc không được quản lý.",
+    "Nguyên liệu nhiễm độc có thể gây ra các triệu chứng ngộ độc nghiêm trọng như đau bụng, nôn mửa, tiêu chảy, bí tiểu, đau đầu, thay đổi trạng thái tâm thần và tổn thương thận cấp tính dẫn đến tử vong.",
+    "WHO yêu cầu các nhà sản xuất thuốc uống dạng lỏng kiểm tra từng lô nguyên liệu đầu vào (đặc biệt là propylene glycol, sorbitol, glycerin/glycerol) đối với tạp chất ethylene glycol và diethylene glycol trước khi sử dụng.",
+    "Phương pháp sắc ký khí (Gas Chromatography - GC) được khuyến nghị sử dụng; trong trường hợp không có GC, có thể áp dụng phương pháp sắc ký lớp mỏng (TLC) bán định lượng theo Dược điển Quốc tế để sàng lọc trước khi xác nhận bằng GC."
+   ],
+   "details_en": [
+    "WHO issued an alert regarding three new falsified batches of DOW USP/EP PROPYLENE GLYCOL detected in Pakistan in August 2024 and reported to WHO in September 2024.",
+    "DOW confirmed that these materials are falsified and were not manufactured or supplied by DOW, noting that all batch numbers and certificates of analysis on the containers are fraudulent.",
+    "Laboratory analysis conducted by the Drug Regulatory Authority of Pakistan (DRAP) on 8 October 2024 confirmed that falsified batch F8900L8PPD6 was contaminated with Ethylene Glycol at 0.7624% v/v.",
+    "These falsified materials may have been offered for sale online and distributed internationally through informal or unregulated markets.",
+    "Consumption of these contaminants can cause severe toxic effects including abdominal pain, vomiting, diarrhea, inability to pass urine, headache, altered mental state, and acute kidney injury leading to death.",
+    "WHO urges manufacturers of oral liquid medicines to test every batch of incoming raw materials at risk (such as propylene glycol, sorbitol, and glycerin/glycerol) for ethylene glycol and diethylene glycol before use.",
+    "Gas Chromatography (GC) is recommended as a primary analytical technique, or alternatively, a two-level approach using semi-quantitative thin-layer chromatography (TLC) for initial screening followed by GC confirmation."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm (đặc biệt là thuốc uống dạng lỏng sử dụng tá dược propylene glycol, sorbitol, glycerin/glycerol), nhà phân phối, cơ quan quản lý dược quốc gia và bệnh nhân sử dụng thuốc uống dạng lỏng.",
+   "affected_en": "Pharmaceutical manufacturers (particularly of oral liquid medicines using excipients like propylene glycol, sorbitol, and glycerin/glycerol), distributors, national regulatory authorities, and patients consuming oral liquid medicines.",
+   "timeline": [
+    {
+     "date": "2024-04",
+     "event_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế số 1/2024 liên quan đến 5 lô propylene glycol giả mạo bị nhiễm ethylene glycol tại Pakistan.",
+     "event_en": "WHO issued Medical Product Alert No.1/2024 regarding five batches of falsified propylene glycol contaminated with ethylene glycol in Pakistan."
+    },
+    {
+     "date": "2024-08-22",
+     "event_vi": "Cơ quan Quản lý Dược phẩm Pakistan (DRAP) ban hành cảnh báo nhanh quốc gia về các lô propylene glycol giả mạo mới.",
+     "event_en": "The Drug Regulatory Authority of Pakistan (DRAP) issued a national rapid alert detailing the new falsified propylene glycol batches."
+    },
+    {
+     "date": "2024-08",
+     "event_vi": "Phát hiện 3 lô propylene glycol giả mạo mới mang nhãn hiệu DOW tại Pakistan.",
+     "event_en": "Three new falsified batches of DOW propylene glycol were detected in Pakistan."
+    },
+    {
+     "date": "2024-09",
+     "event_vi": "Tập đoàn DOW xác nhận các nguyên liệu trong cảnh báo là giả mạo; thông tin được thông báo cho WHO.",
+     "event_en": "DOW confirmed the materials detailed in the alert were falsified; information was notified to WHO."
+    },
+    {
+     "date": "2024-10-08",
+     "event_vi": "DRAP xác nhận kết quả kiểm nghiệm phòng thí nghiệm cho thấy mẫu giả mạo bị nhiễm Ethylene Glycol ở mức 0.7624% v/v.",
+     "event_en": "DRAP confirmed laboratory analysis results showing the falsified sample was contaminated with Ethylene Glycol at 0.7624% v/v."
+    },
+    {
+     "date": "2024-10-10",
+     "event_vi": "WHO ban hành Cảnh báo Sản phẩm Y tế N°4/2024 về tá dược Propylene Glycol giả mạo.",
+     "event_en": "WHO published Medical Product Alert N°4/2024 regarding falsified Propylene Glycol excipient."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp sản xuất dược phẩm tại Việt Nam sử dụng tá dược Propylene Glycol, Glycerin, Sorbitol cần kiểm soát chặt chẽ chuỗi cung ứng, chỉ mua hàng từ các nhà cung cấp đã được phê duyệt và có uy tín.",
+    "Phòng kiểm nghiệm chất lượng của nhà máy cần tuân thủ nghiêm ngặt việc kiểm tra định tính và định lượng hàm lượng Ethylene Glycol/Diethylene Glycol trên từng lô nguyên liệu đầu vào trước khi đưa vào sản xuất thuốc uống dạng lỏng.",
+    "Cơ quan quản lý và các đơn vị kiểm nghiệm có thể tham khảo phương pháp sắc ký khí (GC) hoặc phương pháp sắc ký lớp mỏng (TLC) để sàng lọc tạp chất độc hại theo khuyến cáo của WHO.",
+    "Tăng cường rà soát các nguồn cung ứng trôi nổi hoặc qua thị trường không chính thức nhằm phòng ngừa nguy cơ nguyên liệu giả mạo xâm nhập vào dây chuyền sản xuất trong nước."
+   ],
+   "implications_en": [
+    "Pharmaceutical manufacturers in Vietnam utilizing excipients such as Propylene Glycol, Glycerin, and Sorbitol must strictly control supply chains and source materials exclusively from qualified and approved suppliers.",
+    "Quality control laboratories should strictly implement incoming raw material testing for Ethylene Glycol and Diethylene Glycol on every batch prior to manufacturing oral liquid formulations.",
+    "Regulatory bodies and testing laboratories may adopt Gas Chromatography (GC) or thin-layer chromatography (TLC) screening methods as recommended by WHO to detect toxic contaminants.",
+    "Enhance surveillance on informal or unregulated markets to prevent falsified raw materials from entering domestic manufacturing supply chains."
+   ],
+   "source_excerpt": "Alert Summary This WHO Alert refers to falsified DOW USP/EP PROPYLENE GLYCOL detected in Pakistan in August 2024 and notified to WHO in September 2024. Authentic DOW USP/EP PROPYLENE GLYCOL is a raw material (excipient) utilized in pharmaceutical and other manufacturing processes, adhering to the standards of the United States and European Pharmacopoeias (USP/EP) for medicinal use. Background In April 2024, WHO also issued Medical Product Alert No.1/2024 concerning the detection of five batches of falsified and contaminated DOW USP/EP PROPYLENE GLYCOL which had been detected in Pakistan and linked to the manufacture of contaminated oral liquid medicines. The falsified PROPYLENE GLYCOL had been found to be contaminated with ethylene glycol. WHO has now received information concerning three new falsified batches of DOW USP/EP PROPYLENE GLYCOL which were detected in Pakistan in August 2024. WHO shared this information with the Drug Regulatory Authority of Pakistan (DRAP) which issued a national rapid alert on 22 August 2024, detailing these new falsified batches of DOW USP/EP PROPYLENE GLYCOL. See DRAP ALERT No: I/S/8-24-29 . On 6 September 2024, DRAP issued a further rapid alert concerning contamination with ethylene glycol and diethylene glycol in five locally produced oral liquid medicines. See DRAP ALERT No: I/S/9-24-32 . In September 2024, DOW confirmed that the materials detailed in the DRAP alert and identified in this WHO alert are falsified and were not manufactured or supplied by DOW. All three batch numbers listed on the labels of the containers are also falsified. At least one falsified DOW certificate of analysis for one of the batches was also identified. On 8 October 2024, DRAP confirmed to WHO that laboratory analysis of the falsified DOW Propylene Glycol USP/EP, batch F8900L8PPD6, found it was contaminated with Ethylene Glycol at 0.7624% v/v. The PROPYLENE GLYCOL materials identified in this alert have been deliberately and fraudulently falsified to misrepresent their identity and source. The quality and safety of these falsified materials cannot be assured. The falsified materials may have also been offered for sale online and have been distributed to other countries, including through informal or unregulated markets. Manufacturers of oral liquid medicines may have purchased these contaminated raw materials, which may still be in their storage facilities. Please refer to Annex 1 of this alert for full details of the affected products and …"
+  }
  },
  {
   "id": "2ab1ae14f4b7",
@@ -29773,13 +30089,80 @@
   "published": "2024-08-05",
   "excerpt": "",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "2ab1ae14f4b7",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Cảnh báo sản phẩm y tế số 3/2024: Oxymorphone Hydrochloride 40mg giả mạo bị nhiễm độc",
+  "title_en": "Medical Product Alert N°3/2024: Falsified (contaminated) Oxymorphone Hydrochloride 40mg",
+  "summary_vi": "WHO cảnh báo về một lô sản phẩm giả mạo nhãn hiệu Oxymorphone Hydrochloride 40mg được phát hiện tại Phần Lan vào tháng 7/2024. Kết quả kiểm nghiệm cho thấy sản phẩm chứa chất metonitazene (một chất dạng thuốc phiện tổng hợp cực mạnh thuộc danh mục kiểm soát quốc tế) thay vì hoạt chất chính, gây nguy cơ quá liều và tử vong cao.",
+  "summary_en": "WHO alerts regarding a falsified batch of Oxymorphone Hydrochloride 40mg detected in Finland in July 2024. Laboratory analysis revealed the tablets contained metonitazene (a highly potent synthetic opioid under international control) instead of the active ingredient, posing a high risk of overdose and death.",
+  "key_points_vi": [
+   "Sản phẩm giả mạo mạo danh nhà sản xuất AUROLIFE PHARMA LLC nhưng chứa metonitazene không được khai báo.",
+   "Sản phẩm giả mạo có dạng hàm lượng 40mg (trong khi nhà sản xuất chính hãng chỉ có loại 5mg và 10mg) và thiếu mã vạch.",
+   "Metonitazene có lực tác dụng mạnh gây ức chế hô hấp và tử vong."
+  ],
+  "key_points_en": [
+   "Falsified product misrepresents AUROLIFE PHARMA LLC and contains undeclared metonitazene.",
+   "The falsified version is labeled 40mg (authentic is only 5mg and 10mg) and lacks a barcode.",
+   "Metonitazene carries a high potency causing respiratory depression and fatality."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành Cảnh báo Sản phẩm Y tế Số 3/2024 sau khi phát hiện một lô sản phẩm giả mạo nhãn hiệu Oxymorphone Hydrochloride 40mg tại Phần Lan vào tháng 7/2024. Cơ quan Dược phẩm Phần Lan (FIMEA) là đơn vị đã báo cáo sự việc này cho WHO sau khi phát hiện sản phẩm trong chuỗi cung ứng không được quản lý.",
+   "background_en": "The World Health Organization (WHO) issued Medical Product Alert N°3/2024 following the detection of a batch of falsified Oxymorphone Hydrochloride 40mg in Finland in July 2024. The Finnish Medicines Agency (FIMEA) reported this finding to WHO after the product was detected within the unregulated supply chain.",
+   "details_vi": [
+    "Sản phẩm bị làm giả là Oxymorphone Hydrochloride 40mg, vốn là một loại thuốc giảm đau thuộc nhóm opioid bán tổng hợp dùng để điều trị đau từ trung bình đến nặng.",
+    "Kết quả kiểm nghiệm phòng thí nghiệm cho thấy các viên thuốc bị làm giả không chứa hoạt chất đúng nhãn mà chứa chất metonitazene, một loại chất dạng thuốc phiện tổng hợp cực mạnh không có công dụng y tế được công nhận chính thức.",
+    "Metonitazene là chất nằm dưới sự kiểm soát quốc tế theo danh mục Schedule I theo khuyến nghị của Ủy ban Chuyên gia WHO về Sự phụ thuộc vào Thuốc năm 2021, có nguy cơ gây suy hô hấp, an thần nặng, nghiện và tử vong do quá liều ngay cả với liều nhỏ.",
+    "Sản phẩm giả mạo cố ý mạo danh sản phẩm của công ty AUROLIFE PHARMA LLC. Nhà sản xuất chính hãng đã xác nhận họ không sản xuất lô sản phẩm này.",
+    "Đặc điểm nhận diện sản phẩm giả bao gồm: nhãn trên chai không có mã vạch, hàm lượng ghi trên nhãn là 40mg trong khi sản phẩm thật của hãng AUROLIFE PHARMA chỉ có hàm lượng 5mg và 10mg.",
+    "Viên thuốc giả không có các chữ cái hoặc số dập nổi trên bề mặt và nhãn sản phẩm thiếu Mã thuốc quốc gia Hoa Kỳ (National Drug Code)."
+   ],
+   "details_en": [
+    "The falsified product is Oxymorphone Hydrochloride 40mg, a semi-synthetic opioid pain medication used to treat moderate to severe pain.",
+    "Laboratory analysis revealed that the falsified tablets did not contain the labeled active ingredient but instead contained metonitazene, a potent synthetic opioid drug with no officially recognized therapeutic use.",
+    "Metonitazene is under international control as a Schedule I narcotic drug following recommendations by the WHO Expert Committee on Drug Dependence in 2021, carrying risks of respiratory depression, severe sedation, addiction, and fatal overdose even at small doses.",
+    "The falsified product deliberately misrepresents products marketed by AUROLIFE PHARMA LLC., who confirmed they did not manufacture the questioned batch.",
+    "Identifying features of the falsified version include a label without a barcode on the bottle, and a declared strength of 40mg while genuine AUROLIFE PHARMA Oxymorphone Hydrochloride is only available in 5mg and 10mg doses.",
+    "The falsified tablets lack embossed letters or numbers, and the product label is missing the United States National Drug Code."
+   ],
+   "affected_vi": "Đối tượng chịu tác động bao gồm các cơ quan quản lý quốc gia, chuyên gia y tế, chuỗi cung ứng dược phẩm và bệnh nhân có nguy cơ tiếp xúc với thuốc giả mạo tại các thị trường không được quản lý.",
+   "affected_en": "The affected parties include national regulatory authorities, healthcare professionals, pharmaceutical supply chains, and patients at risk of exposure to falsified products within unregulated markets.",
+   "timeline": [
+    {
+     "date": "2021",
+     "event_vi": "Metonitazene được đưa vào diện kiểm soát quốc tế như một chất ma túy thuộc Danh mục I theo khuyến nghị của Ủy ban Chuyên gia WHO.",
+     "event_en": "Metonitazene was placed under international control as a Schedule I narcotic drug following recommendations of the WHO Expert Committee on Drug Dependence."
+    },
+    {
+     "date": "2024-07",
+     "event_vi": "Cơ quan Dược phẩm Phần Lan (FIMEA) phát hiện sản phẩm giả mạo trong chuỗi cung ứng không được quản lý và báo cáo cho WHO.",
+     "event_en": "The Finnish Medicines Agency (FIMEA) detected the falsified product in the unregulated supply chain and reported it to WHO."
+    },
+    {
+     "date": "2024-08-05",
+     "event_vi": "WHO chính thức phát hành Cảnh báo Sản phẩm Y tế Số 3/2024.",
+     "event_en": "WHO officially issued Medical Product Alert N°3/2024."
+    }
+   ],
+   "implications_vi": [
+    "Các cơ quan quản lý và nhà thuốc tại Việt Nam cần tăng cường giám sát chuỗi cung ứng dược phẩm, đặc biệt là các nguồn cung không chính thống hoặc thị trường trôi nổi.",
+    "Cán bộ y tế cần lưu ý báo cáo ngay các trường hợp gặp tác dụng bất lợi hoặc nghi ngờ thuốc giả cho cơ quan quản lý dược.",
+    "Doanh nghiệp nhập khẩu và phân phối cần kiểm tra kỹ tính toàn vẹn của chuỗi cung ứng và các đặc điểm nhận dạng của nhà sản xuất gốc đối với các thuốc chứa opioid."
+   ],
+   "implications_en": [
+    "Regulatory authorities and pharmacies in Vietnam should increase surveillance of pharmaceutical supply chains, particularly informal or unregulated markets.",
+    "Healthcare professionals should remain vigilant to report any adverse events or suspected falsified products to national regulatory authorities.",
+    "Importers and distributors should thoroughly verify supply chain integrity and original manufacturer packaging features for opioid-containing products."
+   ],
+   "source_excerpt": "Alert Summary This WHO Medical Product Alert refers to one batch of falsified Oxymorphone Hydrochloride 40mg. The falsified product was detected in the unregulated supply chain in Finland and reported to WHO in July 2024 by the Finnish Medicines Agency (FIMEA). Oxymorphone Hydrochloride is a semi-synthetic opioid used to treat moderate to severe pain. Laboratory analysis of samples of the falsified product, however, found that the tablets contained metonitazene instead. Metonitazene is a potent psychoactive synthetic opioid drug, with no officially recognized or authorized medicinal or therapeutic use. It is under international control as a Schedule I narcotic drug following recommendations of the WHO Expert Committee on Drug Dependance in 2021. Small doses can result in serious adverse effects such as respiratory depression, severe sedation, addiction, and an overdose may be fatal. How to identify this falsified product This product is confirmed as falsified because it deliberately misrepresents its identity, composition, and source. The falsified product imitates Oxymorphone Hydrochloride marketed by AUROLIFE PHARMA LLC., who have confirmed that the product, subject of this Alert, is falsified and was not produced by their company. To identify this falsified product check for the following: The falsified version label does not have a barcode on the bottle. The falsified version is labelled 40mg. AUROLIFE PHARMA Oxymorphone Hydrochloride is only available as 5mg and 10mg doses. The falsified versions of the tablets lack embossed letters/numbers. The falsified product’s label is missing the National Drug Code of the United States of America. Please refer to the Annex of this Alert for full details of the falsified product. Risks This falsified product may have been intentionally designed to mimic products authorized by the U.S. Food and Drug Administration and marketed by AUROLIFE PHARMA LLC as Oxymorphone Hydrochloride. However, it contains undeclared metonitazene, which poses a significant risk to users due to the high likelihood of adverse events, even in small doses. Metonitazene produces effects similar to other opioids. Its high potency carries a high risk of overdose and death. Use of this falsified product may be life-threatening. Advice to healthcare professionals, regulatory authorities and the public Healthcare professionals should report any incident of adverse effects, lack of expected effects or suspected falsification to the National …"
+  }
  },
  {
   "id": "db134f47fc8a",
@@ -29792,13 +30175,22 @@
   "published": "2024-08-01",
   "excerpt": "Nguồn: https://academy.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "db134f47fc8a",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Quy trình xử lý thông tin vi phạm GMP nghiêm trọng từ cơ quan nước thứ ba hoặc tổ chức quốc tế",
+  "title_en": "Procedure for dealing with serious GMP non-compliance information originating from third country authorities or international organisations",
+  "summary_vi": "Thông tin về quy trình xử lý các trường hợp vi phạm GMP nghiêm trọng xuất phát từ cơ quan quản lý nước ngoài hoặc các tổ chức quốc tế.",
+  "summary_en": "Information on the procedure for addressing serious GMP non-compliance cases originating from third-country authorities or international organizations.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "a906a608afed",
@@ -29811,13 +30203,22 @@
   "published": "2024-08-01",
   "excerpt": "Nguồn: https://academy.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "a906a608afed",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Tuyên bố không tuân thủ GMP",
+  "title_en": "Statement of non-compliance with GMP",
+  "summary_vi": "Thông báo hoặc tuyên bố chính thức về việc không tuân thủ các tiêu chuẩn Thực hành tốt sản xuất thuốc (GMP).",
+  "summary_en": "Official statement or notification regarding non-compliance with Good Manufacturing Practice (GMP) standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "fce2f649afc4",
@@ -29833,10 +30234,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "fce2f649afc4",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Định dạng Liên minh cho Giấy chứng nhận GMP",
+  "title_en": "Union format for a GMP certificate",
+  "summary_vi": "Cập nhật từ ECA GMP News về định dạng chung của Liên minh Châu Âu đối với giấy chứng nhận GMP.",
+  "summary_en": "An update from ECA GMP News regarding the union format for a GMP certificate in the EU.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "e1f4f819a9d8",
@@ -29849,13 +30259,22 @@
   "published": "2024-07-10",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "e1f4f819a9d8",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Annex 1 (2022) và tiểu phân 5 µm ở cấp độ A và B",
+  "title_en": "The EU GMP Annex 1 (2022) and the 5 µm Particles in Grade A & B",
+  "summary_vi": "Thông tin từ ECA Academy về các yêu cầu liên quan đến tiểu phân 5 µm trong khu vực cấp độ A và B theo EU GMP Annex 1 phiên bản 2022.",
+  "summary_en": "Information from ECA Academy regarding requirements for 5 µm particles in Grade A and B areas under EU GMP Annex 1 (2022).",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "34225f8cf9c5",
@@ -29867,14 +30286,67 @@
   "title": "Volume 38, Number 1",
   "published": "2024-07-04",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "34225f8cf9c5",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 38, Số 1",
+  "title_en": "WHO Drug Information Volume 38, Number 1",
+  "summary_vi": "Tập tài liệu của Tổ chức Y tế Thế giới (WHO) bao gồm các tài liệu tham vấn về fludeoxyglucose (18F) injection, phân loại ATC/DDD và Danh sách Tên quốc tế không độc quyền (INN) được khuyến nghị số 91.",
+  "summary_en": "World Health Organization publication featuring consultation documents on fludeoxyglucose (18F) injection, ATC/DDD classification, and Recommended International Nonproprietary Names (INN) List No. 91.",
+  "key_points_vi": [
+   "Tài liệu tham vấn cho fluodeoxyglucose (18F) injection",
+   "Phân loại ATC/DDD",
+   "Danh sách INN được khuyến nghị số 91"
+  ],
+  "key_points_en": [
+   "Consultation documents for fluodeoxyglucose (18F) injection",
+   "ATC/DDD Classification",
+   "Recommended INN List No. 91"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành tập tài liệu WHO Drug Information Volume 38, Number 1. Ấn bản này cung cấp các thông tin quan trọng về quản lý dược phẩm bao gồm tài liệu tham vấn, phân loại ATC/DDD và danh sách tên quốc tế không độc quyền.",
+   "background_en": "The World Health Organization (WHO) has published WHO Drug Information Volume 38, Number 1. This edition provides key pharmaceutical management information including consultation documents, ATC/DDD classification, and international nonproprietary names.",
+   "details_vi": [
+    "Ấn bản đầu tiên của Volume 38 bao gồm các Tài liệu Tham vấn (Consultation Documents) dành cho hoạt chất fluodeoxyglucose (18F) injection (fluodeoxyglucosi (18F) solution injectabilis).",
+    "Tài liệu cũng cập nhật dữ liệu về Phân loại ATC/DDD (ATC/DDD Classification), bao gồm cả phân loại tạm thời (Temporary) và phân loại chính thức (Final).",
+    "Phần cuối của ấn bản công bố Danh sách Tên quốc tế không độc quyền (INN) được khuyến nghị số 91 (International Nonproprietary Names (INN) Recommended List No. 91).",
+    "Tập tài liệu có độ dài 234 trang và được xuất bản với số ISBN: 978-92-4-009714-8."
+   ],
+   "details_en": [
+    "The first issue of Volume 38 includes Consultation Documents for fluodeoxyglucose (18F) injection (fluodeoxyglucosi (18F) solution injectabilis).",
+    "The publication also updates data on ATC/DDD Classification, covering both Temporary and Final classifications.",
+    "The issue concludes with the International Nonproprietary Names (INN) Recommended List No. 91.",
+    "The document has a length of 234 pages and is published under ISBN: 978-92-4-009714-8."
+   ],
+   "affected_vi": "Các cơ quan quản lý dược phẩm, nhà sản xuất dược phẩm, nhà nghiên cứu và các chuyên gia liên quan đến đăng ký thuốc, kiểm nghiệm và phân loại hoạt chất.",
+   "affected_en": "Regulatory authorities, pharmaceutical manufacturers, researchers, and professionals involved in drug registration, quality control, and active substance classification.",
+   "timeline": [
+    {
+     "date": "2024-07-04",
+     "event_vi": "WHO công bố WHO Drug Information Volume 38, Number 1.",
+     "event_en": "WHO published WHO Drug Information Volume 38, Number 1."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi các tài liệu tham vấn về fluodeoxyglucose (18F) injection để cập nhật tiêu chuẩn kỹ thuật.",
+    "Rà soát Danh sách INN khuyến nghị số 91 để cập nhật tên gọi quốc tế chuẩn hóa cho các hoạt chất mới.",
+    "Cập nhật các phân loại ATC/DDD mới (tạm thời và chính thức) trong quá trình chuẩn bị hồ sơ đăng ký thuốc."
+   ],
+   "implications_en": [
+    "Monitor consultation documents on fluodeoxyglucose (18F) injection to update technical standards.",
+    "Review the recommended INN List No. 91 to update standardized international names for new active substances.",
+    "Update new ATC/DDD classifications (temporary and final) during the preparation of drug registration dossiers."
+   ],
+   "source_excerpt": "Download (5.9 MB) Overview The first issue of Volume 38, includes Consultation Documents: fluodeoxyglucose ( 18 F) injection (fluodeoxyglucosi ( 18 F) solution injectabilis) ATC/DDD Classification ATC/DDD Classification (Temporary) ATC/DDD Classification (Final) The first issue of Volume 38, concludes with: International Nonproprietary Names (INN) Recommended List No. 91 Editors World Health Organization Number of pages 234 Reference numbers ISBN: 978-92-4-009714-8 Copyright"
+  }
  },
  {
   "id": "4fc59aa75e4e",
@@ -29890,29 +30362,19 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "4fc59aa75e4e",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "38ed4d71096d",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5heTVuYWk5NjNvTU9PQjNRV01QdWtZSzZKcUFqVVkwVUt2MUJnY1JxbktVTzY3eEhmZS1jU2FRTWs3cldCbWUyMHRaVWkzaWV5T0wyRndFVXhiRmlDZ0FHZ2RHSTF5RTRpQXROWmh0aVZkQVFnbnVN?oc=5",
-  "title": "ECP PR - GMP-Compliance.org",
-  "published": "2024-05-20",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "38ed4d71096d",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn PIC/S GMP (Các Phụ lục)",
+  "title_en": "PICS GMP Guide (Annexes)",
+  "summary_vi": "Thông tin cập nhật từ ECA GMP News về hệ thống phụ lục trong Bộ hướng dẫn GMP của PIC/S.",
+  "summary_en": "An update from ECA GMP News regarding the annexes within the PIC/S GMP Guide.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "712c37cc424c",
@@ -29924,33 +30386,23 @@
   "title": "Checklist for Implementation of GDP Principles - Part 6: Complaints, Returns, suspected falsified Medicinal Products and Medicinal Product Recalls",
   "published": "2024-04-15",
   "excerpt": "Nguồn: https://gdp.gmp-compliance.org",
-  "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
+  "category": "GMP/Thanh tra",
+  "status": "Final",
   "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "712c37cc424c",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "d078ceabdd54",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfZ1VNcEpBUDZaSkc1cjFYVFk5SzRLZWZubFhEQUVjeHkybjdCYnRsSzhpTXRuNEpKcUlMWWNaZUpBTVJ1UVZpczFDVTdoQmxL?oc=5",
-  "title": "Home - GMP Auditor Association",
-  "published": "2024-02-08",
-  "excerpt": "Nguồn: https://gmp-auditor.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "d078ceabdd54",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Checklist thực hiện nguyên tắc GDP - Phần 6: Khiếu nại, thu hồi, thuốc nghi ngờ giả và thu hồi thuốc",
+  "title_en": "Checklist for Implementation of GDP Principles - Part 6: Complaints, Returns, suspected falsified Medicinal Products and Medicinal Product Recalls",
+  "summary_vi": "Tài liệu kiểm tra từ ECA GDP hướng dẫn chi tiết về việc thực hiện các nguyên tắc Phân phối thuốc tốt (GDP) liên quan đến khiếu nại, hàng trả về, thuốc nghi ngờ giả và quy trình thu hồi thuốc.",
+  "summary_en": "A checklist from ECA GDP providing guidance on implementing Good Distribution Practice (GDP) principles concerning complaints, returns, suspected falsified medicinal products, and recalls.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "61599dddb16b",
@@ -29962,14 +30414,69 @@
   "title": "Volume 37, Number 4",
   "published": "2023-10-13",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "61599dddb16b",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 37, Số 4",
+  "title_en": "WHO Drug Information Volume 37, Number 4",
+  "summary_vi": "Tài liệu của WHO bao gồm các tài liệu tham vấn về GMP cho bộ chuẩn bị phóng xạ lạnh trong nhà, dự án miễn trừ thử nghiệm sinh học (Biowaiver) của WHO, fludeoxyglucose (18F), phân loại ATC/DDD và Danh sách INN đề xuất số 130.",
+  "summary_en": "WHO publication featuring consultation documents on GMP for in-house cold kits for radiopharmaceuticals, the WHO biowaiver project, fludeoxyglucose (18F), ATC/DDD classification, and Proposed INN List No. 130.",
+  "key_points_vi": [
+   "GMP cho bộ chuẩn bị phóng xạ lạnh",
+   "Dự án Biowaiver của WHO cho chu kỳ VI (2024) và kết quả chu kỳ V (2023)",
+   "Danh sách INN đề xuất số 130"
+  ],
+  "key_points_en": [
+   "GMP for in-house cold kits for radiopharmaceuticals",
+   "WHO biowaiver project prioritization for cycle VI (2024) and preliminary results for cycle V (2023)",
+   "Proposed INN List No. 130"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn bản Volume 37, Number 4 của tạp chí WHO Drug Information. Ấn bản này tổng hợp các tài liệu tham vấn quan trọng, các dự án về sinh dược học, thông tin chuyên khảo về thuốc và danh sách tên quốc tế không độc quyền (INN). Đây là nguồn thông tin thường lệ giúp các cơ quan quản lý và nhà sản xuất cập nhật các tiêu chuẩn quốc tế mới nhất.",
+   "background_en": "The World Health Organization (WHO) has published Volume 37, Number 4 of the WHO Drug Information. This issue compiles important consultation documents, biopharmaceutics projects, monograph information, and International Nonproprietary Names (INN). It serves as a regular resource for regulatory authorities and manufacturers to update on the latest international standards.",
+   "details_vi": [
+    "Ấn bản bao gồm tài liệu tham vấn về Thực hành sản xuất tốt (GMP) do IAEA và WHO phối hợp xây dựng dành cho bộ chuẩn bị phóng xạ lạnh trong nhà (in-house cold kits for radiopharmaceutical preparations).",
+    "Đưa ra các nội dung về dự án miễn trừ thử nghiệm sinh học (Biowaiver) của WHO, bao gồm bài tập ưu tiên các Hoạt chất (API) cho chu kỳ VI (2024) và kết quả sơ bộ cho chu kỳ V (2023).",
+    "Cung cấp thông tin chuyên khảo về thuốc tiêm Fludeoxyglucose (18F) (Fludeoxyglucosi (18F) solution injectabilis).",
+    "Cập nhật phân loại ATC/DDD với các trạng thái phân loại tạm thời (Temporary) và chính thức (Final).",
+    "Khép lại ấn bản là Danh sách Tên quốc tế không độc quyền (INN) đề xuất số 130 (Proposed List No. 130)."
+   ],
+   "details_en": [
+    "The issue includes consultation documents on Good Manufacturing Practices (GMP) jointly developed by IAEA and WHO for in-house cold kits for radiopharmaceutical preparations.",
+    "It presents the WHO Biowaiver project, covering the prioritization exercise of Active Pharmaceutical Ingredients for cycle VI (2024) and preliminary results for cycle V (2023).",
+    "It provides monograph information on Fludeoxyglucose (18F) injection (Fludeoxyglucosi (18F) solution injectabilis).",
+    "It updates the ATC/DDD classification with both temporary and final classification statuses.",
+    "The issue concludes with the International Nonproprietary Names (INN) Proposed List No. 130."
+   ],
+   "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia, nhà sản xuất dược phẩm, nhà phát triển thuốc phóng xạ và các nhà nghiên cứu liên quan đến thử nghiệm sinh học và phân loại ATC/DDD.",
+   "affected_en": "National regulatory authorities, pharmaceutical manufacturers, radiopharmaceutical developers, and researchers involved in biowaivers and ATC/DDD classification.",
+   "timeline": [
+    {
+     "date": "2023-10-13",
+     "event_vi": "WHO phát hành ấn bản Volume 37, Number 4 của WHO Drug Information.",
+     "event_en": "WHO published Volume 37, Number 4 of WHO Drug Information."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi các tài liệu tham vấn GMP đối với thuốc phóng xạ để cập nhật tiêu chuẩn sản xuất và kiểm nghiệm.",
+    "Rà soát danh sách ưu tiên Biowaiver chu kỳ V và VI để nắm bắt cơ hội miễn thử nghiệm tương đương sinh học cho các sản phẩm tương ứng.",
+    "Cập nhật các mã phân loại ATC/DDD mới và Danh sách INN đề xuất số 130 trong công tác đăng ký và lập hồ sơ thuốc."
+   ],
+   "implications_en": [
+    "Monitor the GMP consultation documents for radiopharmaceuticals to update manufacturing and testing standards.",
+    "Review the Biowaiver prioritization lists for cycles V and VI to identify opportunities for bioequivalence study waivers for relevant products.",
+    "Update new ATC/DDD classification codes and INN Proposed List No. 130 in drug registration and dossier compilation."
+   ],
+   "source_excerpt": "Download (4.5 MB) Overview The fourth issue of Volume 37, includes Consultation Documents: IAEA/WHO Good manufacturing practices for in-house cold kits for radiopharmaceutical preparations WHO Biowaiver project – prioritization exercise of Active Pharmaceutical Ingredients for cycle VI (2024) and preliminary results for cycle V (2023) Fludeoxyglucose (18F) injection (Fludeoxyglucosi (18F) solution injectabilis) ATC/DDD Classification: ATC/DDD Classification (Temporary) ATC/DDD Classification (Final) The fourth issue of Volume 37, concludes with: International Nonproprietary Names (INN) Proposed List No. 130 Editors World Health Organization Number of pages 362 Reference numbers ISBN: 978-92-4-008996-9 Copyright"
+  }
  },
  {
   "id": "bf941a7f11f0",
@@ -29981,14 +30488,69 @@
   "title": "Volume 37, Number 3",
   "published": "2023-10-13",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "bf941a7f11f0",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 37, Số 3",
+  "title_en": "WHO Drug Information Volume 37, Number 3",
+  "summary_vi": "Tài liệu của WHO bao gồm các tài liệu tham vấn cho nhiều hoạt chất (Albendazole, Efavirenz, Ethambutol, Molnupiravir, Nirmatrelvir, Tenofovir...), hướng dẫn về biowaiver dựa trên BCS, thử nghiệm kiểm tra DEG và EG trong chế phẩm lỏng uống, cùng Danh sách INN được khuyến nghị số 90.",
+  "summary_en": "WHO publication featuring consultation documents for various active ingredients (Albendazole, Efavirenz, Ethambutol, Molnupiravir, Nirmatrelvir, Tenofovir, etc.), BCS-based biowaiver guidelines, tests for diethylene glycol and ethylene glycol, and Recommended INN List No. 90.",
+  "key_points_vi": [
+   "Tài liệu tham vấn cho nhiều hoạt chất và dạng bào chế khác nhau",
+   "Hướng dẫn WHO về biowaiver dựa trên hệ thống phân loại sinh dược học (BCS)",
+   "Kiểm nghiệm diethylene glycol và ethylene glycol trong chế phẩm lỏng uống"
+  ],
+  "key_points_en": [
+   "Consultation documents for various APIs and dosage forms",
+   "WHO guideline on biopharmaceutics classification system-based biowaivers",
+   "Test for diethylene glycol and ethylene glycol in liquid oral preparations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã phát hành ấn phẩm WHO Drug Information Volume 37, Number 3 nhằm cập nhật các tiêu chuẩn chất lượng thuốc quốc tế. Tài liệu này cung cấp các tài liệu tham vấn chuyên môn, hướng dẫn kỹ thuật và danh sách tên quốc tế không độc quyền (INN) mới nhất. Việc công bố nhằm hỗ trợ các cơ quan quản lý dược phẩm và nhà sản xuất trong việc chuẩn hóa chất lượng dược phẩm.",
+   "background_en": "The World Health Organization (WHO) has published WHO Drug Information Volume 37, Number 3 to update international pharmaceutical quality standards. This document provides technical consultation documents, regulatory guidelines, and the latest International Nonproprietary Names (INN) list. The publication aims to support regulatory authorities and manufacturers in standardizing pharmaceutical quality.",
+   "details_vi": [
+    "Ấn phẩm bao gồm các tài liệu tham vấn (Consultation Documents) cho nhiều hoạt chất và chế phẩm quan trọng bao gồm Albendazole, Efavirenz, Ethambutol, Estradiol valerate and norethisterone enantate injection, Molnupiravir, Nirmatrelvir và Tenofovir disoproxil fumarate.",
+    "Tài liệu giới thiệu hướng dẫn mới của WHO về miễn trừ thử nghiệm tương đương sinh học dựa trên hệ thống phân loại sinh dược học (WHO guideline on biopharmaceutics classification system-based biowaivers).",
+    "Đưa ra phương pháp kiểm nghiệm phát hiện diethylene glycol và ethylene glycol trong các chế phẩm lỏng dùng đường uống (Test for diethylene glycol and ethylene glycol in liquid preparations for oral use).",
+    "Bổ sung các phương pháp phân tích kỹ thuật gồm xác định nhiệt độ nóng chảy và khoảng nóng chảy (1.2.1 Melting temperature and melting range) cùng phương pháp vi lượng xác định hàm lượng nước bằng phương pháp Karl Fischer (2.11 Micro determination of water by the Karl Fischer method).",
+    "Ấn phẩm kết thúc bằng Danh sách INN được khuyến nghị số 90 (International Nonproprietary Names (INN) Recommended List No. 90)."
+   ],
+   "details_en": [
+    "The publication includes consultation documents for various key active substances and preparations, including Albendazole, Efavirenz, Ethambutol, Estradiol valerate and norethisterone enantate injection, Molnupiravir, Nirmatrelvir, and Tenofovir disoproxil fumarate.",
+    "It introduces the WHO guideline on biopharmaceutics classification system-based biowaivers.",
+    "It outlines testing procedures for diethylene glycol and ethylene glycol in liquid preparations for oral use.",
+    "It includes technical analysis methods covering melting temperature and melting range (1.2.1) and micro determination of water by the Karl Fischer method (2.11).",
+    "The issue concludes with the International Nonproprietary Names (INN) Recommended List No. 90."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm, các cơ quan quản lý dược và các phòng thí nghiệm kiểm nghiệm chất lượng thuốc có liên quan đến các hoạt chất, chế phẩm lỏng đường uống và tiêu chuẩn INN.",
+   "affected_en": "Pharmaceutical manufacturers, regulatory authorities, and drug quality control laboratories dealing with the specified active substances, oral liquid preparations, and INN standards.",
+   "timeline": [
+    {
+     "date": "2023-10-13",
+     "event_vi": "WHO phát hành ấn phẩm WHO Drug Information Volume 37, Number 3",
+     "event_en": "WHO published WHO Drug Information Volume 37, Number 3"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất cần theo dõi các tiêu chuẩn chuyên khảo và tài liệu tham vấn đối với các hoạt chất như Molnupiravir, Nirmatrelvir, Tenofovir...",
+    "Các đơn vị sản xuất thuốc nước đường uống cần chú ý cập nhật thử nghiệm kiểm tra tạp chất diethylene glycol và ethylene glycol.",
+    "Tham khảo hướng dẫn mới của WHO về BCS-based biowaivers khi xây dựng chiến lược chứng minh tương đương sinh học."
+   ],
+   "implications_en": [
+    "Manufacturers should monitor monograph standards and consultation documents for active ingredients such as Molnupiravir, Nirmatrelvir, and Tenofovir.",
+    "Manufacturers of oral liquid medications should pay attention to updating tests for diethylene glycol and ethylene glycol impurities.",
+    "Reference the new WHO guidelines on BCS-based biowaivers when developing bioequivalence demonstration strategies."
+   ],
+   "source_excerpt": "Download (5.5 MB) Overview The third issue of Volume 37, includes Consultation Documents: Albendazole (Albendazolum) Albendazole tablets (Albendazoli compressi) Albendazole chewable tablets (Albendazoli compressi manducabili) Efavirenz (Efavirenzum) Ethambutol dihydrochloride (Ethambutoli dihydrochloridum) Ethambutol dihydrochloride dispersible tablets (Ethambutoli dihydrochloridi compressi dispersibili) Estradiol valerate and norethisterone enantate injection (Estradioli valeras et norethisteroni enantas injectio) Molnupiravir (Molnupiravirum) Molnupiravir capsules (Molnupiraviri capsulae) Nirmatrelvir (Nirmatrelvirum) Nirmatrelvir tablets (Nirmatrelviri compressi) Tenofovir disoproxil fumarate (Tenofoviri disproxili fumaras) WHO guideline on biopharmaceutics classification system-based biowaivers Test for diethylene glycol and ethylene glycol in liquid preparations for oral use 1.2.1 Melting temperature and melting range 2.11 Micro determination of water by the Karl Fischer method The third issue of Volume 37, concludes with: International Nonproprietary Names (INN) Recommended List No. 90 Editors World Health Organization Number of pages 343 Reference numbers ISBN: 978-92-4-008139-0 Copyright"
+  }
  },
  {
   "id": "c5e22018d529",
@@ -30001,13 +30563,30 @@
   "published": "2023-08-21",
   "excerpt": "Nguồn: https://dav.gov.vn",
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
+  "status": "Final",
   "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "c5e22018d529",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thông báo thu hồi thuốc vi phạm mức độ 3: Viên nang cứng H-inzole",
+  "title_en": "Notice of level 3 drug violation recall: H-inzole hard capsules",
+  "summary_vi": "Cục Quản lý Dược ra công văn số 9058/QLD-CL thông báo thu hồi toàn quốc thuốc Viên nang cứng H-inzole do vi phạm mức độ 3. Số GĐKLH: VN-18555-14, Số lô: HT4-51, NSX: 18/10/2022, HD: 17/10/2024.",
+  "summary_en": "The Drug Administration of Vietnam issued official letter No. 9058/QLD-CL announcing a nationwide recall of H-inzole hard capsules due to a level 3 violation. Registration number: VN-18555-14, Batch number: HT4-51, Mfg date: 18/10/2022, Exp date: 17/10/2024.",
+  "key_points_vi": [
+   "Tên thuốc: Viên nang cứng H-inzole",
+   "Số GĐKLH: VN-18555-14, Số lô: HT4-51",
+   "Mức độ vi phạm: Mức độ 3"
+  ],
+  "key_points_en": [
+   "Drug name: H-inzole hard capsules",
+   "Registration no.: VN-18555-14, Batch no.: HT4-51",
+   "Violation level: Level 3"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "cbfdcd2681c9",
@@ -30019,14 +30598,30 @@
   "title": "Volume 37, Number 2",
   "published": "2023-08-04",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Draft",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "cbfdcd2681c9",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 37 Số 2",
+  "title_en": "WHO Drug Information Volume 37 Number 2",
+  "summary_vi": "Tài liệu này bao gồm các tin tức dược phẩm về bảo vệ INN và đảm bảo an toàn cho bệnh nhân, các tài liệu tham khảo lấy ý kiến về Thực hành sản xuất tốt (GMP) cho tá dược, phân loại ATC/DDD, và danh sách tên quốc tế không độc quyền (INN) đề xuất số 129.",
+  "summary_en": "This issue includes pharmaceutical news on INN protection and patient safety, consultation documents on Good Manufacturing Practices for excipients, ATC/DDD classification, and Proposed International Nonproprietary Names (INN) List No. 129.",
+  "key_points_vi": [
+   "Bảo vệ INN và An toàn Bệnh nhân",
+   "Tài liệu lấy ý kiến GMP cho tá dược",
+   "Danh sách INN đề xuất số 129 bao gồm phụ lục COVID-19"
+  ],
+  "key_points_en": [
+   "Protection of INN and Patient Safety",
+   "Consultation document on GMP for excipients",
+   "Proposed INN List No. 129 including COVID-19 addendum"
+  ],
+  "deadline": "2023-12-03",
+  "relevant": true
  },
  {
   "id": "ea3fa6e87248",
@@ -30038,14 +30633,28 @@
   "title": "Volume 37, Number 1",
   "published": "2023-03-31",
   "excerpt": "",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "ea3fa6e87248",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "WHO Drug Information Tập 37 Số 1",
+  "title_en": "WHO Drug Information Volume 37 Number 1",
+  "summary_vi": "Ấn bản số 1 của Tập 37 bao gồm các tài liệu lấy ý kiến về Miltefosine (dạng viên nang và hoạt chất) và Zidovudine, cùng với Danh sách số 89 về Tên quốc tế không độc quyền được khuyến nghị (INN) cho các chất dược phẩm.",
+  "summary_en": "The first issue of Volume 37 includes consultation documents on Miltefosine capsules and substance, Zidovudine, and List No. 89 of Recommended International Nonproprietary Names (INN) for pharmaceutical substances.",
+  "key_points_vi": [
+   "Tài liệu lấy ý kiến cho Miltefosine và Zidovudine",
+   "Danh sách số 89 Tên quốc tế không độc quyền được khuyến nghị (INN)"
+  ],
+  "key_points_en": [
+   "Consultation documents for Miltefosine and Zidovudine",
+   "Recommended International Nonproprietary Names (INN) List No. 89"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "58ad2ef99390",
@@ -30058,146 +30667,25 @@
   "published": "2023-02-08",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "58ad2ef99390",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "98ff0f922dcd",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KZnd6Z0FST205SXJBWWJWeHJTdVBKc25kQVhkbmJ3NVVCMXhxTENDQUstQWs1VnZHUnR1WENweFE4NGFMbTlBVDVLMjFuZURJZ1NrdA?oc=5",
-  "title": "What is GMP? - GMP-Compliance.org",
-  "published": "2023-02-08",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "98ff0f922dcd",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "2fb27035672a",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-15T00:20:49+00:00",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWGl3S1FBSV9pRFhhUXBtZC01ZDZyandTQTRFRmdZZDdLRGxMRkdXYmJTTW9JeDFMWlhXdmJoTDY4WkRjWWF6MTBqejZXbXRTcml1dE9ISkNiYlVaMHhxbEhwNlpUNFpEcXJr?oc=5",
-  "title": "Công ty Cổ phần dược phẩm OPV",
-  "published": "2022-10-08",
-  "excerpt": "Nguồn: https://dav.gov.vn",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "2fb27035672a",
-  "is_primary": true
- },
- {
-  "id": "01c2abf76854",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-14T00:09:26+00:00",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNnB5LUllSzBwY1UzZHV2WVRCb1dYdGtERVBGMmJBTEtaYjFiZGljT1dRajlYZjdnRUhTODR4Wk95TnRNUUx4cVNCdHBYUnc2OVlvVjlmYWh2OTdDcjN2b2x4STV4cFBFLTB5ZFA1MHM?oc=5",
-  "title": "Công ty Cổ phần dược phẩm Bến Tre",
-  "published": "2022-10-08",
-  "excerpt": "Nguồn: https://dav.gov.vn",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "01c2abf76854",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "dd60504651aa",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-13T16:31:04+00:00",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtdGZyRk9GeTNSQWNjYlhVMkFkdHFQVFNsU3J0dVhqWHdGLUdodXhlUE11elRESC1MY0R1eUZWbU5nQUNGOWFhZnFYcGFEMi1ndnd2eENlREtvNml3Nk1ROVYwckRqZjlQVjl2bEpSc3B4Yy1aQTMw?oc=5",
-  "title": "Công ty Cổ phần dược phẩm Ampharco U.S.A",
-  "published": "2022-10-08",
-  "excerpt": "Nguồn: https://dav.gov.vn",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "dd60504651aa",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "d9a4f420eb59",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-15T16:05:58+00:00",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vMWF5SUNyZnJCYS1vMXd6X2FEWlNwcWZQdXhvWXF4ZzJZSTZOai1YWTh2dkJobG1nTDJUbHlPSjk0bmxWV3JZMVppX2piTTRUc0k1YWpScGIzaks0NVdTWVNCdE9Ob1pwMlpYRFA4U2lQeFdobmpN?oc=5",
-  "title": "Công ty TNHH Dược Phẩm TTBYT Hoàng Đức",
-  "published": "2022-10-04",
-  "excerpt": "Nguồn: https://dav.gov.vn",
-  "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "d9a4f420eb59",
-  "is_primary": true
- },
- {
-  "id": "df32981a8c48",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-13T16:31:04+00:00",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rSjBZTDVfU05aWTNNZnoxSWlrQ1psMVA4M2pnWExRUDROcGJNQ2lMbE9WUnFtVzBwWWI1TG1Wb3JMN1pzb3Y4UHhaTGNwY3hVc2VNbjJkaktMa29RdWh0cUlMcHcwZUtrVTdhbE4zWEwyZw?oc=5",
-  "title": "Công ty cổ phần dược phẩm Sao Kim",
-  "published": "2022-10-03",
-  "excerpt": "Nguồn: https://dav.gov.vn",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "df32981a8c48",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "b9146d66cd03",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclpQLVNkU2gtMnRaZ2FtdXhILUxVUXpwSnBBV3h2dUVoZUNvZmxWTml4OWNjSXBMY1pzckp5Z1VTdFhZTHBsc1JMQm94MDVSaldpdUZKVDBNdWsxUG45aTNsd2RPb25qU2QwNHp5TnpWRE5FZnhJaWhUb2NVaDVYSTlR?oc=5",
-  "title": "Organisation & Contact",
-  "published": "2022-09-12",
-  "excerpt": "Nguồn: https://qualificationvalidation.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "b9146d66cd03",
-  "is_primary": true,
-  "date_checked": true
+  "title_vi": "Kiểm tra độ nguyên vẹn trước khi sử dụng sau tiệt trùng (PUPSIT) trong Phụ lục 1 EU GMP mới",
+  "title_en": "Pre-Use Post Sterilisation Integrity Testing (PUPSIT) in the new EU GMP Annex 1",
+  "summary_vi": "Bài viết từ ECA Academy thảo luận về yêu cầu Kiểm tra độ nguyên vẹn trước khi sử dụng sau tiệt trùng (PUPSIT) theo Phụ lục 1 GMP của Liên minh Châu Âu mới.",
+  "summary_en": "An article from ECA Academy discussing Pre-Use Post Sterilisation Integrity Testing (PUPSIT) requirements under the new EU GMP Annex 1.",
+  "key_points_vi": [
+   "Đề cập đến PUPSIT trong Phụ lục 1 EU GMP mới"
+  ],
+  "key_points_en": [
+   "Covers PUPSIT in the new EU GMP Annex 1"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "1269561c99a0",
@@ -30211,12 +30699,26 @@
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "1269561c99a0",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Phụ lục 1: Sản xuất thuốc vô trùng",
+  "title_en": "EU GMP Annex 1: Manufacture of Sterile Medicinal Products",
+  "summary_vi": "Bài viết từ ECA Academy cung cấp thông tin về EU GMP Phụ lục 1 liên quan đến việc sản xuất các sản phẩm thuốc vô trùng. Nội dung tập trung vào các tiêu chuẩn và yêu cầu quản lý chất lượng trong quá trình sản xuất sản phẩm vô trùng. Tài liệu hỗ trợ các cơ sở sản xuất tuân thủ quy định hiện hành tại EU.",
+  "summary_en": "An article from ECA Academy providing information on EU GMP Annex 1 regarding the manufacture of sterile medicinal products. The content focuses on standards and quality management requirements during the production of sterile items. The document helps manufacturing facilities comply with current EU regulations.",
+  "key_points_vi": [
+   "Đề cập đến tiêu chuẩn EU GMP Phụ lục 1",
+   "Áp dụng cho sản xuất thuốc vô trùng"
+  ],
+  "key_points_en": [
+   "Covers EU GMP Annex 1 standards",
+   "Applies to sterile drug manufacturing"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "391552132048",
@@ -30229,13 +30731,27 @@
   "published": "2022-01-14",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "391552132048",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thực hành tốt của PIC/S về Quản lý và Tính toàn vẹn dữ liệu trong môi trường GMP/GDP được quản lý (PI 041-1)",
+  "title_en": "PIC/S Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments (PI 041-1)",
+  "summary_vi": "Tài liệu PI 041-1 của PIC/S cung cấp hướng dẫn về thực hành tốt cho quản lý dữ liệu và tính toàn vẹn dữ liệu trong môi trường GMP và GDP. Văn bản này hỗ trợ các tổ chức duy trì độ tin cậy của dữ liệu tuân thủ quy định. Nội dung hướng đến các cơ sở sản xuất và phân phối dược phẩm.",
+  "summary_en": "The PIC/S document PI 041-1 provides guidance on good practices for data management and data integrity within regulated GMP and GDP environments. This document helps organizations maintain regulatory-compliant data reliability. The content targets pharmaceutical manufacturing and distribution facilities.",
+  "key_points_vi": [
+   "Mã tài liệu PI 041-1 từ PIC/S",
+   "Tập trung vào tính toàn vẹn dữ liệu trong GMP và GDP"
+  ],
+  "key_points_en": [
+   "PIC/S document code PI 041-1",
+   "Focuses on data integrity in GMP and GDP"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "f6dc4911fed9",
@@ -30282,10 +30798,24 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "53cbbbb32478",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thanh tra quốc tế: TGA và việc quản lý các tín hiệu tuân thủ GMP",
+  "title_en": "International Inspections: TGA and the Management of GMP Compliance Signals",
+  "summary_vi": "Bài viết từ ECA Academy thảo luận về cách Cơ quan Quản lý Sản phẩm Trị liệu Úc (TGA) quản lý các tín hiệu tuân thủ GMP trong quá trình thanh tra quốc tế. Nội dung cung cấp cái nhìn về cách cơ quan quản lý phát hiện và xử lý rủi ro tuân thủ. Tài liệu có ích cho các nhà sản xuất dược phẩm chịu sự giám sát của TGA.",
+  "summary_en": "An article from ECA Academy discussing how the Therapeutic Goods Administration (TGA) manages GMP compliance signals during international inspections. The content provides insight into how regulatory agencies detect and handle compliance risks. The material is useful for pharmaceutical manufacturers overseen by the TGA.",
+  "key_points_vi": [
+   "Đề cập đến hoạt động quản lý tín hiệu tuân thủ GMP của TGA",
+   "Liên quan đến thanh tra quốc tế"
+  ],
+  "key_points_en": [
+   "Covers TGA's management of GMP compliance signals",
+   "Related to international inspections"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "cff406ec2743",
@@ -30301,10 +30831,24 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "cff406ec2743",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Bản sao trong môi trường GMP / Bản sao chính xác",
+  "title_en": "Copies in the GMP Environment / True Copies",
+  "summary_vi": "Bài viết trên ECA GMP News bàn về các quy định và yêu cầu đối với việc lập bản sao tài liệu (true copies) trong môi trường GMP. Hướng dẫn giúp các cơ sở tuân thủ việc quản lý tài liệu sao chép hợp lệ. Nội dung hỗ trợ bộ phận đảm bảo chất lượng và tuân thủ.",
+  "summary_en": "An article on ECA GMP News discussing regulations and requirements for generating true copies of documents within a GMP environment. The guidance helps facilities comply with valid copy documentation management. The content supports quality assurance and compliance departments.",
+  "key_points_vi": [
+   "Quy định về bản sao tài liệu trong GMP",
+   "Yêu cầu về tính xác thực của bản sao"
+  ],
+  "key_points_en": [
+   "Regulations on document copies in GMP",
+   "Requirements for copy authenticity"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "10f498f726f5",
@@ -30318,12 +30862,26 @@
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "10f498f726f5",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "ALCOA+ - Ý nghĩa của các nguyên tắc là gì?",
+  "title_en": "ALCOA+ - What does it mean?",
+  "summary_vi": "Bài viết giải thích chi tiết về bộ nguyên tắc ALCOA+ trong việc đảm bảo tính toàn vẹn dữ liệu tại các cơ sở dược phẩm. Nguyên tắc này áp dụng cho mọi hoạt động ghi chép dữ liệu liên quan đến GMP và GDP. Đây là tiêu chuẩn cơ bản để đánh giá độ tin cậy của hồ sơ sản xuất và kiểm nghiệm.",
+  "summary_en": "The article explains in detail the ALCOA+ principles for ensuring data integrity in pharmaceutical facilities. These principles apply to all GMP and GDP-related data recording activities. This is a fundamental standard for evaluating the reliability of manufacturing and testing records.",
+  "key_points_vi": [
+   "Giải thích chi tiết bộ nguyên tắc ALCOA+",
+   "Áp dụng cho quản lý và tính toàn vẹn dữ liệu"
+  ],
+  "key_points_en": [
+   "Detailed explanation of ALCOA+ principles",
+   "Applied to data management and integrity"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "dd633fe8cb91",
@@ -30339,10 +30897,24 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "dd633fe8cb91",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "GMP: Có tồn tại các sai lệch 'được lên kế hoạch' không?",
+  "title_en": "GMP: Are there 'planned' Deviations?",
+  "summary_vi": "Bài viết thảo luận về khái niệm sai lệch được lên kế hoạch (planned deviations) trong hệ thống quản lý chất lượng theo chuẩn GMP. Nội dung phân tích cách xử lý và quản lý các trường hợp sai lệch có chủ đích trong sản xuất dược phẩm. Tài liệu phục vụ cho đội ngũ quản lý chất lượng và sản xuất.",
+  "summary_en": "The article discusses the concept of planned deviations within GMP-quality management systems. The content analyzes how to handle and manage intentional deviation cases in pharmaceutical manufacturing. The material serves quality management and manufacturing teams.",
+  "key_points_vi": [
+   "Bàn về sai lệch được lên kế hoạch trong GMP",
+   "Hướng dẫn quản lý quy trình sai lệch có chủ đích"
+  ],
+  "key_points_en": [
+   "Discusses planned deviations in GMP",
+   "Guides the management of intentional deviation processes"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "41d67e02eb46",
@@ -30354,14 +30926,28 @@
   "title": "Online Training - Technical Information - ECA Academy - GMP-Compliance.org",
   "published": "2021-02-04",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
+  "category": "Tin khác",
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "41d67e02eb46",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Đào tạo trực tuyến - Thông tin kỹ thuật từ ECA Academy",
+  "title_en": "Online Training - Technical Information - ECA Academy",
+  "summary_vi": "Thông tin về các chương trình đào tạo trực tuyến và thông tin kỹ thuật do ECA Academy cung cấp cho nhân sự ngành dược. Nội dung cập nhật các khóa học và hội thảo chuyên đề về tuân thủ quy định dược phẩm. Hỗ trợ cập nhật kiến thức chuyên môn cho người làm công tác quản lý quy định và chất lượng.",
+  "summary_en": "Information on online training programs and technical details provided by ECA Academy for pharmaceutical personnel. The content updates courses and thematic seminars on pharmaceutical regulatory compliance. It assists regulatory and quality professionals in updating professional knowledge.",
+  "key_points_vi": [
+   "Thông tin đào tạo trực tuyến từ ECA Academy",
+   "Cung cấp thông tin kỹ thuật tuân thủ dược phẩm"
+  ],
+  "key_points_en": [
+   "Online training info from ECA Academy",
+   "Provides pharmaceutical compliance technical information"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "4d2a65c5f95f",
@@ -30374,13 +30960,27 @@
   "published": "2021-01-20",
   "excerpt": "Nguồn: https://dichvucong.dav.gov.vn",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "4d2a65c5f95f",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Tên tá dược, vỏ nang",
+  "title_en": "Excipient Names and Capsule Shells",
+  "summary_vi": "Thông báo từ Cục Quản lý Dược (DAV) liên quan đến tên các tá dược và vỏ nang trong đăng ký thuốc. Văn bản hướng dẫn các doanh nghiệp dược trong việc khai báo và sử dụng chính xác tên tá dược, vỏ nang. Áp dụng cho các đơn vị nộp hồ sơ đăng ký lưu hành thuốc.",
+  "summary_en": "A notification from the Drug Administration of Vietnam (DAV) regarding the names of excipients and capsule shells in drug registrations. The document guides pharmaceutical companies in accurately declaring and using excipient and capsule shell names. It applies to entities submitting drug marketing authorization dossiers.",
+  "key_points_vi": [
+   "Thông báo hướng dẫn từ Cục Quản lý Dược",
+   "Quy định về tên tá dược và vỏ nang trong hồ sơ"
+  ],
+  "key_points_en": [
+   "Guidance notification from DAV",
+   "Regulations on excipient and capsule shell names in dossiers"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "5dcafa22edf3",
@@ -30392,14 +30992,28 @@
   "title": "ECA Certified GDP Compliance Manager - GMP-Compliance.org",
   "published": "2020-07-15",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
+  "category": "Tin khác",
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "5dcafa22edf3",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Chương trình chứng nhận Quản lý tuân thủ GDP được chứng nhận bởi ECA",
+  "title_en": "ECA Certified GDP Compliance Manager",
+  "summary_vi": "Giới thiệu chương trình đào tạo và cấp chứng nhận Quản lý tuân thủ GDP của ECA Academy. Chương trình nhằm nâng cao năng lực cho nhân sự quản lý chuỗi cung ứng và phân phối dược phẩm. Nội dung tập trung vào các yêu cầu tuân thủ Thực hành tốt phân phối thuốc (GDP).",
+  "summary_en": "Introduction to the GDP Compliance Manager training and certification program by ECA Academy. The program aims to enhance competencies for pharmaceutical supply chain and distribution management personnel. The content focuses on Good Distribution Practice (GDP) compliance requirements.",
+  "key_points_vi": [
+   "Chương trình chứng nhận Quản lý tuân thủ GDP từ ECA",
+   "Dành cho nhân sự quản lý phân phối dược phẩm"
+  ],
+  "key_points_en": [
+   "GDP Compliance Manager certification program from ECA",
+   "Targeted at pharmaceutical distribution management personnel"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "b3848c84f477",
@@ -30411,14 +31025,28 @@
   "title": "GMP and GDP Certification Programme - GMP-Compliance.org",
   "published": "2020-07-15",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
+  "category": "Tin khác",
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "b3848c84f477",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Chương trình chứng nhận GMP và GDP",
+  "title_en": "GMP and GDP Certification Programme",
+  "summary_vi": "Thông tin về chương trình đào tạo và cấp chứng nhận tuân thủ GMP và GDP do ECA Academy tổ chức. Chương trình cung cấp kiến thức toàn diện về tiêu chuẩn sản xuất và phân phối thuốc. Hỗ trợ nâng cao năng lực chuyên môn cho nhân sự ngành dược.",
+  "summary_en": "Information on the GMP and GDP compliance training and certification program organized by ECA Academy. The program provides comprehensive knowledge of drug manufacturing and distribution standards. It helps enhance professional capabilities for pharmaceutical personnel.",
+  "key_points_vi": [
+   "Chương trình chứng nhận tuân thủ GMP và GDP",
+   "Tổ chức bởi ECA Academy"
+  ],
+  "key_points_en": [
+   "GMP and GDP compliance certification program",
+   "Organized by ECA Academy"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "4c57c5ac59bb",
