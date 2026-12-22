@@ -1,0 +1,57 @@
+{
+ "background_vi": "Trang thông tin Cảnh báo và Tuyên bố về Thuốc (Drug Alerts and Statements) là kênh thông tin chuyên trách của Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA nhằm liên tục cập nhật các vấn đề nóng, các quyết định phê duyệt và các can thiệp an toàn bảo vệ sức khỏe cộng đồng. Tính đến cập nhật ngày 21/12/2026, FDA đã đồng loạt công bố các quyết định cấp phép thuốc generic quan trọng và ban hành các dự thảo hướng dẫn kỹ thuật mới.",
+ "background_en": "The FDA CDER's Drug Alerts and Statements page serves as a centralized hub to communicate real-time regulatory actions, safety alerts, and policy decisions aimed at protecting public health. As of the December 21, 2026 update, the agency released multiple regulatory milestones covering novel generic approvals, methodological clinical guidance, and nonprescription monograph evaluations.",
+ "details_vi": [
+  "Vào ngày 21/12/2026, FDA đã phê duyệt thuốc xịt mũi generic điều trị trầm cảm kháng trị (treatment-resistant depression), kèm quy định bắt buộc sản phẩm chỉ được sử dụng dưới sự giám sát trực tiếp của nhân viên y tế.",
+  "Cùng ngày 21/12/2026, FDA ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayesian giàu thông tin (Informative Bayesian Methods) trong các thử nghiệm lâm sàng trên đối tượng trẻ em.",
+  "Cũng trong ngày 21/12/2026, cơ quan này bắt đầu thu thập ý kiến công chúng về các phương pháp thử nghiệm (test methods) trong các chuyên luận thuốc không kê đơn (OTC Monographs).",
+  "Trước đó vào ngày 10/12/2026, FDA đã phê duyệt thuốc gel đặt âm đạo progesterone dạng generic đầu tiên (First Generic Progesterone Vaginal Gel).",
+  "Trong tháng 11/2026, FDA đã ban hành yêu cầu điều chỉnh chương trình Chiến lược Đánh giá và Giảm thiểu Nguy cơ (REMS) đối với 3 thuốc điều hòa miễn dịch (IMiDs) nhằm giảm bớt gánh nặng hành chính cho bệnh nhân, bác sĩ kê đơn và nhà thuốc.",
+  "FDA cũng thông báo lộ trình bổ sung thông tin về Chương trình Phê duyệt Cấp tốc (Accelerated Approval Program) trực tiếp vào nhãn dành cho bệnh nhân (patient labeling) từ ngày 23/11/2026.",
+  "Bên cạnh các phê duyệt mới, trang tổng hợp cũng ghi nhận cách tiếp cận mới của FDA đối với việc lấy mẫu và thử nghiệm chất lượng thuốc (công bố ngày 18/11/2026), cùng với đợt công bố hướng dẫn phát triển thuốc generic cho từng sản phẩm cụ thể (Product-Specific Guidances)."
+ ],
+ "details_en": [
+  "On December 21, 2026, the FDA approved a generic nasal spray for treatment-resistant depression, stipulating that the drug product must strictly be administered only under the direct supervision of a healthcare provider.",
+  "On the same date, the agency released a draft guidance regarding the application of Informative Bayesian Methods in pediatric clinical trials to support clinical trial designs.",
+  "Additionally on December 21, 2026, FDA initiated a public consultation seeking input on test methods used within Over-the-Counter (OTC) drug monographs.",
+  "Earlier in the month, on December 10, 2026, FDA granted approval for the first generic progesterone vaginal gel formulation.",
+  "In late November 2026, FDA mandated REMS modifications for three immunomodulatory drugs (IMiDs) designed to decrease workflow burdens on healthcare practitioners, pharmacies, and patients.",
+  "The agency also announced plans starting November 23, 2026, to incorporate information clarifying Accelerated Approval program status into patient labeling.",
+  "Furthermore, the alert board highlights FDA's newly introduced framework for drug quality sampling and testing (released November 18, 2026) alongside new batches of Product-Specific Guidances facilitating generic medicine development."
+ ],
+ "affected_vi": "Các cơ sở sản xuất thuốc generic (đặc biệt là dạng xịt mũi, gel đặt âm đạo), đơn vị nghiên cứu phát triển lâm sàng nhi khoa, cơ sở sản xuất thuốc OTC monograph và cán bộ y tế điều trị trầm cảm kháng trị hoặc sử dụng thuốc điều hòa miễn dịch.",
+ "affected_en": "Generic pharmaceutical manufacturers (especially nasal sprays and vaginal formulations), clinical research sponsors conducting pediatric trials, OTC monograph manufacturers, and healthcare providers administering supervised therapies or immunomodulatory drugs.",
+ "timeline": [
+  {
+   "date": "2026-11-18",
+   "event_vi": "FDA giới thiệu phương pháp mới trong việc lấy mẫu và kiểm tra chất lượng thuốc.",
+   "event_en": "FDA introduces a new approach to drug quality sampling and testing."
+  },
+  {
+   "date": "2026-11-23",
+   "event_vi": "FDA yêu cầu sửa đổi REMS cho 3 thuốc IMiD và bắt đầu đưa thông tin phê duyệt cấp tốc vào nhãn thuốc.",
+   "event_en": "FDA requires REMS modifications for 3 IMiDs and announces inclusion of Accelerated Approval info in patient labeling."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "FDA phê duyệt thuốc generic Progesterone gel đặt âm đạo đầu tiên.",
+   "event_en": "FDA approves the first generic progesterone vaginal gel."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA phê duyệt generic xịt mũi trị trầm cảm kháng trị, ban hành dự thảo hướng dẫn Bayesian nhi khoa và lấy ý kiến kiểm nghiệm OTC.",
+   "event_en": "FDA approves generic nasal spray for depression, publishes pediatric Bayesian draft guidance, and seeks input on OTC test methods."
+  }
+ ],
+ "implications_vi": [
+  "Cán bộ RA mảng lâm sàng nên tham khảo dự thảo phương pháp Bayesian của FDA để tối ưu hóa cỡ mẫu và bằng chứng khi thiết kế nghiên cứu lâm sàng trên trẻ em.",
+  "Doanh nghiệp phát triển thuốc generic phức tạp (complex generics) dạng xịt mũi hoặc đặt âm đạo có thể rà soát các phê duyệt tương đương từ FDA để chuẩn bị hồ sơ BE và thiết bị phân liều tương ứng.",
+  "Bộ phận kiểm nghiệm thuốc OTC cần rà soát thông tin trưng cầu ý kiến của FDA về phương pháp thử để cập nhật quy trình kiểm tra chất lượng phù hợp chuẩn mực quốc tế."
+ ],
+ "implications_en": [
+  "Clinical RA professionals should evaluate the FDA draft guidance on informative Bayesian methods to potentially optimize sample sizes and study designs in pediatric populations.",
+  "Developers of complex generic drug-device combinations, such as nasal sprays and vaginal gels, should track FDA reference standards and administration control mechanisms.",
+  "Quality control and analytical development teams working on OTC monograph products should review FDA's consultation regarding test methods to stay aligned with emerging testing expectations."
+ ],
+ "source_excerpt": "On this page Alerts Statements Alerts See updates from CDER on fast-moving issues Date Title 5/15/2026 FDA warns consumers not to use expired Amazon Basic Care Levonorgestrel 1.5 mg 2/4/2026 FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss 2/10/2025 FDA Alerts Healthcare Professionals About the Risk of Medication Errors with Tranexamic Acid Injection Resulting in Inadvertent Intrathecal (Spinal) Injection 1/16/2025 FDA warns health care professionals not to use epinephrine nasal solutions from BPI Labs and Endo USA 11/1/2024 FDA warns patients and health care professionals not to use compounded drugs from Fullerton Wellness 10/30/2024 Do not purchase or use Skin-Cap Aerosol Spray Products because they may be harmful to your health 9/26/2024 FDA is alerting patients and health care professionals about the voluntary withdrawal of Oxbryta from the market due to safety concerns 9/18/2024 FDA warns consumers not to use SnoreStop Nasal Spray by Green Pharmaceuticals due to potential contamination 9/5/2024 FDA warns consumers not to purchase or use Umary and Amazy products as they may be harmful to your health 8/6/2024 FDA warns consumers to not purchase or use unapproved inhalant products marketed for alertness and energy boosting 7/30/2024 FDA warns against purchasing or using chemical peel skin products without professional supervision 5/16/2024 FDA alerts patients, caregivers, and health care providers of cross-compatibility issues with autoinjector devices that are optional for use with glatiramer acetate injection 4/29/2024 FDA alerts health care professionals of pregnancy problems associated with thiopurines 4/17/2024 FDA warns consumers of risk of methanol contamination in certain hand sanitizers 4/16/2024 Counterfeit Version of Botox Found in Multiple States 2/23/2024 FDA issues final decision to withdraw approval of Pepaxto (melphalan flufenamide) 1/31/2024 FDA warns consumers of contaminated copycat eye drops 1/17/2024 FDA announces shelf-life extension for naloxone nasal spray 12/27/2023 FDA requires updates to labeling for promethazine hydrochloride injection products 11/21/2023 FDA warns consumers not to purchase or use Neptune’s Fix or any tianeptine product due to serious risks 11/3/2023 FDA warns consumers of hidden drug ingredients in Dr. Ergin’s SugarMD Advanced Glucose Support 10/27/2023 FDA warns consumers not to purchase or use certain eye drops from several major brands due to risk of eye infection 9/18/2023 FDA is changing …"
+}

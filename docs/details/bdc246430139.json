@@ -1,0 +1,40 @@
+{
+ "background_vi": "FDA đã đưa ra cảnh báo khẩn cấp đối với sản phẩm Erectus Plus, một loại thực phẩm tăng cường sinh lý nam được bán trực tuyến và tại các cửa hàng bán lẻ. Cơ quan này phát hiện sản phẩm chứa các hoạt chất dược phẩm ẩn không được liệt kê trên nhãn, gây nguy hiểm trực tiếp đến sức khỏe người tiêu dùng.",
+ "background_en": "The FDA has issued an urgent warning regarding Erectus Plus, a male sexual enhancement product sold online and in retail stores. The agency identified undeclared active pharmaceutical ingredients in the product, posing significant health risks to consumers.",
+ "details_vi": [
+  "Kết quả kiểm nghiệm phòng thí nghiệm của FDA xác nhận Erectus Plus chứa sildenafil, tadalafil và testosterone propionate mặc dù nhãn sản phẩm không công bố các thành phần này.",
+  "Sildenafil và tadalafil là hoạt chất chính trong các thuốc kê đơn được FDA phê duyệt để điều trị rối loạn cương dương, đòi hỏi sự giám sát của bác sĩ chuyên khoa.",
+  "Sự hiện diện của sildenafil và tadalafil có thể gây tương tác nguy hiểm với các thuốc nhóm nitrat (như nitroglycerin), dẫn đến hạ huyết áp nghiêm trọng, đặc biệt nguy hiểm cho bệnh nhân đái tháo đường, cao huyết áp, mỡ máu hoặc bệnh tim.",
+  "Testosterone propionate là một chất bị kiểm soát, từng được dùng trong liệu pháp thay thế testosterone nhưng nay đã bị rút khỏi thị trường Mỹ do rủi ro an toàn.",
+  "Việc sử dụng testosterone propionate không có chỉ định có thể gây ra các tác dụng phụ nghiêm trọng như huyết khối tĩnh mạch, tổn thương gan, phì đại tuyến tiền liệt hoặc ung thư tuyến tiền liệt.",
+  "FDA khuyến cáo người tiêu dùng tuyệt đối không mua hoặc sử dụng sản phẩm này và nên báo cáo các trường hợp gặp tác dụng phụ thông qua chương trình MedWatch."
+ ],
+ "details_en": [
+  "FDA laboratory analysis confirmed that Erectus Plus contains sildenafil, tadalafil, and testosterone propionate, none of which are listed on the product label.",
+  "Sildenafil and tadalafil are the active ingredients in FDA-approved prescription drugs for erectile dysfunction, which require professional medical supervision.",
+  "These ingredients may cause life-threatening blood pressure drops when interacting with nitrates, which are commonly prescribed for patients with diabetes, high blood pressure, high cholesterol, or heart disease.",
+  "Testosterone propionate is a controlled substance previously used in testosterone replacement therapies, which were voluntarily withdrawn from the U.S. market.",
+  "Unsupervised use of testosterone products may lead to serious health consequences, including blood clots in the legs or lungs, severe liver damage, prostate enlargement, and prostate cancer.",
+  "The FDA advises consumers to stop using the product immediately and report any adverse events to the MedWatch program."
+ ],
+ "affected_vi": "Người tiêu dùng các sản phẩm tăng cường sinh lý nam, đặc biệt là những bệnh nhân đang điều trị bệnh tim mạch hoặc đang sử dụng thuốc chứa nitrat.",
+ "affected_en": "Consumers of male sexual enhancement products, particularly those with underlying cardiovascular conditions or those currently taking nitrate-containing medications.",
+ "timeline": [
+  {
+   "date": "2026-05-29",
+   "event_vi": "FDA công bố cảnh báo người tiêu dùng về sản phẩm Erectus Plus.",
+   "event_en": "FDA issued a consumer warning regarding Erectus Plus."
+  }
+ ],
+ "implications_vi": [
+  "Cần lưu ý các sản phẩm tăng cường sinh lý được quảng cáo là 'tự nhiên' thường tiềm ẩn nguy cơ chứa dược chất bị cấm.",
+  "Tăng cường kiểm soát các sản phẩm nhập khẩu không rõ nguồn gốc có tuyên bố công dụng tương tự trên thị trường.",
+  "Khuyến cáo các cơ quan chuyên môn nâng cao cảnh giác với bệnh nhân có triệu chứng bất thường khi sử dụng thực phẩm chức năng trôi nổi."
+ ],
+ "implications_en": [
+  "Be aware that products marketed as 'all natural' for sexual enhancement often contain hidden, undeclared pharmacological ingredients.",
+  "Increase vigilance regarding imported dietary supplements that make unauthorized medicinal claims.",
+  "Advise healthcare professionals to screen for the use of unregulated supplements in patients presenting with unexplained adverse reactions."
+ ],
+ "source_excerpt": "[5/29/2026] The Food and Drug Administration is advising consumers not to purchase or use Erectus Plus, a product promoted and sold for male sexual enhancement on various websites, including ebay.com, and possibly in some retail stores. FDA laboratory analysis confirmed that Erectus Plus contains sildenafil, tadalafil and testosterone propionate not listed on the product label. Sildenafil and tadalafil are the active ingredients in the FDA-approved prescription drugs Viagra and Cialis, respectively, used to treat erectile dysfunction. FDA approval of Viagra and Cialis is restricted to use under the supervision of a licensed health care professional. These undeclared ingredients may interact with nitrates found in some prescription drugs, such as nitroglycerin, and may lower blood pressure to dangerous levels. People with diabetes, high blood pressure, high cholesterol or heart disease often take nitrates. Testosterone propionate is a controlled substance that was an active ingredient in certain FDA-approved testosterone replacement therapy products. These testosterone replacement therapy products are no longer marketed in the U.S. following voluntary withdrawal by manufacturers. Using testosterone products may cause serious side effects, including blood clots in the legs or lungs, serious liver problems and enlarged prostate or prostate cancer. Health care professionals and consumers should report adverse events or side effects related to the use of this product to FDA’s MedWatch Safety Information and Adverse Event Reporting Program: Complete and submit the report online at MedWatch Online Voluntary Reporting Form , or Download and complete the form , then submit it via fax at 1-800-FDA-0178. This notification is to inform the public of products potentially marketed as dietary supplements or conventional foods with hidden drug ingredients and chemicals. These products are typically promoted for sexual enhancement, weight loss, pain relief and body building and are often represented as being all natural. Consumers should exercise caution before purchasing these products. FDA is unable to test and identify all products marketed as dietary supplements that have potentially harmful hidden ingredients. For more information: Medication Health Fraud Tainted Sexual Enhancement Products Dietary Supplements"
+}

@@ -1,6 +1,146 @@
 {
- "updated_at": "2026-12-21T01:23:22+00:00",
+ "updated_at": "2026-12-22T01:13:15+00:00",
  "items": [
+  {
+   "id": "9a2dd950b995",
+   "agency": "MHRA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-21",
+   "title": "MHRA ban hành hướng dẫn chính thức về sửa đổi phê…",
+   "brief": "",
+   "summary": "MHRA cập nhật hướng dẫn về các hình thức sửa đổi phê duyệt thử nghiệm lâm sàng thuốc dùng cho người, chính thức có hiệu lực sau khi Quy chế Thử nghiệm Lâm sàng sửa đổi có hiệu lực đầy đủ.",
+   "importance": 2
+  },
+  {
+   "id": "6114aa0155dc",
+   "agency": "MHRA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-21",
+   "title": "MHRA phê duyệt trenibotulinumtoxinE (Boey) điều…",
+   "brief": "",
+   "summary": "MHRA đã phê duyệt giấy phép lưu hành cho trenibotulinumtoxinE (tên thương mại Boey) của AbbVie Ltd nhằm cải thiện tạm thời nếp nhăn vừa đến nặng giữa hai lông mày ở người trưởng thành có ảnh hưởng…",
+   "importance": 2
+  },
+  {
+   "id": "a5b1cc1a54f3",
+   "agency": "EMA",
+   "category": "Tin khác",
+   "date": "2026-12-21",
+   "title": "Thông điệp cuối năm 2026 của Giám đốc điều hành…",
+   "brief": "Mở rộng nền tảng dữ liệu đời thực DARWIN EU lên 40 đối tác tại 18 quốc gia.",
+   "summary": "Giám đốc điều hành EMA, bà Emer Cooke, điểm lại những thành tựu quy chuẩn nổi bật trong năm 2026 và định hướng chuẩn bị cho đợt chuyển đổi hệ thống quy chế lớn vào năm 2027.",
+   "importance": 1
+  },
+  {
+   "id": "bdc246430139",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-21",
+   "title": "FDA cảnh báo sản phẩm Erectus Plus chứa hoạt chất…",
+   "brief": "",
+   "summary": "FDA cảnh báo người tiêu dùng không mua hoặc sử dụng sản phẩm tăng cường sinh lý nam Erectus Plus do kết quả kiểm nghiệm phát hiện chứa sildenafil, tadalafil và testosterone propionate không khai báo…",
+   "importance": 2
+  },
+  {
+   "id": "c81e0b05310d",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-21",
+   "title": "FDA công bố khung đào tạo quy chế vòng đời hồ sơ…",
+   "brief": "",
+   "summary": "Bộ phận Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (SBIA) thuộc CDER phối hợp cùng Văn phòng Thuốc Generic (OGD) của FDA phát hành chương trình đào tạo gồm 13 học phần về vòng đời hồ sơ ANDA.",
+   "importance": 1
+  },
+  {
+   "id": "5ea26d40a929",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-21",
+   "title": "FDA cập nhật cổng thông tin cảnh báo và tuyên bố…",
+   "brief": "",
+   "summary": "Trang tổng hợp thông tin về các cảnh báo an toàn và tuyên bố quy chế của Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA được cập nhật các nội dung mới nhất tính đến ngày 21/12/2026.",
+   "importance": 1
+  },
+  {
+   "id": "ebd021f35303",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-21",
+   "title": "FDA phê duyệt thuốc generic esketamine dạng xịt…",
+   "brief": "",
+   "summary": "FDA đã phê duyệt thuốc generic đầu tiên của Spravato (esketamine xịt mũi) do Hikma Pharmaceuticals USA sản xuất, dùng phối hợp với thuốc chống trầm cảm đường uống cho người lớn bị trầm cảm kháng trị…",
+   "importance": 2
+  },
+  {
+   "id": "9c7efce6ed33",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-21",
+   "title": "FDA cập nhật danh sách các thuốc generic đầu tiên…",
+   "brief": "",
+   "summary": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA cập nhật danh mục thuốc generic đầu tiên (first generics) được phê duyệt trong năm 2026.",
+   "importance": 2
+  },
+  {
+   "id": "ad4cbbfb629c",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-21",
+   "title": "Thuốc Không kê đơn (OTC) | Chương trình thí điểm…",
+   "brief": "",
+   "summary": "Văn bản này cung cấp tổng quan về quy định của FDA đối với các loại thuốc không kê đơn (OTC), bao gồm các hướng dẫn về quy trình phát triển thuốc, danh mục tài nguyên quy định và chương trình thí…",
+   "importance": 2
+  },
+  {
+   "id": "3b8e81a8aa86",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-21",
+   "title": "FDA triển khai chương trình thí điểm cuộc họp…",
+   "brief": "",
+   "summary": "FDA thông báo triển khai chương trình thí điểm ACCESS nhằm hỗ trợ các đơn vị đăng ký trao đổi sớm với CDER về phát triển thuốc không kê đơn (OTC).",
+   "importance": 2
+  },
+  {
+   "id": "7d6a4884bf4b",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-21",
+   "title": "FDA giải đáp thắc mắc thường gặp về chương trình…",
+   "brief": "",
+   "summary": "Trang hỏi đáp của FDA cung cấp hướng dẫn chi tiết về vận hành chương trình thí điểm ACCESS cho thuốc OTC.",
+   "importance": 1
+  },
+  {
+   "id": "9211ffe44bac",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-21",
+   "title": "Kế hoạch tham vấn các bên liên quan thúc đẩy đưa…",
+   "brief": "",
+   "summary": "FDA tổng hợp kế hoạch hành động nhằm tăng cường khả năng tiếp cận thuốc không kê đơn, bao gồm việc chuyển đổi từ thuốc kê đơn sang không kê đơn (Rx-to-OTC switch).",
+   "importance": 1
+  },
+  {
+   "id": "056b17d2f334",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-21",
+   "title": "FDA công bố Báo cáo thường niên 2026 của Chương…",
+   "brief": "",
+   "summary": "Chương trình Tăng tốc Điều trị Bệnh Hiếm (ARC) trực thuộc CDER phát hành Báo cáo thường niên năm 2026.",
+   "importance": 1
+  },
+  {
+   "id": "be6be4d1a4aa",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-21",
+   "title": "Dự thảo hướng dẫn FDA: Ứng dụng phương pháp Bayes…",
+   "brief": "",
+   "summary": "FDA (CDER và CBER) ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi.",
+   "importance": 3
+  },
   {
    "id": "b449d4d8194d",
    "agency": "DAV",
@@ -459,146 +599,6 @@
    "title": "Hòa hợp và hội tụ quy định thông qua các cam kết…",
    "brief": "Hợp tác trong khuôn khổ IPRP giữa các cơ quan quản lý dược phẩm.",
    "summary": "CBER tham gia các sáng kiến hòa hợp và hội tụ quy định quốc tế nhằm căn chỉnh các yêu cầu kỹ thuật cho việc phát triển và lưu hành dược phẩm.",
-   "importance": 2
-  },
-  {
-   "id": "b5a5bfe56c24",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Trao đổi thông tin và quy định với các đối tác…",
-   "brief": "Trao đổi thông tin phi công khai dưới các cam kết bảo mật theo quy định pháp lý.",
-   "summary": "CBER thực hiện trao đổi thông tin khoa học và quy định định kỳ với các đối tác quốc tế (như EMA, Health Canada, PMDA, MHRA...) theo các cam kết bảo mật pháp lý.",
-   "importance": 2
-  },
-  {
-   "id": "c7dbe45aa734",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Tổng quan hoạt động quốc tế của Trung tâm Đánh giá…",
-   "brief": "Quản lý hoạt động quốc tế thông qua Văn phòng Giám đốc và Nhóm Quốc tế của CBER.",
-   "summary": "CBER duy trì các hoạt động quốc tế tập trung vào 4 lĩnh vực chức năng cốt lõi: trao đổi thông tin quản lý với đối tác quốc tế, thúc đẩy hòa hợp và hội tụ quy định đa phương, hợp tác kỹ thuật song…",
-   "importance": 1
-  },
-  {
-   "id": "2e21c1b7de68",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "FDA cập nhật trang thông tin các xét nghiệm bệnh…",
-   "brief": "",
-   "summary": "Trang thông tin của CBER thuộc FDA liệt kê các xét nghiệm bệnh truyền nhiễm đang được quản lý, bao gồm các xét nghiệm sàng lọc người hiến tặng đối với HIV, viêm gan B, viêm gan C, Chagas, West Nile…",
-   "importance": 1
-  },
-  {
-   "id": "bb8806d013f5",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Danh mục đầy đủ các xét nghiệm sàng lọc người hiến…",
-   "brief": "",
-   "summary": "FDA cung cấp danh mục chi tiết các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV.",
-   "importance": 1
-  },
-  {
-   "id": "8b82a20706be",
-   "agency": "DAV",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-16",
-   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
-   "brief": "",
-   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
-   "importance": 2
-  },
-  {
-   "id": "808772b81368",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
-   "importance": 2
-  },
-  {
-   "id": "f593c3a938ca",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-16",
-   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
-   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
-   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
-   "importance": 1
-  },
-  {
-   "id": "4ebe25d7d08e",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của…",
-   "brief": "",
-   "summary": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen.",
-   "importance": 3
-  },
-  {
-   "id": "090555f89a57",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào…",
-   "brief": "",
-   "summary": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER).",
-   "importance": 3
-  },
-  {
-   "id": "71394119aae3",
-   "agency": "FDA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-16",
-   "title": "FDA tổng hợp các thông báo an toàn và nguồn cung…",
-   "brief": "",
-   "summary": "FDA cập nhật cổng thông tin tổng hợp các thông báo an toàn và tính sẵn có của chế phẩm sinh học trong năm 2026.",
-   "importance": 2
-  },
-  {
-   "id": "1e7fe4a32b34",
-   "agency": "FDA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-16",
-   "title": "Cảnh báo an toàn: Không dùng ống lấy máu IVD để…",
-   "brief": "Nguy cơ cao về phản ứng nội độc tố (endotoxin) do không kiểm soát vô khuẩn.",
-   "summary": "FDA cảnh báo các cơ sở y tế không được sử dụng ống lấy máu xét nghiệm (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân trong các liệu pháp thẩm mỹ hoặc điều trị.",
-   "importance": 3
-  },
-  {
-   "id": "060c8a79014d",
-   "agency": "FDA",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-16",
-   "title": "FDA ban hành dự thảo hướng dẫn về độ ổn định cho…",
-   "brief": "",
-   "summary": "US FDA thông báo ban hành dự thảo hướng dẫn cho ngành công nghiệp có tiêu đề 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements'.",
-   "importance": 3
-  },
-  {
-   "id": "c868aba009fe",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Ban hành hướng dẫn về chính sách tuân thủ cho một…",
-   "brief": "",
-   "summary": "FDA ban hành hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị phòng độc được NIOSH phê duyệt, bao gồm mặt nạ N95, PAPR và các loại mặt nạ tái sử dụng khác.",
-   "importance": 2
-  },
-  {
-   "id": "5f9a2d667d9e",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-15",
-   "title": "Thông tin về chương trình GDUFA III (2022-2027)",
-   "brief": "Các ứng viên ANDA có thể liên hệ genericdrugs@fda.hhs.gov để được hỗ trợ.",
-   "summary": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III (tái phê duyệt ngày 30/9/2022, có hiệu lực đến 30/9/2027).",
    "importance": 2
   }
  ]

@@ -1,0 +1,84 @@
+{
+ "background_vi": "Thông điệp cuối năm 2026 của Giám đốc điều hành EMA, bà Emer Cooke, tổng kết các kết quả hoạt động trọng tâm của cơ quan trong năm và định hướng chuẩn bị cho cuộc chuyển đổi hệ thống quy chế dược phẩm lớn nhất trong hơn hai thập kỷ tại Liên minh Châu Âu vào năm 2027. Năm 2026 ghi nhận các sáng kiến đẩy nhanh tiếp cận các liệu pháp điều trị có nhu cầu y tế cấp thiết, kiểm soát tình trạng thiếu hụt thuốc, mở rộng cơ sở hạ tầng dữ liệu đời thực và thúc đẩy hợp tác liên cơ quan quốc tế.",
+ "background_en": "In her 2026 end-of-year message, EMA Executive Director Emer Cooke reflected on the Agency's key regulatory achievements and preparations for the most significant transformation of the EU regulatory system in over two decades, slated for 2027. The year 2026 showcased regulatory agility in accelerating assessments for treatments with high unmet medical needs, resolving critical medicine shortages, expanding real-world evidence infrastructure, and strengthening international cooperation.",
+ "details_vi": [
+  "EMA đã triển khai cơ chế đánh giá theo giai đoạn (phased review) đối với một thuốc điều trị ung thư tụy di căn (Rasonque), giúp rút ngắn đáng kể tiến trình thẩm định trong khi vẫn duy trì các tiêu chuẩn khoa học nghiêm ngặt.",
+  "Cơ quan cũng thử nghiệm các biện pháp tăng cường hiệu suất quy trình pháp lý, thông qua việc ban hành ý kiến khoa học tích cực cho 6 loại thuốc khác trong thời gian chỉ 180 ngày.",
+  "Nhằm thúc đẩy phát triển thuốc kháng khuẩn mới chống kháng thuốc, EMA đã phối hợp thành công quy trình tư vấn khoa học song song (parallel scientific advice) với FDA Hoa Kỳ để thống nhất một kế hoạch phát triển lâm sàng đơn nhất.",
+  "Hạ tầng tạo lập bằng chứng đời thực tiếp tục được mở rộng thông qua mạng lưới DARWIN EU, hiện đã kết nối 40 đối tác dữ liệu tại 18 quốc gia.",
+  "Trong khuôn khổ Sức khỏe Một thể (One Health), EMA giữ vai trò chủ tịch Nhóm công tác Sức khỏe Một thể của EU, đồng thời khuyến nghị cấp phép các công nghệ thú y đột phá bao gồm vaccine tự nhân bản RNA (saRNA) đầu tiên và vaccine điều trị đầu tiên cho ngựa.",
+  "Về lĩnh vực sức khỏe phụ nữ, EMA đã tổ chức hội thảo đa bên nhằm khắc phục các khoảng trống dữ liệu trong nghiên cứu và phát triển thuốc, đồng thời lên kế hoạch công bố một lộ trình chuyên biệt vào năm 2027.",
+  "EMA đã cùng Cơ quan Dược phẩm Châu Phi (AMA) triển khai các hoạt động ứng phó dịch bệnh Ebola do virus Bundibugyo (BDBV), bao gồm việc ban hành văn bản lập trường chung để đẩy nhanh thử nghiệm lâm sàng vaccine tiềm năng.",
+  "Đối với vấn đề đứt gãy chuỗi cung ứng, nhóm chỉ đạo thiếu hụt thuốc của EMA đã hỗ trợ thiết lập chuỗi cung ứng nội khối EU cho một thuốc điều trị bệnh lý nhãn khoa nghiêm trọng, tạo điều kiện khôi phục cung ứng vào năm 2027."
+ ],
+ "details_en": [
+  "EMA piloted a phased review mechanism for a medicine treating metastatic pancreatic cancer (Rasonque), achieving a notable reduction in regulatory assessment timelines while upholding rigorous scientific standards.",
+  "The Agency evaluated additional process efficiencies, adopting positive scientific opinions for six further medicines within a compressed 180-day timeframe.",
+  "In response to antimicrobial resistance, EMA successfully conducted a parallel scientific advice procedure with the US FDA to establish a unified global clinical development plan for a novel antimicrobial.",
+  "Evidence generation capabilities were broadened via the DARWIN EU real-world data network, which expanded to link 40 data partners across 18 countries.",
+  "Under the One Health approach, EMA led the EU One Health Task Force and recommended EU authorisations for veterinary innovations, including the first self-amplifying RNA (saRNA) vaccine and the first equine therapeutic vaccine.",
+  "To address persistent evidence gaps in women's health, EMA convened stakeholders to improve therapeutic development and regulation, with a dedicated roadmap scheduled for release in 2027.",
+  "EMA joined forces with the African Medicines Agency (AMA) to address the Bundibugyo Ebola virus (BDBV) outbreak, issuing joint regulatory guidance to expedite clinical trials for candidate vaccines.",
+  "Addressing severe drug supply disruptions, the Agency's shortages steering group facilitated the establishment of a new EU-based manufacturing supply chain for a critical ophthalmic therapy, preparing for supply restoration in 2027."
+ ],
+ "affected_vi": "Các cơ sở nghiên cứu và đăng ký lưu hành thuốc (đặc biệt trong các lĩnh vực ung thư, kháng sinh, sức khỏe phụ nữ và thuốc thú y), các đối tác dữ liệu RWE, cùng các chuỗi cung ứng dược phẩm chịu rủi ro thiếu hụt tại EU.",
+ "affected_en": "Pharmaceutical sponsors and marketing authorization holders (notably in oncology, antimicrobials, women's health, and veterinary medicine), real-world evidence partners, and medicine supply chain operators in the EU.",
+ "timeline": [
+  {
+   "date": "2026-04-17",
+   "event_vi": "EMA khuyến nghị cấp phép vaccine thú y đầu tiên sử dụng công nghệ RNA tự nhân bản (saRNA).",
+   "event_en": "EMA recommends authorisation of the first veterinary vaccine using self-amplifying RNA technology."
+  },
+  {
+   "date": "2026-06-03",
+   "event_vi": "EMA và AMA cùng các cơ quan quản lý châu Phi phối hợp ứng phó dịch bệnh Ebola.",
+   "event_en": "EMA, AMA, and African regulatory authorities join forces on the Ebola outbreak response."
+  },
+  {
+   "date": "2026-07-02",
+   "event_vi": "EMA đẩy mạnh các hoạt động chuyên đề về thuốc điều trị cho sức khỏe phụ nữ.",
+   "event_en": "EMA steps up regulatory initiatives focused on medicines for women's health."
+  },
+  {
+   "date": "2026-10-15",
+   "event_vi": "EMA khuyến nghị cấp phép Rasonque điều trị ung thư tụy di căn thông qua phased review.",
+   "event_en": "EMA recommends authorisation of Rasonque for metastatic pancreatic cancer via phased review."
+  },
+  {
+   "date": "2026-10-23",
+   "event_vi": "EMA và AMA ban hành hướng dẫn chung về phát triển vaccine phòng Ebola.",
+   "event_en": "AMA and EMA issue joint guidance on Ebola vaccine clinical development."
+  },
+  {
+   "date": "2026-12-03",
+   "event_vi": "EMA hoan nghênh việc công bố đề xuất khung pháp lý dược phẩm mới của EU.",
+   "event_en": "EMA welcomes the publication of the new EU pharmaceutical legislation."
+  },
+  {
+   "date": "2026-12-04",
+   "event_vi": "EMA khuyến nghị cấp phép lưu hành toàn EU cho vaccine điều trị thú y đầu tiên.",
+   "event_en": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "Công bố thông điệp cuối năm 2026 của Giám đốc điều hành EMA Emer Cooke.",
+   "event_en": "Publication of EMA Executive Director Emer Cooke's 2026 end-of-year message."
+  },
+  {
+   "date": "2027",
+   "event_vi": "Dự kiến ban hành lộ trình về sức khỏe phụ nữ, khôi phục nguồn cung thuốc nhãn khoa và chuẩn bị chuyển đổi hệ thống quy chế mới.",
+   "event_en": "Targeted roadmap on women's health to be published, ophthalmic drug supply to be restored, and preparations for major EU regulatory transformation to continue."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp phát triển thuốc điều trị bệnh hiếm hoặc nhu cầu y tế chưa đáp ứng nên theo dõi các cơ chế thẩm định linh hoạt của EMA như phased review và tư vấn khoa học song song (parallel scientific advice với US FDA) để rút ngắn lộ trình đăng ký quốc tế.",
+  "Việc mở rộng mạng lưới DARWIN EU cho thấy dữ liệu đời thực (RWE) ngày càng có vai trò quyết định trong chu trình quản lý dược tại EU; các nhóm đăng ký cần chủ động cập nhật yêu cầu về RWE cho hồ sơ lâm sàng và hậu mãi.",
+  "Các nhà sản xuất cung ứng thuốc vào EU cần chú trọng bảo đảm tính linh hoạt và tính sẵn có của chuỗi cung ứng trước các quy định ngày càng khắt khe về phòng ngừa thiếu hụt thuốc."
+ ],
+ "implications_en": [
+  "Sponsors developing therapies for unmet medical needs should evaluate EMA's agile assessment tools, such as phased review and parallel scientific advice with the US FDA, to optimize multinational registration pathways.",
+  "The ongoing expansion of DARWIN EU indicates real-world evidence (RWE) is increasingly embedded into European regulatory decision-making, requiring regulatory affairs teams to align evidence generation strategies accordingly.",
+  "Pharmaceutical manufacturers supplying EU markets must continuously assess supply chain robustness to comply with proactive shortage prevention frameworks overseen by EMA."
+ ],
+ "source_excerpt": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message 21 December 2026 EMA's Executive Director, Emer Cooke, reflects on the Agency's work and achievements in 2026 News Corporate It has been another remarkable year for EMA. From accelerating the assessment of promising new medicines to addressing medicine shortages and advancing our work on women's health, there is so much to be proud of. In 2027, we will continue preparing for the most significant transformation of our regulatory system in more than two decades. This once-in-a-generation opportunity will allow us to rethink how we regulate medicines and better support innovation. This year, we saw what this transformation could mean in practice with the phased review of a medicine to treat metastatic pancreatic cancer. In this area of high unmet medical need, we were able to significantly shorten the regulatory timeline while maintaining the rigorous scientific standards that patients rightly expect. Image credit: © European Medicines Agency This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner, particularly where treatment options are limited. We also tested other ways to make our regulatory processes more efficient, including positive opinions on six further medicines within just 180 days and a successful parallel scientific advice procedure with the FDA. This collaboration supported a single development plan for a new antimicrobial, demonstrating the value of international cooperation in tackling antimicrobial resistance. Beyond accelerating assessments, we continued to strengthen our support for innovation, engaging with medicine developers earlier and exploring new approaches to evidence generation. This included expanding the use of real-world evidence through DARWIN EU, which now connects 40 data partners across 18 countries. Our work this year also reflected the growing importance of taking a broader approach to health. We strengthened our leadership in One Health by chairing the EU One Health Task Force and supporting closer links between human, animal, and environmental health. Innovation in veterinary medicine continued with the approval of the first veterinary vaccine using self-amplifying RNA and the first therapeutic vaccine for horses against insect bite hypersensitivity. Together, these developments show how regulatory science can contribute to better health outcomes …"
+}

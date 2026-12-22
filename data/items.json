@@ -1,5 +1,929 @@
 [
  {
+  "id": "9a2dd950b995",
+  "source_id": "mhra-guidance",
+  "agency": "MHRA",
+  "source_name": "MHRA Guidance & regulation",
+  "first_seen": "2026-12-22T00:49:27+00:00",
+  "url": "https://www.gov.uk/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+  "title": "Clinical trials for medicines: modifying a clinical trial approval",
+  "published": "2026-12-21",
+  "excerpt": "Guidance on the various types of modifications that can be made to a clinical trial approval.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "MHRA ban hành hướng dẫn chính thức về sửa đổi phê duyệt thử nghiệm lâm sàng",
+  "title_en": "MHRA issues finalized guidance on modifying a clinical trial approval",
+  "summary_vi": "MHRA cập nhật hướng dẫn về các hình thức sửa đổi phê duyệt thử nghiệm lâm sàng thuốc dùng cho người, chính thức có hiệu lực sau khi Quy chế Thử nghiệm Lâm sàng sửa đổi có hiệu lực đầy đủ. Văn bản áp dụng cho nghiên cứu viên và nhà tài trợ thử nghiệm lâm sàng tại Anh. Hướng dẫn phân loại sửa đổi thành 3 nhóm: sửa đổi đáng kể (Route A và Route B), sửa đổi chi tiết quan trọng và sửa đổi nhỏ.",
+  "summary_en": "The MHRA has updated its guidance on modifications to clinical trial approvals for medicinal products, which is now finalized and fully effective following the implementation of the amended Clinical Trials Regulations. The guidance applies to clinical trial investigators and sponsors in the UK. It categorizes changes into substantial modifications (Route A and Route B), modifications of an important detail, and minor modifications.",
+  "key_points_vi": [
+   "Sửa đổi đáng kể Route A có tác động lớn đến an toàn người tham gia hoặc chất lượng dữ liệu, cần được cơ quan cấp phép và hội đồng đạo đức phê duyệt trước khi áp dụng.",
+   "Sửa đổi đáng kể Route B đủ điều kiện để được cấp phép tự động (automatic approval) bởi cơ quan quản lý.",
+   "Sửa đổi chi tiết quan trọng cần thông báo cho cơ quan quản lý để giám sát hành chính, còn sửa đổi nhỏ có thể triển khai ngay và lưu hồ sơ nội bộ."
+  ],
+  "key_points_en": [
+   "Route A substantial modifications have a significant impact on participant safety or data robustness and require prior approval before implementation.",
+   "Route B substantial modifications are eligible for automatic approval by the licensing authority.",
+   "Modifications of an important detail require notification for oversight, while minor modifications can be implemented immediately with records kept by the sponsor."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản hướng dẫn này đi kèm Quy chế Thử nghiệm Lâm sàng Thuốc dùng cho Người năm 2004 của Vương quốc Anh, được sửa đổi bổ sung bởi Quy chế năm 2025. Sau khi Quy chế Thử nghiệm Lâm sàng sửa đổi có hiệu lực đầy đủ vào ngày 28 tháng 4 năm 2026, văn bản hướng dẫn của MHRA chính thức chuyển từ trạng thái dự thảo sang có hiệu lực thi hành. Hướng dẫn thiết lập các quy tắc rõ ràng cho nghiên cứu viên và nhà tài trợ về việc sửa đổi giấy phép phê duyệt thử nghiệm lâm sàng.",
+   "background_en": "This guidance accompanies the UK Medicines for Human Use (Clinical Trials) Regulations 2004, as amended by the Amendment Regulations 2025. Following the amended Clinical Trials Regulations taking full effect on 28 April 2026, this MHRA guidance is officially effective and no longer in draft status. It establishes clear regulatory rules for investigators and trial sponsors regarding modifications to clinical trial approvals.",
+   "details_vi": [
+    "Theo quy định tại Điều 20 của Quy chế Thử nghiệm Lâm sàng, phê duyệt thử nghiệm lâm sàng có thể được sửa đổi bởi nhà tài trợ của thử nghiệm, cơ quan cấp phép (licensing authority), hoặc hội đồng đạo đức (ethics committee).",
+    "Các thay đổi đối với phê duyệt thử nghiệm lâm sàng được phân loại thành ba nhóm chính bao gồm: sửa đổi đáng kể (substantial modifications), sửa đổi chi tiết quan trọng (modifications of an important detail) và sửa đổi nhỏ (minor modifications).",
+    "Sửa đổi đáng kể được phân chia thành Route A và Route B. Trong đó, Route A là các sửa đổi có khả năng tác động đáng kể đến an toàn hoặc quyền lợi của người tham gia thử nghiệm, hoặc ảnh hưởng đến độ tin cậy và tính vững chắc của dữ liệu nghiên cứu thu được.",
+    "Sửa đổi đáng kể Route B được định nghĩa cụ thể tại Điều 11B của Quy chế Thử nghiệm Lâm sàng và phần các ví dụ trong tài liệu hướng dẫn.",
+    "Nhà tài trợ bắt buộc phải nhận được sự phê duyệt từ cả cơ quan cấp phép và hội đồng đạo đức trước khi triển khai các sửa đổi đáng kể, ngoại trừ các trường hợp áp dụng biện pháp an toàn khẩn cấp (urgent safety measures).",
+    "Khi xem xét thực hiện sửa đổi đáng kể, nhà tài trợ phải đánh giá xem thay đổi đó có làm thay đổi bản chất của phê duyệt thử nghiệm ban đầu đến mức cần được coi là một thử nghiệm lâm sàng hoàn toàn mới hay không; nếu thuộc trường hợp này, một hồ sơ đăng ký phê duyệt thử nghiệm lâm sàng mới phải được nộp.",
+    "Đối với sửa đổi chi tiết quan trọng, đây là những sửa đổi không tác động đáng kể đến an toàn hoặc quyền của người tham gia nhưng cơ quan quản lý cần được thông báo để phục vụ công tác hành chính hoặc giám sát. Hướng dẫn thông báo cho cơ quan quản lý được cung cấp sau khi hoàn thành công cụ sửa đổi (modification tool).",
+    "Tài liệu cũng tích hợp thuật toán phân loại chi tiết theo từng bước (từ Cột A đến Cột E) để hỗ trợ xác định một nghiên cứu có thuộc phạm vi thử nghiệm lâm sàng của sản phẩm thuốc hay là nghiên cứu không can thiệp (non-interventional trial) nằm ngoài phạm vi điều chỉnh."
+   ],
+   "details_en": [
+    "Per regulation 20 of the Clinical Trials Regulations, a clinical trial approval may be modified by the trial sponsor, the licensing authority, or the ethics committee.",
+    "Modifications to a clinical trial approval are categorised into three main types: substantial modifications, modifications of an important detail, and minor modifications.",
+    "Substantial modifications are further categorised into Route A and Route B. Route A substantial modifications are those likely to have a substantial impact on the safety or rights of participants or on the reliability or robustness of trial data.",
+    "Route B substantial modifications are specifically defined in regulation 11B of the Clinical Trials Regulations and detailed in the examples section of the guidance.",
+    "Approval must be received from both the licensing authority and the ethics committee prior to the implementation of substantial modifications, with an exception for substantial modifications relating to urgent safety measures.",
+    "When planning substantial modifications, sponsors must evaluate whether the changes alter the original approval to such an extent that it should be treated as a new clinical trial, in which case a new clinical trial application must be submitted.",
+    "Modifications of an important detail do not significantly affect participant safety or rights, but regulatory authorities must be notified for administrative or oversight purposes via instructions generated by the modification tool.",
+    "The guidance also incorporates a structured step-by-step decision algorithm (Columns A through E) to help researchers determine whether a study falls within the scope of an investigational medicinal product trial or constitutes a non-interventional study."
+   ],
+   "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng (sponsors), nghiên cứu viên (investigators), tổ chức nghiên cứu hợp đồng (CRO) và các bên nhận ủy quyền tiến hành thử nghiệm lâm sàng thuốc dùng cho người tại Vương quốc Anh.",
+   "affected_en": "Clinical trial sponsors, principal investigators, contract research organisations (CROs), and any organisations delegated trial-related responsibilities for human medicinal product trials in the UK.",
+   "timeline": [
+    {
+     "date": "2025-06-25",
+     "event_vi": "MHRA công bố văn bản hướng dẫn ban đầu.",
+     "event_en": "MHRA published the initial guidance."
+    },
+    {
+     "date": "2026-04-28",
+     "event_vi": "Quy chế Thử nghiệm Lâm sàng sửa đổi năm 2025 của Vương quốc Anh chính thức có hiệu lực đầy đủ.",
+     "event_en": "The amended UK Clinical Trials Regulations 2025 took full effect."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "MHRA cập nhật trạng thái hướng dẫn sang có hiệu lực chính thức và không còn là bản dự thảo.",
+     "event_en": "MHRA updated the guidance status to officially effective and no longer in draft."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp và tổ chức tham gia các nghiên cứu lâm sàng đa trung tâm toàn cầu có địa điểm tại Anh cần rà soát lại quy trình quản lý sửa đổi (protocol amendment) để tuân thủ phân nhóm Route A, Route B và thông báo chi tiết quan trọng.",
+    "Cần lưu ý cơ chế phê duyệt trước (prior approval) bắt buộc đối với sửa đổi đáng kể trừ khi là biện pháp can thiệp khẩn cấp vì an toàn người bệnh.",
+    "Các chuyên viên lâm sàng và đăng ký thuốc tại Việt Nam có thể tham khảo thuật toán phân loại nghiên cứu thuốc/không can thiệp của MHRA khi xây dựng đề cương nghiên cứu hoặc giải trình phân loại nghiên cứu với Hội đồng Đạo đức trong nước."
+   ],
+   "implications_en": [
+    "Sponsors and CROs conducting global multi-centre trials with UK trial sites must align their change management and protocol amendment procedures with the Route A, Route B, and important detail classification framework.",
+    "Teams must ensure mandatory prior approval is obtained from both the licensing authority and ethics committee before executing substantial changes, unless urgent safety measures apply.",
+    "Clinical and regulatory professionals in Vietnam can benchmark against the MHRA decision algorithm when determining whether prospective studies qualify as clinical trials or non-interventional studies during ethics committee submissions."
+   ],
+   "source_excerpt": "IS IT A CLINICAL TRIAL OF A MEDICINAL PRODUCT? This algorithm and its endnotes will help you answer that question. Please start in column A and follow the instructions. Additional information is provided in the notes at the end of the table. If you have doubts about the answer to any of the questions, contact the MHRA clinical trials unit. A B C D E A CLINICAL TRIAL OF A MEDICINAL PRODUCT? A NON-INTERVENTIONAL CLINICAL TRIAL? Is it a medicinal product (IMP)?i Is it not a medicinal product? What effects of the medicine are you looking for? Why are you looking for those effects? How are you looking for those effects? If you answer no to all the questions in column A, the activity is not a clinical trial on a MP. If you answer yes to any of the questions below go to column B. If you answer yes to the question below in column B the activity is not a clinical trial on a MP. If you answer no to this question below go to column C. If you answer no to all the questions in column C the activity is not a clinical trial under the scope of SI 1031. If you answer yes to any of the questions below go to column D. If you answer no to all the questions in column D the activity is not a clinical trial under the scope of SI 1031. If you answer yes to any of the questions below go to column E. If you answer yes to all these questions the activity is a non-interventional trial which is outside the scope of SI 1031. If your answers in columns A,B,C & D brought you to column E and you answer no to any of these questions the activity is a clinical trial within the scope of the Directive. A.1 Is it a substanceii or combination of substances presented as having properties for treating or preventing disease in human beings? A.2 Does the substance function as a medicine? i.e. can it be administered to human beings either with a view to restoring, correcting or modifying physiological functions by exerting a pharmacological, immunological or metabolic action or to making a medical diagnosis or is otherwise administered for a medicinal purpose? A.3 Is it an active substance in a pharmaceutical form? B.1 Are you only administering any of the following substances? • Human whole bloodiii; • Human blood cells; • Human plasma; • Tissues except a somatic cell therapy medicinal productiv; • A food product (including dietary supplements) not presented as a medicine; • A cosmetic productvi; • A medical device C.1 To discover or verify/compare its clinical effects? C.2 To discover or …"
+  },
+  "cluster_id": "9a2dd950b995",
+  "is_primary": true
+ },
+ {
+  "id": "6114aa0155dc",
+  "source_id": "mhra-news",
+  "agency": "MHRA",
+  "source_name": "MHRA News & communications",
+  "first_seen": "2026-12-22T00:49:26+00:00",
+  "url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+  "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+  "published": "2026-12-21",
+  "excerpt": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact in adult patients.",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "MHRA phê duyệt trenibotulinumtoxinE (Boey) điều trị nếp nhăn cau mày",
+  "title_en": "MHRA approves trenibotulinumtoxinE (Boey) for temporary improvement of frown lines",
+  "summary_vi": "MHRA đã phê duyệt giấy phép lưu hành cho trenibotulinumtoxinE (tên thương mại Boey) của AbbVie Ltd nhằm cải thiện tạm thời nếp nhăn vừa đến nặng giữa hai lông mày ở người trưởng thành có ảnh hưởng tâm lý đáng kể. Khác với các sản phẩm botulinum toxin typ A hoặc B trước đây tại Anh, Boey sử dụng botulinum toxin typ E với tác dụng khởi phát sau 8 giờ và kéo dài khoảng 2-3 tuần. Thuốc được tiêm tại 5 vị trí bởi nhân viên y tế có chuyên môn và thuộc diện theo dõi bổ sung (additional monitoring).",
+  "summary_en": "The MHRA has granted marketing authorisation to AbbVie Ltd for trenibotulinumtoxinE (brand name Boey) for the temporary improvement of moderate to severe glabellar frown lines in adults experiencing significant psychological impact. Unlike existing botulinum toxin type A or B products in the UK, Boey is a type E toxin with effects noticeable within 8 hours and lasting 2 to 3 weeks. The product must be administered by qualified healthcare professionals and is subject to additional monitoring.",
+  "key_points_vi": [
+   "Hoạt chất là botulinum toxin typ E đầu tiên được phê duyệt tại Anh, khởi phát tác dụng trong vòng 8 giờ và đạt đỉnh sau 7 ngày.",
+   "Liệu trình dùng qua đường tiêm vào 5 vị trí giữa và phía trên lông mày bởi nhân viên y tế.",
+   "Sản phẩm được gắn dấu theo dõi an toàn bổ sung (black triangle) để thu thập dữ liệu an toàn."
+  ],
+  "key_points_en": [
+   "First botulinum toxin type E approved in the UK, with effects starting within 8 hours and peaking at around 7 days.",
+   "Administered via injection into five specific sites between and above the eyebrows by a qualified healthcare professional.",
+   "Subject to additional monitoring to quickly capture any emerging safety information."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) ngày 21/12/2026 đã phê duyệt giấy phép lưu hành cho trenibotulinumtoxinE (tên thương mại Boey) của AbbVie Ltd. Thuốc được chỉ định để điều trị tạm thời nếp nhăn cau mày mức độ từ vừa đến nặng giữa hai lông mày ở người trưởng thành khi các nếp nhăn này gây ảnh hưởng tâm lý đáng kể. Trước đây, các thuốc botulinum toxin được cấp phép tại Anh chỉ thuộc typ A hoặc typ B, đưa Boey trở thành sản phẩm botulinum toxin typ E đầu tiên được phê duyệt tại thị trường này.",
+   "background_en": "On 21 December 2026, the UK Medicines and Healthcare products Regulatory Agency (MHRA) granted marketing authorisation for trenibotulinumtoxinE (brand name Boey) to AbbVie Ltd. The medicine is indicated for the temporary treatment of moderate to severe frown lines between the eyebrows in adult patients when these lines have a significant psychological impact on their wellbeing. While previously authorised botulinum toxin products in the UK contain types A or B, Boey represents the first botulinum toxin type E medicine approved in the UK.",
+   "details_vi": [
+    "TrenibotulinumtoxinE tác động bằng cách tạm thời ngăn chặn các tín hiệu thần kinh dẫn truyền tới các cơ liên quan đến cử động cau mày, giúp làm giãn cơ và giảm sự xuất hiện của các nếp nhăn dọc giữa hai lông mày (glabellar lines).",
+    "Thuốc được chỉ định tiêm tại năm vị trí cụ thể ở vùng giữa và phía trên hai lông mày, và quy trình tiêm phải được thực hiện bởi nhân viên y tế có trình độ chuyên môn phù hợp.",
+    "Tác dụng của thuốc bắt đầu được ghi nhận trong vòng 8 giờ sau khi tiêm, đạt hiệu quả tối đa vào khoảng ngày thứ 7 sau tiêm và thông thường duy trì trong khoảng 2 đến 3 tuần.",
+    "Các phản ứng bất lợi được ghi nhận bao gồm sụp mí mắt hoặc sụp lông mày (ít gặp, tỷ lệ dưới 1/100 người) và hiện tượng nâng cao đuôi lông mày ngoài (hiếm gặp, tỷ lệ dưới 1/1.000 người).",
+    "Boey thuộc danh mục thuốc phải theo dõi bổ sung (additional monitoring) nhằm hỗ trợ phát hiện kịp thời các thông tin an toàn mới, đồng thời các trường hợp nghi ngờ phản ứng có hại được khuyến cáo báo cáo trực tiếp qua hệ thống Yellow Card của MHRA.",
+    "Tóm tắt đặc tính sản phẩm (SmPC) và Tờ hướng dẫn sử dụng cho bệnh nhân (PIL) sẽ được đăng tải trên trang thông tin sản phẩm của MHRA trong vòng 7 ngày kể từ ngày phê duyệt."
+   ],
+   "details_en": [
+    "TrenibotulinumtoxinE works by temporarily blocking nerve signals to the muscles responsible for frowning, relaxing the muscles and reducing the appearance of glabellar frown lines.",
+    "The medicinal product is administered via injection into five specific sites between and above the eyebrows exclusively by a suitably qualified healthcare professional.",
+    "Clinical effects start becoming noticeable within eight hours of administration, reach peak efficacy around seven days post-injection, and typically persist for two to three weeks.",
+    "Adverse events reported include drooping of the eyelid or eyebrow (uncommon, affecting fewer than 1 in 100 individuals) and raising of the outer eyebrow (rare, affecting fewer than 1 in 1,000 individuals).",
+    "Boey is subject to additional monitoring to facilitate rapid identification of new safety data, with suspected adverse reactions encouraged to be reported via the MHRA Yellow Card scheme.",
+    "The Summary of Product Characteristics (SmPC) and Patient Information Leaflet (PIL) are scheduled for publication on the MHRA Products website within seven days of the approval date."
+   ],
+   "affected_vi": "AbbVie Ltd (đơn vị sở hữu giấy phép lưu hành), các bác sĩ và nhân viên y tế có chuyên môn thực hiện tiêm botulinum toxin thẩm mỹ, cùng bệnh nhân người lớn có nếp nhăn cau mày mức độ vừa đến nặng tại Anh.",
+   "affected_en": "AbbVie Ltd (marketing authorisation holder), qualified healthcare professionals administering cosmetic botulinum toxin injections, and adult patients with psychologically impactful moderate to severe frown lines in the UK.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "event_vi": "MHRA cấp phép lưu hành cho trenibotulinumtoxinE (Boey) của AbbVie Ltd",
+     "event_en": "MHRA grants marketing authorisation for trenibotulinumtoxinE (Boey) to AbbVie Ltd"
+    }
+   ],
+   "implications_vi": [
+    "Cần lưu ý sự xuất hiện của phân nhóm botulinum toxin typ E mới với đặc tính khởi phát nhanh (sau 8 giờ) và thời gian tác dụng ngắn (2-3 tuần) so với typ A hoặc B truyền thống.",
+    "Theo dõi việc công bố SmPC và PIL chi tiết trên cổng thông tin MHRA để cập nhật dữ liệu lâm sàng, liều dùng và kỹ thuật tiêm 5 điểm.",
+    "Các đơn vị có định hướng đăng ký sản phẩm mới này tại Việt Nam có thể tham khảo quyết định phê duyệt của MHRA như một cơ quan quản lý tham chiếu uy tín theo quy định hiện hành của Cục Quản lý Dược."
+   ],
+   "implications_en": [
+    "Note the regulatory introduction of a novel botulinum toxin type E profile, characterized by rapid onset (within 8 hours) and shorter therapeutic duration (2-3 weeks) compared to conventional type A or B formulations.",
+    "Monitor the MHRA Products portal for the forthcoming SmPC and PIL publication to assess comprehensive clinical study data, posology, and injection guidelines.",
+    "Regulatory affairs professionals evaluating future registration in Vietnam may consider MHRA's approval as relevant reference authority documentation under DAV regulatory pathways."
+   ],
+   "source_excerpt": "Press release Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact in adult patients. From: Medicines and Healthcare products Regulatory Agency Published: 21 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) has today, 21 December 2026, approved trenibotulinumtoxinE (Boey) for adults whose moderate to severe frown lines between the eyebrows have a significant psychological impact on their wellbeing. Frown lines, known as glabellar lines, are the vertical lines that appear between the eyebrows when a person frowns. They develop as a result of repeated muscle movements and can become more noticeable over time. Boey contains the active ingredient trenibotulinumtoxinE, a botulinum toxin type E, whereas previously authorised botulinum toxin medicines in the UK contain types A or B. It works by temporarily blocking nerve signals to the muscles responsible for frowning. This relaxes the muscles and reduces the appearance of frown lines. Julian Beach, MHRA Executive Director Operations, said: “This will give adults who are psychologically impacted by frown lines another treatment option. “The medicine works by temporarily relaxing the muscles between the eyebrows, helping to reduce the appearance of these lines. “As with all medicines, we will continue to monitor the safety and effectiveness of Boey as it is used more widely.” TrenibotulinumtoxinE is administered by injection into five specific sites between and above the eyebrows by a suitably qualified healthcare professional. The effects start becoming noticeable within eight hours of injection and peak around seven days after injection. The effects typically last for two to three weeks. Side effects can include drooping of the eyelid or eyebrow, which is uncommon and affects fewer than 1 in 100 people, and raising of the outer eyebrow, which is rare and affects fewer than 1 in 1000 people. This medicinal product is subject to additional monitoring. This will allow quick identification of new safety information. Anyone who suspects they are experiencing a side effect from this medicine is encouraged to talk to their healthcare professional and report it directly to the Yellow Card scheme. Notes to editors The new marketing authorisation was granted on 21 December 2026 to AbbVie …"
+  },
+  "cluster_id": "6114aa0155dc",
+  "is_primary": true
+ },
+ {
+  "id": "a5b1cc1a54f3",
+  "source_id": "ema-news",
+  "agency": "EMA",
+  "source_name": "EMA News & press releases",
+  "first_seen": "2026-12-22T00:49:21+00:00",
+  "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+  "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+  "published": "2026-12-21",
+  "excerpt": "It has been another remarkable…, This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner,…",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thông điệp cuối năm 2026 của Giám đốc điều hành EMA Emer Cooke",
+  "title_en": "Emer Cooke, EMA's Executive Director: 2026 end-of-year message",
+  "summary_vi": "Giám đốc điều hành EMA, bà Emer Cooke, điểm lại những thành tựu quy chuẩn nổi bật trong năm 2026 và định hướng chuẩn bị cho đợt chuyển đổi hệ thống quy chế lớn vào năm 2027. Các điểm sáng bao gồm rút ngắn thời gian đánh giá thuốc ung thư tụy di căn thông qua phased review, phê duyệt 6 thuốc trong vòng 180 ngày, và tư vấn khoa học song song với FDA cho thuốc kháng sinh mới. EMA cũng nhấn mạnh việc mở rộng nền tảng dữ liệu đời thực DARWIN EU (40 đối tác tại 18 quốc gia), thúc đẩy sáng kiến Sức khỏe Một thể (One Health) và sức khỏe phụ nữ.",
+  "summary_en": "EMA Executive Director Emer Cooke reflected on the Agency's key regulatory achievements in 2026 and preparations for major regulatory transformations planned for 2027. Highlights included shortened review timelines using phased reviews for metastatic pancreatic cancer, positive opinions on six medicines within 180 days, and parallel scientific advice with the US FDA for a novel antimicrobial. EMA also expanded the DARWIN EU real-world data network to 40 partners across 18 countries and prioritized One Health and women's health initiatives.",
+  "key_points_vi": [
+   "Triển khai thành công quy trình đánh giá theo giai đoạn (phased review) và thủ tục tư vấn khoa học song song với FDA.",
+   "Mở rộng nền tảng dữ liệu đời thực DARWIN EU lên 40 đối tác tại 18 quốc gia.",
+   "Phối hợp với Cơ quan Dược phẩm châu Phi (AMA) trong ứng phó dịch bệnh Ebola và giải quyết thiếu hụt chuỗi cung ứng thuốc."
+  ],
+  "key_points_en": [
+   "Successful deployment of phased review mechanisms and parallel scientific advice with the US FDA.",
+   "Expansion of the DARWIN EU real-world evidence network to 40 data partners across 18 countries.",
+   "Collaboration with the African Medicines Agency (AMA) on Ebola preparedness and proactive mitigation of drug shortages."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Thông điệp cuối năm 2026 của Giám đốc điều hành EMA, bà Emer Cooke, tổng kết các kết quả hoạt động trọng tâm của cơ quan trong năm và định hướng chuẩn bị cho cuộc chuyển đổi hệ thống quy chế dược phẩm lớn nhất trong hơn hai thập kỷ tại Liên minh Châu Âu vào năm 2027. Năm 2026 ghi nhận các sáng kiến đẩy nhanh tiếp cận các liệu pháp điều trị có nhu cầu y tế cấp thiết, kiểm soát tình trạng thiếu hụt thuốc, mở rộng cơ sở hạ tầng dữ liệu đời thực và thúc đẩy hợp tác liên cơ quan quốc tế.",
+   "background_en": "In her 2026 end-of-year message, EMA Executive Director Emer Cooke reflected on the Agency's key regulatory achievements and preparations for the most significant transformation of the EU regulatory system in over two decades, slated for 2027. The year 2026 showcased regulatory agility in accelerating assessments for treatments with high unmet medical needs, resolving critical medicine shortages, expanding real-world evidence infrastructure, and strengthening international cooperation.",
+   "details_vi": [
+    "EMA đã triển khai cơ chế đánh giá theo giai đoạn (phased review) đối với một thuốc điều trị ung thư tụy di căn (Rasonque), giúp rút ngắn đáng kể tiến trình thẩm định trong khi vẫn duy trì các tiêu chuẩn khoa học nghiêm ngặt.",
+    "Cơ quan cũng thử nghiệm các biện pháp tăng cường hiệu suất quy trình pháp lý, thông qua việc ban hành ý kiến khoa học tích cực cho 6 loại thuốc khác trong thời gian chỉ 180 ngày.",
+    "Nhằm thúc đẩy phát triển thuốc kháng khuẩn mới chống kháng thuốc, EMA đã phối hợp thành công quy trình tư vấn khoa học song song (parallel scientific advice) với FDA Hoa Kỳ để thống nhất một kế hoạch phát triển lâm sàng đơn nhất.",
+    "Hạ tầng tạo lập bằng chứng đời thực tiếp tục được mở rộng thông qua mạng lưới DARWIN EU, hiện đã kết nối 40 đối tác dữ liệu tại 18 quốc gia.",
+    "Trong khuôn khổ Sức khỏe Một thể (One Health), EMA giữ vai trò chủ tịch Nhóm công tác Sức khỏe Một thể của EU, đồng thời khuyến nghị cấp phép các công nghệ thú y đột phá bao gồm vaccine tự nhân bản RNA (saRNA) đầu tiên và vaccine điều trị đầu tiên cho ngựa.",
+    "Về lĩnh vực sức khỏe phụ nữ, EMA đã tổ chức hội thảo đa bên nhằm khắc phục các khoảng trống dữ liệu trong nghiên cứu và phát triển thuốc, đồng thời lên kế hoạch công bố một lộ trình chuyên biệt vào năm 2027.",
+    "EMA đã cùng Cơ quan Dược phẩm Châu Phi (AMA) triển khai các hoạt động ứng phó dịch bệnh Ebola do virus Bundibugyo (BDBV), bao gồm việc ban hành văn bản lập trường chung để đẩy nhanh thử nghiệm lâm sàng vaccine tiềm năng.",
+    "Đối với vấn đề đứt gãy chuỗi cung ứng, nhóm chỉ đạo thiếu hụt thuốc của EMA đã hỗ trợ thiết lập chuỗi cung ứng nội khối EU cho một thuốc điều trị bệnh lý nhãn khoa nghiêm trọng, tạo điều kiện khôi phục cung ứng vào năm 2027."
+   ],
+   "details_en": [
+    "EMA piloted a phased review mechanism for a medicine treating metastatic pancreatic cancer (Rasonque), achieving a notable reduction in regulatory assessment timelines while upholding rigorous scientific standards.",
+    "The Agency evaluated additional process efficiencies, adopting positive scientific opinions for six further medicines within a compressed 180-day timeframe.",
+    "In response to antimicrobial resistance, EMA successfully conducted a parallel scientific advice procedure with the US FDA to establish a unified global clinical development plan for a novel antimicrobial.",
+    "Evidence generation capabilities were broadened via the DARWIN EU real-world data network, which expanded to link 40 data partners across 18 countries.",
+    "Under the One Health approach, EMA led the EU One Health Task Force and recommended EU authorisations for veterinary innovations, including the first self-amplifying RNA (saRNA) vaccine and the first equine therapeutic vaccine.",
+    "To address persistent evidence gaps in women's health, EMA convened stakeholders to improve therapeutic development and regulation, with a dedicated roadmap scheduled for release in 2027.",
+    "EMA joined forces with the African Medicines Agency (AMA) to address the Bundibugyo Ebola virus (BDBV) outbreak, issuing joint regulatory guidance to expedite clinical trials for candidate vaccines.",
+    "Addressing severe drug supply disruptions, the Agency's shortages steering group facilitated the establishment of a new EU-based manufacturing supply chain for a critical ophthalmic therapy, preparing for supply restoration in 2027."
+   ],
+   "affected_vi": "Các cơ sở nghiên cứu và đăng ký lưu hành thuốc (đặc biệt trong các lĩnh vực ung thư, kháng sinh, sức khỏe phụ nữ và thuốc thú y), các đối tác dữ liệu RWE, cùng các chuỗi cung ứng dược phẩm chịu rủi ro thiếu hụt tại EU.",
+   "affected_en": "Pharmaceutical sponsors and marketing authorization holders (notably in oncology, antimicrobials, women's health, and veterinary medicine), real-world evidence partners, and medicine supply chain operators in the EU.",
+   "timeline": [
+    {
+     "date": "2026-04-17",
+     "event_vi": "EMA khuyến nghị cấp phép vaccine thú y đầu tiên sử dụng công nghệ RNA tự nhân bản (saRNA).",
+     "event_en": "EMA recommends authorisation of the first veterinary vaccine using self-amplifying RNA technology."
+    },
+    {
+     "date": "2026-06-03",
+     "event_vi": "EMA và AMA cùng các cơ quan quản lý châu Phi phối hợp ứng phó dịch bệnh Ebola.",
+     "event_en": "EMA, AMA, and African regulatory authorities join forces on the Ebola outbreak response."
+    },
+    {
+     "date": "2026-07-02",
+     "event_vi": "EMA đẩy mạnh các hoạt động chuyên đề về thuốc điều trị cho sức khỏe phụ nữ.",
+     "event_en": "EMA steps up regulatory initiatives focused on medicines for women's health."
+    },
+    {
+     "date": "2026-10-15",
+     "event_vi": "EMA khuyến nghị cấp phép Rasonque điều trị ung thư tụy di căn thông qua phased review.",
+     "event_en": "EMA recommends authorisation of Rasonque for metastatic pancreatic cancer via phased review."
+    },
+    {
+     "date": "2026-10-23",
+     "event_vi": "EMA và AMA ban hành hướng dẫn chung về phát triển vaccine phòng Ebola.",
+     "event_en": "AMA and EMA issue joint guidance on Ebola vaccine clinical development."
+    },
+    {
+     "date": "2026-12-03",
+     "event_vi": "EMA hoan nghênh việc công bố đề xuất khung pháp lý dược phẩm mới của EU.",
+     "event_en": "EMA welcomes the publication of the new EU pharmaceutical legislation."
+    },
+    {
+     "date": "2026-12-04",
+     "event_vi": "EMA khuyến nghị cấp phép lưu hành toàn EU cho vaccine điều trị thú y đầu tiên.",
+     "event_en": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "Công bố thông điệp cuối năm 2026 của Giám đốc điều hành EMA Emer Cooke.",
+     "event_en": "Publication of EMA Executive Director Emer Cooke's 2026 end-of-year message."
+    },
+    {
+     "date": "2027",
+     "event_vi": "Dự kiến ban hành lộ trình về sức khỏe phụ nữ, khôi phục nguồn cung thuốc nhãn khoa và chuẩn bị chuyển đổi hệ thống quy chế mới.",
+     "event_en": "Targeted roadmap on women's health to be published, ophthalmic drug supply to be restored, and preparations for major EU regulatory transformation to continue."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp phát triển thuốc điều trị bệnh hiếm hoặc nhu cầu y tế chưa đáp ứng nên theo dõi các cơ chế thẩm định linh hoạt của EMA như phased review và tư vấn khoa học song song (parallel scientific advice với US FDA) để rút ngắn lộ trình đăng ký quốc tế.",
+    "Việc mở rộng mạng lưới DARWIN EU cho thấy dữ liệu đời thực (RWE) ngày càng có vai trò quyết định trong chu trình quản lý dược tại EU; các nhóm đăng ký cần chủ động cập nhật yêu cầu về RWE cho hồ sơ lâm sàng và hậu mãi.",
+    "Các nhà sản xuất cung ứng thuốc vào EU cần chú trọng bảo đảm tính linh hoạt và tính sẵn có của chuỗi cung ứng trước các quy định ngày càng khắt khe về phòng ngừa thiếu hụt thuốc."
+   ],
+   "implications_en": [
+    "Sponsors developing therapies for unmet medical needs should evaluate EMA's agile assessment tools, such as phased review and parallel scientific advice with the US FDA, to optimize multinational registration pathways.",
+    "The ongoing expansion of DARWIN EU indicates real-world evidence (RWE) is increasingly embedded into European regulatory decision-making, requiring regulatory affairs teams to align evidence generation strategies accordingly.",
+    "Pharmaceutical manufacturers supplying EU markets must continuously assess supply chain robustness to comply with proactive shortage prevention frameworks overseen by EMA."
+   ],
+   "source_excerpt": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message 21 December 2026 EMA's Executive Director, Emer Cooke, reflects on the Agency's work and achievements in 2026 News Corporate It has been another remarkable year for EMA. From accelerating the assessment of promising new medicines to addressing medicine shortages and advancing our work on women's health, there is so much to be proud of. In 2027, we will continue preparing for the most significant transformation of our regulatory system in more than two decades. This once-in-a-generation opportunity will allow us to rethink how we regulate medicines and better support innovation. This year, we saw what this transformation could mean in practice with the phased review of a medicine to treat metastatic pancreatic cancer. In this area of high unmet medical need, we were able to significantly shorten the regulatory timeline while maintaining the rigorous scientific standards that patients rightly expect. Image credit: © European Medicines Agency This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner, particularly where treatment options are limited. We also tested other ways to make our regulatory processes more efficient, including positive opinions on six further medicines within just 180 days and a successful parallel scientific advice procedure with the FDA. This collaboration supported a single development plan for a new antimicrobial, demonstrating the value of international cooperation in tackling antimicrobial resistance. Beyond accelerating assessments, we continued to strengthen our support for innovation, engaging with medicine developers earlier and exploring new approaches to evidence generation. This included expanding the use of real-world evidence through DARWIN EU, which now connects 40 data partners across 18 countries. Our work this year also reflected the growing importance of taking a broader approach to health. We strengthened our leadership in One Health by chairing the EU One Health Task Force and supporting closer links between human, animal, and environmental health. Innovation in veterinary medicine continued with the approval of the first veterinary vaccine using self-amplifying RNA and the first therapeutic vaccine for horses against insect bite hypersensitivity. Together, these developments show how regulatory science can contribute to better health outcomes …"
+  },
+  "cluster_id": "a5b1cc1a54f3",
+  "is_primary": true
+ },
+ {
+  "id": "bdc246430139",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/erectus-plus-may-be-harmful-due-hidden-drug-ingredients",
+  "title": "Erectus Plus may be harmful due to hidden drug ingredients",
+  "published": "2026-12-21",
+  "excerpt": "The Food and Drug Administration is advising consumers not to purchase or use Erectus Plus, a product promoted and sold for male sexual enhancement on various websites, including ebay.com, and possibly in some retail stores.",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA cảnh báo sản phẩm Erectus Plus chứa hoạt chất tân dược không công bố",
+  "title_en": "FDA warns Erectus Plus contains undeclared active pharmaceutical ingredients",
+  "summary_vi": "FDA cảnh báo người tiêu dùng không mua hoặc sử dụng sản phẩm tăng cường sinh lý nam Erectus Plus do kết quả kiểm nghiệm phát hiện chứa sildenafil, tadalafil và testosterone propionate không khai báo trên nhãn. Sildenafil và tadalafil có thể tương tác nguy hiểm với các thuốc nhóm nitrat gây hạ huyết áp nghiêm trọng. Testosterone propionate là chất bị kiểm soát và tiềm ẩn nguy cơ huyết khối, tổn thương gan và các bệnh lý tuyến tiền liệt.",
+  "summary_en": "The FDA advised consumers not to purchase or use Erectus Plus, a male enhancement product found via laboratory testing to contain undeclared sildenafil, tadalafil, and testosterone propionate. Sildenafil and tadalafil can cause fatal hypotensive interactions when co-administered with nitrates, while testosterone propionate is a controlled substance with risks of thrombosis, hepatotoxicity, and prostate complications.",
+  "key_points_vi": [
+   "Sản phẩm quảng cáo hỗ trợ sinh lý nhưng chứa các hoạt chất kê đơn sildenafil và tadalafil cùng chất kiểm soát testosterone propionate.",
+   "Nguy cơ hạ huyết áp nguy hiểm đến tính mạng khi phối hợp với thuốc nitrat thường dùng ở bệnh nhân tim mạch, huyết áp.",
+   "FDA khuyến cáo người tiêu dùng thận trọng với các sản phẩm giả danh thực phẩm bảo vệ sức khỏe."
+  ],
+  "key_points_en": [
+   "Product marketed as a supplement contains undeclared prescription drugs sildenafil and tadalafil, plus testosterone propionate.",
+   "Poses serious health risks including fatal hypotensive interactions with nitrates commonly taken by cardiovascular patients.",
+   "FDA continues public warnings against adulterated health fraud products marketed as natural supplements."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã đưa ra cảnh báo khẩn cấp đối với sản phẩm Erectus Plus, một loại thực phẩm tăng cường sinh lý nam được bán trực tuyến và tại các cửa hàng bán lẻ. Cơ quan này phát hiện sản phẩm chứa các hoạt chất dược phẩm ẩn không được liệt kê trên nhãn, gây nguy hiểm trực tiếp đến sức khỏe người tiêu dùng.",
+   "background_en": "The FDA has issued an urgent warning regarding Erectus Plus, a male sexual enhancement product sold online and in retail stores. The agency identified undeclared active pharmaceutical ingredients in the product, posing significant health risks to consumers.",
+   "details_vi": [
+    "Kết quả kiểm nghiệm phòng thí nghiệm của FDA xác nhận Erectus Plus chứa sildenafil, tadalafil và testosterone propionate mặc dù nhãn sản phẩm không công bố các thành phần này.",
+    "Sildenafil và tadalafil là hoạt chất chính trong các thuốc kê đơn được FDA phê duyệt để điều trị rối loạn cương dương, đòi hỏi sự giám sát của bác sĩ chuyên khoa.",
+    "Sự hiện diện của sildenafil và tadalafil có thể gây tương tác nguy hiểm với các thuốc nhóm nitrat (như nitroglycerin), dẫn đến hạ huyết áp nghiêm trọng, đặc biệt nguy hiểm cho bệnh nhân đái tháo đường, cao huyết áp, mỡ máu hoặc bệnh tim.",
+    "Testosterone propionate là một chất bị kiểm soát, từng được dùng trong liệu pháp thay thế testosterone nhưng nay đã bị rút khỏi thị trường Mỹ do rủi ro an toàn.",
+    "Việc sử dụng testosterone propionate không có chỉ định có thể gây ra các tác dụng phụ nghiêm trọng như huyết khối tĩnh mạch, tổn thương gan, phì đại tuyến tiền liệt hoặc ung thư tuyến tiền liệt.",
+    "FDA khuyến cáo người tiêu dùng tuyệt đối không mua hoặc sử dụng sản phẩm này và nên báo cáo các trường hợp gặp tác dụng phụ thông qua chương trình MedWatch."
+   ],
+   "details_en": [
+    "FDA laboratory analysis confirmed that Erectus Plus contains sildenafil, tadalafil, and testosterone propionate, none of which are listed on the product label.",
+    "Sildenafil and tadalafil are the active ingredients in FDA-approved prescription drugs for erectile dysfunction, which require professional medical supervision.",
+    "These ingredients may cause life-threatening blood pressure drops when interacting with nitrates, which are commonly prescribed for patients with diabetes, high blood pressure, high cholesterol, or heart disease.",
+    "Testosterone propionate is a controlled substance previously used in testosterone replacement therapies, which were voluntarily withdrawn from the U.S. market.",
+    "Unsupervised use of testosterone products may lead to serious health consequences, including blood clots in the legs or lungs, severe liver damage, prostate enlargement, and prostate cancer.",
+    "The FDA advises consumers to stop using the product immediately and report any adverse events to the MedWatch program."
+   ],
+   "affected_vi": "Người tiêu dùng các sản phẩm tăng cường sinh lý nam, đặc biệt là những bệnh nhân đang điều trị bệnh tim mạch hoặc đang sử dụng thuốc chứa nitrat.",
+   "affected_en": "Consumers of male sexual enhancement products, particularly those with underlying cardiovascular conditions or those currently taking nitrate-containing medications.",
+   "timeline": [
+    {
+     "date": "2026-05-29",
+     "event_vi": "FDA công bố cảnh báo người tiêu dùng về sản phẩm Erectus Plus.",
+     "event_en": "FDA issued a consumer warning regarding Erectus Plus."
+    }
+   ],
+   "implications_vi": [
+    "Cần lưu ý các sản phẩm tăng cường sinh lý được quảng cáo là 'tự nhiên' thường tiềm ẩn nguy cơ chứa dược chất bị cấm.",
+    "Tăng cường kiểm soát các sản phẩm nhập khẩu không rõ nguồn gốc có tuyên bố công dụng tương tự trên thị trường.",
+    "Khuyến cáo các cơ quan chuyên môn nâng cao cảnh giác với bệnh nhân có triệu chứng bất thường khi sử dụng thực phẩm chức năng trôi nổi."
+   ],
+   "implications_en": [
+    "Be aware that products marketed as 'all natural' for sexual enhancement often contain hidden, undeclared pharmacological ingredients.",
+    "Increase vigilance regarding imported dietary supplements that make unauthorized medicinal claims.",
+    "Advise healthcare professionals to screen for the use of unregulated supplements in patients presenting with unexplained adverse reactions."
+   ],
+   "source_excerpt": "[5/29/2026] The Food and Drug Administration is advising consumers not to purchase or use Erectus Plus, a product promoted and sold for male sexual enhancement on various websites, including ebay.com, and possibly in some retail stores. FDA laboratory analysis confirmed that Erectus Plus contains sildenafil, tadalafil and testosterone propionate not listed on the product label. Sildenafil and tadalafil are the active ingredients in the FDA-approved prescription drugs Viagra and Cialis, respectively, used to treat erectile dysfunction. FDA approval of Viagra and Cialis is restricted to use under the supervision of a licensed health care professional. These undeclared ingredients may interact with nitrates found in some prescription drugs, such as nitroglycerin, and may lower blood pressure to dangerous levels. People with diabetes, high blood pressure, high cholesterol or heart disease often take nitrates. Testosterone propionate is a controlled substance that was an active ingredient in certain FDA-approved testosterone replacement therapy products. These testosterone replacement therapy products are no longer marketed in the U.S. following voluntary withdrawal by manufacturers. Using testosterone products may cause serious side effects, including blood clots in the legs or lungs, serious liver problems and enlarged prostate or prostate cancer. Health care professionals and consumers should report adverse events or side effects related to the use of this product to FDA’s MedWatch Safety Information and Adverse Event Reporting Program: Complete and submit the report online at MedWatch Online Voluntary Reporting Form , or Download and complete the form , then submit it via fax at 1-800-FDA-0178. This notification is to inform the public of products potentially marketed as dietary supplements or conventional foods with hidden drug ingredients and chemicals. These products are typically promoted for sexual enhancement, weight loss, pain relief and body building and are often represented as being all natural. Consumers should exercise caution before purchasing these products. FDA is unable to test and identify all products marketed as dietary supplements that have potentially harmful hidden ingredients. For more information: Medication Health Fraud Tainted Sexual Enhancement Products Dietary Supplements"
+  },
+  "cluster_id": "bdc246430139",
+  "is_primary": true
+ },
+ {
+  "id": "c81e0b05310d",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/regulatory-steps-lifecycle-abbreviated-new-drug-application-anda",
+  "title": "Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)",
+  "published": "2026-12-21",
+  "excerpt": "Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA công bố khung đào tạo quy chế vòng đời hồ sơ đăng ký thuốc generic (ANDA)",
+  "title_en": "FDA releases curriculum on regulatory steps in the ANDA lifecycle",
+  "summary_vi": "Bộ phận Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (SBIA) thuộc CDER phối hợp cùng Văn phòng Thuốc Generic (OGD) của FDA phát hành chương trình đào tạo gồm 13 học phần về vòng đời hồ sơ ANDA. Chương trình dành cho nhân sự quy chế, chuyên gia tư vấn và các nhà phát triển thuốc generic ở mọi cấp độ kinh nghiệm. Nội dung bao gồm toàn diện từ giai đoạn nghiên cứu phát triển, quy trình thẩm định, công cụ hỗ trợ như hướng dẫn chuyên biệt cho từng sản phẩm (PSG) đến các cuộc họp tiền ANDA (pre-ANDA meetings).",
+  "summary_en": "FDA CDER's Small Business and Industry Assistance (SBIA), in partnership with the Office of Generic Drugs (OGD), launched a comprehensive 13-module curriculum detailing the ANDA development and review lifecycle. Designed for generic drug industry professionals and regulatory specialists, the program covers review procedures, product-specific guidances (PSGs), Model Master Files, and pre-ANDA meeting processes under GDUFA III.",
+  "key_points_vi": [
+   "Chương trình gồm 13 học phần chi tiết bao quát toàn bộ quá trình phát triển và thẩm định hồ sơ ANDA.",
+   "Tích hợp tài liệu hướng dẫn về quy trình đánh giá tốt hồ sơ ANDA (Good ANDA Submission Practices) và thẩm định tương đương sinh học.",
+   "Cung cấp bài giảng và slide về các công cụ hỗ trợ phát triển thuốc generic phức tạp và mô hình hóa (modeling and simulation)."
+  ],
+  "key_points_en": [
+   "Curriculum comprises 13 structured modules spanning generic drug development and regulatory assessment.",
+   "Integrates training on Good ANDA Submission Practices, bioequivalence evaluations, and Product-Specific Guidances.",
+   "Includes recorded workshops and slides on pre-ANDA scientific meetings and advanced tools like Model Master Files."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Nhằm hỗ trợ các đơn vị phát triển thuốc generic nắm bắt đầy đủ các yêu cầu quản lý kỹ thuật, Bộ phận Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (CDER SBIA) thuộc FDA đã phối hợp với Văn phòng Thuốc Generic (OGD) xây dựng chương trình đào tạo toàn diện về vòng đời hồ sơ ANDA. Chương trình này tổng hợp và hệ thống hóa toàn bộ các quy định, hướng dẫn chuyên môn và bài học thực tiễn từ các hội thảo chuyên ngành trong nhiều năm qua. Mục tiêu chính là giúp các chuyên gia quản lý quy chế và nhà sản xuất hiểu rõ quy trình thẩm định, chuẩn bị hồ sơ đạt chất lượng và giảm thiểu các lỗi thường gặp dẫn đến thư phản hồi hoàn chỉnh (CRL) hoặc từ chối tiếp nhận hồ sơ (RTR).",
+   "background_en": "To support generic drug developers in navigating regulatory and technical requirements, the FDA CDER Small Business and Industry Assistance (SBIA), in collaboration with the Office of Generic Drugs (OGD), established a comprehensive educational curriculum on the lifecycle of an Abbreviated New Drug Application (ANDA). This program consolidates and organizes regulations, technical guidances, and practical insights shared across generic drug industry forums. The primary objective is to assist regulatory affairs professionals and manufacturers in understanding the review process, preparing robust submissions, and minimizing deficiencies that lead to Refuse-to-Receive (RTR) actions or Complete Response Letters (CRLs).",
+   "details_vi": [
+    "Chương trình đào tạo được cấu trúc thành 13 học phần nối tiếp nhau, bao quát toàn bộ vòng đời phát triển và phê duyệt thuốc generic, tích hợp các tài liệu hướng dẫn (Guidances), quy trình nội bộ MAPP, bản ghi âm và slide bài giảng từ Generic Drugs Forum và các hội thảo chuyên đề từ năm 2024 đến năm 2026.",
+    "Học phần 1 tập trung vào tổng quan quy trình thẩm định ANDA, vai trò của người thẩm định tại OGD và OPQ, cơ chế tra cứu và cập nhật trạng thái trong Sách Cam (Orange Book), cùng cách tiếp cận tương đương sinh học (BE) thay thế. Phần này cũng trình bày về chương trình Hướng dẫn chuyên biệt cho từng sản phẩm (PSG), mô hình Model Master Files (MMF), quy trình họp trước nộp hồ sơ (Pre-ANDA meetings) và phân tích các nguyên nhân phổ biến dẫn đến thư phản hồi hoàn chỉnh (CRL).",
+    "Học phần 2 hướng dẫn chi tiết về thủ tục nộp và rà soát tiếp nhận hồ sơ (Filing Review). Nội dung bao gồm việc chuẩn bị Mẫu đơn 356h, tiêu chuẩn từ chối tiếp nhận (Refuse-to-Receive - RTR) liên quan đến định dạng dữ liệu và giới hạn tạp chất, quản lý Thư ủy quyền (LOA), quyền độc quyền 180 ngày, đơn kiến nghị ANDA Suitability Petitions so sánh với lộ trình 505(b)(2), cùng quy trình thẩm định tính đầy đủ của hồ sơ tổng thể hoạt chất (Type II API DMF).",
+    "Học phần 3 phân tích sâu về tương đương sinh học (Bioequivalence), làm rõ việc triển khai các hướng dẫn quốc tế mới như ICH M13A đối với dạng thuốc rắn dùng đường uống giải phóng tức thời, hướng dẫn ICH M10 về thẩm định phương pháp phân tích sinh học, và ICH M9 về miễn thử BE dựa trên hệ thống phân loại sinh dược học (BCS). Phần này cũng cung cấp các yêu cầu BE đặc thù cho các dạng bào chế phức tạp bao gồm thuốc xịt mũi/hít, thuốc nhỏ mắt, thuốc tiêm phóng thích kéo dài, chế phẩm liposome và hệ phân phối thuốc qua da (TDS/topical).",
+    "Học phần 4 đi sâu vào hồ sơ Chất lượng, Sản xuất và Kiểm soát (CMC) cùng công tác thanh tra cơ sở. Nội dung cập nhật các yêu cầu phân tích đánh giá chất chiết xuất/chất thôi nhiễm (Extractables/Leachables), xác thực phương pháp phân tích theo ICH Q2(R2) và Q14, quản lý rủi ro chất lượng theo ICH Q9(R1), sản xuất liên tục theo ICH Q13, và quản trị thay đổi sau phê duyệt theo ICH Q12.",
+    "Bên cạnh yêu cầu kỹ thuật, Module 4 cũng hệ thống hóa các chương trình kiểm tra tuân thủ (Compliance Programs) của FDA bao gồm thanh tra trước phê duyệt (PAI - CP 7346.832), thanh tra cơ sở sản xuất thuốc vô trùng (CP 7356.002A), kiểm tra cơ sở thử nghiệm BE (CP 7348.001) và hướng dẫn sử dụng Cơ sở dữ liệu Thành phần Không hoạt tính (IID) phục vụ biện minh an toàn tá dược."
+   ],
+   "details_en": [
+    "The curriculum is organized into 13 sequential modules addressing the full generic drug development lifecycle, integrating FDA guidance documents, Manuals of Policies and Procedures (MAPPs), recordings, and presentation slides from Generic Drugs Forums and specialized workshops held between 2024 and 2026.",
+    "Module 1 covers the overall ANDA assessment process, reviewer roles across OGD and OPQ, Orange Book listings and marketing status, and alternative bioequivalence (BE) approaches. It also details the Product-Specific Guidance (PSG) program, Model Master Files (MMF), Pre-ANDA meeting requests under GDUFA III, and common major deficiencies resulting in Complete Response Letters (CRLs).",
+    "Module 2 provides instructions on formatting, submission, and filing review. Key topics include avoiding Form 356h discrepancies, adhering to Refuse-to-Receive (RTR) standards concerning data formatting and impurity limit justifications, managing Letters of Authorization (LOAs), navigating 180-day exclusivity, evaluating Suitability Petitions versus 505(b)(2) pathways, and completeness assessments for Type II Drug Master Files (DMFs).",
+    "Module 3 thoroughly explores bioequivalence requirements, highlighting the implementation of ICH M13A for immediate-release solid oral dosage forms, ICH M10 for bioanalytical method validation, and ICH M9 for BCS-based biowaivers. It also provides specific study design considerations for complex generics, including orally inhaled/nasal products, ophthalmic suspensions, long-acting parenterals, liposomal formulations, and topical/transdermal delivery systems.",
+    "Module 4 focuses on Chemistry, Manufacturing, and Controls (CMC) as well as facility inspections. It incorporates current expectations for extractables and leachables (E&L) assessments, analytical validation and development under ICH Q2(R2) and ICH Q14, quality risk management under ICH Q9(R1), continuous manufacturing under ICH Q13, and post-approval lifecycle management under ICH Q12.",
+    "Furthermore, Module 4 outlines FDA compliance inspection programs, including Pre-Approval Inspections (PAI - CP 7346.832), sterile process inspections (CP 7356.002A), in vivo bioequivalence inspections (CP 7348.001), and best practices for leveraging the Inactive Ingredient Database (IID) to justify novel or higher excipient levels."
+   ],
+   "affected_vi": "Chương trình hướng tới các chuyên gia quản lý quy chế (RA), chuyên viên nghiên cứu và phát triển (R&D), đơn vị tư vấn và các nhà sản xuất thuốc generic tham gia nộp hồ sơ ANDA, hồ sơ sửa đổi bổ sung hoặc báo cáo sau phê duyệt với US FDA.",
+   "affected_en": "The curriculum targets generic pharmaceutical industry professionals, regulatory affairs specialists, R&D formulation scientists, consultants, and contractors involved in submitting ANDAs, amendments, supplements, or post-approval changes to the US FDA.",
+   "timeline": [
+    {
+     "date": "2024",
+     "event_vi": "Tổ chức các hội thảo Generic Drugs Forum 2024, Advancing Generic Drug Development 2024 và hội thảo thanh tra OSIS.",
+     "event_en": "Hosted Generic Drugs Forum 2024, Advancing Generic Drug Development 2024, and OSIS inspection workshops."
+    },
+    {
+     "date": "2025",
+     "event_vi": "Tổ chức Generic Drugs Forum 2025 và các hội thảo chuyên sâu về Model Master Files, sản phẩm nhỏ mắt.",
+     "event_en": "Hosted Generic Drugs Forum 2025 and specialized workshops on Model Master Files and ophthalmic products."
+    },
+    {
+     "date": "2026",
+     "event_vi": "Tổ chức Generic Drugs Forum 2026 cập nhật các nội dung về E&L, ICH M13A, ICH M10, cơ sở dữ liệu IID và kiểm tra hồ sơ ANDA.",
+     "event_en": "Hosted Generic Drugs Forum 2026 covering E&L updates, ICH M13A, ICH M10, IID best practices, and ANDA review processes."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "FDA phát hành/cập nhật tài liệu chương trình đào tạo vòng đời hồ sơ ANDA trên trang SBIA.",
+     "event_en": "FDA published/updated the ANDA lifecycle curriculum resource on the CDER SBIA portal."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp Việt Nam có định hướng xuất khẩu thuốc generic sang thị trường Mỹ hoặc xây dựng hồ sơ theo chuẩn quốc tế nên khai thác bộ tài liệu đào tạo 13 module này làm tài liệu tham khảo kỹ thuật chuyên sâu cho đội ngũ RA và R&D.",
+    "Cần lưu ý việc FDA áp dụng các hướng dẫn ICH mới như ICH M13A (tương đương sinh học dạng rắn giải phóng tức thời), ICH M10 (thẩm định phương pháp phân tích sinh học), ICH Q2(R2)/Q14 (phương pháp phân tích) để kịp thời cập nhật đề cương nghiên cứu BE và hồ sơ chất lượng.",
+    "Khi chuẩn bị hồ sơ tương đương sinh học hoặc hồ sơ kỹ thuật chung (ACTD/CTD) nộp tại Cục Quản lý Dược (DAV), các đơn vị có thể tra cứu cơ sở dữ liệu IID của FDA và các hướng dẫn chuyên biệt PSG để củng cố cơ sở biện minh về an toàn tá dược và thiết kế nghiên cứu BE."
+   ],
+   "implications_en": [
+    "Vietnamese manufacturers aiming to enter the US generic market or align dossier standards with stringent regulatory authorities should utilize this 13-module curriculum as an authoritative technical reference for internal RA and R&D training.",
+    "Companies must note the active implementation of recent ICH guidelines including ICH M13A (immediate-release oral BE), ICH M10 (bioanalytical validation), and ICH Q2(R2)/Q14 (analytical procedures) to update ongoing BE study protocols and CMC documentation.",
+    "When preparing bioequivalence or chemical-pharmaceutical dossiers for submissions to the Drug Administration of Vietnam (DAV), sponsors can benchmark against FDA's Inactive Ingredient Database (IID) and Product-Specific Guidances (PSGs) to justify excipient safety levels and study designs."
+   ],
+   "source_excerpt": "This comprehensive curriculum, developed by the FDA Center for Drug Evaluation and Research (CDER) Small Business and Industry Assistance (SBIA) in collaboration with CDER's Office of Generic Drugs (OGD), provides essential education on the generic drug development process. Target Audience : Generic drug industry professionals, consultants, regulatory affairs specialists, and contractors at all experience levels who are involved in generic drug development, including those submitting or who have submitted generic drug applications, amendments, supplements, or post-approval submissions. Course Structure : The curriculum is organized into 13 sequential modules that address the full spectrum of responsibilities and challenges encountered throughout the generic drug development lifecycle. Content may be integrated into formal academic programs or accessed independently for professional development. Slides are posted where available. Learning Modules Module 1: Introduction to Generic Drug Review Objective : Understand the overall Abbreviated New Drug Application (ANDA) review process, the role of generic drug reviewers, and the contributions of other non-review activities to aid generic drug review. Lesson 1.1: Overview of Generic Drugs and ANDA Process Websites Office of Generic Drugs (OGD) website on ANDAs What Is the Approval Process for Generic Drugs? Helpful Webinars and Other Resources for Generic Drug Manufacturers Workshops Generic Drugs Forum 2026 Recordings | Slides Office of Generic Drugs (OGD) Keynote | Slides Office of Pharmaceutical Quality (OPQ) Keynote | Slides Orange Book: How Drug Product Listings are Added, Updated, and Maintained | Slides Generic Drugs Forum 2025 Recordings | Slides Orange Book Marketing Status | Slides Case Studies of Using Alternate Reference Products or Alternative Bioequivalence (BE) Approaches in Abbreviated New Drug Application (ANDA) Submissions | Slides Request For Reconsideration: Process Overview and Best Practices for FDA Evaluation | Slides Generic Drugs Forum 2024 Recordings | Slides Bio-IND Best Practices Part 1 | Slides Part 2: Comparative Analyses Update | Slides Regulatory Reminders at the Finish Line | Slides Guidances Good ANDA Submission Practices Guidance for Industry MAPPs MAPP 5241.3 Rev. 1: Good Abbreviated New Drug Application Assessment Practices Lesson 1.2: Generic Drug Development Tools Workshops Generic Drugs Forum 2026 Recordings | Slides Overview of the FDA Product-Specific Guidance (PSG) …"
+  },
+  "cluster_id": "c81e0b05310d",
+  "is_primary": true
+ },
+ {
+  "id": "5ea26d40a929",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
+  "title": "Drug Alerts and Statements",
+  "published": "2026-12-21",
+  "excerpt": "See updates from CDER on fast-moving issues and learn about CDER's work to enhance public health",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA cập nhật cổng thông tin cảnh báo và tuyên bố về thuốc của CDER",
+  "title_en": "FDA updates CDER drug alerts and statements page",
+  "summary_vi": "Trang tổng hợp thông tin về các cảnh báo an toàn và tuyên bố quy chế của Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA được cập nhật các nội dung mới nhất tính đến ngày 21/12/2026. Các mục mới bao gồm phê duyệt thuốc generic esketamine dạng xịt mũi, dự thảo hướng dẫn về phương pháp Bayesian trong thử nghiệm lâm sàng nhi khoa, và lấy ý kiến về phương pháp thử nghiệm trong chuyên luận OTC.",
+  "summary_en": "The FDA CDER Drug Alerts and Statements index page was updated as of December 21, 2026, consolidating ongoing public health updates. Recent additions list the approval of generic esketamine nasal spray, a draft guidance on informative Bayesian methods in pediatric trials, and a consultation on OTC monograph test methods.",
+  "key_points_vi": [
+   "Trang thông tin tổng hợp định kỳ các quyết định phê duyệt, cảnh báo an toàn và tài liệu hướng dẫn mới của CDER.",
+   "Ghi nhận các nội dung mới ngày 21/12/2026 về esketamine xịt mũi, phương pháp Bayesian trong thử nghiệm nhi khoa và chuyên luận OTC."
+  ],
+  "key_points_en": [
+   "Index aggregating CDER alerts, major regulatory approvals, and safety communications.",
+   "Updated with December 21, 2026 entries including generic esketamine approval and pediatric Bayesian trial guidance."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Trang thông tin Cảnh báo và Tuyên bố về Thuốc (Drug Alerts and Statements) là kênh thông tin chuyên trách của Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA nhằm liên tục cập nhật các vấn đề nóng, các quyết định phê duyệt và các can thiệp an toàn bảo vệ sức khỏe cộng đồng. Tính đến cập nhật ngày 21/12/2026, FDA đã đồng loạt công bố các quyết định cấp phép thuốc generic quan trọng và ban hành các dự thảo hướng dẫn kỹ thuật mới.",
+   "background_en": "The FDA CDER's Drug Alerts and Statements page serves as a centralized hub to communicate real-time regulatory actions, safety alerts, and policy decisions aimed at protecting public health. As of the December 21, 2026 update, the agency released multiple regulatory milestones covering novel generic approvals, methodological clinical guidance, and nonprescription monograph evaluations.",
+   "details_vi": [
+    "Vào ngày 21/12/2026, FDA đã phê duyệt thuốc xịt mũi generic điều trị trầm cảm kháng trị (treatment-resistant depression), kèm quy định bắt buộc sản phẩm chỉ được sử dụng dưới sự giám sát trực tiếp của nhân viên y tế.",
+    "Cùng ngày 21/12/2026, FDA ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayesian giàu thông tin (Informative Bayesian Methods) trong các thử nghiệm lâm sàng trên đối tượng trẻ em.",
+    "Cũng trong ngày 21/12/2026, cơ quan này bắt đầu thu thập ý kiến công chúng về các phương pháp thử nghiệm (test methods) trong các chuyên luận thuốc không kê đơn (OTC Monographs).",
+    "Trước đó vào ngày 10/12/2026, FDA đã phê duyệt thuốc gel đặt âm đạo progesterone dạng generic đầu tiên (First Generic Progesterone Vaginal Gel).",
+    "Trong tháng 11/2026, FDA đã ban hành yêu cầu điều chỉnh chương trình Chiến lược Đánh giá và Giảm thiểu Nguy cơ (REMS) đối với 3 thuốc điều hòa miễn dịch (IMiDs) nhằm giảm bớt gánh nặng hành chính cho bệnh nhân, bác sĩ kê đơn và nhà thuốc.",
+    "FDA cũng thông báo lộ trình bổ sung thông tin về Chương trình Phê duyệt Cấp tốc (Accelerated Approval Program) trực tiếp vào nhãn dành cho bệnh nhân (patient labeling) từ ngày 23/11/2026.",
+    "Bên cạnh các phê duyệt mới, trang tổng hợp cũng ghi nhận cách tiếp cận mới của FDA đối với việc lấy mẫu và thử nghiệm chất lượng thuốc (công bố ngày 18/11/2026), cùng với đợt công bố hướng dẫn phát triển thuốc generic cho từng sản phẩm cụ thể (Product-Specific Guidances)."
+   ],
+   "details_en": [
+    "On December 21, 2026, the FDA approved a generic nasal spray for treatment-resistant depression, stipulating that the drug product must strictly be administered only under the direct supervision of a healthcare provider.",
+    "On the same date, the agency released a draft guidance regarding the application of Informative Bayesian Methods in pediatric clinical trials to support clinical trial designs.",
+    "Additionally on December 21, 2026, FDA initiated a public consultation seeking input on test methods used within Over-the-Counter (OTC) drug monographs.",
+    "Earlier in the month, on December 10, 2026, FDA granted approval for the first generic progesterone vaginal gel formulation.",
+    "In late November 2026, FDA mandated REMS modifications for three immunomodulatory drugs (IMiDs) designed to decrease workflow burdens on healthcare practitioners, pharmacies, and patients.",
+    "The agency also announced plans starting November 23, 2026, to incorporate information clarifying Accelerated Approval program status into patient labeling.",
+    "Furthermore, the alert board highlights FDA's newly introduced framework for drug quality sampling and testing (released November 18, 2026) alongside new batches of Product-Specific Guidances facilitating generic medicine development."
+   ],
+   "affected_vi": "Các cơ sở sản xuất thuốc generic (đặc biệt là dạng xịt mũi, gel đặt âm đạo), đơn vị nghiên cứu phát triển lâm sàng nhi khoa, cơ sở sản xuất thuốc OTC monograph và cán bộ y tế điều trị trầm cảm kháng trị hoặc sử dụng thuốc điều hòa miễn dịch.",
+   "affected_en": "Generic pharmaceutical manufacturers (especially nasal sprays and vaginal formulations), clinical research sponsors conducting pediatric trials, OTC monograph manufacturers, and healthcare providers administering supervised therapies or immunomodulatory drugs.",
+   "timeline": [
+    {
+     "date": "2026-11-18",
+     "event_vi": "FDA giới thiệu phương pháp mới trong việc lấy mẫu và kiểm tra chất lượng thuốc.",
+     "event_en": "FDA introduces a new approach to drug quality sampling and testing."
+    },
+    {
+     "date": "2026-11-23",
+     "event_vi": "FDA yêu cầu sửa đổi REMS cho 3 thuốc IMiD và bắt đầu đưa thông tin phê duyệt cấp tốc vào nhãn thuốc.",
+     "event_en": "FDA requires REMS modifications for 3 IMiDs and announces inclusion of Accelerated Approval info in patient labeling."
+    },
+    {
+     "date": "2026-12-10",
+     "event_vi": "FDA phê duyệt thuốc generic Progesterone gel đặt âm đạo đầu tiên.",
+     "event_en": "FDA approves the first generic progesterone vaginal gel."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "FDA phê duyệt generic xịt mũi trị trầm cảm kháng trị, ban hành dự thảo hướng dẫn Bayesian nhi khoa và lấy ý kiến kiểm nghiệm OTC.",
+     "event_en": "FDA approves generic nasal spray for depression, publishes pediatric Bayesian draft guidance, and seeks input on OTC test methods."
+    }
+   ],
+   "implications_vi": [
+    "Cán bộ RA mảng lâm sàng nên tham khảo dự thảo phương pháp Bayesian của FDA để tối ưu hóa cỡ mẫu và bằng chứng khi thiết kế nghiên cứu lâm sàng trên trẻ em.",
+    "Doanh nghiệp phát triển thuốc generic phức tạp (complex generics) dạng xịt mũi hoặc đặt âm đạo có thể rà soát các phê duyệt tương đương từ FDA để chuẩn bị hồ sơ BE và thiết bị phân liều tương ứng.",
+    "Bộ phận kiểm nghiệm thuốc OTC cần rà soát thông tin trưng cầu ý kiến của FDA về phương pháp thử để cập nhật quy trình kiểm tra chất lượng phù hợp chuẩn mực quốc tế."
+   ],
+   "implications_en": [
+    "Clinical RA professionals should evaluate the FDA draft guidance on informative Bayesian methods to potentially optimize sample sizes and study designs in pediatric populations.",
+    "Developers of complex generic drug-device combinations, such as nasal sprays and vaginal gels, should track FDA reference standards and administration control mechanisms.",
+    "Quality control and analytical development teams working on OTC monograph products should review FDA's consultation regarding test methods to stay aligned with emerging testing expectations."
+   ],
+   "source_excerpt": "On this page Alerts Statements Alerts See updates from CDER on fast-moving issues Date Title 5/15/2026 FDA warns consumers not to use expired Amazon Basic Care Levonorgestrel 1.5 mg 2/4/2026 FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss 2/10/2025 FDA Alerts Healthcare Professionals About the Risk of Medication Errors with Tranexamic Acid Injection Resulting in Inadvertent Intrathecal (Spinal) Injection 1/16/2025 FDA warns health care professionals not to use epinephrine nasal solutions from BPI Labs and Endo USA 11/1/2024 FDA warns patients and health care professionals not to use compounded drugs from Fullerton Wellness 10/30/2024 Do not purchase or use Skin-Cap Aerosol Spray Products because they may be harmful to your health 9/26/2024 FDA is alerting patients and health care professionals about the voluntary withdrawal of Oxbryta from the market due to safety concerns 9/18/2024 FDA warns consumers not to use SnoreStop Nasal Spray by Green Pharmaceuticals due to potential contamination 9/5/2024 FDA warns consumers not to purchase or use Umary and Amazy products as they may be harmful to your health 8/6/2024 FDA warns consumers to not purchase or use unapproved inhalant products marketed for alertness and energy boosting 7/30/2024 FDA warns against purchasing or using chemical peel skin products without professional supervision 5/16/2024 FDA alerts patients, caregivers, and health care providers of cross-compatibility issues with autoinjector devices that are optional for use with glatiramer acetate injection 4/29/2024 FDA alerts health care professionals of pregnancy problems associated with thiopurines 4/17/2024 FDA warns consumers of risk of methanol contamination in certain hand sanitizers 4/16/2024 Counterfeit Version of Botox Found in Multiple States 2/23/2024 FDA issues final decision to withdraw approval of Pepaxto (melphalan flufenamide) 1/31/2024 FDA warns consumers of contaminated copycat eye drops 1/17/2024 FDA announces shelf-life extension for naloxone nasal spray 12/27/2023 FDA requires updates to labeling for promethazine hydrochloride injection products 11/21/2023 FDA warns consumers not to purchase or use Neptune’s Fix or any tianeptine product due to serious risks 11/3/2023 FDA warns consumers of hidden drug ingredients in Dr. Ergin’s SugarMD Advanced Glucose Support 10/27/2023 FDA warns consumers not to purchase or use certain eye drops from several major brands due to risk of eye infection 9/18/2023 FDA is changing …"
+  },
+  "cluster_id": "5ea26d40a929",
+  "is_primary": true
+ },
+ {
+  "id": "ebd021f35303",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+  "title": "FDA Approves Generic Nasal Spray for Treatment-Resistant Depression, To Be Administered Only by Healthcare Provider",
+  "published": "2026-12-21",
+  "excerpt": "The U.S. Food and Drug Administration today approved the first generic of Spravato (esketamine nasal spray), for use by adults in conjunction with an oral antidepressant for treatment-resistant depression as well as for depressive symptoms with major depressive disorder with acute suicidal ideation",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA phê duyệt thuốc generic esketamine dạng xịt mũi kèm điều kiện REMS nghiêm ngặt",
+  "title_en": "FDA approves first generic esketamine nasal spray with strict REMS program",
+  "summary_vi": "FDA đã phê duyệt thuốc generic đầu tiên của Spravato (esketamine xịt mũi) do Hikma Pharmaceuticals USA sản xuất, dùng phối hợp với thuốc chống trầm cảm đường uống cho người lớn bị trầm cảm kháng trị hoặc rối loạn trầm cảm nặng có ý tưởng tự sát cấp. Do nguy cơ an thần, phân ly, suy hô hấp và lạm dụng thuốc, sản phẩm chỉ được phân phối theo chương trình Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS). Thuốc bắt buộc phải được sử dụng dưới sự giám sát trực tiếp của nhân viên y tế và bệnh nhân phải được theo dõi ít nhất 2 giờ sau khi dùng.",
+  "summary_en": "The US FDA has approved the first generic equivalent of Spravato (esketamine nasal spray) from Hikma Pharmaceuticals USA, Inc., indicated alongside an oral antidepressant for adults with treatment-resistant depression or major depressive disorder with acute suicidal ideation. Due to significant risks of sedation, dissociation, respiratory depression, and abuse, the product is restricted under a shared REMS program. Administration must occur under direct healthcare provider supervision with a minimum 2-hour observation period.",
+  "key_points_vi": [
+   "Thuốc generic đầu tiên của Spravato (esketamine) được phê duyệt cho Hikma Pharmaceuticals USA.",
+   "Áp dụng chương trình REMS bắt buộc: chỉ được dùng dưới sự giám sát trực tiếp của nhân viên y tế và theo dõi tối thiểu 2 giờ sau xịt thuốc.",
+   "Nhãn thuốc mang cảnh báo hộp đen (boxed warning) về an thần, phân ly, suy hô hấp, nguy cơ lạm dụng và hành vi tự sát."
+  ],
+  "key_points_en": [
+   "First generic equivalent to Spravato (esketamine nasal spray) approved for Hikma Pharmaceuticals USA.",
+   "Restricted under a REMS requiring healthcare provider supervision and at least two hours of post-dose monitoring.",
+   "Carries a boxed warning for sedation, dissociation, respiratory depression, abuse/misuse, and suicidal thoughts/behaviors."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phê duyệt thuốc generic đầu tiên của Spravato (esketamine dạng xịt mũi) do công ty Hikma Pharmaceuticals USA, Inc. nộp hồ sơ. Thuốc được chỉ định dùng phối hợp với thuốc chống trầm cảm đường uống cho bệnh nhân người lớn bị trầm cảm kháng trị hoặc rối loạn trầm cảm nặng có ý tưởng/hành vi tự sát cấp tính. Quyết định phê duyệt đi kèm các điều kiện kiểm soát nghiêm ngặt do các rủi ro an toàn đặc thù liên quan đến an thần và nguy cơ lạm dụng thuốc.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) has approved the first generic version of Spravato (esketamine nasal spray), submitted by Hikma Pharmaceuticals USA, Inc. The drug is indicated for use in adults in conjunction with an oral antidepressant for treatment-resistant depression as well as for depressive symptoms in major depressive disorder with acute suicidal ideation or behavior. The approval comes with strict safety and distribution controls due to severe risks associated with sedation and potential drug misuse.",
+   "details_vi": [
+    "FDA đã chính thức phê duyệt đơn đăng ký thuốc generic esketamine dạng xịt mũi của Hikma Pharmaceuticals USA, Inc., tương đương với thuốc gốc Spravato của Janssen Pharmaceuticals, Inc.",
+    "Chỉ định được phê duyệt bao gồm sử dụng phối hợp với thuốc chống trầm cảm đường uống ở người trưởng thành mắc chứng trầm cảm kháng trị (TRD), cũng như điều trị các triệu chứng trầm cảm ở người lớn có rối loạn trầm cảm nặng (MDD) kèm theo ý tưởng hoặc hành vi tự sát cấp tính.",
+    "Do các nguy cơ xảy ra hậu quả nghiêm trọng từ an thần, phân ly, suy hô hấp, lạm dụng và sử dụng sai mục đích, sản phẩm generic này chỉ được cung ứng qua chương trình phân phối hạn chế thuộc Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS).",
+    "Theo quy định của chương trình REMS, esketamine xịt mũi bắt buộc phải được sử dụng dưới sự giám sát trực tiếp của nhân viên y tế, và cơ sở y tế phải theo dõi bệnh nhân trong ít nhất hai giờ sau khi dùng thuốc.",
+    "Thông tin kê đơn của esketamine generic bao gồm các chống chỉ định, cảnh báo và thận trọng tương tự như Spravato, trong đó có Cảnh báo dạng hộp (Boxed Warning) về nguy cơ an thần, phân ly, suy hô hấp, lạm dụng/sử dụng sai, và ý tưởng/hành vi tự sát.",
+    "Các tác dụng phụ phổ biến nhất trong điều trị trầm cảm kháng trị gồm phân ly, chóng mặt, buồn nôn, an thần, choáng váng, giảm cảm giác, lo âu, ngủ lơ mơ, tăng huyết áp, nôn mửa, cảm giác say và đau đầu.",
+    "Đối với điều trị triệu chứng trầm cảm ở người lớn có rối loạn trầm cảm nặng kèm ý tưởng/hành vi tự sát cấp tính, tác dụng phụ thường gặp nhất là phân ly, chóng mặt, an thần, tăng huyết áp, giảm cảm giác, nôn mửa, trạng thái hưng phấn và choáng váng."
+   ],
+   "details_en": [
+    "The U.S. FDA approved Hikma Pharmaceuticals USA, Inc.’s application for generic esketamine nasal spray, marking the first generic competitor to the reference listed drug Spravato (Janssen Pharmaceuticals, Inc.).",
+    "The approved indications are for use in adults in conjunction with an oral antidepressant for treatment-resistant depression (TRD) and for depressive symptoms in adults with major depressive disorder (MDD) with acute suicidal ideation or behavior.",
+    "Due to the risks of serious adverse outcomes resulting from sedation, dissociation, respiratory depression, abuse, and misuse, the generic product is accessible only via a restricted distribution program under a Risk Evaluation and Mitigation Strategy (REMS).",
+    "Under the established REMS, generic esketamine nasal spray must be administered under the direct supervision of a healthcare provider, and patients must be actively monitored for at least two hours following administration.",
+    "The generic product's prescribing information contains identical contraindications, warnings, and precautions to Spravato, including a Boxed Warning highlighting sedation, dissociation, respiratory depression, abuse/misuse, and suicidal thoughts and behaviors.",
+    "The most frequent side effects in treatment-resistant depression include dissociation, dizziness, nausea, sedation, vertigo, hypoesthesia, anxiety, lethargy, increased blood pressure, vomiting, feeling drunk, and headache.",
+    "Common side effects identified in patients treated for depressive symptoms with MDD and acute suicidal ideation or behavior include dissociation, dizziness, sedation, increased blood pressure, hypoesthesia, vomiting, euphoric mood, and vertigo."
+   ],
+   "affected_vi": "Hikma Pharmaceuticals USA, Inc., các đơn vị sản xuất thuốc generic dạng xịt mũi/thuốc hướng thần, các cơ sở y tế điều trị tâm thần, bác sĩ kê đơn và bệnh nhân người lớn bị trầm cảm kháng trị hoặc rối loạn trầm cảm nặng có nguy cơ tự sát.",
+   "affected_en": "Hikma Pharmaceuticals USA, Inc., generic drug manufacturers developing nasal delivery or controlled substance products, psychiatric healthcare facilities, prescribing providers, and adult patients suffering from treatment-resistant depression or MDD with acute suicidal ideation.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "event_vi": "FDA phê duyệt thuốc generic esketamine xịt mũi đầu tiên của Hikma Pharmaceuticals USA, Inc.",
+     "event_en": "FDA approves Hikma Pharmaceuticals USA, Inc.'s first generic esketamine nasal spray."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp phát triển thuốc generic cho dạng bào chế xịt mũi tác dụng toàn thân cần chú ý tính tương đương về thiết bị phân liều (device) bên cạnh tương đương sinh học (bioequivalence).",
+    "Hoạt chất esketamine là thuốc kiểm soát đặc biệt và có nguy cơ an thần, phân ly nặng; khi nộp hồ sơ tại Việt Nam, doanh nghiệp cần chuẩn bị sẵn Kế hoạch Quản lý Nguy cơ (RMP) và các biện pháp giám sát chặt chẽ tại cơ sở khám chữa bệnh tương tự mô hình REMS."
+   ],
+   "implications_en": [
+    "Sponsors developing generic systemic nasal sprays should ensure rigorous device comparability alongside standard bioequivalence requirements.",
+    "Because esketamine carries risks of abuse, dissociation, and respiratory depression, regulatory teams planning submissions in regions like Vietnam must prepare comprehensive Risk Management Plans (RMPs) with strict in-clinic administration safeguards mirroring REMS principles."
+   ],
+   "source_excerpt": "[12-21-2026] The U.S. Food and Drug Administration today approved the first generic of Spravato (esketamine nasal spray), for use by adults in conjunction with an oral antidepressant for treatment-resistant depression as well as for depressive symptoms with major depressive disorder with acute suicidal ideation or behavior. Due to the risks of serious adverse outcomes resulting from sedation, dissociation, respiratory depression, abuse and misuse, these products are only available through a restricted distribution program, under a Risk Evaluation and Mitigation Strategy (REMS) . A REMS is a drug safety program that the FDA can require for certain medications with serious safety concerns to help ensure the benefits of the medication outweigh its risks. Under the REMS for Spravato and generic esketamine nasal spray, these medications must be administered under the direct supervision of a healthcare provider and a healthcare provider must monitor the patient for at least two hours afterward. The prescribing information for generic esketamine nasal spray includes the same contraindications, warnings, and precautions as Spravato, including a boxed warning regarding the risks of sedation; dissociation; respiratory depression; abuse and misuse; and suicidal thoughts and behaviors. Healthcare providers should review the full prescribing information for complete safety and dosing information. The most common side effects include: Treatment-resistant depression: dissociation, dizziness, nausea, sedation, vertigo, hypoesthesia, anxiety, lethargy, increased blood pressure, vomiting, feeling drunk, and headache Treatment of depressive symptoms in adults with major depressive disorder with acute suicidal ideation or behavior: dissociation, dizziness, sedation, blood pressure increased, hypoesthesia, vomiting, euphoric mood, and vertigo Spravato is a registered trademark of Janssen Pharmaceuticals, Inc. The FDA approved Hikma Pharmaceuticals USA, Inc.’s application for generic esketamine nasal spray."
+  },
+  "cluster_id": "ebd021f35303",
+  "is_primary": true
+ },
+ {
+  "id": "9c7efce6ed33",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals",
+  "title": "First Generic Drug Approvals",
+  "published": "2026-12-21",
+  "excerpt": "Each year, FDA’s Center for Drug Evaluation and Research (CDER) approves a wide range of new drug products. FDA provides the scientific and regulatory advice needed to bring safe, effective, high-quality generic alternatives to market, which in turn creates more affordable treatment options for pati",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA cập nhật danh sách các thuốc generic đầu tiên được phê duyệt trong năm 2026",
+  "title_en": "FDA First Generic Drug Approvals List Update",
+  "summary_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA cập nhật danh mục thuốc generic đầu tiên (first generics) được phê duyệt trong năm 2026. Danh sách gồm các hoạt chất quan trọng như amifampridine phosphate, upadacitinib ER, crisaborole và lutetium Lu-177 dotate. Thông tin này áp dụng cho các nhà sản xuất thuốc generic nộp hồ sơ ANDA.",
+  "summary_en": "FDA's CDER updated its 2026 list of first generic drug approvals. Approved first generics include amifampridine phosphate, upadacitinib ER, crisaborole, and lutetium Lu-177 dotate. This information is relevant to generic drug manufacturers filing ANDA submissions.",
+  "key_points_vi": [
+   "Amifampridine phosphate viên nén (Lupin) được duyệt ngày 30/10/2026 cho hội chứng Lambert-Eaton.",
+   "Upadacitinib ER viên nén (Aurobindo) được duyệt ngày 16/10/2026 cho viêm khớp dạng thấp.",
+   "Lutetium Lu-177 dotate tiêm (Lantheus) được duyệt ngày 21/09/2026 cho u thần kinh nội tiết đường tiêu hóa-tụy."
+  ],
+  "key_points_en": [
+   "Amifampridine phosphate tablet (Lupin) approved on 10/30/2026 for Lambert-Eaton myasthenic syndrome.",
+   "Upadacitinib ER tablet (Aurobindo) approved on 10/16/2026 for rheumatoid arthritis.",
+   "Lutetium Lu-177 dotate injection (Lantheus) approved on 09/21/2026 for GEP-NETs."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "9c7efce6ed33",
+  "is_primary": true
+ },
+ {
+  "id": "ad4cbbfb629c",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/how-drugs-are-developed-and-approved/over-counter-otc-nonprescription-drugs",
+  "title": "Over-the-Counter (OTC) | Nonprescription Drugs",
+  "published": "2026-12-21",
+  "excerpt": "Over-the-counter (OTC) drugs are developed under the OTC Monograph Process or through the New Drug Application (NDA) Process.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Văn bản này tổng hợp hệ thống quy định và tài nguyên quản lý thuốc không kê đơn (OTC) của FDA Hoa Kỳ, được cập nhật theo Đạo luật CARES năm 2020. Việc ra mắt Chương trình thí điểm ACCESS phản ánh nỗ lực mới của FDA trong việc tạo cơ chế hỗ trợ và tương tác sớm với doanh nghiệp phát triển sản phẩm OTC trước khi thực hiện các nghiên cứu tiêu dùng phức tạp.",
+   "background_en": "This document consolidates the regulatory framework and resource directory for over-the-counter (OTC) drugs regulated by the U.S. FDA, updated in light of the 2020 CARES Act. The launch of the ACCESS pilot program reflects the FDA's new effort to establish an early engagement and support mechanism for sponsors developing OTC products prior to conducting complex consumer studies.",
+   "details_vi": [
+    "FDA khởi động Chương trình thí điểm họp ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) dưới sự quản lý của Văn phòng Thuốc không kê đơn (ONPD).",
+    "Chương trình ACCESS cung cấp cơ hội gặp gỡ và thảo luận cấu trúc giữa nhà tài trợ và cơ quan quản lý về chương trình phát triển thuốc không kê đơn trước khi tiến hành các nghiên cứu tiêu dùng lớn.",
+    "Thuốc không kê đơn được quản lý qua hai lộ trình chính gồm Quy trình Chuyên khảo Thuốc OTC (OTC Monograph Process) và Quy trình Đơn đăng ký thuốc mới (NDA).",
+    "Đạo luật CARES (Coronavirus Aid, Relief, and Economic Security Act) có hiệu lực từ ngày 27/03/2020 đóng vai trò cốt lõi trong việc hiện đại hóa quy định quản lý thuốc OTC và chuyên khảo OTC.",
+    "Trang thông tin cung cấp quyền truy cập vào các chuyên khảo OTC và Lệnh hành chính (Administrative Orders) thông qua cổng thông tin trực tuyến OTC Monographs @ FDA.",
+    "Chương trình Phí người dùng chuyên khảo OTC (OMUFA) hỗ trợ đánh giá an toàn, hiệu quả hoạt chất và có trang thông tin riêng cho giai đoạn tái phân bổ từ năm tài chính 2026 đến 2030.",
+    "Cung cấp các phần thông tin chi tiết về các nhóm sản phẩm chuyên biệt như thuốc sát trùng bôi ngoài da (topical antiseptics) và thuốc chống nắng (sunscreens), bao gồm biên bản họp và thư từ giữa FDA với các bên liên quan.",
+    "Quy định bắt buộc tất cả sản phẩm thuốc không kê đơn phải tuân thủ việc thể hiện nhãn thông tin thuốc chuẩn hóa (OTC Drug Facts Label)."
+   ],
+   "details_en": [
+    "The FDA launched the ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) pilot meeting program managed by the Office of Nonprescription Drugs (ONPD).",
+    "The ACCESS program provides structured meeting opportunities for sponsors to discuss nonprescription drug product development programs with the FDA before launching major consumer studies.",
+    "Nonprescription drugs are regulated through two primary pathways: the OTC Drug Monograph Process and the New Drug Application (NDA) Process.",
+    "The CARES Act (Coronavirus Aid, Relief, and Economic Security Act), enacted on March 27, 2020, serves as a core legislation modernizing how certain OTC drugs and monographs are regulated.",
+    "The portal provides access to OTC monographs and Administrative Orders through the dedicated database OTC Monographs @ FDA.",
+    "The Over-the-Counter Monograph User Fees (OMUFA) program supports safety and efficacy reviews of ingredients, with specific coverage for its reauthorization across fiscal years 2026 to 2030.",
+    "Dedicated sub-topic sections provide data on specialized product categories such as topical antiseptics and sunscreens, including meeting summaries and FDA correspondence letters.",
+    "Regulations mandate that all nonprescription drug products must carry a standardized OTC Drug Facts Label containing essential product information."
+   ],
+   "affected_vi": "Doanh nghiệp dược phẩm phát triển, đăng ký và kinh doanh sản phẩm thuốc không kê đơn (OTC) tại thị trường Hoa Kỳ, các nhà tài trợ tham gia chương trình phát triển sản phẩm chuyển đổi từ kê đơn sang không kê đơn (Rx-to-Rx/NonRx switch) hoặc sản phẩm có hoạt chất mới.",
+   "affected_en": "Pharmaceutical companies developing, filing applications for, and marketing over-the-counter (OTC) drug products in the U.S. market, as well as sponsors engaging in prescription-to-nonprescription switches or novel nonprescription product developments.",
+   "timeline": [
+    {
+     "date": "2020-03-27",
+     "event_vi": "Đạo luật CARES chính thức được ký ban hành, hiện đại hóa quy định quản lý thuốc không kê đơn.",
+     "event_en": "The CARES Act was signed into law, modernizing nonprescription drug regulation."
+    },
+    {
+     "date": "2026-2030",
+     "event_vi": "Giai đoạn tái phân bổ chương trình Phí người dùng chuyên khảo OTC (OMUFA Reauthorization).",
+     "event_en": "Reauthorization period for the Over-the-Counter Monograph User Fees (OMUFA) program."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "Thời điểm ghi nhận cập nhật thông tin tổng quan và chương trình thí điểm ACCESS trên trang web FDA.",
+     "event_en": "Date of record for the overview update and ACCESS pilot program on the FDA website."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp Việt Nam có định hướng xuất khẩu thuốc OTC sang thị trường Hoa Kỳ cần nghiên cứu kỹ lưỡng hai lộ trình pháp lý gồm NDA và OTC Monograph theo tiêu chuẩn mới từ Đạo luật CARES.",
+    "Cần tận dụng cơ chế tư vấn sớm như chương trình thí điểm ACCESS của ONPD nếu phát triển sản phẩm nonprescription mới để giảm thiểu rủi ro pháp lý trước khi thực hiện nghiên cứu tiêu dùng.",
+    "Theo dõi chặt chẽ các yêu cầu về nhãn chuẩn (OTC Drug Facts Label) và cập nhật mức phí OMUFA áp dụng trong giai đoạn 2026-2030 khi lập kế hoạch tài chính và hồ sơ nộp FDA.",
+    "Tham khảo hệ thống dữ liệu trực tuyến OTC Monographs @ FDA để đối chiếu tình trạng pháp lý của các hoạt chất sát trùng, chống nắng hoặc các thành phần OTC thông dụng khác."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical companies aiming to export OTC products to the U.S. market should carefully evaluate the two regulatory pathways (NDA and OTC Monograph) under the updated CARES Act framework.",
+    "Firms should leverage early consultation mechanisms such as the ONPD's ACCESS pilot program when developing new nonprescription products to mitigate regulatory risks prior to conducting consumer studies.",
+    "Closely monitor standardized OTC Drug Facts Label requirements and OMUFA fee schedules for fiscal years 2026-2030 when planning financial budgets and FDA submission dossiers.",
+    "Utilize the OTC Monographs @ FDA online database to verify the regulatory status of topical antiseptics, sunscreens, and other common OTC active ingredients."
+   ],
+   "source_excerpt": "New Pilot Program: ACCESS FDA's Office of Nonprescription Drugs has launched the A dvancing C onsumer C hoice Through E arly, Efficient S ponsor S upport (ACCESS) Pilot Meeting Program — an early engagement initiative providing sponsors with structured opportunities to discuss nonprescription drug product development programs with FDA before major consumer studies begin. Learn more about the ACCESS Pilot Program . Nonprescription (or over-the-counter) drugs are available to consumers without a prescription. They can be safely and effectively used without the supervision of a healthcare provider. Nonprescription drugs have long provided an efficient, accessible way for Americans to manage everyday health needs and they play an increasingly vital role in our healthcare system. The vast array of nonprescription drugs include cough and cold medications, fever reducers, sunscreens, pain relievers, antacids, and many more. This page describes how FDA regulates nonprescription drugs and offers resources to the public. Consumers seeking general information about the safe use of nonprescription drugs may visit our consumer website . On March 27, 2020, the Coronavirus Aid, Relief, and Economic Security Act (CARES Act) was signed into law. The CARES Act includes provisions that governs and modernizes the way certain over-the-counter (OTC) drugs are regulated in the United States. Learn more about the CARES Act and OTC monograph reform . Sub-Topic Paragraphs Historical Status of OTC Rulemakings This is an industry resource of historical rulemakings related to nonprescription drugs. Small Business Assistance Frequently Asked Questions on the Regulatory Process of Over-the-Counter (OTC) Drugs Regulatory Information for OTC Drugs Federal Register Notices, Ingredient References, and other Regulatory Information Guidances Search for guidances using the terms “nonprescription” and/or “over-the-counter” OTC Monographs @ FDA The primary place to access information about OTC monograph drugs since the passage of the CARES Act, including OTC Monographs and Administrative Orders OTC Drug Review Process | OTC Drug Monographs There are two regulatory pathways for nonprescription drugs to come to market: the drug application process and the OTC drug monograph process Drug Application Process for Nonprescription Drugs Varied options exist within the drug application process to bring new drugs to market as a nonprescription drug Nonprescription Drug Product with an ACNU A pathway …"
+  },
+  "title_vi": "Thuốc Không kê đơn (OTC) | Chương trình thí điểm ACCESS và Tổng quan quy định",
+  "title_en": "Over-the-Counter (OTC) | Nonprescription Drugs and ACCESS Pilot Program",
+  "summary_vi": "Văn bản này cung cấp tổng quan về quy định của FDA đối với các loại thuốc không kê đơn (OTC), bao gồm các hướng dẫn về quy trình phát triển thuốc, danh mục tài nguyên quy định và chương trình thí điểm mới ACCESS. Chương trình ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) do Văn phòng Thuốc không kê đơn của FDA khởi động nhằm cung cấp cơ hội trao đổi sớm cho nhà tài trợ trước khi bắt đầu các nghiên cứu tiêu dùng lớn. Tài liệu cũng nhắc đến Đạo luật CARES ban hành ngày 27/03/2020 giúp hiện đại hóa cách quản lý thuốc OTC và cải cách chuyên khảo OTC Monograph. Nội dung áp dụng cho các doanh nghiệp dược phẩm phát triển sản phẩm thuốc không kê đơn tại thị trường Hoa Kỳ qua hai con đường chính là Quy trình nộp đơn thuốc mới (NDA) và Quy trình chuyên khảo OTC Monograph. Trang thông tin đóng vai trò là cổng tra cứu các hướng dẫn, tài liệu lịch sử quy định, thông tin phí người dùng OMUFA và các chủ đề liên quan như kem chống nắng hay chất sát trùng.",
+  "summary_en": "This document provides an overview of FDA regulations for over-the-counter (OTC) drugs, including guidelines on drug development pathways, regulatory resource directories, and the new ACCESS pilot program. The ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) program launched by FDA's Office of Nonprescription Drugs provides structured opportunities for sponsors to discuss product development programs with FDA before major consumer studies begin. The text also mentions the CARES Act enacted on March 27, 2020, which modernizes how certain OTC drugs are regulated and reforms OTC monographs. The content applies to pharmaceutical companies developing nonprescription drug products in the U.S. market through two main pathways: the New Drug Application (NDA) process and the OTC monograph process. The page serves as a portal for accessing guidances, historical rulemaking information, OMUFA user fee details, and related topics such as sunscreens and topical antiseptics.",
+  "key_points_vi": [
+   "FDA giới thiệu chương trình thí điểm ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) nhằm hỗ trợ thảo luận sớm giữa nhà tài trợ và FDA trước các nghiên cứu tiêu dùng lớn đối với thuốc không kê đơn.",
+   "Thuốc không kê đơn tại Hoa Kỳ được phát triển thông qua hai con đường chính: Quy trình chuyên khảo thuốc OTC (OTC Monograph Process) hoặc Quy trình nộp đơn thuốc mới (NDA).",
+   "Đạo luật CARES ký ngày 27/03/2020 thiết lập các điều khoản quản lý và hiện đại hóa việc quản lý thuốc OTC, bao gồm hệ thống chuyên khảo OTC Monographs @ FDA.",
+   "Trang thông tin tổng hợp các tài nguyên quy định bao gồm lịch sử các quy định OTC, câu hỏi thường gặp cho doanh nghiệp nhỏ, và các thông báo trên Công báo Liên bang Federal Register.",
+   "Hệ thống hướng dẫn (Guidances) cho phép tìm kiếm các tài liệu liên quan bằng từ khóa 'nonprescription' hoặc 'over-the-counter'.",
+   "Chương trình Phí người dùng chuyên khảo OTC (OMUFA) hỗ trợ quá trình đánh giá hiệu quả và an toàn của các thành phần dược chất, với thông tin về tái phân bổ cho các năm tài chính 2026 - 2030.",
+   "Cung cấp các đường dẫn chuyên đề về thuốc chống nắng (sunscreen) và các sản phẩm thuốc sát trùng bôi ngoài da (topical antiseptic), bao gồm các cuộc họp và thư từ trao đổi với bên liên quan.",
+   "Yêu cầu nhãn thuốc tiêu chuẩn (OTC Drug Facts Label) bắt buộc đối với tất cả các sản phẩm thuốc không kê đơn để cung cấp thông tin quan trọng cho người tiêu dùng."
+  ],
+  "key_points_en": [
+   "FDA introduced the ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) pilot program to provide early engagement and structured discussions between sponsors and FDA before major consumer studies begin for nonprescription drugs.",
+   "Nonprescription drugs in the U.S. are developed through two primary regulatory pathways: the OTC Monograph Process or the New Drug Application (NDA) Process.",
+   "The CARES Act signed on March 27, 2020, includes provisions governing and modernizing OTC drug regulation, including the establishment of the OTC Monographs @ FDA platform.",
+   "The page compiles regulatory resources including historical OTC rulemakings, small business assistance FAQs, and Federal Register notices.",
+   "A guidance search function allows stakeholders to find regulatory documents using terms such as 'nonprescription' and/or 'over-the-counter'.",
+   "The Over-the-Counter Monograph User Fees (OMUFA) program supports FDA's safety and efficacy reviews, featuring reauthorization details for fiscal years 2026 – 2030.",
+   "Dedicated sub-topic pages cover topical antiseptics and sunscreens, including stakeholder meetings and regulatory correspondence letters.",
+   "FDA enforces a mandatory standard OTC Drug Facts Label requirement displaying important drug information for all nonprescription drug products."
+  ],
+  "deadline": "2026-12-21",
+  "relevant": true,
+  "detailed": true,
+  "cluster_id": "ad4cbbfb629c",
+  "is_primary": true
+ },
+ {
+  "id": "3b8e81a8aa86",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/advancing-consumer-choice-through-early-efficient-sponsor-support-access-pilot-meeting-program",
+  "title": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+  "published": "2026-12-21",
+  "excerpt": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA triển khai chương trình thí điểm cuộc họp ACCESS hỗ trợ phát triển thuốc không kê đơn",
+  "title_en": "FDA ACCESS Pilot Meeting Program for Nonprescription Drug Development",
+  "summary_vi": "FDA thông báo triển khai chương trình thí điểm ACCESS nhằm hỗ trợ các đơn vị đăng ký trao đổi sớm với CDER về phát triển thuốc không kê đơn (OTC). Chương trình tập trung vào các sản phẩm yêu cầu nghiên cứu người tiêu dùng để chứng minh khả năng tự lựa chọn và sử dụng an toàn. Đơn vị tham gia được tiếp cận tối đa 3 cuộc họp chuyên sâu trước khi bắt đầu nghiên cứu người tiêu dùng.",
+  "summary_en": "FDA established the ACCESS Pilot Program to offer sponsors early, structured engagement with CDER on nonprescription drug development programs. The program is designed for products requiring consumer studies (such as label comprehension and self-selection) to support safe over-the-counter use. Selected sponsors may engage in up to three focused meetings before initiating consumer studies.",
+  "key_points_vi": [
+   "Hỗ trợ thiết kế nghiên cứu người tiêu dùng: đọc hiểu nhãn, tự lựa chọn, xác nhận yếu tố con người và nghiên cứu sử dụng thực tế.",
+   "Sponsor được tham gia tối đa 3 cuộc họp chuyên sâu trong vòng 12 tháng kể từ khi được chấp thuận.",
+   "Biên bản cuộc họp dự kiến được hoàn thành ngay trong ngày diễn ra cuộc họp khi có thể."
+  ],
+  "key_points_en": [
+   "Supports consumer study design: label comprehension, self-selection, human factors, and actual use studies.",
+   "Selected sponsors can participate in up to three focused meetings within 12 months of acceptance.",
+   "Meeting minutes are intended to be finalized on the same day as the meeting when possible."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "3b8e81a8aa86",
+  "is_primary": true
+ },
+ {
+  "id": "7d6a4884bf4b",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/frequently-asked-questions-advancing-consumer-choice-through-early-efficient-sponsor-support-access",
+  "title": "Frequently Asked Questions | Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+  "published": "2026-12-21",
+  "excerpt": "Frequently Asked Questions | ACCESS Pilot Meeting Program",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA giải đáp thắc mắc thường gặp về chương trình thí điểm cuộc họp ACCESS",
+  "title_en": "Frequently Asked Questions: FDA ACCESS Pilot Meeting Program",
+  "summary_vi": "Trang hỏi đáp của FDA cung cấp hướng dẫn chi tiết về vận hành chương trình thí điểm ACCESS cho thuốc OTC. Tài liệu giải thích thời gian tham gia, số lượng cuộc họp và bản chất pháp lý của các khuyến nghị từ FDA. Ý kiến tư vấn của FDA trong chương trình này mang tính chất không ràng buộc pháp lý và không đảm bảo phê duyệt hồ sơ sau này.",
+  "summary_en": "FDA released an FAQ answering procedural questions regarding the ACCESS Pilot Meeting Program for nonprescription drugs. It details program duration, the limit of three meetings within 12 months, and the non-binding nature of FDA advice. Participation or non-participation does not guarantee or preclude eventual regulatory marketing approval.",
+  "key_points_vi": [
+   "Ý kiến tư vấn của FDA không phải là quyết định quy định chính thức và không mang tính ràng buộc.",
+   "Các cuộc họp ACCESS phải diễn ra trước khi bắt đầu hoặc lặp lại các nghiên cứu người tiêu dùng.",
+   "Sau khi hoàn thành 3 cuộc họp ACCESS, đơn vị đăng ký có thể tiếp tục trao đổi qua kênh cuộc họp chính thức thông thường."
+  ],
+  "key_points_en": [
+   "Advice provided during ACCESS meetings is non-binding and does not constitute a regulatory decision.",
+   "ACCESS meetings are intended to occur before relevant consumer studies are initiated or repeated.",
+   "Following completion of ACCESS meetings, sponsors can seek additional input via formal meeting pathways."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "7d6a4884bf4b",
+  "is_primary": true
+ },
+ {
+  "id": "9211ffe44bac",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/engaging-stakeholders-bring-nonprescription-drug-products-market",
+  "title": "Engaging with Stakeholders to Bring Nonprescription Drug Products to Market",
+  "published": "2026-12-21",
+  "excerpt": "FDA is committed to working with stakeholders and drug developers to identify and develop safe and effective nonprescription drug products, including through the drug application process. Learn more.",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Kế hoạch tham vấn các bên liên quan thúc đẩy đưa thuốc không kê đơn ra thị trường",
+  "title_en": "FDA Stakeholder Engagement Plan to Bring Nonprescription Drugs to Market",
+  "summary_vi": "FDA tổng hợp kế hoạch hành động nhằm tăng cường khả năng tiếp cận thuốc không kê đơn, bao gồm việc chuyển đổi từ thuốc kê đơn sang không kê đơn (Rx-to-OTC switch). Kế hoạch ghi nhận các mốc triển khai gồm lấy ý kiến công chúng, tổ chức hội thảo và khởi động chương trình thí điểm ACCESS vào tháng 12/2026. FDA cũng dự kiến ban hành dự thảo hướng dẫn về phát triển thuốc không kê đơn trong thời gian tới.",
+  "summary_en": "FDA outlined its stakeholder engagement plan to accelerate nonprescription drug development and prescription-to-nonprescription switches. Key milestones include requests for information, public meetings, and launching the ACCESS pilot program in December 2026. The Agency also plans to issue a draft guidance on nonprescription drug development.",
+  "key_points_vi": [
+   "Đã tổ chức các buổi làm việc công khai vào tháng 12/2025 (tiếp cận Epinephrine) và tháng 4/2026 (tiếp cận thuốc OTC).",
+   "Khởi động chương trình thí điểm hỗ trợ chuyển đổi thuốc kê đơn sang không kê đơn trong tháng 12/2026.",
+   "Sắp tới sẽ ban hành dự thảo hướng dẫn (draft guidance) về phát triển thuốc không kê đơn."
+  ],
+  "key_points_en": [
+   "Held public meetings in December 2025 (epinephrine access) and April 2026 (nonprescription drug access).",
+   "Launched a pilot program in December 2026 supporting prescription-to-nonprescription switches.",
+   "Plans to publish an upcoming draft guidance on nonprescription drug development."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "9211ffe44bac",
+  "is_primary": true
+ },
+ {
+  "id": "056b17d2f334",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program",
+  "title": "Accelerating Rare disease Cures (ARC) Program",
+  "published": "2026-12-21",
+  "excerpt": "CDER’s Accelerating Rare disease Cures (ARC) Program brings together CDER’s collective expertise and activities to provide strategic overview and coordination of CDER’s rare disease activities.",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA công bố Báo cáo thường niên 2026 của Chương trình ARC về thuốc hiếm",
+  "title_en": "FDA CDER Releases ARC Program 2026 Annual Report",
+  "summary_vi": "Chương trình Tăng tốc Điều trị Bệnh Hiếm (ARC) trực thuộc CDER phát hành Báo cáo thường niên năm 2026. Báo cáo ghi nhận tiến bộ về quy định, khoa học và điều phối các sáng kiến hỗ trợ phát triển thuốc điều trị bệnh hiếm. Chương trình ARC đóng vai trò điều phối chuyên môn giữa Văn phòng Thuốc mới (OND) và Văn phòng Khoa học Chuyển giao (OTS).",
+  "summary_en": "CDER's Accelerating Rare disease Cures (ARC) Program published its 2026 Annual Report. The report reviews scientific, regulatory, and operational progress in rare disease drug development. The ARC Program coordinates rare disease activities across CDER leadership, OND, and OTS.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "056b17d2f334",
+  "is_primary": true
+ },
+ {
+  "id": "be6be4d1a4aa",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-22T00:49:19+00:00",
+  "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials",
+  "title": "Informative Bayesian Methods in Pediatric Clinical Trials",
+  "published": "2026-12-21",
+  "excerpt": "This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs.",
+  "date_checked": true,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Dự thảo hướng dẫn FDA: Ứng dụng phương pháp Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa",
+  "title_en": "FDA Draft Guidance: Informative Bayesian Methods in Pediatric Clinical Trials",
+  "summary_vi": "FDA (CDER và CBER) ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi. Hướng dẫn tập trung vào việc tận dụng dữ liệu sẵn có từ quần thể tham chiếu (thường là người trưởng thành) thông qua suy diễn ngoại suy để giảm cỡ mẫu trẻ em cần thu nhận. Hạn chót nộp ý kiến góp ý cho dự thảo là ngày 22/02/2027.",
+  "summary_en": "FDA (CDER and CBER) issued a draft guidance providing recommendations on using informative Bayesian statistical methods in pediatric drug development. The document focuses on leveraging reference population data (typically adults) to support pediatric extrapolation, potentially reducing pediatric trial sample sizes while maintaining statistical rigor. Comments must be submitted by February 22, 2027.",
+  "key_points_vi": [
+   "Cung cấp khung xây dựng phân phối tiên nghiệm (priors) dựa trên dữ liệu từ người lớn để ngoại suy sang bệnh nhi.",
+   "Hỗ trợ tối ưu hóa thiết kế thử nghiệm và giảm thiểu số lượng bệnh nhi cần tuyển dụng vào các thử nghiệm lâm sàng.",
+   "Hướng dẫn xác định tiêu chí thành công về hiệu quả khi kết hợp các nguồn dữ liệu bên ngoài vào phân tích thử nghiệm lâm sàng."
+  ],
+  "key_points_en": [
+   "Provides frameworks for constructing informative priors using adult reference data to support pediatric extrapolation.",
+   "Aids in trial design optimization and potentially reduces the number of pediatric patients needed in clinical trials.",
+   "Establishes recommendations for efficacy success criteria when incorporating external data sources into pediatric trial analyses."
+  ],
+  "deadline": "2027-02-22",
+  "relevant": true,
+  "cluster_id": "be6be4d1a4aa",
+  "is_primary": true
+ },
+ {
   "id": "bdc1be87bf46",
   "source_id": "federal-register",
   "agency": "FDA",
@@ -5878,7 +6802,7 @@
   "importance": 1,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
   "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
@@ -8131,7 +9055,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -8165,7 +9089,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -8196,7 +9120,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -8967,7 +9891,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9001,7 +9925,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9033,7 +9957,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9065,7 +9989,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9129,7 +10053,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9163,7 +10087,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -9197,7 +10121,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -10949,7 +11873,7 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -10976,7 +11900,7 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -11004,7 +11928,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -11032,7 +11956,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -11098,7 +12022,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false
  },
  {
@@ -11159,7 +12083,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11190,7 +12114,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11221,7 +12145,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11254,7 +12178,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11285,7 +12209,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11316,7 +12240,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11347,7 +12271,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11411,7 +12335,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11444,7 +12368,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -11510,7 +12434,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "99b2484e8fca",
+  "cluster_id": "6571b5cc6803",
   "is_primary": false,
   "date_checked": true
  },
@@ -12202,8 +13126,8 @@
   "importance": 1,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "99b2484e8fca",
-  "is_primary": true,
+  "cluster_id": "6571b5cc6803",
+  "is_primary": false,
   "title_vi": "Thông tin báo chí về vi phạm quy định dược tại Traphaco",
   "title_en": "Press information on pharmaceutical regulatory violations at Traphaco",
   "summary_vi": "Tin báo chí đề cập đến các vấn đề vi phạm quy định và ảnh hưởng chất lượng thuốc liên quan đến công ty Traphaco ngày 2026-12-12.",
@@ -12248,6 +13172,72 @@
   "deadline": "",
   "relevant": true,
   "date_checked": true
+ },
+ {
+  "id": "6571b5cc6803",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-22T00:49:30+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEJJb21NTkpmNG9reUI5dUhkT2pMZ1ZiWHVjbkVTaHQ3YTl1OEZxWFVZTVhGQ3o5ZVZ6Yk5PcEp3WDlDMHdMQTdKbVdUOTF0dk9pZlVWRGI4Y2pQQkp4SHprOXd4THBXMmljM3BsUzNDWV9iY1dBdWNTeTA1TXFSb2NqcndqOENRa0ZUMjdwbEtlcEhSeVIyQ0hicmFpV05SU2FzWFlSOF8yZHFfdzY4Rg?oc=5",
+  "title": "Thanh tra Chính phủ: Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+  "published": "2026-12-11",
+  "excerpt": "Nguồn: https://vnexpress.net",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thanh tra Chính phủ: Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+  "title_en": "Government Inspectorate: Traphaco and 3 Pharma Companies Sold Drugs Above Declared Prices",
+  "summary_vi": "Thanh tra Chính phủ phát hiện Công ty Cổ phần Traphaco và 3 doanh nghiệp dược khác thực hiện bán thuốc với mức giá cao hơn giá đã kê khai. Thông tin được phản ánh qua báo chí dựa trên kết luận thanh tra.",
+  "summary_en": "The Government Inspectorate found that Traphaco and three other pharmaceutical companies sold medicines at prices exceeding their declared prices. The information was reported in the press based on inspection findings.",
+  "key_points_vi": [
+   "Phát hiện Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+   "Kết luận từ cơ quan Thanh tra Chính phủ"
+  ],
+  "key_points_en": [
+   "Traphaco and 3 pharmaceutical firms found selling drugs above declared prices",
+   "Findings issued by the Government Inspectorate"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "6571b5cc6803",
+  "is_primary": true
+ },
+ {
+  "id": "f4d9d17f8c4d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-22T00:49:30+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV2IwMXZFWmdIOHFNTkttLXQ5VG1ycWtSUmJXQ3J6UUNjNjhuTHZQaVFaTzFaelB0cWpvai1teFI1Q0dTWXBfZUM2VW51cnZocTFZMnpPQ3dONUFmNEwtWFRyS19UeXQ5V1diVzJ2QjJoUXpwZExuVWpuMk9FQllldnRQR1VuTDJVQXFoc3hHb2NaMkFNb1JYSmtxNVNmdHN1XzFrelZ4Um5iN2ZXVksxZ2h3WEpEcTNWWHVpbG9RMTJ0ZWd5V01hR1llTXUwWDN3MEYtSVlZWU50QXh6QUU3bngyNDdlcWZILW9zMg?oc=5",
+  "title": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm không phải nguyên liệu làm thuốc để sản xuất hơn 1.300 lô thuốc",
+  "published": "2026-12-11",
+  "excerpt": "Nguồn: https://tuoitre.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm sản xuất hơn 1.300 lô thuốc",
+  "title_en": "Government Inspectorate: Traphaco Used Food Additives to Manufacture Over 1,300 Batches of Medicine",
+  "summary_vi": "Theo kết luận của Thanh tra Chính phủ, Traphaco đã sử dụng phụ gia thực phẩm không phải nguyên liệu làm thuốc để sản xuất hơn 1.300 lô thuốc. Vụ việc phản ánh vi phạm về nguồn gốc, tiêu chuẩn nguyên liệu trong sản xuất dược phẩm.",
+  "summary_en": "According to the Government Inspectorate, Traphaco used food additives that were not pharmaceutical-grade active or inactive ingredients to produce more than 1,300 batches of medicine. This highlights non-compliance regarding starting material standards in pharmaceutical manufacturing.",
+  "key_points_vi": [
+   "Sử dụng phụ gia thực phẩm thay cho nguyên liệu làm thuốc",
+   "Hơn 1.300 lô thuốc liên quan được sản xuất"
+  ],
+  "key_points_en": [
+   "Use of food additives instead of pharmaceutical-grade starting materials",
+   "Over 1,300 medicine batches were affected"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "cluster_id": "6571b5cc6803",
+  "is_primary": false
  },
  {
   "id": "378e4c06b967",
@@ -31049,25 +32039,6 @@
   "relevant": true
  },
  {
-  "id": "4c57c5ac59bb",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWOWRjQVVnRnVpcC1QTjBpOXU0X0x4WmdtRGZtWFdSY19YaXZrR1UtTzF5YmpGRVA3dGE0MVh6UG5ZbDg3Y0tKSTRlbHl0VkJZWFVrOXB1bVBRLWFYWkRBSVZsbFY2WVZfVXRSaEtWZUJqQQ?oc=5",
-  "title": "Interest and Working Groups - ECA Academy - GMP-Compliance.org",
-  "published": "2020-03-20",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "4c57c5ac59bb",
-  "is_primary": true,
-  "date_checked": true
- },
- {
   "id": "bada44c0a8e4",
   "source_id": "eca-gmp-news",
   "agency": "Tổng hợp",
@@ -31081,29 +32052,22 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "bada44c0a8e4",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "a608377fc134",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-14T00:09:27+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zb0JnbW1pNWVuV1ZmVkZFSlI1eG1OQ3hqX01xeE9JYUFldHhMQ210dHg1T0xBcU92UHl5WGlCUWM5UUplVFowdnBVNUdYREhWY1VucVBpZ1ZSVGU1bVNLNw?oc=5",
-  "title": "Equipment Qualification Forum",
-  "published": "2019-08-23",
-  "excerpt": "Nguồn: https://qualificationvalidation.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "a608377fc134",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu GMP về đánh giá năng lực nhà cung cấp",
+  "title_en": "GMP Requirements for Supplier Qualification",
+  "summary_vi": "Bài viết tổng hợp các yêu cầu thực hành tốt sản xuất thuốc (GMP) liên quan đến việc đánh giá và phê duyệt nhà cung ứng nguyên liệu, vật liệu. Áp dụng cho các cơ sở sản xuất dược phẩm trong quản lý chuỗi cung ứng.",
+  "summary_en": "Article summarizing Good Manufacturing Practice (GMP) requirements concerning supplier qualification and evaluation. Applicable to pharmaceutical manufacturers managing their supply chains.",
+  "key_points_vi": [
+   "Tổng hợp các yêu cầu GMP đối với quy trình đánh giá nhà cung cấp"
+  ],
+  "key_points_en": [
+   "Overview of GMP expectations for supplier qualification processes"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "9c5c89a37541",
@@ -31116,13 +32080,25 @@
   "published": "2019-06-19",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "9c5c89a37541",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn EU GMP Phần 1 cho thuốc thành phẩm",
+  "title_en": "EU GMP Guide Part 1 GMP for Medicinal Products",
+  "summary_vi": "Tài liệu và thông tin tham chiếu về EU GMP Guide Phần 1 quy định thực hành tốt sản xuất thuốc thành phẩm dùng cho người và thú y. Áp dụng cho các nhà sản xuất dược phẩm lưu hành tại thị trường châu Âu hoặc theo chuẩn EU-GMP.",
+  "summary_en": "Reference document and information regarding EU GMP Guide Part 1 covering medicinal products for human and veterinary use. Applicable to pharmaceutical manufacturers targeting EU markets or complying with EU-GMP.",
+  "key_points_vi": [
+   "Quy định nguyên tắc GMP cốt lõi cho sản xuất thuốc theo tiêu chuẩn EU"
+  ],
+  "key_points_en": [
+   "Core GMP principles and requirements for manufacturing medicinal products under EU standards"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "c51a2167ec1e",
@@ -31158,44 +32134,6 @@
   "date_checked": true
  },
  {
-  "id": "dbe9c16f835b",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-13T16:31:04+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DUFBwNFBjUHA4M1V1eXM5UDNybXFURzBGWGgxWFQwajlURnV0RUlTeDQ4cE05RHVQZEJNYWtwNmRUUmRWNG14anFkbDAwd2o5dFNGc2R0c1VHZDg?oc=5",
-  "title": "Cục Quản lý Dược - Bộ Y tế",
-  "published": "2019-03-21",
-  "excerpt": "Nguồn: https://dichvucong.dav.gov.vn",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "dbe9c16f835b",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "e2a755b2b400",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWF9sVGgxdjdPeGowTl9RdjFpU2VVR19abmVMbWJwR0EwTGVmRDRIY0w3ZkpNV3R6SktmSzNTSWV4amxWbWtVVEVnV3ZOVjM0NXZUTGQ4MHNuVFdzdnFWMGxscW5zUTROLXBqZjRsX1hITnlxTlFxTGlxcDlvR0pGNW9saTVZT05qUldyQlI3ZXVRSHRiQXhidXRGMGk2ZGludEE?oc=5",
-  "title": "GMP for Cannabis – what you need to know - Live Online Conference - GMP-Compliance.org",
-  "published": "2019-02-21",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "e2a755b2b400",
-  "is_primary": true,
-  "date_checked": true
- },
- {
   "id": "70b1da6b898c",
   "source_id": "eca-gmp-news",
   "agency": "Tổng hợp",
@@ -31206,13 +32144,27 @@
   "published": "2019-01-01",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "70b1da6b898c",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn PIC/S về phân loại lỗi GMP",
+  "title_en": "PIC/S Guidance on Classification of GMP Deficiencies",
+  "summary_vi": "Hướng dẫn của PIC/S về việc phân loại các lỗi/tồn tại phát hiện trong quá trình thanh tra GMP (như lỗi nghiêm trọng, lỗi nặng, lỗi nhẹ). Tài liệu hỗ trợ thanh tra viên và các cơ sở sản xuất dược phẩm trong việc đánh giá mức độ vi phạm GMP đồng nhất.",
+  "summary_en": "PIC/S guidance on classifying deficiencies observed during GMP inspections (critical, major, minor). The document assists GMP inspectors and manufacturers in harmonizing deficiency classification and risk assessment.",
+  "key_points_vi": [
+   "Tiêu chí và khuôn khổ phân loại các lỗi GMP phát hiện khi thanh tra",
+   "Áp dụng cho thanh tra viên cơ quan quản lý thành viên PIC/S và cơ sở sản xuất"
+  ],
+  "key_points_en": [
+   "Criteria and framework for classifying GMP inspection findings",
+   "Applicable to PIC/S participating regulatory inspectors and manufacturers"
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "6453dc00a3f7",

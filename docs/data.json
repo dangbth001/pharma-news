@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-21T01:23:22+00:00",
-  "new_this_run": 2,
-  "total": 563,
+  "updated_at": "2026-12-22T01:13:14+00:00",
+  "new_this_run": 44,
+  "total": 575,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,711 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "at": "2026-12-22T00:49:19+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "at": "2026-12-22T00:49:19+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "new": 12,
+    "at": "2026-12-22T00:49:19+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "new": 3,
+    "at": "2026-12-22T00:49:19+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "at": "2026-12-22T00:49:20+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-21T01:11:51+00:00"
+    "new": 3,
+    "at": "2026-12-22T00:49:20+00:00"
    },
    "federal-register": {
     "ok": true,
-    "found": 18,
+    "found": 17,
     "new": 0,
-    "at": "2026-12-21T01:11:52+00:00"
+    "at": "2026-12-22T00:49:20+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-21T01:11:52+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 11,
     "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 12,
     "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-news": {
     "ok": true,
-    "found": 15,
-    "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "found": 16,
+    "new": 1,
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-21T01:11:53+00:00"
+    "at": "2026-12-22T00:49:21+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-21T01:11:57+00:00"
+    "at": "2026-12-22T00:49:24+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-21T01:11:59+00:00"
+    "at": "2026-12-22T00:49:25+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-21T01:11:59+00:00"
+    "at": "2026-12-22T00:49:26+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-21T01:12:01+00:00"
+    "at": "2026-12-22T00:49:26+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-21T01:12:01+00:00"
+    "at": "2026-12-22T00:49:26+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 2,
-    "at": "2026-12-21T01:12:04+00:00"
+    "new": 7,
+    "at": "2026-12-22T00:49:30+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-21T01:12:05+00:00"
+    "at": "2026-12-22T00:49:31+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 0,
-    "at": "2026-12-21T01:12:05+00:00"
+    "new": 1,
+    "at": "2026-12-22T00:49:32+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 50,
-    "detailed": 0,
-    "deep": 11,
+    "done": 51,
+    "detailed": 1,
+    "deep": 10,
     "errors": [],
-    "pending_after": 55,
-    "at": "2026-12-21T01:23:22+00:00"
+    "pending_after": 48,
+    "at": "2026-12-22T01:13:14+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-21T01:11:54+00:00"
+    "at": "2026-12-22T00:49:22+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-21T01:11:55+00:00"
+    "at": "2026-12-22T00:49:22+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-21T01:11:55+00:00"
+    "at": "2026-12-22T00:49:22+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-21T01:11:55+00:00"
+    "at": "2026-12-22T00:49:23+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 2,
-    "at": "2026-12-21T01:12:04+00:00"
+    "new": 23,
+    "at": "2026-12-22T00:49:30+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-21T01:12:01+00:00"
+    "new": 1,
+    "at": "2026-12-22T00:49:26+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-21T01:12:02+00:00"
+    "new": 1,
+    "at": "2026-12-22T00:49:27+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-21T01:12:02+00:00"
+    "at": "2026-12-22T00:49:27+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-21T01:12:02+00:00"
+    "at": "2026-12-22T00:49:27+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-21T01:12:02+00:00"
+    "at": "2026-12-22T00:49:28+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 67,
     "new": 0,
-    "at": "2026-12-21T01:12:03+00:00"
+    "at": "2026-12-22T00:49:29+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "9a2dd950b995",
+   "source_id": "mhra-guidance",
+   "agency": "MHRA",
+   "source_name": "MHRA Guidance & regulation",
+   "first_seen": "2026-12-22T00:49:27+00:00",
+   "url": "https://www.gov.uk/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+   "title": "Clinical trials for medicines: modifying a clinical trial approval",
+   "published": "2026-12-21",
+   "excerpt": "Guidance on the various types of modifications that can be made to a clinical trial approval.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "MHRA ban hành hướng dẫn chính thức về sửa đổi phê duyệt thử nghiệm lâm sàng",
+   "title_en": "MHRA issues finalized guidance on modifying a clinical trial approval",
+   "summary_vi": "MHRA cập nhật hướng dẫn về các hình thức sửa đổi phê duyệt thử nghiệm lâm sàng thuốc dùng cho người, chính thức có hiệu lực sau khi Quy chế Thử nghiệm Lâm sàng sửa đổi có hiệu lực đầy đủ. Văn bản áp dụng cho nghiên cứu viên và nhà tài trợ thử nghiệm lâm sàng tại Anh. Hướng dẫn phân loại sửa đổi thành 3 nhóm: sửa đổi đáng kể (Route A và Route B), sửa đổi chi tiết quan trọng và sửa đổi nhỏ.",
+   "summary_en": "The MHRA has updated its guidance on modifications to clinical trial approvals for medicinal products, which is now finalized and fully effective following the implementation of the amended Clinical Trials Regulations. The guidance applies to clinical trial investigators and sponsors in the UK. It categorizes changes into substantial modifications (Route A and Route B), modifications of an important detail, and minor modifications.",
+   "key_points_vi": [
+    "Sửa đổi đáng kể Route A có tác động lớn đến an toàn người tham gia hoặc chất lượng dữ liệu, cần được cơ quan cấp phép và hội đồng đạo đức phê duyệt trước khi áp dụng.",
+    "Sửa đổi đáng kể Route B đủ điều kiện để được cấp phép tự động (automatic approval) bởi cơ quan quản lý.",
+    "Sửa đổi chi tiết quan trọng cần thông báo cho cơ quan quản lý để giám sát hành chính, còn sửa đổi nhỏ có thể triển khai ngay và lưu hồ sơ nội bộ."
+   ],
+   "key_points_en": [
+    "Route A substantial modifications have a significant impact on participant safety or data robustness and require prior approval before implementation.",
+    "Route B substantial modifications are eligible for automatic approval by the licensing authority.",
+    "Modifications of an important detail require notification for oversight, while minor modifications can be implemented immediately with records kept by the sponsor."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "9a2dd950b995",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "6114aa0155dc",
+   "source_id": "mhra-news",
+   "agency": "MHRA",
+   "source_name": "MHRA News & communications",
+   "first_seen": "2026-12-22T00:49:26+00:00",
+   "url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+   "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+   "published": "2026-12-21",
+   "excerpt": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact in adult patients.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "MHRA phê duyệt trenibotulinumtoxinE (Boey) điều trị nếp nhăn cau mày",
+   "title_en": "MHRA approves trenibotulinumtoxinE (Boey) for temporary improvement of frown lines",
+   "summary_vi": "MHRA đã phê duyệt giấy phép lưu hành cho trenibotulinumtoxinE (tên thương mại Boey) của AbbVie Ltd nhằm cải thiện tạm thời nếp nhăn vừa đến nặng giữa hai lông mày ở người trưởng thành có ảnh hưởng tâm lý đáng kể. Khác với các sản phẩm botulinum toxin typ A hoặc B trước đây tại Anh, Boey sử dụng botulinum toxin typ E với tác dụng khởi phát sau 8 giờ và kéo dài khoảng 2-3 tuần. Thuốc được tiêm tại 5 vị trí bởi nhân viên y tế có chuyên môn và thuộc diện theo dõi bổ sung (additional monitoring).",
+   "summary_en": "The MHRA has granted marketing authorisation to AbbVie Ltd for trenibotulinumtoxinE (brand name Boey) for the temporary improvement of moderate to severe glabellar frown lines in adults experiencing significant psychological impact. Unlike existing botulinum toxin type A or B products in the UK, Boey is a type E toxin with effects noticeable within 8 hours and lasting 2 to 3 weeks. The product must be administered by qualified healthcare professionals and is subject to additional monitoring.",
+   "key_points_vi": [
+    "Hoạt chất là botulinum toxin typ E đầu tiên được phê duyệt tại Anh, khởi phát tác dụng trong vòng 8 giờ và đạt đỉnh sau 7 ngày.",
+    "Liệu trình dùng qua đường tiêm vào 5 vị trí giữa và phía trên lông mày bởi nhân viên y tế.",
+    "Sản phẩm được gắn dấu theo dõi an toàn bổ sung (black triangle) để thu thập dữ liệu an toàn."
+   ],
+   "key_points_en": [
+    "First botulinum toxin type E approved in the UK, with effects starting within 8 hours and peaking at around 7 days.",
+    "Administered via injection into five specific sites between and above the eyebrows by a qualified healthcare professional.",
+    "Subject to additional monitoring to quickly capture any emerging safety information."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6114aa0155dc",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "a5b1cc1a54f3",
+   "source_id": "ema-news",
+   "agency": "EMA",
+   "source_name": "EMA News & press releases",
+   "first_seen": "2026-12-22T00:49:21+00:00",
+   "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+   "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+   "published": "2026-12-21",
+   "excerpt": "It has been another remarkable…, This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner,…",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông điệp cuối năm 2026 của Giám đốc điều hành EMA Emer Cooke",
+   "title_en": "Emer Cooke, EMA's Executive Director: 2026 end-of-year message",
+   "summary_vi": "Giám đốc điều hành EMA, bà Emer Cooke, điểm lại những thành tựu quy chuẩn nổi bật trong năm 2026 và định hướng chuẩn bị cho đợt chuyển đổi hệ thống quy chế lớn vào năm 2027. Các điểm sáng bao gồm rút ngắn thời gian đánh giá thuốc ung thư tụy di căn thông qua phased review, phê duyệt 6 thuốc trong vòng 180 ngày, và tư vấn khoa học song song với FDA cho thuốc kháng sinh mới. EMA cũng nhấn mạnh việc mở rộng nền tảng dữ liệu đời thực DARWIN EU (40 đối tác tại 18 quốc gia), thúc đẩy sáng kiến Sức khỏe Một thể (One Health) và sức khỏe phụ nữ.",
+   "summary_en": "EMA Executive Director Emer Cooke reflected on the Agency's key regulatory achievements in 2026 and preparations for major regulatory transformations planned for 2027. Highlights included shortened review timelines using phased reviews for metastatic pancreatic cancer, positive opinions on six medicines within 180 days, and parallel scientific advice with the US FDA for a novel antimicrobial. EMA also expanded the DARWIN EU real-world data network to 40 partners across 18 countries and prioritized One Health and women's health initiatives.",
+   "key_points_vi": [
+    "Triển khai thành công quy trình đánh giá theo giai đoạn (phased review) và thủ tục tư vấn khoa học song song với FDA.",
+    "Mở rộng nền tảng dữ liệu đời thực DARWIN EU lên 40 đối tác tại 18 quốc gia.",
+    "Phối hợp với Cơ quan Dược phẩm châu Phi (AMA) trong ứng phó dịch bệnh Ebola và giải quyết thiếu hụt chuỗi cung ứng thuốc."
+   ],
+   "key_points_en": [
+    "Successful deployment of phased review mechanisms and parallel scientific advice with the US FDA.",
+    "Expansion of the DARWIN EU real-world evidence network to 40 data partners across 18 countries.",
+    "Collaboration with the African Medicines Agency (AMA) on Ebola preparedness and proactive mitigation of drug shortages."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a5b1cc1a54f3",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "bdc246430139",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/erectus-plus-may-be-harmful-due-hidden-drug-ingredients",
+   "title": "Erectus Plus may be harmful due to hidden drug ingredients",
+   "published": "2026-12-21",
+   "excerpt": "The Food and Drug Administration is advising consumers not to purchase or use Erectus Plus, a product promoted and sold for male sexual enhancement on various websites, including ebay.com, and possibly in some retail stores.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA cảnh báo sản phẩm Erectus Plus chứa hoạt chất tân dược không công bố",
+   "title_en": "FDA warns Erectus Plus contains undeclared active pharmaceutical ingredients",
+   "summary_vi": "FDA cảnh báo người tiêu dùng không mua hoặc sử dụng sản phẩm tăng cường sinh lý nam Erectus Plus do kết quả kiểm nghiệm phát hiện chứa sildenafil, tadalafil và testosterone propionate không khai báo trên nhãn. Sildenafil và tadalafil có thể tương tác nguy hiểm với các thuốc nhóm nitrat gây hạ huyết áp nghiêm trọng. Testosterone propionate là chất bị kiểm soát và tiềm ẩn nguy cơ huyết khối, tổn thương gan và các bệnh lý tuyến tiền liệt.",
+   "summary_en": "The FDA advised consumers not to purchase or use Erectus Plus, a male enhancement product found via laboratory testing to contain undeclared sildenafil, tadalafil, and testosterone propionate. Sildenafil and tadalafil can cause fatal hypotensive interactions when co-administered with nitrates, while testosterone propionate is a controlled substance with risks of thrombosis, hepatotoxicity, and prostate complications.",
+   "key_points_vi": [
+    "Sản phẩm quảng cáo hỗ trợ sinh lý nhưng chứa các hoạt chất kê đơn sildenafil và tadalafil cùng chất kiểm soát testosterone propionate.",
+    "Nguy cơ hạ huyết áp nguy hiểm đến tính mạng khi phối hợp với thuốc nitrat thường dùng ở bệnh nhân tim mạch, huyết áp.",
+    "FDA khuyến cáo người tiêu dùng thận trọng với các sản phẩm giả danh thực phẩm bảo vệ sức khỏe."
+   ],
+   "key_points_en": [
+    "Product marketed as a supplement contains undeclared prescription drugs sildenafil and tadalafil, plus testosterone propionate.",
+    "Poses serious health risks including fatal hypotensive interactions with nitrates commonly taken by cardiovascular patients.",
+    "FDA continues public warnings against adulterated health fraud products marketed as natural supplements."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "bdc246430139",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "c81e0b05310d",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/regulatory-steps-lifecycle-abbreviated-new-drug-application-anda",
+   "title": "Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)",
+   "published": "2026-12-21",
+   "excerpt": "Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA công bố khung đào tạo quy chế vòng đời hồ sơ đăng ký thuốc generic (ANDA)",
+   "title_en": "FDA releases curriculum on regulatory steps in the ANDA lifecycle",
+   "summary_vi": "Bộ phận Hỗ trợ Doanh nghiệp Nhỏ và Công nghiệp (SBIA) thuộc CDER phối hợp cùng Văn phòng Thuốc Generic (OGD) của FDA phát hành chương trình đào tạo gồm 13 học phần về vòng đời hồ sơ ANDA. Chương trình dành cho nhân sự quy chế, chuyên gia tư vấn và các nhà phát triển thuốc generic ở mọi cấp độ kinh nghiệm. Nội dung bao gồm toàn diện từ giai đoạn nghiên cứu phát triển, quy trình thẩm định, công cụ hỗ trợ như hướng dẫn chuyên biệt cho từng sản phẩm (PSG) đến các cuộc họp tiền ANDA (pre-ANDA meetings).",
+   "summary_en": "FDA CDER's Small Business and Industry Assistance (SBIA), in partnership with the Office of Generic Drugs (OGD), launched a comprehensive 13-module curriculum detailing the ANDA development and review lifecycle. Designed for generic drug industry professionals and regulatory specialists, the program covers review procedures, product-specific guidances (PSGs), Model Master Files, and pre-ANDA meeting processes under GDUFA III.",
+   "key_points_vi": [
+    "Chương trình gồm 13 học phần chi tiết bao quát toàn bộ quá trình phát triển và thẩm định hồ sơ ANDA.",
+    "Tích hợp tài liệu hướng dẫn về quy trình đánh giá tốt hồ sơ ANDA (Good ANDA Submission Practices) và thẩm định tương đương sinh học.",
+    "Cung cấp bài giảng và slide về các công cụ hỗ trợ phát triển thuốc generic phức tạp và mô hình hóa (modeling and simulation)."
+   ],
+   "key_points_en": [
+    "Curriculum comprises 13 structured modules spanning generic drug development and regulatory assessment.",
+    "Integrates training on Good ANDA Submission Practices, bioequivalence evaluations, and Product-Specific Guidances.",
+    "Includes recorded workshops and slides on pre-ANDA scientific meetings and advanced tools like Model Master Files."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "c81e0b05310d",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "5ea26d40a929",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
+   "title": "Drug Alerts and Statements",
+   "published": "2026-12-21",
+   "excerpt": "See updates from CDER on fast-moving issues and learn about CDER's work to enhance public health",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA cập nhật cổng thông tin cảnh báo và tuyên bố về thuốc của CDER",
+   "title_en": "FDA updates CDER drug alerts and statements page",
+   "summary_vi": "Trang tổng hợp thông tin về các cảnh báo an toàn và tuyên bố quy chế của Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA được cập nhật các nội dung mới nhất tính đến ngày 21/12/2026. Các mục mới bao gồm phê duyệt thuốc generic esketamine dạng xịt mũi, dự thảo hướng dẫn về phương pháp Bayesian trong thử nghiệm lâm sàng nhi khoa, và lấy ý kiến về phương pháp thử nghiệm trong chuyên luận OTC.",
+   "summary_en": "The FDA CDER Drug Alerts and Statements index page was updated as of December 21, 2026, consolidating ongoing public health updates. Recent additions list the approval of generic esketamine nasal spray, a draft guidance on informative Bayesian methods in pediatric trials, and a consultation on OTC monograph test methods.",
+   "key_points_vi": [
+    "Trang thông tin tổng hợp định kỳ các quyết định phê duyệt, cảnh báo an toàn và tài liệu hướng dẫn mới của CDER.",
+    "Ghi nhận các nội dung mới ngày 21/12/2026 về esketamine xịt mũi, phương pháp Bayesian trong thử nghiệm nhi khoa và chuyên luận OTC."
+   ],
+   "key_points_en": [
+    "Index aggregating CDER alerts, major regulatory approvals, and safety communications.",
+    "Updated with December 21, 2026 entries including generic esketamine approval and pediatric Bayesian trial guidance."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5ea26d40a929",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "ebd021f35303",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+   "title": "FDA Approves Generic Nasal Spray for Treatment-Resistant Depression, To Be Administered Only by Healthcare Provider",
+   "published": "2026-12-21",
+   "excerpt": "The U.S. Food and Drug Administration today approved the first generic of Spravato (esketamine nasal spray), for use by adults in conjunction with an oral antidepressant for treatment-resistant depression as well as for depressive symptoms with major depressive disorder with acute suicidal ideation",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc generic esketamine dạng xịt mũi kèm điều kiện REMS nghiêm ngặt",
+   "title_en": "FDA approves first generic esketamine nasal spray with strict REMS program",
+   "summary_vi": "FDA đã phê duyệt thuốc generic đầu tiên của Spravato (esketamine xịt mũi) do Hikma Pharmaceuticals USA sản xuất, dùng phối hợp với thuốc chống trầm cảm đường uống cho người lớn bị trầm cảm kháng trị hoặc rối loạn trầm cảm nặng có ý tưởng tự sát cấp. Do nguy cơ an thần, phân ly, suy hô hấp và lạm dụng thuốc, sản phẩm chỉ được phân phối theo chương trình Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS). Thuốc bắt buộc phải được sử dụng dưới sự giám sát trực tiếp của nhân viên y tế và bệnh nhân phải được theo dõi ít nhất 2 giờ sau khi dùng.",
+   "summary_en": "The US FDA has approved the first generic equivalent of Spravato (esketamine nasal spray) from Hikma Pharmaceuticals USA, Inc., indicated alongside an oral antidepressant for adults with treatment-resistant depression or major depressive disorder with acute suicidal ideation. Due to significant risks of sedation, dissociation, respiratory depression, and abuse, the product is restricted under a shared REMS program. Administration must occur under direct healthcare provider supervision with a minimum 2-hour observation period.",
+   "key_points_vi": [
+    "Thuốc generic đầu tiên của Spravato (esketamine) được phê duyệt cho Hikma Pharmaceuticals USA.",
+    "Áp dụng chương trình REMS bắt buộc: chỉ được dùng dưới sự giám sát trực tiếp của nhân viên y tế và theo dõi tối thiểu 2 giờ sau xịt thuốc.",
+    "Nhãn thuốc mang cảnh báo hộp đen (boxed warning) về an thần, phân ly, suy hô hấp, nguy cơ lạm dụng và hành vi tự sát."
+   ],
+   "key_points_en": [
+    "First generic equivalent to Spravato (esketamine nasal spray) approved for Hikma Pharmaceuticals USA.",
+    "Restricted under a REMS requiring healthcare provider supervision and at least two hours of post-dose monitoring.",
+    "Carries a boxed warning for sedation, dissociation, respiratory depression, abuse/misuse, and suicidal thoughts/behaviors."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ebd021f35303",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "9c7efce6ed33",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals",
+   "title": "First Generic Drug Approvals",
+   "published": "2026-12-21",
+   "excerpt": "Each year, FDA’s Center for Drug Evaluation and Research (CDER) approves a wide range of new drug products. FDA provides the scientific and regulatory advice needed to bring safe, effective, high-quality generic alternatives to market, which in turn creates more affordable treatment options for pati",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA cập nhật danh sách các thuốc generic đầu tiên được phê duyệt trong năm 2026",
+   "title_en": "FDA First Generic Drug Approvals List Update",
+   "summary_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA cập nhật danh mục thuốc generic đầu tiên (first generics) được phê duyệt trong năm 2026. Danh sách gồm các hoạt chất quan trọng như amifampridine phosphate, upadacitinib ER, crisaborole và lutetium Lu-177 dotate. Thông tin này áp dụng cho các nhà sản xuất thuốc generic nộp hồ sơ ANDA.",
+   "summary_en": "FDA's CDER updated its 2026 list of first generic drug approvals. Approved first generics include amifampridine phosphate, upadacitinib ER, crisaborole, and lutetium Lu-177 dotate. This information is relevant to generic drug manufacturers filing ANDA submissions.",
+   "key_points_vi": [
+    "Amifampridine phosphate viên nén (Lupin) được duyệt ngày 30/10/2026 cho hội chứng Lambert-Eaton.",
+    "Upadacitinib ER viên nén (Aurobindo) được duyệt ngày 16/10/2026 cho viêm khớp dạng thấp.",
+    "Lutetium Lu-177 dotate tiêm (Lantheus) được duyệt ngày 21/09/2026 cho u thần kinh nội tiết đường tiêu hóa-tụy."
+   ],
+   "key_points_en": [
+    "Amifampridine phosphate tablet (Lupin) approved on 10/30/2026 for Lambert-Eaton myasthenic syndrome.",
+    "Upadacitinib ER tablet (Aurobindo) approved on 10/16/2026 for rheumatoid arthritis.",
+    "Lutetium Lu-177 dotate injection (Lantheus) approved on 09/21/2026 for GEP-NETs."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "9c7efce6ed33",
+   "is_primary": true
+  },
+  {
+   "id": "ad4cbbfb629c",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/how-drugs-are-developed-and-approved/over-counter-otc-nonprescription-drugs",
+   "title": "Over-the-Counter (OTC) | Nonprescription Drugs",
+   "published": "2026-12-21",
+   "excerpt": "Over-the-counter (OTC) drugs are developed under the OTC Monograph Process or through the New Drug Application (NDA) Process.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thuốc Không kê đơn (OTC) | Chương trình thí điểm ACCESS và Tổng quan quy định",
+   "title_en": "Over-the-Counter (OTC) | Nonprescription Drugs and ACCESS Pilot Program",
+   "summary_vi": "Văn bản này cung cấp tổng quan về quy định của FDA đối với các loại thuốc không kê đơn (OTC), bao gồm các hướng dẫn về quy trình phát triển thuốc, danh mục tài nguyên quy định và chương trình thí điểm mới ACCESS. Chương trình ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) do Văn phòng Thuốc không kê đơn của FDA khởi động nhằm cung cấp cơ hội trao đổi sớm cho nhà tài trợ trước khi bắt đầu các nghiên cứu tiêu dùng lớn. Tài liệu cũng nhắc đến Đạo luật CARES ban hành ngày 27/03/2020 giúp hiện đại hóa cách quản lý thuốc OTC và cải cách chuyên khảo OTC Monograph. Nội dung áp dụng cho các doanh nghiệp dược phẩm phát triển sản phẩm thuốc không kê đơn tại thị trường Hoa Kỳ qua hai con đường chính là Quy trình nộp đơn thuốc mới (NDA) và Quy trình chuyên khảo OTC Monograph. Trang thông tin đóng vai trò là cổng tra cứu các hướng dẫn, tài liệu lịch sử quy định, thông tin phí người dùng OMUFA và các chủ đề liên quan như kem chống nắng hay chất sát trùng.",
+   "summary_en": "This document provides an overview of FDA regulations for over-the-counter (OTC) drugs, including guidelines on drug development pathways, regulatory resource directories, and the new ACCESS pilot program. The ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) program launched by FDA's Office of Nonprescription Drugs provides structured opportunities for sponsors to discuss product development programs with FDA before major consumer studies begin. The text also mentions the CARES Act enacted on March 27, 2020, which modernizes how certain OTC drugs are regulated and reforms OTC monographs. The content applies to pharmaceutical companies developing nonprescription drug products in the U.S. market through two main pathways: the New Drug Application (NDA) process and the OTC monograph process. The page serves as a portal for accessing guidances, historical rulemaking information, OMUFA user fee details, and related topics such as sunscreens and topical antiseptics.",
+   "key_points_vi": [
+    "FDA giới thiệu chương trình thí điểm ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) nhằm hỗ trợ thảo luận sớm giữa nhà tài trợ và FDA trước các nghiên cứu tiêu dùng lớn đối với thuốc không kê đơn.",
+    "Thuốc không kê đơn tại Hoa Kỳ được phát triển thông qua hai con đường chính: Quy trình chuyên khảo thuốc OTC (OTC Monograph Process) hoặc Quy trình nộp đơn thuốc mới (NDA).",
+    "Đạo luật CARES ký ngày 27/03/2020 thiết lập các điều khoản quản lý và hiện đại hóa việc quản lý thuốc OTC, bao gồm hệ thống chuyên khảo OTC Monographs @ FDA.",
+    "Trang thông tin tổng hợp các tài nguyên quy định bao gồm lịch sử các quy định OTC, câu hỏi thường gặp cho doanh nghiệp nhỏ, và các thông báo trên Công báo Liên bang Federal Register.",
+    "Hệ thống hướng dẫn (Guidances) cho phép tìm kiếm các tài liệu liên quan bằng từ khóa 'nonprescription' hoặc 'over-the-counter'.",
+    "Chương trình Phí người dùng chuyên khảo OTC (OMUFA) hỗ trợ quá trình đánh giá hiệu quả và an toàn của các thành phần dược chất, với thông tin về tái phân bổ cho các năm tài chính 2026 - 2030.",
+    "Cung cấp các đường dẫn chuyên đề về thuốc chống nắng (sunscreen) và các sản phẩm thuốc sát trùng bôi ngoài da (topical antiseptic), bao gồm các cuộc họp và thư từ trao đổi với bên liên quan.",
+    "Yêu cầu nhãn thuốc tiêu chuẩn (OTC Drug Facts Label) bắt buộc đối với tất cả các sản phẩm thuốc không kê đơn để cung cấp thông tin quan trọng cho người tiêu dùng."
+   ],
+   "key_points_en": [
+    "FDA introduced the ACCESS (Advancing Consumer Choice Through Early, Efficient Sponsor Support) pilot program to provide early engagement and structured discussions between sponsors and FDA before major consumer studies begin for nonprescription drugs.",
+    "Nonprescription drugs in the U.S. are developed through two primary regulatory pathways: the OTC Monograph Process or the New Drug Application (NDA) Process.",
+    "The CARES Act signed on March 27, 2020, includes provisions governing and modernizing OTC drug regulation, including the establishment of the OTC Monographs @ FDA platform.",
+    "The page compiles regulatory resources including historical OTC rulemakings, small business assistance FAQs, and Federal Register notices.",
+    "A guidance search function allows stakeholders to find regulatory documents using terms such as 'nonprescription' and/or 'over-the-counter'.",
+    "The Over-the-Counter Monograph User Fees (OMUFA) program supports FDA's safety and efficacy reviews, featuring reauthorization details for fiscal years 2026 – 2030.",
+    "Dedicated sub-topic pages cover topical antiseptics and sunscreens, including stakeholder meetings and regulatory correspondence letters.",
+    "FDA enforces a mandatory standard OTC Drug Facts Label requirement displaying important drug information for all nonprescription drug products."
+   ],
+   "deadline": "2026-12-21",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "ad4cbbfb629c",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "3b8e81a8aa86",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/advancing-consumer-choice-through-early-efficient-sponsor-support-access-pilot-meeting-program",
+   "title": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+   "published": "2026-12-21",
+   "excerpt": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA triển khai chương trình thí điểm cuộc họp ACCESS hỗ trợ phát triển thuốc không kê đơn",
+   "title_en": "FDA ACCESS Pilot Meeting Program for Nonprescription Drug Development",
+   "summary_vi": "FDA thông báo triển khai chương trình thí điểm ACCESS nhằm hỗ trợ các đơn vị đăng ký trao đổi sớm với CDER về phát triển thuốc không kê đơn (OTC). Chương trình tập trung vào các sản phẩm yêu cầu nghiên cứu người tiêu dùng để chứng minh khả năng tự lựa chọn và sử dụng an toàn. Đơn vị tham gia được tiếp cận tối đa 3 cuộc họp chuyên sâu trước khi bắt đầu nghiên cứu người tiêu dùng.",
+   "summary_en": "FDA established the ACCESS Pilot Program to offer sponsors early, structured engagement with CDER on nonprescription drug development programs. The program is designed for products requiring consumer studies (such as label comprehension and self-selection) to support safe over-the-counter use. Selected sponsors may engage in up to three focused meetings before initiating consumer studies.",
+   "key_points_vi": [
+    "Hỗ trợ thiết kế nghiên cứu người tiêu dùng: đọc hiểu nhãn, tự lựa chọn, xác nhận yếu tố con người và nghiên cứu sử dụng thực tế.",
+    "Sponsor được tham gia tối đa 3 cuộc họp chuyên sâu trong vòng 12 tháng kể từ khi được chấp thuận.",
+    "Biên bản cuộc họp dự kiến được hoàn thành ngay trong ngày diễn ra cuộc họp khi có thể."
+   ],
+   "key_points_en": [
+    "Supports consumer study design: label comprehension, self-selection, human factors, and actual use studies.",
+    "Selected sponsors can participate in up to three focused meetings within 12 months of acceptance.",
+    "Meeting minutes are intended to be finalized on the same day as the meeting when possible."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "3b8e81a8aa86",
+   "is_primary": true
+  },
+  {
+   "id": "7d6a4884bf4b",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/frequently-asked-questions-advancing-consumer-choice-through-early-efficient-sponsor-support-access",
+   "title": "Frequently Asked Questions | Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+   "published": "2026-12-21",
+   "excerpt": "Frequently Asked Questions | ACCESS Pilot Meeting Program",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA giải đáp thắc mắc thường gặp về chương trình thí điểm cuộc họp ACCESS",
+   "title_en": "Frequently Asked Questions: FDA ACCESS Pilot Meeting Program",
+   "summary_vi": "Trang hỏi đáp của FDA cung cấp hướng dẫn chi tiết về vận hành chương trình thí điểm ACCESS cho thuốc OTC. Tài liệu giải thích thời gian tham gia, số lượng cuộc họp và bản chất pháp lý của các khuyến nghị từ FDA. Ý kiến tư vấn của FDA trong chương trình này mang tính chất không ràng buộc pháp lý và không đảm bảo phê duyệt hồ sơ sau này.",
+   "summary_en": "FDA released an FAQ answering procedural questions regarding the ACCESS Pilot Meeting Program for nonprescription drugs. It details program duration, the limit of three meetings within 12 months, and the non-binding nature of FDA advice. Participation or non-participation does not guarantee or preclude eventual regulatory marketing approval.",
+   "key_points_vi": [
+    "Ý kiến tư vấn của FDA không phải là quyết định quy định chính thức và không mang tính ràng buộc.",
+    "Các cuộc họp ACCESS phải diễn ra trước khi bắt đầu hoặc lặp lại các nghiên cứu người tiêu dùng.",
+    "Sau khi hoàn thành 3 cuộc họp ACCESS, đơn vị đăng ký có thể tiếp tục trao đổi qua kênh cuộc họp chính thức thông thường."
+   ],
+   "key_points_en": [
+    "Advice provided during ACCESS meetings is non-binding and does not constitute a regulatory decision.",
+    "ACCESS meetings are intended to occur before relevant consumer studies are initiated or repeated.",
+    "Following completion of ACCESS meetings, sponsors can seek additional input via formal meeting pathways."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "7d6a4884bf4b",
+   "is_primary": true
+  },
+  {
+   "id": "9211ffe44bac",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/engaging-stakeholders-bring-nonprescription-drug-products-market",
+   "title": "Engaging with Stakeholders to Bring Nonprescription Drug Products to Market",
+   "published": "2026-12-21",
+   "excerpt": "FDA is committed to working with stakeholders and drug developers to identify and develop safe and effective nonprescription drug products, including through the drug application process. Learn more.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Kế hoạch tham vấn các bên liên quan thúc đẩy đưa thuốc không kê đơn ra thị trường",
+   "title_en": "FDA Stakeholder Engagement Plan to Bring Nonprescription Drugs to Market",
+   "summary_vi": "FDA tổng hợp kế hoạch hành động nhằm tăng cường khả năng tiếp cận thuốc không kê đơn, bao gồm việc chuyển đổi từ thuốc kê đơn sang không kê đơn (Rx-to-OTC switch). Kế hoạch ghi nhận các mốc triển khai gồm lấy ý kiến công chúng, tổ chức hội thảo và khởi động chương trình thí điểm ACCESS vào tháng 12/2026. FDA cũng dự kiến ban hành dự thảo hướng dẫn về phát triển thuốc không kê đơn trong thời gian tới.",
+   "summary_en": "FDA outlined its stakeholder engagement plan to accelerate nonprescription drug development and prescription-to-nonprescription switches. Key milestones include requests for information, public meetings, and launching the ACCESS pilot program in December 2026. The Agency also plans to issue a draft guidance on nonprescription drug development.",
+   "key_points_vi": [
+    "Đã tổ chức các buổi làm việc công khai vào tháng 12/2025 (tiếp cận Epinephrine) và tháng 4/2026 (tiếp cận thuốc OTC).",
+    "Khởi động chương trình thí điểm hỗ trợ chuyển đổi thuốc kê đơn sang không kê đơn trong tháng 12/2026.",
+    "Sắp tới sẽ ban hành dự thảo hướng dẫn (draft guidance) về phát triển thuốc không kê đơn."
+   ],
+   "key_points_en": [
+    "Held public meetings in December 2025 (epinephrine access) and April 2026 (nonprescription drug access).",
+    "Launched a pilot program in December 2026 supporting prescription-to-nonprescription switches.",
+    "Plans to publish an upcoming draft guidance on nonprescription drug development."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "9211ffe44bac",
+   "is_primary": true
+  },
+  {
+   "id": "056b17d2f334",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program",
+   "title": "Accelerating Rare disease Cures (ARC) Program",
+   "published": "2026-12-21",
+   "excerpt": "CDER’s Accelerating Rare disease Cures (ARC) Program brings together CDER’s collective expertise and activities to provide strategic overview and coordination of CDER’s rare disease activities.",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA công bố Báo cáo thường niên 2026 của Chương trình ARC về thuốc hiếm",
+   "title_en": "FDA CDER Releases ARC Program 2026 Annual Report",
+   "summary_vi": "Chương trình Tăng tốc Điều trị Bệnh Hiếm (ARC) trực thuộc CDER phát hành Báo cáo thường niên năm 2026. Báo cáo ghi nhận tiến bộ về quy định, khoa học và điều phối các sáng kiến hỗ trợ phát triển thuốc điều trị bệnh hiếm. Chương trình ARC đóng vai trò điều phối chuyên môn giữa Văn phòng Thuốc mới (OND) và Văn phòng Khoa học Chuyển giao (OTS).",
+   "summary_en": "CDER's Accelerating Rare disease Cures (ARC) Program published its 2026 Annual Report. The report reviews scientific, regulatory, and operational progress in rare disease drug development. The ARC Program coordinates rare disease activities across CDER leadership, OND, and OTS.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "056b17d2f334",
+   "is_primary": true
+  },
+  {
+   "id": "be6be4d1a4aa",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-22T00:49:19+00:00",
+   "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials",
+   "title": "Informative Bayesian Methods in Pediatric Clinical Trials",
+   "published": "2026-12-21",
+   "excerpt": "This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs.",
+   "date_checked": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Dự thảo hướng dẫn FDA: Ứng dụng phương pháp Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa",
+   "title_en": "FDA Draft Guidance: Informative Bayesian Methods in Pediatric Clinical Trials",
+   "summary_vi": "FDA (CDER và CBER) ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi. Hướng dẫn tập trung vào việc tận dụng dữ liệu sẵn có từ quần thể tham chiếu (thường là người trưởng thành) thông qua suy diễn ngoại suy để giảm cỡ mẫu trẻ em cần thu nhận. Hạn chót nộp ý kiến góp ý cho dự thảo là ngày 22/02/2027.",
+   "summary_en": "FDA (CDER and CBER) issued a draft guidance providing recommendations on using informative Bayesian statistical methods in pediatric drug development. The document focuses on leveraging reference population data (typically adults) to support pediatric extrapolation, potentially reducing pediatric trial sample sizes while maintaining statistical rigor. Comments must be submitted by February 22, 2027.",
+   "key_points_vi": [
+    "Cung cấp khung xây dựng phân phối tiên nghiệm (priors) dựa trên dữ liệu từ người lớn để ngoại suy sang bệnh nhi.",
+    "Hỗ trợ tối ưu hóa thiết kế thử nghiệm và giảm thiểu số lượng bệnh nhi cần tuyển dụng vào các thử nghiệm lâm sàng.",
+    "Hướng dẫn xác định tiêu chí thành công về hiệu quả khi kết hợp các nguồn dữ liệu bên ngoài vào phân tích thử nghiệm lâm sàng."
+   ],
+   "key_points_en": [
+    "Provides frameworks for constructing informative priors using adult reference data to support pediatric extrapolation.",
+    "Aids in trial design optimization and potentially reduces the number of pediatric patients needed in clinical trials.",
+    "Establishes recommendations for efficacy success criteria when incorporating external data sources into pediatric trial analyses."
+   ],
+   "deadline": "2027-02-22",
+   "relevant": true,
+   "cluster_id": "be6be4d1a4aa",
+   "is_primary": true
+  },
   {
    "id": "bdc1be87bf46",
    "source_id": "federal-register",
@@ -3893,7 +4392,7 @@
    "importance": 1,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
    "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
@@ -4967,7 +5466,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5000,7 +5499,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5031,7 +5530,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5428,7 +5927,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5461,7 +5960,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5492,7 +5991,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5523,7 +6022,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5585,7 +6084,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5618,7 +6117,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -5651,7 +6150,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6611,7 +7110,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6638,7 +7137,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6665,7 +7164,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6692,7 +7191,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6758,7 +7257,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false
   },
   {
@@ -6819,7 +7318,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -6850,7 +7349,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -6881,7 +7380,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -6914,7 +7413,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -6945,7 +7444,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -6976,7 +7475,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -7007,7 +7506,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -7071,7 +7570,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -7104,7 +7603,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -7170,7 +7669,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "99b2484e8fca",
+   "cluster_id": "6571b5cc6803",
    "is_primary": false,
    "date_checked": true
   },
@@ -7862,8 +8361,8 @@
    "importance": 1,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "99b2484e8fca",
-   "is_primary": true,
+   "cluster_id": "6571b5cc6803",
+   "is_primary": false,
    "title_vi": "Thông tin báo chí về vi phạm quy định dược tại Traphaco",
    "title_en": "Press information on pharmaceutical regulatory violations at Traphaco",
    "summary_vi": "Tin báo chí đề cập đến các vấn đề vi phạm quy định và ảnh hưởng chất lượng thuốc liên quan đến công ty Traphaco ngày 2026-12-12.",
@@ -7908,6 +8407,72 @@
    "deadline": "",
    "relevant": true,
    "date_checked": true
+  },
+  {
+   "id": "6571b5cc6803",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-22T00:49:30+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEJJb21NTkpmNG9reUI5dUhkT2pMZ1ZiWHVjbkVTaHQ3YTl1OEZxWFVZTVhGQ3o5ZVZ6Yk5PcEp3WDlDMHdMQTdKbVdUOTF0dk9pZlVWRGI4Y2pQQkp4SHprOXd4THBXMmljM3BsUzNDWV9iY1dBdWNTeTA1TXFSb2NqcndqOENRa0ZUMjdwbEtlcEhSeVIyQ0hicmFpV05SU2FzWFlSOF8yZHFfdzY4Rg?oc=5",
+   "title": "Thanh tra Chính phủ: Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+   "published": "2026-12-11",
+   "excerpt": "Nguồn: https://vnexpress.net",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thanh tra Chính phủ: Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+   "title_en": "Government Inspectorate: Traphaco and 3 Pharma Companies Sold Drugs Above Declared Prices",
+   "summary_vi": "Thanh tra Chính phủ phát hiện Công ty Cổ phần Traphaco và 3 doanh nghiệp dược khác thực hiện bán thuốc với mức giá cao hơn giá đã kê khai. Thông tin được phản ánh qua báo chí dựa trên kết luận thanh tra.",
+   "summary_en": "The Government Inspectorate found that Traphaco and three other pharmaceutical companies sold medicines at prices exceeding their declared prices. The information was reported in the press based on inspection findings.",
+   "key_points_vi": [
+    "Phát hiện Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+    "Kết luận từ cơ quan Thanh tra Chính phủ"
+   ],
+   "key_points_en": [
+    "Traphaco and 3 pharmaceutical firms found selling drugs above declared prices",
+    "Findings issued by the Government Inspectorate"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6571b5cc6803",
+   "is_primary": true
+  },
+  {
+   "id": "f4d9d17f8c4d",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-22T00:49:30+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV2IwMXZFWmdIOHFNTkttLXQ5VG1ycWtSUmJXQ3J6UUNjNjhuTHZQaVFaTzFaelB0cWpvai1teFI1Q0dTWXBfZUM2VW51cnZocTFZMnpPQ3dONUFmNEwtWFRyS19UeXQ5V1diVzJ2QjJoUXpwZExuVWpuMk9FQllldnRQR1VuTDJVQXFoc3hHb2NaMkFNb1JYSmtxNVNmdHN1XzFrelZ4Um5iN2ZXVksxZ2h3WEpEcTNWWHVpbG9RMTJ0ZWd5V01hR1llTXUwWDN3MEYtSVlZWU50QXh6QUU3bngyNDdlcWZILW9zMg?oc=5",
+   "title": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm không phải nguyên liệu làm thuốc để sản xuất hơn 1.300 lô thuốc",
+   "published": "2026-12-11",
+   "excerpt": "Nguồn: https://tuoitre.vn",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm sản xuất hơn 1.300 lô thuốc",
+   "title_en": "Government Inspectorate: Traphaco Used Food Additives to Manufacture Over 1,300 Batches of Medicine",
+   "summary_vi": "Theo kết luận của Thanh tra Chính phủ, Traphaco đã sử dụng phụ gia thực phẩm không phải nguyên liệu làm thuốc để sản xuất hơn 1.300 lô thuốc. Vụ việc phản ánh vi phạm về nguồn gốc, tiêu chuẩn nguyên liệu trong sản xuất dược phẩm.",
+   "summary_en": "According to the Government Inspectorate, Traphaco used food additives that were not pharmaceutical-grade active or inactive ingredients to produce more than 1,300 batches of medicine. This highlights non-compliance regarding starting material standards in pharmaceutical manufacturing.",
+   "key_points_vi": [
+    "Sử dụng phụ gia thực phẩm thay cho nguyên liệu làm thuốc",
+    "Hơn 1.300 lô thuốc liên quan được sản xuất"
+   ],
+   "key_points_en": [
+    "Use of food additives instead of pharmaceutical-grade starting materials",
+    "Over 1,300 medicine batches were affected"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6571b5cc6803",
+   "is_primary": false
   },
   {
    "id": "378e4c06b967",
@@ -21215,25 +21780,6 @@
    "relevant": true
   },
   {
-   "id": "4c57c5ac59bb",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWOWRjQVVnRnVpcC1QTjBpOXU0X0x4WmdtRGZtWFdSY19YaXZrR1UtTzF5YmpGRVA3dGE0MVh6UG5ZbDg3Y0tKSTRlbHl0VkJZWFVrOXB1bVBRLWFYWkRBSVZsbFY2WVZfVXRSaEtWZUJqQQ?oc=5",
-   "title": "Interest and Working Groups - ECA Academy - GMP-Compliance.org",
-   "published": "2020-03-20",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "4c57c5ac59bb",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
    "id": "bada44c0a8e4",
    "source_id": "eca-gmp-news",
    "agency": "Tổng hợp",
@@ -21247,29 +21793,22 @@
    "status": "Không áp dụng",
    "importance": 1,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "bada44c0a8e4",
    "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "a608377fc134",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-14T00:09:27+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zb0JnbW1pNWVuV1ZmVkZFSlI1eG1OQ3hqX01xeE9JYUFldHhMQ210dHg1T0xBcU92UHl5WGlCUWM5UUplVFowdnBVNUdYREhWY1VucVBpZ1ZSVGU1bVNLNw?oc=5",
-   "title": "Equipment Qualification Forum",
-   "published": "2019-08-23",
-   "excerpt": "Nguồn: https://qualificationvalidation.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "a608377fc134",
-   "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Yêu cầu GMP về đánh giá năng lực nhà cung cấp",
+   "title_en": "GMP Requirements for Supplier Qualification",
+   "summary_vi": "Bài viết tổng hợp các yêu cầu thực hành tốt sản xuất thuốc (GMP) liên quan đến việc đánh giá và phê duyệt nhà cung ứng nguyên liệu, vật liệu. Áp dụng cho các cơ sở sản xuất dược phẩm trong quản lý chuỗi cung ứng.",
+   "summary_en": "Article summarizing Good Manufacturing Practice (GMP) requirements concerning supplier qualification and evaluation. Applicable to pharmaceutical manufacturers managing their supply chains.",
+   "key_points_vi": [
+    "Tổng hợp các yêu cầu GMP đối với quy trình đánh giá nhà cung cấp"
+   ],
+   "key_points_en": [
+    "Overview of GMP expectations for supplier qualification processes"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "9c5c89a37541",
@@ -21282,13 +21821,25 @@
    "published": "2019-06-19",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "9c5c89a37541",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn EU GMP Phần 1 cho thuốc thành phẩm",
+   "title_en": "EU GMP Guide Part 1 GMP for Medicinal Products",
+   "summary_vi": "Tài liệu và thông tin tham chiếu về EU GMP Guide Phần 1 quy định thực hành tốt sản xuất thuốc thành phẩm dùng cho người và thú y. Áp dụng cho các nhà sản xuất dược phẩm lưu hành tại thị trường châu Âu hoặc theo chuẩn EU-GMP.",
+   "summary_en": "Reference document and information regarding EU GMP Guide Part 1 covering medicinal products for human and veterinary use. Applicable to pharmaceutical manufacturers targeting EU markets or complying with EU-GMP.",
+   "key_points_vi": [
+    "Quy định nguyên tắc GMP cốt lõi cho sản xuất thuốc theo tiêu chuẩn EU"
+   ],
+   "key_points_en": [
+    "Core GMP principles and requirements for manufacturing medicinal products under EU standards"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "c51a2167ec1e",
@@ -21324,44 +21875,6 @@
    "date_checked": true
   },
   {
-   "id": "dbe9c16f835b",
-   "source_id": "dav",
-   "agency": "DAV",
-   "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-   "first_seen": "2026-12-13T16:31:04+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DUFBwNFBjUHA4M1V1eXM5UDNybXFURzBGWGgxWFQwajlURnV0RUlTeDQ4cE05RHVQZEJNYWtwNmRUUmRWNG14anFkbDAwd2o5dFNGc2R0c1VHZDg?oc=5",
-   "title": "Cục Quản lý Dược - Bộ Y tế",
-   "published": "2019-03-21",
-   "excerpt": "Nguồn: https://dichvucong.dav.gov.vn",
-   "category": "Tin khác",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "dbe9c16f835b",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
-   "id": "e2a755b2b400",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-13T16:31:09+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWF9sVGgxdjdPeGowTl9RdjFpU2VVR19abmVMbWJwR0EwTGVmRDRIY0w3ZkpNV3R6SktmSzNTSWV4amxWbWtVVEVnV3ZOVjM0NXZUTGQ4MHNuVFdzdnFWMGxscW5zUTROLXBqZjRsX1hITnlxTlFxTGlxcDlvR0pGNW9saTVZT05qUldyQlI3ZXVRSHRiQXhidXRGMGk2ZGludEE?oc=5",
-   "title": "GMP for Cannabis – what you need to know - Live Online Conference - GMP-Compliance.org",
-   "published": "2019-02-21",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
-   "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "e2a755b2b400",
-   "is_primary": true,
-   "date_checked": true
-  },
-  {
    "id": "70b1da6b898c",
    "source_id": "eca-gmp-news",
    "agency": "Tổng hợp",
@@ -21372,13 +21885,27 @@
    "published": "2019-01-01",
    "excerpt": "Nguồn: https://www.gmp-compliance.org",
    "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 1,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
+   "ai": true,
    "cluster_id": "70b1da6b898c",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "title_vi": "Hướng dẫn PIC/S về phân loại lỗi GMP",
+   "title_en": "PIC/S Guidance on Classification of GMP Deficiencies",
+   "summary_vi": "Hướng dẫn của PIC/S về việc phân loại các lỗi/tồn tại phát hiện trong quá trình thanh tra GMP (như lỗi nghiêm trọng, lỗi nặng, lỗi nhẹ). Tài liệu hỗ trợ thanh tra viên và các cơ sở sản xuất dược phẩm trong việc đánh giá mức độ vi phạm GMP đồng nhất.",
+   "summary_en": "PIC/S guidance on classifying deficiencies observed during GMP inspections (critical, major, minor). The document assists GMP inspectors and manufacturers in harmonizing deficiency classification and risk assessment.",
+   "key_points_vi": [
+    "Tiêu chí và khuôn khổ phân loại các lỗi GMP phát hiện khi thanh tra",
+    "Áp dụng cho thanh tra viên cơ quan quản lý thành viên PIC/S và cơ sở sản xuất"
+   ],
+   "key_points_en": [
+    "Criteria and framework for classifying GMP inspection findings",
+    "Applicable to PIC/S participating regulatory inspectors and manufacturers"
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "6453dc00a3f7",
