@@ -1,0 +1,62 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo (Warning Letter) đối với S.S.S. Company sau khi đợt thanh tra cơ sở sản xuất dược phẩm tại Atlanta từ ngày 22 đến 26 tháng 6 năm 2026 phát hiện nhiều vi phạm nghiêm trọng về Thực hành tốt sản xuất thuốc (CGMP). Phản hồi trước đó của công ty đối với mẫu cảnh báo Form FDA 483 chưa đáp ứng yêu cầu đầy đủ để khắc phục các tồn tại.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to S.S.S. Company following an inspection of its pharmaceutical manufacturing facility in Atlanta from June 22 to 26, 2026, which revealed significant violations of Current Good Manufacturing Practice (CGMP). The firm's previous response to the Form FDA 483 was deemed inadequate to address the deficiencies fully.",
+ "details_vi": [
+  "Công ty không tiến hành kiểm tra đầy đủ các thành phần nguyên liệu đầu vào, bao gồm ethanol và glycerin, trước khi sử dụng để sản xuất thuốc không kê đơn (OTC), mà chỉ dựa vào Giấy chứng nhận phân tích (COA) của nhà cung cấp mà không thiết lập độ tin cậy của các xét nghiệm đó.",
+  "Nguyên liệu ethanol được sử dụng mà không kiểm tra các giới hạn định lượng đối với tạp chất hữu cơ nguy hiểm như methanol, vốn có liên quan đến các vụ ngộ độc tử vong trên toàn cầu.",
+  "Glycerin được chấp nhận và sử dụng trong sản xuất thuốc OTC mà không thực hiện xét nghiệm định tính cụ thể đối với diethylene glycol (DEG) và ethylene glycol (EG) trước khi xuất xưởng và sử dụng.",
+  "Doanh nghiệp không điều tra triệt để các kết quả thử nghiệm độ ổn định ngoài thông số kỹ thuật (OOS), chẳng hạn như lỗi assay ở nhiều mốc thời gian nhưng quy cho hiện tượng bay hơi mẫu từ lọ mà không có căn cứ khoa học vững chắc.",
+  "Hệ thống nước của nhà máy ghi nhận sự hiện diện lặp đi lặp lại của vi sinh vật Ralstonia pickettii (vi khuẩn gram âm tạo màng sinh học) và vượt giới hạn hành động từ tháng 7 năm 2024 đến tháng 5 năm 2026 nhưng không được điều tra hoặc khắc phục triệt để.",
+  "Đơn vị chất lượng (Quality Unit) thiếu sự kiểm soát đầy đủ đối với các hoạt động sản xuất thuốc OTC, không thiết lập quy trình văn bản phù hợp cho kiểm soát sản xuất và quy trình, cũng như thiếu cơ chế kiểm soát phòng thí nghiệm thích hợp."
+ ],
+ "details_en": [
+  "The firm failed to adequately test incoming components, including ethanol and glycerin, used in manufacturing over-the-counter (OTC) drug products, relying instead on suppliers' certificates of analysis (COAs) without establishing the reliability of those tests.",
+  "Ethyl alcohol was accepted and used without determining appropriate quantitative limits for hazardous organic impurities such as methanol, which has been linked to lethal poisoning incidents worldwide.",
+  "Glycerin was accepted and used in manufacturing OTC drugs without specific identity testing for diethylene glycol (DEG) and ethylene glycol (EG) prior to release and use.",
+  "The firm failed to thoroughly investigate out-of-specification (OOS) stability results, such as assay failures across multiple time points, improperly attributing them to sample evaporation from the bottle without sufficient scientific justification.",
+  "The facility's water system repeatedly recovered Ralstonia pickettii (a Gram-negative, biofilm-forming organism) and exceeded action limits from July 2024 through May 2026 without adequate root cause investigation, trending, or corrective action.",
+  "The Quality Unit lacked adequate control over OTC drug manufacturing operations, failing to ensure proper written procedures for production and process controls as well as adequate laboratory control mechanisms."
+ ],
+ "affected_vi": "S.S.S. Company (International), các cơ sở sản xuất thuốc không kê đơn (OTC), các sản phẩm chứa nguyên liệu có nguy cơ cao như ethanol và glycerin đang lưu hành trong hạn sử dụng.",
+ "affected_en": "S.S.S. Company (International), over-the-counter (OTC) drug manufacturing operations, and drug products containing high-risk components such as ethanol and glycerin within expiry.",
+ "timeline": [
+  {
+   "date": "2024-07",
+   "event_vi": "Bắt đầu ghi nhận các đợt nhiễm vi sinh vật Ralstonia pickettii trong hệ thống nước của nhà máy.",
+   "event_en": "Microbiological recoveries of Ralstonia pickettii in the facility's water system began to be identified."
+  },
+  {
+   "date": "2026-06-22",
+   "event_vi": "FDA bắt đầu tiến hành đợt thanh tra cơ sở sản xuất của S.S.S. Company tại Atlanta.",
+   "event_en": "FDA initiated an inspection of S.S.S. Company's manufacturing facility in Atlanta."
+  },
+  {
+   "date": "2026-06-26",
+   "event_vi": "Kết thúc đợt thanh tra cơ sở sản xuất của FDA.",
+   "event_en": "The FDA inspection of the manufacturing facility concluded."
+  },
+  {
+   "date": "2026-07-13",
+   "event_vi": "S.S.S. Company nộp văn bản phản hồi đối với biên bản thanh tra Form FDA 483.",
+   "event_en": "S.S.S. Company submitted its response to the Form FDA 483 inspection observations."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter) gửi S.S.S. Company.",
+   "event_en": "FDA formally issued a Warning Letter to S.S.S. Company."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất dược phẩm tại Việt Nam cần rà soát chặt chẽ quy trình kiểm tra nguyên liệu đầu vào đối với các dung môi có nguy cơ cao như glycerin, propylene glycol, ethanol để phòng ngừa ô nhiễm DEG/EG và methanol.",
+  "Cần đảm bảo việc thẩm định nhà cung cấp và xác thực COA định kỳ phải được thực hiện độc lập, kèm theo yêu cầu bắt buộc thử nghiệm định tính ít nhất một chỉ tiêu cho mỗi lô nguyên liệu nhập khẩu.",
+  "Hệ thống quản lý chất lượng và các đơn vị kiểm nghiệm cần thắt chặt quy trình điều tra kết quả OOS, OOL và kiểm soát vi sinh đối với hệ thống nước phục vụ sản xuất.",
+  "Cơ quan quản lý (như Cục Quản lý Dược - DAV) thường xuyên tham chiếu các cảnh báo CGMP và thư cảnh báo của FDA để siết chặt việc thẩm định hồ sơ đăng ký thuốc và đánh giá nhà sản xuất nước ngoài."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical manufacturers must strictly review incoming raw material testing procedures for high-risk solvents such as glycerin, propylene glycol, and ethanol to prevent DEG/EG and methanol contamination.",
+  "Supplier qualification and periodic COA validation must be conducted independently, accompanied by a mandatory requirement to perform at least one specific identity test for each incoming component lot.",
+  "Quality management systems and testing laboratories must tighten procedures for investigating OOS, OOL results and microbiological control for facility water systems.",
+  "Regulatory authorities (such as DAV) frequently reference FDA CGMP warning letters to tighten the evaluation of drug registration dossiers and inspections of foreign manufacturers."
+ ],
+ "source_excerpt": "Delivery Method: VIA UNITED PARCEL SERVICE WITH RETURN RECEIPT REQUESTED VIA ELECTRONIC MAIL READ/DELIVERY RECEIPT REQUESTED Reference #: 320-27-31 Product: Drugs Over-the-Counter Drugs Recipient: Recipient Name Mr. Nathan McFee Recipient Title Chief Executive Officer (CEO) S.S.S. Company - International 71 University Ave S.W. Atlanta , GA 30315 United States Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 10, 2026 WARNING LETTER Reference number: 320-27-31 To Mr. Nathan McFee: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) inspection of your facility and provides you an opportunity to address them. Promptly address any violations described herein without delay, including ensuring that appropriate resources are allocated to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. FDA Inspection Violations were observed and documented during an inspection of your drug manufacturing facility, S.S.S. Company (International), FDA Establishment Identifier (FEI) 1012915, at 71 University Ave S.W., Atlanta, from June 22 to 26, 2026. This inspection was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor-quality drugs. This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211). Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. 351(a)(2)(B). We reviewed your July 13, 2026, response to our Form FDA 483 in detail. Violations of the Federal Food, Drug, and Cosmetic Act The following are violations identified during our inspection and review. As a reminder, this is not an all-inclusive list of violations at your facility. 1. …"
+}

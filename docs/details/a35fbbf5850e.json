@@ -1,0 +1,47 @@
+{
+ "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo đối với trang web www.tramotabs.com do vi phạm các quy định liên quan đến việc phân phối thuốc mới chưa được phê duyệt và thuốc giả mạo trên internet. Cơ quan chức năng phát hiện trang web này chào bán các sản phẩm thuốc giảm đau opioid không rõ nguồn gốc và không tuân thủ các quy định về kê đơn cho người tiêu dùng tại Mỹ.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to the website www.tramotabs.com for violating regulations regarding the distribution of unapproved new drugs and misbranded products over the internet. Regulatory authorities found that the website offered unapproved and non-compliant opioid pain relief products to U.S. consumers without proper prescriptions.",
+ "details_vi": [
+  "FDA đã tiến hành rà soát trang web www.tramotabs.com vào ngày 13/11/2026 và xác định các vi phạm nghiêm trọng liên quan đến Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm Liên bang (FD&C Act).",
+  "Trang web này đã chào bán các sản phẩm chứa hoạt chất tapentadol với tên thương mại là \"tapentadol\" và \"Tydol 100\", cùng các sản phẩm chứa tramadol dưới tên \"tramadol 50 mg\" và \"OL-TRAM TABLETS 50mg\".",
+  "Các sản phẩm này bị coi là thuốc mới chưa được phê duyệt theo mục 505(a) của FD&C Act vì không có đơn đăng ký thuốc nào được FDA phê duyệt cho các phiên bản cụ thể được chào bán trên trang web.",
+  "Những sản phẩm này mang cảnh báo hộp đen (black box warning) bắt buộc của FDA do rủi ro nghiêm trọng về lạm dụng, nghiện ngập, suy hô hấp đe dọa tính mạng, hội chứng cai thuốc ở trẻ sơ sinh và nguy cơ tử vong khi dùng chung với rượu hoặc thuốc ức chế hệ thần kinh trung ương.",
+  "Trang web vi phạm quy định về thuốc giả mạo (misbranded drugs) theo mục 502(f)(1) vì nhãn mác không cung cấp đầy đủ hướng dẫn sử dụng an toàn cho người dùng thông thường đối với thuốc kê đơn.",
+  "Trang web vi phạm mục 503(b)(1) của FD&C Act khi phân phối thuốc kê đơn mà không yêu cầu đơn thuốc từ một hành nghề y tế có giấy phép hợp pháp.",
+  "FDA yêu cầu cơ sở này lập tức ngừng việc chào bán các loại thuốc chưa được phê duyệt và giả mạo cho người tiêu dùng Mỹ, đồng thời gửi phản hồi bằng văn bản qua email trong vòng 15 ngày làm việc kể từ khi nhận được thư."
+ ],
+ "details_en": [
+  "The FDA conducted a review of the website www.tramotabs.com on November 13, 2026, and identified significant violations of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+  "The website offered products containing tapentadol marketed as \"tapentadol\" and \"Tydol 100\", and tramadol products marketed as \"tramadol 50 mg\" and \"OL-TRAM TABLETS 50mg\".",
+  "These products are considered unapproved new drugs under section 505(a) of the FD&C Act because there are no FDA-approved drug applications in effect for the specific versions offered on the website.",
+  "These products bear FDA-required boxed warnings due to serious risks including abuse, addiction, life-threatening respiratory depression, neonatal opioid withdrawal syndrome, and death when taken with alcohol or other central nervous system depressants.",
+  "The website violated misbranded drug provisions under section 502(f)(1) because their labeling fails to bear adequate directions for safe use by a layperson for prescription drugs.",
+  "The website violated section 503(b)(1) of the FD&C Act by dispensing prescription drugs without requiring a prescription from a licensed health care practitioner.",
+  "The FDA requested that the website immediately cease offering unapproved and misbranded drugs for sale to U.S. consumers and submit a written response via email within 15 business days of receiving the letter."
+ ],
+ "affected_vi": "Trang web kinh doanh dược phẩm trực tuyến www.tramotabs.com, các nhà điều hành trang web, cùng người tiêu dùng tại Mỹ có nguy cơ tiếp cận các sản phẩm opioid chưa được kiểm duyệt an toàn và hiệu quả.",
+ "affected_en": "Online pharmacy website www.tramotabs.com, its operators, and U.S. consumers at risk of accessing opioid products lacking safety and efficacy oversight.",
+ "timeline": [
+  {
+   "date": "2026-11-13",
+   "event_vi": "FDA tiến hành rà soát trang web www.tramotabs.com và phát hiện các vi phạm.",
+   "event_en": "The FDA conducted a review of the website www.tramotabs.com and identified violations."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "Cơ quan CDER của FDA ban hành thư cảnh báo (Warning Letter) với số tham chiếu MARCS-CMS 741633.",
+   "event_en": "The FDA's CDER issued a Warning Letter with reference number MARCS-CMS 741633."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi chặt chẽ các cảnh báo của FDA đối với việc phân phối thuốc qua internet, đặc biệt là các hoạt chất kiểm soát đặc biệt như opioid (tramadol, tapentadol).",
+  "Đảm bảo các sản phẩm lưu hành trên thị trường phải tuân thủ nghiêm ngặt quy định về đăng ký thuốc mới và yêu cầu kê đơn hợp pháp.",
+  "Lưu ý các tiêu chí về nhãn mác và cảnh báo hộp đen (black box warning) đối với thuốc giảm đau có nguy cơ lạm dụng cao khi rà soát hồ sơ tuân thủ."
+ ],
+ "implications_en": [
+  "Monitor FDA warnings closely regarding internet drug distribution, particularly for controlled active substances such as opioids (tramadol, tapentadol).",
+  "Ensure commercial products strictly comply with new drug application requirements and legal prescription mandates.",
+  "Take note of labeling criteria and black box warning requirements for high-abuse-risk analgesics during compliance reviews."
+ ],
+ "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Tramotabs / www.tramotabs.com United States www.name.com/contact-domain-whois/tramotabs.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741633 To TRAMOTABS: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.tramotabs.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.tramotabs.com introduces into interstate commerce unapproved and misbranded opioids. Opioid addiction and abuse have created an immense public health crisis, and the death toll is staggering. Given the severity of the opioid epidemic, the easy availability of opioids via the Internet poses significant risks to U.S. consumers. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same assurances of safety and effectiveness as those drugs subject to FDA oversight. Drugs that have circumvented regulatory safeguards may be contaminated, counterfeit, contain varying amounts of active ingredients, or contain different ingredients altogether. Accordingly, FDA requests that www.tramotabs.com cease offering any unapproved and misbranded drugs for sale to U.S. consumers. This is critical to shielding the American public from harm. FDA Review Violations were identified and documented during a review of your website, www.tramotabs.com, on November 13, 2026. This review was conducted as part of FDA’s public health responsibility to protect the public from unsafe, ineffective, and poor-quality drugs. Violations of the Federal Food, Drug, and Cosmetic Act On your website at internet address www.tramotabs.com, you introduce into interstate commerce …"
+}

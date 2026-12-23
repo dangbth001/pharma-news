@@ -1,0 +1,65 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã thông báo về mức phí Đạo luật Phí Người dùng Thuốc theo toa (PDUFA) cho các năm tài chính, đồng thời cập nhật quy trình thanh toán tập trung và loại bỏ hình thức thanh toán bằng giấy. Các khoản phí này đóng vai trò quan trọng trong việc tài trợ cho quá trình đánh giá và phê duyệt thuốc và sinh phẩm của FDA.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) has announced the Prescription Drug User Fee Act (PDUFA) fee rates for fiscal years, alongside updates to a centralized payment process and the elimination of paper-based payments. These user fees play a critical role in funding the FDA's drug and biological product review and approval process.",
+ "details_vi": [
+  "FDA đã thông báo lịch trình và mức phí PDUFA áp dụng cho năm tài chính (FY) 2026 và 2027 đối với các hồ sơ đăng ký thuốc và phí chương trình sản phẩm.",
+  "Đối với hồ sơ đăng ký thuốc (Application) yêu cầu dữ liệu lâm sàng, mức phí là 4.682.003 USD cho FY 2026 và 4.600.753 USD cho FY 2027; hồ sơ không yêu cầu dữ liệu lâm sàng có mức phí lần lượt là 2.341.002 USD và 2.300.376 USD.",
+  "Phí chương trình sản phẩm (Program fee) hàng năm được ấn định ở mức 442.213 USD cho FY 2026 và giảm xuống 416.857 USD cho FY 2027, áp dụng cho mỗi sản phẩm thuốc theo toa được phê duyệt.",
+  "Hóa đơn phí chương trình bổ sung (Clean-up Program Fee invoices) cho FY 2026 đã được gửi qua email vào ngày 21 tháng 12 năm 2026 và hạn chót thanh toán là ngày 21 tháng 1 năm 2027.",
+  "Thực hiện theo Sắc lệnh Hành pháp 14247 của Tổng thống Mỹ, FDA chính thức dừng nhận thanh toán bằng giấy từ ngày 1 tháng 10 năm 2025; các khoản thanh toán bắt buộc phải thực hiện qua hình thức điện tử bằng đồng USD từ ngân hàng Mỹ.",
+  "Hộp thư điện tử trung tâm mới được chỉ định để xử lý mọi thông tin liên lạc về phí người dùng là FDAUserFees@fda.hhs.gov, thay thế cho các kênh cũ."
+ ],
+ "details_en": [
+  "The FDA announced the PDUFA schedule and fee rates applicable for fiscal years (FY) 2026 and 2027 for human drug applications and product program fees.",
+  "For human drug applications requiring clinical data, the fee is $4,682,003 for FY 2026 and $4,600,753 for FY 2027; applications not requiring clinical data are assessed $2,341,002 and $2,300,376 respectively.",
+  "Annual prescription drug program fees are set at $442,213 for FY 2026 and $416,857 for FY 2027, assessed for each approved prescription drug product.",
+  "FY 2026 Clean-Up Program Fee invoices were emailed on December 21, 2026, with full payment due by January 21, 2027.",
+  "In accordance with the President’s Executive Order 14247, the FDA no longer accepts paper-based payments starting October 1, 2025; all payments must be made electronically in U.S. currency drawn on a U.S. bank.",
+  "A new centralized email inbox, FDAUserFees@fda.hhs.gov, has been established for all future user fee communications, replacing legacy channels."
+ ],
+ "affected_vi": "Các công ty dược phẩm và nhà tài trợ nộp hồ sơ thuốc mới (NDA), hồ sơ sinh phẩm (BLA) hoặc duy trì sản phẩm thuốc theo toa được phê duyệt tại thị trường Hoa Kỳ chịu tác động trực tiếp của các quy định về biểu phí và phương thức thanh toán mới này.",
+ "affected_en": "Pharmaceutical companies and sponsors submitting new drug applications (NDAs), biologics license applications (BLAs), or maintaining approved prescription drug products in the U.S. market are directly impacted by these fee schedules and new payment methods.",
+ "timeline": [
+  {
+   "date": "2025-10-01",
+   "event_vi": "FDA chính thức ngừng chấp nhận hình thức thanh toán bằng giấy.",
+   "event_en": "FDA officially stopped accepting paper-based payments."
+  },
+  {
+   "date": "2026-07-30",
+   "event_vi": "Công bố mức phí PDUFA cho năm tài chính 2027 trên Công báo Liên bang (Federal Register).",
+   "event_en": "Publication of FY 2027 PDUFA fee rates in the Federal Register."
+  },
+  {
+   "date": "2026-08-18",
+   "event_vi": "Phát hành hóa đơn phí chương trình PDUFA năm tài chính 2027 qua email.",
+   "event_en": "FY 2027 PDUFA program fee invoices were emailed."
+  },
+  {
+   "date": "2026-10-01",
+   "event_vi": "Hạn chót thanh toán hóa đơn phí chương trình PDUFA năm tài chính 2027.",
+   "event_en": "Full payment due date for FY 2027 PDUFA program fee invoices."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "Phát hành hóa đơn phí chương trình bổ sung (Clean-Up) năm tài chính 2026 qua email.",
+   "event_en": "FY 2026 Clean-Up Program Fee invoices were emailed."
+  },
+  {
+   "date": "2027-01-21",
+   "event_vi": "Hạn chót thanh toán hóa đơn phí chương trình bổ sung năm tài chính 2026.",
+   "event_en": "Full payment due date for FY 2026 clean-up invoice."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp Việt Nam có sản phẩm nộp hồ sơ NDA/BLA tại Mỹ cần cập nhật chính xác biểu phí PDUFA mới nhất cho các năm tài chính 2026 và 2027.",
+  "Tuyệt đối loại bỏ các hình thức thanh toán thủ công bằng giấy, chuyển đổi sang chuyển khoản ngân hàng điện tử (wire transfer), thẻ tín dụng hoặc séc điện tử (ACH) qua cổng thanh toán của FDA.",
+  "Cập nhật thông tin liên hệ mới (FDAUserFees@fda.hhs.gov) vào hệ thống tài chính và quy định để tránh thất lạc thông báo hóa đơn phí."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies submitting NDAs/BLAs to the U.S. must accurately update the latest PDUFA fee schedules for fiscal years 2026 and 2027.",
+  "Completely eliminate manual paper-based payment methods and transition to electronic wire transfers, credit cards, or electronic checks (ACH) via the FDA payment portal.",
+  "Update the new contact email (FDAUserFees@fda.hhs.gov) in financial and regulatory tracking systems to prevent missing invoice notifications."
+ ],
+ "source_excerpt": "Latest News: The FY 2026 Clean-Up Program Fee invoices were emailed on Monday, December 21, 2026. Full payment of the FY 2026 clean-up invoice is due January 21, 2027 . If you have not received your invoice by Monday, December 28, 2026, but believe you should have received one, please contact the PDUFA User Fee staff at FDAUserFees@fda.hhs.gov . The FY 2027 PDUFA program fee invoices were emailed on August 18, 2026. Full payment of the invoice is due on October 1, 2026. If you do not receive your invoice by August 21, 2026, please contact the PDUFA User Fee staff at FDAUserFees@fda.hhs.gov . The fiscal year (FY) 2027 PDUFA fee rates were published in the Federal Register (FR) on July 30, 2026. For more information regarding the FY 2027 fee rates, please see the available FR notice . The FDA User Fee program has transitioned to a new centralized email inbox: FDAUserFees@fda.hhs.gov . Please update your records and use this email address for future user fee communications. In accordance with the President’s Executive Order 14247- Modernizing Payments to and from America’s Bank Account, FDA will no longer be accepting paper-based payments beginning October 1, 2025. Payments made to FDA must be made in U.S. currency drawn on a U.S. bank by electronic check, credit card, or wire transfer. The preferred method of payment is online using electronic check (Automated Clearing House (ACH) also known as eCheck) or credit card (Discover, VISA, MasterCard, American Express). FY 2026 and FY 2027 User Fee Rates Fee Category Fee Rates for FY 2026 Fee Rates for FY 2027 Application - - Requiring clinical data $4,682,003 $4,600,753 Not requiring clinical data $2,341,002 $2,300,376 Program $442,213 $416,857 Background and Legislation The Prescription Drug User Fee Act (PDUFA) was created by Congress in 1992 and authorizes FDA to collect user fees from persons that submit certain human drug applications for review or that are named in approved applications as the sponsor of certain prescription drug products. Since the passage of PDUFA, user fees have played an important role in expediting the drug review and approval process. PDUFA must be reauthorized every five years, and was renewed in 1997 ( PDUFA II ), 2002 ( PDUFA III ), 2007 ( PDUFA IV ), and 2012 ( PDUFA V ), 2017 ( PDUFA VI ), and 2022 ( PDUFA VII ). On September 30, 2022, the President signed into law the FDA User Fee Reauthorization Act of 2022, which includes the reauthorization of PDUFA through September 2027. …"
+}

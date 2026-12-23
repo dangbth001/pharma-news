@@ -1,5 +1,972 @@
 [
  {
+  "id": "e87eeefcaf88",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T04:55:53+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFliVUxHZEx2Wm5zWVR0NVU1V1l0T3FjczVfSjMwTUxfWGtYUVNWMHRjRDc3aXV3ZWZXdjl5b1ZkeXhTX1RZUDRUMDVpZk8zMGwxNjN1MXVNalp4cG1FbUo5T2JrTDkxNGhmTGJVaXNGX0FZb3QyZGpkOHJaaGdDWkFBVm0tZVVZbEhOaEtOc1d1TFdIQXpudHgwajlyM2k4Nkd6Rk14d0F5aGVWcG5ndzhLLTRlQQ?oc=5",
+  "title": "Vì sao 122 sản phẩm mỹ phẩm của Cosmetic Garden Việt Nam bị thu hồi?",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thegioitiepthi.danviet.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 122 sản phẩm mỹ phẩm của Cosmetic Garden Việt Nam",
+  "title_en": "Recall of 122 Cosmetic Products from Cosmetic Garden Vietnam",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi 122 sản phẩm mỹ phẩm do Cosmetic Garden Việt Nam sản xuất. Thông tin này nhằm cảnh báo các đơn vị phân phối và người tiêu dùng về việc dừng lưu thông các sản phẩm liên quan.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall of 122 cosmetic products manufactured by Cosmetic Garden Vietnam. This notification aims to warn distributors and consumers to stop the circulation of these products.",
+  "key_points_vi": [
+   "Thu hồi 122 sản phẩm mỹ phẩm",
+   "Đơn vị bị thu hồi: Cosmetic Garden Việt Nam"
+  ],
+  "key_points_en": [
+   "Recall of 122 cosmetic products",
+   "Manufacturer involved: Cosmetic Garden Vietnam"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "22d972e0abe9",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T04:55:53+00:00",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2NiN0Rpa0hxSGxvRGg4ai1YWXR6ZzUyQUYzYk0zWFdIa1ktTnc3WnBWRHRWVEExcEFmeU4yQlEycDh1elR5U3VqUVg0Y1hZWUdSVVdmZWRVN1k2OGRIdzFWUElzRWplY2kta0RnWlFLM0k3MU1DcWxVTUNtNlpETm83Y3hobk9pU1JGR3JNdnNlQU1MbmpNVw?oc=5",
+  "title": "Bộ Y tế thu hồi toàn quốc 3 loại kem dưỡng trắng da, trị nám",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://znews.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Bộ Y tế thu hồi toàn quốc 3 loại kem dưỡng trắng da, trị nám",
+  "title_en": "Ministry of Health Recalls 3 Skin Whitening and Melasma Treatment Creams Nationwide",
+  "summary_vi": "Cục Quản lý Dược, Bộ Y tế ban hành lệnh thu hồi toàn quốc đối với 3 loại kem dưỡng trắng da và trị nám. Quyết định này được đưa ra để đảm bảo an toàn cho người sử dụng.",
+  "summary_en": "The Drug Administration of Vietnam, Ministry of Health, has issued a nationwide recall for 3 types of skin whitening and melasma treatment creams. This decision was made to ensure user safety.",
+  "key_points_vi": [
+   "Thu hồi 3 loại kem dưỡng da",
+   "Phạm vi: Toàn quốc"
+  ],
+  "key_points_en": [
+   "Recall of 3 types of skincare creams",
+   "Scope: Nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "bd930c284f6b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T04:55:53+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWo4NElPaG1sRTlJbmtGUko4eTVPSHcxM2N3Q0pZcUk5M0NWRzlFaU9VRl9nLTVmSnFScEZaeVREVS1lN25qcGVrb2didVNrcVplYkY4LV9oWXBQa1pOTjFYZ01vZ29rVG41WnBWeDZUNXRRTndJZnFhbkxscENEdzBDZjJVTnA1c29LQnZ5Qmd4ZW1lQ1pIWjVmUVdqOE9Pck1DaGlITDRqc0tvR3JoVUdFSGw1UmVTQlcxS1c3R0pnWGdia29UQmFn?oc=5",
+  "title": "Thu hồi, tiêu hủy toàn quốc 2 lô dầu xả sản xuất tại Việt Nam, người tiêu dùng cần kiểm tra ngay",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://nguoiquansat.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi và tiêu hủy toàn quốc 2 lô dầu xả sản xuất tại Việt Nam",
+  "title_en": "Nationwide Recall and Destruction of 2 Lots of Hair Conditioner Manufactured in Vietnam",
+  "summary_vi": "Cơ quan quản lý yêu cầu thu hồi và tiêu hủy toàn quốc 2 lô dầu xả sản xuất trong nước do vi phạm tiêu chuẩn. Người tiêu dùng được khuyến cáo kiểm tra sản phẩm trước khi sử dụng.",
+  "summary_en": "Regulatory authorities have ordered the nationwide recall and destruction of 2 lots of locally manufactured hair conditioner due to non-compliance with standards. Consumers are advised to check their products before use.",
+  "key_points_vi": [
+   "Thu hồi và tiêu hủy 2 lô dầu xả",
+   "Sản xuất tại Việt Nam"
+  ],
+  "key_points_en": [
+   "Recall and destruction of 2 batches of hair conditioner",
+   "Manufactured in Vietnam"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "6369fd72b675",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/drugs/guidances-drugs/guidance-recap-podcast-pharmacokinetics-patients-impaired-hepatic-function-study-design-data",
+  "title": "Guidance Recap Podcast | Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage",
+  "published": "2026-12-22",
+  "excerpt": "Guidance Recap Podcast | Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage",
+  "date_checked": true,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Hướng dẫn mới này được ban hành nhằm cập nhật các tiêu chuẩn và tiến bộ khoa học trong việc đánh giá dược động học của thuốc ở bệnh nhân suy giảm chức năng gan, thay thế cho phiên bản hướng dẫn cũ đã ban hành năm 2003. Chức năng gan bị suy giảm có thể làm thay đổi sự hấp thu, phân bố, gắn kết protein, chuyển hóa và thải trừ thuốc, dẫn đến thay đổi dược động học hoặc dược lực học. Do đó, việc đặc tả tác động này từ sớm trong quá trình phát triển thuốc giúp đưa ra khuyến nghị liều dùng chính xác và tăng cường đưa bệnh nhân suy giảm chức năng gan vào thử nghiệm lâm sàng.",
+   "background_en": "This new guidance was issued to update scientific standards and advancements in assessing drug pharmacokinetics in patients with hepatic impairment, replacing the previous guidance version published in 2003. Impaired liver function can alter drug absorption, distribution, protein binding, metabolism, and excretion, resulting in changes to pharmacokinetics or pharmacodynamics. Therefore, characterizing this impact early in drug development helps establish accurate dosage recommendations and facilitates the inclusion of patients with hepatic impairment in clinical trials.",
+   "details_vi": [
+    "Văn bản quy định các trường hợp cần thực hiện nghiên cứu dược động học chuyên biệt ở bệnh nhân suy giảm chức năng gan: khi sự chuyển hóa hoặc bài tiết qua gan chiếm trên 30% quá trình thải trừ thuốc mẹ hoặc chất chuyển hóa có hoạt tính (thay đổi từ mức 20% trong bản 2003).",
+    "Nghiên cứu cũng được khuyến nghị khi những thay đổi nhỏ về nồng độ thuốc dẫn đến khác biệt lớn về hiệu quả hoặc an toàn, khi con đường thải trừ chưa được xác định rõ, hoặc khi thuốc dùng để điều trị bệnh gan hoặc có khả năng được sử dụng ở bệnh nhân suy gan.",
+    "Về phân loại mức độ suy giảm gan, bản dự thảo bổ sung tiêu chí NCI (Nhóm làm việc về rối loạn chức năng cơ quan của Viện Ung thư Quốc gia) cho bệnh nhân ung thư, ngoại trừ bệnh nhân ung thư gan mật.",
+    "Hệ thống phân loại Child-Pugh vẫn tiếp tục được duy trì là phương pháp được khuyến nghị đối với các đối tượng bị xơ gan và các chỉ định khác.",
+    "Phần thiết kế nghiên cứu rút gọn (reduced study designs) đã bị loại bỏ khỏi cấu trúc hướng dẫn, thay vào đó là các nguyên tắc thiết kế chung áp dụng cho mọi loại suy giảm gan.",
+    "Phân tích dược động học quần thể (PopPK) thu thập từ thử nghiệm lâm sàng có thể được chấp nhận là đủ để đánh giá nếu dữ liệu và số lượng đối tượng có mức độ suy giảm khác nhau được thể hiện đầy đủ.",
+    "Bản hướng dẫn năm 2003 chính thức bị rút bỏ và không còn hiệu lực sử dụng để xây dựng các khuyến nghị liên quan."
+   ],
+   "details_en": [
+    "The guidance outlines instances where a dedicated pharmacokinetic study in patients with hepatic impairment is recommended: when hepatic metabolism or excretion accounts for more than 30 percent of parent drug or active metabolite elimination, updated from 20 percent in the 2003 version.",
+    "A study is also recommended when small changes in drug concentrations lead to clinically significant differences in safety or effectiveness, when elimination pathways are not adequately characterized, or when the drug treats liver disease or is likely used in hepatic impairment patients.",
+    "Regarding hepatic impairment classification, the draft guidance adds the NCI (National Cancer Institute Organ Dysfunction Working Group) criteria for cancer patients, except for those with hepatobiliary cancer.",
+    "The Child-Pugh classification system remains the recommended method for subjects with cirrhosis and all other indications.",
+    "The separate section on reduced study designs has been removed, replacing it with general study design considerations for all categories of hepatic impairment.",
+    "Population pharmacokinetic (PopPK) analyses from clinical trials may be sufficient to characterize the impact if pharmacokinetic data and subjects with varying degrees of impairment are adequately represented.",
+    "The 2003 final guidance is officially withdrawn and should no longer be used to derive recommendations."
+   ],
+   "affected_vi": "Doanh nghiệp dược phẩm, nhà phát triển thuốc và các đơn vị thực hiện thử nghiệm lâm sàng, hồ sơ đăng ký thuốc mới (NDA/BLA) có thành phần chuyển hóa hoặc thải trừ qua gan.",
+   "affected_en": "Pharmaceutical companies, drug developers, clinical trial sponsors, and new drug application (NDA/BLA) filings involving drugs metabolized or eliminated via the liver.",
+   "timeline": [
+    {
+     "date": "2003",
+     "event_vi": "Phiên bản hướng dẫn cũ chính thức được ban hành (nay đã bị bãi bỏ)",
+     "event_en": "Previous guidance version officially published (now withdrawn)"
+    },
+    {
+     "date": "2026-12-01",
+     "event_vi": "Mốc thời gian khuyến nghị nộp ý kiến đóng góp cho bản dự thảo để FDA kịp xem xét trước khi làm bản chính thức",
+     "event_en": "Recommended deadline for submitting public comments on the draft to ensure FDA consideration before final guidance work"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp có thuốc đang phát triển cần rà soát lại tỷ lệ chuyển hóa/thải trừ qua gan để xem có chạm ngưỡng mới trên 30% hay không.",
+    "Cần cập nhật tiêu chí phân loại suy giảm chức năng gan trên bệnh nhân ung thư theo tiêu chuẩn NCI thay vì chỉ dựa vào Child-Pugh.",
+    "Xem xét tích hợp phân tích dược động học quần thể (PopPK) từ sớm để giảm thiểu nhu cầu làm nghiên cứu chuyên biệt nếu dữ liệu đạt yêu cầu.",
+    "Theo dõi sát sao các cập nhật tiếp theo của FDA đối với văn bản này khi chuyển từ giai đoạn dự thảo sang chính thức."
+   ],
+   "implications_en": [
+    "Drug developers with pipeline products should review hepatic metabolism or elimination percentages to check against the new >30% threshold.",
+    "Update hepatic impairment classification criteria for cancer patients using NCI standards instead of relying solely on Child-Pugh.",
+    "Consider integrating population pharmacokinetic (PopPK) analyses early to potentially minimize the need for dedicated studies if data criteria are met.",
+    "Closely monitor future FDA updates as this draft guidance progresses toward finalization."
+   ],
+   "source_excerpt": "Podcast Thank you for joining us for another episode of the Guidance Recap Podcast. The Guidance Recap Podcast provides highlights for FDA guidance documents straight from the authors. My name is Kylie Haskins, and I am the host. In today’s episode, I am excited to be talking with Martina Sahre, Regulatory Scientific Reviewer in the Office of Clinical Pharmacology, which is within the Office of Translational Sciences at CDER. She will be sharing some thoughts with us on the newly published draft guidance titled, “Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage.” Welcome, Dr. Sahre! Thank you for speaking with us today. For listeners less familiar with this topic, why is it important to study the effect of hepatic impairment in drug development? The liver is involved in drug elimination through various pathways, chief among them metabolism and biliary excretion. When liver disease is present, these metabolic and excretory pathways can be affected. Liver disease can also affect drug absorption, distribution, protein binding, and systemic circulation. Therefore, hepatic impairment can result in changes in a drug's pharmacokinetics or pharmacodynamics or both. As a result, patients with hepatic impairment may need different dosage recommendations or additional safety monitoring. In some cases the drug may not be recommended at all for use in patients with hepatic impairment. Following from what I just said, characterizing the impact of hepatic impairment during clinical drug development is important to be able to provide these recommendations for use when the drug is ready to be approved. Further, when these assessments are done early in drug development, it can also facilitate the inclusion of patients with Hepatic impairment in clinical trials, which will improve the applicability of clinical trial findings and help identify ways to manage potential risks. How has FDA’s approach to evaluating hepatic impairment evolved from the previous version of the guidance published in 2003? The guidance includes updated recommendations on when to conduct a pharmacokinetic study in patients with hepatic impairment, how the degree of hepatic impairment is classified in patients with cancer, and it removed the stand-alone “reduced study design” category. We have also updated the considerations for derivation of dosage recommendations. The newly published draft guidance also describes how population …"
+  },
+  "title_vi": "Tóm tắt Podcast Hướng dẫn | Dược động học ở bệnh nhân suy giảm chức năng gan: Thiết kế nghiên cứu, phân tích dữ liệu và ảnh hưởng đến liều lượng",
+  "title_en": "Guidance Recap Podcast | Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage",
+  "summary_vi": "Văn bản này trình bày tóm tắt bản dự thảo hướng dẫn mới của FDA về dược động học ở bệnh nhân suy giảm chức năng gan thông qua nội dung phỏng vấn chuyên gia. Mục đích của hướng dẫn là cung cấp các khuyến nghị cập nhật về thời điểm thực hiện nghiên cứu dược động học, phân loại mức độ suy giảm chức năng gan ở bệnh nhân ung thư, và loại bỏ danh mục thiết kế nghiên cứu rút gọn. Bản dự thảo này thay thế cho bản hướng dẫn năm 2003 vốn đã chính thức bị rút gọn và bãi bỏ. FDA khuyến khích các bên liên quan gửi ý kiến đóng góp cho dự thảo, với mốc thời gian ưu tiên trước ngày 01/12/2026. Hướng dẫn áp dụng cho việc phát triển thuốc lâm sàng nhằm đưa ra khuyến nghị liều dùng hoặc giám sát an toàn phù hợp.",
+  "summary_en": "This document provides a summary of FDA's newly published draft guidance on pharmacokinetics in patients with impaired hepatic function through an expert podcast interview. The guidance aims to offer updated recommendations on when to conduct pharmacokinetic studies, how to classify hepatic impairment in cancer patients, and removes the standalone reduced study design category. This draft replaces and withdraws the previous 2003 final guidance. FDA welcomes public feedback on the draft guidance, encouraging comments to be submitted by December 1, 2026. It applies to clinical drug development to establish appropriate dosage recommendations or safety monitoring.",
+  "key_points_vi": [
+   "Cập nhật ngưỡng thực hiện nghiên cứu chuyên biệt: Khuyến nghị thực hiện nghiên cứu khi quá trình chuyển hóa hoặc thải trừ qua gan chiếm hơn 30% quá trình loại bỏ thuốc mẹ hoặc chất chuyển hóa có hoạt tính, thay đổi từ mức 20% trước đây.",
+   "Đồng bộ hóa tiêu chuẩn: Ngưỡng mới hiện tương thích với các khuyến nghị trong hướng dẫn cuối cùng về suy giảm chức năng thận.",
+   "Tiêu chí phân loại cho bệnh nhân ung thư: Bổ sung tiêu chí của Nhóm làm việc về rối loạn chức năng cơ quan Viện Ung thư Quốc gia (NCI) làm tùy chọn phân loại cho bệnh nhân ung thư, trừ bệnh nhân ung thư gan mật.",
+   "Duy trì tiêu chí Child-Pugh: Hệ thống phân loại Child-Pugh vẫn là phương pháp được khuyến nghị đối với tất cả các chỉ định khác và đối với bệnh nhân xơ gan.",
+   "Loại bỏ thiết kế nghiên cứu rút gọn: Bản dự thảo loại bỏ phần thiết kế nghiên cứu rút gọn riêng biệt và áp dụng các cân nhắc thiết kế chung cho mọi mức độ suy giảm.",
+   "Sử dụng phân tích dược động học quần thể (PopPK): Phân tích PopPK từ các thử nghiệm lâm sàng có thể đủ để đặc tả tác động của suy giảm chức năng gan nếu đối tượng được đại diện đầy đủ.",
+   "Rút bỏ hướng dẫn cũ: Bản dự thảo này chính thức rút bỏ hướng dẫn năm 2003 và không còn được sử dụng để xây dựng khuyến nghị.",
+   "Thời hạn góp ý công khai: FDA khuyến khích gửi ý kiến đóng góp trước ngày 01/12/2026 để được xem xét trước khi soạn thảo văn bản chính thức."
+  ],
+  "key_points_en": [
+   "Updated dedicated study threshold: A study is recommended when hepatic metabolism or excretion accounts for more than 30 percent of parent drug or active metabolite elimination, updated from the previous 20 percent threshold.",
+   "Standard harmonization: The current threshold is now consistent with recommendations in the final guidance on pharmacokinetics in patients with impaired renal function.",
+   "Classification criteria for cancer patients: Added the National Cancer Institute Organ Dysfunction Working Group (NCI) criteria as an option to classify hepatic impairment in cancer patients, except those with hepatobiliary cancer.",
+   "Retention of Child-Pugh criteria: The Child-Pugh classification system remains the recommended method for all other indications and subjects with cirrhosis.",
+   "Removal of reduced study designs: The draft removes the separate section on reduced study designs and presents general considerations for all categories of impairment.",
+   "Use of population pharmacokinetics: Population PK analyses from clinical trials may be sufficient to characterize hepatic impairment impact if subjects with varying degrees of impairment are adequately represented.",
+   "Withdrawal of legacy guidance: The 2003 final guidance is withdrawn with the publication of this draft and should no longer be used.",
+   "Public comment timeline: FDA encourages public feedback to be submitted by December 1, 2026, to ensure consideration before working on the final guidance."
+  ],
+  "deadline": "2026-12-01",
+  "relevant": true,
+  "detailed": true,
+  "cluster_id": "6369fd72b675",
+  "is_primary": true
+ },
+ {
+  "id": "43888d44220b",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
+  "title": "FDA Pediatric Safety Communications",
+  "published": "2026-12-22",
+  "excerpt": "Table depicting FDA's pediatric product safety communications",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thông báo an toàn sản phẩm nhi khoa của FDA",
+  "title_en": "FDA Pediatric Safety Communications",
+  "summary_vi": "FDA cập nhật bảng danh sách các cảnh báo an toàn mới liên quan đến sản phẩm nhi khoa, bao gồm thiết bị y tế, thực phẩm và dược phẩm. Các thông tin này cung cấp các báo cáo thu hồi và hướng dẫn sử dụng cập nhật cho khách hàng.",
+  "summary_en": "The FDA has updated its table of recent safety communications concerning pediatric products, including medical devices, food, and drugs. These notices provide information on recalls and updated usage instructions for affected customers.",
+  "key_points_vi": [
+   "Cập nhật cảnh báo an toàn sản phẩm nhi khoa",
+   "Bao gồm thiết bị y tế, thực phẩm và thuốc"
+  ],
+  "key_points_en": [
+   "Updated pediatric safety communications",
+   "Covers medical devices, food, and drugs"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA duy trì một bảng dữ liệu trực tuyến tập hợp các thông tin cảnh báo an toàn, thu hồi và thông báo y tế công cộng mới nhất liên quan đến các sản phẩm dành cho trẻ em. Nguồn dữ liệu này giúp theo dõi các xu hướng an toàn liên quan đến dược phẩm, sinh phẩm, thiết bị y tế, thực phẩm và các sản phẩm quản lý khác.",
+   "background_en": "The FDA maintains an online searchable table compiling the latest safety communications, recalls, and public health alerts relevant to children. This resource helps monitor emerging safety trends related to drugs, biologics, medical devices, foods, and other regulated products.",
+   "details_vi": [
+    "Trang dữ liệu cập nhật liên tục các thông báo an toàn, thu hồi sản phẩm và thư gửi khách hàng từ nhiều nhà sản xuất khác nhau.",
+    "Bảng thông tin bao gồm các sự cố an toàn thuốc, thiết bị y tế, thực phẩm và thực phẩm bổ sung dành cho trẻ em từ cuối năm 2025 đến tháng 12 năm 2026.",
+    "Các cảnh báo thuốc đáng chú ý bao gồm cuộc điều tra nguy cơ ung thư máu liên quan đến liệu pháp gen Zolgensma vào tháng 11 năm 2026.",
+    "Cảnh báo về việc thu hồi viên nén cetirizine hydrochloride USP 5 mg do nguy cơ nhiễm chéo ranitidine vào tháng 7 năm 2026.",
+    "Cảnh báo rủi ro biến chứng thần kinh từ thuốc gây mê toàn diện liên quan đến biến thể di truyền ở bệnh nhân gốc Venezuela vào tháng 7 năm 2026.",
+    "Thu hồi thuốc bôi ngoài da MG217 Multi-Symptom Treatment Cream & Skin Protectant Eczema Cream vào tháng 5 năm 2026 do ô nhiễm vi sinh.",
+    "Cảnh báo nguy cơ ung thư máu mới với việc sử dụng Tazverik (tazemetostat) vào tháng 5 năm 2026, dẫn đến việc nhà tài trợ tự nguyện rút sản phẩm khỏi thị trường.",
+    "Nhiều cảnh báo và thông tin thu hồi thiết bị y tế cũng được ghi nhận như máy bơm insulin Tandem Mobi, hệ thống đo đường huyết, và các bộ dây thở dùng trong nhi khoa."
+   ],
+   "details_en": [
+    "The data page continuously updates safety communications, product recalls, and customer notification letters from various manufacturers.",
+    "The tracking table covers safety issues involving drugs, medical devices, foods, and dietary supplements for children spanning from late 2025 through December 2026.",
+    "Notable drug safety updates include an FDA investigation in November 2026 regarding the serious risk of malignancy linked to Zolgensma gene therapy.",
+    "A voluntary nationwide recall of cetirizine hydrochloride tablets USP 5 mg was reported in July 2026 due to potential cross-contamination with ranitidine.",
+    "An alert was issued in July 2026 regarding neurologic complications from general anesthesia linked to a genetic variant in patients of maternal Venezuelan ancestry.",
+    "MG217 Multi-Symptom Treatment Cream & Skin Protectant Eczema Cream was recalled in May 2026 due to microbial contamination.",
+    "In May 2026, FDA alerted providers and patients about an increased risk of new blood cancers with Tazverik (tazemetostat) use, prompting the sponsor to voluntarily withdraw the product.",
+    "Numerous medical device safety actions and recalls are also listed, including updates on Tandem Mobi insulin pumps, blood glucose meters, and pediatric breathing circuits."
+   ],
+   "affected_vi": "Doναh nghiệp dược phẩm, nhà sản xuất thiết bị y tế, nhà sản xuất thực phẩm, cơ sở phân phối và bệnh nhân nhi khoa chịu tác động trực tiếp từ các cảnh báo thu hồi và hướng dẫn an toàn này.",
+   "affected_en": "Pharmaceutical companies, medical device manufacturers, food producers, distributors, and pediatric patients are directly affected by these safety communications and recall notices.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "event_vi": "Cập nhật các thông báo thu hồi và cảnh báo an toàn mới cho thiết bị y tế như Smart Sock và hệ thống Allura/Azurion.",
+     "event_en": "Updated safety communications and recalls for medical devices such as Smart Sock and Allura/Azurion systems."
+    },
+    {
+     "date": "2026-11-06",
+     "event_vi": "FDA điều tra nguy cơ nghiêm trọng về bệnh ác tính liên quan đến liệu pháp gen Zolgensma.",
+     "event_en": "FDA investigates serious risk of malignancy linked to Zolgensma gene therapy."
+    },
+    {
+     "date": "2026-05-11",
+     "event_vi": "FDA cảnh báo nguy cơ ung thư máu mới khi sử dụng Tazverik (tazemetostat).",
+     "event_en": "FDA alerts about increased risk of new blood cancers with Tazverik (tazemetostat) use."
+    },
+    {
+     "date": "2026-07-20",
+     "event_vi": "Thu hồi viên nén cetirizine hydrochloride USP 5mg do nhiễm chéo ranitidine.",
+     "event_en": "Recall of cetirizine hydrochloride tablets USP 5mg due to ranitidine cross contamination."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận đăng ký và đảm bảo chất lượng cần theo dõi sát các cảnh báo an toàn thuốc và thiết bị y tế từ FDA để cập nhật kịp thời hồ sơ tại Việt Nam.",
+    "Rà soát các sản phẩm có chứa hoạt chất tương tự (như tazemetostat, cetirizine) để đánh giá nguy cơ tiềm ẩn về chất lượng hoặc an toàn.",
+    "Cập nhật các thông tin an toàn nhi khoa nhằm hỗ trợ công tác quản lý rủi ro và đánh giá tỷ lệ lợi ích/nguy cơ cho thuốc nhập khẩu."
+   ],
+   "implications_en": [
+    "Regulatory affairs and quality assurance teams should closely monitor FDA drug and medical device safety communications to update local dossiers accordingly.",
+    "Review products containing similar active ingredients (such as tazemetostat, cetirizine) to assess potential quality or safety risks.",
+    "Update pediatric safety data to support risk management activities and benefit-risk assessments for imported pharmaceutical products."
+   ],
+   "source_excerpt": "The FDA monitors the safety of the products we regulate. When new or concerning trends about a product’s safety are identified, the FDA shares this information in online safety communications, recalls, public health alerts, press releases and other communication channels. The searchable table below shows a list of recent safety communications that are relevant to children. For a more complete listing of all safety communications, recalls, public health alerts and press releases, see the resources links below. Date Product(s) New Safety Issue or Update Announcement Product Type December 21, 2026 Select batches of T8340 Smart Sock New FDA reports that Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock Medical Devices December 21, 2026 Certain Allura and Azurion systems New FDA reports that Philips Medical Systems Nederland BV (Philips) has issued a letter to affected customers recommending certain Allura and Azurion systems have updated use instructions Medical Devices December 21, 2026 Certain 22mm Smoothbore Breathing Systems Update FDA reports that Intersurgical, Ltd. has issued an Urgent Medical Device Recall letter to affected customers recommending certain Smoothbore Breathing Systems be removed from where they are used or sold Medical Devices December 7, 2026 Cereal brand names: Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter New FDA reports that Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of certain cereal products due to a potential choking hazard Human Foods November 25, 2026 Tandem Mobi Insulin Pumps with Interoperable Technology New FDA reports that Tandem Diabetes has issued a letter to affected customers recommending certain insulin pumps identified for replacement be removed from where they are used or sold. Tandem Diabetes also issued a separate letter providing updated use instructions for all other Tandem Mobi Insulin Pumps with Interoperable Technology Medical Devices November 6, 2026 Zolgensma New FDA investigates serious risk of malignancy linked to Zolgensma gene therapy Drugs November 3, 2026 Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars New FDA advises consumers not to buy or serve Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars Human Foods October 30, 2026 StatStrip Glucose Hospital Meter Systems New FDA reports a hospital glucose …"
+  },
+  "cluster_id": "43888d44220b",
+  "is_primary": true
+ },
+ {
+  "id": "348100dd485a",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/industry/fda-user-fee-programs/prescription-drug-user-fee-amendments",
+  "title": "Prescription Drug User Fee Amendments",
+  "published": "2026-12-22",
+  "excerpt": "The Prescription Drug User Fee Act (PDUFA) was created by Congress in 1992 and authorizes FDA to collect fees from companies that produce certain human drug and biological products. Since the passage of PDUFA, user fees have played an important role in expediting the drug approval process.",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cập nhật phí người dùng thuốc kê đơn (PDUFA)",
+  "title_en": "Prescription Drug User Fee Amendments (PDUFA) Updates",
+  "summary_vi": "FDA thông báo về việc phát hành hóa đơn phí chương trình PDUFA năm tài chính 2026 và 2027. Văn bản cũng nhấn mạnh việc chuyển đổi sang phương thức thanh toán điện tử thay cho thanh toán bằng giấy.",
+  "summary_en": "The FDA provides updates on the issuance of PDUFA program fee invoices for fiscal years 2026 and 2027. The notice emphasizes the transition to electronic payment methods, replacing paper-based payments.",
+  "key_points_vi": [
+   "Hạn thanh toán hóa đơn phí PDUFA 2026: 21/01/2027",
+   "FDA không còn chấp nhận thanh toán bằng giấy",
+   "Phí chương trình tài chính 2027: 416.857 USD"
+  ],
+  "key_points_en": [
+   "PDUFA 2026 invoice due date: 2027-01-21",
+   "FDA no longer accepts paper-based payments",
+   "FY 2027 program fee: 416,857 USD"
+  ],
+  "deadline": "2027-01-21",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã thông báo về mức phí Đạo luật Phí Người dùng Thuốc theo toa (PDUFA) cho các năm tài chính, đồng thời cập nhật quy trình thanh toán tập trung và loại bỏ hình thức thanh toán bằng giấy. Các khoản phí này đóng vai trò quan trọng trong việc tài trợ cho quá trình đánh giá và phê duyệt thuốc và sinh phẩm của FDA.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) has announced the Prescription Drug User Fee Act (PDUFA) fee rates for fiscal years, alongside updates to a centralized payment process and the elimination of paper-based payments. These user fees play a critical role in funding the FDA's drug and biological product review and approval process.",
+   "details_vi": [
+    "FDA đã thông báo lịch trình và mức phí PDUFA áp dụng cho năm tài chính (FY) 2026 và 2027 đối với các hồ sơ đăng ký thuốc và phí chương trình sản phẩm.",
+    "Đối với hồ sơ đăng ký thuốc (Application) yêu cầu dữ liệu lâm sàng, mức phí là 4.682.003 USD cho FY 2026 và 4.600.753 USD cho FY 2027; hồ sơ không yêu cầu dữ liệu lâm sàng có mức phí lần lượt là 2.341.002 USD và 2.300.376 USD.",
+    "Phí chương trình sản phẩm (Program fee) hàng năm được ấn định ở mức 442.213 USD cho FY 2026 và giảm xuống 416.857 USD cho FY 2027, áp dụng cho mỗi sản phẩm thuốc theo toa được phê duyệt.",
+    "Hóa đơn phí chương trình bổ sung (Clean-up Program Fee invoices) cho FY 2026 đã được gửi qua email vào ngày 21 tháng 12 năm 2026 và hạn chót thanh toán là ngày 21 tháng 1 năm 2027.",
+    "Thực hiện theo Sắc lệnh Hành pháp 14247 của Tổng thống Mỹ, FDA chính thức dừng nhận thanh toán bằng giấy từ ngày 1 tháng 10 năm 2025; các khoản thanh toán bắt buộc phải thực hiện qua hình thức điện tử bằng đồng USD từ ngân hàng Mỹ.",
+    "Hộp thư điện tử trung tâm mới được chỉ định để xử lý mọi thông tin liên lạc về phí người dùng là FDAUserFees@fda.hhs.gov, thay thế cho các kênh cũ."
+   ],
+   "details_en": [
+    "The FDA announced the PDUFA schedule and fee rates applicable for fiscal years (FY) 2026 and 2027 for human drug applications and product program fees.",
+    "For human drug applications requiring clinical data, the fee is $4,682,003 for FY 2026 and $4,600,753 for FY 2027; applications not requiring clinical data are assessed $2,341,002 and $2,300,376 respectively.",
+    "Annual prescription drug program fees are set at $442,213 for FY 2026 and $416,857 for FY 2027, assessed for each approved prescription drug product.",
+    "FY 2026 Clean-Up Program Fee invoices were emailed on December 21, 2026, with full payment due by January 21, 2027.",
+    "In accordance with the President’s Executive Order 14247, the FDA no longer accepts paper-based payments starting October 1, 2025; all payments must be made electronically in U.S. currency drawn on a U.S. bank.",
+    "A new centralized email inbox, FDAUserFees@fda.hhs.gov, has been established for all future user fee communications, replacing legacy channels."
+   ],
+   "affected_vi": "Các công ty dược phẩm và nhà tài trợ nộp hồ sơ thuốc mới (NDA), hồ sơ sinh phẩm (BLA) hoặc duy trì sản phẩm thuốc theo toa được phê duyệt tại thị trường Hoa Kỳ chịu tác động trực tiếp của các quy định về biểu phí và phương thức thanh toán mới này.",
+   "affected_en": "Pharmaceutical companies and sponsors submitting new drug applications (NDAs), biologics license applications (BLAs), or maintaining approved prescription drug products in the U.S. market are directly impacted by these fee schedules and new payment methods.",
+   "timeline": [
+    {
+     "date": "2025-10-01",
+     "event_vi": "FDA chính thức ngừng chấp nhận hình thức thanh toán bằng giấy.",
+     "event_en": "FDA officially stopped accepting paper-based payments."
+    },
+    {
+     "date": "2026-07-30",
+     "event_vi": "Công bố mức phí PDUFA cho năm tài chính 2027 trên Công báo Liên bang (Federal Register).",
+     "event_en": "Publication of FY 2027 PDUFA fee rates in the Federal Register."
+    },
+    {
+     "date": "2026-08-18",
+     "event_vi": "Phát hành hóa đơn phí chương trình PDUFA năm tài chính 2027 qua email.",
+     "event_en": "FY 2027 PDUFA program fee invoices were emailed."
+    },
+    {
+     "date": "2026-10-01",
+     "event_vi": "Hạn chót thanh toán hóa đơn phí chương trình PDUFA năm tài chính 2027.",
+     "event_en": "Full payment due date for FY 2027 PDUFA program fee invoices."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "Phát hành hóa đơn phí chương trình bổ sung (Clean-Up) năm tài chính 2026 qua email.",
+     "event_en": "FY 2026 Clean-Up Program Fee invoices were emailed."
+    },
+    {
+     "date": "2027-01-21",
+     "event_vi": "Hạn chót thanh toán hóa đơn phí chương trình bổ sung năm tài chính 2026.",
+     "event_en": "Full payment due date for FY 2026 clean-up invoice."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp Việt Nam có sản phẩm nộp hồ sơ NDA/BLA tại Mỹ cần cập nhật chính xác biểu phí PDUFA mới nhất cho các năm tài chính 2026 và 2027.",
+    "Tuyệt đối loại bỏ các hình thức thanh toán thủ công bằng giấy, chuyển đổi sang chuyển khoản ngân hàng điện tử (wire transfer), thẻ tín dụng hoặc séc điện tử (ACH) qua cổng thanh toán của FDA.",
+    "Cập nhật thông tin liên hệ mới (FDAUserFees@fda.hhs.gov) vào hệ thống tài chính và quy định để tránh thất lạc thông báo hóa đơn phí."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical companies submitting NDAs/BLAs to the U.S. must accurately update the latest PDUFA fee schedules for fiscal years 2026 and 2027.",
+    "Completely eliminate manual paper-based payment methods and transition to electronic wire transfers, credit cards, or electronic checks (ACH) via the FDA payment portal.",
+    "Update the new contact email (FDAUserFees@fda.hhs.gov) in financial and regulatory tracking systems to prevent missing invoice notifications."
+   ],
+   "source_excerpt": "Latest News: The FY 2026 Clean-Up Program Fee invoices were emailed on Monday, December 21, 2026. Full payment of the FY 2026 clean-up invoice is due January 21, 2027 . If you have not received your invoice by Monday, December 28, 2026, but believe you should have received one, please contact the PDUFA User Fee staff at FDAUserFees@fda.hhs.gov . The FY 2027 PDUFA program fee invoices were emailed on August 18, 2026. Full payment of the invoice is due on October 1, 2026. If you do not receive your invoice by August 21, 2026, please contact the PDUFA User Fee staff at FDAUserFees@fda.hhs.gov . The fiscal year (FY) 2027 PDUFA fee rates were published in the Federal Register (FR) on July 30, 2026. For more information regarding the FY 2027 fee rates, please see the available FR notice . The FDA User Fee program has transitioned to a new centralized email inbox: FDAUserFees@fda.hhs.gov . Please update your records and use this email address for future user fee communications. In accordance with the President’s Executive Order 14247- Modernizing Payments to and from America’s Bank Account, FDA will no longer be accepting paper-based payments beginning October 1, 2025. Payments made to FDA must be made in U.S. currency drawn on a U.S. bank by electronic check, credit card, or wire transfer. The preferred method of payment is online using electronic check (Automated Clearing House (ACH) also known as eCheck) or credit card (Discover, VISA, MasterCard, American Express). FY 2026 and FY 2027 User Fee Rates Fee Category Fee Rates for FY 2026 Fee Rates for FY 2027 Application - - Requiring clinical data $4,682,003 $4,600,753 Not requiring clinical data $2,341,002 $2,300,376 Program $442,213 $416,857 Background and Legislation The Prescription Drug User Fee Act (PDUFA) was created by Congress in 1992 and authorizes FDA to collect user fees from persons that submit certain human drug applications for review or that are named in approved applications as the sponsor of certain prescription drug products. Since the passage of PDUFA, user fees have played an important role in expediting the drug review and approval process. PDUFA must be reauthorized every five years, and was renewed in 1997 ( PDUFA II ), 2002 ( PDUFA III ), 2007 ( PDUFA IV ), and 2012 ( PDUFA V ), 2017 ( PDUFA VI ), and 2022 ( PDUFA VII ). On September 30, 2022, the President signed into law the FDA User Fee Reauthorization Act of 2022, which includes the reauthorization of PDUFA through September 2027. …"
+  },
+  "cluster_id": "348100dd485a",
+  "is_primary": true
+ },
+ {
+  "id": "08dc17964d44",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sss-company-738500-international",
+  "title": "S.S.S. Company - 738500 - International",
+  "published": "2026-12-22",
+  "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo (Warning Letter) gửi S.S.S. Company về vi phạm GMP",
+  "title_en": "Warning Letter to S.S.S. Company regarding CGMP violations",
+  "summary_vi": "FDA đã gửi thư cảnh báo cho S.S.S. Company sau khi thanh tra phát hiện vi phạm nghiêm trọng về thực hành tốt sản xuất thuốc (CGMP). Các vi phạm bao gồm việc thiếu kiểm tra thành phần nguyên liệu như ethanol và glycerin.",
+  "summary_en": "The FDA issued a warning letter to S.S.S. Company following an inspection that identified significant violations of Current Good Manufacturing Practice (CGMP). Violations included failure to test components such as ethanol and glycerin.",
+  "key_points_vi": [
+   "Vi phạm 21 CFR 211.84(a) về kiểm tra nguyên liệu",
+   "Thiếu kiểm tra tạp chất methanol trong ethanol",
+   "Thiếu kiểm tra định tính glycerin"
+  ],
+  "key_points_en": [
+   "Violation of 21 CFR 211.84(a) regarding component testing",
+   "Lack of methanol impurity testing in ethanol",
+   "Lack of specific identity testing for glycerin"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo (Warning Letter) đối với S.S.S. Company sau khi đợt thanh tra cơ sở sản xuất dược phẩm tại Atlanta từ ngày 22 đến 26 tháng 6 năm 2026 phát hiện nhiều vi phạm nghiêm trọng về Thực hành tốt sản xuất thuốc (CGMP). Phản hồi trước đó của công ty đối với mẫu cảnh báo Form FDA 483 chưa đáp ứng yêu cầu đầy đủ để khắc phục các tồn tại.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to S.S.S. Company following an inspection of its pharmaceutical manufacturing facility in Atlanta from June 22 to 26, 2026, which revealed significant violations of Current Good Manufacturing Practice (CGMP). The firm's previous response to the Form FDA 483 was deemed inadequate to address the deficiencies fully.",
+   "details_vi": [
+    "Công ty không tiến hành kiểm tra đầy đủ các thành phần nguyên liệu đầu vào, bao gồm ethanol và glycerin, trước khi sử dụng để sản xuất thuốc không kê đơn (OTC), mà chỉ dựa vào Giấy chứng nhận phân tích (COA) của nhà cung cấp mà không thiết lập độ tin cậy của các xét nghiệm đó.",
+    "Nguyên liệu ethanol được sử dụng mà không kiểm tra các giới hạn định lượng đối với tạp chất hữu cơ nguy hiểm như methanol, vốn có liên quan đến các vụ ngộ độc tử vong trên toàn cầu.",
+    "Glycerin được chấp nhận và sử dụng trong sản xuất thuốc OTC mà không thực hiện xét nghiệm định tính cụ thể đối với diethylene glycol (DEG) và ethylene glycol (EG) trước khi xuất xưởng và sử dụng.",
+    "Doanh nghiệp không điều tra triệt để các kết quả thử nghiệm độ ổn định ngoài thông số kỹ thuật (OOS), chẳng hạn như lỗi assay ở nhiều mốc thời gian nhưng quy cho hiện tượng bay hơi mẫu từ lọ mà không có căn cứ khoa học vững chắc.",
+    "Hệ thống nước của nhà máy ghi nhận sự hiện diện lặp đi lặp lại của vi sinh vật Ralstonia pickettii (vi khuẩn gram âm tạo màng sinh học) và vượt giới hạn hành động từ tháng 7 năm 2024 đến tháng 5 năm 2026 nhưng không được điều tra hoặc khắc phục triệt để.",
+    "Đơn vị chất lượng (Quality Unit) thiếu sự kiểm soát đầy đủ đối với các hoạt động sản xuất thuốc OTC, không thiết lập quy trình văn bản phù hợp cho kiểm soát sản xuất và quy trình, cũng như thiếu cơ chế kiểm soát phòng thí nghiệm thích hợp."
+   ],
+   "details_en": [
+    "The firm failed to adequately test incoming components, including ethanol and glycerin, used in manufacturing over-the-counter (OTC) drug products, relying instead on suppliers' certificates of analysis (COAs) without establishing the reliability of those tests.",
+    "Ethyl alcohol was accepted and used without determining appropriate quantitative limits for hazardous organic impurities such as methanol, which has been linked to lethal poisoning incidents worldwide.",
+    "Glycerin was accepted and used in manufacturing OTC drugs without specific identity testing for diethylene glycol (DEG) and ethylene glycol (EG) prior to release and use.",
+    "The firm failed to thoroughly investigate out-of-specification (OOS) stability results, such as assay failures across multiple time points, improperly attributing them to sample evaporation from the bottle without sufficient scientific justification.",
+    "The facility's water system repeatedly recovered Ralstonia pickettii (a Gram-negative, biofilm-forming organism) and exceeded action limits from July 2024 through May 2026 without adequate root cause investigation, trending, or corrective action.",
+    "The Quality Unit lacked adequate control over OTC drug manufacturing operations, failing to ensure proper written procedures for production and process controls as well as adequate laboratory control mechanisms."
+   ],
+   "affected_vi": "S.S.S. Company (International), các cơ sở sản xuất thuốc không kê đơn (OTC), các sản phẩm chứa nguyên liệu có nguy cơ cao như ethanol và glycerin đang lưu hành trong hạn sử dụng.",
+   "affected_en": "S.S.S. Company (International), over-the-counter (OTC) drug manufacturing operations, and drug products containing high-risk components such as ethanol and glycerin within expiry.",
+   "timeline": [
+    {
+     "date": "2024-07",
+     "event_vi": "Bắt đầu ghi nhận các đợt nhiễm vi sinh vật Ralstonia pickettii trong hệ thống nước của nhà máy.",
+     "event_en": "Microbiological recoveries of Ralstonia pickettii in the facility's water system began to be identified."
+    },
+    {
+     "date": "2026-06-22",
+     "event_vi": "FDA bắt đầu tiến hành đợt thanh tra cơ sở sản xuất của S.S.S. Company tại Atlanta.",
+     "event_en": "FDA initiated an inspection of S.S.S. Company's manufacturing facility in Atlanta."
+    },
+    {
+     "date": "2026-06-26",
+     "event_vi": "Kết thúc đợt thanh tra cơ sở sản xuất của FDA.",
+     "event_en": "The FDA inspection of the manufacturing facility concluded."
+    },
+    {
+     "date": "2026-07-13",
+     "event_vi": "S.S.S. Company nộp văn bản phản hồi đối với biên bản thanh tra Form FDA 483.",
+     "event_en": "S.S.S. Company submitted its response to the Form FDA 483 inspection observations."
+    },
+    {
+     "date": "2026-12-10",
+     "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter) gửi S.S.S. Company.",
+     "event_en": "FDA formally issued a Warning Letter to S.S.S. Company."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất dược phẩm tại Việt Nam cần rà soát chặt chẽ quy trình kiểm tra nguyên liệu đầu vào đối với các dung môi có nguy cơ cao như glycerin, propylene glycol, ethanol để phòng ngừa ô nhiễm DEG/EG và methanol.",
+    "Cần đảm bảo việc thẩm định nhà cung cấp và xác thực COA định kỳ phải được thực hiện độc lập, kèm theo yêu cầu bắt buộc thử nghiệm định tính ít nhất một chỉ tiêu cho mỗi lô nguyên liệu nhập khẩu.",
+    "Hệ thống quản lý chất lượng và các đơn vị kiểm nghiệm cần thắt chặt quy trình điều tra kết quả OOS, OOL và kiểm soát vi sinh đối với hệ thống nước phục vụ sản xuất.",
+    "Cơ quan quản lý (như Cục Quản lý Dược - DAV) thường xuyên tham chiếu các cảnh báo CGMP và thư cảnh báo của FDA để siết chặt việc thẩm định hồ sơ đăng ký thuốc và đánh giá nhà sản xuất nước ngoài."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical manufacturers must strictly review incoming raw material testing procedures for high-risk solvents such as glycerin, propylene glycol, and ethanol to prevent DEG/EG and methanol contamination.",
+    "Supplier qualification and periodic COA validation must be conducted independently, accompanied by a mandatory requirement to perform at least one specific identity test for each incoming component lot.",
+    "Quality management systems and testing laboratories must tighten procedures for investigating OOS, OOL results and microbiological control for facility water systems.",
+    "Regulatory authorities (such as DAV) frequently reference FDA CGMP warning letters to tighten the evaluation of drug registration dossiers and inspections of foreign manufacturers."
+   ],
+   "source_excerpt": "Delivery Method: VIA UNITED PARCEL SERVICE WITH RETURN RECEIPT REQUESTED VIA ELECTRONIC MAIL READ/DELIVERY RECEIPT REQUESTED Reference #: 320-27-31 Product: Drugs Over-the-Counter Drugs Recipient: Recipient Name Mr. Nathan McFee Recipient Title Chief Executive Officer (CEO) S.S.S. Company - International 71 University Ave S.W. Atlanta , GA 30315 United States Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 10, 2026 WARNING LETTER Reference number: 320-27-31 To Mr. Nathan McFee: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) inspection of your facility and provides you an opportunity to address them. Promptly address any violations described herein without delay, including ensuring that appropriate resources are allocated to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. FDA Inspection Violations were observed and documented during an inspection of your drug manufacturing facility, S.S.S. Company (International), FDA Establishment Identifier (FEI) 1012915, at 71 University Ave S.W., Atlanta, from June 22 to 26, 2026. This inspection was conducted under FDA’s statutory authority and public health responsibilities to protect the public from unsafe, ineffective, and poor-quality drugs. This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211). Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. 351(a)(2)(B). We reviewed your July 13, 2026, response to our Form FDA 483 in detail. Violations of the Federal Food, Drug, and Cosmetic Act The following are violations identified during our inspection and review. As a reminder, this is not an all-inclusive list of violations at your facility. 1. …"
+  },
+  "cluster_id": "08dc17964d44",
+  "is_primary": true
+ },
+ {
+  "id": "7588e7f06ed0",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vietnamusstore-741102-12152026",
+  "title": "Vietnamus.store - 741102 - 12/15/2026",
+  "published": "2026-12-22",
+  "excerpt": "Unapproved New Drug/Misbranded/False & Misleading Claims",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo FDA gửi Vietnamus.store về thuốc không phép",
+  "title_en": "FDA Warning Letter to Vietnamus.store regarding unapproved drugs",
+  "summary_vi": "FDA phát hành thư cảnh báo cho trang web Vietnamus.store do kinh doanh các loại thuốc không phép và bị dán nhãn sai. Sản phẩm “Yuan Bone” được xác nhận chứa các thành phần dược chất độc hại như acetaminophen và diclofenac.",
+  "summary_en": "The FDA issued a warning letter to Vietnamus.store for marketing unapproved and misbranded drug products. The product “Yuan Bone” was confirmed to contain hazardous drug ingredients such as acetaminophen and diclofenac.",
+  "key_points_vi": [
+   "Kinh doanh thuốc không phép",
+   "Sản phẩm vi phạm: Yuan Bone, Sancoba, Nano Curcumin",
+   "Nguy cơ độc tính do thành phần không khai báo"
+  ],
+  "key_points_en": [
+   "Marketing unapproved drugs",
+   "Violating products include: Yuan Bone, Sancoba, Nano Curcumin",
+   "Toxicity risks from undeclared ingredients"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành thư cảnh báo (Warning Letter) đối với trang web Vietnamus.store do kinh doanh các sản phẩm thuốc không được phê duyệt và bị dán nhãn sai quy định. Qua kiểm tra và phân tích mẫu sản phẩm, FDA phát hiện sản phẩm xương khớp chứa các hoạt chất dược phẩm ẩn nguy hiểm chưa được công bố trên nhãn. Các vi phạm này vi phạm nghiêm trọng Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act).",
+   "background_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to the website Vietnamus.store for marketing unapproved new drugs and misbranded products. Through laboratory analysis, the FDA discovered that a marketed bone and joint product contained undeclared and hazardous active pharmaceutical ingredients, violating the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+   "details_vi": [
+    "FDA đã tiến hành rà soát trang web https://www.vietnamus.store vào tháng 11 năm 2026 và xác định các sản phẩm gồm 'Yuan Bone', 'Sancoba Japanese Eye Drops', 'Khop Thong Phong (Gout)' và 'Nano Curcumin' là thuốc mới chưa được phê duyệt theo mục 505(a) của FD&C Act.",
+    "Các sản phẩm này được quảng cáo với các công dụng chữa bệnh, điều trị xương khớp, giảm cận thị, hỗ trợ điều trị gout và viêm loét dạ dày, nhưng không có đơn đăng ký nào được FDA phê duyệt lưu hành tại thị trường Mỹ.",
+    "Sản phẩm 'Yuan Bone' bị FDA lấy mẫu kiểm nghiệm và xác định qua phân tích phòng thí nghiệm có chứa các dược chất bao gồm acetaminophen, chlorpheniramine và diclofenac nhưng lại hoàn toàn không được khai báo trên nhãn.",
+    "Việc che giấu các hoạt chất này khiến sản phẩm bị dán nhãn sai (misbranded drug) theo mục 502(a) của FD&C Act, tiềm ẩn nguy cơ gây suy gan do quá liều acetaminophen, buồn ngủ do chlorpheniramine, và các vấn đề nghiêm trọng về tim mạch hoặc tiêu hóa do diclofenac.",
+    "Ngoài ra, trang web này cũng rao bán các sản phẩm khác như 'Nhan Sam Tuyet Lien Truy Phong Hoan', 'Vy & Tea' và 'Linsen Double Caulis Plus', là những mặt hàng từng bị FDA cảnh báo có chứa dược chất ẩn trong các phân tích trước đó.",
+    "Chủ sở hữu trang web (Linh Nguyen - Vietnamus.store) phải gửi phản hồi bằng văn bản trong vòng 15 ngày làm việc kể từ khi nhận được thư cảnh báo, nêu rõ các biện pháp khắc phục và phòng ngừa vi phạm tái diễn."
+   ],
+   "details_en": [
+    "The FDA conducted a review of the website https://www.vietnamus.store in November 2026 and determined that 'Yuan Bone', 'Sancoba Japanese Eye Drops', 'Khop Thong Phong (Gout)', and 'Nano Curcumin' are unapproved new drugs under section 505(a) of the FD&C Act.",
+    "These products were marketed with claims to treat diseases, joint pains, reduce myopia, alleviate gout, and treat gastritis, but lacked any FDA-approved applications for distribution in the U.S.",
+    "Laboratory analysis of sampled 'Yuan Bone' confirmed that the product contains active pharmaceutical ingredients including acetaminophen, chlorpheniramine, and diclofenac, none of which were declared on the product labeling.",
+    "Failing to disclose these ingredients renders the product misbranded under section 502(a) of the FD&C Act, posing serious health risks such as liver damage from acetaminophen, drowsiness from chlorpheniramine, and severe cardiovascular or gastrointestinal complications from diclofenac.",
+    "Additionally, the website offered other products such as 'Nhan Sam Tuyet Lien Truy Phong Hoan', 'Vy & Tea', and 'Linsen Double Caulis Plus', which have been associated with hidden drug ingredients in previous FDA safety notifications.",
+    "The website operator (Linh Nguyen - Vietnamus.store) is required to submit a written response to the FDA within 15 business days of receiving the letter, detailing corrective and preventive actions taken to address the violations."
+   ],
+   "affected_vi": "Chủ trang web Vietnamus.store (Linh Nguyen), người tiêu dùng tại Hoa Kỳ mua các sản phẩm xách tay/trực tuyến, và các nhà sản xuất/phân phối thực phẩm chức năng hoặc thuốc y học cổ truyền đưa hàng không phép vào thị trường Mỹ.",
+   "affected_en": "The website operator of Vietnamus.store (Linh Nguyen), U.S. consumers purchasing products online or via cross-border channels, and manufacturers or distributors marketing unapproved traditional medicines or dietary supplements into the U.S. market.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "event_vi": "FDA phát hành thư cảnh báo (Warning Letter số 741102) gửi tới Vietnamus.store.",
+     "event_en": "The FDA issued a warning letter (Reference Number 741102) to Vietnamus.store."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất và phân phối thuốc y học cổ truyền hoặc thực phẩm bảo vệ sức khỏe cần kiểm soát chặt chẽ thành phần, tuyệt đối không trộn lẫn các tân dược (như giảm đau, kháng viêm) mà không khai báo trên nhãn.",
+    "Cần lưu ý rằng việc xuất khẩu hoặc phân phối sản phẩm qua các kênh thương mại điện tử xuyên biên giới vào thị trường Mỹ mà không có đơn đăng ký thuốc mới được phê duyệt (NDA/ANDA) sẽ vi phạm nghiêm trọng luật pháp FDA.",
+    "Cơ quan quản lý và các đơn vị liên quan tại Việt Nam có thể tham khảo trường hợp này để tăng cường kiểm soát chất lượng sản phẩm dược liệu, Đông dược trôi nổi có nguy cơ trộn tân dược bất hợp pháp."
+   ],
+   "implications_en": [
+    "Manufacturers and distributors of traditional medicines or health supplements must strictly control product formulations and avoid adulterating products with undeclared active pharmaceutical ingredients (such as analgesics or anti-inflammatory drugs).",
+    "Companies should note that exporting or distributing products via cross-border e-commerce into the U.S. market without an approved new drug application (NDA/ANDA) constitutes a serious violation of FDA regulations.",
+    "Regulatory bodies and industry professionals in Vietnam can reference this case to enhance oversight on herbal and traditional medicines that carry risks of illegal active ingredient adulteration."
+   ],
+   "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Recipient Name Linh Nguyen Vietnamus.store (b)(6) United States (b)(6) Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 15, 2026 WARNING LETTER Reference Number: 741102 To Linh Nguyen: This warning letter advises you of significant violations observed during a U.S. Food and Drug Administration (FDA) review of your website, https://www.vietnamus.store, and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. Additionally, FDA obtained a sample of “Yuan Bone” and has serious safety concerns about it. FDA confirmed through laboratory analysis that “Yuan Bone” contains acetaminophen, chlorpheniramine, and diclofenac. Acetaminophen is used to temporarily relieve pain and reduce fever. Taking too much acetaminophen can cause liver damage, ranging from mild liver problems to complete liver failure and death. Symptoms may not show for several days, even when the damage is severe, and this can cause people to wait too long before seeking medical help. Chlorpheniramine is an antihistamine and may cause drowsiness and make it harder to think clearly or stay alert. Diclofenac is a type of pain and inflammation reliever known as an NSAID. NSAIDs can increase the risk of serious heart problems, such as heart attack and stroke, and can cause serious gastrointestinal problems, such as bleeding, ulcers or life-threatening tears in the stomach or intestinal lining. Diclofenac can interact with other medications, especially other NSAID-containing products, and may significantly increase the risk of these serious side effects. FDA Review Violations were identified and documented during a review of your website https://www.vietnamus.store in November 2026. In addition, FDA obtained a sample of your “Yuan Bone” through your website. Based on our review, “Yuan Bone,” “Sancoba Japanese Eye …"
+  },
+  "cluster_id": "7588e7f06ed0",
+  "is_primary": true
+ },
+ {
+  "id": "d99923ca3b73",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/usa-pain-relief-store-wwwusapainreliefstorecom-741632-12112026",
+  "title": "USA Pain Relief Store / www.usapainreliefstore.com - 741632 - 12/11/2026",
+  "published": "2026-12-22",
+  "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo FDA gửi USA Pain Relief Store",
+  "title_en": "FDA Warning Letter to USA Pain Relief Store",
+  "summary_vi": "FDA cảnh báo trang web USA Pain Relief Store về hành vi kinh doanh trái phép các loại thuốc giảm đau opioid không phép. Việc này gây nguy cơ nghiêm trọng cho sức khỏe cộng đồng và vi phạm các quy định pháp luật Hoa Kỳ.",
+  "summary_en": "The FDA issued a warning letter to the USA Pain Relief Store for illegally marketing unapproved opioid pain relievers. This poses a serious risk to public health and violates U.S. laws.",
+  "key_points_vi": [
+   "Kinh doanh thuốc opioid không phép",
+   "Vi phạm quy định của FD&C Act",
+   "Nguy cơ lạm dụng và độc tính cao"
+  ],
+  "key_points_en": [
+   "Marketing unapproved opioid drugs",
+   "Violations of the FD&C Act",
+   "High risks of abuse and toxicity"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo (Warning Letter) đối với trang web www.usapainreliefstore.com do hành vi phân phối các sản phẩm thuốc giảm đau opioid không được phê duyệt và gắn nhãn sai quy định. Động thái này nằm trong nỗ lực của FDA nhằm bảo vệ sức khỏe cộng đồng trước cuộc khủng hoảng lạm dụng opioid và ngăn chặn việc bán thuốc bất hợp pháp qua internet.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) issued a Warning Letter to the website www.usapainreliefstore.com for distributing unapproved and misbranded opioid pain relief products. This action is part of FDA's efforts to protect public health amid the opioid abuse crisis and curb the illegal online sale of prescription drugs.",
+   "details_vi": [
+    "FDA đã tiến hành rà soát trang web www.usapainreliefstore.com vào ngày 10/11/2026 và phát hiện các hành vi vi phạm Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act).",
+    "Trang web này đã cung cấp ra thị trường sản phẩm 'Tramadol 100mg Tablets' mà không có đơn đăng ký thuốc mới được phê duyệt theo mục 505 của FD&C Act, vi phạm mục 301(d) và 505(a).",
+    "Sản phẩm tramadol được cung cấp không qua yêu cầu kê đơn từ người hành nghề y tế được cấp phép, vi phạm mục 503(b)(1) của FD&C Act.",
+    "Nhãn của sản phẩm không cung cấp đầy đủ hướng dẫn sử dụng an toàn cho người dùng phổ thông đối với các tình trạng bệnh lý không thể tự chẩn đoán, dẫn đến vi phạm tội danh thuốc gắn nhãn sai (misbranded) theo mục 502(f)(1).",
+    "FDA nhấn mạnh các rủi ro nghiêm trọng của hoạt chất tramadol bao gồm cảnh báo hộp đen (black box warning) về nghiện ngập, lạm dụng, suy hô hấp đe dọa tính mạng, hội chứng cai thuốc ở trẻ sơ sinh và nguy cơ tử vong khi dùng chung với rượu hoặc thuốc ức chế thần kinh trung ương khác.",
+    "FDA yêu cầu trang web này phải chấm dứt ngay việc chào bán các loại thuốc không được phê duyệt và bị gắn nhãn sai cho người tiêu dùng tại Hoa Kỳ, đồng thời gửi phản hồi bằng văn bản trong vòng 15 ngày làm việc."
+   ],
+   "details_en": [
+    "The FDA conducted a review of the website www.usapainreliefstore.com on November 10, 2026, and identified violations of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+    "The website introduced into interstate commerce 'Tramadol 100mg Tablets' without an approved new drug application under section 505 of the FD&C Act, violating sections 301(d) and 505(a).",
+    "The tramadol product was offered for sale without requiring a prescription from a licensed healthcare practitioner, violating section 503(b)(1) of the FD&C Act.",
+    "The product labeling failed to bear adequate directions for use by a layperson for conditions not amenable to self-diagnosis, resulting in misbranding under section 502(f)(1) of the FD&C Act.",
+    "The FDA emphasized severe risks associated with tramadol, including a black box warning addressing addiction, abuse, misuse, life-threatening respiratory depression, neonatal opioid withdrawal syndrome, and fatal interactions with alcohol or other central nervous system depressants.",
+    "The FDA requested that the website immediately cease offering any unapproved and misbranded drugs for sale to U.S. consumers and submit a written response within 15 business days."
+   ],
+   "affected_vi": "Trang web USA Pain Relief Store (www.usapainreliefstore.com), đơn vị điều hành trang web, cùng người tiêu dùng tại Hoa Kỳ tiếp cận các sản phẩm thuốc giảm đau opioid không rõ nguồn gốc qua internet.",
+   "affected_en": "USA Pain Relief Store (www.usapainreliefstore.com), its operators, and U.S. consumers accessing unverified online opioid pain relief products.",
+   "timeline": [
+    {
+     "date": "2026-11-10",
+     "event_vi": "FDA tiến hành rà soát trang web www.usapainreliefstore.com và phát hiện các vi phạm.",
+     "event_en": "The FDA conducted a review of the website www.usapainreliefstore.com and identified violations."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "FDA chính thức ban hành thư cảnh báo (Warning Letter) tham chiếu mã MARCS-CMS 741632.",
+     "event_en": "The FDA officially issued a Warning Letter with reference number MARCS-CMS 741632."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp kinh doanh dược phẩm trực tuyến và thương mại điện tử cần tuân thủ nghiêm ngặt các quy định về kê đơn và phân phối thuốc kiểm soát đặc biệt như opioid.",
+    "Cần rà soát các kênh phân phối xuyên biên giới để tránh vi phạm các quy định về thuốc mới chưa được phê duyệt (unapproved new drugs) và nhãn thuốc tại thị trường mục tiêu.",
+    "Theo dõi chặt chẽ các hành động thực thi pháp luật của FDA đối với các nhà thuốc trực tuyến vi phạm để rút kinh nghiệm về tuân thủ pháp chế dược phẩm."
+   ],
+   "implications_en": [
+    "Online pharmaceutical and e-commerce businesses must strictly comply with regulations regarding the prescription and distribution of controlled substances such as opioids.",
+    "Cross-border distribution channels should be reviewed to avoid violations concerning unapproved new drugs and labeling requirements in target markets.",
+    "Closely monitor FDA enforcement actions against violative online pharmacies to learn best practices in pharmaceutical regulatory compliance."
+   ],
+   "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: USA Pain Relief Store / www.usapainreliefstore.com United States customerhelp@usapainreliefstore.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741632 To USA Pain Relief Store: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.usapainreliefstore.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.usapainreliefstore.com introduces into interstate commerce unapproved and misbranded opioids. Opioid addiction and abuse have created an immense public health crisis, and the death toll is staggering. Given the severity of the opioid epidemic, the easy availability of opioids via the Internet poses significant risks to U.S. consumers. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same assurances of safety and effectiveness as those drugs subject to FDA oversight. Drugs that have circumvented regulatory safeguards may be contaminated, counterfeit, contain varying amounts of active ingredients, or contain different ingredients altogether. Accordingly, FDA requests that www.usapainreliefstore.com cease offering any unapproved and misbranded drugs for sale to U.S. consumers. This is critical to shielding the American public from harm. FDA Review Violations were identified and documented during a review of your website, www.usapainreliefstore.com, on November 10, 2026. This review was conducted as part of FDA’s public health responsibility to protect the public from unsafe, ineffective, and poor-quality drugs. Violations of the Federal Food, Drug, and Cosmetic Act On your website at internet address …"
+  },
+  "cluster_id": "d99923ca3b73",
+  "is_primary": true
+ },
+ {
+  "id": "2a5960b12cf3",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dose4cure-wwwdose4curecom-741223-12112026",
+  "title": "Dose4Cure / www.dose4cure.com - 741223 - 12/11/2026",
+  "published": "2026-12-22",
+  "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo FDA gửi Dose4Cure về kinh doanh thuốc lậu",
+  "title_en": "FDA Warning Letter to Dose4Cure regarding illegal drug sales",
+  "summary_vi": "FDA gửi thư cảnh báo cho Dose4Cure do kinh doanh bất hợp pháp các loại thuốc opioid và benzodiazepine không được phê duyệt. Cơ quan nhấn mạnh rủi ro nghiêm trọng về sức khỏe liên quan đến việc lạm dụng và phối hợp thuốc.",
+  "summary_en": "The FDA issued a warning letter to Dose4Cure for the illegal marketing of unapproved opioid and benzodiazepine drug products. The agency emphasizes serious health risks associated with drug abuse and polydrug use.",
+  "key_points_vi": [
+   "Kinh doanh thuốc opioid và benzodiazepine không phép",
+   "Cảnh báo nguy cơ tử vong khi phối hợp thuốc",
+   "Vi phạm nghiêm trọng Luật Liên bang"
+  ],
+  "key_points_en": [
+   "Marketing unapproved opioid and benzodiazepine drugs",
+   "Warnings on overdose risks with polydrug use",
+   "Serious violations of Federal Law"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã gửi thư cảnh báo cho trang web Dose4Cure vì các hành vi vi phạm nghiêm trọng liên quan đến việc phân phối thuốc trái phép. Trang web này bị phát hiện quảng bá và kinh doanh các thuốc thuộc nhóm opioid và benzodiazepine mà không có phê duyệt chính thức từ FDA, gây nguy cơ lớn cho sức khỏe cộng đồng tại Mỹ. Hành động này nằm trong nỗ lực kiểm soát tình trạng lạm dụng thuốc gây nghiện và bảo vệ người tiêu dùng khỏi các sản phẩm không đảm bảo chất lượng.",
+   "background_en": "The FDA issued a warning letter to the website Dose4Cure regarding significant violations related to the illegal distribution of drug products. The website was found to be promoting and selling unapproved opioid and benzodiazepine drug products, posing substantial risks to U.S. public health. This action is part of the FDA's ongoing efforts to address the opioid epidemic and protect consumers from unsafe, unapproved, or misbranded medical products.",
+   "details_vi": [
+    "FDA đã thực hiện đánh giá website www.dose4cure.com vào ngày 06/11/2026 và xác định nhiều vi phạm liên quan đến Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm Liên bang (FD&C Act).",
+    "Trang web này kinh doanh các thuốc opioid chưa được phê duyệt như 'Tramadol 100mg' và 'Mitidol-100', vốn là các sản phẩm yêu cầu kiểm soát chặt chẽ do nguy cơ gây nghiện, suy hô hấp và tử vong.",
+    "Các sản phẩm benzodiazepine như 'Ksalol 1mg' và 'Xanax 1mg' cũng được chào bán mà không có hồ sơ đăng ký hợp lệ theo mục 505 của FD&C Act, mặc dù đây là nhóm thuốc tiềm ẩn nguy cơ lạm dụng cao.",
+    "Các sản phẩm này bị coi là 'misbranded' (ghi nhãn sai quy định) do thiếu hướng dẫn sử dụng đầy đủ cho người dùng và không yêu cầu đơn thuốc từ bác sĩ được cấp phép theo mục 503(b)(1).",
+    "FDA nhấn mạnh rằng việc sử dụng đồng thời các nhóm thuốc này, đặc biệt là khi kết hợp với cồn hoặc các thuốc ức chế thần kinh trung ương khác, có thể dẫn đến hậu quả nghiêm trọng như hôn mê hoặc tử vong.",
+    "Cơ quan yêu cầu Dose4Cure phải ngay lập tức chấm dứt việc cung cấp các loại thuốc chưa được phê duyệt này cho người tiêu dùng tại Mỹ và gửi phản hồi bằng văn bản trong vòng 15 ngày làm việc."
+   ],
+   "details_en": [
+    "The FDA conducted a review of the website www.dose4cure.com on November 6, 2026, identifying multiple violations of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+    "The website was found to be marketing unapproved opioid products such as 'Tramadol 100mg' and 'Mitidol-100', which carry significant risks of addiction, respiratory depression, and death.",
+    "Benzodiazepine products like 'Ksalol 1mg' and 'Xanax 1mg' were also sold without valid FDA drug applications under section 505 of the FD&C Act, despite their known potential for abuse.",
+    "The products are classified as 'misbranded' because they lack adequate directions for use for laypeople and do not require a prescription from a licensed practitioner, violating section 503(b)(1).",
+    "The FDA highlighted the severe public health risk associated with using these substances, particularly when co-used with other central nervous system depressants, which can lead to coma or fatal overdose.",
+    "Dose4Cure is required to immediately stop offering these unapproved drugs to U.S. consumers and submit a written response detailing corrective and preventive actions within 15 business days."
+   ],
+   "affected_vi": "Các đơn vị kinh doanh dược phẩm trực tuyến, các website cung cấp thuốc xuyên biên giới vào thị trường Mỹ, và người tiêu dùng đang tiếp cận các nguồn thuốc không rõ nguồn gốc.",
+   "affected_en": "Online pharmacies, cross-border pharmaceutical retailers targeting the U.S. market, and consumers accessing potentially unsafe medication through unregulated online sources.",
+   "timeline": [
+    {
+     "date": "2026-11-06",
+     "event_vi": "FDA thực hiện kiểm tra và đánh giá website www.dose4cure.com.",
+     "event_en": "FDA performed a review and inspection of the website www.dose4cure.com."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "FDA ban hành thư cảnh báo chính thức đối với Dose4Cure.",
+     "event_en": "FDA issued the formal warning letter to Dose4Cure."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp kinh doanh dược phẩm trực tuyến cần đảm bảo tuân thủ nghiêm ngặt quy định về nhãn thuốc và yêu cầu đơn thuốc của thị trường mục tiêu.",
+    "Cần thường xuyên rà soát hồ sơ sản phẩm để đảm bảo tất cả các hoạt chất (đặc biệt là nhóm opioid/benzodiazepine) đều đã được phê duyệt tại quốc gia nhập khẩu.",
+    "Các đơn vị xuất khẩu thuốc cần lưu ý rằng FDA có thể phối hợp với cơ quan quản lý nước sở tại để chặn các sản phẩm vi phạm tại cửa khẩu."
+   ],
+   "implications_en": [
+    "Online pharmaceutical retailers must ensure strict compliance with labeling requirements and prescription mandates in their target markets.",
+    "Regular audits of product portfolios are necessary to ensure that all active ingredients, especially controlled substances like opioids/benzodiazepines, are fully approved in the destination countries.",
+    "Exporters should be aware that the FDA may collaborate with local regulatory authorities to detain or refuse admission of unapproved/misbranded products at the border."
+   ],
+   "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Dose4Cure / www.dose4cure.com United States contact@dose4cure.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741223 To Dose4Cure: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.dose4cure.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.dose4cure.com introduces into interstate commerce unapproved and misbranded opioids. Opioid addiction and abuse have created an immense public health crisis, and the death toll is staggering. Given the severity of the opioid epidemic, the easy availability of opioids via the Internet poses significant risks to U.S. consumers. FDA has also observed that www.dose4cure.com introduces into interstate commerce unapproved and misbranded benzodiazepine drug products. Benzodiazepines are drug products with an acknowledged potential for abuse, and it is important to address the public health impact of their nonmedical use. Benzodiazepine nonmedical use is widespread, and individuals frequently co-use benzodiazepines with alcohol, prescription opioids, and illicit drugs. Associated harms of benzodiazepine nonmedical use are substantial but occur primarily when people use benzodiazepines in combination with other drugs. Further, in cases where benzodiazepines were co-used with other substances, medical outcomes are typically more severe than in cases involving benzodiazepines alone. Polysubstance overdose deaths account for the vast majority of overdose deaths documenting involvement of benzodiazepines. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same …"
+  },
+  "cluster_id": "2a5960b12cf3",
+  "is_primary": true
+ },
+ {
+  "id": "caeb07d052b4",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/community-med-store-wwwcommunitymedstorecom-741182-12112026",
+  "title": "Community Med Store / www.communitymedstore.com - 741182 - 12/11/2026",
+  "published": "2026-12-22",
+  "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo FDA gửi Community Med Store",
+  "title_en": "FDA Warning Letter to Community Med Store",
+  "summary_vi": "FDA yêu cầu Community Med Store chấm dứt việc kinh doanh thuốc benzodiazepine không được phê duyệt trên internet. Hành vi này vi phạm quy định về thuốc mới và an toàn dược phẩm của Hoa Kỳ.",
+  "summary_en": "The FDA has demanded that Community Med Store cease the marketing of unapproved benzodiazepine products online. This practice violates U.S. regulations regarding new drugs and pharmaceutical safety.",
+  "key_points_vi": [
+   "Kinh doanh thuốc benzodiazepine không phép",
+   "Cảnh báo về rủi ro sức khỏe cộng đồng"
+  ],
+  "key_points_en": [
+   "Marketing unapproved benzodiazepine drugs",
+   "Warning regarding public health risks"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hiện các vi phạm nghiêm trọng liên quan đến việc kinh doanh thuốc qua internet tại trang web www.communitymedstore.com. Thông qua quá trình rà soát, FDA xác định trang web này đang phân phối các sản phẩm thuốc không được phê duyệt và gắn nhãn sai quy định, đặc biệt là nhóm thuốc benzodiazepine, gây đe dọa trực tiếp đến sức khỏe công cộng.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) identified significant internet pharmacy violations involving the website www.communitymedstore.com. Through a review process, the agency determined that the website was distributing unapproved and misbranded drug products, specifically benzodiazepines, posing direct threats to public health.",
+   "details_vi": [
+    "FDA đã ban hành Thư cảnh báo (Warning Letter) số MARCS-CMS 741182 vào ngày 11/12/2026 gửi tới Community Med Store dựa trên kết quả rà soát trang web thực hiện ngày 04/11/2026.",
+    "Trang web này đã chào bán và đưa vào lưu thông liên tiểu bang các sản phẩm thuốc không được phê duyệt và gắn nhãn sai quy định, vi phạm các mục 301(a), 301(d), 502(f)(1), 503(b)(1) và 505(a) của Luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act).",
+    "Sản phẩm tiêu biểu bị phát hiện là alprazolam được tiếp thị dưới tên 'Ksalol 1mg' và 'Ksalol Online', dùng để quản lý lo âu, rối loạn hoảng sợ và rối loạn giấc ngủ.",
+    "Dù có các phiên bản alprazolam được FDA phê duyệt trên thị trường, sản phẩm 'Ksalol' được chào bán không có đơn đăng ký thuốc nào theo mục 505 của FD&C Act và được bán mà không yêu cầu đơn thuốc từ người hành nghề được cấp phép.",
+    "Các sản phẩm benzodiazepine có nguy cơ lạm dụng, lạm dụng sai mục đích, nghiện, lệ thuộc thể chất và có cảnh báo hộp đen (black box warning) về nguy cơ trầm cảm hô hấp, hôn mê hoặc tử vong khi dùng chung với opioid.",
+    "Thuốc bị coi là gắn nhãn sai (misbranded) do nhãn không cung cấp đầy đủ hướng dẫn sử dụng an toàn cho người dùng phổ thông đối với loại thuốc kê đơn.",
+    "FDA yêu cầu đơn vị chấm dứt ngay việc chào bán các thuốc không được phê duyệt và gắn nhãn sai cho người tiêu dùng tại Hoa Kỳ, đồng thời gửi phản hồi bằng văn bản kèm kế hoạch khắc phục trong vòng 15 ngày làm việc."
+   ],
+   "details_en": [
+    "The FDA issued Warning Letter MARCS-CMS 741182 on December 11, 2026, to Community Med Store following a website review conducted on November 4, 2026.",
+    "The website introduced unapproved and misbranded new drugs into interstate commerce in violation of sections 301(a), 301(d), 502(f)(1), 503(b)(1), and 505(a) of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+    "A specific example identified was alprazolam marketed as 'Ksalol 1mg' and 'Ksalol Online' intended for managing anxiety, panic disorders, and sleep disturbances.",
+    "While FDA-approved alprazolam products exist, the 'Ksalol' products offered by the website lack approved drug applications under section 505 of the FD&C Act and were dispensed without requiring a prescription from a licensed practitioner.",
+    "Benzodiazepines carry significant risks of abuse, misuse, addiction, physical dependence, and a boxed warning regarding profound sedation, respiratory depression, coma, and death when co-administered with opioids.",
+    "The products were deemed misbranded under section 502(f)(1) because their labeling failed to bear adequate directions for use, which is mandatory for prescription drugs that cannot be safely self-diagnosed and treated by laypersons.",
+    "The FDA requested that the company cease offering unapproved and misbranded drugs to U.S. consumers and submit a written response detailing corrective and preventive actions within 15 business days."
+   ],
+   "affected_vi": "Trang web nhà thuốc trực tuyến Community Med Store và người tiêu dùng tại Hoa Kỳ tiếp cận các sản phẩm thuốc không rõ nguồn gốc, đặc biệt là thuốc hướng thần nhóm benzodiazepine.",
+   "affected_en": "The online pharmacy entity Community Med Store and U.S. consumers accessing unverified drug products, particularly controlled substances of the benzodiazepine class.",
+   "timeline": [
+    {
+     "date": "2026-11-04",
+     "event_vi": "FDA tiến hành rà soát trang web www.communitymedstore.com và phát hiện các vi phạm.",
+     "event_en": "The FDA reviewed the website www.communitymedstore.com and identified violations."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter) số MARCS-CMS 741182.",
+     "event_en": "The FDA officially issued Warning Letter MARCS-CMS 741182."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp phân phối dược phẩm cần tuân thủ nghiêm ngặt các quy định về đăng ký lưu hành thuốc (NDA/ANDA) trước khi đưa sản phẩm vào thị trường.",
+    "Hoạt động kinh doanh dược phẩm qua internet và thương mại điện tử chịu sự giám sát chặt chẽ từ cơ quan quản lý y tế về tính hợp pháp của đơn thuốc và nguồn gốc sản phẩm.",
+    "Việc tuân thủ các quy định về nhãn thuốc kê đơn và cảnh báo đặc biệt (như black box warning đối với thuốc hướng thần) là bắt buộc."
+   ],
+   "implications_en": [
+    "Pharmaceutical distributors must strictly comply with drug marketing authorization requirements (NDA/ANDA) before introducing products into the market.",
+    "Internet pharmacy operations and e-commerce platforms are subject to rigorous regulatory oversight regarding prescription validity and product origins.",
+    "Compliance with prescription drug labeling regulations and special safety warnings (such as black box warnings for controlled substances) is mandatory."
+   ],
+   "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Community Med Store / www.communitymedstore.com United States sales@communitymedstore.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741182 To Community Med Store: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.communitymedstore.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.communitymedstore.com introduces into interstate commerce unapproved and misbranded benzodiazepine drug products. Benzodiazepines are drug products with an acknowledged potential for abuse, and it is important to address the public health impact of their nonmedical use. Benzodiazepine nonmedical use is widespread, and individuals frequently co-use benzodiazepines with alcohol, prescription opioids, and illicit drugs. Associated harms of benzodiazepine nonmedical use are substantial but occur primarily when people use benzodiazepines in combination with other drugs. Further, in cases where benzodiazepines were co-used with other substances, medical outcomes are typically more severe than in cases involving benzodiazepines alone. Polysubstance overdose deaths account for the vast majority of overdose deaths documenting involvement of benzodiazepines. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same assurances of safety and effectiveness as those drugs subject to FDA oversight. Drugs that have circumvented regulatory safeguards may be contaminated, counterfeit, contain varying amounts of active ingredients, or contain different ingredients altogether. Accordingly, FDA requests that www.communitymedstore.com …"
+  },
+  "cluster_id": "caeb07d052b4",
+  "is_primary": true
+ },
+ {
+  "id": "a35fbbf5850e",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tramotabs-wwwtramotabscom-741633-12112026",
+  "title": "Tramotabs / www.tramotabs.com - 741633 - 12/11/2026",
+  "published": "2026-12-22",
+  "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cảnh báo vi phạm FDA gửi Tramotabs về việc phân phối thuốc opioid chưa được phê duyệt qua internet",
+  "title_en": "FDA Warning Letter Issued to Tramotabs for Internet Distribution of Unapproved Opioids",
+  "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo tới trang web www.tramotabs.com do vi phạm các quy định về kinh doanh thuốc mới chưa được phê duyệt và giả mạo trên internet. Cơ quan chức năng yêu cầu trang web này lập tức ngừng việc chào bán các sản phẩm opioid không rõ nguồn gốc cho người tiêu dùng Mỹ.",
+  "summary_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to www.tramotabs.com for distributing unapproved new drugs and misbranded opioids over the internet. The agency requested the website to immediately cease offering unapproved and misbranded drugs for sale to U.S. consumers.",
+  "key_points_vi": [
+   "Phát hiện vi phạm liên quan đến việc phân phối thuốc opioid chưa được phê duyệt qua website www.tramotabs.com.",
+   "Vi phạm các phần 301(a), 301(d), 502(f)(1), 503(b)(1) và 505(a) của Luật Thực phẩm, Dược phẩm và Mỹ phẩm Liên bang (FD&C Act).",
+   "Yêu cầu chấm dứt ngay hoạt động cung cấp thuốc không đạt chuẩn cho người tiêu dùng Mỹ."
+  ],
+  "key_points_en": [
+   "Identified violations regarding the internet distribution of unapproved opioid drugs via www.tramotabs.com.",
+   "Violations of sections 301(a), 301(d), 502(f)(1), 503(b)(1), and 505(a) of the FD&C Act.",
+   "Requested immediate cessation of offering unapproved drugs to U.S. consumers."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thư cảnh báo đối với trang web www.tramotabs.com do vi phạm các quy định liên quan đến việc phân phối thuốc mới chưa được phê duyệt và thuốc giả mạo trên internet. Cơ quan chức năng phát hiện trang web này chào bán các sản phẩm thuốc giảm đau opioid không rõ nguồn gốc và không tuân thủ các quy định về kê đơn cho người tiêu dùng tại Mỹ.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) issued a warning letter to the website www.tramotabs.com for violating regulations regarding the distribution of unapproved new drugs and misbranded products over the internet. Regulatory authorities found that the website offered unapproved and non-compliant opioid pain relief products to U.S. consumers without proper prescriptions.",
+   "details_vi": [
+    "FDA đã tiến hành rà soát trang web www.tramotabs.com vào ngày 13/11/2026 và xác định các vi phạm nghiêm trọng liên quan đến Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm Liên bang (FD&C Act).",
+    "Trang web này đã chào bán các sản phẩm chứa hoạt chất tapentadol với tên thương mại là \"tapentadol\" và \"Tydol 100\", cùng các sản phẩm chứa tramadol dưới tên \"tramadol 50 mg\" và \"OL-TRAM TABLETS 50mg\".",
+    "Các sản phẩm này bị coi là thuốc mới chưa được phê duyệt theo mục 505(a) của FD&C Act vì không có đơn đăng ký thuốc nào được FDA phê duyệt cho các phiên bản cụ thể được chào bán trên trang web.",
+    "Những sản phẩm này mang cảnh báo hộp đen (black box warning) bắt buộc của FDA do rủi ro nghiêm trọng về lạm dụng, nghiện ngập, suy hô hấp đe dọa tính mạng, hội chứng cai thuốc ở trẻ sơ sinh và nguy cơ tử vong khi dùng chung với rượu hoặc thuốc ức chế hệ thần kinh trung ương.",
+    "Trang web vi phạm quy định về thuốc giả mạo (misbranded drugs) theo mục 502(f)(1) vì nhãn mác không cung cấp đầy đủ hướng dẫn sử dụng an toàn cho người dùng thông thường đối với thuốc kê đơn.",
+    "Trang web vi phạm mục 503(b)(1) của FD&C Act khi phân phối thuốc kê đơn mà không yêu cầu đơn thuốc từ một hành nghề y tế có giấy phép hợp pháp.",
+    "FDA yêu cầu cơ sở này lập tức ngừng việc chào bán các loại thuốc chưa được phê duyệt và giả mạo cho người tiêu dùng Mỹ, đồng thời gửi phản hồi bằng văn bản qua email trong vòng 15 ngày làm việc kể từ khi nhận được thư."
+   ],
+   "details_en": [
+    "The FDA conducted a review of the website www.tramotabs.com on November 13, 2026, and identified significant violations of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+    "The website offered products containing tapentadol marketed as \"tapentadol\" and \"Tydol 100\", and tramadol products marketed as \"tramadol 50 mg\" and \"OL-TRAM TABLETS 50mg\".",
+    "These products are considered unapproved new drugs under section 505(a) of the FD&C Act because there are no FDA-approved drug applications in effect for the specific versions offered on the website.",
+    "These products bear FDA-required boxed warnings due to serious risks including abuse, addiction, life-threatening respiratory depression, neonatal opioid withdrawal syndrome, and death when taken with alcohol or other central nervous system depressants.",
+    "The website violated misbranded drug provisions under section 502(f)(1) because their labeling fails to bear adequate directions for safe use by a layperson for prescription drugs.",
+    "The website violated section 503(b)(1) of the FD&C Act by dispensing prescription drugs without requiring a prescription from a licensed health care practitioner.",
+    "The FDA requested that the website immediately cease offering unapproved and misbranded drugs for sale to U.S. consumers and submit a written response via email within 15 business days of receiving the letter."
+   ],
+   "affected_vi": "Trang web kinh doanh dược phẩm trực tuyến www.tramotabs.com, các nhà điều hành trang web, cùng người tiêu dùng tại Mỹ có nguy cơ tiếp cận các sản phẩm opioid chưa được kiểm duyệt an toàn và hiệu quả.",
+   "affected_en": "Online pharmacy website www.tramotabs.com, its operators, and U.S. consumers at risk of accessing opioid products lacking safety and efficacy oversight.",
+   "timeline": [
+    {
+     "date": "2026-11-13",
+     "event_vi": "FDA tiến hành rà soát trang web www.tramotabs.com và phát hiện các vi phạm.",
+     "event_en": "The FDA conducted a review of the website www.tramotabs.com and identified violations."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "Cơ quan CDER của FDA ban hành thư cảnh báo (Warning Letter) với số tham chiếu MARCS-CMS 741633.",
+     "event_en": "The FDA's CDER issued a Warning Letter with reference number MARCS-CMS 741633."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi chặt chẽ các cảnh báo của FDA đối với việc phân phối thuốc qua internet, đặc biệt là các hoạt chất kiểm soát đặc biệt như opioid (tramadol, tapentadol).",
+    "Đảm bảo các sản phẩm lưu hành trên thị trường phải tuân thủ nghiêm ngặt quy định về đăng ký thuốc mới và yêu cầu kê đơn hợp pháp.",
+    "Lưu ý các tiêu chí về nhãn mác và cảnh báo hộp đen (black box warning) đối với thuốc giảm đau có nguy cơ lạm dụng cao khi rà soát hồ sơ tuân thủ."
+   ],
+   "implications_en": [
+    "Monitor FDA warnings closely regarding internet drug distribution, particularly for controlled active substances such as opioids (tramadol, tapentadol).",
+    "Ensure commercial products strictly comply with new drug application requirements and legal prescription mandates.",
+    "Take note of labeling criteria and black box warning requirements for high-abuse-risk analgesics during compliance reviews."
+   ],
+   "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Tramotabs / www.tramotabs.com United States www.name.com/contact-domain-whois/tramotabs.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741633 To TRAMOTABS: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.tramotabs.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.tramotabs.com introduces into interstate commerce unapproved and misbranded opioids. Opioid addiction and abuse have created an immense public health crisis, and the death toll is staggering. Given the severity of the opioid epidemic, the easy availability of opioids via the Internet poses significant risks to U.S. consumers. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same assurances of safety and effectiveness as those drugs subject to FDA oversight. Drugs that have circumvented regulatory safeguards may be contaminated, counterfeit, contain varying amounts of active ingredients, or contain different ingredients altogether. Accordingly, FDA requests that www.tramotabs.com cease offering any unapproved and misbranded drugs for sale to U.S. consumers. This is critical to shielding the American public from harm. FDA Review Violations were identified and documented during a review of your website, www.tramotabs.com, on November 13, 2026. This review was conducted as part of FDA’s public health responsibility to protect the public from unsafe, ineffective, and poor-quality drugs. Violations of the Federal Food, Drug, and Cosmetic Act On your website at internet address www.tramotabs.com, you introduce into interstate commerce …"
+  },
+  "cluster_id": "a35fbbf5850e",
+  "is_primary": true
+ },
+ {
+  "id": "96175989a4af",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2026-12-23T04:55:43+00:00",
+  "url": "http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+  "title": "FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma",
+  "published": "2026-12-22",
+  "excerpt": "On December 18, 2026, the Food and Drug Administration granted accelerated approval to anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.).",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA phê duyệt tăng tốc cho anitocabtagene autoleucel điều trị đa u tủy tái phát hoặc kháng trị",
+  "title_en": "FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma",
+  "summary_vi": "Vào tháng 12/2026, FDA đã phê duyệt tăng tốc cho anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.) - liệu pháp miễn dịch tế bào T tự thân biến đổi gen hướng kháng trưởng thành tế bào B - dành cho bệnh nhân trưởng thành mắc bệnh đa u tủy tái phát hoặc kháng trị sau ít nhất ba phác đồ điều trị trước đó.",
+  "summary_en": "In December 2026, the FDA granted accelerated approval to anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.), a B-cell maturation antigen-directed genetically modified autologous T cell immunotherapy, for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy.",
+  "key_points_vi": [
+   "Thuốc được chỉ định cho người lớn mắc đa u tủy tái phát hoặc kháng trị.",
+   "Dựa trên kết quả thử nghiệm lâm sàng iMMagine-1 với tỷ lệ đáp ứng chung (ORR) đạt 95%.",
+   "Thông tin kê đơn bao gồm cảnh báo đóng hộp (boxed warning) về hội chứng phóng thích cytokine và độc tính thần kinh."
+  ],
+  "key_points_en": [
+   "Indicated for adults with relapsed or refractory multiple myeloma.",
+   "Based on the iMMagine-1 clinical trial showing an overall response rate (ORR) of 95%.",
+   "Prescribing information includes a boxed warning for cytokine release syndrome and neurotoxicity."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Vào ngày 21/12/2026, FDA đã cấp phép phê duyệt tăng tốc (accelerated approval) cho anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.), một liệu pháp miễn dịch tế bào T tự thân biến đổi gen hướng tới kháng nguyên trưởng thành tế bào B (BCMA). Quyết định này nhằm cung cấp thêm một lựa chọn điều trị quan trọng cho người trưởng thành mắc bệnh đa u tủy tái phát hoặc kháng trị.",
+   "background_en": "On December 21, 2026, the FDA granted accelerated approval to anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.), a B-cell maturation antigen-directed genetically modified autologous T cell immunotherapy. This decision provides an important additional treatment option for adult patients with relapsed or refractory multiple myeloma.",
+   "details_vi": [
+    "Thuốc được chỉ định cho bệnh nhân trưởng thành mắc bệnh đa u tủy tái phát hoặc kháng trị sau khi đã trải qua từ ba phác đồ điều trị trước đó trở lên, bao gồm thuốc ức chế proteasome (PI), tác nhân điều hòa miễn dịch (IMiD) và kháng thể đơn dòng kháng CD38.",
+    "Hiệu quả của thuốc được đánh giá dựa trên thử nghiệm iMMagine-1 (NCT05396885), một thử nghiệm mở, một nhánh, đa trung tâm thực hiện trên 113 bệnh nhân đáp ứng tiêu chí đánh giá hiệu quả.",
+    "Kết quả đánh giá từ Ủy ban Độc lập (IRC) cho thấy tỷ lệ đáp ứng tổng thể (ORR) đạt 95% (khoảng tin cậy 95%: 88,8 - 98,0), tỷ lệ đáp ứng hoàn toàn và đáp ứng hoàn toàn nghiêm ngặt đạt 61,0%, cùng thời gian duy trì đáp ứng (DOR) trung vị là 25,6 tháng.",
+    "Liều khuyến cáo của anitocabtagene autoleucel là từ 105 đến 125 x 10^6 tế bào T sống mang thụ thể CAR dương tính truyền qua một lần duy nhất, thực hiện từ hai đến bốn ngày sau khi hoàn tất hóa trị tiêu hủy tế bào lympho.",
+    "Thông tin kê đơn của thuốc bao gồm cảnh báo hộp đen (boxed warning) đối với hội chứng giải phóng cytokine, hội chứng độc tính thần kinh liên quan đến tế bào hiệu ứng miễn dịch, hội chứng thực bào máu liên quan đến tế bào hiệu ứng miễn dịch, tình trạng giảm tế bào máu kéo dài và ác tính tế bào T.",
+    "Thuốc trước đó đã nhận được các cơ chế hỗ trợ của FDA gồm chỉ định nhanh (fast track designation), liệu pháp nâng cao y học tái tạo (regenerative medicine advanced therapy designation) và chỉ định thuốc mồ côi (orphan drug designation)."
+   ],
+   "details_en": [
+    "The product is indicated for adult patients with relapsed or refractory multiple myeloma who have received three or more prior lines of therapy including a proteasome inhibitor (PI), an immunomodulatory agent (IMiD), and an anti-CD38 monoclonal antibody.",
+    "Efficacy was evaluated in the iMMagine-1 trial (NCT05396885), an open-label, single-arm, multicenter trial consisting of 113 evaluable patients.",
+    "Assessment by an Independent Review Committee (IRC) showed an overall response rate (ORR) of 95% (95% CI: 88.8, 98.0), a complete response and stringent complete response rate of 61.0%, and a median duration of response (DOR) of 25.6 months.",
+    "The recommended dosage of anitocabtagene autoleucel is 105 to 125 x 10^6 CAR-positive viable T cells per single-dose infusion, administered two to four days following lymphodepleting chemotherapy.",
+    "The prescribing information features a boxed warning for cytokine release syndrome, immune effector cell-associated neurotoxicity syndrome, immune effector cell-associated hemophagocytic lymphohistiocytosis-like syndrome, prolonged cytopenia, and T cell malignancies.",
+    "The product previously received fast track designation, regenerative medicine advanced therapy designation, and orphan drug designation from the FDA."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển liệu pháp tế bào, các cơ sở y tế điều trị ung thư huyết học, và bệnh nhân người lớn mắc bệnh đa u tủy tái phát hoặc kháng trị sau ít nhất ba phác đồ điều trị.",
+   "affected_en": "Cell therapy developers, hematology-oncology treatment facilities, and adult patients with relapsed or refractory multiple myeloma following at least three prior lines of therapy.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "event_vi": "FDA phê duyệt tăng tốc anitocabtagene autoleucel cho bệnh đa u tủy tái phát hoặc kháng trị.",
+     "event_en": "FDA granted accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi sát các yêu cầu thử nghiệm xác nhận (confirmatory trial) tiếp theo đối với các sản phẩm được phê duyệt theo cơ chế tăng tốc (accelerated approval) của FDA.",
+    "Lưu ý các cảnh báo hộp đen nghiêm trọng liên quan đến độc tính miễn dịch khi đánh giá hồ sơ chất lượng và an toàn của các liệu pháp tế bào CAR-T.",
+    "Tham khảo cách thiết kế chương trình phát triển thuốc cho các chỉ định ung thư huyết học nặng dựa trên các định hướng Fast Track và Regenerative Medicine Advanced Therapy của FDA."
+   ],
+   "implications_en": [
+    "Monitor closely for subsequent confirmatory trial requirements associated with FDA accelerated approval pathways.",
+    "Take note of severe boxed warnings regarding immune-related toxicities when reviewing safety and quality dossiers for CAR-T cell therapies.",
+    "Reference the trial designs and expedited programs such as Fast Track and Regenerative Medicine Advanced Therapy utilized for severe hematological malignancies."
+   ],
+   "source_excerpt": "On December 21, 2026, the Food and Drug Administration granted accelerated approval to anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.), a B-cell maturation antigen-directed genetically modified autologous T cell immunotherapy, for adults with relapsed or refractory multiple myeloma after three or more prior lines of therapy including a proteasome inhibitor (PI), an immunomodulatory agent (IMiD), and an anti-CD38 monoclonal antibody. Full prescribing information for Zenddmya will be posted here . Efficacy and Safety Efficacy was evaluated in iMMagine-1 (NCT05396885), an open-label, single-arm, multicenter trial conducted in the US in adults with relapsed or refractory multiple myeloma who previously received at least three prior lines of systemic therapy including a PI, an IMiD, and an anti-CD38 monoclonal antibody. Patients received a single dose of anitocabtagene autoleucel two to four days following the completion of lymphodepleting chemotherapy (fludarabine 30 mg/m 2 /day and cyclophosphamide 300 mg/m2/day for three days). The efficacy evaluable population consisted of 113 patients who received anitocabtagene autoleucel within the recommended dose range and were evaluable for efficacy. Efficacy in the iMMagine-1 trial was established based on overall response rate (ORR), complete response (CR) and stringent CR rate, and duration of response (DOR) as assessed by an Independent Review Committee (IRC) using International Myeloma Working Group (IMWG) criteria. In FDA’s adjudication of the IRC assessment, the ORR was 95% (95% CI: 88.8, 98.0), the CR and stringent CR rate was 61.0% (95% CI: 51.4, 70.1), and median DOR was 25.6 months (95% CI: 20.3, not estimable) after a median follow up for DOR of 14.0 months (95% CI: 13.1, 17.0). The prescribing information includes a boxed warning for cytokine release syndrome, immune effector cell-associated neurotoxicity syndrome, immune effector cell-associated hemophagocytic lymphohistiocytosis-like syndrome, prolonged cytopenia and T cell malignancies, as well as warnings and precautions for infections, hypogammaglobulinemia, hypersensitivity reactions, and secondary malignancies. Recommended Dosage The recommended anitocabtagene autoleucel dosage is 105-125 x 10 6 CAR-positive viable T cells per single-dose infusion. This review used an Assessment Aid , a voluntary submission from the applicant to facilitate the FDA’s assessment. Anitocabtagene autoleucel received fast track designation, regenerative …"
+  },
+  "cluster_id": "96175989a4af",
+  "is_primary": true
+ },
+ {
   "id": "acec7c0d33ab",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -32,7 +999,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -47,12 +1014,25 @@
   "excerpt": "Nguồn: https://suckhoedoisong.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "fe036b572465",
-  "is_primary": true
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng",
+  "title_en": "Ministry of Health Recalls Nationwide Defective Cosmetic Batches",
+  "summary_vi": "Bộ Y tế thực hiện việc thu hồi trên phạm vi toàn quốc đối với các lô mỹ phẩm không đạt tiêu chuẩn chất lượng theo quy định.",
+  "summary_en": "The Ministry of Health has issued a nationwide recall for cosmetic product batches failing to meet quality standards.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng."
+  ],
+  "key_points_en": [
+   "Nationwide recall of substandard cosmetic batches."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "c5e48b95fe96",
@@ -66,12 +1046,27 @@
   "excerpt": "Nguồn: https://nguoiquansat.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi toàn quốc 122 sản phẩm mỹ phẩm",
+  "title_en": "DAV Suspends Circulation and Recalls 122 Cosmetic Products Nationwide",
+  "summary_vi": "Cục Quản lý Dược ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc đối với 122 sản phẩm mặt nạ, kem tẩy lông và các sản phẩm mỹ phẩm liên quan.",
+  "summary_en": "The Drug Administration of Vietnam (DAV) issued a decision to suspend circulation and recall 122 facial masks, hair removal creams, and related cosmetic products nationwide.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi 122 sản phẩm mỹ phẩm.",
+   "Bao gồm các sản phẩm như mặt nạ, kem tẩy lông."
+  ],
+  "key_points_en": [
+   "Suspension and recall of 122 cosmetic products.",
+   "Includes items such as facial masks and hair removal creams."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "18063df0ae5a",
@@ -106,7 +1101,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -121,12 +1116,25 @@
   "excerpt": "Nguồn: https://baodautu.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Bộ Y tế thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm",
+  "title_en": "Ministry of Health Recalls Series of Violating Cosmetic Products",
+  "summary_vi": "Bộ Y tế tiến hành thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm quy định do các doanh nghiệp sản xuất và phân phối.",
+  "summary_en": "The Ministry of Health is recalling a series of cosmetic products produced and distributed by enterprises that violated regulations.",
+  "key_points_vi": [
+   "Thu hồi các sản phẩm mỹ phẩm vi phạm từ doanh nghiệp."
+  ],
+  "key_points_en": [
+   "Recalling violating cosmetic products from enterprises."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "16fdf81ff152",
@@ -139,13 +1147,28 @@
   "published": "2026-12-22",
   "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
   "date_checked": true,
-  "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm không đạt chuẩn CGMP-ASEAN",
+  "title_en": "122 Cosmetic Lines Mandated for Recall and Destruction Due to CGMP-ASEAN Non-Compliance",
+  "summary_vi": "Cơ quan chức năng buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm do không đáp ứng tiêu chuẩn thực hành tốt sản xuất mỹ phẩm CGMP-ASEAN.",
+  "summary_en": "Authorities mandated the recall and destruction of 122 cosmetic lines for failing to comply with CGMP-ASEAN manufacturing standards.",
+  "key_points_vi": [
+   "122 dòng mỹ phẩm bị thu hồi và tiêu hủy.",
+   "Nguyên nhân do không đạt chuẩn sản xuất CGMP-ASEAN."
+  ],
+  "key_points_en": [
+   "122 cosmetic lines recalled and destroyed.",
+   "Due to failure to meet CGMP-ASEAN manufacturing standards."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "ca3738ef143a",
@@ -159,12 +1182,27 @@
   "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
+  "title_en": "Nationwide Recall and Destruction of 41 Cosmetic Products from Trang Ly Company",
+  "summary_vi": "Cơ quan quản lý ra lệnh thu hồi và tiêu hủy trên toàn quốc 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất/phân phối.",
+  "summary_en": "Regulatory authorities ordered a nationwide recall and destruction of 41 cosmetic products manufactured or distributed by Trang Ly Company.",
+  "key_points_vi": [
+   "Thu hồi và tiêu hủy 41 sản phẩm mỹ phẩm.",
+   "Đơn vị liên quan: Công ty Trang Ly."
+  ],
+  "key_points_en": [
+   "Recall and destruction of 41 cosmetic products.",
+   "Involved entity: Trang Ly Company."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "ccb79793d445",
@@ -197,8 +1235,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "ccb79793d445",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "e8d3d8e313ed",
@@ -212,12 +1250,27 @@
   "excerpt": "Nguồn: https://baove.congly.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false,
+  "title_vi": "Đình chỉ lưu hành và thu hồi 165 mỹ phẩm cùng 2 lô dầu xả chưa đủ điều kiện",
+  "title_en": "Suspension and Recall of 165 Cosmetics and 2 Conditioner Batches Lacking Conditions",
+  "summary_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi 165 sản phẩm mỹ phẩm cùng 2 lô dầu xả do chưa đáp ứng đủ điều kiện theo quy định.",
+  "summary_en": "The DAV suspended circulation and recalled 165 cosmetic products along with 2 conditioner batches for failing to meet required conditions.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành, thu hồi 165 sản phẩm mỹ phẩm.",
+   "Thu hồi thêm 2 lô dầu xả chưa đủ điều kiện."
+  ],
+  "key_points_en": [
+   "Suspension and recall of 165 cosmetic products.",
+   "Additional recall of 2 conditional-failing hair conditioner batches."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "b041d30b44d9",
@@ -286,7 +1339,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -322,7 +1375,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -358,8 +1411,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "5cda55670f40",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "f2b2f87e8654",
@@ -394,7 +1447,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -430,7 +1483,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -466,7 +1519,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -502,7 +1555,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -538,7 +1591,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -574,7 +1627,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -610,7 +1663,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -644,7 +1697,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -678,7 +1731,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -712,7 +1765,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -1385,8 +2438,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
-  "is_primary": true
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "9a2dd950b995",
@@ -2409,7 +3462,7 @@
   "relevant": true,
   "detailed": true,
   "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25972.pdf",
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -3157,7 +4210,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -3590,7 +4643,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -3618,7 +4671,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -3646,7 +4699,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "9d09f7c9054f",
+  "cluster_id": "aa9e07d450d5",
   "is_primary": false
  },
  {
@@ -4189,8 +5242,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "b5a5bfe56c24",
-  "is_primary": false
+  "cluster_id": "8ed1a4e1d6cc",
+  "is_primary": true
  },
  {
   "id": "49fd1aff01ee",
@@ -5832,7 +6885,7 @@
    ],
    "source_excerpt": "Table of Contents MESSAGE FROM THE DIRECTOR OF THE CENTER FOR DRUG EVALUATION AND RESEARCH ......................................................................... 3 ABOUT THE ARC PROGRAM ........................................................................... 5 ARC STRATEGIC PLAN ..................................................................................... 7 YEAR AT-A-GLANCE ......................................................................................... 8 ENGAGEMENT AND EDUCATION .................................................................... 9 Commitment to Collaboration and Engagement ........................................................... 9 Learning and Education to ADvance and Empower Rare Diseases Drug Developers (LEADER 3D) ............................................................................................................... 11 Patient-Focused Initiatives .......................................................................................... 12 ARC Online Presence and External Communications ................................................ 14 SCIENTIFIC AND REGULATORY INNOVATION .............................................. 16 Regulatory Science Research ..................................................................................... 17 Innovative Statistical Methodologies........................................................................... 19 Rare Disease Drug Development Design (RD4) .......................................................... 21 Clinical Pharmacology and Translational Medicine ..................................................... 22 Rare Disease Endpoint Advancement (RDEA) Pilot Program ..................................... 23 Accelerating Access to Critical Therapies for Amyotrophic Lateral Sclerosis (ALS) (Act for ALS) ........................................................................................................................ 24 Critical Path Institute (C-Path) Rare Disease Cures Accelerator-Data Analytics Platform (RDCA-DAP) .................................................................................................. 25 Support for Clinical Trials Advancing Rare disease Therapeutics (START) Pilot Program ....................................................................................................................... 26 Translational Science Team (TST) ................................................................................ 27 Rare Disease …"
   },
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -6380,8 +7433,8 @@
    ],
    "source_excerpt": "The U.S. Food and Drug Administration’s (FDA) mission, as amended in the Food and Drug Administration Modernization Act of 1997, includes the mandate to, “participate through appropriate processes with representatives of other countries to reduce the burden of regulation, harmonize regulatory requirements, and achieve appropriate reciprocal arrangements.” In support of this mission, the FDA’s Center for Biologics Evaluation and Research (CBER) engages in ongoing, structured exchanges of regulatory and scientific information with other regulators. CBER has established mechanisms for scientific and regulatory discussions and information exchanges with regulatory counterparts under confidentiality commitments governed by a clear legal framework. Non-public information may be disclosed to foreign government officials pursuant to 21 C.F.R. § 20.89 , which defines the conditions under which FDA may share non-public information with external parties. A Confidentiality Commitment must be in place before any confidential commercial information is shared with another regulatory authority or external organization. Sharing of trade secret information requires either the explicit written permission of the owner of the information or strictly meeting the requirements of 21 U.S.C. § 379(c) (Section 708(c) of the Federal Food, Drug, and Cosmetic Act) which grants FDA the authority to share certain trade secret information relevant to drug facility inspections with foreign government officials. A list of FDA Confidentiality Commitments is publicly available on the FDA website. Protecting confidential information from unauthorized disclosure is foundational to FDA’s mission and is essential for maintaining public trust. FDA’s commitment to confidentiality ensures that proprietary industry data are protected and patient privacy is safeguarded. Protecting confidential commercial information also prevents competitors from gaining an unfair advantage and maintains a stable marketplace. Cluster Meetings ‘Cluster’ meetings provide a structured, collaborative forum for critical scientific and regulatory discussions and exchange of information with strategic regulatory counterparts including the European Medicines Agency (EMA), Health Canada (HC), Japan’s Pharmaceutical Safety Bureau (PSB), Ministry of Health, Labour and Welfare (MHLW), and the Pharmaceuticals and Medical Devices Agency (PMDA), United Kingdom’s Medicines and Healthcare products Regulatory Agency (MHRA), …"
   },
-  "cluster_id": "b5a5bfe56c24",
-  "is_primary": true
+  "cluster_id": "8ed1a4e1d6cc",
+  "is_primary": false
  },
  {
   "id": "c7dbe45aa734",
@@ -7454,7 +8507,7 @@
   "importance": 3,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "deep": {
    "background_vi": "FDA ban hành dự thảo này nhằm hướng dẫn ngành dược về các cân nhắc kỹ thuật liên quan đến độ ổn định của hoạt chất và thuốc. Văn bản là một phần trong nỗ lực của FDA nhằm đảm bảo chất lượng và an toàn dược phẩm thông qua các tiêu chuẩn CMC nhất quán. Đây là tài liệu quan trọng cho các nhà sản xuất trong việc thiết lập dữ liệu độ ổn định phục vụ đăng ký.",
@@ -8191,7 +9244,7 @@
   "importance": 1,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "title_vi": "Traphaco lên tiếng về chất lượng thuốc và việc tuân thủ quy định",
   "title_en": "Traphaco Reassures Partners Regarding Drug Standards and Compliance",
@@ -8386,8 +9439,8 @@
    "S13"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
-  "is_primary": false,
+  "cluster_id": "ea795fb9e086",
+  "is_primary": true,
   "deep": {
    "background_vi": "ICH đã phát hành hai bản thảo hướng dẫn mới nhằm củng cố việc đánh giá an toàn thuốc và hỗ trợ các phương pháp tiếp cận quản lý thống nhất trên toàn cầu. Các văn bản này giải quyết cả vấn đề an toàn trong quá trình sản xuất thiết lập sẵn và sự phát triển của các liệu pháp điều trị sáng tạo mới nổi.",
    "background_en": "ICH has released two new draft guidelines to strengthen medicine safety assessment and support consistent regulatory approaches worldwide. These documents address both the safety of established manufacturing processes and the development of emerging innovative therapies.",
@@ -9978,7 +11031,7 @@
   "deadline": "2027-02-16",
   "relevant": true,
   "detailed": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -10330,7 +11383,7 @@
   "deadline": "",
   "relevant": true,
   "detailed": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -10444,7 +11497,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -10478,7 +11531,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -10509,7 +11562,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11280,7 +12333,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11314,7 +12367,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11346,7 +12399,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11378,7 +12431,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11442,7 +12495,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11476,7 +12529,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11510,7 +12563,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -11651,7 +12704,7 @@
   "relevant": true,
   "detailed": true,
   "doc_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-s13-guideline-non-clinical-safety-evaluation-oligonucleotide-based-therapeutics-step-2b_en.pdf",
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -11740,7 +12793,7 @@
   "deadline": "2027-02-11",
   "relevant": true,
   "detailed": false,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -13262,7 +14315,7 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -13289,7 +14342,7 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -13317,7 +14370,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -13345,7 +14398,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -13411,7 +14464,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -13472,7 +14525,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13503,8 +14556,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
-  "is_primary": false,
+  "cluster_id": "d79fa2ea860c",
+  "is_primary": true,
   "date_checked": true
  },
  {
@@ -13534,7 +14587,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13567,7 +14620,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13598,7 +14651,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13629,7 +14682,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13660,7 +14713,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13724,7 +14777,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13757,7 +14810,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -13823,7 +14876,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "date_checked": true
  },
@@ -14497,8 +15550,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "bb843e8f996c",
-  "is_primary": false
+  "cluster_id": "b31cdf2b9203",
+  "is_primary": true
  },
  {
   "id": "99b2484e8fca",
@@ -14515,7 +15568,7 @@
   "importance": 1,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false,
   "title_vi": "Thông tin báo chí về vi phạm quy định dược tại Traphaco",
   "title_en": "Press information on pharmaceutical regulatory violations at Traphaco",
@@ -14592,8 +15645,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
-  "is_primary": true
+  "cluster_id": "d79fa2ea860c",
+  "is_primary": false
  },
  {
   "id": "f4d9d17f8c4d",
@@ -14625,7 +15678,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "6571b5cc6803",
+  "cluster_id": "d79fa2ea860c",
   "is_primary": false
  },
  {
@@ -14814,7 +15867,7 @@
   "relevant": true,
   "detailed": true,
   "doc_url": "https://www.pmda.go.jp/files/000240392.pdf",
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false
  },
  {
@@ -15162,8 +16215,8 @@
   "importance": 3,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "bb843e8f996c",
-  "is_primary": true,
+  "cluster_id": "b31cdf2b9203",
+  "is_primary": false,
   "title_vi": "Thanh tra Chính phủ chỉ rõ nhiều vi phạm trong quản lý, kinh doanh dược",
   "title_en": "Government Inspectorate points out multiple violations in pharmaceutical management and business",
   "summary_vi": "Kết luận của Thanh tra Chính phủ ngày 2026-12-11 chỉ ra nhiều vi phạm trong công tác quản lý và hoạt động kinh doanh dược phẩm.",
@@ -15195,7 +16248,7 @@
    "Q1"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH Q1 về thử nghiệm độ ổn định của hoạt chất và thuốc - Bước 5",
   "title_en": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
@@ -15430,7 +16483,7 @@
    "Q3C(R10)"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH Q3C(R10) về các chuyên luận sửa đổi đối với các PDE đặc hiệu hợp chất của Dichloromethane, N,N-Dimethylformamide và Ethylene Glycol - Bước 2b",
   "title_en": "ICH Q3C(R10) Guideline on revised monographs for compounds specific PDEs of Dichloromethane, N,NDimethylformamide and Ethylene Glycol - Step 2b",
@@ -15484,7 +16537,7 @@
    "S9"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH S13 về đánh giá an toàn phi lâm sàng các liệu pháp dựa trên oligonucleotide - Bước 2b",
   "title_en": "ICH S13 Guideline on non-clinical safety evaluation of oligonucleotide-based therapeutics - Step 2b",
@@ -15651,7 +16704,7 @@
    "Q9"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH Q1 về thử nghiệm độ ổn định của dược chất và sản phẩm dược phẩm - Bước 5",
   "title_en": "ICH Q1 Guideline on stability testing of drug substances and drug products - Step 5",
@@ -15901,7 +16954,7 @@
    "Q3C"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH Q3C(R10) về các chuyên luận sửa đổi cho giới hạn phơi nhiễm cho phép (PDE) cụ thể của Dichloromethane, N,N-Dimethylformamide và Ethylene Glycol - Bước 2b",
   "title_en": "ICH Q3C(R10) Guideline on revised monographs for compounds specific PDEs of Dichloromethane, N,N-Dimethylformamide and Ethylene Glycol - Step 2b",
@@ -15938,7 +16991,7 @@
    "S13"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Hướng dẫn ICH S13 về đánh giá an toàn phi lâm sàng đối với các liệu pháp điều trị dựa trên oligonucleotide - Bước 2b",
   "title_en": "ICH S13 Guideline on non-clinical safety evaluation of oligonucleotide-based therapeutics - Step 2b",
@@ -16290,7 +17343,7 @@
    "E6(R3)"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "Cập nhật thông tin mới về thuốc và hướng dẫn từ FDA tháng 12/2026",
   "title_en": "FDA updates on new drug approvals and guidance for December 2026",
@@ -17213,7 +18266,7 @@
   "importance": 3,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "title_vi": "Dự thảo Hướng dẫn về các nguyên tắc chấp nhận theo quy định đối với Phương pháp tiếp cận mới (NAMs) và phương pháp thử nghiệm 3Rs (Thay thế, Giảm bớt, Tinh chỉnh) - Lần sửa đổi 1",
@@ -17380,7 +18433,7 @@
    "Q2"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "title_vi": "Dự thảo hướng dẫn về nguyên tắc công nhận theo quy định đối với Phương pháp tiếp cận mới (NAM) và các cách tiếp cận thử nghiệm 3Rs (Thay thế, Giảm bớt, Tinh chỉnh) - Bản sửa đổi số 1",
@@ -19426,7 +20479,7 @@
    "E6(R3)"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "title_vi": "Nhóm công tác Thanh tra Thực hành Lâm sàng Tốt (GCP IWG) của EMA",
@@ -19461,7 +20514,7 @@
    "E6(R3)"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "title_vi": "Kế hoạch công tác giai đoạn 2027-2029 của Nhóm công tác Thanh tra GCP (GCP IWG)",
@@ -20094,7 +21147,7 @@
    "E6(R3)"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "E6(R3) Thực hành lâm sàng tốt: Phụ lục 2",
   "title_en": "E6(R3) Good Clinical Practice: Annex 2",
@@ -21076,7 +22129,7 @@
    "Q1"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "deep": {
@@ -22811,7 +23864,7 @@
    "S7B"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true,
   "deep": {
@@ -24813,7 +25866,7 @@
    "S7B"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "title_vi": "E14 và S7B Đánh giá lâm sàng và phi lâm sàng về kéo dài khoảng QT/QTc và tiềm năng gây loạn nhịp - Hỏi và Đáp (R1)",
   "title_en": "E14 and S7B Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential--Questions and Answers (R1)",
@@ -25723,8 +26776,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "81d1b4f7ab52",
-  "is_primary": false,
+  "cluster_id": "5c085347d2e5",
+  "is_primary": true,
   "updated": "2026-12-08",
   "date_checked": true
  },
@@ -25762,7 +26815,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "7e46343cd24c",
+  "cluster_id": "ea795fb9e086",
   "is_primary": false,
   "date_checked": true
  },
@@ -25821,7 +26874,7 @@
    "M11"
   ],
   "ai": true,
-  "cluster_id": "81d1b4f7ab52",
+  "cluster_id": "5c085347d2e5",
   "is_primary": false,
   "updated": "2026-12-08",
   "date_checked": true,
@@ -26407,8 +27460,8 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "81d1b4f7ab52",
-  "is_primary": true,
+  "cluster_id": "5c085347d2e5",
+  "is_primary": false,
   "updated": "2026-11-13",
   "date_checked": true
  },
@@ -26443,7 +27496,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "cluster_id": "81d1b4f7ab52",
+  "cluster_id": "5c085347d2e5",
   "is_primary": false,
   "updated": "2026-11-06",
   "date_checked": true
@@ -26932,7 +27985,7 @@
    "Q9"
   ],
   "ai": true,
-  "cluster_id": "81d1b4f7ab52",
+  "cluster_id": "5c085347d2e5",
   "is_primary": false,
   "date_checked": true,
   "deep": {
@@ -27638,8 +28691,8 @@
    "S7B"
   ],
   "ai": true,
-  "cluster_id": "7e46343cd24c",
-  "is_primary": true,
+  "cluster_id": "ea795fb9e086",
+  "is_primary": false,
   "date_checked": true,
   "deep": {
    "background_vi": "Tài liệu ICH E14/S7B Q&As (R1) được ban hành nhằm cập nhật và làm rõ các khía cạnh kỹ thuật trong việc đánh giá nguy cơ kéo dài khoảng QT/QTc và nguy cơ loạn nhịp tim đối với dược phẩm mới. Tài liệu này thay thế phiên bản kết hợp ban hành năm 2022 để đáp ứng các tiến bộ khoa học và câu hỏi thực tế từ quá trình triển khai toàn cầu. Sự ra đời của bộ Q&A nhằm mục đích hỗ trợ hài hòa hóa các tiêu chuẩn đánh giá giữa các cơ quan quản lý và ngành công nghiệp dược.",
@@ -28799,8 +29852,8 @@
    "E8(R1)"
   ],
   "ai": true,
-  "cluster_id": "0b6b04971409",
-  "is_primary": false,
+  "cluster_id": "cb0077b82c28",
+  "is_primary": true,
   "date_checked": true,
   "deep": {
    "background_vi": "Trong hai thập kỷ kể từ lần soạn thảo đầu tiên, các thử nghiệm lâm sàng đã trở nên phức tạp hơn đáng kể về thiết kế, việc ứng dụng công nghệ, khối lượng dữ liệu thu thập và sự tham gia của các cơ sở xét nghiệm trung tâm. Phiên bản sửa đổi ICH E6(R3) ra đời nhằm đáp ứng các thách thức trong bối cảnh quản 1 lý toàn cầu hiện nay, đồng thời xây dựng dựa trên các khái niệm cốt lõi từ hướng dẫn ICH E8(R1).",
@@ -29193,8 +30246,8 @@
    "S13"
   ],
   "ai": true,
-  "cluster_id": "0b6b04971409",
-  "is_primary": true,
+  "cluster_id": "cb0077b82c28",
+  "is_primary": false,
   "date_checked": true,
   "deep": {
    "background_vi": "Đại hội đồng ICH tổ chức cuộc họp định kỳ sáu tháng vào ngày 2-3 tháng 6 năm 2026 tại Rio de Janeiro, Brazil, nhằm tổng kết hoạt động hợp tác quốc tế, công bố các mốc phát triển hướng dẫn kỹ thuật mới và định hướng chiến lược hoạt động giai đoạn 2026-2030. Cuộc họp có sự tham gia của các ủy ban quản lý, ban chỉ đạo MedDRA và 12 nhóm công tác chuyên gia hoạt động song song.",
@@ -29311,7 +30364,7 @@
    "S13"
   ],
   "ai": true,
-  "cluster_id": "0b6b04971409",
+  "cluster_id": "cb0077b82c28",
   "is_primary": false,
   "date_checked": true,
   "deep": {
@@ -34040,25 +35093,6 @@
   "relevant": true
  },
  {
-  "id": "fce1d9d489c4",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xOTV2dW1VcFdObkxuTUhDblczNzl2SmJXQ0kzWUR2bmhGdEFpTVJic00wWG9ibHBqOTB0M2xrbGNrTGdsb25SeWlIdGFIcERF?oc=5",
-  "title": "News Details - ECA Academy - GMP-Compliance.org",
-  "published": "2017-10-15",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "fce1d9d489c4",
-  "is_primary": true,
-  "date_checked": true
- },
- {
   "id": "666dfc1914b0",
   "source_id": "eca-gmp-news",
   "agency": "Tổng hợp",
@@ -34069,13 +35103,26 @@
   "published": "2017-10-15",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "666dfc1914b0",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Phụ lục 3: Sản xuất thuốc phóng xạ từ Học viện ECA",
+  "title_en": "EU GMP Annex 3: Manufacture of Radiopharmaceuticals from ECA Academy",
+  "summary_vi": "Thông tin chi tiết về EU GMP Phụ lục 3 liên quan đến hoạt động sản xuất thuốc phóng xạ do ECA Academy cung cấp.",
+  "summary_en": "Detailed information regarding EU GMP Annex 3 concerning the manufacture of radiopharmaceuticals, provided by ECA Academy.",
+  "key_points_vi": [
+   "Cập nhật nội dung liên quan đến EU GMP Phụ lục 3 về sản xuất thuốc phóng xạ."
+  ],
+  "key_points_en": [
+   "Updates concerning EU GMP Annex 3 for the manufacture of radiopharmaceuticals."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "045834a54a90",
@@ -34091,10 +35138,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "045834a54a90",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "GMP cho thuốc sinh học - ECA Academy",
+  "title_en": "GMP for Biopharmaceuticals - ECA Academy",
+  "summary_vi": "Bài viết từ ECA Academy cung cấp thông tin về các yêu cầu Thực hành tốt sản xuất (GMP) đối với việc sản xuất thuốc sinh học.",
+  "summary_en": "An article from ECA Academy providing information on Good Manufacturing Practice (GMP) requirements for the production of biopharmaceuticals.",
+  "key_points_vi": [
+   "Đề cập đến quy định GMP áp dụng cho thuốc sinh học."
+  ],
+  "key_points_en": [
+   "Covers GMP regulations applicable to biopharmaceuticals."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "471363ed7807",
@@ -34107,13 +35167,26 @@
   "published": "2017-10-15",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "471363ed7807",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn PIC/S về Thực hành tốt sản xuất thuốc chuẩn bị tại cơ sở y tế (PIC/S PE 010-4)",
+  "title_en": "PIC/S Guide to Good Manufacturing Practices of preparation of medicinal products in healthcare establishments (PIC/S PE 010-4)",
+  "summary_vi": "Tài liệu hướng dẫn của PIC/S (PE 010-4) về Thực hành tốt sản xuất thuốc đối với việc chuẩn bị các sản phẩm thuốc tại các cơ sở chăm sóc sức khỏe.",
+  "summary_en": "The PIC/S guide (PE 010-4) on Good Manufacturing Practices for the preparation of medicinal products in healthcare establishments.",
+  "key_points_vi": [
+   "Áp dụng cho việc chuẩn bị thuốc tại cơ sở y tế theo tiêu chuẩn PIC/S PE 010-4."
+  ],
+  "key_points_en": [
+   "Applies to medicinal product preparation in healthcare establishments under PIC/S PE 010-4."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "3c7a116f194c",
@@ -34126,13 +35199,26 @@
   "published": "2017-10-15",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "3c7a116f194c",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Phụ lục 19: Mẫu đối chứng và mẫu lưu",
+  "title_en": "EU GMP Annex 19: Reference and Retention Samples",
+  "summary_vi": "Cập nhật về Phụ lục 19 của EU GMP liên quan đến các yêu cầu đối với mẫu đối chứng và mẫu lưu trong sản xuất dược phẩm.",
+  "summary_en": "Update on EU GMP Annex 19 concerning requirements for reference and retention samples in pharmaceutical manufacturing.",
+  "key_points_vi": [
+   "Quy định về mẫu đối chứng và mẫu lưu theo EU GMP Phụ lục 19."
+  ],
+  "key_points_en": [
+   "Regulations on reference and retention samples according to EU GMP Annex 19."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "cfcd44798e0e",
@@ -34148,10 +35234,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "cfcd44798e0e",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thiết kế thiết bị tuân thủ GMP là gì?",
+  "title_en": "What is GMP compliant Equipment Design?",
+  "summary_vi": "Bài viết thảo luận về các tiêu chuẩn và định nghĩa thiết kế thiết bị sao cho tuân thủ các nguyên tắc GMP trong ngành dược.",
+  "summary_en": "An article discussing standards and definitions for equipment design to comply with GMP principles in the pharmaceutical industry.",
+  "key_points_vi": [
+   "Giải thích các tiêu chí thiết kế thiết bị đạt chuẩn GMP."
+  ],
+  "key_points_en": [
+   "Explains criteria for designing GMP-compliant equipment."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "7e0198d1838a",
@@ -34164,13 +35263,28 @@
   "published": "2017-03-05",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "7e0198d1838a",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Phụ lục 14: Sản xuất sản phẩm có nguồn gốc từ máu hoặc huyết tương người",
+  "title_en": "EU GMP Annex 14: Manufacture of Products derived from Human Blood or Human Plasma",
+  "summary_vi": "Thông tin về EU GMP Phụ lục 14 áp dụng cho quá trình sản xuất các sản phẩm có nguồn gốc từ máu hoặc huyết tương người, với thời hạn hiệu lực từ ngày 30 tháng 11 năm 2011.",
+  "summary_en": "Information on EU GMP Annex 14 regarding the manufacture of products derived from human blood or human plasma, with an operational deadline of 30 November 2011.",
+  "key_points_vi": [
+   "Áp dụng cho nhà sản xuất sản phẩm từ máu và huyết tương người.",
+   "Hạn chót có hiệu lực: 30/11/2011."
+  ],
+  "key_points_en": [
+   "Applies to manufacturers of human blood and plasma-derived products.",
+   "Deadline for coming into operation: 30 November 2011."
+  ],
+  "deadline": "2011-11-30",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "8125786ffb93",
@@ -34182,14 +35296,27 @@
   "title": "What are the regulatory Definitions for \"Ambient\", \"Room Temperature\" and \"Cold Chain\"? - ECA Academy - GMP-Compliance.org",
   "published": "2017-03-02",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
+  "category": "Guideline/Guidance mới",
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "8125786ffb93",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Định nghĩa quy định đối với \"Nhiệt độ phòng\", \"Nhiệt độ môi trường\" và \"Chuỗi cung ứng lạnh\"?",
+  "title_en": "What are the regulatory Definitions for \"Ambient\", \"Room Temperature\" and \"Cold Chain\"?",
+  "summary_vi": "Bài viết tổng hợp các định nghĩa pháp lý và quy định về các dải nhiệt độ bảo quản như nhiệt độ môi trường, nhiệt độ phòng và chuỗi cung ứng lạnh trong ngành dược.",
+  "summary_en": "An article summarizing regulatory definitions for storage temperature ranges such as ambient, room temperature, and cold chain in the pharmaceutical industry.",
+  "key_points_vi": [
+   "Làm rõ các thuật ngữ nhiệt độ trong quản lý chuỗi cung ứng dược phẩm."
+  ],
+  "key_points_en": [
+   "Clarifies temperature terms in pharmaceutical supply chain management."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "fb370d6dbedd",
@@ -34202,13 +35329,26 @@
   "published": "2017-03-02",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "fb370d6dbedd",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Chương 5: Sản xuất",
+  "title_en": "EU GMP Chapter 5: Production",
+  "summary_vi": "Tổng quan về các yêu cầu và hướng dẫn trong Chương 5 của EU GMP tập trung vào hoạt động sản xuất dược phẩm.",
+  "summary_en": "An overview of requirements and guidance in EU GMP Chapter 5 focusing on pharmaceutical production activities.",
+  "key_points_vi": [
+   "Đề cập đến các nguyên tắc sản xuất theo EU GMP Chương 5."
+  ],
+  "key_points_en": [
+   "Covers manufacturing principles under EU GMP Chapter 5."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "cd12db154c38",
@@ -34221,13 +35361,26 @@
   "published": "2017-03-01",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "cd12db154c38",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu GMP đối với Phiếu kiểm nghiệm (CoA)",
+  "title_en": "GMP Requirements for Certificates of Analysis (CoA)",
+  "summary_vi": "Bài viết nêu rõ các yêu cầu tuân thủ GMP đối với nội dung và việc phát hành Phiếu kiểm nghiệm (Certificate of Analysis - CoA) trong sản xuất dược phẩm.",
+  "summary_en": "An article outlining GMP compliance requirements for the content and issuance of Certificates of Analysis (CoA) in pharmaceutical manufacturing.",
+  "key_points_vi": [
+   "Q định GMP liên quan đến CoA."
+  ],
+  "key_points_en": [
+   "GMP regulations related to CoAs."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "b2e447d12cb5",
@@ -34240,13 +35393,26 @@
   "published": "2017-03-01",
   "excerpt": "Nguồn: https://analytical.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "b2e447d12cb5",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Yêu cầu GMP đối với Phiếu kiểm nghiệm (CoA)",
+  "title_en": "GMP Requirements for Certificates of Analysis (CoA)",
+  "summary_vi": "Tài liệu chuyên khảo phân tích các yêu cầu kiểm soát chất lượng và GMP đối với Phiếu kiểm nghiệm (CoA).",
+  "summary_en": "A specialized monograph analyzing quality control and GMP requirements for Certificates of Analysis (CoA).",
+  "key_points_vi": [
+   "Chi tiết kỹ thuật về CoA theo chuẩn GMP."
+  ],
+  "key_points_en": [
+   "Technical details on CoAs according to GMP standards."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "efb3afc3df30",
@@ -34258,16 +35424,29 @@
   "title": "ICH Q2(R1) Validation of Analytical Procedures: Text and Methodology - GMP-Compliance.org",
   "published": "2017-02-16",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [
    "Q2(R1)"
   ],
-  "ai": false,
+  "ai": true,
   "cluster_id": "efb3afc3df30",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "ICH Q2(R1) Thẩm định quy trình phân tích: Văn bản và phương pháp",
+  "title_en": "ICH Q2(R1) Validation of Analytical Procedures: Text and Methodology",
+  "summary_vi": "Giới thiệu hướng dẫn quốc tế ICH Q2(R1) về nguyên tắc và phương pháp thẩm định các quy trình phân tích dùng cho kiểm nghiệm thuốc.",
+  "summary_en": "Introduction to the ICH Q2(R1) international guideline on principles and methodology for validating analytical procedures used in drug testing.",
+  "key_points_vi": [
+   "Áp dụng cho việc thẩm định phương pháp phân tích trong hồ sơ chất lượng (CMC)."
+  ],
+  "key_points_en": [
+   "Applies to the validation of analytical methods in quality (CMC) documentation."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "13d83f6c1699",
@@ -34283,10 +35462,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "13d83f6c1699",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Tuân thủ GMP và FDA trong phòng thí nghiệm phân tích",
+  "title_en": "GMP/FDA Compliance in Analytical Laboratories",
+  "summary_vi": "Thông tin tổng quan về quy định tuân thủ GMP và FDA trong các phòng thí nghiệm phân tích từ nguồn GMP-Compliance.org.",
+  "summary_en": "Overview information on GMP and FDA compliance regulations in analytical laboratories from GMP-Compliance.org.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "83a1194c475b",
@@ -34302,10 +35489,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "83a1194c475b",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hợp đồng dược phẩm: Tuân thủ pháp lý và GMP",
+  "title_en": "Pharmaceutical Contracts: GMP and Legal Compliance",
+  "summary_vi": "Tài liệu từ GMP-Compliance.org đề cập đến các yêu cầu tuân thủ pháp lý và GMP trong hợp đồng dược phẩm.",
+  "summary_en": "Documentation from GMP-Compliance.org covering legal and GMP compliance requirements in pharmaceutical contracts.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "4a7359cf7691",
@@ -34319,145 +35514,20 @@
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "4a7359cf7691",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "9be3864102c8",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0tlc3NzMjlPcjVDaHBFemYxbEZVcE0tY0N3aGxiamY4UVlVSEhWbVFxWW9ZWjFuMnEtMWxTNC1UVk9zRUhuLWpmYU45RjRSMGJja0NibWxxd3AtTFItWjBwYlNveUxJdlpfbTZZZ2lPQmJxSTI2MTlUd0NkMU1DN0pENXQzbjU0VlhObU9qTXF4VnZtLU9RSHdPM3JSXzNyY0t2M2VCUl9BblpZR3c?oc=5",
-  "title": "Avoiding non-Compliance in Packaging Operations - Live Online Training - GMP-Compliance.org",
-  "published": "2017-02-14",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "9be3864102c8",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "076ef3924ae1",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zazNJY3pkdlZqZHVKUEsxUm13T1lFM2lvSlVuWlZkVFdqSERHZ0V1eWVTeUYydUdFYjZIOHV4d1NKRmplRXBTWjZkSHdkNmFWNmJiRV9GblM5a0p1NE4tNGF2cnNiNkU?oc=5",
-  "title": "GMP Guideline Database - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "076ef3924ae1",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "0b8c64c34be6",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xdGFlS2xCV3NFSElEcTlrQnFjS2tiLTBxdzh2dVNMbF95cXMzRmdwWUpNa1JibHV3eG9xb1dQTHYyTDBpaHR1NTNZVTlwTzdHSkEwa0VaR2NzRDRB?oc=5",
-  "title": "About the Academy - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "0b8c64c34be6",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "db46d09d6cd0",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1hQdzl2eE9xOVRHS1hVOXN5Mzl5b3NJdXRwRkRYZVNBZnhkbUNSVy1Sd2pTclJCVUdwdEVPN21yWTFYTGpwOGlrLW0yYnlaNEMwV3BFVFcxRjlkQU95MERBVTh2R1pnQVhrejVaZFdtNFdiS3dpOG85bk1SWjVwUktR?oc=5",
-  "title": "GMP Training Courses & Conferences by topic - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "db46d09d6cd0",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "81bf28128a1c",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VnowdUlvM1NoWXpZWEtCYjVSamlfSlFobDJ2V3Itc2pzam05MTBkcTQ0WEMtLWZGeUUxZXVadHRjbFJfUWgyZlJQYWZUUlRmMXRlRmgyTUNrUXhYbXZ0RVljQmVxZ1puMXlESDUtQW5fQXQ0Qnc?oc=5",
-  "title": "All GMP Courses & Conferences - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "81bf28128a1c",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "3d67dfd5ef04",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NQm1KTkIzRGQyRmNWaFVRbUx0SVJReVdHTUt2VHM0SW1veFI4ejI0VG5ZOEhDNml0SURublpxdzhSMEw3Uk44WEI3SWRfMjcwWWFSWkNRVTd5NkNCaUVCYmZjcmd0QQ?oc=5",
-  "title": "All Current GMP News - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "3d67dfd5ef04",
-  "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "db77c6717a00",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kVHVkVmNURmFkRWluMjFsRFIxdmJFMTF2YkdxVjkxQ1F3OGxDaUdYaDRUaDM3TngwSTJkVzJTQkZEVGk1TmxBaWh1MWFmSUYtbVltLXZsTXA?oc=5",
-  "title": "Subscribe GMP Newsletter - ECA Academy - GMP-Compliance.org",
-  "published": "2017-02-10",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "db77c6717a00",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Phụ lục 16: Chứng nhận bởi Người có thẩm quyền (QP) và Xuất xưởng lô",
+  "title_en": "EU GMP Annex 16: Certification by a Qualified Person and Batch Release",
+  "summary_vi": "Thông tin về EU GMP Phụ lục 16 liên quan đến việc chứng nhận bởi Người có thẩm quyền (QP) và quy trình xuất xưởng lô sản phẩm.",
+  "summary_en": "Information regarding EU GMP Annex 16 concerning certification by a Qualified Person (QP) and batch release processes.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "9d1511b91519",
@@ -34473,10 +35543,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "9d1511b91519",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Cơ sở dữ liệu thanh tra GMP",
+  "title_en": "GMP Inspection Databases",
+  "summary_vi": "Bài viết cung cấp thông tin về các cơ sở dữ liệu thanh tra GMP từ trang GMP-Compliance.org.",
+  "summary_en": "The article provides information on GMP inspection databases from GMP-Compliance.org.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "c9a52d6b25ae",
@@ -34492,10 +35570,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "c9a52d6b25ae",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Đào tạo, Hướng dẫn và Xu hướng GMP từ ECA Academy",
+  "title_en": "GMP Training, GMP Guidelines, GMP Trends - ECA Academy",
+  "summary_vi": "Tổng hợp thông tin về đào tạo, hướng dẫn và xu hướng GMP từ ECA Academy.",
+  "summary_en": "Compilation of information regarding GMP training, guidelines, and trends from ECA Academy.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "98654b415b40",
@@ -34511,10 +35597,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "98654b415b40",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thông tin về vắc xin Varivax",
+  "title_en": "Information on Varivax Vaccine",
+  "summary_vi": "Thông báo từ Cục Quản lý Dược liên quan đến sản phẩm vắc xin Varivax.",
+  "summary_en": "Announcement from DAV regarding the Varivax vaccine product.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "244fd014ccae",
@@ -34530,29 +35624,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "244fd014ccae",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "885e0efd24a7",
-  "source_id": "dav",
-  "agency": "DAV",
-  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
-  "first_seen": "2026-12-13T16:31:04+00:00",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFIyMDllS3N6V1RiNF9ITFRscjJxU3Jjd0U1amFTOE9zVVFEVTRXLWk0ampVU2hKZkN4c01VQTBlUl9yOTZQVkEwZzk5bkxxM1RRUGsyXzRUVmp2aEJDbkdveFk1RFMyNzdSYUtOenN1NGVLRkhQM0JwN3lHOXR3djJBTzVnU1hyR1pEM3NzV3MyVV9rbEcwNw?oc=5",
-  "title": "Hướng dẫn của ASEAN về \"Thực hành tốt sản xuất mỹ phẩm\" (CGMP-ASEAN)",
-  "published": "2015-11-16",
-  "excerpt": "Nguồn: https://dav.gov.vn",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "885e0efd24a7",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Thông tin về vắc xin Infanrix Hexa",
+  "title_en": "Information on Infanrix Hexa",
+  "summary_vi": "Tài liệu từ Cục Quản lý Dược liên quan đến vắc xin Infanrix Hexa.",
+  "summary_en": "Document from DAV concerning the Infanrix Hexa vaccine.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "ba90ef2d85df",
@@ -34568,10 +35651,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "ba90ef2d85df",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Sự thật về quy tắc 3D/6D trong GMP",
+  "title_en": "The Truth about the 3D/6D Rule",
+  "summary_vi": "Bài viết thảo luận về quy tắc 3D/6D liên quan đến hệ thống nước trong sản xuất dược phẩm theo tiêu chuẩn GMP.",
+  "summary_en": "The article discusses the 3D/6D rule concerning water systems in pharmaceutical manufacturing under GMP standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "ea9f7a012419",
@@ -34587,10 +35678,18 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "ea9f7a012419",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Quy định các SOP nào bắt buộc theo GMP?",
+  "title_en": "Which SOPs are required by GMP?",
+  "summary_vi": "Bài viết phân tích các Quy trình thao tác chuẩn (SOP) nào được yêu cầu theo tiêu chuẩn GMP.",
+  "summary_en": "The article analyzes which Standard Operating Procedures (SOPs) are required by GMP standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "d06f7de331c9",
@@ -34603,13 +35702,21 @@
   "published": "2011-02-10",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "d06f7de331c9",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EMA công bố hai tài liệu về Tuyên bố của QP liên quan đến tuân thủ GMP của hoạt chất (API)",
+  "title_en": "EMA publishes two documents on the QP Declaration concerning GMP Compliance of the API",
+  "summary_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã công bố hai tài liệu về Tuyên bố của Người có thẩm quyền (QP) liên quan đến việc tuân thủ GMP của hoạt chất (API).",
+  "summary_en": "The European Medicines Agency (EMA) published two documents on the Qualified Person (QP) Declaration concerning the GMP compliance of the active substance (API).",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "3c9277cb6522",
@@ -34621,14 +35728,22 @@
   "title": "EUROPEAN COMMISSION Brussels, 25 November 2008 (rev.) EudraLex The Rules Governing Medicinal Products in the European Union Volu - GMP-Compliance.org",
   "published": "2008-11-25",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "3c9277cb6522",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EudraLex Quy định về các sản phẩm dược phẩm tại Liên minh Châu Âu",
+  "title_en": "EudraLex The Rules Governing Medicinal Products in the European Union",
+  "summary_vi": "Ủy ban Châu Âu công bố cập nhật EudraLex tập hợp các quy định quản lý sản phẩm dược phẩm tại Liên minh Châu Âu.",
+  "summary_en": "The European Commission published an update to EudraLex containing the rules governing medicinal products in the European Union.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "79130b3901f2",
@@ -34640,13 +35755,21 @@
   "title": "Guidance for Industry - GMP-Compliance.org",
   "published": "2003-10-27",
   "excerpt": "Nguồn: https://academy.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "79130b3901f2",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn dành cho ngành công nghiệp dược phẩm",
+  "title_en": "Guidance for Industry",
+  "summary_vi": "Tài liệu hướng dẫn dành cho ngành công nghiệp dược phẩm được tổng hợp trên cổng thông tin GMP-Compliance.org.",
+  "summary_en": "Guidance document for the pharmaceutical industry compiled on the GMP-Compliance.org portal.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  }
 ]

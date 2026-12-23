@@ -1,0 +1,45 @@
+{
+ "background_vi": "FDA đã gửi thư cảnh báo cho trang web Dose4Cure vì các hành vi vi phạm nghiêm trọng liên quan đến việc phân phối thuốc trái phép. Trang web này bị phát hiện quảng bá và kinh doanh các thuốc thuộc nhóm opioid và benzodiazepine mà không có phê duyệt chính thức từ FDA, gây nguy cơ lớn cho sức khỏe cộng đồng tại Mỹ. Hành động này nằm trong nỗ lực kiểm soát tình trạng lạm dụng thuốc gây nghiện và bảo vệ người tiêu dùng khỏi các sản phẩm không đảm bảo chất lượng.",
+ "background_en": "The FDA issued a warning letter to the website Dose4Cure regarding significant violations related to the illegal distribution of drug products. The website was found to be promoting and selling unapproved opioid and benzodiazepine drug products, posing substantial risks to U.S. public health. This action is part of the FDA's ongoing efforts to address the opioid epidemic and protect consumers from unsafe, unapproved, or misbranded medical products.",
+ "details_vi": [
+  "FDA đã thực hiện đánh giá website www.dose4cure.com vào ngày 06/11/2026 và xác định nhiều vi phạm liên quan đến Đạo luật Thực phẩm, Dược phẩm và Mỹ phẩm Liên bang (FD&C Act).",
+  "Trang web này kinh doanh các thuốc opioid chưa được phê duyệt như 'Tramadol 100mg' và 'Mitidol-100', vốn là các sản phẩm yêu cầu kiểm soát chặt chẽ do nguy cơ gây nghiện, suy hô hấp và tử vong.",
+  "Các sản phẩm benzodiazepine như 'Ksalol 1mg' và 'Xanax 1mg' cũng được chào bán mà không có hồ sơ đăng ký hợp lệ theo mục 505 của FD&C Act, mặc dù đây là nhóm thuốc tiềm ẩn nguy cơ lạm dụng cao.",
+  "Các sản phẩm này bị coi là 'misbranded' (ghi nhãn sai quy định) do thiếu hướng dẫn sử dụng đầy đủ cho người dùng và không yêu cầu đơn thuốc từ bác sĩ được cấp phép theo mục 503(b)(1).",
+  "FDA nhấn mạnh rằng việc sử dụng đồng thời các nhóm thuốc này, đặc biệt là khi kết hợp với cồn hoặc các thuốc ức chế thần kinh trung ương khác, có thể dẫn đến hậu quả nghiêm trọng như hôn mê hoặc tử vong.",
+  "Cơ quan yêu cầu Dose4Cure phải ngay lập tức chấm dứt việc cung cấp các loại thuốc chưa được phê duyệt này cho người tiêu dùng tại Mỹ và gửi phản hồi bằng văn bản trong vòng 15 ngày làm việc."
+ ],
+ "details_en": [
+  "The FDA conducted a review of the website www.dose4cure.com on November 6, 2026, identifying multiple violations of the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+  "The website was found to be marketing unapproved opioid products such as 'Tramadol 100mg' and 'Mitidol-100', which carry significant risks of addiction, respiratory depression, and death.",
+  "Benzodiazepine products like 'Ksalol 1mg' and 'Xanax 1mg' were also sold without valid FDA drug applications under section 505 of the FD&C Act, despite their known potential for abuse.",
+  "The products are classified as 'misbranded' because they lack adequate directions for use for laypeople and do not require a prescription from a licensed practitioner, violating section 503(b)(1).",
+  "The FDA highlighted the severe public health risk associated with using these substances, particularly when co-used with other central nervous system depressants, which can lead to coma or fatal overdose.",
+  "Dose4Cure is required to immediately stop offering these unapproved drugs to U.S. consumers and submit a written response detailing corrective and preventive actions within 15 business days."
+ ],
+ "affected_vi": "Các đơn vị kinh doanh dược phẩm trực tuyến, các website cung cấp thuốc xuyên biên giới vào thị trường Mỹ, và người tiêu dùng đang tiếp cận các nguồn thuốc không rõ nguồn gốc.",
+ "affected_en": "Online pharmacies, cross-border pharmaceutical retailers targeting the U.S. market, and consumers accessing potentially unsafe medication through unregulated online sources.",
+ "timeline": [
+  {
+   "date": "2026-11-06",
+   "event_vi": "FDA thực hiện kiểm tra và đánh giá website www.dose4cure.com.",
+   "event_en": "FDA performed a review and inspection of the website www.dose4cure.com."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "FDA ban hành thư cảnh báo chính thức đối với Dose4Cure.",
+   "event_en": "FDA issued the formal warning letter to Dose4Cure."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp kinh doanh dược phẩm trực tuyến cần đảm bảo tuân thủ nghiêm ngặt quy định về nhãn thuốc và yêu cầu đơn thuốc của thị trường mục tiêu.",
+  "Cần thường xuyên rà soát hồ sơ sản phẩm để đảm bảo tất cả các hoạt chất (đặc biệt là nhóm opioid/benzodiazepine) đều đã được phê duyệt tại quốc gia nhập khẩu.",
+  "Các đơn vị xuất khẩu thuốc cần lưu ý rằng FDA có thể phối hợp với cơ quan quản lý nước sở tại để chặn các sản phẩm vi phạm tại cửa khẩu."
+ ],
+ "implications_en": [
+  "Online pharmaceutical retailers must ensure strict compliance with labeling requirements and prescription mandates in their target markets.",
+  "Regular audits of product portfolios are necessary to ensure that all active ingredients, especially controlled substances like opioids/benzodiazepines, are fully approved in the destination countries.",
+  "Exporters should be aware that the FDA may collaborate with local regulatory authorities to detain or refuse admission of unapproved/misbranded products at the border."
+ ],
+ "source_excerpt": "Delivery Method: VIA EMAIL WITH READ RECEIPT Product: Drugs Recipient: Dose4Cure / www.dose4cure.com United States contact@dose4cure.com Issuing Office: Center for Drug Evaluation and Research (CDER) United States December 11, 2026 WARNING LETTER Reference number: MARCS-CMS 741223 To Dose4Cure: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) review of your website www.dose4cure.com and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist in connection with your products or operations. It is your responsibility to ensure that you comply with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. As discussed below, FDA has observed that www.dose4cure.com introduces into interstate commerce unapproved and misbranded opioids. Opioid addiction and abuse have created an immense public health crisis, and the death toll is staggering. Given the severity of the opioid epidemic, the easy availability of opioids via the Internet poses significant risks to U.S. consumers. FDA has also observed that www.dose4cure.com introduces into interstate commerce unapproved and misbranded benzodiazepine drug products. Benzodiazepines are drug products with an acknowledged potential for abuse, and it is important to address the public health impact of their nonmedical use. Benzodiazepine nonmedical use is widespread, and individuals frequently co-use benzodiazepines with alcohol, prescription opioids, and illicit drugs. Associated harms of benzodiazepine nonmedical use are substantial but occur primarily when people use benzodiazepines in combination with other drugs. Further, in cases where benzodiazepines were co-used with other substances, medical outcomes are typically more severe than in cases involving benzodiazepines alone. Polysubstance overdose deaths account for the vast majority of overdose deaths documenting involvement of benzodiazepines. There are inherent risks to consumers who purchase unapproved and misbranded drug products. Unapproved new drugs do not carry the same …"
+}

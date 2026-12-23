@@ -1,0 +1,49 @@
+{
+ "background_vi": "Hướng dẫn mới này được ban hành nhằm cập nhật các tiêu chuẩn và tiến bộ khoa học trong việc đánh giá dược động học của thuốc ở bệnh nhân suy giảm chức năng gan, thay thế cho phiên bản hướng dẫn cũ đã ban hành năm 2003. Chức năng gan bị suy giảm có thể làm thay đổi sự hấp thu, phân bố, gắn kết protein, chuyển hóa và thải trừ thuốc, dẫn đến thay đổi dược động học hoặc dược lực học. Do đó, việc đặc tả tác động này từ sớm trong quá trình phát triển thuốc giúp đưa ra khuyến nghị liều dùng chính xác và tăng cường đưa bệnh nhân suy giảm chức năng gan vào thử nghiệm lâm sàng.",
+ "background_en": "This new guidance was issued to update scientific standards and advancements in assessing drug pharmacokinetics in patients with hepatic impairment, replacing the previous guidance version published in 2003. Impaired liver function can alter drug absorption, distribution, protein binding, metabolism, and excretion, resulting in changes to pharmacokinetics or pharmacodynamics. Therefore, characterizing this impact early in drug development helps establish accurate dosage recommendations and facilitates the inclusion of patients with hepatic impairment in clinical trials.",
+ "details_vi": [
+  "Văn bản quy định các trường hợp cần thực hiện nghiên cứu dược động học chuyên biệt ở bệnh nhân suy giảm chức năng gan: khi sự chuyển hóa hoặc bài tiết qua gan chiếm trên 30% quá trình thải trừ thuốc mẹ hoặc chất chuyển hóa có hoạt tính (thay đổi từ mức 20% trong bản 2003).",
+  "Nghiên cứu cũng được khuyến nghị khi những thay đổi nhỏ về nồng độ thuốc dẫn đến khác biệt lớn về hiệu quả hoặc an toàn, khi con đường thải trừ chưa được xác định rõ, hoặc khi thuốc dùng để điều trị bệnh gan hoặc có khả năng được sử dụng ở bệnh nhân suy gan.",
+  "Về phân loại mức độ suy giảm gan, bản dự thảo bổ sung tiêu chí NCI (Nhóm làm việc về rối loạn chức năng cơ quan của Viện Ung thư Quốc gia) cho bệnh nhân ung thư, ngoại trừ bệnh nhân ung thư gan mật.",
+  "Hệ thống phân loại Child-Pugh vẫn tiếp tục được duy trì là phương pháp được khuyến nghị đối với các đối tượng bị xơ gan và các chỉ định khác.",
+  "Phần thiết kế nghiên cứu rút gọn (reduced study designs) đã bị loại bỏ khỏi cấu trúc hướng dẫn, thay vào đó là các nguyên tắc thiết kế chung áp dụng cho mọi loại suy giảm gan.",
+  "Phân tích dược động học quần thể (PopPK) thu thập từ thử nghiệm lâm sàng có thể được chấp nhận là đủ để đánh giá nếu dữ liệu và số lượng đối tượng có mức độ suy giảm khác nhau được thể hiện đầy đủ.",
+  "Bản hướng dẫn năm 2003 chính thức bị rút bỏ và không còn hiệu lực sử dụng để xây dựng các khuyến nghị liên quan."
+ ],
+ "details_en": [
+  "The guidance outlines instances where a dedicated pharmacokinetic study in patients with hepatic impairment is recommended: when hepatic metabolism or excretion accounts for more than 30 percent of parent drug or active metabolite elimination, updated from 20 percent in the 2003 version.",
+  "A study is also recommended when small changes in drug concentrations lead to clinically significant differences in safety or effectiveness, when elimination pathways are not adequately characterized, or when the drug treats liver disease or is likely used in hepatic impairment patients.",
+  "Regarding hepatic impairment classification, the draft guidance adds the NCI (National Cancer Institute Organ Dysfunction Working Group) criteria for cancer patients, except for those with hepatobiliary cancer.",
+  "The Child-Pugh classification system remains the recommended method for subjects with cirrhosis and all other indications.",
+  "The separate section on reduced study designs has been removed, replacing it with general study design considerations for all categories of hepatic impairment.",
+  "Population pharmacokinetic (PopPK) analyses from clinical trials may be sufficient to characterize the impact if pharmacokinetic data and subjects with varying degrees of impairment are adequately represented.",
+  "The 2003 final guidance is officially withdrawn and should no longer be used to derive recommendations."
+ ],
+ "affected_vi": "Doanh nghiệp dược phẩm, nhà phát triển thuốc và các đơn vị thực hiện thử nghiệm lâm sàng, hồ sơ đăng ký thuốc mới (NDA/BLA) có thành phần chuyển hóa hoặc thải trừ qua gan.",
+ "affected_en": "Pharmaceutical companies, drug developers, clinical trial sponsors, and new drug application (NDA/BLA) filings involving drugs metabolized or eliminated via the liver.",
+ "timeline": [
+  {
+   "date": "2003",
+   "event_vi": "Phiên bản hướng dẫn cũ chính thức được ban hành (nay đã bị bãi bỏ)",
+   "event_en": "Previous guidance version officially published (now withdrawn)"
+  },
+  {
+   "date": "2026-12-01",
+   "event_vi": "Mốc thời gian khuyến nghị nộp ý kiến đóng góp cho bản dự thảo để FDA kịp xem xét trước khi làm bản chính thức",
+   "event_en": "Recommended deadline for submitting public comments on the draft to ensure FDA consideration before final guidance work"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có thuốc đang phát triển cần rà soát lại tỷ lệ chuyển hóa/thải trừ qua gan để xem có chạm ngưỡng mới trên 30% hay không.",
+  "Cần cập nhật tiêu chí phân loại suy giảm chức năng gan trên bệnh nhân ung thư theo tiêu chuẩn NCI thay vì chỉ dựa vào Child-Pugh.",
+  "Xem xét tích hợp phân tích dược động học quần thể (PopPK) từ sớm để giảm thiểu nhu cầu làm nghiên cứu chuyên biệt nếu dữ liệu đạt yêu cầu.",
+  "Theo dõi sát sao các cập nhật tiếp theo của FDA đối với văn bản này khi chuyển từ giai đoạn dự thảo sang chính thức."
+ ],
+ "implications_en": [
+  "Drug developers with pipeline products should review hepatic metabolism or elimination percentages to check against the new >30% threshold.",
+  "Update hepatic impairment classification criteria for cancer patients using NCI standards instead of relying solely on Child-Pugh.",
+  "Consider integrating population pharmacokinetic (PopPK) analyses early to potentially minimize the need for dedicated studies if data criteria are met.",
+  "Closely monitor future FDA updates as this draft guidance progresses toward finalization."
+ ],
+ "source_excerpt": "Podcast Thank you for joining us for another episode of the Guidance Recap Podcast. The Guidance Recap Podcast provides highlights for FDA guidance documents straight from the authors. My name is Kylie Haskins, and I am the host. In today’s episode, I am excited to be talking with Martina Sahre, Regulatory Scientific Reviewer in the Office of Clinical Pharmacology, which is within the Office of Translational Sciences at CDER. She will be sharing some thoughts with us on the newly published draft guidance titled, “Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage.” Welcome, Dr. Sahre! Thank you for speaking with us today. For listeners less familiar with this topic, why is it important to study the effect of hepatic impairment in drug development? The liver is involved in drug elimination through various pathways, chief among them metabolism and biliary excretion. When liver disease is present, these metabolic and excretory pathways can be affected. Liver disease can also affect drug absorption, distribution, protein binding, and systemic circulation. Therefore, hepatic impairment can result in changes in a drug's pharmacokinetics or pharmacodynamics or both. As a result, patients with hepatic impairment may need different dosage recommendations or additional safety monitoring. In some cases the drug may not be recommended at all for use in patients with hepatic impairment. Following from what I just said, characterizing the impact of hepatic impairment during clinical drug development is important to be able to provide these recommendations for use when the drug is ready to be approved. Further, when these assessments are done early in drug development, it can also facilitate the inclusion of patients with Hepatic impairment in clinical trials, which will improve the applicability of clinical trial findings and help identify ways to manage potential risks. How has FDA’s approach to evaluating hepatic impairment evolved from the previous version of the guidance published in 2003? The guidance includes updated recommendations on when to conduct a pharmacokinetic study in patients with hepatic impairment, how the degree of hepatic impairment is classified in patients with cancer, and it removed the stand-alone “reduced study design” category. We have also updated the considerations for derivation of dosage recommendations. The newly published draft guidance also describes how population …"
+}

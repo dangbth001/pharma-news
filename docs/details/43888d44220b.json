@@ -1,0 +1,59 @@
+{
+ "background_vi": "FDA duy trì một bảng dữ liệu trực tuyến tập hợp các thông tin cảnh báo an toàn, thu hồi và thông báo y tế công cộng mới nhất liên quan đến các sản phẩm dành cho trẻ em. Nguồn dữ liệu này giúp theo dõi các xu hướng an toàn liên quan đến dược phẩm, sinh phẩm, thiết bị y tế, thực phẩm và các sản phẩm quản lý khác.",
+ "background_en": "The FDA maintains an online searchable table compiling the latest safety communications, recalls, and public health alerts relevant to children. This resource helps monitor emerging safety trends related to drugs, biologics, medical devices, foods, and other regulated products.",
+ "details_vi": [
+  "Trang dữ liệu cập nhật liên tục các thông báo an toàn, thu hồi sản phẩm và thư gửi khách hàng từ nhiều nhà sản xuất khác nhau.",
+  "Bảng thông tin bao gồm các sự cố an toàn thuốc, thiết bị y tế, thực phẩm và thực phẩm bổ sung dành cho trẻ em từ cuối năm 2025 đến tháng 12 năm 2026.",
+  "Các cảnh báo thuốc đáng chú ý bao gồm cuộc điều tra nguy cơ ung thư máu liên quan đến liệu pháp gen Zolgensma vào tháng 11 năm 2026.",
+  "Cảnh báo về việc thu hồi viên nén cetirizine hydrochloride USP 5 mg do nguy cơ nhiễm chéo ranitidine vào tháng 7 năm 2026.",
+  "Cảnh báo rủi ro biến chứng thần kinh từ thuốc gây mê toàn diện liên quan đến biến thể di truyền ở bệnh nhân gốc Venezuela vào tháng 7 năm 2026.",
+  "Thu hồi thuốc bôi ngoài da MG217 Multi-Symptom Treatment Cream & Skin Protectant Eczema Cream vào tháng 5 năm 2026 do ô nhiễm vi sinh.",
+  "Cảnh báo nguy cơ ung thư máu mới với việc sử dụng Tazverik (tazemetostat) vào tháng 5 năm 2026, dẫn đến việc nhà tài trợ tự nguyện rút sản phẩm khỏi thị trường.",
+  "Nhiều cảnh báo và thông tin thu hồi thiết bị y tế cũng được ghi nhận như máy bơm insulin Tandem Mobi, hệ thống đo đường huyết, và các bộ dây thở dùng trong nhi khoa."
+ ],
+ "details_en": [
+  "The data page continuously updates safety communications, product recalls, and customer notification letters from various manufacturers.",
+  "The tracking table covers safety issues involving drugs, medical devices, foods, and dietary supplements for children spanning from late 2025 through December 2026.",
+  "Notable drug safety updates include an FDA investigation in November 2026 regarding the serious risk of malignancy linked to Zolgensma gene therapy.",
+  "A voluntary nationwide recall of cetirizine hydrochloride tablets USP 5 mg was reported in July 2026 due to potential cross-contamination with ranitidine.",
+  "An alert was issued in July 2026 regarding neurologic complications from general anesthesia linked to a genetic variant in patients of maternal Venezuelan ancestry.",
+  "MG217 Multi-Symptom Treatment Cream & Skin Protectant Eczema Cream was recalled in May 2026 due to microbial contamination.",
+  "In May 2026, FDA alerted providers and patients about an increased risk of new blood cancers with Tazverik (tazemetostat) use, prompting the sponsor to voluntarily withdraw the product.",
+  "Numerous medical device safety actions and recalls are also listed, including updates on Tandem Mobi insulin pumps, blood glucose meters, and pediatric breathing circuits."
+ ],
+ "affected_vi": "Doναh nghiệp dược phẩm, nhà sản xuất thiết bị y tế, nhà sản xuất thực phẩm, cơ sở phân phối và bệnh nhân nhi khoa chịu tác động trực tiếp từ các cảnh báo thu hồi và hướng dẫn an toàn này.",
+ "affected_en": "Pharmaceutical companies, medical device manufacturers, food producers, distributors, and pediatric patients are directly affected by these safety communications and recall notices.",
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "event_vi": "Cập nhật các thông báo thu hồi và cảnh báo an toàn mới cho thiết bị y tế như Smart Sock và hệ thống Allura/Azurion.",
+   "event_en": "Updated safety communications and recalls for medical devices such as Smart Sock and Allura/Azurion systems."
+  },
+  {
+   "date": "2026-11-06",
+   "event_vi": "FDA điều tra nguy cơ nghiêm trọng về bệnh ác tính liên quan đến liệu pháp gen Zolgensma.",
+   "event_en": "FDA investigates serious risk of malignancy linked to Zolgensma gene therapy."
+  },
+  {
+   "date": "2026-05-11",
+   "event_vi": "FDA cảnh báo nguy cơ ung thư máu mới khi sử dụng Tazverik (tazemetostat).",
+   "event_en": "FDA alerts about increased risk of new blood cancers with Tazverik (tazemetostat) use."
+  },
+  {
+   "date": "2026-07-20",
+   "event_vi": "Thu hồi viên nén cetirizine hydrochloride USP 5mg do nhiễm chéo ranitidine.",
+   "event_en": "Recall of cetirizine hydrochloride tablets USP 5mg due to ranitidine cross contamination."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký và đảm bảo chất lượng cần theo dõi sát các cảnh báo an toàn thuốc và thiết bị y tế từ FDA để cập nhật kịp thời hồ sơ tại Việt Nam.",
+  "Rà soát các sản phẩm có chứa hoạt chất tương tự (như tazemetostat, cetirizine) để đánh giá nguy cơ tiềm ẩn về chất lượng hoặc an toàn.",
+  "Cập nhật các thông tin an toàn nhi khoa nhằm hỗ trợ công tác quản lý rủi ro và đánh giá tỷ lệ lợi ích/nguy cơ cho thuốc nhập khẩu."
+ ],
+ "implications_en": [
+  "Regulatory affairs and quality assurance teams should closely monitor FDA drug and medical device safety communications to update local dossiers accordingly.",
+  "Review products containing similar active ingredients (such as tazemetostat, cetirizine) to assess potential quality or safety risks.",
+  "Update pediatric safety data to support risk management activities and benefit-risk assessments for imported pharmaceutical products."
+ ],
+ "source_excerpt": "The FDA monitors the safety of the products we regulate. When new or concerning trends about a product’s safety are identified, the FDA shares this information in online safety communications, recalls, public health alerts, press releases and other communication channels. The searchable table below shows a list of recent safety communications that are relevant to children. For a more complete listing of all safety communications, recalls, public health alerts and press releases, see the resources links below. Date Product(s) New Safety Issue or Update Announcement Product Type December 21, 2026 Select batches of T8340 Smart Sock New FDA reports that Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock Medical Devices December 21, 2026 Certain Allura and Azurion systems New FDA reports that Philips Medical Systems Nederland BV (Philips) has issued a letter to affected customers recommending certain Allura and Azurion systems have updated use instructions Medical Devices December 21, 2026 Certain 22mm Smoothbore Breathing Systems Update FDA reports that Intersurgical, Ltd. has issued an Urgent Medical Device Recall letter to affected customers recommending certain Smoothbore Breathing Systems be removed from where they are used or sold Medical Devices December 7, 2026 Cereal brand names: Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter New FDA reports that Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of certain cereal products due to a potential choking hazard Human Foods November 25, 2026 Tandem Mobi Insulin Pumps with Interoperable Technology New FDA reports that Tandem Diabetes has issued a letter to affected customers recommending certain insulin pumps identified for replacement be removed from where they are used or sold. Tandem Diabetes also issued a separate letter providing updated use instructions for all other Tandem Mobi Insulin Pumps with Interoperable Technology Medical Devices November 6, 2026 Zolgensma New FDA investigates serious risk of malignancy linked to Zolgensma gene therapy Drugs November 3, 2026 Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars New FDA advises consumers not to buy or serve Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars Human Foods October 30, 2026 StatStrip Glucose Hospital Meter Systems New FDA reports a hospital glucose …"
+}
