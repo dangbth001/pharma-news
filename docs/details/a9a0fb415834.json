@@ -1,0 +1,45 @@
+{
+ "background_vi": "Datascope/Getinge đã phát hành thông báo hiệu chỉnh đối với thiết bị bơm bóng đối nội tâm mạc (IABP) Cardiosave Hybrid và Cardiosave Rescue nằm ngoài Hoa Kỳ. Nguyên nhân là do các bo mạch quản lý nguồn (PMB) hoặc bo mạch điều khiển van điện từ (SCB) có thể chứa tụ điện bị lắp ngược cực tính, dẫn đến nguy cơ lỗi sạc pin, không khởi động được hoặc ngắt quãng liệu pháp điều trị. FDA đã xếp loại đây là vụ thu hồi/hiệu chỉnh mức độ nghiêm trọng nhất do tiềm ẩn nguy cơ tử vong hoặc tổn thương nghiêm trọng nếu thiết bị ngừng hoạt động đột ngột.",
+ "background_en": "Datascope/Getinge has issued a correction notice for Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps (IABPs) located outside the United States. The issue stems from Power Management Boards (PMB) or Solenoid Control Boards (SCB) potentially containing capacitors installed with reversed polarity, leading to risks of battery charging failures, power-on failures, or therapy interruptions. The FDA has identified this recall as the most serious type due to the potential risk of serious injury or death if the device shuts down unexpectedly.",
+ "details_vi": [
+  "Đợt hiệu chỉnh này áp dụng cho các dòng thiết bị Cardiosave Hybrid IABP và Cardiosave Rescue IABP được sản xuất từ ngày 01/05/2011 đến ngày 01/10/2026 và phân phối từ ngày 06/03/2012 đến ngày 26/10/2026.",
+  "Lỗi xuất phát từ các tụ điện trên bo mạch PMB hoặc SCB bị lắp ngược cực tính, có thể suy giảm theo thời gian và gây ra hiện tượng lỗi sạc pin, không bật được nguồn, gián đoạn liệu pháp hoặc tắt máy bất ngờ.",
+  "Nhà sản xuất khuyến cáo khách hàng không thu hồi thiết bị khỏi vị trí sử dụng nhưng cần đảm bảo luôn có sẵn thiết bị IABP dự phòng hoặc phương án hỗ trợ thay thế trong quá trình chờ kiểm tra và khắc phục.",
+  "Khuyến cáo không sử dụng thiết bị Cardiosave cho việc vận chuyển giữa các bệnh viện, đặc biệt đối với bệnh nhân có tình trạng nặng, cho đến khi thiết bị được kỹ thuật viên của Getinge kiểm tra và hoàn tất việc sửa chữa.",
+  "Người dùng tuyệt đối không tự ý kiểm tra hoặc thay thế bo mạch PMB hoặc SCB; kỹ thuật viên dịch vụ của Getinge sẽ trực tiếp kiểm tra số sê-ri của bo mạch và thay thế các linh kiện bị ảnh hưởng.",
+  "Tính đến ngày 30/10/2026, nhà sản xuất ghi nhận chưa có báo cáo nào về thương tích nghiêm trọng hay tử vong liên quan đến lỗi kỹ thuật này."
+ ],
+ "details_en": [
+  "This correction applies to Cardiosave Hybrid IABP and Cardiosave Rescue IABP devices manufactured from May 1, 2011, to October 1, 2026, and distributed from March 6, 2012, to October 26, 2026.",
+  "The issue arises from capacitors on the PMB or SCB boards installed with reversed polarity, which may degrade over time and cause battery charging failures, power-on failures, therapy interruptions, or unexpected shutdowns.",
+  "The manufacturer recommends not removing the devices from clinical use locations, but ensures that an alternate IABP or alternative patient support means is readily available while waiting for inspection and correction.",
+  "It is recommended not to use Cardiosave devices for inter-hospital transport, particularly for high-acuity patients, until the affected IABP has been inspected and any necessary work is completed by Getinge.",
+  "Users must not attempt to inspect or replace the PMB or SCB boards themselves; a Getinge Service Representative will inspect the installed board serial numbers and replace any affected boards.",
+  "As of October 30, 2026, the manufacturer reported no serious injuries and no deaths associated with this technical issue."
+ ],
+ "affected_vi": "Các cơ sở y tế, bệnh viện và nhà phân phối đang sử dụng hoặc quản lý thiết bị bơm bóng đối nội tâm mạc Cardiosave Hybrid và Cardiosave Rescue IABP ngoài lãnh thổ Hoa Kỳ.",
+ "affected_en": "Healthcare facilities, hospitals, and distributors utilizing or managing Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps outside the United States.",
+ "timeline": [
+  {
+   "date": "2026-11-17",
+   "event_vi": "Datascope/Getinge gửi thư khuyến cáo các hành động khắc phục cho khách hàng sở hữu thiết bị bị ảnh hưởng.",
+   "event_en": "Datascope/Getinge sent a letter to affected customers recommending corrective actions."
+  },
+  {
+   "date": "2026-10-30",
+   "event_vi": "Thời điểm ghi nhận dữ liệu không có trường hợp thương tích hoặc tử vong liên quan.",
+   "event_en": "Reporting cutoff date noting no associated serious injuries or deaths."
+  }
+ ],
+ "implications_vi": [
+  "Rà soát hệ thống trang thiết bị y tế tại cơ sở xem có sử dụng các model máy bơm bóng đối nội tâm mạc Cardiosave thuộc diện hiệu chỉnh hay không.",
+  "Theo dõi sát thông tin từ nhà sản xuất và các cơ quan quản lý để phối hợp với kỹ thuật viên của hãng thực hiện việc kiểm tra, thay thế bo mạch định kỳ.",
+  "Đảm bảo luôn chuẩn bị sẵn sàng thiết bị dự phòng hoặc phương án hỗ trợ thay thế khi thực hiện các thủ tục liên quan đến bơm bóng đối nội tâm mạc."
+ ],
+ "implications_en": [
+  "Review medical device inventories at facilities to identify if any affected Cardiosave intra-aortic balloon pump models are in use.",
+  "Closely monitor updates from the manufacturer and regulatory authorities to coordinate with manufacturer service representatives for board inspections and replacements.",
+  "Ensure backup devices or alternative patient support methods are readily prepared when performing intra-aortic balloon pump procedures."
+ ],
+ "source_excerpt": "This recall involves correcting certain devices, and does not involve removing them from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it without correction. Affected Product The FDA is aware that Datascope/Getinge has issued a letter to affected customers, all outside the United States, recommending certain balloon pumps be corrected. Affected devices: Device Name Model Number UDI-DI Cardiosave Hybrid IABP 0998-00-0800-31 0998-UC-0800-31 10607567109053 Cardiosave Hybrid IABP 0998-00-0800-32 10607567111117 Cardiosave Hybrid IABP 0998-00-0800-33 0998-UC-0800-33 10607567109008 Cardiosave Hybrid IABP 0998-00-0800-35 10607567109107 Cardiosave Hybrid IABP 0998-00-0800-36 10607567114187 Cardiosave Hybrid IABP 0998-00-0800-45 10607567108421 Cardiosave Hybrid IABP 0998-00-0800-52 0998-UC-0800-52 10607567108438 Cardiosave Hybrid IABP 0998-00-0800-53 0998-UC-0800-53 10607567108391 Cardiosave Hybrid IABP 0998-00-0800-55 0998-UC-0800-55 10607567108414 Cardiosave Hybrid IABP 0998-00-0800-65 10607567113432 Cardiosave Rescue IABP 0998-00-0800-83 10607567108407 Manufacturing Dates: May 1, 2011 to October 1, 2026. Distribution Dates: March 6, 2012 to October 26, 2026. Full List of Affected Product What to Do On November 17, 2026, Datascope/Getinge sent all affected customers a letter recommending the following actions: Please forward this information to all current and potential Cardiosave intra-aortic balloon pump (IABP) users within your facility. The Cardiosave device may continue to be used to provide therapy within the hospital environment. Until the affected Cardiosave device inspection and/or correction is completed, make sure an alternate IABP is available, or there are alternate means of supporting the patient. It is recommended that Cardiosave not be used for interhospital transport, particularly for high acuity patients, until the affected IABP is inspected and any necessary work has been completed. Once cleared for clinical use by the Getinge representative, the Cardiosave can be used for inter-hospital transport. Do not attempt to inspect or replace the Power Management Board (PMB) or Solenoid Control Board (SCB). The PMB and SCB are the locations for the component that is the source of problem associated with this recall. A Getinge Service Representative will inspect the installed board serial numbers and replace any affected board. If you are a …"
+}

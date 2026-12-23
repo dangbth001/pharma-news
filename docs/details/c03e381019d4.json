@@ -1,0 +1,42 @@
+{
+ "background_vi": "FDA trình lên Văn phòng Quản lý và Ngân sách (OMB) kế hoạch thu thập thông tin liên quan đến Kế hoạch Hành động Tuyển chọn Thử nghiệm Lâm sàng (CTEAP) theo Đạo luật Giảm tải giấy tờ năm 1995. Động thái này nhằm triển khai các yêu cầu theo mục 3602 của Đạo luật Cải cách Dược phẩm Omnibus năm 2022 (FDORA), hướng tới việc cải thiện tính đại diện của các quần thể người tham gia thử nghiệm lâm sàng.",
+ "background_en": "The FDA has submitted a proposed information collection request regarding Clinical Trial Enrollment Action Plans (CTEAPs) to the Office of Management and Budget (OMB) under the Paperwork Reduction Act of 1995. This initiative supports the implementation of section 3602 of the Food and Drug Omnibus Reform Act of 2022 (FDORA), aimed at improving the representation of clinical study populations.",
+ "details_vi": [
+  "Văn bản quy định yêu cầu nhà tài trợ thử nghiệm lâm sàng xây dựng và nộp CTEAP để tăng cường sự đa dạng về chủng tộc, sắc tộc, giới tính và độ tuổi của người tham gia.",
+  "CTEAP phải bao gồm: mục tiêu tuyển chọn, cơ sở lý luận cho các mục tiêu này và kế hoạch cụ thể để đạt được các mục tiêu đã đề ra.",
+  "Đối với thuốc và sản phẩm sinh học, CTEAP phải được gửi kèm trong hồ sơ IND; đối với thiết bị y tế, CTEAP được nộp trong hồ sơ IDE, 510(k), PMA hoặc yêu cầu phân loại De Novo.",
+  "FDA thiết lập quy trình xin miễn trừ (waiver) cho các trường hợp đặc thù, trong đó nhà tài trợ cần gửi văn bản kèm dữ liệu chứng minh sự cần thiết phải miễn trừ.",
+  "Ước tính gánh nặng hành chính bao gồm khoảng 728 giờ cho việc rà soát hướng dẫn và 43.680 giờ hàng năm cho các hoạt động chuẩn bị, nộp và lưu trữ CTEAP cũng như hồ sơ xin miễn trừ.",
+  "Các hồ sơ nộp phải được thực hiện theo phương thức điện tử thông qua các cổng tiếp nhận của FDA (ESG hoặc cổng thông tin của CDRH)."
+ ],
+ "details_en": [
+  "The regulation requires clinical study sponsors to develop and submit CTEAPs to enhance the representation of race, ethnicity, sex, and age groups in clinical trial participants.",
+  "A CTEAP must include the sponsor’s enrollment goals, the rationale for these goals, and an explanation of how the sponsor intends to achieve them.",
+  "For drugs and biological products, CTEAPs must be submitted within the IND application; for medical devices, they are required as part of IDE, 510(k), PMA, or De Novo classification requests.",
+  "The FDA has established a waiver process for specific cases, requiring sponsors to submit a justification document along with relevant data.",
+  "The estimated administrative burden includes approximately 728 hours for guidance review and 43,680 annual hours for the preparation, submission, and retention of CTEAPs and waiver requests.",
+  "Submissions must be made electronically through the FDA’s designated gateways (ESG) or the CDRH collaboration portal."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, công ty sản xuất thiết bị y tế, các nhà tài trợ thử nghiệm lâm sàng trên người (bao gồm thuốc, sinh phẩm và thiết bị y tế tại Hoa Kỳ).",
+ "affected_en": "Pharmaceutical companies, medical device manufacturers, and clinical study sponsors (covering drugs, biological products, and medical devices in the U.S.).",
+ "timeline": [
+  {
+   "date": "2027-01-21",
+   "event_vi": "Hạn cuối nộp ý kiến đóng góp cho FDA về kế hoạch thu thập thông tin này.",
+   "event_en": "Deadline for submitting public comments to the FDA regarding this information collection."
+  }
+ ],
+ "implications_vi": [
+  "Các bộ phận đăng ký thuốc cần chuẩn bị sẵn quy trình nội bộ để soạn thảo và cập nhật CTEAP ngay từ giai đoạn lập kế hoạch thử nghiệm lâm sàng.",
+  "Cần lưu ý định dạng eCTD cho các hồ sơ dược phẩm và yêu cầu nộp điện tử cho các thiết bị y tế.",
+  "Cần theo dõi sát sao tài liệu hướng dẫn (guidance) chính thức về CTEAP để đảm bảo nội dung hồ sơ đáp ứng tiêu chí của CDER, CBER và CDRH.",
+  "Bộ phận tuân thủ nên rà soát các trường hợp có khả năng xin miễn trừ nếu thử nghiệm lâm sàng không yêu cầu CTEAP theo hướng dẫn."
+ ],
+ "implications_en": [
+  "Regulatory affairs departments should establish internal procedures for drafting and updating CTEAPs at the early stages of clinical study planning.",
+  "Be mindful of the eCTD format requirement for drug applications and the electronic submission requirement for medical devices.",
+  "Monitor official FDA guidance documents on CTEAPs to ensure compliance with the specific criteria of CDER, CBER, and CDRH.",
+  "Compliance teams should identify potential grounds for waiver requests if a clinical study does not necessitate a CTEAP under the guidelines."
+ ],
+ "source_excerpt": "84672 Federal Register / Vol. 91, No. 244 / Tuesday, December 22, 2026 / Notices measurement. To enable Federal programs to deliver the experience taxpayers deserve, they must undertake three general categories of activities: conduct ongoing customer research, gather and share customer feedback, and test services and digital products. These data collection efforts may be either qualitative or quantitative in nature or may consist of mixed methods. Additionally, data may be collected via a variety of means, including but not limited to electronic or social media, direct or indirect observation (i.e., in person, video and audio collections), interviews, questionnaires, surveys, and focus groups. The Centers for Medicare and Medicaid Services (CMS) will limit its inquiries to data collections that solicit strictly voluntary opinions or responses. Steps will be taken to ensure anonymity of respondents in each activity covered by this request. The results of the data collected will be used to improve the delivery of Federal services and programs. It will include the creation of personas, customer journey maps, and reports and summaries of customer feedback data and user insights. It will also provide government-wide data on customer experience that can be displayed on performance.gov to help build transparency and accountability of Federal programs to the customers they serve. CMS will collect this information by electronic means when possible, as well as by mail, fax, telephone, technical discussions, and in-person interviews. CMS may also utilize observational techniques to collect this information. Form Number: CMS–10710 (OMB control number: 0938–1382); Frequency: Occasionally; Affected Public: Individuals or Households; Private Sector (business or other for-profits, not- for-profit institutions), State, Local or Tribal governments; Federal government; and Universities; Number of Respondents: 1,001,750; Number of Responses: Varied, dependent upon the data collection method used; Total Annual Hours: 51,175. (For policy questions regarding this collection contact Mohanraj Balasubramanian at 410–786–7808.) William N. Parham, III, Director, Division of Information Collections and Regulatory Impacts, Office of Strategic Operations and Regulatory Affairs. [FR Doc. 2026–26078 Filed 12–21–26; 8:45 am] BILLING CODE 4169–69–P DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration [Docket No. FDA–2021–D–0789] Agency Information Collection Activities; …"
+}

@@ -1,5 +1,1394 @@
 [
  {
+  "id": "acec7c0d33ab",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXJLbmpmakN6YXhRdlZEOEhFbHNFbnZqbE5XbVlWMm91dUZGLXZCSkxPTlpDOFlOb3NWbHZaN1NCUGtwbFMybW1GaFhQUGIyV3M5ZmlZbzIzaVV6eUxEVmZ0cnJrSWUtSm9YeVpVZTRnZF9ZYUxjWHU4NTN6WUR2Q0Izd29IM2JveEQ1eERiS1pEaERmVjJZRTI1c3B4VXFad1FzZGFMRV9DOV9ieUUzaA?oc=5",
+  "title": "Thu hồi toàn quốc 165 sản phẩm mỹ phẩm vi phạm của 3 doanh nghiệp",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://thoibaotaichinhvietnam.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 165 sản phẩm mỹ phẩm vi phạm",
+  "title_en": "Nationwide recall of 165 violating cosmetic products",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi toàn quốc 165 sản phẩm mỹ phẩm do vi phạm quy định về điều kiện sản xuất và chất lượng. Các sản phẩm này thuộc danh mục quản lý của 3 doanh nghiệp sản xuất.",
+  "summary_en": "The Drug Administration of Vietnam (DAV) has announced the nationwide recall of 165 cosmetic products due to violations of production conditions and quality standards. The products are associated with 3 manufacturers.",
+  "key_points_vi": [
+   "Thu hồi 165 sản phẩm mỹ phẩm trên toàn quốc",
+   "Vi phạm quy định điều kiện sản xuất và chất lượng",
+   "Áp dụng đối với 3 doanh nghiệp"
+  ],
+  "key_points_en": [
+   "Recall of 165 cosmetic products nationwide",
+   "Violations of production conditions and quality",
+   "Affects 3 manufacturers"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "fe036b572465",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjNzUGhUOVZxS2hyMW1VVFhSQ2FsNzIzeGxPMWZlS25Vd2pRdXliVEVfcDBqYkIzTC0xZnRFN1YxYzJVbEtIU3pUSkh6OGxuTktWcWNfOFpGLUhvMXNmRFFaR2R1RnFnTDFtT1ZpRkUyQVA1LWhYNW1NSFpqYm9PUk5pRG5ma3ppM3dtTS1kT2xOSzRHSzU4QmtabkdtSU12cVEwd0I0SzFGV1RLY0JaTU5yRQ?oc=5",
+  "title": "Lý do Bộ Y tế thu hồi toàn quốc 3 lô mỹ phẩm không đạt chất lượng",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://suckhoedoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "fe036b572465",
+  "is_primary": true
+ },
+ {
+  "id": "c5e48b95fe96",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcGg2UkNjTUc1YUdDVWFENjB6bjQ4aUl2QTJhdl8wYThTY193aDMyRzQyYVFfQjlkWUpuSjRWOHJRUE05R254MmR6b0IwamJ1Vmwyd1VzLWNmQVZueWNibjQ5QlBjZnBFUW9RRV9uSFRiNnk3b1Z4RWVVOWttNTE2bjZoUmRPd1N6d0hjUzlQZEFGSkpoNVo1dFB3eEJOcVVDVHBnMFBFc0pYTGFWd01HenNfbE9aWXRGRHR2RzMtZGlTcEdmclZMOVg0aDBYUQ?oc=5",
+  "title": "122 sản phẩm mặt nạ, kem tẩy lông... vừa bị Cục Quản lý Dược đình chỉ lưu hành, thu hồi trên toàn quốc",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://nguoiquansat.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "18063df0ae5a",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzFRbDNQYnRSZy1OTU5Wb2NVemdCblpjdGlRT0dVUUMyTHdod254VklPOVB1UjROZzdqSnpNdHBPeHlTYk1Lc2hFVUZSNmFvbl9oTUQ1VlExRzBQeDNkTWRtLWlmUzlRUGlRbEd6ampfbF9Na2c3TGxEeUJYR3dCZThPWHF0Tlo3SnpWZVByT0hXR3pyb1JaUGN3S2dyWk51blNvVU5JY2k?oc=5",
+  "title": "Thu hồi, tiêu hủy 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi và tiêu hủy 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
+  "title_en": "Recall and destruction of 41 cosmetic products from Trang Ly Company",
+  "summary_vi": "Cục Quản lý Dược đã quyết định thu hồi và tiêu hủy 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất do các sai phạm liên quan đến tiêu chuẩn chất lượng và điều kiện sản xuất.",
+  "summary_en": "The Drug Administration of Vietnam has ordered the recall and destruction of 41 cosmetic products manufactured by Trang Ly Company due to non-compliance with quality standards and production conditions.",
+  "key_points_vi": [
+   "Thu hồi và tiêu hủy 41 sản phẩm",
+   "Đơn vị sản xuất: Công ty Trang Ly",
+   "Vi phạm tiêu chuẩn chất lượng và điều kiện sản xuất"
+  ],
+  "key_points_en": [
+   "Recall and destruction of 41 products",
+   "Manufacturer: Trang Ly Company",
+   "Violation of quality standards and production conditions"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "d606f247823b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDJjN3VURnlFb2Y5QUd5TlNsWW5keGRSY1pWeTNsc2JLSk95WVZPVUgwX1FLUFJkZkdEVFVfN19jTzAtRF9uemJBVXF0ejhVdTYxa0Y4QTJjbDF4alNCUDhtMUp6aDY1T3RocHNodEt3c2ZvQ3owSjVVZm5ESnR4S1JsWTkxb1hsTFB0ZGxXUnNyYUZTTHBHT2lzOA?oc=5",
+  "title": "Bộ Y tế thu hồi hàng loạt mỹ phẩm vi phạm của các doanh nghiệp",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://baodautu.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "16fdf81ff152",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmNZQVloaHd2TWNVZy11RWRKVU1iY2N6S1VoUWdTOWtSZU9qdWpUQkR3WUo2LUt4M0JFOU9nc2J6eWRxcmdBUlJBY2NIcnVqcnhGTWF5MGo4ZU1hV3NCd3BQS2RVRlBId3d1NVBtVWZhWkczbldYa1cwbTJ2RGdBejNrVG9JaHFJWTdtM2F2Rm5wUUhTbmJwSUV2Q1dGdlNya2xNb0NiUThRbmU3dlNEZkpqTmNVcVJfaGtqTk0xLS1FYXJ2eDJmWHZR?oc=5",
+  "title": "122 dòng mỹ phẩm bị buộc thu hồi và tiêu hủy vì không đạt chuẩn sản xuất CGMP-ASEAN",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "ca3738ef143a",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOWtqQTFZM3NhSllCemU3Z202RU14Zmhrbzlsd1lHZnlkdmJMUXVCekoxWnNuRnVtdFdkdTE1bjZDbTdkQno0Y3lSLTVxUlhyRFRYMDBRY0JhTlRhZ1M1UEdvVXBBQjVsal9pd3hSRU0tOFpDVDdjYkxJeTFib3huOUZFUXpZYndUcGphVXZSWHRTMV9yTk9GWTdJVFI5TmZFd3lmTS1rMEVlZXc3Znp3dkh6VU0xcUFBRVRSTkR3SnFqNWlDWDVBXzZna0xRcWI0M3NxMWdnV1dtb3FfWEpydWxlclg4Si1SY0hWT00zcWd5akNXSERtTg?oc=5",
+  "title": "Thu hồi, tiêu hủy trên toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly, người đang sử dụng kem dưỡng, serum cần lưu ý",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "ccb79793d445",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjdOWTRlWU5CMWU4UEl4dUlHNUlsOEcwcDBMNDVpczg2SnJjcjBod1M5TldmQVREVWZTVHlqeGV6SkZfallfR0V0MnZ5eTNrSDFwVTZNb2pMY1pKWTRCNHcyZ2p5R2U1aEx0Skd5RnpraVd6Q1lmbDQtRGRHazcwaC1Dck9fVmY1TElaWUJYdnVRRVN6SkUtTlR1WGJMMTMxOExxYVNzd2p4Rzlm?oc=5",
+  "title": "Thu hồi 51 mỹ phẩm chưa được cấp số công bố, rà soát thêm 46 sản phẩm",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://sohuutritue.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 51 mỹ phẩm chưa được cấp số công bố",
+  "title_en": "Recall of 51 cosmetic products without product notification numbers",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi 51 sản phẩm mỹ phẩm do chưa được cấp số công bố lưu hành. Đồng thời, cơ quan quản lý đang tiến hành rà soát thêm 46 sản phẩm khác.",
+  "summary_en": "The Drug Administration of Vietnam has announced the recall of 51 cosmetic products that lack authorized notification numbers. Additionally, the regulatory body is reviewing 46 other products.",
+  "key_points_vi": [
+   "Thu hồi 51 mỹ phẩm chưa có số công bố",
+   "Rà soát 46 sản phẩm nghi vấn"
+  ],
+  "key_points_en": [
+   "Recall of 51 cosmetic products without notification numbers",
+   "Reviewing 46 other suspected products"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "ccb79793d445",
+  "is_primary": true
+ },
+ {
+  "id": "e8d3d8e313ed",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVRrUjhxSVc3b3hsbE1maFRZQmNQZW4yRkZxRGhWTFBEQVJzTTZMdlhLS2FCYnYwRmRDUWdUSGEzdnRJd2VRUHowSU5uZ2F4ckNDVmtyNkJ0OWRRWDlmTjRaM29BcnN6R19fUUhpM0tzM0RYVzF4VTBBZG1yaFg0WHJINFh5RHR1N0U4TXVBR29vQ1NnLUw0ZlZ3aTZDMXhkbVNnVFk4YVJSQQ?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi 165 mỹ phẩm và 2 lô dầu xả chưa đủ điều kiện",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://baove.congly.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": false,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "b041d30b44d9",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamJrMW9mbGs5a01kellWQ0NMRjVvWUViYWhTSFdMWGtybjNhODk1UTBFaG1lM1lQRmRjdDdRdWQ2UEpVRkJwQk5QZ0VVcHYyTVBxcEN3V3lWVURIZ1NfcWhBZksxZmVoNXhZUk1vVG0xNFJtcFRNMVBFNUMtdDNEbzRwb2NNY2hERVpDOUtrUW5RSXZjdHFrSEJ4T0R4enpKOW5SbnZuVm5PbFhqeU5ubEhEcm41ajNo?oc=5",
+  "title": "Hơn 30.000 mẫu thuốc được kiểm nghiệm để phát hiện thuốc giả, thuốc kém chất lượng",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://viettimes.vn",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Công tác kiểm tra chất lượng thuốc và phòng chống thuốc giả",
+  "title_en": "Quality control of drugs and anti-counterfeiting efforts",
+  "summary_vi": "Cục Quản lý Dược đã thực hiện kiểm nghiệm hơn 30.000 mẫu thuốc nhằm phát hiện thuốc giả và thuốc kém chất lượng, đảm bảo an toàn cho người sử dụng.",
+  "summary_en": "The Drug Administration of Vietnam has tested over 30,000 drug samples to identify counterfeit and substandard medicines, ensuring patient safety.",
+  "key_points_vi": [
+   "Kiểm nghiệm hơn 30.000 mẫu thuốc",
+   "Mục tiêu: Phát hiện thuốc giả, thuốc kém chất lượng"
+  ],
+  "key_points_en": [
+   "Tested over 30,000 drug samples",
+   "Objective: Detection of counterfeit and substandard drugs"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "b041d30b44d9",
+  "is_primary": true
+ },
+ {
+  "id": "d5f27b1ab00d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2M3cWpJSE9fX3B6R1ZxS2RWLXdVVHVvaGR3MXBTVG81Um5ReVppdk1ubUJLN0ZJUmlmWWd0ZGJ0V0hIaXRRRVdSQUJGVGNuNU92ajhWV3ROM3ZRSDdxU1ZfQ09ZaTlQbUFsaVdzWWp5aklQWlQxMFhPWXl3MkctcGhabVljS2RsczlXYzZ5b3hPdEhxQmotR3NSMDBtZHJISzdVWjdoaXdsWUo5T1lF?oc=5",
+  "title": "Thu hồi 41 loại kem chống nắng, chăm sóc da do công ty ở Hà Nội sản xuất",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://vietnamnet.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 loại kem chống nắng và sản phẩm chăm sóc da do Công ty Trang Ly sản xuất tại Hà Nội",
+  "title_en": "Recall of 41 sunscreen and skin care products manufactured by Trang Ly Company in Hanoi",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc 41 sản phẩm mỹ phẩm (kem chống nắng và chăm sóc da) do Công ty Trang Ly sản xuất tại Hà Nội do vi phạm quy định.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 41 cosmetic products (sunscreens and skin care items) manufactured by Trang Ly Company in Hanoi due to regulatory violations.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 41 sản phẩm mỹ phẩm",
+   "Sản phẩm bao gồm kem chống nắng và chăm sóc da",
+   "Đơn vị sản xuất: Công ty Trang Ly (Hà Nội)"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 41 cosmetic products",
+   "Products include sunscreens and skin care items",
+   "Manufacturer: Trang Ly Company (Hanoi)"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "7c5e839c4bf4",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmhKTHhhY0hRWDRteVFGbFBCTjFldmY0QVhqRks4c3BValcxVTljTlNrVXk3U3VzelNsOFVrWlp2MVJjSzY4RFJ3SDBhekhiSUZ2Ymkyd2hwZnVvRlRTc1hmNHB6ZnBMbFRNZ0JWVEFnZlpxT3EtZElYbWxrTnBTU0JncWh6eEc0dEZNN3RSQ1BKemFZM2c?oc=5",
+  "title": "Thu hồi 165 sản phẩm mỹ phẩm và 2 lô dầu xả vi phạm",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://www.sggp.org.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 165 sản phẩm mỹ phẩm và 2 lô dầu xả vi phạm trên toàn quốc",
+  "title_en": "Recall of 165 cosmetic products and 2 violating conditioner batches nationwide",
+  "summary_vi": "Bộ Y tế và Cục Quản lý Dược tiến hành đình chỉ lưu hành và thu hồi toàn quốc 165 sản phẩm mỹ phẩm cùng 2 lô dầu xả do có hành vi vi phạm quy định.",
+  "summary_en": "The Ministry of Health and the Drug Administration of Vietnam suspended distribution and recalled 165 cosmetic products and 2 conditioner batches nationwide due to regulatory violations.",
+  "key_points_vi": [
+   "Tổng cộng 165 sản phẩm mỹ phẩm bị thu hồi",
+   "Thu hồi thêm 2 lô dầu xả vi phạm",
+   "Áp dụng trên phạm vi toàn quốc"
+  ],
+  "key_points_en": [
+   "A total of 165 cosmetic products recalled",
+   "Additional recall of 2 violating conditioner batches",
+   "Applied nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "5cda55670f40",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVWt5Wnh3Ti1RWl9ZQ19oUXJhRVBUVjVSZ2MyaXRGQkVfMVRZbWtsX3Z5T3d0ckFTYnJnbVg2ZnJUZVgzV3VFamQyU2d1b3BicUVQVHV2MzBtLWl0VlpSNDh1UDktM3Bvdmd5UWkzblp3WmY4bjZSMUJmZXh6ci1MM3ZoaVdpR0pyMGJMLU5XMzZiV2dGVkRJY0w0SHJlN3FjVmQ0MUNaeFMycno0S0JrR00tVWcySXRmWGZJSHpHaXdfblZKLUJoVUIyYmx4NUl3U1lYVkhCQ0RzRWhtYmtiT1BiX3Vua2xkVUE?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Hộ kinh doanh Đàm Thị Tuyến; Công ty TNHH Quốc tế Chiko Việt Nam",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Hộ kinh doanh Đàm Thị Tuyến và Công ty TNHH Quốc tế Chiko Việt Nam",
+  "title_en": "Suspension, recall, and destruction of violating cosmetics from Đàm Thị Tuyến Business Household and Chiko Vietnam International Co., Ltd.",
+  "summary_vi": "Cục Quản lý Dược ra thông báo đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm vi phạm do Hộ kinh doanh Đàm Thị Tuyến và Công ty TNHH Quốc tế Chiko Việt Nam chịu trách nhiệm.",
+  "summary_en": "The Drug Administration of Vietnam issued a notice to suspend circulation, recall, and destroy violating cosmetic products managed by Đàm Thị Tuyến Business Household and Chiko Vietnam International Co., Ltd.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi mỹ phẩm vi phạm",
+   "Yêu cầu tiêu hủy các sản phẩm không đạt quy định",
+   "Đơn vị liên quan: Hộ kinh doanh Đàm Thị Tuyến và Công ty TNHH Quốc tế Chiko Việt Nam"
+  ],
+  "key_points_en": [
+   "Suspension and recall of violating cosmetics",
+   "Mandatory destruction of non-compliant products",
+   "Entities involved: Đàm Thị Tuyến Business Household and Chiko Vietnam International Co., Ltd."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5cda55670f40",
+  "is_primary": true
+ },
+ {
+  "id": "f2b2f87e8654",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVVwRFV1Z1oyQ2FqYnhoVVFnY1ZNMEk3V3RFejVEemhTaFBZTnlmeURaQkhwY0RZVC1qS1M3VXFORm5VSHdrMlE3ajdSSjJZdm5namlSTUxOS1JhOVFSa3E0Y0FzaVF0Wkpoa1lXcHNPeWlXMC1zQVlrRGlfdnBZS0VDU2IzdzRsUE1pc3ZLV2pwUjNPUDZqU1ZvdzBHLWMyMFJmVmFhNGoyXzQ?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi 2 lô dầu xả Herba Luxe chưa được cấp phép",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành và thu hồi 2 lô dầu xả Herba Luxe chưa được cấp phép",
+  "title_en": "Suspension and recall of 2 unlicensed batches of Herba Luxe conditioner",
+  "summary_vi": "Cục Quản lý Dược ban hành quyết định đình chỉ lưu hành và thu hồi trên toàn quốc 2 lô sản phẩm dầu xả Herba Luxe do chưa được cơ quan có thẩm quyền cấp phép lưu hành.",
+  "summary_en": "The Drug Administration of Vietnam issued a decision to suspend distribution and recall 2 batches of Herba Luxe conditioner nationwide because they have not been licensed for circulation by competent authorities.",
+  "key_points_vi": [
+   "Thu hồi 2 lô dầu xả Herba Luxe",
+   "Lý do: sản phẩm chưa được cấp phép lưu hành",
+   "Áp dụng thu hồi trên toàn quốc"
+  ],
+  "key_points_en": [
+   "Recall of 2 batches of Herba Luxe conditioner",
+   "Reason: products are unlicensed for circulation",
+   "Nationwide recall applied"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "0f4092a62464",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXdDLUhmMnd1eGx1aEZSWDBPNDltTnZDSDctNlpqanFkREg2U2Y5TmN0eFdjcFR3dUdKQ0tJdnhRRnY2bWQyOXJLblBBSGxiWF9tOWg4QlpPMy1lS0ROV09KaEh6UmM5VGpRSkxHYl9wdHpRRjB0eXpWck1IOTI4VWJCZ3o2SlNxMjJERllOUk9pazBWSFNoYVh1QXpzdm4zTF8wQWZTTUs5dw?oc=5",
+  "title": "Thu hồi toàn quốc 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://sohuutritue.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất",
+  "title_en": "Nationwide recall of 41 cosmetic products manufactured by Trang Ly Company",
+  "summary_vi": "Cục Quản lý Dược phát lệnh thu hồi toàn quốc đối với 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất do vi phạm các quy định quản lý chất lượng và lưu hành.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall for 41 cosmetic products manufactured by Trang Ly Company due to violations of quality management and circulation regulations.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 41 sản phẩm mỹ phẩm",
+   "Nhà sản xuất: Công ty Trang Ly",
+   "Vi phạm quy định quản lý mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 41 cosmetic products",
+   "Manufacturer: Trang Ly Company",
+   "Violation of cosmetic management regulations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "351861f1187b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmRjaVhtZ3puNExNeUlDQVFKdGh3T3RMNERzQXJSVXdVMUxNWWhCRTdPRlVtck9Pa2JCZnU4WFoxZDZWWDlwSmRlX2RwZ1doQnUzUkduc18wVmllRUJCQUxmRExiTnEzM2lwNHItUW5GY1RSVVp5NjRJYkp6X0dic3BadWUtUjcxeTY2eU5odzluUXRObWxKbDhIejlfckgwSVBIMXZZLUdmVFVuNllYT245UThjV0xLMVE?oc=5",
+  "title": "Thu hồi 41 mỹ phẩm do Công ty Trang Ly sản xuất trên toàn quốc",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://hangthat.thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 mỹ phẩm do Công ty Trang Ly sản xuất trên toàn quốc",
+  "title_en": "Recall of 41 cosmetics manufactured by Trang Ly Company nationwide",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên phạm vi toàn quốc 41 sản phẩm mỹ phẩm do Công ty Trang Ly sản xuất vì không tuân thủ các quy định hiện hành.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 41 cosmetic products manufactured by Trang Ly Company for failing to comply with current regulations.",
+  "key_points_vi": [
+   "Thu hồi 41 sản phẩm mỹ phẩm",
+   "Đơn vị sản xuất: Công ty Trang Ly",
+   "Phạm vi: Toàn quốc"
+  ],
+  "key_points_en": [
+   "Recall of 41 cosmetic products",
+   "Manufacturer: Trang Ly Company",
+   "Scope: Nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "a55328ff814d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc0puS252dmZFbjhCRFRJVFpndDdNUnBwU1FuX09SdnZoSnZzbnFBWFlIN2g0TGVNcVJRbXMxeDFhMmJSOVhqbVFEYjBCbTZOQnZiQ3JPNE5iQ0hzOFdDdE9URnA3RHMzQzFZNUt6eHRxeTA3UUpRZGdmemh2cmtVV3I1MG00MW0tNTdSZkl0V0JTMGZnUklhXzJKMUhMemhfa1FWeXU2eUZiVkNuS1RyUHZmdFdpZDdEcUF2dlJONktHTVNtZlBz?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy 122 loại mỹ phẩm vi phạm của Công ty TNHH Cosmetic Garden Việt Nam",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy 122 loại mỹ phẩm vi phạm của Công ty TNHH Cosmetic Garden Việt Nam",
+  "title_en": "Suspension, recall, and destruction of 122 violating cosmetics from Cosmetic Garden Vietnam Co., Ltd.",
+  "summary_vi": "Cục Quản lý Dược quyết định đình chỉ lưu hành, thu hồi và tiêu hủy 122 loại mỹ phẩm vi phạm quy định do Công ty TNHH Cosmetic Garden Việt Nam chịu trách nhiệm.",
+  "summary_en": "The Drug Administration of Vietnam decided to suspend distribution, recall, and destroy 122 violating cosmetic products marketed by Cosmetic Garden Vietnam Co., Ltd.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi 122 loại mỹ phẩm",
+   "Yêu cầu tiêu hủy toàn bộ sản phẩm vi phạm",
+   "Công ty TNHH Cosmetic Garden Việt Nam là đơn vị chịu trách nhiệm"
+  ],
+  "key_points_en": [
+   "Suspension and recall of 122 cosmetic types",
+   "Mandatory destruction of all violating products",
+   "Cosmetic Garden Vietnam Co., Ltd. is the responsible entity"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "cfa50007e3bf",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmNKaDlUNnhMdkx4Nk0weDZFcHJhbmtnNjZQXzkyUWc1X1Z5bHlOd2RMQ1Z4YzA0ZzduS29paHFfVVRSakZqaTM4bHJONkVvbXY2WVBpZUp4N1JndHJKcG1EWUlwQ0UzbGpGSC1nb0ltUkFOeG5zRm9KbEsyZVlabnk1YU0zNzdnZ1BpTU1DU28wUWduQWhmaVZZWFJnOUt5NVZTMThTZUlOUFRfT05fU29aZzFva3BfNWc?oc=5",
+  "title": "Bộ Y tế đình chỉ lưu hành, thu hồi toàn quốc 165 mỹ phẩm của 3 công ty",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://suckhoedoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Bộ Y tế đình chỉ lưu hành, thu hồi toàn quốc 165 mỹ phẩm của 3 công ty",
+  "title_en": "Ministry of Health suspends circulation and recalls 165 cosmetics from 3 companies nationwide",
+  "summary_vi": "Bộ Y tế ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc tổng số 165 sản phẩm mỹ phẩm do vi phạm quy định từ 3 công ty sản xuất và phân phối.",
+  "summary_en": "The Ministry of Health issued a decision to suspend distribution and recall a total of 165 cosmetic products nationwide due to regulatory violations from 3 manufacturing and distributing companies.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 165 sản phẩm mỹ phẩm",
+   "Liên quan đến sai phạm của 3 công ty",
+   "Đình chỉ lưu hành khẩn cấp"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 165 cosmetic products",
+   "Involves violations by 3 companies",
+   "Emergency circulation suspension"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "cf89d5b64ed0",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmhjYldhMDgwMWp4QWhUN2hVSGQ4ZEUyaXlFRGl6LWVQckdjbjBPamU3Z2pQYzJLSHVQdHh3X2RZYlo0ZXdsNk1OZTZVbGJZY3RPSzF6ODE4MVdYQWI1MHA2Rm1MZzRiQUIxcVlWVWJvUkdtZWoxdUxXYWZzek5PMXFZSXVINkNYVmNFelF0Y0ZSVG5qbE9PT0REM0FpenNCekp4U1IyNzYyUW5qdURHYw?oc=5",
+  "title": "Thu hồi 122 loại mỹ phẩm vi phạm, gồm dầu gội, sữa tắm và kem chống nắng",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://baogialai.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 122 loại mỹ phẩm vi phạm gồm dầu gội, sữa tắm và kem chống nắng",
+  "title_en": "Recall of 122 violating cosmetic types including shampoos, body washes, and sunscreens",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi 122 loại mỹ phẩm vi phạm quy định, bao gồm các sản phẩm thiết yếu như dầu gội, sữa tắm và kem chống nắng.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall of 122 cosmetic types violating regulations, including essential products such as shampoos, body washes, and sunscreens.",
+  "key_points_vi": [
+   "Thu hồi 122 loại mỹ phẩm vi phạm",
+   "Danh mục gồm dầu gội, sữa tắm, kem chống nắng",
+   "Áp dụng biện pháp xử lý theo quy định"
+  ],
+  "key_points_en": [
+   "Recall of 122 violating cosmetic types",
+   "Categories include shampoos, body washes, and sunscreens",
+   "Regulatory enforcement measures applied"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "090347ed742d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNHhvbl80c25xVEVJQ3FaXzRuRGRycE5lc0dZQnh6ak50SDdfQkF0QlVRbDRZdXd2YnlMb3ZqN3E3Qm10NFNyQnhEc2lKSkNjV21XQzFvT0lsNHhBRl9rTlhkX1Vla0FCa1F3RGxITm1aMnFZbUl4cUdHbHhPbXBKZkJaN1BRMzBZWmR5UE1fOVBtOWluZGU3QU5aZENjZFJuN2ZQcHJSSFJXbnM?oc=5",
+  "title": "Thu hồi toàn quốc hai lô dầu xả Herba Luxe chưa được cấp phép",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc hai lô dầu xả Herba Luxe chưa được cấp phép",
+  "title_en": "Nationwide recall of two unlicensed batches of Herba Luxe conditioner",
+  "summary_vi": "Cục Quản lý Dược ban hành lệnh thu hồi toàn quốc đối với hai lô dầu xả nhãn hiệu Herba Luxe do chưa được cơ quan có thẩm quyền cấp phép lưu hành trên thị trường.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall order for two batches of Herba Luxe conditioner because they have not been licensed for circulation by competent authorities in the market.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 2 lô sản phẩm",
+   "Sản phẩm: Dầu xả Herba Luxe",
+   "Nguyên nhân: Chưa được cấp phép lưu hành"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 2 product batches",
+   "Product: Herba Luxe conditioner",
+   "Reason: Unlicensed for circulation"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "6c089bc12631",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFlMaXdGOTktcURjdzY5M1FoTXZFRWxBSjEyOW8xaVRUalZuQnhkY1NlcFd0T2d6WXR2NFpiVUxpMjRiZDdkMzhNLW9tX3BBNnZzdlVmYUFHbW5QcmdvRExGS1NnaEZGY0o0Q25nM3NUYm5MdGtRQml0OXZpZGVYRzlpRHB3UlE2QkJTLWFQNTdYTVQ4NlJodGxfYk1PazN5?oc=5",
+  "title": "Thu hồi trên toàn quốc 4 lô mỹ phẩm mang nhãn hàng Giang’s",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://giadinhvaphapluat.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 4 lô mỹ phẩm nhãn hàng Giang’s",
+  "title_en": "Nationwide Recall of 4 Batches of Giang’s Cosmetics",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc 4 lô mỹ phẩm mang nhãn hàng Giang’s do vi phạm quy định.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 4 batches of Giang’s brand cosmetics due to violations.",
+  "key_points_vi": [
+   "Sản phẩm bị thu hồi thuộc nhãn hàng Giang’s",
+   "Phạm vi thu hồi trên toàn quốc"
+  ],
+  "key_points_en": [
+   "Recalled products belong to Giang’s brand",
+   "Recall scope is nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "3f377ac425a1",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3Z5Tzhra0tFcTJldVF6bEMyYldOaW5PUTNlOEVmT1ExT29udmJXeU9xc3NRU3VUVHNVd1VUbVNTYkpoNXZBR3F6OGVyR2VjQ182dVZjOEt5UmRpeUMtWWFSQUZHWTUzN0Ytd2t6ckR2NWJONWpuUkktNHNORUNFa2gwSVA2OXpOa1lXTDc3ems4T09veFNB?oc=5",
+  "title": "Thu hồi 165 sản phẩm mỹ phẩm vi phạm trên toàn quốc",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://voh.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 165 sản phẩm mỹ phẩm vi phạm trên toàn quốc",
+  "title_en": "Nationwide Recall of 165 Non-Compliant Cosmetic Products",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi trên toàn quốc đối với 165 sản phẩm mỹ phẩm có hành vi vi phạm quy định.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall notice for 165 cosmetic products found to be in violation of regulations.",
+  "key_points_vi": [
+   "Tổng số 165 sản phẩm mỹ phẩm vi phạm bị thu hồi",
+   "Áp dụng trên phạm vi toàn quốc"
+  ],
+  "key_points_en": [
+   "A total of 165 non-compliant cosmetic products recalled",
+   "Applied nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "fc6c91220843",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmVNMmVORlRrR2J1ekpmZW1jZWVBTkRiVEJPQlR4RHJBNFc1c084WlN4NTIwSGdUTzgzQk9DVlphN0NXQVdiaElzd1dUYjJUZzRFdVg2aXVtemVud2ZucWVidGR5cHdfcXAzODRjN193UUdJYmM4VXNhNDhwVVM4WFFUUGFaNmVrWVRjUjlGVllTTHBfTFFhZFhuSm5DanRXRS1MQmdWRC1oRFg2dVdNZ2dZN1JwLVpIOHowQnJKTFBkcVlPbV83dzF3UnBGWS04dmlWUnBHX1hSQ3ZmTy1uT0RITGN0Rmd0TTlOQXJCaHJBQQ?oc=5",
+  "title": "Thu hồi, tiêu hủy trên toàn quốc 41 loại mỹ phẩm gồm kem dưỡng, serum, dung dịch vệ sinh: Ai đang sử dụng nên kiểm tra ngay",
+  "published": "2026-12-22",
+  "excerpt": "Nguồn: https://kenh14.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 loại mỹ phẩm",
+  "title_en": "Nationwide Recall and Destruction of 41 Types of Cosmetics",
+  "summary_vi": "Cục Quản lý Dược yêu cầu thu hồi và tiêu hủy trên toàn quốc 41 loại mỹ phẩm bao gồm kem dưỡng, serum và dung dịch vệ sinh.",
+  "summary_en": "The Drug Administration of Vietnam ordered the nationwide recall and destruction of 41 types of cosmetics including creams, serums, and hygiene solutions.",
+  "key_points_vi": [
+   "Gồm các sản phẩm kem dưỡng, serum, dung dịch vệ sinh",
+   "Hình thức xử lý là thu hồi và tiêu hủy toàn quốc"
+  ],
+  "key_points_en": [
+   "Includes creams, serums, and hygiene solutions",
+   "Action includes nationwide recall and destruction"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
+ },
+ {
+  "id": "cc8350fb4253",
+  "source_id": "mhra-guidance",
+  "agency": "MHRA",
+  "source_name": "MHRA Guidance & regulation",
+  "first_seen": "2026-12-23T00:50:08+00:00",
+  "url": "https://www.gov.uk/guidance/exceptional-use-authorisation",
+  "title": "Exceptional Use Authorisation",
+  "published": "2026-12-22",
+  "excerpt": "How to apply for an exceptional use authorisation to place medical devices on the UK market.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt cho thiết bị y tế của MHRA",
+  "title_en": "MHRA Guidance Update on Exceptional Use Authorisation for Medical Devices",
+  "summary_vi": "MHRA cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt (EUA) cho phép đưa thiết bị y tế chưa có chứng nhận UKCA/CE vào thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng. Hướng dẫn quy định rõ các tiêu chí áp dụng tại Anh, Scotland, Wales và Bắc Ireland cùng các yêu cầu báo cáo định kỳ.",
+  "summary_en": "The MHRA updated guidance on Exceptional Use Authorisation (EUA) allowing non-UKCA/CE certified medical devices to be placed on the UK market in the interest of public health. The guidance outlines application criteria for Great Britain and Northern Ireland along with routine reporting requirements.",
+  "key_points_vi": [
+   "Áp dụng cho thiết bị y tế chưa có chứng nhận UKCA/CE trong trường hợp bảo vệ sức khỏe công cộng",
+   "Nhà sản xuất phải báo cáo hàng tháng cho MHRA về số lượng cung cấp và dữ liệu an toàn",
+   "Chỉ nhà sản xuất, đại diện được ủy quyền hoặc UKRP mới được nộp hồ sơ"
+  ],
+  "key_points_en": [
+   "Applies to non-UKCA/CE certified medical devices for public health protection",
+   "Manufacturers must submit monthly reports to the MHRA on supply and safety data",
+   "Applications must be submitted by manufacturers, authorized representatives, or UKRPs"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) ban hành và cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt (EUA). Văn bản này quy định cách thức nộp đơn xin cấp phép để đưa các thiết bị y tế chưa có chứng nhận UKCA hoặc CE ra thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng trong trường hợp cấp bách. Đây không phải là một con đường thay thế để thương mại hóa thông thường mà là cơ chế miễn trừ có thời hạn cho các thiết bị phục vụ y tế công cộng.",
+   "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) issued and updated guidance on Exceptional Use Authorisation (EUA). This document outlines how to apply for an authorisation to place non-UKCA/CE certified medical devices on the UK market to protect public health in urgent scenarios. This is not an alternative commercial route to market but a time-limited exemption mechanism for devices supporting public health needs.",
+   "details_vi": [
+    "Giấy phép sử dụng đặc biệt (EUA) do MHRA cấp cho phép các thiết bị y tế chưa có chứng nhận UKCA hoặc CE được lưu hành tại thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng và an toàn người bệnh.",
+    "Tại Anh, Scotland và Wales, cơ chế miễn trừ áp dụng theo Quy định về Thiết bị Y tế Vương quốc Anh năm 2002 (các điều khoản 12(5), 26(3), 39(2)), miễn cho nhà sản xuất khỏi các yêu cầu về tuân thủ yêu cầu thiết yếu và dán nhãn CE/UKCA.",
+    "Tại Bắc Ireland, các quy định của Liên minh Châu Âu về thiết bị y tế (EU MDR 2017/745 và EU IVDR 2017/746) được áp dụng song song, cho phép cấp EUA theo Điều 59(1) của EU MDR và Điều 54(1) của EU IVDR để miễn thủ tục đánh giá sự phù hợp.",
+    "EUA thường chỉ được cấp để cung cấp thiết bị y tế thiết yếu cho các tổ chức y tế do chính phủ tài trợ như NHS và các cơ sở chăm sóc xã hội, không áp dụng cho phân phối thương mại tư nhân.",
+    "Nhà sản xuất ngoài UK phải chỉ định Đại diện chịu trách nhiệm tại Vương quốc Anh (UKRP) đối với thị trường Đại kiện tướng (Great Britain) hoặc Đại diện được ủy quyền tại EU/Bắc Ireland đối với thị trường Bắc Ireland.",
+    "Chỉ nhà sản xuất, UKRP hoặc Đại diện được ủy quyền mới được nộp hồ sơ xin EUA; các đơn từ nhà nhập khẩu, nhà phân phối hoặc bệnh viện sẽ không được chấp nhận.",
+    "Hồ sơ xin cấp phép phải chứng minh nhu cầu lâm sàng cấp bách, không có thiết bị thay thế đã có chứng nhận UKCA/CE hoặc đang bị gián đoạn nguồn cung, kèm theo bằng chứng chứng nhận ISO 13485 và phê duyệt từ các cơ quan quản lý khác như US FDA hay TGA.",
+    "Sau khi được cấp phép, nhà sản xuất phải báo cáo hàng tháng cho MHRA về số lượng cung ứng, khiếu nại, biến cố bất lợi và tiến độ đạt chứng nhận UKCA hoặc CE.",
+    "Tất cả các EUA được cấp sẽ được công bố trên trang web GOV.UK và duy trì trong hai tháng sau khi hết hạn."
+   ],
+   "details_en": [
+    "An Exceptional Use Authorisation (EUA) granted by the MHRA allows non-UKCA/CE certified medical devices to be placed on the UK market to protect public health and patient safety.",
+    "In England, Scotland, and Wales, the exemption applies under the UK Medical Devices Regulations 2002 (provisions 12(5), 26(3), 39(2)), exempting manufacturers from essential requirements compliance and CE/UKCA marking requirements.",
+    "In Northern Ireland, EU medical device regulations (EU MDR 2017/745 and EU IVDR 2017/746) apply alongside, allowing EUAs to be granted under Article 59(1) of EU MDR and Article 54(1) of EU IVDR, exempting applicable conformity assessment procedures.",
+    "EUAs are typically granted only to enable the supply of critical medical devices to government-funded health organisations such as the NHS and within social care settings, excluding commercial distribution to private providers.",
+    "Non-UK manufacturers must appoint a UK Responsible Person (UKRP) for Great Britain or an Authorised Representative for Northern Ireland.",
+    "Only the manufacturer, their UKRP, or Authorised Representative can submit an EUA application; applications from importers, distributors, or end-users like hospitals are not accepted.",
+    "Applicants must demonstrate an immediate clinical need, a lack of alternative UKCA/CE-marked devices or supply disruption, along with evidence of ISO 13485 certification and regulatory approvals from other jurisdictions like the US FDA or TGA.",
+    "Once granted, manufacturers must report monthly to the MHRA regarding supply figures, complaints, adverse events, and progress toward UKCA or CE certification.",
+    "All granted EUAs are published on GOV.UK and remain available for two months after expiration."
+   ],
+   "affected_vi": "Doanh nghiệp sản xuất thiết bị y tế trong và ngoài Vương quốc Anh, các tổ chức y tế công cộng (NHS), các nhà đại diện quy định (UKRP/Authorised Representative) và bệnh nhân tại Vương quốc Anh.",
+   "affected_en": "Medical device manufacturers inside and outside the UK, public health organisations (NHS), regulatory representatives (UKRP/Authorised Representative), and patients in the UK.",
+   "timeline": [
+    {
+     "date": "2025-03-31",
+     "event_vi": "Hướng dẫn về Giấy phép sử dụng đặc biệt (EUA) được xuất bản lần đầu.",
+     "event_en": "Guidance on Exceptional Use Authorisation (EUA) was first published."
+    },
+    {
+     "date": "2026-12-22",
+     "event_vi": "Cập nhật hướng dẫn, trong đó thay đổi địa chỉ email tiếp nhận khiếu nại thành mhra.complaints@mhra.gov.uk.",
+     "event_en": "Updated guidance, including changing the complaints email address to mhra.complaints@mhra.gov.uk."
+    }
+   ],
+   "implications_vi": [
+    "Cần lưu ý rằng cơ chế EUA của MHRA không phải là con đường đăng ký thương mại thông thường mà chỉ dành cho các trường hợp y tế công cộng cấp bách hoặc thiếu hụt nguồn cung trầm trọng.",
+    "Các nhà sản xuất nước ngoài muốn tiếp cận cơ chế này tại thị trường Anh phải có sự phối hợp chặt chẽ với UKRP và chuẩn bị đầy đủ hồ sơ chứng minh tiêu chuẩn chất lượng (ISO 13485) cũng như phê duyệt từ các cơ quan quản lý lớn khác.",
+    "Tuân thủ nghĩa vụ báo cáo hàng tháng cho MHRA là điều kiện bắt buộc đối với các thiết bị được cấp phép EUA."
+   ],
+   "implications_en": [
+    "It should be noted that the MHRA EUA mechanism is not a standard commercial registration route but is strictly reserved for urgent public health needs or severe supply shortages.",
+    "Foreign manufacturers seeking access to this mechanism in the UK market must closely coordinate with a UKRP and prepare comprehensive documentation proving quality standards (ISO 13485) alongside approvals from other major regulatory authorities.",
+    "Compliance with monthly reporting obligations to the MHRA is a mandatory condition for devices granted an EUA."
+   ],
+   "source_excerpt": "Guidance Exceptional Use Authorisation How to apply for an exceptional use authorisation to place medical devices on the UK market. From: Medicines and Healthcare products Regulatory Agency Published: 31 March 2025 Last updated: 22 December 2026 — See all updates Print this page An exceptional use authorisation (EUA) allows non-UKCA/CE certified medical devices to be placed on the UK market when doing so in the interest of the protection of public health. EUAs are granted by the MHRA for a specified period and exempt manufacturers from certain regulatory requirements. The MHRA reviews each EUA application individually. EUAs are subject to specific conditions and require that the manufacturer demonstrate ongoing progress towards full conformity with the applicable regulations. An EUA is not an alternative route to the UK market. Great Britain (England, Scotland and Wales) In England, Scotland and Wales, the exemption applies under UK Medical Devices Regulations 2002: 12(5) for general medical devices; 26(3) for active implantable medical devices; 39(2) for in vitro diagnostic (IVD) devices. These provisions exempt manufacturers from: Regulations 8, 22, or 34 (compliance with the essential requirements and IVD devices not ready for use); Regulations 10, 24, or 36 and 38 (CE/UKCA marking requirements). To qualify for an EUA in Great Britain, manufacturers must provide justification that the exemption is needed in the interests of protection of health. This includes, for example, fulfilling an immediate patient or public health need or preventing disruptions in patient care. Northern Ireland In Northern Ireland, the EU Medical Devices Regulation (2017/745) (EU MDR) and In Vitro Diagnostic Medical Devices Regulation (2017/746) (EU IVDR) additionally apply alongside UK Medical Devices Regulation 2002, the Medical Devices (Northern Ireland Protocol) Regulations 2021 (SI 2021/905) and the Medical Devices (In Vitro Diagnostic Devices etc) (Amendment) Regulations 2024 (SI 2024/221). An EUA may be granted under: Article 59(1) of the EU MDR Article 54(1) of the EU IVDR These provisions exempt manufacturers from: Article 52 of the EU MDR (applicable conformity assessment procedures for medical devices) Article 48 of the EU IVDR (applicable conformity assessment procedures for IVD medical devices) As is the case for Great Britain, an EUA for Northern Ireland may be granted if use of the device is in the interest of the protection of public health or patient safety or …"
+  },
+  "cluster_id": "cc8350fb4253",
+  "is_primary": true
+ },
+ {
+  "id": "23ab74b463d9",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+  "title": "Approved Cellular and Gene Therapy Products",
+  "published": "2026-12-22",
+  "excerpt": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP).",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Danh mục sản phẩm liệu pháp tế bào và gen được phê duyệt của FDA",
+  "title_en": "FDA Approved Cellular and Gene Therapy Products List",
+  "summary_vi": "FDA cập nhật danh sách các sản phẩm liệu pháp tế bào và gen đã được cấp phép và phê duyệt bởi Văn phòng Sản phẩm Trị liệu (OTP).",
+  "summary_en": "The FDA updated the list of licensed and approved cellular and gene therapy products from the Office of Therapeutic Products (OTP).",
+  "key_points_vi": [
+   "Danh mục các sản phẩm liệu pháp tế bào và gen được cấp phép chính thức",
+   "Do Văn phòng Sản phẩm Trị liệu (OTP) quản lý"
+  ],
+  "key_points_en": [
+   "Official list of licensed cellular and gene therapy products",
+   "Managed by the Office of Therapeutic Products (OTP)"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã cập nhật và công bố danh sách chính thức các sản phẩm liệu pháp tế bào và gen đã được cấp phép. Danh sách này do Văn phòng Sản phẩm Trị liệu (OTP) trực thuộc FDA quản lý và tổng hợp.",
+   "background_en": "The FDA has updated and published the official list of licensed cellular and gene therapy products. This compilation is managed and maintained by the Office of Therapeutic Products (OTP) within the FDA.",
+   "details_vi": [
+    "Văn phòng Sản phẩm Trị liệu (OTP) thuộc FDA duy trì danh sách cập nhật các sản phẩm liệu pháp tế bào và gen, sản phẩm mô người và các sản phẩm sinh học liên quan đã được cấp phép thương mại.",
+    "Danh sách bao gồm tên thương mại, tên hoạt chất và tên nhà sản xuất tương ứng của từng sản phẩm đã qua phê duyệt chính thức.",
+    "Các sản phẩm tiêu biểu trong danh sách bao gồm nhiều liệu pháp CAR-T, liệu pháp gen điều trị các bệnh di truyền hiếm gặp, tế bào gốc tạo máu từ máu cuống rốn và các sản phẩm kỹ thuật mô.",
+    "Nhiều nhà sản xuất lớn góp mặt trong danh sách như Celgene (BMS), Novartis, Pfizer, bluebird bio, Kite Pharma, Spark Therapeutics và nhiều đơn vị khác."
+   ],
+   "details_en": [
+    "The Office of Therapeutic Products (OTP) at the FDA maintains an updated list of licensed cellular and gene therapy products, human cells, and related biological products approved for commercial distribution.",
+    "The listing includes the trade names, proper names (active substances), and corresponding manufacturers for each officially approved product.",
+    "Notable products featured in the list include various CAR-T therapies, gene therapies for rare genetic disorders, hematopoietic progenitor cells derived from cord blood, and tissue-engineered products.",
+    "Multiple major manufacturers are represented in the roster, such as Celgene (BMS), Novartis, Pfizer, bluebird bio, Kite Pharma, Spark Therapeutics, among others."
+   ],
+   "affected_vi": "Các nhà phát triển, nhà sản xuất dược phẩm sinh học, các cơ quan quản lý và các bên liên quan đến lĩnh vực liệu pháp tế bào và gen.",
+   "affected_en": "Biopharmaceutical developers, manufacturers, regulatory authorities, and stakeholders involved in the cellular and gene therapy sector.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "event_vi": "FDA cập nhật danh sách các sản phẩm liệu pháp tế bào và gen đã được phê duyệt.",
+     "event_en": "FDA updated the list of approved cellular and gene therapy products."
+    }
+   ],
+   "implications_vi": [
+    "Tham khảo danh sách chính thức của FDA khi tra cứu trạng thái pháp lý của các sản phẩm liệu pháp tế bào và gen trên thị trường toàn cầu.",
+    "Theo dõi các tiêu chuẩn kỹ thuật và quy trình quản lý chất lượng (CMC) đối với nhóm sản phẩm sinh học tiên tiến này."
+   ],
+   "implications_en": [
+    "Reference the official FDA list when researching the regulatory status of cellular and gene therapy products in the global market.",
+    "Monitor technical standards and chemistry, manufacturing, and controls (CMC) requirements for this advanced biological product category."
+   ],
+   "source_excerpt": "Below is a list of licensed products from the Office of Therapeutic Products (OTP). Approved Products Product & Trade Name Manufacturer ABECMA (idecabtagene vicleucel) Celgene Corporation, a Bristol-Myers Squibb Company ADSTILADRIN (nadofaragene firadenovec-vncg) Ferring Pharmaceuticals A/S ALLOCORD (HPC, Cord Blood) SSM Cardinal Glennon Children's Medical Center AMTAGVI (lifileucel) Iovance Biotherapeutics, Inc. TREGZI (Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq) Orca Biosystems Inc AUCATZYL (obecabtagene autoleucel) Autolus Limited BEQVEZ (fidanacogene elaparvovec-dzkt) Pfizer, Inc. BREYANZI (lisocabtagene maraleucel) Juno Therapeutics, Inc., a Bristol-Myers Squibb Company CARVYKTI (ciltacabtagene autoleucel) Janssen Biotech, Inc. CASGEVY (exagamglogene autotemcel [exa-cel]) Vertex Pharmaceuticals Incorporated CLEVECORD (HPC Cord Blood) Cleveland Cord Blood Center Ducord, HPC Cord Blood Duke University School of Medicine ELEVIDYS (delandistrogene moxeparvovec-rokl) Sarapeta Therapeutics, Inc. ENCELTO (revakinagene taroretcel-lwey) Neurotech Pharmaceuticals, Inc. FAYUVI (rebisufligene etisparvovec-hopf) Ultragenyx Pharmaceutical Inc. GENGLYCOS (pariglasgene brecaparvovec-opnr) Ultragenyx Pharmaceutical Inc. GINTUIT (Allogeneic Cultured Keratinocytes and Fibroblasts in Bovine Collagen) Organogenesis Incorporated HEMACORD (HPC, cord blood) New York Blood Center HEMGENIX (etranacogene dezaparvovec-drlb) CSL Behring LLC HPC, Cord Blood Clinimmune Labs, University of Colorado Cord Blood Bank HPC, Cord Blood - MD Anderson Cord Blood Bank MD Anderson Cord Blood Bank HPC, Cord Blood - LifeSouth LifeSouth Community Blood Centers, Inc. HPC, Cord Blood - Bloodworks Bloodworks IMLYGIC (talimogene laherparepvec) BioVex, Inc., a subsidiary of Amgen Inc. ITVISMA (onasemnogene abeparvovec-brve) Novartis Gene Therapies, Inc. KEBILIDI (eladocagene exuparvovec-tneq) PTC Therapeutics KRESLADI (marnetegragene autotemcel) Rocket Pharmaceuticals, Inc. KYMRIAH (tisagenlecleucel) Novartis Pharmaceuticals Corporation LANTIDRA (donislecel) CellTrans Inc. LAVIV (Azficel-T) Fibrocell Technologies LENMELDY (atidarsagene autotemcel) Orchard Therapeutics (Europe) Limited LUXTURNA (voretigene neparvovec-rzyl) Spark Therapeutics, Inc. LYFGENIA (lovotibeglogene autotemcel [lovo-cel]) bluebird bio, Inc. MACI (Autologous Cultured Chondrocytes on a Porcine Collagen Membrane) Vericel Corp. OMISIRGE (omidubicel-onlv) Gamida Cell Ltd. OTARMENI™ (lunsotogene parvec …"
+  },
+  "cluster_id": "23ab74b463d9",
+  "is_primary": true
+ },
+ {
+  "id": "935ae6fedca2",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
+  "title": "CBER Statement on FDA Approval of Zenddmya for Relapsed or Refractory Multiple Myeloma",
+  "published": "2026-12-22",
+  "excerpt": "The U.S. Food and Drug Administration recognizes the substantial public interest in treatments being studied for rare and serious disease communities, who represent some of the most vulnerable patients in our health care system—particularly where the unmet medical need is profound.",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA phê duyệt tăng tốc Zenddmya cho bệnh đa u tủy xương kháng trị",
+  "title_en": "FDA Grants Accelerated Approval to Zenddmya for Relapsed or Refractory Multiple Myeloma",
+  "summary_vi": "FDA đã cấp phép phê duyệt tăng tốc cho Zenddmya (anitocabtagene autoleucel), liệu pháp tế bào CAR T, để điều trị cho bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị đã qua ít nhất ba tuyến điều trị trước đó. Thuốc mang cảnh báo hộp đen nghiêm trọng về hội chứng giải phóng cytokine và độc tính thần kinh.",
+  "summary_en": "The FDA granted accelerated approval to Zenddmya (anitocabtagene autoleucel), a CAR T cell therapy, for adult patients with relapsed or refractory multiple myeloma who received at least three prior lines of therapy. The product carries a Boxed Warning for severe risks including cytokine release syndrome and neurological toxicities.",
+  "key_points_vi": [
+   "Chỉ định cho bệnh đa u tủy xương tái phát hoặc kháng trị sau ít nhất 3 tuyến điều trị",
+   "Phê duyệt theo cơ chế tăng tốc dựa trên tỷ lệ đáp ứng và thời gian đáp ứng",
+   "Yêu cầu cảnh báo hộp đen (Boxed Warning) về hội chứng giải phóng cytokine (CRS) và độc tính thần kinh"
+  ],
+  "key_points_en": [
+   "Indicated for relapsed/refractory multiple myeloma after at least 3 prior therapies",
+   "Granted accelerated approval based on overall response rate and duration of response",
+   "Carries a Boxed Warning for Cytokine Release Syndrome (CRS) and neurological toxicities"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "CBER (Trung tâm Đánh giá và Nghiên cứu Sinh học thuộc FDA) ban hành tuyên bố về việc phê duyệt tăng tốc cho Zenddmya (anitocabtagene autoleucel), nhằm đáp ứng nhu cầu y tế bức thiết cho bệnh nhân mắc bệnh đa u tủy xương hiếm gặp và nghiêm trọng. Văn bản này phản ánh cam kết của cơ quan quản lý trong việc thúc đẩy phát triển và đánh giá các liệu pháp tế bào tiên tiến cho các bệnh nhân có lựa chọn điều trị hạn chế.",
+   "background_en": "The CBER issued a statement regarding the accelerated approval of Zenddmya (anitocabtagene autoleucel) to address profound medical needs for patients with rare and serious multiple myeloma. This statement reflects the agency's commitment to facilitating the development and review of advanced cellular therapies for patients with limited treatment options.",
+   "details_vi": [
+    "FDA đã cấp phép phê duyệt tăng tốc (accelerated approval) cho Zenddmya (anitocabtagene autoleucel), một loại liệu pháp tế bào CAR T tự thân biến đổi gen nhắm vào kháng nguyên BCMA do Kite Pharma phát triển.",
+    "Thuốc được chỉ định để điều trị cho bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị, đã qua ít nhất ba tuyến điều trị trước đó bao gồm một chất ức chế proteasome, một thuốc điều hòa miễn dịch và một kháng thể đơn dòng kháng CD38.",
+    "Quyết định phê duyệt dựa trên dữ liệu từ thử nghiệm lâm sàng iMMagine-1 (NCT05396885) được đánh giá bởi Văn phòng Sản phẩm Trị liệu (OTP) thuộc CBER.",
+    "Trong thử nghiệm iMMagine-1 trên 113 bệnh nhân, tỷ lệ đáp ứng chung (ORR) đạt 95% (K khoảng tin cậy 95%: 88,8–98,0%) và 61% đạt đáp ứng hoàn toàn hoặc đáp ứng hoàn toàn nghiêm ngặt (complete or stringent complete response).",
+    "Thời gian đáp ứng trung bình ước tính là 25,6 tháng, với 87% bệnh nhân kháng trị ba nhóm thuốc (triple-class refractory) và 40% kháng trị năm nhóm thuốc (penta-refractory).",
+    "Zenddmya trước đó đã nhận được các danh hiệu Fast Track, Regenerative Medicine Advanced Therapy (RMAT) và Orphan Drug Designation.",
+    "Việc phê duyệt theo diện Phê duyệt tăng tốc yêu cầu phải có thử nghiệm xác nhận (confirmatory trial) đang được tiến hành để minh chứng lợi ích lâm sàng, việc tiếp tục được phê duyệt có thể phụ thuộc vào kết quả này.",
+    "Sản phẩm mang Cảnh báo hộp đen (Boxed Warning) nghiêm trọng về hội chứng giải phóng cytokine (CRS), độc tính thần kinh (ICANS), hội chứng giống thực bào tế bào máu liên quan đến tế bào hiệu ứng miễn dịch (IEC-HS), giảm tế bào máu kéo dài và ác tính tế bào T thứ phát.",
+    "Do các rủi ro trên, thuốc chỉ được phép dùng tại các cơ sở y tế đã được chứng nhận và có đủ trang thiết bị cũng như nhân sự chuyên môn để quản lý tác dụng phụ nghiêm trọng."
+   ],
+   "details_en": [
+    "The FDA granted accelerated approval to Zenddmya (anitocabtagene autoleucel), a BCMA-directed, genetically modified autologous CAR T cell immunotherapy developed by Kite Pharma.",
+    "The product is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least three prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody.",
+    "The approval was granted based on data from the iMMagine-1 clinical trial (NCT05396885) and reviewed by the Office of Therapeutic Products (OTP) at CBER.",
+    "In the iMMagine-1 trial involving 113 patients, 95% achieved an objective response (95% CI: 88.8–98.0%) and 61% achieved a complete or stringent complete response.",
+    "The estimated median duration of response was 25.6 months, with 87% of patients being triple-class refractory and 40% being penta-refractory.",
+    "Zenddmya previously received Fast Track Designation, Regenerative Medicine Advanced Therapy (RMAT) Designation, and Orphan Drug Designation.",
+    "This Accelerated Approval requires an ongoing confirmatory trial to verify clinical benefit, and continued approval may be contingent upon these results.",
+    "Zenddmya carries a Boxed Warning for Cytokine Release Syndrome (CRS), neurological toxicity (ICANS), immune effector cell-associated hemophagocytic lymphohistiocytosis-like syndrome (IEC-HS), prolonged cytopenia, and secondary T-cell malignancies.",
+    "Due to these risks, Zenddmya must be administered only at healthcare facilities specifically certified and equipped to manage these serious adverse events."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển liệu pháp tế bào CAR T, các cơ sở y tế chuyên khoa ung thư huyết học, và bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị đã qua nhiều tuyến điều trị.",
+   "affected_en": "Developers of CAR T-cell therapies, specialized hematology-oncology healthcare facilities, and adult patients with relapsed or refractory multiple myeloma who have undergone multiple prior lines of therapy.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "event_vi": "FDA phê duyệt tăng tốc cho Zenddmya và CBER ban hành tuyên bố chính thức.",
+     "event_en": "FDA granted accelerated approval to Zenddmya and CBER issued an official statement."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi các yêu cầu khắt khe về quản lý Rủi ro (REMS) và cơ sở vật chất đối với liệu pháp tế bào gen khi tham khảo mô hình phê duyệt của FDA.",
+    "Lưu ý các tiêu chí đối với thuốc phê duyệt tăng tốc dựa trên endpoint trung gian (ORR và thời gian đáp ứng) và yêu cầu thử nghiệm hậu mãi xác nhận lợi ích lâm sàng."
+   ],
+   "implications_en": [
+    "Monitor strict Risk Evaluation and Mitigation Strategies (REMS) and facility requirements for cell and gene therapies when referencing FDA approval models.",
+    "Take note of criteria for accelerated approval pathways based on surrogate endpoints (ORR and duration of response) and requirements for confirmatory post-marketing trials."
+   ],
+   "source_excerpt": "The U.S. Food and Drug Administration recognizes the substantial public interest in treatments being studied for rare and serious disease communities, who represent some of the most vulnerable patients in our health care system—particularly where the unmet medical need is profound. The FDA understands the urgency felt by multiple myeloma patients and their families, and we share their hope for effective treatments. Rare and serious diseases like multiple myeloma represent a major priority for the FDA, and the agency is deeply committed to facilitating the development of safe and effective treatments. It is in recognition of that interest, and in the spirit of transparency and public trust, that FDA is issuing this statement. Zenddmya (anitocabtagene autoleucel) is a BCMA-directed, genetically modified autologous CAR T cell immunotherapy developed by Kite Pharma, Inc. to treat adults with relapsed or refractory multiple myeloma who have received at least three prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody. Yesterday, the FDA granted accelerated approval to Zenddmya based on data from the iMMagine-1 clinical trial (NCT05396885). The approval was reviewed and issued by the Office of Therapeutic Products (OTP), Center for Biologics Evaluation and Research (CBER). FDA physicians and scientists carefully examined all available evidence in making this decision. Following comprehensive multidisciplinary review of the application, FDA career scientists reviewed all available evidence, including clinical efficacy and safety data from the iMMagine-1 study, and determined that Zenddmya meets the evidentiary standard required for accelerated approval. In the iMMagine-1 trial, which treated 113 adult patients with relapsed or refractory multiple myeloma after at least three prior lines of therapy, ninety-five percent of patients achieved an objective response (95% CI: 88.8–98.0%), and sixty-one percent achieved a complete or stringent complete response. The estimated median duration of response was 25.6 months. Eighty-seven percent of patients were triple-class refractory and 40% were penta-refractory, underscoring the high unmet need in this population. Zenddmya received both Fast Track Designation and Regenerative Medicine Advanced Therapy (RMAT) Designation, reflecting the FDA’s commitment to expediting development and review of promising therapies for serious conditions with unmet medical …"
+  },
+  "cluster_id": "935ae6fedca2",
+  "is_primary": true
+ },
+ {
+  "id": "175832b6599e",
+  "source_id": "fda-medwatch",
+  "agency": "FDA",
+  "source_name": "FDA MedWatch Safety Alerts",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+  "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+  "published": "2026-12-22",
+  "excerpt": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cảnh báo sớm: Philips hiệu chỉnh hệ thống X-quang can thiệp mạch Allura và Azurion",
+  "title_en": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional X-Ray Systems",
+  "summary_vi": "FDA phát hành cảnh báo sớm về thư hiệu chỉnh thiết bị y tế khẩn cấp của Philips đối với các hệ thống X-quang can thiệp mạch Allura và Azurion do lỗi liên quan đến tính năng định vị hình ảnh mạch máu (Roadmap) có thể gây chậm trễ chẩn đoán hoặc điều trị.",
+  "summary_en": "The FDA issued an early alert regarding an urgent medical device correction by Philips for Allura and Azurion interventional X-Ray systems due to imaging defects in the Roadmap feature that could delay diagnosis or treatment.",
+  "key_points_vi": [
+   "Áp dụng cho các hệ thống X-quang can thiệp Allura và Azurion của Philips",
+   "Lỗi liên quan đến tính năng Roadmap dẫn đến giảm khả năng hiển thị thiết bị hoặc lệch hình ảnh mạch máu",
+   "Khuyến cáo người dùng tuân thủ hướng dẫn vận hành tạm thời và cập nhật phần mềm sắp tới"
+  ],
+  "key_points_en": [
+   "Applies to Philips Allura and Azurion interventional X-ray systems",
+   "Issues involve the Roadmap feature causing reduced device visibility or vessel overlay misalignment",
+   "Users are advised to follow interim operating instructions pending a software update"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cục quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) vừa phát hành cảnh báo sớm về các lỗi kỹ thuật nghiêm trọng trên hệ thống X-quang can thiệp mạch Allura và Azurion của Philips. Sự cố này liên quan đến tính năng định vị hình ảnh mạch máu (Roadmap), gây ảnh hưởng đến độ chính xác của hình ảnh hỗ trợ chẩn đoán và điều trị.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) has issued an Early Alert regarding critical technical defects in Philips Allura and Azurion interventional fluoroscopic X-ray systems. The issue pertains to the Roadmap imaging functionality, which affects the accuracy of images used for procedural navigation and treatment.",
+   "details_vi": [
+    "Philips đã gửi thư hiệu chỉnh khẩn cấp cho khách hàng về bốn vấn đề chính liên quan đến tính năng Roadmap/Roadmap Pro: giảm khả năng quan sát thiết bị, sai lệch lớp phủ mạch máu (Vessel Overlay Misalignment), sai lệch hình ảnh mặt nạ mạch máu (SmartMask) và tình trạng hình ảnh bị nhấp nháy hoặc rung.",
+    "Các lỗi này có thể dẫn đến hình ảnh tham chiếu giải phẫu không chính xác hoặc không ổn định, khiến bác sĩ lâm sàng bị hiểu lầm trong quá trình thực hiện can thiệp mạch, gây ra chậm trễ hoặc biến chứng.",
+    "Các dòng máy bị ảnh hưởng bao gồm: Allura Xper (phiên bản R7.2.x, R8.1.x, R8.2.x), Allura Centron (phiên bản R8.1.x) và Azurion (phiên bản R1.x, R2.x, R3.x).",
+    "Người vận hành cần tuân thủ các hướng dẫn cập nhật của Philips, bao gồm việc kiểm tra sự tương thích của mặt nạ mạch máu với giải phẫu hiện tại của bệnh nhân trước khi thực hiện các thao tác quan trọng.",
+    "Trong trường hợp xảy ra sự cố, Philips khuyến cáo bác sĩ tạm dừng các thao tác kỹ thuật và chuyển sang chế độ soi huỳnh quang trực tiếp không dùng lớp phủ Roadmap bằng nút 'View Live/Roadmap' trên bảng điều khiển.",
+    "Philips đang phát triển bản cập nhật phần mềm để cải thiện giao diện người dùng và phản hồi hệ thống, đồng thời sẽ cung cấp phụ lục hướng dẫn sử dụng cho khách hàng.",
+    "Tính đến ngày 17/12/2026, đã có 3 báo cáo về thương tích nghiêm trọng và 1 trường hợp tử vong liên quan đến các lỗi này."
+   ],
+   "details_en": [
+    "Philips has issued an Urgent Medical Device Correction letter regarding four main issues with the Roadmap/Roadmap Pro functionality: reduced device visibility, vessel overlay misalignment, incorrect vessel mask via SmartMask, and image flickering or shaking.",
+    "These defects can cause inaccurate or unstable anatomical reference images, potentially misleading clinicians during interventional procedures and leading to treatment delays or procedural complications.",
+    "Affected systems include Allura Xper (versions R7.2.x, R8.1.x, R8.2.x), Allura Centron (version R8.1.x), and Azurion (versions R1.x, R2.x, R3.x).",
+    "Operators are required to follow updated instructions, including verifying that the vessel mask aligns with the patient’s current anatomy before relying on the Roadmap for critical navigation or treatment delivery.",
+    "If issues occur, clinicians are advised to pause device manipulation and switch to live, unsubtracted fluoroscopy via the 'View Live/Roadmap' button on the Touch Screen Module (TSM).",
+    "Philips is currently developing a software update to improve the Roadmap user interface and system feedback, and will provide an addendum to the Instructions for Use.",
+    "As of December 17, 2026, three serious injuries and one death have been reported in association with these issues."
+   ],
+   "affected_vi": "Các cơ sở y tế đang sử dụng hệ thống X-quang can thiệp Philips Allura và Azurion, đặc biệt là trong các thủ thuật thần kinh, mạch máu, tim mạch và phẫu thuật xâm lấn tối thiểu.",
+   "affected_en": "Healthcare facilities using Philips Allura and Azurion interventional X-ray systems, particularly for neurovascular, vascular, cardiovascular, and minimally invasive surgical procedures.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "event_vi": "Philips gửi thư hiệu chỉnh khẩn cấp tới các khách hàng bị ảnh hưởng.",
+     "event_en": "Philips sent an Urgent Medical Device Correction letter to all affected customers."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "Công bố cảnh báo sớm đầu tiên của FDA đối với hệ thống Allura và Azurion.",
+     "event_en": "FDA issued an initial Early Alert regarding the Allura and Azurion systems."
+    },
+    {
+     "date": "2026-12-22",
+     "event_vi": "FDA phát hành cảnh báo sớm chi tiết về việc hiệu chỉnh thiết bị.",
+     "event_en": "FDA issued an Early Alert regarding the device correction."
+    }
+   ],
+   "implications_vi": [
+    "Các đơn vị quản lý trang thiết bị y tế tại bệnh viện cần rà soát model và phiên bản phần mềm các hệ thống X-quang của Philips đang sử dụng để đối chiếu với danh sách bị ảnh hưởng.",
+    "Cần tổ chức đào tạo lại cho đội ngũ kỹ thuật viên và bác sĩ can thiệp về các bước xử lý khẩn cấp khi tính năng Roadmap gặp lỗi theo khuyến cáo của nhà sản xuất.",
+    "Theo dõi sát các cập nhật từ nhà sản xuất về bản vá phần mềm hoặc hướng dẫn sử dụng bổ sung để thực hiện kịp thời."
+   ],
+   "implications_en": [
+    "Hospital medical device management departments should audit their inventory of Philips X-ray systems, specifically checking model numbers and software versions against the affected list.",
+    "Provide retraining for interventional radiology staff and technicians on the emergency procedures to follow if Roadmap functionality errors occur, as outlined by the manufacturer.",
+    "Monitor official manufacturer communications for upcoming software updates or required additions to the Instructions for Use."
+   ],
+   "source_excerpt": "CDRH is issuing this Early Alert to notify the public of a potentially high-risk device issue. The FDA will keep the public informed and update this web page as significant new information becomes available. Affected Product The FDA is aware that Philips Medical Systems Nederland BV (Philips) has issued an Urgent Medical Device Correction letter to affected customers recommending that all Allura and Azurion interventional fluoroscopic X-Ray systems have updated use instructions. This is a separate issue from the one communicated in the December 21, 2026 communication “Early Alert: Philips Issues Correction for Allura and Azurion Systems”. Affected products are identified by the System Product Name and Model Number, which can be found on the system Identification Label located on the system stand. Brand Name Software Version Number Allura Xper R7.2.x, R8.1.x, R8.2.x Allura Centron *Not marketed in US R8.1.x Azurion R1.x, R2.x, R3.x Full List of Affected Product What to Do Identify all affected devices. Ensure that all users review and follow the updated instructions for use below prior to continued use. Users may continue to use Allura and Azurion systems in accordance with their intended use while following these instructions. On December 17, 2026, Philips sent all affected customers a letter recommending the following actions: These steps represent interim measures to mitigate the associated hazards. System operators should follow the updated instructions , which describe the Roadmap controls and the steps to prevent or manage each of the four issues described below (reduced device visibility, vessel overlay misalignment, incorrect vessel mask via SmartMask, and image flickering/shaking). Before relying on Roadmap for critical device navigation, positioning, or treatment delivery, verify that the vessel mask is aligned with the patient’s current anatomy, the device is adequately visible, and the Roadmap image is stable. If any of the four issues occur, pause critical device manipulation where clinically feasible. Use the applicable control on your system to display live, unsubtracted fluoroscopy without the Roadmap overlay and verify the anatomy and device position. The Roadmap image can be switched to the live, unsubtracted fluoroscopy view using the “View Live/Roadmap” button on the Touch Screen Module (TSM). This allows visualization of the current anatomy and interventional devices without the Roadmap overlay. Philips stated it is developing a …"
+  },
+  "cluster_id": "175832b6599e",
+  "is_primary": true
+ },
+ {
+  "id": "6ca3d8be7629",
+  "source_id": "fda-medwatch",
+  "agency": "FDA",
+  "source_name": "FDA MedWatch Safety Alerts",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+  "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+  "published": "2026-12-22",
+  "excerpt": "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA đánh giá quan ngại an toàn đối với mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus",
+  "title_en": "FDA Evaluates Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks",
+  "summary_vi": "FDA đang đánh giá các quan ngại an toàn liên quan đến việc sử dụng mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus sau các báo cáo về biến chứng nghiêm trọng như kích ứng mắt, tổn thương thị lực, bỏng da và phồng rộp.",
+  "summary_en": "The FDA is evaluating safety concerns associated with Shark CryoGlow and Shark CryoGlow Plus LED face masks following reports of serious complications including eye irritation, vision impairment, skin burns, and blistering.",
+  "key_points_vi": [
+   "Thiết bị là mặt nạ LED không kê đơn (OTC) dùng để chăm sóc da",
+   "Ghi nhận các báo cáo biến chứng nghiêm trọng về mắt và da",
+   "Khuyến cáo người dùng ngưng sử dụng ngay nếu có cảm giác khó chịu và báo cáo sự cố cho FDA"
+  ],
+  "key_points_en": [
+   "Over-the-counter (OTC) LED face mask devices for skin care",
+   "Reports received regarding serious eye and skin complications",
+   "Consumers advised to immediately stop use if discomfort occurs and report issues to FDA"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đang tiến hành đánh giá các quan ngại về an toàn liên quan đến việc sử dụng mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus. Thông báo này được đưa ra sau khi FDA ghi nhận các báo cáo về biến chứng nghiêm trọng từ người sử dụng thiết bị.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) is evaluating safety concerns regarding the use of Shark CryoGlow and Shark CryoGlow Plus LED face masks. This communication is issued following reports of serious complications received by the agency from device users.",
+   "details_vi": [
+    "FDA đang điều tra các quan ngại an toàn đối với các dòng mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus do SharkNinja Operating LLC sản xuất.",
+    "Cơ quan này đã ghi nhận các báo cáo về biến chứng nghiêm trọng bao gồm kích mắt và tổn thương mắt, thay đổi thị lực (suy giảm thị lực), bỏng da, phồng rộp, để lại sẹo và đổi màu da.",
+    "Một số báo cáo ghi nhận người dùng phải cần đến sự can thiệp y tế để điều trị các tổn thương gặp phải.",
+    "Hiện tại, nguyên nhân, tần suất xảy ra cũng như thời gian kéo dài của các biến chứng nghiêm trọng này vẫn chưa được xác định rõ.",
+    "Shark CryoGlow và Shark CryoGlow Plus là các thiết bị mặt nạ LED bán không kê đơn (OTC), được thiết kế để đeo trên mặt, phát ra ánh sáng đỏ, xanh dương và hồng ngoại nhằm điều trị nếp nhăn và mụn trứng cá viêm từ nhẹ đến trung bình.",
+    "FDA đang phối hợp với nhà sản xuất để đánh giá vấn đề này và xác định các chiến lược giảm thiểu rủi ro phù hợp.",
+    "FDA khuyến cáo người tiêu dùng và người chăm sóc ngừng sử dụng thiết bị ngay lập tức nếu gặp bất kỳ khó chịu nào, liên hệ với nhà cung cấp dịch vụ y tế khi gặp sự cố, và báo cáo các vấn đề gặp phải cho cơ quan.",
+    "Cán bộ y tế được khuyến cáo cần nhận thức rõ các rủi ro biến chứng này và báo cáo các vấn đề của bệnh nhân cho FDA.",
+    "Danh sách các mã định danh thiết bị duy nhất (UDI) liên quan bao gồm các kiểu máy của Shark CryoGlow (như FW302, FW302PL, FW312GN, v.v.) và Shark CryoGlow Plus (như FW350PK, FW350BL1, FW360BR1, v.v.)."
+   ],
+   "details_en": [
+    "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices manufactured by SharkNinja Operating LLC.",
+    "The agency is aware of reports of serious complications including eye irritation and damage, vision changes including impairment, skin burns and blisters, scarring, and skin discoloration.",
+    "Some reports describe the need for medical intervention to treat injuries caused by the devices.",
+    "At this time, the root cause, frequency, and duration of these serious complications remain unknown.",
+    "Shark CryoGlow and Shark CryoGlow Plus are over-the-counter (OTC) face masks that emit red, blue, and infrared light to treat fine lines, wrinkles, and mild-to-moderate inflammatory acne.",
+    "The FDA is working with the manufacturer to evaluate the issue and identify appropriate risk mitigation strategies.",
+    "The FDA recommends consumers and caregivers immediately stop using the device if experiencing discomfort, contact a healthcare provider for problems, and report adverse events to the FDA.",
+    "Healthcare providers are advised to be aware of these serious complications and report any patient problems to the FDA.",
+    "Specific Unique Device Identifiers (UDI) are provided for affected models under Shark CryoGlow (such as FW302, FW302PL, FW312GN, etc.) and Shark CryoGlow Plus (such as FW350PK, FW350BL1, FW360BR1, etc.)."
+   ],
+   "affected_vi": "Người tiêu dùng, người chăm sóc, các nhà cung cấp dịch vụ y tế, và nhà sản xuất SharkNinja Operating LLC liên quan đến các thiết bị mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus.",
+   "affected_en": "Consumers, caregivers, healthcare providers, and the manufacturer SharkNinja Operating LLC regarding Shark CryoGlow and Shark CryoGlow Plus LED face mask devices.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "event_vi": "FDA phát hành thông báo an toàn về việc đánh giá các quan ngại an toàn đối với mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus.",
+     "event_en": "The FDA issued a safety communication evaluating safety concerns with Shark CryoGlow and Shark CryoGlow Plus LED face masks."
+    }
+   ],
+   "implications_vi": [],
+   "implications_en": [],
+   "source_excerpt": "Date Issued: December 22, 2026 The U.S. Food and Drug Administration (FDA) is evaluating safety concerns with use of the Shark CryoGlow and Shark CryoGlow Plus LED face masks by SharkNinja Operating LLC. The FDA is aware of reports of serious complications (adverse events) with use of these devices, including eye irritation and damage, vision changes including impairment, skin burns and blisters, scarring and skin discoloration. Some reports describe the need for medical intervention to treat injuries. At this time, the reason for and how often these serious complications may occur with use of these devices, or their duration, is not known. While the FDA’s evaluation is ongoing, we are asking consumers, caregivers, and health care providers to report any complications related to the use of these devices to the FDA. Prompt reporting of adverse events can help the FDA identify and better understand the risks associated with medical devices. Recommendations for Consumers and Caregivers Be aware of reports of serious complications such as eye irritation and damage, vision changes including impairment, skin burns and blisters, scarring and skin discoloration, with use of Shark CryoGlow and Shark CryoGlow Plus LED face masks. As stated in the device User Guide, immediately stop using the device if you experience any discomfort. Contact your health care provider for problems or complications with use of these devices. Report any problems or complications experienced with use of LED face masks to the FDA. Your report, along with information from other sources, can help improve patient safety. Recommendations for Health Care Providers Be aware of reports of serious complications such as eye irritation and damage, vision changes including impairment, skin burns and blisters, scarring and skin discoloration, with use of Shark CryoGlow and Shark CryoGlow Plus LED face masks. Report any problems or complications experienced by patients with use of LED face masks to the FDA. Device Description Shark CryoGlow and Shark CryoGlow Plus LED face masks are over-the-counter (OTC) masks designed to be worn over the face and emit red, blue and infrared light, to treat fine lines and wrinkles, and mild-to-moderate inflammatory acne. FDA Actions The FDA is informing consumers, caregivers, and health care providers about potential safety concerns with use of Shark CryoGlow and Shark CryoGlow Plus LED face masks. The FDA is working with the manufacturer to evaluate the issue and …"
+  },
+  "cluster_id": "6ca3d8be7629",
+  "is_primary": true
+ },
+ {
+  "id": "a9a0fb415834",
+  "source_id": "fda-medwatch",
+  "agency": "FDA",
+  "source_name": "FDA MedWatch Safety Alerts",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+  "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+  "published": "2026-12-22",
+  "excerpt": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thông báo thu hồi/hiệu chỉnh máy bơm bóng đối nội tâm mạc Cardiosave Hybrid của Getinge",
+  "title_en": "Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+  "summary_vi": "Datascope/Getinge tiến hành hiệu chỉnh thiết bị bơm bóng đối nội tâm mạc Cardiosave IABP ngoài Hoa Kỳ do tụ điện lắp ngược cực tính, có thể gây lỗi sạc pin, không khởi động được hoặc ngắt quãng liệu pháp điều trị.",
+  "summary_en": "Datascope/Getinge initiated a device correction for Cardiosave Intra-Aortic Balloon Pumps outside the U.S. due to capacitors installed with reversed polarity, which may cause battery charging failures or unexpected therapy interruptions.",
+  "key_points_vi": [
+   "Liên quan đến lỗi tụ điện lắp ngược cực tính trên bo mạch nguồn và điều khiển",
+   "Có nguy cơ gây mất nguồn, gián đoạn trị liệu hoặc chậm trễ vận chuyển bệnh nhân",
+   "Khuyến cáo kiểm tra, thay thế bo mạch bởi kỹ thuật viên Getinge và chuẩn bị thiết bị dự phòng"
+  ],
+  "key_points_en": [
+   "Involves improperly installed capacitors with reversed polarity on power and control boards",
+   "Risk of power failure, therapy interruption, or transport delays",
+   "Requires inspection and board replacement by Getinge service representatives alongside backup device availability"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Datascope/Getinge đã phát hành thông báo hiệu chỉnh đối với thiết bị bơm bóng đối nội tâm mạc (IABP) Cardiosave Hybrid và Cardiosave Rescue nằm ngoài Hoa Kỳ. Nguyên nhân là do các bo mạch quản lý nguồn (PMB) hoặc bo mạch điều khiển van điện từ (SCB) có thể chứa tụ điện bị lắp ngược cực tính, dẫn đến nguy cơ lỗi sạc pin, không khởi động được hoặc ngắt quãng liệu pháp điều trị. FDA đã xếp loại đây là vụ thu hồi/hiệu chỉnh mức độ nghiêm trọng nhất do tiềm ẩn nguy cơ tử vong hoặc tổn thương nghiêm trọng nếu thiết bị ngừng hoạt động đột ngột.",
+   "background_en": "Datascope/Getinge has issued a correction notice for Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps (IABPs) located outside the United States. The issue stems from Power Management Boards (PMB) or Solenoid Control Boards (SCB) potentially containing capacitors installed with reversed polarity, leading to risks of battery charging failures, power-on failures, or therapy interruptions. The FDA has identified this recall as the most serious type due to the potential risk of serious injury or death if the device shuts down unexpectedly.",
+   "details_vi": [
+    "Đợt hiệu chỉnh này áp dụng cho các dòng thiết bị Cardiosave Hybrid IABP và Cardiosave Rescue IABP được sản xuất từ ngày 01/05/2011 đến ngày 01/10/2026 và phân phối từ ngày 06/03/2012 đến ngày 26/10/2026.",
+    "Lỗi xuất phát từ các tụ điện trên bo mạch PMB hoặc SCB bị lắp ngược cực tính, có thể suy giảm theo thời gian và gây ra hiện tượng lỗi sạc pin, không bật được nguồn, gián đoạn liệu pháp hoặc tắt máy bất ngờ.",
+    "Nhà sản xuất khuyến cáo khách hàng không thu hồi thiết bị khỏi vị trí sử dụng nhưng cần đảm bảo luôn có sẵn thiết bị IABP dự phòng hoặc phương án hỗ trợ thay thế trong quá trình chờ kiểm tra và khắc phục.",
+    "Khuyến cáo không sử dụng thiết bị Cardiosave cho việc vận chuyển giữa các bệnh viện, đặc biệt đối với bệnh nhân có tình trạng nặng, cho đến khi thiết bị được kỹ thuật viên của Getinge kiểm tra và hoàn tất việc sửa chữa.",
+    "Người dùng tuyệt đối không tự ý kiểm tra hoặc thay thế bo mạch PMB hoặc SCB; kỹ thuật viên dịch vụ của Getinge sẽ trực tiếp kiểm tra số sê-ri của bo mạch và thay thế các linh kiện bị ảnh hưởng.",
+    "Tính đến ngày 30/10/2026, nhà sản xuất ghi nhận chưa có báo cáo nào về thương tích nghiêm trọng hay tử vong liên quan đến lỗi kỹ thuật này."
+   ],
+   "details_en": [
+    "This correction applies to Cardiosave Hybrid IABP and Cardiosave Rescue IABP devices manufactured from May 1, 2011, to October 1, 2026, and distributed from March 6, 2012, to October 26, 2026.",
+    "The issue arises from capacitors on the PMB or SCB boards installed with reversed polarity, which may degrade over time and cause battery charging failures, power-on failures, therapy interruptions, or unexpected shutdowns.",
+    "The manufacturer recommends not removing the devices from clinical use locations, but ensures that an alternate IABP or alternative patient support means is readily available while waiting for inspection and correction.",
+    "It is recommended not to use Cardiosave devices for inter-hospital transport, particularly for high-acuity patients, until the affected IABP has been inspected and any necessary work is completed by Getinge.",
+    "Users must not attempt to inspect or replace the PMB or SCB boards themselves; a Getinge Service Representative will inspect the installed board serial numbers and replace any affected boards.",
+    "As of October 30, 2026, the manufacturer reported no serious injuries and no deaths associated with this technical issue."
+   ],
+   "affected_vi": "Các cơ sở y tế, bệnh viện và nhà phân phối đang sử dụng hoặc quản lý thiết bị bơm bóng đối nội tâm mạc Cardiosave Hybrid và Cardiosave Rescue IABP ngoài lãnh thổ Hoa Kỳ.",
+   "affected_en": "Healthcare facilities, hospitals, and distributors utilizing or managing Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps outside the United States.",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "event_vi": "Datascope/Getinge gửi thư khuyến cáo các hành động khắc phục cho khách hàng sở hữu thiết bị bị ảnh hưởng.",
+     "event_en": "Datascope/Getinge sent a letter to affected customers recommending corrective actions."
+    },
+    {
+     "date": "2026-10-30",
+     "event_vi": "Thời điểm ghi nhận dữ liệu không có trường hợp thương tích hoặc tử vong liên quan.",
+     "event_en": "Reporting cutoff date noting no associated serious injuries or deaths."
+    }
+   ],
+   "implications_vi": [
+    "Rà soát hệ thống trang thiết bị y tế tại cơ sở xem có sử dụng các model máy bơm bóng đối nội tâm mạc Cardiosave thuộc diện hiệu chỉnh hay không.",
+    "Theo dõi sát thông tin từ nhà sản xuất và các cơ quan quản lý để phối hợp với kỹ thuật viên của hãng thực hiện việc kiểm tra, thay thế bo mạch định kỳ.",
+    "Đảm bảo luôn chuẩn bị sẵn sàng thiết bị dự phòng hoặc phương án hỗ trợ thay thế khi thực hiện các thủ tục liên quan đến bơm bóng đối nội tâm mạc."
+   ],
+   "implications_en": [
+    "Review medical device inventories at facilities to identify if any affected Cardiosave intra-aortic balloon pump models are in use.",
+    "Closely monitor updates from the manufacturer and regulatory authorities to coordinate with manufacturer service representatives for board inspections and replacements.",
+    "Ensure backup devices or alternative patient support methods are readily prepared when performing intra-aortic balloon pump procedures."
+   ],
+   "source_excerpt": "This recall involves correcting certain devices, and does not involve removing them from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it without correction. Affected Product The FDA is aware that Datascope/Getinge has issued a letter to affected customers, all outside the United States, recommending certain balloon pumps be corrected. Affected devices: Device Name Model Number UDI-DI Cardiosave Hybrid IABP 0998-00-0800-31 0998-UC-0800-31 10607567109053 Cardiosave Hybrid IABP 0998-00-0800-32 10607567111117 Cardiosave Hybrid IABP 0998-00-0800-33 0998-UC-0800-33 10607567109008 Cardiosave Hybrid IABP 0998-00-0800-35 10607567109107 Cardiosave Hybrid IABP 0998-00-0800-36 10607567114187 Cardiosave Hybrid IABP 0998-00-0800-45 10607567108421 Cardiosave Hybrid IABP 0998-00-0800-52 0998-UC-0800-52 10607567108438 Cardiosave Hybrid IABP 0998-00-0800-53 0998-UC-0800-53 10607567108391 Cardiosave Hybrid IABP 0998-00-0800-55 0998-UC-0800-55 10607567108414 Cardiosave Hybrid IABP 0998-00-0800-65 10607567113432 Cardiosave Rescue IABP 0998-00-0800-83 10607567108407 Manufacturing Dates: May 1, 2011 to October 1, 2026. Distribution Dates: March 6, 2012 to October 26, 2026. Full List of Affected Product What to Do On November 17, 2026, Datascope/Getinge sent all affected customers a letter recommending the following actions: Please forward this information to all current and potential Cardiosave intra-aortic balloon pump (IABP) users within your facility. The Cardiosave device may continue to be used to provide therapy within the hospital environment. Until the affected Cardiosave device inspection and/or correction is completed, make sure an alternate IABP is available, or there are alternate means of supporting the patient. It is recommended that Cardiosave not be used for interhospital transport, particularly for high acuity patients, until the affected IABP is inspected and any necessary work has been completed. Once cleared for clinical use by the Getinge representative, the Cardiosave can be used for inter-hospital transport. Do not attempt to inspect or replace the Power Management Board (PMB) or Solenoid Control Board (SCB). The PMB and SCB are the locations for the component that is the source of problem associated with this recall. A Getinge Service Representative will inspect the installed board serial numbers and replace any affected board. If you are a …"
+  },
+  "cluster_id": "a9a0fb415834",
+  "is_primary": true
+ },
+ {
+  "id": "c03e381019d4",
+  "source_id": "federal-register",
+  "agency": "FDA",
+  "source_name": "Federal Register (FDA)",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+  "title": "[Notice] Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
+  "published": "2026-12-22",
+  "excerpt": "The Food and Drug Administration (FDA or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+  "date_checked": true,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA lấy ý kiến về kế hoạch hành động tuyển chọn thử nghiệm lâm sàng",
+  "title_en": "FDA Seeks Comments on Clinical Trial Enrollment Action Plans",
+  "summary_vi": "FDA thông báo trình văn bản đề xuất thu thập thông tin về kế hoạch hành động tuyển chọn thử nghiệm lâm sàng lên Văn phòng Quản lý và Ngân sách (OMB) theo đạo luật Giảm tải giấy tờ, mở thời gian góp ý công khai trong 30 ngày.",
+  "summary_en": "The FDA announced a proposed information collection regarding clinical trial enrollment action plans submitted to the Office of Management and Budget (OMB) for review under the Paperwork Reduction Act, opening a 30-day public comment period.",
+  "key_points_vi": [
+   "Trình hồ sơ thu thập thông tin lên OMB theo Đạo luật Giảm tải giấy tờ",
+   "Thời hạn kết thúc góp ý công khai vào ngày 21/01/2027"
+  ],
+  "key_points_en": [
+   "Information collection submitted to OMB under the Paperwork Reduction Act",
+   "Public comment period closes on January 21, 2027"
+  ],
+  "deadline": "2027-01-21",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA trình lên Văn phòng Quản lý và Ngân sách (OMB) kế hoạch thu thập thông tin liên quan đến Kế hoạch Hành động Tuyển chọn Thử nghiệm Lâm sàng (CTEAP) theo Đạo luật Giảm tải giấy tờ năm 1995. Động thái này nhằm triển khai các yêu cầu theo mục 3602 của Đạo luật Cải cách Dược phẩm Omnibus năm 2022 (FDORA), hướng tới việc cải thiện tính đại diện của các quần thể người tham gia thử nghiệm lâm sàng.",
+   "background_en": "The FDA has submitted a proposed information collection request regarding Clinical Trial Enrollment Action Plans (CTEAPs) to the Office of Management and Budget (OMB) under the Paperwork Reduction Act of 1995. This initiative supports the implementation of section 3602 of the Food and Drug Omnibus Reform Act of 2022 (FDORA), aimed at improving the representation of clinical study populations.",
+   "details_vi": [
+    "Văn bản quy định yêu cầu nhà tài trợ thử nghiệm lâm sàng xây dựng và nộp CTEAP để tăng cường sự đa dạng về chủng tộc, sắc tộc, giới tính và độ tuổi của người tham gia.",
+    "CTEAP phải bao gồm: mục tiêu tuyển chọn, cơ sở lý luận cho các mục tiêu này và kế hoạch cụ thể để đạt được các mục tiêu đã đề ra.",
+    "Đối với thuốc và sản phẩm sinh học, CTEAP phải được gửi kèm trong hồ sơ IND; đối với thiết bị y tế, CTEAP được nộp trong hồ sơ IDE, 510(k), PMA hoặc yêu cầu phân loại De Novo.",
+    "FDA thiết lập quy trình xin miễn trừ (waiver) cho các trường hợp đặc thù, trong đó nhà tài trợ cần gửi văn bản kèm dữ liệu chứng minh sự cần thiết phải miễn trừ.",
+    "Ước tính gánh nặng hành chính bao gồm khoảng 728 giờ cho việc rà soát hướng dẫn và 43.680 giờ hàng năm cho các hoạt động chuẩn bị, nộp và lưu trữ CTEAP cũng như hồ sơ xin miễn trừ.",
+    "Các hồ sơ nộp phải được thực hiện theo phương thức điện tử thông qua các cổng tiếp nhận của FDA (ESG hoặc cổng thông tin của CDRH)."
+   ],
+   "details_en": [
+    "The regulation requires clinical study sponsors to develop and submit CTEAPs to enhance the representation of race, ethnicity, sex, and age groups in clinical trial participants.",
+    "A CTEAP must include the sponsor’s enrollment goals, the rationale for these goals, and an explanation of how the sponsor intends to achieve them.",
+    "For drugs and biological products, CTEAPs must be submitted within the IND application; for medical devices, they are required as part of IDE, 510(k), PMA, or De Novo classification requests.",
+    "The FDA has established a waiver process for specific cases, requiring sponsors to submit a justification document along with relevant data.",
+    "The estimated administrative burden includes approximately 728 hours for guidance review and 43,680 annual hours for the preparation, submission, and retention of CTEAPs and waiver requests.",
+    "Submissions must be made electronically through the FDA’s designated gateways (ESG) or the CDRH collaboration portal."
+   ],
+   "affected_vi": "Các doanh nghiệp dược phẩm, công ty sản xuất thiết bị y tế, các nhà tài trợ thử nghiệm lâm sàng trên người (bao gồm thuốc, sinh phẩm và thiết bị y tế tại Hoa Kỳ).",
+   "affected_en": "Pharmaceutical companies, medical device manufacturers, and clinical study sponsors (covering drugs, biological products, and medical devices in the U.S.).",
+   "timeline": [
+    {
+     "date": "2027-01-21",
+     "event_vi": "Hạn cuối nộp ý kiến đóng góp cho FDA về kế hoạch thu thập thông tin này.",
+     "event_en": "Deadline for submitting public comments to the FDA regarding this information collection."
+    }
+   ],
+   "implications_vi": [
+    "Các bộ phận đăng ký thuốc cần chuẩn bị sẵn quy trình nội bộ để soạn thảo và cập nhật CTEAP ngay từ giai đoạn lập kế hoạch thử nghiệm lâm sàng.",
+    "Cần lưu ý định dạng eCTD cho các hồ sơ dược phẩm và yêu cầu nộp điện tử cho các thiết bị y tế.",
+    "Cần theo dõi sát sao tài liệu hướng dẫn (guidance) chính thức về CTEAP để đảm bảo nội dung hồ sơ đáp ứng tiêu chí của CDER, CBER và CDRH.",
+    "Bộ phận tuân thủ nên rà soát các trường hợp có khả năng xin miễn trừ nếu thử nghiệm lâm sàng không yêu cầu CTEAP theo hướng dẫn."
+   ],
+   "implications_en": [
+    "Regulatory affairs departments should establish internal procedures for drafting and updating CTEAPs at the early stages of clinical study planning.",
+    "Be mindful of the eCTD format requirement for drug applications and the electronic submission requirement for medical devices.",
+    "Monitor official FDA guidance documents on CTEAPs to ensure compliance with the specific criteria of CDER, CBER, and CDRH.",
+    "Compliance teams should identify potential grounds for waiver requests if a clinical study does not necessitate a CTEAP under the guidelines."
+   ],
+   "source_excerpt": "84672 Federal Register / Vol. 91, No. 244 / Tuesday, December 22, 2026 / Notices measurement. To enable Federal programs to deliver the experience taxpayers deserve, they must undertake three general categories of activities: conduct ongoing customer research, gather and share customer feedback, and test services and digital products. These data collection efforts may be either qualitative or quantitative in nature or may consist of mixed methods. Additionally, data may be collected via a variety of means, including but not limited to electronic or social media, direct or indirect observation (i.e., in person, video and audio collections), interviews, questionnaires, surveys, and focus groups. The Centers for Medicare and Medicaid Services (CMS) will limit its inquiries to data collections that solicit strictly voluntary opinions or responses. Steps will be taken to ensure anonymity of respondents in each activity covered by this request. The results of the data collected will be used to improve the delivery of Federal services and programs. It will include the creation of personas, customer journey maps, and reports and summaries of customer feedback data and user insights. It will also provide government-wide data on customer experience that can be displayed on performance.gov to help build transparency and accountability of Federal programs to the customers they serve. CMS will collect this information by electronic means when possible, as well as by mail, fax, telephone, technical discussions, and in-person interviews. CMS may also utilize observational techniques to collect this information. Form Number: CMS–10710 (OMB control number: 0938–1382); Frequency: Occasionally; Affected Public: Individuals or Households; Private Sector (business or other for-profits, not- for-profit institutions), State, Local or Tribal governments; Federal government; and Universities; Number of Respondents: 1,001,750; Number of Responses: Varied, dependent upon the data collection method used; Total Annual Hours: 51,175. (For policy questions regarding this collection contact Mohanraj Balasubramanian at 410–786–7808.) William N. Parham, III, Director, Division of Information Collections and Regulatory Impacts, Office of Strategic Operations and Regulatory Affairs. [FR Doc. 2026–26078 Filed 12–21–26; 8:45 am] BILLING CODE 4169–69–P DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration [Docket No. FDA–2021–D–0789] Agency Information Collection Activities; …"
+  },
+  "cluster_id": "c03e381019d4",
+  "is_primary": true
+ },
+ {
+  "id": "636258d1f6f0",
+  "source_id": "federal-register",
+  "agency": "FDA",
+  "source_name": "Federal Register (FDA)",
+  "first_seen": "2026-12-23T00:50:00+00:00",
+  "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
+  "title": "[Notice] Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+  "published": "2026-12-22",
+  "excerpt": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric extrapolation in an organized, structured way. The draft guidance is intended to complement International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use guidance for industry E11A Pediatric Extrapolation (December 2024) to provide a comprehensive framework for implementing pediatric extrapolation to advance pediatric drug development.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Draft",
+  "importance": 3,
+  "guideline_codes": [
+   "E11A"
+  ],
+  "ai": true,
+  "deep": {
+   "background_vi": "Trong 20 năm qua, việc ứng dụng ngoại suy nhi khoa và các tiến bộ khoa học đã giúp gia tăng tính hiệu quả và thành công trong công tác phát triển thuốc nhi khoa. Nhằm tối ưu hóa hơn nữa các thử nghiệm lâm sàng khi có sẵn dữ liệu bên ngoài có liên quan và đáng tin cậy, phương pháp Bayes mang lại các giải pháp thiết kế và phân tích tiên tiến. Bản dự thảo hướng dẫn này ra đời nhằm cung cấp một khung pháp lý bổ sung, đồng bộ với các tiêu chuẩn quốc tế hiện hành như hướng dẫn E11A của ICH.",
+   "background_en": "Over the last 20 years, the use of pediatric extrapolation and other advances have increased the efficiency and success of pediatric drug development. To further optimize clinical trials when access to relevant and reliable external data is available, Bayesian methods offer advanced design and analysis solutions. This draft guidance was issued to provide a supplementary framework aligned with current international standards such as ICH E11A.",
+   "details_vi": [
+    "Văn bản thông báo phát hành bản dự thảo hướng dẫn dành cho ngành về phương pháp Bayes có thông tin trong các thử nghiệm lâm sàng nhi khoa.",
+    "Mục tiêu chính là hướng dẫn cách áp dụng phương pháp Bayes khi tiến hành ngoại suy nhi khoa trong chương trình phát triển thuốc.",
+    "Tài liệu vạch ra các khuyến nghị cấu trúc nhằm giúp nhà phát triển dược phẩm và cơ quan quản lý thực hiện ngoại suy một cách có tổ chức.",
+    "Phương pháp Bayes được kỳ vọng tận dụng các dữ liệu ngoài liên quan để tối ưu hóa quy mô và thiết kế thử nghiệm trên đối tượng trẻ em.",
+    "Bản hướng dẫn này đóng vai trò bổ trợ cho hướng dẫn E11A về ngoại suy nhi khoa của ICH ban hành tháng 12 năm 2024.",
+    "Đảm bảo khung pháp lý toàn diện để thúc đẩy tiến độ nghiên cứu và phát triển thuốc mới phục vụ nhu cầu điều trị của trẻ em."
+   ],
+   "details_en": [
+    "The document announces the availability of a draft guidance for industry on informative Bayesian methods in pediatric clinical trials.",
+    "The primary goal is to guide the application of Bayesian methods when conducting pediatric extrapolation in drug development programs.",
+    "The guidance outlines structured recommendations to assist drug developers and regulators in performing extrapolation in an organized way.",
+    "Bayesian methods are expected to leverage relevant external data to optimize trial size and design in pediatric populations.",
+    "This guidance complements the ICH E11A Pediatric Extrapolation guidance issued in December 2024.",
+    "It establishes a comprehensive framework to advance research and development of new medicines addressing pediatric therapeutic needs."
+   ],
+   "affected_vi": "Các công ty dược phẩm và nhà tài trợ đang tiến hành phát triển thuốc sinh học hoặc dược phẩm hóa học có bao gồm thử nghiệm lâm sàng trên đối tượng nhi khoa.",
+   "affected_en": "Pharmaceutical companies and sponsors conducting drug development programs involving pediatric clinical trials for small molecules or biologics.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "event_vi": "FDA công bố bản dự thảo hướng dẫn trên Công báo Liên bang.",
+     "event_en": "FDA announced the availability of the draft guidance in the Federal Register."
+    }
+   ],
+   "implications_vi": [
+    "Các đơn vị phát triển thuốc có kế hoạch nộp hồ sơ thử nghiệm lâm sàng nhi khoa tại Mỹ nên nghiên cứu kỹ cách áp dụng phương pháp Bayes có thông tin.",
+    "Cần đối chiếu chiến lược ngoại suy dữ liệu nhi khoa với hướng dẫn E11A của ICH và tài liệu mới này của FDA.",
+    "Theo dõi sát sao các ý kiến đóng góp từ ngành để nắm bắt xu hướng điều chỉnh khi bản hướng dẫn chính thức được ban hành."
+   ],
+   "implications_en": [
+    "Drug developers planning pediatric clinical trial submissions in the U.S. should carefully review the application of informative Bayesian methods.",
+    "Pediatric extrapolation strategies should be cross-referenced with ICH E11A and this new FDA guidance.",
+    "Closely monitor industry comments to anticipate regulatory expectations when the guidance is finalized."
+   ],
+   "source_excerpt": "84680 Federal Register / Vol. 91, No. 244 / Tuesday, December 22, 2026 / Notices • For written/paper comments submitted to the Dockets Management Staff, FDA will post your comment, as well as any attachments, except for information submitted, marked and identified, as confidential, if submitted as detailed in ‘‘Instructions.’’ Instructions: All submissions received must include the Docket No. FDA– 2025–D–4023 for ‘‘Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry.’’ Received comments will be placed in the docket and, except for those submitted as ‘‘Confidential Submissions,’’ publicly viewable at https://www.regulations.gov or at the Dockets Management Staff between 9 a.m. and 4 p.m., Monday through Friday, 240–402–7500. • Confidential Submissions—To submit a comment with confidential information that you do not wish to be made publicly available, submit your comments only as a written/paper submission. You should submit two copies total. One copy will include the information you claim to be confidential with a heading or cover note that states ‘‘THIS DOCUMENT CONTAINS CONFIDENTIAL INFORMATION.’’ We will review this copy, including the claimed confidential information, in our consideration of comments. The second copy, which will have the claimed confidential information redacted/ blacked out, will be available for public viewing and posted on https:// www.regulations.gov. Submit both copies to the Dockets Management Staff. If you do not wish your name and contact information to be made publicly available, you can provide this information on the cover sheet and not in the body of your comments and you must identify this information as ‘‘confidential.’’ Any information marked as ‘‘confidential’’ will not be disclosed except in accordance with 21 CFR 10.20 and other applicable disclosure law. For more information about FDA’s posting of comments to public dockets, see 80 FR 56469, September 18, 2015, or access the information at: https:// www.govinfo.gov/content/pkg/FR-2015- 09-18/pdf/2015-23389.pdf. Docket: For access to the docket to read background documents or the electronic and written/paper comments received, go to https:// www.regulations.gov and insert the docket number, found in brackets in the heading of this document, into the ‘‘Search’’ box and follow the prompts and/or go to the Dockets Management Staff, 5630 Fishers Lane, Rm. 1061, Rockville, MD 20852, 240–402–7500. FOR FURTHER …"
+  },
+  "title_vi": "Dự thảo Hướng dẫn cho ngành: Phương pháp Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa",
+  "title_en": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+  "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo phát hành bản dự thảo hướng dẫn dành cho ngành công nghiệp mang tên \"Phương pháp Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa\". Tài liệu này cung cấp các khuyến nghị và cân nhắc của FDA về việc ứng dụng phương pháp Bayes có thông tin trong phát triển thuốc nhi khoa khi việc ngoại suy dữ liệu nhi khoa là phù hợp. Mục đích của hướng dẫn là giúp các nhà phát triển thuốc và cơ quan quản lý áp dụng ngoại suy nhi khoa một cách có tổ chức, cấu trúc nhằm thúc đẩy tiến trình phát triển thuốc cho trẻ em. Văn bản này đóng vai trò bổ sung cho hướng dẫn E11A về ngoại suy nhi khoa của Hội đồng hài hòa quốc tế (ICH) ban hành tháng 12 năm 2024 để tạo ra một khung pháp lý toàn diện. Các bên liên quan có thể gửi ý kiến đóng góp bằng văn bản hoặc điện tử trong vòng 60 ngày kể từ ngày đăng bản thông báo trên Công báo Liên bang.",
+  "summary_en": "The Food and Drug Administration (FDA) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric extrapolation in an organized, structured way. The guidance is intended to complement ICH E11A Pediatric Extrapolation guidance from December 2024 to provide a comprehensive framework for implementing pediatric extrapolation. Interested parties can submit comments within 60 days following publication in the Federal Register.",
+  "key_points_vi": [
+   "Cung cấp hướng dẫn chi tiết về việc sử dụng các phương pháp Bayes có thông tin trong thiết kế và phân tích thử nghiệm lâm sàng nhi khoa.",
+   "Áp dụng khi việc ngoại suy dữ liệu nhi khoa từ các nguồn dữ liệu ngoài đáng tin cậy và liên quan là phù hợp.",
+   "Hỗ trợ đẩy nhanh quyền tiếp cận thuốc cho bệnh nhân nhi thông qua các giải pháp thiết kế thử nghiệm hiệu quả hơn.",
+   "Bổ sung trực tiếp cho hướng dẫn E11A về ngoại suy nhi khoa của ICH (tháng 12 năm 2024) để tạo khung pháp lý toàn diện.",
+   "Đưa ra các khuyến nghị và yếu tố cần cân nhắc nhằm giúp nhà phát triển thuốc áp dụng ngoại suy nhi khoa theo cấu trúc có tổ chức.",
+   "Thời hạn gửi góp ý kiến đối với bản dự thảo là 60 ngày kể từ ngày công bố trên Công báo Liên bang (Federal Register)."
+  ],
+  "key_points_en": [
+   "Provides detailed guidance on using informative Bayesian methods in the design and analysis of pediatric clinical trials.",
+   "Applies when pediatric extrapolation using relevant and reliable external data sources is appropriate.",
+   "Supports timely access to pediatric medicines through more efficient trial design solutions.",
+   "Complements the ICH E11A Pediatric Extrapolation guidance (December 2024) to establish a comprehensive framework.",
+   "Offers recommendations and considerations to help drug developers apply pediatric extrapolation in an organized manner.",
+   "Comments on the draft guidance must be submitted within 60 days of publication in the Federal Register."
+  ],
+  "deadline": "2027-02-20",
+  "relevant": true,
+  "detailed": true,
+  "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26036.pdf",
+  "cluster_id": "636258d1f6f0",
+  "is_primary": true
+ },
+ {
+  "id": "9d09f7c9054f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDFFUjluQzZOQkdfN3ZYTjdqUjV1RVBTbTYwdFpWZTFGd1l1RWRQTk9jeDdrNWR3SXctSVhWREpDb2oxdUFiazlmMk90X1RrM2w2d0hfSnFNeW13NlVUTGRVb1RTQ001QU4zaER4VWJLOXhXWW5xNUc2S2VPeDVlM29sUU9EWnVKY3h0VDdVMGtoMDcxR2JjSTE5R08xU3Eza1BVN21UckpmUncwUF9keTlIcksyVlFkS0FnX0dKSTNpa3RGNkZLclpqeEVRZw?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Công ty TNHH thương mại dược phẩm Trang Ly",
+  "published": "2026-12-21",
+  "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Công ty TNHH thương mại dược phẩm Trang Ly",
+  "title_en": "Suspension of Circulation, Recall, and Destruction of Violating Cosmetics by Trang Ly Pharmaceutical Trading Co., Ltd.",
+  "summary_vi": "Cục Quản lý Dược thông báo đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm vi phạm do Công ty TNHH thương mại dược phẩm Trang Ly chịu trách nhiệm đưa ra thị trường.",
+  "summary_en": "The Drug Administration of Vietnam announced the suspension of circulation, recall, and destruction of violating cosmetic products marketed by Trang Ly Pharmaceutical Trading Co., Ltd.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi mỹ phẩm vi phạm.",
+   "Yêu cầu tiêu hủy các sản phẩm không đạt quy định."
+  ],
+  "key_points_en": [
+   "Suspension of circulation and recall of violating cosmetics.",
+   "Requirement to destroy non-compliant products."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": true
+ },
+ {
   "id": "9a2dd950b995",
   "source_id": "mhra-guidance",
   "agency": "MHRA",
@@ -1768,7 +3157,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6d16ce3dd0e4",
+  "cluster_id": "9d09f7c9054f",
   "is_primary": false
  },
  {
@@ -2201,8 +3590,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6d16ce3dd0e4",
-  "is_primary": true
+  "cluster_id": "9d09f7c9054f",
+  "is_primary": false
  },
  {
   "id": "f86cab95072d",
@@ -2229,7 +3618,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6d16ce3dd0e4",
+  "cluster_id": "9d09f7c9054f",
   "is_primary": false
  },
  {
@@ -2257,7 +3646,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6d16ce3dd0e4",
+  "cluster_id": "9d09f7c9054f",
   "is_primary": false
  },
  {
@@ -21267,6 +22656,40 @@
   }
  },
  {
+  "id": "7425223a5b57",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-23T00:50:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWk51Y0RLZHZYRVloUWhPU1JUNkw4Mmo1d1hwRmR6V2w1RzZFWWlBc3BDNzZVMjR5Z1c2c2FxQXpWMDU2S3RLLThMaXRnNzVwS0NuQXdJUTVtUkV3UFhDOXl3cXFRdnhUYlVxQkN4RG1MNVNVem5Kc016d05hNjBkNlpyNVZZVFBhZXh6N0RSdVdzOEg5SDlRQVRvU2U4VERJUnc?oc=5",
+  "title": "Thu hồi, tiêu hủy 4 lô mỹ phẩm do sai công thức công bố",
+  "published": "2026-11-22",
+  "excerpt": "Nguồn: https://suckhoe.vtv.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi và tiêu hủy 4 lô mỹ phẩm do sai công thức công bố",
+  "title_en": "Recall and Destruction of 4 Cosmetic Batches Due to Discrepancies in Declared Formula",
+  "summary_vi": "Cục Quản lý Dược ban hành quyết định thu hồi và tiêu hủy 4 lô mỹ phẩm do có sai phạm về công thức so với hồ sơ đã công bố.",
+  "summary_en": "The Drug Administration of Vietnam issued a decision to recall and destroy 4 cosmetic batches due to formula discrepancies compared to the declared dossier.",
+  "key_points_vi": [
+   "Thu hồi và tiêu hủy 4 lô mỹ phẩm.",
+   "Lý do: Sai công thức so với sản phẩm công bố."
+  ],
+  "key_points_en": [
+   "Recall and destruction of 4 cosmetic batches.",
+   "Reason: Discrepancy in formula compared to the declared product."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "7425223a5b57",
+  "is_primary": true
+ },
+ {
   "id": "589593d3e165",
   "source_id": "mhra-consultations",
   "agency": "MHRA",
@@ -23453,6 +24876,40 @@
   ],
   "deadline": "",
   "relevant": true
+ },
+ {
+  "id": "625bb4a5ca10",
+  "source_id": "dav",
+  "agency": "DAV",
+  "source_name": "Cục Quản lý Dược (dav.gov.vn)",
+  "first_seen": "2026-12-23T00:50:10+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWJRdEZBaXRwT1pMLXc3WlFjYTZBbHduXzZxa1ZEcDktY2x3dnN5Q2g3SVRhNWZJX0RiQmtuS1VOU3JNZUVSQ3dRdFUzcVJtR1A2bkJrcTZaTHRoUFM4QXo1YWZmTTRZNVA0V2tiY3ZyX09NaFJrdDBFaFhFVzNjTDhnOGRnZDhDQW5iTFdWUU42M2cxTTRfOHZpbWNOOEdVOUpPUTJfTjNUdDZzLW40N2ZOeDdHUQ?oc=5",
+  "title": "Quyết định số 968/QĐ-QLD về việc công bố Danh mục thuốc biệt dược gốc (Đợt 6 - Năm 2026)",
+  "published": "2026-10-29",
+  "excerpt": "Nguồn: https://dav.gov.vn",
+  "date_checked": true,
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Công bố Danh mục thuốc biệt dược gốc (Đợt 6 - Năm 2026)",
+  "title_en": "Announcement of the List of Reference Drugs (Batch 6 - 2026)",
+  "summary_vi": "Cục Quản lý Dược ban hành Quyết định số 968/QĐ-QLD công bố Danh mục thuốc biệt dược gốc (Đợt 6 - Năm 2026) phục vụ công tác quản lý và đấu thầu thuốc.",
+  "summary_en": "The Drug Administration of Vietnam issued Decision No. 968/QĐ-QLD announcing the List of Reference Drugs (Batch 6 - 2026) to serve drug management and procurement processes.",
+  "key_points_vi": [
+   "Công bố danh mục thuốc biệt dược gốc đợt 6 năm 2026.",
+   "Ban hành theo Quyết định số 968/QĐ-QLD."
+  ],
+  "key_points_en": [
+   "Announcement of the reference drugs list batch 6 of 2026.",
+   "Issued under Decision No. 968/QĐ-QLD."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "625bb4a5ca10",
+  "is_primary": true
  },
  {
   "id": "3355bd06c483",
@@ -32178,12 +33635,27 @@
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "date_checked": true,
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6453dc00a3f7",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Hướng dẫn của WHO về thực hành chế biến dược liệu tốt cho thuốc dược liệu",
+  "title_en": "WHO Guidelines on Good Herbal Processing Practices for Herbal Medicines",
+  "summary_vi": "Bản tin cập nhật về các Hướng dẫn của Tổ chức Y tế Thế giới (WHO) về thực hành chế biến dược liệu tốt áp dụng cho thuốc dược liệu nhằm đảm bảo chất lượng và tuân thủ GMP.",
+  "summary_en": "An update on the World Health Organization (WHO) guidelines on good herbal processing practices for herbal medicines aimed at ensuring quality and GMP compliance.",
+  "key_points_vi": [
+   "Cập nhật hướng dẫn WHO về chế biến dược liệu tốt.",
+   "Áp dụng trong sản xuất thuốc dược liệu."
+  ],
+  "key_points_en": [
+   "Update on WHO guidelines for good herbal processing.",
+   "Applicable in the manufacture of herbal medicines."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "10d54afd14f8",
@@ -32199,10 +33671,25 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "10d54afd14f8",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Tài liệu thông tin cho cán bộ y tế từ Cục Quản lý Dược",
+  "title_en": "Information Documents for Healthcare Professionals from DAV",
+  "summary_vi": "Cục Quản lý Dược cung cấp các tài liệu thông tin cập nhật dành cho cán bộ y tế liên quan đến việc sử dụng thuốc an toàn và hiệu quả.",
+  "summary_en": "The Drug Administration of Vietnam provides updated information documents for healthcare professionals regarding the safe and effective use of medicinal products.",
+  "key_points_vi": [
+   "Cung cấp tài liệu thông tin cho cán bộ y tế.",
+   "Hỗ trợ sử dụng thuốc an toàn, hiệu quả."
+  ],
+  "key_points_en": [
+   "Provision of information documents for healthcare professionals.",
+   "Supporting safe and effective drug use."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "93bdf26ff2ec",
@@ -32215,13 +33702,27 @@
   "published": "2018-11-17",
   "excerpt": "Nguồn: https://dav.gov.vn",
   "date_checked": true,
-  "category": "Tin khác",
-  "status": "Không áp dụng",
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "93bdf26ff2ec",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Báo cáo đánh giá vaccine Rabipur",
+  "title_en": "Assessment Report for Rabipur Vaccine",
+  "summary_vi": "Cục Quản lý Dược đăng tải báo cáo đánh giá chất lượng và an toàn đối với vaccine Rabipur phục vụ công tác quản lý đăng ký.",
+  "summary_en": "The Drug Administration of Vietnam published the quality and safety assessment report for Rabipur vaccine to support regulatory evaluation.",
+  "key_points_vi": [
+   "Báo cáo đánh giá vaccine Rabipur.",
+   "Phục vụ công tác quản lý chất lượng và cấp phép."
+  ],
+  "key_points_en": [
+   "Assessment report for Rabipur vaccine.",
+   "Supporting quality management and licensing."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "373fcd3f55a2",
@@ -32233,14 +33734,28 @@
   "title": "Báo cáo đánh giá Vaccine - ADACEL",
   "published": "2018-11-17",
   "excerpt": "Nguồn: https://dav.gov.vn",
-  "category": "Tin khác",
-  "status": "Không áp dụng",
+  "category": "Phê duyệt thuốc mới",
+  "status": "Final",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "373fcd3f55a2",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Báo cáo đánh giá vaccine ADACEL",
+  "title_en": "Assessment Report for ADACEL Vaccine",
+  "summary_vi": "Cục Quản lý Dược công bố báo cáo đánh giá liên quan đến vaccine ADACEL nhằm cung cấp thông tin chuyên môn và quản lý đăng ký thuốc.",
+  "summary_en": "The Drug Administration of Vietnam published the assessment report for ADACEL vaccine to provide regulatory and technical information.",
+  "key_points_vi": [
+   "Báo cáo đánh giá vaccine ADACEL.",
+   "Cung cấp dữ liệu quản lý kỹ thuật."
+  ],
+  "key_points_en": [
+   "Assessment report for ADACEL vaccine.",
+   "Providing technical regulatory data."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "1f923a226a4e",
@@ -32257,9 +33772,23 @@
   "status": "Không áp dụng",
   "importance": 1,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "1f923a226a4e",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "Giải thích thuật ngữ về điều kiện bảo quản: 'Ambient', 'Room Temperature', 'Cold'",
+  "title_en": "Explanation of Storage Conditions Terms: 'Ambient', 'Room Temperature', 'Cold'",
+  "summary_vi": "Bài viết kỹ thuật từ ECA GMP News phân tích và làm rõ các định nghĩa và khoảng nhiệt độ cho các điều kiện bảo quản dược phẩm như 'Ambient' (môi trường), 'Room Temperature' (nhiệt độ phòng) và 'Cold' (lạnh).",
+  "summary_en": "A technical article from ECA GMP News analyzes and clarifies definitions and temperature ranges for pharmaceutical storage conditions such as 'Ambient', 'Room Temperature', and 'Cold'.",
+  "key_points_vi": [
+   "Phân tích thuật ngữ điều kiện bảo quản trong dược phẩm.",
+   "Làm rõ định nghĩa nhiệt độ Ambient, Room Temperature và Cold."
+  ],
+  "key_points_en": [
+   "Analysis of pharmaceutical storage condition terminology.",
+   "Clarifying definitions for Ambient, Room Temperature, and Cold."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "4a0281a4c5f3",
@@ -32272,32 +33801,27 @@
   "published": "2018-07-03",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "4a0281a4c5f3",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "f4972389faa8",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rbGprM09XUzRfX19jUUFwTWh0R3pXdFc3UEZnV280eElnMnVYTzVNZEJnZXhqbll0VnJzVkhybGVfa3FwMXc?oc=5",
-  "title": "ECA - GMP-Compliance.org",
-  "published": "2018-06-09",
-  "excerpt": "Nguồn: https://app.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "f4972389faa8",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Annex 17: Thử nghiệm xuất xưởng thời gian thực và xuất xưởng thông số",
+  "title_en": "EU GMP Annex 17: Real Time Release Testing and Parametric Release",
+  "summary_vi": "Bản tin cập nhật về EU GMP Phụ lục 17 (Annex 17) liên quan đến phương pháp thử nghiệm xuất xưởng theo thời gian thực (RTRT) và xuất xưởng thông số (Parametric Release) trong sản xuất dược phẩm.",
+  "summary_en": "An update on EU GMP Annex 17 regarding Real Time Release Testing (RTRT) and Parametric Release in pharmaceutical manufacturing.",
+  "key_points_vi": [
+   "Cập nhật nội dung EU GMP Annex 17.",
+   "Áp dụng thử nghiệm xuất xưởng thời gian thực và xuất xưởng thông số."
+  ],
+  "key_points_en": [
+   "Update on EU GMP Annex 17.",
+   "Application of Real Time Release Testing and Parametric Release."
+  ],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "f99dc35a2751",
@@ -32311,31 +33835,20 @@
   "excerpt": "Nguồn: https://academy.gmp-compliance.org",
   "category": "GMP/Thanh tra",
   "status": "Không áp dụng",
-  "importance": 1,
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "f99dc35a2751",
   "is_primary": true,
-  "date_checked": true
- },
- {
-  "id": "fc3cbf37838b",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-13T16:31:09+00:00",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWW43SXhNNks2MGZFWmFGSWhCUmNQUXlBcV9uNmlDYl9ZYjlmd1dKVmhaMWNwd1hlNFk0eFo4TzJ1NE5senpNNTF3d1dvSGs2UG9BVDZ3bEJjNU03RTkzbUpWTHV4TTI1SUwxTzlOZEpuOTlGTFF5VDV2MURFMXg5bXFVUUt5RTdTLVlv?oc=5",
-  "title": "Granulation & Tableting - Live Online Training - ECA Academy - GMP-Compliance.org",
-  "published": "2018-05-11",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
-  "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "fc3cbf37838b",
-  "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Sự công nhận lẫn nhau trong thanh tra GMP",
+  "title_en": "GMP Inspection Reliance",
+  "summary_vi": "Tài liệu và thông tin liên quan đến việc công nhận kết quả thanh tra GMP giữa các cơ quan quản lý.",
+  "summary_en": "Documents and information regarding GMP inspection reliance among regulatory authorities.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "6a35cd0fcc58",
@@ -32347,14 +33860,22 @@
   "title": "APIC - Quality Agreement Guideline & Template - GMP-Compliance.org",
   "published": "2018-01-23",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "6a35cd0fcc58",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn và mẫu thỏa thuận chất lượng APIC",
+  "title_en": "APIC - Quality Agreement Guideline & Template",
+  "summary_vi": "Tài liệu hướng dẫn và biểu mẫu thỏa thuận chất lượng của APIC dành cho các cơ sở sản xuất và phân phối nguyên liệu hoạt chất.",
+  "summary_en": "Guideline and template for quality agreements published by APIC for active pharmaceutical ingredient manufacturers and distributors.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "d4f85e5d3980",
@@ -32367,13 +33888,21 @@
   "published": "2017-10-18",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "d4f85e5d3980",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Annex 8: Lấy mẫu nguyên liệu khởi đầu và vật liệu đóng gói",
+  "title_en": "EU GMP Annex 8: Sampling of Starting and Packaging Materials",
+  "summary_vi": "Quy định về hướng dẫn lấy mẫu nguyên liệu khởi đầu và vật liệu đóng gói theo Phụ lục 8 của EU GMP.",
+  "summary_en": "Regulations on guidelines for the sampling of starting and packaging materials under EU GMP Annex 8.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "c33508b2b618",
@@ -32385,14 +33914,22 @@
   "title": "FDA COMPLIANCE POLICY GUIDE Sec. 480.100 Requirements for Expiration Dating and Stability Testing (CPG 7132a.04) - ECA Academy - GMP-Compliance.org",
   "published": "2017-10-18",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "c33508b2b618",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Hướng dẫn chính sách tuân thủ của FDA Sec. 480.100 về hạn dùng và thử nghiệm độ ổn định",
+  "title_en": "FDA Compliance Policy Guide Sec. 480.100 Requirements for Expiration Dating and Stability Testing",
+  "summary_vi": "Hướng dẫn của FDA quy định các yêu cầu đối với việc ấn định hạn sử dụng và thử nghiệm độ ổn định của sản phẩm dược phẩm.",
+  "summary_en": "FDA guidance outlining requirements for expiration dating and stability testing of pharmaceutical products.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "715e2c7bec3d",
@@ -32405,13 +33942,21 @@
   "published": "2017-10-17",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "715e2c7bec3d",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "Eudralex Quyển 3: Tuyên bố của Người có thẩm quyền (QP) về tuân thủ GMP nguyên liệu hoạt chất",
+  "title_en": "Eudralex Volume 3 Qualified Person's Declaration Concerning GMP Compliance of Active Substance Manufacture",
+  "summary_vi": "Mẫu tuyên bố của Người có thẩm quyền (QP) liên quan đến việc tuân thủ GMP trong sản xuất hoạt chất theo Eudralex Quyển 3.",
+  "summary_en": "Template of the Qualified Person's declaration concerning GMP compliance in active substance manufacturing under Eudralex Volume 3.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "4096dc7f23a7",
@@ -32423,14 +33968,22 @@
   "title": "EU GMP Chapter 8: Complaints, Quality Defects and Product Recall - GMP-Compliance.org",
   "published": "2017-10-16",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 2,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "4096dc7f23a7",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Chương 8: Khiếu nại, lỗi chất lượng và thu hồi sản phẩm",
+  "title_en": "EU GMP Chapter 8: Complaints, Quality Defects and Product Recall",
+  "summary_vi": "Quy định trong EU GMP Chương 8 về quy trình xử lý khiếu nại, các lỗi chất lượng sản phẩm và thu hồi sản phẩm trên thị trường.",
+  "summary_en": "Regulations in EU GMP Chapter 8 regarding handling complaints, product quality defects, and product recalls.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "db2677a162f2",
@@ -32443,13 +33996,21 @@
   "published": "2017-10-16",
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 3,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "db2677a162f2",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "title_vi": "EU GMP Chương 1: Hệ thống quản lý chất lượng dược phẩm",
+  "title_en": "EU GMP Chapter 1: Pharmaceutical Quality System",
+  "summary_vi": "Quy định cốt lõi trong EU GMP Chương 1 về Hệ thống Quản lý Chất lượng Dược phẩm (PQS) áp dụng cho các nhà sản xuất.",
+  "summary_en": "Core regulations in EU GMP Chapter 1 regarding the Pharmaceutical Quality System (PQS) applicable to manufacturers.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "170e94f8d6b8",
@@ -32463,12 +34024,20 @@
   "excerpt": "Nguồn: https://www.gmp-compliance.org",
   "date_checked": true,
   "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 1,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
+  "ai": true,
   "cluster_id": "170e94f8d6b8",
-  "is_primary": true
+  "is_primary": true,
+  "title_vi": "EU GMP Phụ lục 10: Sản xuất chế phẩm dạng bình xịt định liều có áp suất dùng để hít",
+  "title_en": "EU GMP Annex 10: Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation",
+  "summary_vi": "Hướng dẫn chi tiết theo Phụ lục 10 EU GMP về yêu cầu sản xuất thuốc dạng xịt định liều có áp suất dùng đường hô hấp.",
+  "summary_en": "Detailed guidance under EU GMP Annex 10 regarding manufacturing requirements for pressurised metered dose aerosol preparations for inhalation.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true
  },
  {
   "id": "fce1d9d489c4",

@@ -1,0 +1,44 @@
+{
+ "background_vi": "CBER (Trung tâm Đánh giá và Nghiên cứu Sinh học thuộc FDA) ban hành tuyên bố về việc phê duyệt tăng tốc cho Zenddmya (anitocabtagene autoleucel), nhằm đáp ứng nhu cầu y tế bức thiết cho bệnh nhân mắc bệnh đa u tủy xương hiếm gặp và nghiêm trọng. Văn bản này phản ánh cam kết của cơ quan quản lý trong việc thúc đẩy phát triển và đánh giá các liệu pháp tế bào tiên tiến cho các bệnh nhân có lựa chọn điều trị hạn chế.",
+ "background_en": "The CBER issued a statement regarding the accelerated approval of Zenddmya (anitocabtagene autoleucel) to address profound medical needs for patients with rare and serious multiple myeloma. This statement reflects the agency's commitment to facilitating the development and review of advanced cellular therapies for patients with limited treatment options.",
+ "details_vi": [
+  "FDA đã cấp phép phê duyệt tăng tốc (accelerated approval) cho Zenddmya (anitocabtagene autoleucel), một loại liệu pháp tế bào CAR T tự thân biến đổi gen nhắm vào kháng nguyên BCMA do Kite Pharma phát triển.",
+  "Thuốc được chỉ định để điều trị cho bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị, đã qua ít nhất ba tuyến điều trị trước đó bao gồm một chất ức chế proteasome, một thuốc điều hòa miễn dịch và một kháng thể đơn dòng kháng CD38.",
+  "Quyết định phê duyệt dựa trên dữ liệu từ thử nghiệm lâm sàng iMMagine-1 (NCT05396885) được đánh giá bởi Văn phòng Sản phẩm Trị liệu (OTP) thuộc CBER.",
+  "Trong thử nghiệm iMMagine-1 trên 113 bệnh nhân, tỷ lệ đáp ứng chung (ORR) đạt 95% (K khoảng tin cậy 95%: 88,8–98,0%) và 61% đạt đáp ứng hoàn toàn hoặc đáp ứng hoàn toàn nghiêm ngặt (complete or stringent complete response).",
+  "Thời gian đáp ứng trung bình ước tính là 25,6 tháng, với 87% bệnh nhân kháng trị ba nhóm thuốc (triple-class refractory) và 40% kháng trị năm nhóm thuốc (penta-refractory).",
+  "Zenddmya trước đó đã nhận được các danh hiệu Fast Track, Regenerative Medicine Advanced Therapy (RMAT) và Orphan Drug Designation.",
+  "Việc phê duyệt theo diện Phê duyệt tăng tốc yêu cầu phải có thử nghiệm xác nhận (confirmatory trial) đang được tiến hành để minh chứng lợi ích lâm sàng, việc tiếp tục được phê duyệt có thể phụ thuộc vào kết quả này.",
+  "Sản phẩm mang Cảnh báo hộp đen (Boxed Warning) nghiêm trọng về hội chứng giải phóng cytokine (CRS), độc tính thần kinh (ICANS), hội chứng giống thực bào tế bào máu liên quan đến tế bào hiệu ứng miễn dịch (IEC-HS), giảm tế bào máu kéo dài và ác tính tế bào T thứ phát.",
+  "Do các rủi ro trên, thuốc chỉ được phép dùng tại các cơ sở y tế đã được chứng nhận và có đủ trang thiết bị cũng như nhân sự chuyên môn để quản lý tác dụng phụ nghiêm trọng."
+ ],
+ "details_en": [
+  "The FDA granted accelerated approval to Zenddmya (anitocabtagene autoleucel), a BCMA-directed, genetically modified autologous CAR T cell immunotherapy developed by Kite Pharma.",
+  "The product is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least three prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody.",
+  "The approval was granted based on data from the iMMagine-1 clinical trial (NCT05396885) and reviewed by the Office of Therapeutic Products (OTP) at CBER.",
+  "In the iMMagine-1 trial involving 113 patients, 95% achieved an objective response (95% CI: 88.8–98.0%) and 61% achieved a complete or stringent complete response.",
+  "The estimated median duration of response was 25.6 months, with 87% of patients being triple-class refractory and 40% being penta-refractory.",
+  "Zenddmya previously received Fast Track Designation, Regenerative Medicine Advanced Therapy (RMAT) Designation, and Orphan Drug Designation.",
+  "This Accelerated Approval requires an ongoing confirmatory trial to verify clinical benefit, and continued approval may be contingent upon these results.",
+  "Zenddmya carries a Boxed Warning for Cytokine Release Syndrome (CRS), neurological toxicity (ICANS), immune effector cell-associated hemophagocytic lymphohistiocytosis-like syndrome (IEC-HS), prolonged cytopenia, and secondary T-cell malignancies.",
+  "Due to these risks, Zenddmya must be administered only at healthcare facilities specifically certified and equipped to manage these serious adverse events."
+ ],
+ "affected_vi": "Doanh nghiệp phát triển liệu pháp tế bào CAR T, các cơ sở y tế chuyên khoa ung thư huyết học, và bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị đã qua nhiều tuyến điều trị.",
+ "affected_en": "Developers of CAR T-cell therapies, specialized hematology-oncology healthcare facilities, and adult patients with relapsed or refractory multiple myeloma who have undergone multiple prior lines of therapy.",
+ "timeline": [
+  {
+   "date": "2026-12-22",
+   "event_vi": "FDA phê duyệt tăng tốc cho Zenddmya và CBER ban hành tuyên bố chính thức.",
+   "event_en": "FDA granted accelerated approval to Zenddmya and CBER issued an official statement."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các yêu cầu khắt khe về quản lý Rủi ro (REMS) và cơ sở vật chất đối với liệu pháp tế bào gen khi tham khảo mô hình phê duyệt của FDA.",
+  "Lưu ý các tiêu chí đối với thuốc phê duyệt tăng tốc dựa trên endpoint trung gian (ORR và thời gian đáp ứng) và yêu cầu thử nghiệm hậu mãi xác nhận lợi ích lâm sàng."
+ ],
+ "implications_en": [
+  "Monitor strict Risk Evaluation and Mitigation Strategies (REMS) and facility requirements for cell and gene therapies when referencing FDA approval models.",
+  "Take note of criteria for accelerated approval pathways based on surrogate endpoints (ORR and duration of response) and requirements for confirmatory post-marketing trials."
+ ],
+ "source_excerpt": "The U.S. Food and Drug Administration recognizes the substantial public interest in treatments being studied for rare and serious disease communities, who represent some of the most vulnerable patients in our health care system—particularly where the unmet medical need is profound. The FDA understands the urgency felt by multiple myeloma patients and their families, and we share their hope for effective treatments. Rare and serious diseases like multiple myeloma represent a major priority for the FDA, and the agency is deeply committed to facilitating the development of safe and effective treatments. It is in recognition of that interest, and in the spirit of transparency and public trust, that FDA is issuing this statement. Zenddmya (anitocabtagene autoleucel) is a BCMA-directed, genetically modified autologous CAR T cell immunotherapy developed by Kite Pharma, Inc. to treat adults with relapsed or refractory multiple myeloma who have received at least three prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody. Yesterday, the FDA granted accelerated approval to Zenddmya based on data from the iMMagine-1 clinical trial (NCT05396885). The approval was reviewed and issued by the Office of Therapeutic Products (OTP), Center for Biologics Evaluation and Research (CBER). FDA physicians and scientists carefully examined all available evidence in making this decision. Following comprehensive multidisciplinary review of the application, FDA career scientists reviewed all available evidence, including clinical efficacy and safety data from the iMMagine-1 study, and determined that Zenddmya meets the evidentiary standard required for accelerated approval. In the iMMagine-1 trial, which treated 113 adult patients with relapsed or refractory multiple myeloma after at least three prior lines of therapy, ninety-five percent of patients achieved an objective response (95% CI: 88.8–98.0%), and sixty-one percent achieved a complete or stringent complete response. The estimated median duration of response was 25.6 months. Eighty-seven percent of patients were triple-class refractory and 40% were penta-refractory, underscoring the high unmet need in this population. Zenddmya received both Fast Track Designation and Regenerative Medicine Advanced Therapy (RMAT) Designation, reflecting the FDA’s commitment to expediting development and review of promising therapies for serious conditions with unmet medical …"
+}

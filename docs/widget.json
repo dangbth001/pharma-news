@@ -1,44 +1,134 @@
 {
- "updated_at": "2026-12-22T01:13:15+00:00",
+ "updated_at": "2026-12-23T01:04:43+00:00",
  "items": [
   {
-   "id": "9a2dd950b995",
-   "agency": "MHRA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-21",
-   "title": "MHRA ban hành hướng dẫn chính thức về sửa đổi phê…",
-   "brief": "",
-   "summary": "MHRA cập nhật hướng dẫn về các hình thức sửa đổi phê duyệt thử nghiệm lâm sàng thuốc dùng cho người, chính thức có hiệu lực sau khi Quy chế Thử nghiệm Lâm sàng sửa đổi có hiệu lực đầy đủ.",
+   "id": "fe036b572465",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-22",
+   "title": "Lý do Bộ Y tế thu hồi toàn quốc 3 lô mỹ phẩm không…",
+   "brief": "Nguồn: https://suckhoedoisong.vn",
+   "summary": "Nguồn: https://suckhoedoisong.vn",
+   "importance": 3
+  },
+  {
+   "id": "ccb79793d445",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-22",
+   "title": "Thu hồi 51 mỹ phẩm chưa được cấp số công bố",
+   "brief": "Thu hồi 51 mỹ phẩm chưa có số công bố",
+   "summary": "Cục Quản lý Dược thông báo thu hồi 51 sản phẩm mỹ phẩm do chưa được cấp số công bố lưu hành. Đồng thời, cơ quan quản lý đang tiến hành rà soát thêm 46 sản phẩm khác.",
    "importance": 2
   },
   {
-   "id": "6114aa0155dc",
-   "agency": "MHRA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-21",
-   "title": "MHRA phê duyệt trenibotulinumtoxinE (Boey) điều…",
-   "brief": "",
-   "summary": "MHRA đã phê duyệt giấy phép lưu hành cho trenibotulinumtoxinE (tên thương mại Boey) của AbbVie Ltd nhằm cải thiện tạm thời nếp nhăn vừa đến nặng giữa hai lông mày ở người trưởng thành có ảnh hưởng…",
-   "importance": 2
-  },
-  {
-   "id": "a5b1cc1a54f3",
-   "agency": "EMA",
+   "id": "b041d30b44d9",
+   "agency": "DAV",
    "category": "Tin khác",
-   "date": "2026-12-21",
-   "title": "Thông điệp cuối năm 2026 của Giám đốc điều hành…",
-   "brief": "Mở rộng nền tảng dữ liệu đời thực DARWIN EU lên 40 đối tác tại 18 quốc gia.",
-   "summary": "Giám đốc điều hành EMA, bà Emer Cooke, điểm lại những thành tựu quy chuẩn nổi bật trong năm 2026 và định hướng chuẩn bị cho đợt chuyển đổi hệ thống quy chế lớn vào năm 2027.",
+   "date": "2026-12-22",
+   "title": "Công tác kiểm tra chất lượng thuốc và phòng chống…",
+   "brief": "Kiểm nghiệm hơn 30.000 mẫu thuốc",
+   "summary": "Cục Quản lý Dược đã thực hiện kiểm nghiệm hơn 30.000 mẫu thuốc nhằm phát hiện thuốc giả và thuốc kém chất lượng, đảm bảo an toàn cho người sử dụng.",
    "importance": 1
   },
   {
-   "id": "bdc246430139",
+   "id": "5cda55670f40",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-22",
+   "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi…",
+   "brief": "Đình chỉ lưu hành và thu hồi mỹ phẩm vi phạm",
+   "summary": "Cục Quản lý Dược ra thông báo đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm vi phạm do Hộ kinh doanh Đàm Thị Tuyến và Công ty TNHH Quốc tế Chiko Việt Nam chịu trách nhiệm.",
+   "importance": 2
+  },
+  {
+   "id": "cc8350fb4253",
+   "agency": "MHRA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-22",
+   "title": "Cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt…",
+   "brief": "Chỉ nhà sản xuất, đại diện được ủy quyền hoặc UKRP mới được nộp hồ sơ",
+   "summary": "MHRA cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt (EUA) cho phép đưa thiết bị y tế chưa có chứng nhận UKCA/CE vào thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng.",
+   "importance": 2
+  },
+  {
+   "id": "23ab74b463d9",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-22",
+   "title": "Danh mục sản phẩm liệu pháp tế bào và gen được phê…",
+   "brief": "Danh mục các sản phẩm liệu pháp tế bào và gen được cấp phép chính thức",
+   "summary": "FDA cập nhật danh sách các sản phẩm liệu pháp tế bào và gen đã được cấp phép và phê duyệt bởi Văn phòng Sản phẩm Trị liệu (OTP).",
+   "importance": 2
+  },
+  {
+   "id": "935ae6fedca2",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-22",
+   "title": "FDA phê duyệt tăng tốc Zenddmya cho bệnh đa u tủy…",
+   "brief": "Phê duyệt theo cơ chế tăng tốc dựa trên tỷ lệ đáp ứng và thời gian đáp ứng",
+   "summary": "FDA đã cấp phép phê duyệt tăng tốc cho Zenddmya (anitocabtagene autoleucel), liệu pháp tế bào CAR T, để điều trị cho bệnh nhân người lớn mắc bệnh đa u tủy xương tái phát hoặc kháng trị đã qua ít…",
+   "importance": 3
+  },
+  {
+   "id": "175832b6599e",
    "agency": "FDA",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-21",
-   "title": "FDA cảnh báo sản phẩm Erectus Plus chứa hoạt chất…",
+   "date": "2026-12-22",
+   "title": "Cảnh báo sớm: Philips hiệu chỉnh hệ thống X-quang…",
+   "brief": "Áp dụng cho các hệ thống X-quang can thiệp Allura và Azurion của Philips",
+   "summary": "FDA phát hành cảnh báo sớm về thư hiệu chỉnh thiết bị y tế khẩn cấp của Philips đối với các hệ thống X-quang can thiệp mạch Allura và Azurion do lỗi liên quan đến tính năng định vị hình ảnh mạch máu…",
+   "importance": 3
+  },
+  {
+   "id": "6ca3d8be7629",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-22",
+   "title": "FDA đánh giá quan ngại an toàn đối với mặt nạ LED…",
+   "brief": "Thiết bị là mặt nạ LED không kê đơn (OTC) dùng để chăm sóc da",
+   "summary": "FDA đang đánh giá các quan ngại an toàn liên quan đến việc sử dụng mặt nạ LED Shark CryoGlow và Shark CryoGlow Plus sau các báo cáo về biến chứng nghiêm trọng như kích ứng mắt, tổn thương thị lực…",
+   "importance": 3
+  },
+  {
+   "id": "a9a0fb415834",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-22",
+   "title": "Thông báo thu hồi/hiệu chỉnh máy bơm bóng đối nội…",
+   "brief": "Liên quan đến lỗi tụ điện lắp ngược cực tính trên bo mạch nguồn và điều khiển",
+   "summary": "Datascope/Getinge tiến hành hiệu chỉnh thiết bị bơm bóng đối nội tâm mạc Cardiosave IABP ngoài Hoa Kỳ do tụ điện lắp ngược cực tính, có thể gây lỗi sạc pin, không khởi động được hoặc ngắt quãng liệu…",
+   "importance": 3
+  },
+  {
+   "id": "c03e381019d4",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-22",
+   "title": "FDA lấy ý kiến về kế hoạch hành động tuyển chọn…",
+   "brief": "Trình hồ sơ thu thập thông tin lên OMB theo Đạo luật Giảm tải giấy tờ",
+   "summary": "FDA thông báo trình văn bản đề xuất thu thập thông tin về kế hoạch hành động tuyển chọn thử nghiệm lâm sàng lên Văn phòng Quản lý và Ngân sách (OMB) theo đạo luật Giảm tải giấy tờ, mở thời gian góp…",
+   "importance": 2
+  },
+  {
+   "id": "636258d1f6f0",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-22",
+   "title": "Dự thảo Hướng dẫn cho ngành: Phương pháp Bayes có…",
    "brief": "",
-   "summary": "FDA cảnh báo người tiêu dùng không mua hoặc sử dụng sản phẩm tăng cường sinh lý nam Erectus Plus do kết quả kiểm nghiệm phát hiện chứa sildenafil, tadalafil và testosterone propionate không khai báo…",
+   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo phát hành bản dự thảo hướng dẫn dành cho ngành công nghiệp mang tên \"Phương pháp Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa\".",
+   "importance": 3
+  },
+  {
+   "id": "9d09f7c9054f",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-21",
+   "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi…",
+   "brief": "Đình chỉ lưu hành và thu hồi mỹ phẩm vi phạm.",
+   "summary": "Cục Quản lý Dược thông báo đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm vi phạm do Công ty TNHH thương mại dược phẩm Trang Ly chịu trách nhiệm đưa ra thị trường.",
    "importance": 2
   },
   {
@@ -122,16 +212,6 @@
    "importance": 1
   },
   {
-   "id": "056b17d2f334",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-21",
-   "title": "FDA công bố Báo cáo thường niên 2026 của Chương…",
-   "brief": "",
-   "summary": "Chương trình Tăng tốc Điều trị Bệnh Hiếm (ARC) trực thuộc CDER phát hành Báo cáo thường niên năm 2026.",
-   "importance": 1
-  },
-  {
    "id": "be6be4d1a4aa",
    "agency": "FDA",
    "category": "Dự thảo lấy ý kiến",
@@ -140,16 +220,6 @@
    "brief": "",
    "summary": "FDA (CDER và CBER) ban hành dự thảo hướng dẫn về việc áp dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi.",
    "importance": 3
-  },
-  {
-   "id": "b449d4d8194d",
-   "agency": "DAV",
-   "category": "Tin khác",
-   "date": "2026-12-19",
-   "title": "Phản ánh báo chí về các lần xử phạt hành chính đối…",
-   "brief": "Báo chí phản ánh việc Dược Trung ương 3 nhiều lần bị xử phạt",
-   "summary": "Báo chí phản ánh tình trạng Công ty Cổ phần Dược phẩm Trung ương 3 nhiều lần bị cơ quan chức năng xử phạt, đặt ra các câu hỏi về trách nhiệm quản trị doanh nghiệp.",
-   "importance": 1
   },
   {
    "id": "480a4f560f55",
@@ -212,26 +282,6 @@
    "importance": 2
   },
   {
-   "id": "6d16ce3dd0e4",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-18",
-   "title": "Cục Quản lý Dược yêu cầu thu hồi 51 sản phẩm mỹ…",
-   "brief": "Yêu cầu thu hồi tổng cộng 51 sản phẩm mỹ phẩm nhập khẩu.",
-   "summary": "Cục Quản lý Dược ban hành thông báo yêu cầu thu hồi trên toàn quốc 51 sản phẩm mỹ phẩm bao gồm dầu gội, sữa tắm, kem chống nắng do chưa được cơ quan có thẩm quyền công bố theo quy định.",
-   "importance": 2
-  },
-  {
-   "id": "9beeecb73c72",
-   "agency": "PMDA",
-   "category": "Tin khác",
-   "date": "2026-12-18",
-   "title": "Hội thảo chung về hài hòa hóa chủ động các chuyên…",
-   "brief": "",
-   "summary": "PMDA, MHLW và EDQM thông báo tổ chức hội thảo chung nhằm chia sẻ tiến trình và định hướng hài hòa hóa tiêu chuẩn dược điển giữa Dược điển Châu Âu (Ph. Eur.) và Dược điển Nhật Bản (JP).",
-   "importance": 1
-  },
-  {
    "id": "5e9f35a7be9b",
    "agency": "MHRA",
    "category": "Cảnh báo an toàn/Thu hồi",
@@ -260,26 +310,6 @@
    "brief": "",
    "summary": "Văn bản này trình bày quyết định và ý kiến khoa học của hội đồng chuyên gia độc lập thuộc Chương trình chuyên gia về thiết bị y tế (Expamed) trong khuôn khổ thủ tục tư vấn đánh giá lâm sàng (CECP)…",
    "importance": 3
-  },
-  {
-   "id": "a75446535ce6",
-   "agency": "EMA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-18",
-   "title": "EMA ban hành Hỏi - Đáp về Quy định (EU) 2025/1466…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành tài liệu Hỏi - Đáp (EMA/243145/2025 Rev.",
-   "importance": 2
-  },
-  {
-   "id": "7528fd3477a1",
-   "agency": "EMA",
-   "category": "Tin khác",
-   "date": "2026-12-18",
-   "title": "EMA: Rút chỉ định thuốc mồ côi của chủng vi khuẩn…",
-   "brief": "",
-   "summary": "EMA thông báo chỉ định thuốc mồ côi dành cho chế phẩm Escherichia coli chủng Nissle 1917 (biểu hiện chất vận chuyển phenylalanine ái lực cao, phenylalanine ammonia lyase và L-amino acid deaminase)…",
-   "importance": 1
   },
   {
    "id": "fa0c05e81af8",
@@ -352,16 +382,6 @@
    "importance": 1
   },
   {
-   "id": "de247fd09198",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-18",
-   "title": "FDA công bố tài liệu tập huấn về quản lý máu và…",
-   "brief": "",
-   "summary": "Văn phòng Nghiên cứu và Đánh giá Máu (OBRR) thuộc FDA đã công bố các bài giảng đào tạo về khung quản lý máu, chế phẩm máu và các trang thiết bị chẩn đoán in vitro (IVD) dùng để sàng lọc máu.",
-   "importance": 1
-  },
-  {
    "id": "1094bab853e4",
    "agency": "FDA",
    "category": "Văn bản pháp quy/Thủ tục",
@@ -369,16 +389,6 @@
    "title": "FDA phát hành tài liệu tổng quan về khung pháp lý…",
    "brief": "",
    "summary": "FDA đăng tải tài liệu hội thảo quốc tế giới thiệu tổng quan về khuôn khổ pháp lý của CBER, bao gồm lịch sử các đạo luật, quy trình ban hành quy chế và hướng dẫn (Good Guidance Practices).",
-   "importance": 1
-  },
-  {
-   "id": "973ddaa7b599",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-18",
-   "title": "FDA cập nhật phần mềm nộp hồ sơ điện tử eSubmitter…",
-   "brief": "Cập nhật cơ sở dữ liệu mã thiết bị nội bộ của CDRH.",
-   "summary": "FDA thông báo phát hành phiên bản cập nhật 3.110.00 cho phần mềm nộp hồ sơ eSubmitter vào ngày 17/12/2026.",
    "importance": 1
   },
   {
@@ -590,16 +600,6 @@
    "brief": "Tăng cường sự tin cậy và hợp tác quy định song phương.",
    "summary": "Chương trình quốc tế của CBER bao gồm hợp tác song phương chiến lược với các cơ quan quản lý khác nhằm tăng cường giám sát toàn cầu, giảm thiểu rủi ro chuỗi cung ứng, thúc đẩy hội tụ quy định và tận…",
    "importance": 1
-  },
-  {
-   "id": "1e700656a305",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hòa hợp và hội tụ quy định thông qua các cam kết…",
-   "brief": "Hợp tác trong khuôn khổ IPRP giữa các cơ quan quản lý dược phẩm.",
-   "summary": "CBER tham gia các sáng kiến hòa hợp và hội tụ quy định quốc tế nhằm căn chỉnh các yêu cầu kỹ thuật cho việc phát triển và lưu hành dược phẩm.",
-   "importance": 2
   }
  ]
 }

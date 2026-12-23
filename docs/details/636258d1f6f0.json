@@ -1,0 +1,40 @@
+{
+ "background_vi": "Trong 20 năm qua, việc ứng dụng ngoại suy nhi khoa và các tiến bộ khoa học đã giúp gia tăng tính hiệu quả và thành công trong công tác phát triển thuốc nhi khoa. Nhằm tối ưu hóa hơn nữa các thử nghiệm lâm sàng khi có sẵn dữ liệu bên ngoài có liên quan và đáng tin cậy, phương pháp Bayes mang lại các giải pháp thiết kế và phân tích tiên tiến. Bản dự thảo hướng dẫn này ra đời nhằm cung cấp một khung pháp lý bổ sung, đồng bộ với các tiêu chuẩn quốc tế hiện hành như hướng dẫn E11A của ICH.",
+ "background_en": "Over the last 20 years, the use of pediatric extrapolation and other advances have increased the efficiency and success of pediatric drug development. To further optimize clinical trials when access to relevant and reliable external data is available, Bayesian methods offer advanced design and analysis solutions. This draft guidance was issued to provide a supplementary framework aligned with current international standards such as ICH E11A.",
+ "details_vi": [
+  "Văn bản thông báo phát hành bản dự thảo hướng dẫn dành cho ngành về phương pháp Bayes có thông tin trong các thử nghiệm lâm sàng nhi khoa.",
+  "Mục tiêu chính là hướng dẫn cách áp dụng phương pháp Bayes khi tiến hành ngoại suy nhi khoa trong chương trình phát triển thuốc.",
+  "Tài liệu vạch ra các khuyến nghị cấu trúc nhằm giúp nhà phát triển dược phẩm và cơ quan quản lý thực hiện ngoại suy một cách có tổ chức.",
+  "Phương pháp Bayes được kỳ vọng tận dụng các dữ liệu ngoài liên quan để tối ưu hóa quy mô và thiết kế thử nghiệm trên đối tượng trẻ em.",
+  "Bản hướng dẫn này đóng vai trò bổ trợ cho hướng dẫn E11A về ngoại suy nhi khoa của ICH ban hành tháng 12 năm 2024.",
+  "Đảm bảo khung pháp lý toàn diện để thúc đẩy tiến độ nghiên cứu và phát triển thuốc mới phục vụ nhu cầu điều trị của trẻ em."
+ ],
+ "details_en": [
+  "The document announces the availability of a draft guidance for industry on informative Bayesian methods in pediatric clinical trials.",
+  "The primary goal is to guide the application of Bayesian methods when conducting pediatric extrapolation in drug development programs.",
+  "The guidance outlines structured recommendations to assist drug developers and regulators in performing extrapolation in an organized way.",
+  "Bayesian methods are expected to leverage relevant external data to optimize trial size and design in pediatric populations.",
+  "This guidance complements the ICH E11A Pediatric Extrapolation guidance issued in December 2024.",
+  "It establishes a comprehensive framework to advance research and development of new medicines addressing pediatric therapeutic needs."
+ ],
+ "affected_vi": "Các công ty dược phẩm và nhà tài trợ đang tiến hành phát triển thuốc sinh học hoặc dược phẩm hóa học có bao gồm thử nghiệm lâm sàng trên đối tượng nhi khoa.",
+ "affected_en": "Pharmaceutical companies and sponsors conducting drug development programs involving pediatric clinical trials for small molecules or biologics.",
+ "timeline": [
+  {
+   "date": "2026-12-22",
+   "event_vi": "FDA công bố bản dự thảo hướng dẫn trên Công báo Liên bang.",
+   "event_en": "FDA announced the availability of the draft guidance in the Federal Register."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị phát triển thuốc có kế hoạch nộp hồ sơ thử nghiệm lâm sàng nhi khoa tại Mỹ nên nghiên cứu kỹ cách áp dụng phương pháp Bayes có thông tin.",
+  "Cần đối chiếu chiến lược ngoại suy dữ liệu nhi khoa với hướng dẫn E11A của ICH và tài liệu mới này của FDA.",
+  "Theo dõi sát sao các ý kiến đóng góp từ ngành để nắm bắt xu hướng điều chỉnh khi bản hướng dẫn chính thức được ban hành."
+ ],
+ "implications_en": [
+  "Drug developers planning pediatric clinical trial submissions in the U.S. should carefully review the application of informative Bayesian methods.",
+  "Pediatric extrapolation strategies should be cross-referenced with ICH E11A and this new FDA guidance.",
+  "Closely monitor industry comments to anticipate regulatory expectations when the guidance is finalized."
+ ],
+ "source_excerpt": "84680 Federal Register / Vol. 91, No. 244 / Tuesday, December 22, 2026 / Notices • For written/paper comments submitted to the Dockets Management Staff, FDA will post your comment, as well as any attachments, except for information submitted, marked and identified, as confidential, if submitted as detailed in ‘‘Instructions.’’ Instructions: All submissions received must include the Docket No. FDA– 2025–D–4023 for ‘‘Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry.’’ Received comments will be placed in the docket and, except for those submitted as ‘‘Confidential Submissions,’’ publicly viewable at https://www.regulations.gov or at the Dockets Management Staff between 9 a.m. and 4 p.m., Monday through Friday, 240–402–7500. • Confidential Submissions—To submit a comment with confidential information that you do not wish to be made publicly available, submit your comments only as a written/paper submission. You should submit two copies total. One copy will include the information you claim to be confidential with a heading or cover note that states ‘‘THIS DOCUMENT CONTAINS CONFIDENTIAL INFORMATION.’’ We will review this copy, including the claimed confidential information, in our consideration of comments. The second copy, which will have the claimed confidential information redacted/ blacked out, will be available for public viewing and posted on https:// www.regulations.gov. Submit both copies to the Dockets Management Staff. If you do not wish your name and contact information to be made publicly available, you can provide this information on the cover sheet and not in the body of your comments and you must identify this information as ‘‘confidential.’’ Any information marked as ‘‘confidential’’ will not be disclosed except in accordance with 21 CFR 10.20 and other applicable disclosure law. For more information about FDA’s posting of comments to public dockets, see 80 FR 56469, September 18, 2015, or access the information at: https:// www.govinfo.gov/content/pkg/FR-2015- 09-18/pdf/2015-23389.pdf. Docket: For access to the docket to read background documents or the electronic and written/paper comments received, go to https:// www.regulations.gov and insert the docket number, found in brackets in the heading of this document, into the ‘‘Search’’ box and follow the prompts and/or go to the Dockets Management Staff, 5630 Fishers Lane, Rm. 1061, Rockville, MD 20852, 240–402–7500. FOR FURTHER …"
+}

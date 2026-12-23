@@ -1,0 +1,52 @@
+{
+ "background_vi": "Cục quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) vừa phát hành cảnh báo sớm về các lỗi kỹ thuật nghiêm trọng trên hệ thống X-quang can thiệp mạch Allura và Azurion của Philips. Sự cố này liên quan đến tính năng định vị hình ảnh mạch máu (Roadmap), gây ảnh hưởng đến độ chính xác của hình ảnh hỗ trợ chẩn đoán và điều trị.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) has issued an Early Alert regarding critical technical defects in Philips Allura and Azurion interventional fluoroscopic X-ray systems. The issue pertains to the Roadmap imaging functionality, which affects the accuracy of images used for procedural navigation and treatment.",
+ "details_vi": [
+  "Philips đã gửi thư hiệu chỉnh khẩn cấp cho khách hàng về bốn vấn đề chính liên quan đến tính năng Roadmap/Roadmap Pro: giảm khả năng quan sát thiết bị, sai lệch lớp phủ mạch máu (Vessel Overlay Misalignment), sai lệch hình ảnh mặt nạ mạch máu (SmartMask) và tình trạng hình ảnh bị nhấp nháy hoặc rung.",
+  "Các lỗi này có thể dẫn đến hình ảnh tham chiếu giải phẫu không chính xác hoặc không ổn định, khiến bác sĩ lâm sàng bị hiểu lầm trong quá trình thực hiện can thiệp mạch, gây ra chậm trễ hoặc biến chứng.",
+  "Các dòng máy bị ảnh hưởng bao gồm: Allura Xper (phiên bản R7.2.x, R8.1.x, R8.2.x), Allura Centron (phiên bản R8.1.x) và Azurion (phiên bản R1.x, R2.x, R3.x).",
+  "Người vận hành cần tuân thủ các hướng dẫn cập nhật của Philips, bao gồm việc kiểm tra sự tương thích của mặt nạ mạch máu với giải phẫu hiện tại của bệnh nhân trước khi thực hiện các thao tác quan trọng.",
+  "Trong trường hợp xảy ra sự cố, Philips khuyến cáo bác sĩ tạm dừng các thao tác kỹ thuật và chuyển sang chế độ soi huỳnh quang trực tiếp không dùng lớp phủ Roadmap bằng nút 'View Live/Roadmap' trên bảng điều khiển.",
+  "Philips đang phát triển bản cập nhật phần mềm để cải thiện giao diện người dùng và phản hồi hệ thống, đồng thời sẽ cung cấp phụ lục hướng dẫn sử dụng cho khách hàng.",
+  "Tính đến ngày 17/12/2026, đã có 3 báo cáo về thương tích nghiêm trọng và 1 trường hợp tử vong liên quan đến các lỗi này."
+ ],
+ "details_en": [
+  "Philips has issued an Urgent Medical Device Correction letter regarding four main issues with the Roadmap/Roadmap Pro functionality: reduced device visibility, vessel overlay misalignment, incorrect vessel mask via SmartMask, and image flickering or shaking.",
+  "These defects can cause inaccurate or unstable anatomical reference images, potentially misleading clinicians during interventional procedures and leading to treatment delays or procedural complications.",
+  "Affected systems include Allura Xper (versions R7.2.x, R8.1.x, R8.2.x), Allura Centron (version R8.1.x), and Azurion (versions R1.x, R2.x, R3.x).",
+  "Operators are required to follow updated instructions, including verifying that the vessel mask aligns with the patient’s current anatomy before relying on the Roadmap for critical navigation or treatment delivery.",
+  "If issues occur, clinicians are advised to pause device manipulation and switch to live, unsubtracted fluoroscopy via the 'View Live/Roadmap' button on the Touch Screen Module (TSM).",
+  "Philips is currently developing a software update to improve the Roadmap user interface and system feedback, and will provide an addendum to the Instructions for Use.",
+  "As of December 17, 2026, three serious injuries and one death have been reported in association with these issues."
+ ],
+ "affected_vi": "Các cơ sở y tế đang sử dụng hệ thống X-quang can thiệp Philips Allura và Azurion, đặc biệt là trong các thủ thuật thần kinh, mạch máu, tim mạch và phẫu thuật xâm lấn tối thiểu.",
+ "affected_en": "Healthcare facilities using Philips Allura and Azurion interventional X-ray systems, particularly for neurovascular, vascular, cardiovascular, and minimally invasive surgical procedures.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "Philips gửi thư hiệu chỉnh khẩn cấp tới các khách hàng bị ảnh hưởng.",
+   "event_en": "Philips sent an Urgent Medical Device Correction letter to all affected customers."
+  },
+  {
+   "date": "2026-12-21",
+   "event_vi": "Công bố cảnh báo sớm đầu tiên của FDA đối với hệ thống Allura và Azurion.",
+   "event_en": "FDA issued an initial Early Alert regarding the Allura and Azurion systems."
+  },
+  {
+   "date": "2026-12-22",
+   "event_vi": "FDA phát hành cảnh báo sớm chi tiết về việc hiệu chỉnh thiết bị.",
+   "event_en": "FDA issued an Early Alert regarding the device correction."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị quản lý trang thiết bị y tế tại bệnh viện cần rà soát model và phiên bản phần mềm các hệ thống X-quang của Philips đang sử dụng để đối chiếu với danh sách bị ảnh hưởng.",
+  "Cần tổ chức đào tạo lại cho đội ngũ kỹ thuật viên và bác sĩ can thiệp về các bước xử lý khẩn cấp khi tính năng Roadmap gặp lỗi theo khuyến cáo của nhà sản xuất.",
+  "Theo dõi sát các cập nhật từ nhà sản xuất về bản vá phần mềm hoặc hướng dẫn sử dụng bổ sung để thực hiện kịp thời."
+ ],
+ "implications_en": [
+  "Hospital medical device management departments should audit their inventory of Philips X-ray systems, specifically checking model numbers and software versions against the affected list.",
+  "Provide retraining for interventional radiology staff and technicians on the emergency procedures to follow if Roadmap functionality errors occur, as outlined by the manufacturer.",
+  "Monitor official manufacturer communications for upcoming software updates or required additions to the Instructions for Use."
+ ],
+ "source_excerpt": "CDRH is issuing this Early Alert to notify the public of a potentially high-risk device issue. The FDA will keep the public informed and update this web page as significant new information becomes available. Affected Product The FDA is aware that Philips Medical Systems Nederland BV (Philips) has issued an Urgent Medical Device Correction letter to affected customers recommending that all Allura and Azurion interventional fluoroscopic X-Ray systems have updated use instructions. This is a separate issue from the one communicated in the December 21, 2026 communication “Early Alert: Philips Issues Correction for Allura and Azurion Systems”. Affected products are identified by the System Product Name and Model Number, which can be found on the system Identification Label located on the system stand. Brand Name Software Version Number Allura Xper R7.2.x, R8.1.x, R8.2.x Allura Centron *Not marketed in US R8.1.x Azurion R1.x, R2.x, R3.x Full List of Affected Product What to Do Identify all affected devices. Ensure that all users review and follow the updated instructions for use below prior to continued use. Users may continue to use Allura and Azurion systems in accordance with their intended use while following these instructions. On December 17, 2026, Philips sent all affected customers a letter recommending the following actions: These steps represent interim measures to mitigate the associated hazards. System operators should follow the updated instructions , which describe the Roadmap controls and the steps to prevent or manage each of the four issues described below (reduced device visibility, vessel overlay misalignment, incorrect vessel mask via SmartMask, and image flickering/shaking). Before relying on Roadmap for critical device navigation, positioning, or treatment delivery, verify that the vessel mask is aligned with the patient’s current anatomy, the device is adequately visible, and the Roadmap image is stable. If any of the four issues occur, pause critical device manipulation where clinically feasible. Use the applicable control on your system to display live, unsubtracted fluoroscopy without the Roadmap overlay and verify the anatomy and device position. The Roadmap image can be switched to the live, unsubtracted fluoroscopy view using the “View Live/Roadmap” button on the Touch Screen Module (TSM). This allows visualization of the current anatomy and interventional devices without the Roadmap overlay. Philips stated it is developing a …"
+}

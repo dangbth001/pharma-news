@@ -1,0 +1,51 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) ban hành và cập nhật hướng dẫn về Giấy phép sử dụng đặc biệt (EUA). Văn bản này quy định cách thức nộp đơn xin cấp phép để đưa các thiết bị y tế chưa có chứng nhận UKCA hoặc CE ra thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng trong trường hợp cấp bách. Đây không phải là một con đường thay thế để thương mại hóa thông thường mà là cơ chế miễn trừ có thời hạn cho các thiết bị phục vụ y tế công cộng.",
+ "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) issued and updated guidance on Exceptional Use Authorisation (EUA). This document outlines how to apply for an authorisation to place non-UKCA/CE certified medical devices on the UK market to protect public health in urgent scenarios. This is not an alternative commercial route to market but a time-limited exemption mechanism for devices supporting public health needs.",
+ "details_vi": [
+  "Giấy phép sử dụng đặc biệt (EUA) do MHRA cấp cho phép các thiết bị y tế chưa có chứng nhận UKCA hoặc CE được lưu hành tại thị trường Vương quốc Anh nhằm bảo vệ sức khỏe cộng đồng và an toàn người bệnh.",
+  "Tại Anh, Scotland và Wales, cơ chế miễn trừ áp dụng theo Quy định về Thiết bị Y tế Vương quốc Anh năm 2002 (các điều khoản 12(5), 26(3), 39(2)), miễn cho nhà sản xuất khỏi các yêu cầu về tuân thủ yêu cầu thiết yếu và dán nhãn CE/UKCA.",
+  "Tại Bắc Ireland, các quy định của Liên minh Châu Âu về thiết bị y tế (EU MDR 2017/745 và EU IVDR 2017/746) được áp dụng song song, cho phép cấp EUA theo Điều 59(1) của EU MDR và Điều 54(1) của EU IVDR để miễn thủ tục đánh giá sự phù hợp.",
+  "EUA thường chỉ được cấp để cung cấp thiết bị y tế thiết yếu cho các tổ chức y tế do chính phủ tài trợ như NHS và các cơ sở chăm sóc xã hội, không áp dụng cho phân phối thương mại tư nhân.",
+  "Nhà sản xuất ngoài UK phải chỉ định Đại diện chịu trách nhiệm tại Vương quốc Anh (UKRP) đối với thị trường Đại kiện tướng (Great Britain) hoặc Đại diện được ủy quyền tại EU/Bắc Ireland đối với thị trường Bắc Ireland.",
+  "Chỉ nhà sản xuất, UKRP hoặc Đại diện được ủy quyền mới được nộp hồ sơ xin EUA; các đơn từ nhà nhập khẩu, nhà phân phối hoặc bệnh viện sẽ không được chấp nhận.",
+  "Hồ sơ xin cấp phép phải chứng minh nhu cầu lâm sàng cấp bách, không có thiết bị thay thế đã có chứng nhận UKCA/CE hoặc đang bị gián đoạn nguồn cung, kèm theo bằng chứng chứng nhận ISO 13485 và phê duyệt từ các cơ quan quản lý khác như US FDA hay TGA.",
+  "Sau khi được cấp phép, nhà sản xuất phải báo cáo hàng tháng cho MHRA về số lượng cung ứng, khiếu nại, biến cố bất lợi và tiến độ đạt chứng nhận UKCA hoặc CE.",
+  "Tất cả các EUA được cấp sẽ được công bố trên trang web GOV.UK và duy trì trong hai tháng sau khi hết hạn."
+ ],
+ "details_en": [
+  "An Exceptional Use Authorisation (EUA) granted by the MHRA allows non-UKCA/CE certified medical devices to be placed on the UK market to protect public health and patient safety.",
+  "In England, Scotland, and Wales, the exemption applies under the UK Medical Devices Regulations 2002 (provisions 12(5), 26(3), 39(2)), exempting manufacturers from essential requirements compliance and CE/UKCA marking requirements.",
+  "In Northern Ireland, EU medical device regulations (EU MDR 2017/745 and EU IVDR 2017/746) apply alongside, allowing EUAs to be granted under Article 59(1) of EU MDR and Article 54(1) of EU IVDR, exempting applicable conformity assessment procedures.",
+  "EUAs are typically granted only to enable the supply of critical medical devices to government-funded health organisations such as the NHS and within social care settings, excluding commercial distribution to private providers.",
+  "Non-UK manufacturers must appoint a UK Responsible Person (UKRP) for Great Britain or an Authorised Representative for Northern Ireland.",
+  "Only the manufacturer, their UKRP, or Authorised Representative can submit an EUA application; applications from importers, distributors, or end-users like hospitals are not accepted.",
+  "Applicants must demonstrate an immediate clinical need, a lack of alternative UKCA/CE-marked devices or supply disruption, along with evidence of ISO 13485 certification and regulatory approvals from other jurisdictions like the US FDA or TGA.",
+  "Once granted, manufacturers must report monthly to the MHRA regarding supply figures, complaints, adverse events, and progress toward UKCA or CE certification.",
+  "All granted EUAs are published on GOV.UK and remain available for two months after expiration."
+ ],
+ "affected_vi": "Doanh nghiệp sản xuất thiết bị y tế trong và ngoài Vương quốc Anh, các tổ chức y tế công cộng (NHS), các nhà đại diện quy định (UKRP/Authorised Representative) và bệnh nhân tại Vương quốc Anh.",
+ "affected_en": "Medical device manufacturers inside and outside the UK, public health organisations (NHS), regulatory representatives (UKRP/Authorised Representative), and patients in the UK.",
+ "timeline": [
+  {
+   "date": "2025-03-31",
+   "event_vi": "Hướng dẫn về Giấy phép sử dụng đặc biệt (EUA) được xuất bản lần đầu.",
+   "event_en": "Guidance on Exceptional Use Authorisation (EUA) was first published."
+  },
+  {
+   "date": "2026-12-22",
+   "event_vi": "Cập nhật hướng dẫn, trong đó thay đổi địa chỉ email tiếp nhận khiếu nại thành mhra.complaints@mhra.gov.uk.",
+   "event_en": "Updated guidance, including changing the complaints email address to mhra.complaints@mhra.gov.uk."
+  }
+ ],
+ "implications_vi": [
+  "Cần lưu ý rằng cơ chế EUA của MHRA không phải là con đường đăng ký thương mại thông thường mà chỉ dành cho các trường hợp y tế công cộng cấp bách hoặc thiếu hụt nguồn cung trầm trọng.",
+  "Các nhà sản xuất nước ngoài muốn tiếp cận cơ chế này tại thị trường Anh phải có sự phối hợp chặt chẽ với UKRP và chuẩn bị đầy đủ hồ sơ chứng minh tiêu chuẩn chất lượng (ISO 13485) cũng như phê duyệt từ các cơ quan quản lý lớn khác.",
+  "Tuân thủ nghĩa vụ báo cáo hàng tháng cho MHRA là điều kiện bắt buộc đối với các thiết bị được cấp phép EUA."
+ ],
+ "implications_en": [
+  "It should be noted that the MHRA EUA mechanism is not a standard commercial registration route but is strictly reserved for urgent public health needs or severe supply shortages.",
+  "Foreign manufacturers seeking access to this mechanism in the UK market must closely coordinate with a UKRP and prepare comprehensive documentation proving quality standards (ISO 13485) alongside approvals from other major regulatory authorities.",
+  "Compliance with monthly reporting obligations to the MHRA is a mandatory condition for devices granted an EUA."
+ ],
+ "source_excerpt": "Guidance Exceptional Use Authorisation How to apply for an exceptional use authorisation to place medical devices on the UK market. From: Medicines and Healthcare products Regulatory Agency Published: 31 March 2025 Last updated: 22 December 2026 — See all updates Print this page An exceptional use authorisation (EUA) allows non-UKCA/CE certified medical devices to be placed on the UK market when doing so in the interest of the protection of public health. EUAs are granted by the MHRA for a specified period and exempt manufacturers from certain regulatory requirements. The MHRA reviews each EUA application individually. EUAs are subject to specific conditions and require that the manufacturer demonstrate ongoing progress towards full conformity with the applicable regulations. An EUA is not an alternative route to the UK market. Great Britain (England, Scotland and Wales) In England, Scotland and Wales, the exemption applies under UK Medical Devices Regulations 2002: 12(5) for general medical devices; 26(3) for active implantable medical devices; 39(2) for in vitro diagnostic (IVD) devices. These provisions exempt manufacturers from: Regulations 8, 22, or 34 (compliance with the essential requirements and IVD devices not ready for use); Regulations 10, 24, or 36 and 38 (CE/UKCA marking requirements). To qualify for an EUA in Great Britain, manufacturers must provide justification that the exemption is needed in the interests of protection of health. This includes, for example, fulfilling an immediate patient or public health need or preventing disruptions in patient care. Northern Ireland In Northern Ireland, the EU Medical Devices Regulation (2017/745) (EU MDR) and In Vitro Diagnostic Medical Devices Regulation (2017/746) (EU IVDR) additionally apply alongside UK Medical Devices Regulation 2002, the Medical Devices (Northern Ireland Protocol) Regulations 2021 (SI 2021/905) and the Medical Devices (In Vitro Diagnostic Devices etc) (Amendment) Regulations 2024 (SI 2024/221). An EUA may be granted under: Article 59(1) of the EU MDR Article 54(1) of the EU IVDR These provisions exempt manufacturers from: Article 52 of the EU MDR (applicable conformity assessment procedures for medical devices) Article 48 of the EU IVDR (applicable conformity assessment procedures for IVD medical devices) As is the case for Great Britain, an EUA for Northern Ireland may be granted if use of the device is in the interest of the protection of public health or patient safety or …"
+}

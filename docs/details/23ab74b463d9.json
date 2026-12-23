@@ -1,0 +1,34 @@
+{
+ "background_vi": "FDA đã cập nhật và công bố danh sách chính thức các sản phẩm liệu pháp tế bào và gen đã được cấp phép. Danh sách này do Văn phòng Sản phẩm Trị liệu (OTP) trực thuộc FDA quản lý và tổng hợp.",
+ "background_en": "The FDA has updated and published the official list of licensed cellular and gene therapy products. This compilation is managed and maintained by the Office of Therapeutic Products (OTP) within the FDA.",
+ "details_vi": [
+  "Văn phòng Sản phẩm Trị liệu (OTP) thuộc FDA duy trì danh sách cập nhật các sản phẩm liệu pháp tế bào và gen, sản phẩm mô người và các sản phẩm sinh học liên quan đã được cấp phép thương mại.",
+  "Danh sách bao gồm tên thương mại, tên hoạt chất và tên nhà sản xuất tương ứng của từng sản phẩm đã qua phê duyệt chính thức.",
+  "Các sản phẩm tiêu biểu trong danh sách bao gồm nhiều liệu pháp CAR-T, liệu pháp gen điều trị các bệnh di truyền hiếm gặp, tế bào gốc tạo máu từ máu cuống rốn và các sản phẩm kỹ thuật mô.",
+  "Nhiều nhà sản xuất lớn góp mặt trong danh sách như Celgene (BMS), Novartis, Pfizer, bluebird bio, Kite Pharma, Spark Therapeutics và nhiều đơn vị khác."
+ ],
+ "details_en": [
+  "The Office of Therapeutic Products (OTP) at the FDA maintains an updated list of licensed cellular and gene therapy products, human cells, and related biological products approved for commercial distribution.",
+  "The listing includes the trade names, proper names (active substances), and corresponding manufacturers for each officially approved product.",
+  "Notable products featured in the list include various CAR-T therapies, gene therapies for rare genetic disorders, hematopoietic progenitor cells derived from cord blood, and tissue-engineered products.",
+  "Multiple major manufacturers are represented in the roster, such as Celgene (BMS), Novartis, Pfizer, bluebird bio, Kite Pharma, Spark Therapeutics, among others."
+ ],
+ "affected_vi": "Các nhà phát triển, nhà sản xuất dược phẩm sinh học, các cơ quan quản lý và các bên liên quan đến lĩnh vực liệu pháp tế bào và gen.",
+ "affected_en": "Biopharmaceutical developers, manufacturers, regulatory authorities, and stakeholders involved in the cellular and gene therapy sector.",
+ "timeline": [
+  {
+   "date": "2026-12-22",
+   "event_vi": "FDA cập nhật danh sách các sản phẩm liệu pháp tế bào và gen đã được phê duyệt.",
+   "event_en": "FDA updated the list of approved cellular and gene therapy products."
+  }
+ ],
+ "implications_vi": [
+  "Tham khảo danh sách chính thức của FDA khi tra cứu trạng thái pháp lý của các sản phẩm liệu pháp tế bào và gen trên thị trường toàn cầu.",
+  "Theo dõi các tiêu chuẩn kỹ thuật và quy trình quản lý chất lượng (CMC) đối với nhóm sản phẩm sinh học tiên tiến này."
+ ],
+ "implications_en": [
+  "Reference the official FDA list when researching the regulatory status of cellular and gene therapy products in the global market.",
+  "Monitor technical standards and chemistry, manufacturing, and controls (CMC) requirements for this advanced biological product category."
+ ],
+ "source_excerpt": "Below is a list of licensed products from the Office of Therapeutic Products (OTP). Approved Products Product & Trade Name Manufacturer ABECMA (idecabtagene vicleucel) Celgene Corporation, a Bristol-Myers Squibb Company ADSTILADRIN (nadofaragene firadenovec-vncg) Ferring Pharmaceuticals A/S ALLOCORD (HPC, Cord Blood) SSM Cardinal Glennon Children's Medical Center AMTAGVI (lifileucel) Iovance Biotherapeutics, Inc. TREGZI (Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq) Orca Biosystems Inc AUCATZYL (obecabtagene autoleucel) Autolus Limited BEQVEZ (fidanacogene elaparvovec-dzkt) Pfizer, Inc. BREYANZI (lisocabtagene maraleucel) Juno Therapeutics, Inc., a Bristol-Myers Squibb Company CARVYKTI (ciltacabtagene autoleucel) Janssen Biotech, Inc. CASGEVY (exagamglogene autotemcel [exa-cel]) Vertex Pharmaceuticals Incorporated CLEVECORD (HPC Cord Blood) Cleveland Cord Blood Center Ducord, HPC Cord Blood Duke University School of Medicine ELEVIDYS (delandistrogene moxeparvovec-rokl) Sarapeta Therapeutics, Inc. ENCELTO (revakinagene taroretcel-lwey) Neurotech Pharmaceuticals, Inc. FAYUVI (rebisufligene etisparvovec-hopf) Ultragenyx Pharmaceutical Inc. GENGLYCOS (pariglasgene brecaparvovec-opnr) Ultragenyx Pharmaceutical Inc. GINTUIT (Allogeneic Cultured Keratinocytes and Fibroblasts in Bovine Collagen) Organogenesis Incorporated HEMACORD (HPC, cord blood) New York Blood Center HEMGENIX (etranacogene dezaparvovec-drlb) CSL Behring LLC HPC, Cord Blood Clinimmune Labs, University of Colorado Cord Blood Bank HPC, Cord Blood - MD Anderson Cord Blood Bank MD Anderson Cord Blood Bank HPC, Cord Blood - LifeSouth LifeSouth Community Blood Centers, Inc. HPC, Cord Blood - Bloodworks Bloodworks IMLYGIC (talimogene laherparepvec) BioVex, Inc., a subsidiary of Amgen Inc. ITVISMA (onasemnogene abeparvovec-brve) Novartis Gene Therapies, Inc. KEBILIDI (eladocagene exuparvovec-tneq) PTC Therapeutics KRESLADI (marnetegragene autotemcel) Rocket Pharmaceuticals, Inc. KYMRIAH (tisagenlecleucel) Novartis Pharmaceuticals Corporation LANTIDRA (donislecel) CellTrans Inc. LAVIV (Azficel-T) Fibrocell Technologies LENMELDY (atidarsagene autotemcel) Orchard Therapeutics (Europe) Limited LUXTURNA (voretigene neparvovec-rzyl) Spark Therapeutics, Inc. LYFGENIA (lovotibeglogene autotemcel [lovo-cel]) bluebird bio, Inc. MACI (Autologous Cultured Chondrocytes on a Porcine Collagen Membrane) Vericel Corp. OMISIRGE (omidubicel-onlv) Gamida Cell Ltd. OTARMENI™ (lunsotogene parvec …"
+}
