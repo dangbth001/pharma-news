@@ -26,7 +26,16 @@ def norm_title(t: str) -> str:
 
 # ---- Gộp theo sự kiện cho tin báo chí tiếng Việt ----
 STORY_AGENCIES = {"DAV"}
-STORY_DAYS = 3
+STORY_DAYS = 4      # báo chí còn đưa lại một vụ vài ngày sau
+WAVE_DAYS = 1       # đợt thu hồi: Cục công bố nhiều quyết định cùng lúc, báo viết thành nhiều bài
+MAX_SPAN_DAYS = 6   # một cụm không kéo dài quá chừng này, tránh nối chuỗi các tin khác nhau
+RECALL_WORDS = ("thu hồi", "đình chỉ", "tiêu hủy", "tiêu huỷ")
+PRODUCT_CLASSES = {
+    "mỹ phẩm": ("mỹ phẩm", "dầu gội", "dầu xả", "sữa tắm", "kem chống nắng", "mặt nạ", "serum", "kem dưỡng", "son "),
+    "thuốc": ("lô thuốc", "viên nang", "viên nén", "thuốc tiêm"),
+    "vaccine": ("vaccine", "vắc xin", "vắc-xin"),
+    "nước muối": ("nước muối",),
+}
 # Tên riêng quá chung, không đủ để coi là cùng một vụ
 GENERIC_NAMES = {
     "bộ y tế", "cục quản lý dược", "cục quản lý dược bộ y tế", "thanh tra chính phủ", "chính phủ", "quốc hội",
@@ -91,13 +100,23 @@ def _story_features(items: list[dict]) -> None:
         nums = {t for t in toks if t[0].isdigit() and len(t.replace(".", "").replace(",", "")) >= 2
                 and not re.fullmatch(r"20\d\d", t)}
         words = {t for t in toks if not t[0].isdigit() and t not in STOP}
-        it["_story"] = (names, nums, words)
+        low = texts[it["id"]].lower()
+        waves = set()
+        # chỉ tin thông báo thu hồi, không phải bài bình luận/hỏi đáp ("Vì sao chưa thu hồi...?", "cơ chế thu hồi")
+        if any(w in low for w in RECALL_WORDS) and "?" not in low and "cơ chế" not in low:
+            waves = {k for k, kws in PRODUCT_CLASSES.items() if any(w in low for w in kws)}
+            if "mỹ phẩm" in waves:
+                waves = {"mỹ phẩm"}  # "thuốc" trong tin mỹ phẩm thường chỉ là "Cục Quản lý Dược/thuốc" chung chung
+        it["_story"] = (names, nums, words, waves)
 
 
 def same_story(a: dict, b: dict) -> bool:
-    na, ma, wa = a["_story"]
-    nb, mb, wb = b["_story"]
+    na, ma, wa, va = a["_story"]
+    nb, mb, wb, vb = b["_story"]
     jac = len(wa & wb) / max(1, len(wa | wb))
+    # cùng một đợt thu hồi/đình chỉ cùng loại sản phẩm trong 1 ngày: gộp dù khác doanh nghiệp
+    if va & vb and abs(_day(a) - _day(b)) <= timedelta(days=WAVE_DAYS):
+        return True
     if na & nb:
         return True
     if na and nb:
@@ -105,6 +124,23 @@ def same_story(a: dict, b: dict) -> bool:
     if ma & mb and jac >= 0.1:
         return True
     return jac >= 0.45 and min(len(wa), len(wb)) >= 7  # tiêu đề quá ngắn (danh mục, báo cáo) dễ giống nhau
+
+
+def _centrality(members: list[dict]) -> dict:
+    """Tổng độ giống tiêu đề với các bài khác trong cụm (chỉ tính cho tin có đặc trưng sự kiện)."""
+    feats = [(m["id"], m["_story"][2]) for m in members if "_story" in m]
+    if len(feats) < 3:
+        return {}
+    score = {i: sum(len(w & w2) / max(1, len(w | w2)) for j, w2 in feats if j != i) for i, w in feats}
+    # tên riêng chỉ một phần cụm nhắc tới (vd một doanh nghiệp trong đợt thu hồi) thì tiêu đề không đại diện cho cả cụm
+    count: dict[str, int] = {}
+    for m in members:
+        for n in m.get("_story", (set(),))[0]:
+            count[n] = count.get(n, 0) + 1
+    for m in members:
+        if m["id"] in score:
+            score[m["id"]] -= sum(1 for n in m["_story"][0] if count[n] * 2 < len(feats))
+    return score
 
 
 def _day(it):
@@ -143,19 +179,34 @@ def assign_clusters(items: list[dict], removed: set | None = None) -> None:
     # Gộp theo sự kiện: tin báo chí tiếng Việt gần nhau ≤ STORY_DAYS ngày nói về cùng một vụ
     news = sorted((it for it in items if it.get("agency") in STORY_AGENCIES), key=_day)
     _story_features(news)
+    span = {}  # gốc cụm -> (ngày sớm nhất, ngày muộn nhất)
+    for it in items:
+        r = find(it["id"])
+        lo, hi = span.get(r, (_day(it), _day(it)))
+        span[r] = (min(lo, _day(it)), max(hi, _day(it)))
     for i, a in enumerate(news):
         for b in news[i + 1:]:
             if _day(b) - _day(a) > timedelta(days=STORY_DAYS):
                 break
-            if same_story(a, b):
-                parent[find(a["id"])] = find(b["id"])
+            ra, rb = find(a["id"]), find(b["id"])
+            if ra == rb or not same_story(a, b):
+                continue
+            lo = min(span[ra][0], span[rb][0])
+            hi = max(span[ra][1], span[rb][1])
+            if hi - lo > timedelta(days=MAX_SPAN_DAYS):
+                continue
+            parent[ra] = rb
+            span[rb] = (lo, hi)
 
     groups: dict[str, list[dict]] = {}
     for it in items:
         groups.setdefault(find(it["id"]), []).append(it)
     for members in groups.values():
-        # tin chính: nguồn gốc ưu tiên, nguồn chính thức (dav.gov.vn) trước báo chí, rồi tin sớm nhất
-        members.sort(key=lambda x: (x["id"] in removed, PRIORITY.get(x["agency"], 5), x.get("source_id") == "dav-press", _day(x)))
+        # tin chính: chưa bị xóa, nguồn gốc ưu tiên, đã có tóm tắt, nguồn chính thức (dav.gov.vn) trước báo chí,
+        # rồi tin "trung tâm" nhất của cụm (tiêu đề chung chữ với nhiều bài khác nhất), cuối cùng là tin mới nhất
+        central = _centrality(members)
+        members.sort(key=lambda x: (x["id"] in removed, PRIORITY.get(x["agency"], 5), not x.get("summary_vi"),
+                                    x.get("source_id") == "dav-press", -central.get(x["id"], 0), -_day(x).toordinal()))
         cid = members[0]["id"]
         for i, m in enumerate(members):
             m["cluster_id"] = cid
