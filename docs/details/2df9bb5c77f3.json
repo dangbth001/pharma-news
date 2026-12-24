@@ -1,0 +1,39 @@
+{
+ "background_vi": "Bản tin từ RAPS ghi nhận thông tin về việc ICH ban hành các dự thảo hướng dẫn liên quan đến an toàn phi lâm sàng của oligonucleotide và mức phơi nhiễm hàng ngày cho phép (PDE) mới đối với dung môi tồn dư. Đồng thời, dữ liệu kèm theo phản ánh báo cáo của Văn phòng Trách nhiệm Chính phủ Hoa Kỳ (GAO) về việc thúc đẩy sản xuất thuốc generic tại Mỹ.",
+ "background_en": "RAPS reported that ICH has issued draft guidelines on the nonclinical safety of oligonucleotides and new permitted daily exposures (PDEs) for residual solvents. In addition, the accompanying text highlights a report by the US Government Accountability Office (GAO) on strengthening domestic generic drug manufacturing.",
+ "details_vi": [
+  "Theo tiêu đề được công bố, Hội đồng Quốc tế về Hài hòa hóa (ICH) đã ban hành các dự thảo hướng dẫn mới liên quan đến an toàn phi lâm sàng của các sản phẩm oligonucleotide và thiết lập các mức PDE mới cho dung môi tồn dư.",
+  "Bên cạnh đó, nội dung văn bản ghi nhận báo cáo mới từ GAO nhấn mạnh sự cần thiết phải cải thiện công tác dự báo nhu cầu trong tương lai nhằm gia tăng sản xuất thuốc generic nội địa tại Hoa Kỳ.",
+  "Báo cáo của GAO cũng khuyến nghị US FDA cần thiết lập các quy định rõ ràng hơn liên quan đến công nghệ sản xuất tiên tiến (advanced manufacturing technology), đồng thời đề xuất thực hiện các biện pháp giảm thiểu chi phí ứng dụng các phương pháp sản xuất tiên tiến này."
+ ],
+ "details_en": [
+  "As announced in the headline, the International Council for Harmonisation (ICH) has released draft guidelines addressing the nonclinical safety of oligonucleotides and new permitted daily exposures (PDEs) for residual solvents.",
+  "Additionally, the provided text highlights a report by the GAO emphasizing the need for improved future demand forecasting to bolster domestic generic drug manufacturing in the US.",
+  "The GAO report also recommends that the US FDA establish clearer regulations governing advanced manufacturing technology and make efforts to lower the costs associated with adopting advanced manufacturing methods."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu và phát triển thuốc oligonucleotide, các cơ sở sản xuất có liên quan đến việc kiểm soát dung môi tồn dư theo ICH, cũng như các nhà sản xuất thuốc generic tại thị trường Hoa Kỳ.",
+ "affected_en": "Developers of oligonucleotide therapeutics, manufacturers managing residual solvents under ICH guidelines, and generic drug manufacturers operating in the US market.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "RAPS đăng tải bản tin về dự thảo hướng dẫn của ICH và báo cáo liên quan",
+   "event_en": "RAPS publishes the update on ICH draft guidelines and related reporting"
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "GAO phát hành báo cáo về sản xuất thuốc generic và công nghệ sản xuất tiên tiến tại Hoa Kỳ",
+   "event_en": "GAO releases report on generic drug manufacturing and advanced manufacturing technology in the US"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển thuốc oligonucleotide và kiểm soát tạp chất cần chủ động tra cứu các dự thảo hướng dẫn mới của ICH khi văn bản toàn văn được công bố để chuẩn bị hồ sơ phi lâm sàng và chỉ tiêu CMC phù hợp.",
+  "Bộ phận đăng ký và kiểm nghiệm cần cập nhật danh mục mức PDE mới cho dung môi tồn dư để rà soát tiêu chuẩn chất lượng nguyên liệu và thành phẩm.",
+  "Các đơn vị định hướng xuất khẩu generic sang Hoa Kỳ cần theo dõi các hướng dẫn và chính sách của US FDA về công nghệ sản xuất tiên tiến."
+ ],
+ "implications_en": [
+  "Sponsors developing oligonucleotide therapeutics and managing residual solvents should review the full ICH draft guidelines once accessible to align nonclinical testing and CMC specifications.",
+  "Regulatory and quality control teams should update internal standards with any revised residual solvent PDEs for active substances and finished products.",
+  "Companies planning generic product filings in the US should follow US FDA guidance developments regarding advanced manufacturing technologies."
+ ],
+ "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+}

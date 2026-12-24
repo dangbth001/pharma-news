@@ -1,0 +1,43 @@
+{
+ "background_vi": "Phát triển thuốc cho trẻ em luôn đối mặt với nhiều rào cản lớn do quy mô quần thể bệnh nhi nhỏ và việc thu nhận bệnh nhân tham gia thử nghiệm lâm sàng gặp nhiều khó khăn. Để giải quyết các thách thức này, Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) cùng Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER) thuộc FDA đã công bố dự thảo hướng dẫn nhằm thúc đẩy việc áp dụng các phương pháp thống kê Bayes có thông tin trong các chương trình phát triển thuốc nhi khoa.",
+ "background_en": "Pediatric drug development frequently encounters major hurdles due to limited pediatric patient populations and recruitment challenges in clinical trials. To address these issues, FDA's Center for Drug Evaluation and Research (CDER) and Center for Biologics Evaluation and Research (CBER) issued a draft guidance to promote the use of informative Bayesian statistical methods in pediatric drug development programs.",
+ "details_vi": [
+  "Dự thảo văn bản cung cấp các khuyến nghị chính thức của FDA về việc sử dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi.",
+  "Trọng tâm của hướng dẫn tập trung vào việc tận dụng hợp lý các nguồn dữ liệu sẵn có từ quần thể tham chiếu (thông thường là người trưởng thành) thông qua tiếp cận Bayes để hỗ trợ ngoại suy dữ liệu nhi khoa (pediatric extrapolation).",
+  "Bằng cách kết hợp thông tin sẵn có liên quan đến tham số quan tâm như hiệu quả điều trị, phương pháp Bayes có thông tin giúp giảm đáng kể số lượng bệnh nhi cần thu nhận vào thử nghiệm lâm sàng, tạo điều kiện cho trẻ em tiếp cận thuốc điều trị kịp thời hơn.",
+  "Hướng dẫn đưa ra các khung nguyên tắc cụ thể cho việc xây dựng các phân phối tiên nghiệm (prior distributions hay 'priors'), thiết kế nghiên cứu lâm sàng với cỡ mẫu phù hợp và thiết lập các tiêu chí đánh giá thành công về mặt hiệu quả khi tích hợp dữ liệu bên ngoài.",
+  "Phương pháp tiếp cận này cũng được thiết kế để giải quyết những thách thức thực tế như cỡ mẫu bệnh nhân hạn chế hoặc việc sử dụng các tiêu chí đánh giá lâm sàng có liên quan nhưng khác biệt giữa quần thể trẻ em và quần thể tham chiếu."
+ ],
+ "details_en": [
+  "This guidance document provides the Agency's formal recommendations for implementing informative Bayesian statistical methods within pediatric drug development programs.",
+  "The guidance focuses on appropriately leveraging existing information from reference populations (typically adults) through Bayesian approaches to support pediatric extrapolation.",
+  "By incorporating prior data related to parameters of interest such as treatment effect, informative Bayesian methods help reduce the number of pediatric patients needed in clinical trials, facilitating earlier access to pediatric medicines.",
+  "The document outlines frameworks for constructing prior distributions ('priors'), designing clinical trials with appropriate sample sizes, and establishing efficacy success criteria when incorporating external data sources.",
+  "These methodologies specifically address practical drug development challenges, including small pediatric sample sizes and the use of related but distinct endpoints between pediatric and adult reference populations."
+ ],
+ "affected_vi": "Các đơn vị tài trợ nghiên cứu, doanh nghiệp dược phẩm và sinh phẩm phát triển thuốc cho bệnh nhi hoặc mở rộng chỉ định sang đối tượng trẻ em, cùng các tổ chức nghiên cứu lâm sàng (CRO).",
+ "affected_en": "Clinical trial sponsors, pharmaceutical and biopharmaceutical companies developing pediatric drugs or expanding indications to pediatric populations, and contract research organizations (CROs).",
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "event_vi": "FDA phát hành dự thảo hướng dẫn về phương pháp thống kê Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa (Docket No. FDA-2026-D-10265).",
+   "event_en": "FDA issues the draft guidance on Informative Bayesian Methods in Pediatric Clinical Trials (Docket No. FDA-2026-D-10265)."
+  },
+  {
+   "date": "2027-02-22",
+   "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp công khai từ các bên liên quan đối với dự thảo hướng dẫn.",
+   "event_en": "Deadline for submitting public comments and feedback on the draft guidance."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp có chương trình phát triển thuốc cho bệnh nhi nên đánh giá khả năng áp dụng phương pháp thống kê Bayes nhằm tối ưu hóa cỡ mẫu và đẩy nhanh tiến độ thử nghiệm.",
+  "Cần chuẩn bị kỹ dữ liệu lâm sàng từ người lớn (quần thể tham chiếu) để đảm bảo cơ sở khoa học vững chắc khi xây dựng phân phối tiên nghiệm (priors) theo khuyến nghị của FDA.",
+  "Theo dõi phiên bản hướng dẫn chính thức và các tiền lệ phê duyệt của FDA để vận dụng lập luận ngoại suy dữ liệu khi chuẩn bị hồ sơ lâm sàng nộp cho các cơ quan quản lý dược."
+ ],
+ "implications_en": [
+  "Sponsors with pediatric development programs should evaluate the feasibility of Bayesian approaches to optimize sample sizes and accelerate trial execution.",
+  "Adult clinical data packages should be thoroughly characterized to provide a robust scientific foundation for constructing prior distributions compliant with FDA expectations.",
+  "Regulatory teams should monitor the finalization of this guidance and related approval precedents to support clinical extrapolation strategies in global registration dossiers."
+ ],
+ "source_excerpt": "Submit Comments by 02/22/2027 Submit Comments Online Although you can comment on any guidance at any time (see 21 CFR 10.115(g)(5)), to ensure that the FDA considers your comment on a draft guidance before it begins work on the final version of the guidance, submit either online or written comments on the draft guidance before the close date. If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2026-D-10265 Docket Number: FDA-2026-D-10265 Issued by: Guidance Issuing Office Center for Drug Evaluation and Research Center for Biologics Evaluation and Research This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs. The guidance specifically focuses on how to appropriately leverage existing information from reference populations (typically adults) through Bayesian approaches to support pediatric extrapolation. Informative Bayesian methods for statistical inference incorporate existing information related to a parameter of interest (e.g., the treatment effect) and many pediatric programs can have opportunities to leverage existing information through pediatric extrapolation (see Section II, Background). In these settings, Bayesian methods can help reduce the number of pediatric patients enrolled in a trial, facilitating more timely access to pediatric medicines. Furthermore, Bayesian methods can address challenges in pediatric drug development (e.g., small patient populations and use of related but different endpoints between the pediatric and reference populations) by providing frameworks for constructing prior distributions (also referred to as “priors”), designing trials with appropriate sample sizes, and setting efficacy success criteria when incorporating external data sources into pediatric clinical trial analyses."
+}

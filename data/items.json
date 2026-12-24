@@ -1,5 +1,1031 @@
 [
  {
+  "id": "83cc24c235b6",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1d0dW4waEFzTERGbHR0QzdGdlgxeU9BTUpmb1YyRkdIcmZuUmFpcjhaUkpNUno2M3VZTnVXMUNrTk1QRS1UQWtkaXFfQjZoZVVNNEIxMDlyV0VibktXcEhSelQzVlk0U242UzliNzlvaTZhS2lPU1BTRFNrMFpOZHlkaVdjZHp3YmMyV3IwaEx0TWp6NTVkOHE2TnQta2w1elBtS185TnIxVnVHWm5XQ2Z0eWdSc0cyb2pKVFUtZw?oc=5",
+  "title": "Thu hồi toàn quốc kem dưỡng trắng da toàn thân Bạch Ngọc Linh không đạt chất lượng",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://sohuutritue.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc kem dưỡng trắng da toàn thân Bạch Ngọc Linh không đạt chất lượng",
+  "title_en": "Nationwide recall of Bach Ngoc Linh body whitening cream due to substandard quality",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi trên toàn quốc đối với sản phẩm kem dưỡng trắng da toàn thân Bạch Ngọc Linh do không đạt tiêu chuẩn chất lượng. Người sử dụng được yêu cầu ngừng ngay việc sử dụng sản phẩm này.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall notice for Bach Ngoc Linh body whitening cream due to failure to meet quality standards. Users are requested to stop using this product immediately.",
+  "key_points_vi": [
+   "Sản phẩm bị thu hồi: Kem dưỡng trắng da toàn thân Bạch Ngọc Linh",
+   "Lý do: Không đạt tiêu chuẩn chất lượng",
+   "Phạm vi: Toàn quốc"
+  ],
+  "key_points_en": [
+   "Recalled product: Bach Ngoc Linh body whitening cream",
+   "Reason: Substandard quality",
+   "Scope: Nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "b5156d52c2a4",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaE5ycEg2eFRBdm5NbnZ3TUNxOWxSb041US01UVN1MW8wU3NWUENqTzlRWFFiSFRXRmtBMnpYVVBwWElkLVBpTktyVnJoQkFUdnZoNVZmQ2oxdlI0LXRVMU1aSlJ0OVo5Y0kyZ3dET0k4WnZXTko1Vl9TZkZoVERMd0k3QlFtb05qa3d3NHBNdXpCdm5GckE?oc=5",
+  "title": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://vnexpress.net",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "title_en": "Recall of 41 cosmetic products manufactured by a company in Hanoi",
+  "summary_vi": "Cục Quản lý Dược tiến hành thu hồi 41 loại mỹ phẩm do một công ty có trụ sở tại Hà Nội sản xuất do các vi phạm liên quan đến chất lượng và quy định quản lý.",
+  "summary_en": "The Drug Administration of Vietnam recalled 41 cosmetic products manufactured by a company based in Hanoi due to violations related to quality and management regulations.",
+  "key_points_vi": [
+   "Số lượng thu hồi: 41 loại mỹ phẩm",
+   "Đơn vị sản xuất: Công ty tại Hà Nội"
+  ],
+  "key_points_en": [
+   "Quantity recalled: 41 cosmetic types",
+   "Manufacturer: Company in Hanoi"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "541cd471edfc",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZU9MZ2dLc25WekRtSmVucDVpUVQ3dUdPVF9uLTVzNmVwbW4ycDAxR2tFeUlPcFFDVUY2Sk1aaGFQQlNrbEFTelJrSlkwekY4NUlPWlFGaWtnZTJ1akVDSHdITUpqWjlzelhXREJvbExHU3dQWWdyemh6TERLNlFlamxvd2ZpU1Rxa0F1V01jQkdKRkl2b1JuOE9kTzFrZ0E3d1lPZWNNcnk?oc=5",
+  "title": "Thu hồi toàn quốc kem dưỡng trắng da Milk Cream không đạt chất lượng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://viettimes.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc kem dưỡng trắng da Milk Cream không đạt chất lượng",
+  "title_en": "Nationwide recall of Milk Cream whitening cream due to substandard quality",
+  "summary_vi": "Sản phẩm kem dưỡng trắng da Milk Cream bị Cục Quản lý Dược ra quyết định thu hồi trên toàn quốc do không đáp ứng các tiêu chuẩn chất lượng quy định.",
+  "summary_en": "Milk Cream whitening cream was subjected to a nationwide recall decision by the Drug Administration of Vietnam for failing to meet prescribed quality standards.",
+  "key_points_vi": [
+   "Sản phẩm: Kem dưỡng trắng da Milk Cream",
+   "Lý do thu hồi: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Product: Milk Cream whitening cream",
+   "Reason for recall: Substandard quality"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "4364a476677c",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1FaakMzT3k0MmRCbHNOSUZWcWhyb1lPelJrMEF6Ul9xTVlwQTNpX3lCMko5bkxVWF9yR05TV0p4WXVSRFBOR1JaZGwxbGxuMXVnb0ZMR25pMlNpNElEZV9ZdmYyRjdVZEdPa1lmUGVHeGFFTjI2VkZTY1M0aThTSWRFZHFsanBrOVZvT1I0ZUd0NEVBQVZGNmFJMTh4WGJXT1I0b05nQzBSUXUzaFExU2ZBaEctYTBWZVJpdVFsT1g?oc=5",
+  "title": "Thu hồi 122 mỹ phẩm do Cosmetic Garden Việt Nam sản xuất vì vi phạm CGMP-ASEAN",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 122 mỹ phẩm do Cosmetic Garden Việt Nam sản xuất vì vi phạm CGMP-ASEAN",
+  "title_en": "Recall of 122 cosmetics produced by Cosmetic Garden Vietnam due to CGMP-ASEAN violations",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi 122 sản phẩm mỹ phẩm do Công ty Cosmetic Garden Việt Nam sản xuất do vi phạm các nguyên tắc, tiêu chuẩn thực hành tốt sản xuất mỹ phẩm CGMP-ASEAN.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall of 122 cosmetic products manufactured by Cosmetic Garden Vietnam Company due to violations of CGMP-ASEAN guidelines.",
+  "key_points_vi": [
+   "Số lượng thu hồi: 122 sản phẩm mỹ phẩm",
+   "Đơn vị sản xuất: Cosmetic Garden Việt Nam",
+   "Lý do: Vi phạm CGMP-ASEAN"
+  ],
+  "key_points_en": [
+   "Quantity recalled: 122 cosmetic products",
+   "Manufacturer: Cosmetic Garden Vietnam",
+   "Reason: CGMP-ASEAN violations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "9dd066f3b883",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVlzVFV4Y1hoOV82MW1zME9BRm84YUdxaGtjZGVKR0VMMTJiQUN5TWNGMXdaUkp4cG05VFllOXJkclNGTFFKVUdSUUJES0tDR2VrZ3NlLWN5d21NVjFidXRwQnB4RUlHTmNsYzZ5UUQxQ01PQW9VN000U2JTSDFSa0Y4TUMxSmczSTJwUlV2Vk9kYmhtSlA0U0hfbHNoenhjdlEzWmRFejlENWdkbGoyalVXR0VENmRkS0E3Tmo1Q2pGeW5MWUZDVjdKT0pXNmZxNVBMQjZnT0JJY3c?oc=5",
+  "title": "Thu hồi trên toàn quốc một lô kem dưỡng trắng da Bạch Ngọc Linh, yêu cầu ngừng ngay việc sử dụng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi trên toàn quốc một lô kem dưỡng trắng da Bạch Ngọc Linh, yêu cầu ngừng ngay việc sử dụng",
+  "title_en": "Nationwide recall of a batch of Bach Ngoc Linh whitening cream, immediate cessation of use requested",
+  "summary_vi": "Cục Quản lý Dược yêu cầu thu hồi toàn quốc một lô sản phẩm kem dưỡng trắng da Bạch Ngọc Linh và yêu cầu người tiêu dùng ngừng ngay việc sử dụng.",
+  "summary_en": "The Drug Administration of Vietnam requested a nationwide recall of a batch of Bach Ngoc Linh whitening cream and ordered consumers to immediately stop using it.",
+  "key_points_vi": [
+   "Sản phẩm: Kem dưỡng trắng da Bạch Ngọc Linh",
+   "Yêu cầu: Dừng ngay việc sử dụng và thu hồi"
+  ],
+  "key_points_en": [
+   "Product: Bach Ngoc Linh whitening cream",
+   "Action required: Immediate stop of use and recall"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "60ed496d6b5f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFcwM2kxbGNqQzJ2MVJINnl0ODZGVXNRaWozVUNQRFZyNjlKdDRkX29kUXhnSVNUbW1YaXBxck5oM3NjSkQ3TVg4ZDJIOXROV0VWU3gtYWpuUVlLSFg1TGNvS1NYbWc4XzBOcFFWb1FGR3hGR0ZaZ3FpejllU2J5b0tpSHgtc19fTUN2V3BTOXNMd0NNYWZvbzIzQ1Q?oc=5",
+  "title": "Mỹ phẩm EVERYGREEN bị phạt 140 triệu đồng, buộc thu hồi và tiêu hủy",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://congly.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Mỹ phẩm EVERYGREEN bị phạt 140 triệu đồng, buộc thu hồi và tiêu hủy",
+  "title_en": "EVERYGREEN cosmetics fined 140 million VND, subjected to recall and destruction",
+  "summary_vi": "Thương hiệu mỹ phẩm EVERYGREEN bị xử phạt vi phạm hành chính 140 triệu đồng, đồng thời cơ quan chức năng buộc thực hiện thu hồi và tiêu hủy các sản phẩm vi phạm.",
+  "summary_en": "The EVERYGREEN cosmetic brand was fined 140 million VND for administrative violations, and authorities mandated the recall and destruction of the violating products.",
+  "key_points_vi": [
+   "Hình thức xử phạt: Phạt tiền 140 triệu đồng",
+   "Biện pháp khắc phục: Thu hồi và tiêu hủy sản phẩm"
+  ],
+  "key_points_en": [
+   "Sanction: Fine of 140 million VND",
+   "Remedial measure: Recall and destruction of products"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "4e218e8c03cc",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZTFGZGFiR0pZSDZwN3ItR3Fwb0xvajlZZmNkbS0yWHI0TGtvS3l2VzV1T2V2MDRfVDVJakpWRm5oOEdhWlFBS1Y1YkNpUUdoVDdJWkNNWE1SZW1mWnhyalpUWmVvcWljVDY0RF8ybkQtNExvZlM4TGttekt5bDZQeFdxdlpuTXUzX2xrNA?oc=5",
+  "title": "2 sản phẩm ủ tóc EVERYGREEN bị thu hồi, tiêu hủy",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://viettimes.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "2 sản phẩm ủ tóc EVERYGREEN bị thu hồi, tiêu hủy",
+  "title_en": "2 EVERYGREEN hair mask products recalled and destroyed",
+  "summary_vi": "Hai sản phẩm ủ tóc mang nhãn hiệu EVERYGREEN đã chính thức ra quyết định thu hồi và tiêu hủy theo quy định quản lý chất lượng mỹ phẩm.",
+  "summary_en": "Two hair mask products under the EVERYGREEN brand have been officially ordered for recall and destruction under cosmetic quality management regulations.",
+  "key_points_vi": [
+   "Sản phẩm: 2 sản phẩm ủ tóc EVERYGREEN",
+   "Biện pháp: Thu hồi và tiêu hủy"
+  ],
+  "key_points_en": [
+   "Products: 2 EVERYGREEN hair mask products",
+   "Measure: Recall and destruction"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "caf60cf5c984",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGQ5QVJXRGZ1RnJITDFubk92WTJ6bExVYk9JTWEwdkJZNFRJdktzaVFlZ3NjdThJYUFicDNtU2pOeGZ3ZFFvYllnb0RQMTI5eWRoRlp2NDRubGVMMFoxSVZQdnd0YVdlMURKNmd5c2RlT2pMWS1WRWxzMDdjR1ZFYVN0VGVDeHliVlYwUFNUN2NXTGJyWjJ6Mk45NF9KWVk?oc=5",
+  "title": "Phía sau 163 mỹ phẩm bị thu hồi từ hai nhà máy Hà Nội",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Phía sau 163 mỹ phẩm bị thu hồi từ hai nhà máy Hà Nội",
+  "title_en": "Behind the 163 cosmetics recalled from two Hanoi factories",
+  "summary_vi": "Bản tin tổng hợp thông tin và nguyên nhân dẫn đến việc 163 sản phẩm mỹ phẩm từ hai nhà máy sản xuất tại Hà Nội phải đồng loạt nhận quyết định thu hồi.",
+  "summary_en": "The news report summarizes the background and causes leading to the simultaneous recall decision for 163 cosmetic products from two manufacturing plants in Hanoi.",
+  "key_points_vi": [
+   "Tổng số lượng mỹ phẩm thu hồi: 163 sản phẩm",
+   "Nguồn gốc: Từ 2 nhà máy tại Hà Nội"
+  ],
+  "key_points_en": [
+   "Total recalled cosmetics: 163 products",
+   "Origin: From 2 factories in Hanoi"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "267041e62d2f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUWtBOTVtRnVMYmVlbWw4UkN4NU1NazlhcEwzdElFWEcwaVJJdUxSTjFoSENSTjJvc1FEYWNXT2FnbUs2cXFMLUthSG52VnM1Tm5rd2NqTGlXOVQ0YjI2YVdTZ3ZURy1yZDh4cTJ4ajFSLTZaeWNZOUY2ckcxR3pVU0JPXzhsQjJaX2tKcHZ5RnFHMzRmOEZXM3dDbkgzU1ZOcUhSZk0xcXFhRWV3akpBVXBMYjU5SFhLUWxSV0xycEt2ZE51WHJObDZ3dlNpSVdiWEE5OHQ1MA?oc=5",
+  "title": "Thu hồi, tiêu hủy 2 lô mỹ phẩm do Công ty Ngô Gia sản xuất vì không đạt tiêu chuẩn chất lượng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi, tiêu hủy 2 lô mỹ phẩm do Công ty Ngô Gia sản xuất vì không đạt tiêu chuẩn chất lượng",
+  "title_en": "Recall and destruction of 2 cosmetic batches produced by Ngo Gia Company due to substandard quality",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi và tiêu hủy 2 lô sản phẩm mỹ phẩm do Công ty Ngô Gia sản xuất do kết quả kiểm nghiệm không đạt tiêu chuẩn chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall and destruction of 2 cosmetic batches manufactured by Ngo Gia Company due to substandard test results.",
+  "key_points_vi": [
+   "Sản phẩm: 2 lô mỹ phẩm",
+   "Đơn vị sản xuất: Công ty Ngô Gia",
+   "Lý do: Không đạt tiêu chuẩn chất lượng"
+  ],
+  "key_points_en": [
+   "Products: 2 cosmetic batches",
+   "Manufacturer: Ngo Gia Company",
+   "Reason: Substandard quality"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "fe93b41f958b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazJLUzc0WWNOcjRCQU0yMVFmc043bXV0aWd1VFpJR2hPc0QzLU5IZFZrVlFKN2hsV2U0RzhsdEcxdDd0S1RFZVJYZk92ZHNpQ3dacWtpQzFXRXF5WmRkRVVvVFhBbk10TUZaN0haLXpqM1ZfU0FlTzJ0VEViYjBRVktwVThVRE9kNHU5NDJTQkFqd3JFT2t2X3RLdElOMENTcFlSR2FnaV9aWUVyMjJfMWNHMDZfOXlUZVRv?oc=5",
+  "title": "Sau vụ thu hồi tháng 7, thêm hai lô mỹ phẩm Herba Luxe bị đình chỉ lưu hành",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành thêm hai lô mỹ phẩm Herba Luxe",
+  "title_en": "Suspension of circulation for two additional Herba Luxe cosmetic batches",
+  "summary_vi": "Cục Quản lý Dược tiếp tục đình chỉ lưu hành thêm hai lô mỹ phẩm Herba Luxe sau đợt thu hồi vào tháng 7. Thông tin này nhằm cảnh báo các đơn vị phân phối và người tiêu dùng ngừng sử dụng sản phẩm.",
+  "summary_en": "The Drug Administration of Vietnam suspended the circulation of two additional Herba Luxe cosmetic batches following a previous recall in July. This information aims to warn distributors and consumers to stop using the products.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành hai lô mỹ phẩm Herba Luxe",
+   "Tiếp nối đợt thu hồi trước đó vào tháng 7"
+  ],
+  "key_points_en": [
+   "Circulation suspension of two Herba Luxe cosmetic batches",
+   "Following a previous recall in July"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "3bdd049a5edc",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2lJRDRFUUw3V0pLdjZGLWhySVF5Ujh6OGtSYm54R2VzZFJHd3gwR00ybkpEY05hMUdHNWhqY0Y1elNrQ0RnUU9heDNhVnBWY2xTWG5QOFMzU01adVNQRHMxWnkySWk3V0hCSjdEUURLT1BIUWRnT2owNklxUUM0X0FuOEVlVWx2a25uZEgzNldLanJxbDJRQm1OUndRZlhXMHdnRjFNYlJoV3QyU0VfSXBtRE40Q2lBWGo5MnA2ZWl0bG53?oc=5",
+  "title": "Thu hồi trên toàn quốc lô kem dưỡng trắng da Bạch Ngọc Linh không đạt chất lượng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô kem dưỡng trắng da Bạch Ngọc Linh không đạt chất lượng",
+  "title_en": "Nationwide recall of sub-standard Bach Ngoc Linh whitening cream batch",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi trên toàn quốc đối với lô kem dưỡng trắng da Bạch Ngọc Linh do không đạt chất lượng. Các cơ sở kinh doanh và người tiêu dùng được yêu cầu kiểm tra và ngưng sử dụng sản phẩm này.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall notice for a batch of Bach Ngoc Linh whitening cream due to poor quality. Business establishments and consumers are requested to check and stop using this product.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc sản phẩm kem dưỡng trắng da Bạch Ngọc Linh",
+   "Lý do: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Nationwide recall of Bach Ngoc Linh whitening cream",
+   "Reason: Sub-standard quality"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "a57d20fab9af",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajlNQmdpVlNLQjhKWXVCVkVZZVRmVTVGQmhiQ1NqcXo4ck1SSnpPR3Fna2wtV0ZXZkFoNG1mY1JWSHRnbTBKRnNYQUQ0OTAxaGxhWl9BbW1XS0NLUHlURkNwcWtlNVlDaDJ5ZXBqZEhPbmlMYVlhSy1iXzE4YkNHVG0tQ0RZcDFXUDViVTM2UmU0WE9hd0VYTG9R?oc=5",
+  "title": "Thu hồi 41 loại mỹ phẩm, trong đó có nhiều kem dưỡng da, chống nắng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thuonghieusanpham.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 loại mỹ phẩm gồm kem dưỡng da và chống nắng",
+  "title_en": "Recall of 41 cosmetic products including skin creams and sunscreens",
+  "summary_vi": "Cục Quản lý Dược tiến hành thu hồi tổng cộng 41 loại mỹ phẩm, trong đó có nhiều sản phẩm kem dưỡng da và kem chống nắng. Quyết định nhằm đảm bảo an toàn cho người tiêu dùng trên thị trường.",
+  "summary_en": "The Drug Administration of Vietnam has recalled a total of 41 cosmetic types, including various skin care and sunscreen products. The decision aims to ensure consumer safety in the market.",
+  "key_points_vi": [
+   "Thu hồi 41 loại mỹ phẩm",
+   "Bao gồm nhiều loại kem dưỡng da và chống nắng"
+  ],
+  "key_points_en": [
+   "Recall of 41 types of cosmetics",
+   "Includes various skin creams and sunscreens"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "8ba416699b1f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcmJFSDh3UGRYbHNLa2tEVGM0RU5IekdMWVNrZHFQNVVjbVc2bGxsOVlqUnladTNMcUIzemNuR1dKYnF2R2NWQVdqSHRMaXBDd0ZKZlVuRGpPR180ZmZ3WS1WazBqR1BCSmNtWmstR2EzSklnSTMzNGJoUHNGOVlYSDBMRWFqN0R5LVVpVzRWMkxSRjhkUnFQMjVobXF3WDVKMlBRYW9Wdzk3VkxSOFBOUFl1QVJvVndYNGdncVZWNC1xNWlINEJYYk4zaVRZY3hxVXFyejBhZ1JEUnlnUTNfcVQ5MGdIdw?oc=5",
+  "title": "Thu hồi, tiêu hủy trên toàn quốc 3 loại mỹ phẩm kem dưỡng trắng da, kem nám: Người đang sử dụng cần kiểm tra ngay",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://kenh14.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi và tiêu hủy toàn quốc 3 loại mỹ phẩm kem dưỡng trắng, kem nám",
+  "title_en": "Nationwide recall and destruction of 3 types of whitening and melasma creams",
+  "summary_vi": "Cục Quản lý Dược yêu cầu thu hồi và tiêu hủy trên toàn quốc 3 loại mỹ phẩm gồm kem dưỡng trắng da và kem trị nám. Người đang sử dụng được khuyến cáo kiểm tra ngay sản phẩm để tránh ảnh hưởng sức khỏe.",
+  "summary_en": "The Drug Administration of Vietnam requested a nationwide recall and destruction of 3 cosmetic products including whitening and melasma creams. Current users are advised to check their products immediately to avoid health impacts.",
+  "key_points_vi": [
+   "Thu hồi và tiêu hủy 3 loại mỹ phẩm kem dưỡng trắng, kem nám",
+   "Khuyến cáo người dùng kiểm tra sản phẩm đang sử dụng"
+  ],
+  "key_points_en": [
+   "Recall and destruction of 3 whitening and melasma cosmetic products",
+   "Recommendation for users to check current products"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "5a237d2fedae",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1BpbXozaFJVNWNuT2VhcWRsX1U0WWFXNVRwdkRCRUhqcG54eE1NY3p5aDNIb1JiTTFMRmNyZndzWW5zbW8xSkhiRWZoM0hUU1hHN2IzZjhMcXFGWG9aajE3ZWlRQlhWS0pGSk1YY2xHNkpHSzNaNGlQNkxlV2lURzFXZkRLUUZEc0JnTTVFckdpdVBMa2VQWjEtc0F0V1hQeFE?oc=5",
+  "title": "Kem nám Lena – IQ bị đình chỉ lưu hành, thu hồi trên toàn quốc",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://kienthuc.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành và thu hồi toàn quốc kem nám Lena – IQ",
+  "title_en": "Nationwide suspension and recall of Lena – IQ melasma cream",
+  "summary_vi": "Sản phẩm kem nám Lena – IQ vừa bị Cục Quản lý Dược ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc. Các cơ quan chức năng yêu cầu các đơn vị liên quan ngừng ngay việc phân phối sản phẩm này.",
+  "summary_en": "The Lena – IQ melasma cream product has been subjected to a nationwide circulation suspension and recall decision by the Drug Administration of Vietnam. Authorities requested relevant units to immediately stop distributing this product.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi toàn quốc kem nám Lena – IQ"
+  ],
+  "key_points_en": [
+   "Nationwide circulation suspension and recall of Lena – IQ melasma cream"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "755889088dc9",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNDZrOENRR2FBMUJiTVBtekNfalRWUzAxQUNqb08zMGo4LWtIc19lSDFPY09iV3Z5dDVfZ2xxV3dXdjBNRXVCVFpEakIzMWRrZzNwLS1DWXhxSVdfZ1M1YkM1emVDSjQ2dDdhaXYxWDJ4XzgxcFFta19rOFRUMElTblZmb0NXQQ?oc=5",
+  "title": "Người tiêu dùng cần cẩn trọng với mỹ phẩm kém chất lượng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://www.vietnam.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cảnh báo người tiêu dùng cẩn trọng với mỹ phẩm kém chất lượng",
+  "title_en": "Warning for consumers to be cautious of sub-standard cosmetics",
+  "summary_vi": "Cơ quan quản lý đưa ra khuyến cáo người tiêu dùng cần nâng cao cảnh giác và thận trọng khi lựa chọn, sử dụng các sản phẩm mỹ phẩm trên thị trường trước tình trạng nhiều sản phẩm kém chất lượng bị phát hiện.",
+  "summary_en": "Regulatory authorities issued a recommendation for consumers to increase vigilance and caution when selecting and using cosmetic products on the market amidst the discovery of multiple sub-standard products.",
+  "key_points_vi": [
+   "Khuyến cáo người tiêu dùng cẩn trọng với mỹ phẩm kém chất lượng"
+  ],
+  "key_points_en": [
+   "Warning consumers to be cautious of poor quality cosmetics"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "755889088dc9",
+  "is_primary": true
+ },
+ {
+  "id": "22d55482300f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmxMMW0zS1VHeVRlM2xKdVhncURLMGdHTG5ValREczhURXJPVEdLSF9xOUkwME5qa3hUeFhKcDFVSTJUZTdtZ2RsNUZvWWNpUDVETUlTSXEyM2xKazBFRjN5WTNULVowR1lGVWRQZ19yVGlNek9rV204QUFFRjBJdXU3VFV3MzFJeWhUZ1RuQlB0cnQ0Rm1YM2E5T2E4YnpXMEhVWHh2RVN2RUJnMU5wVWhvakxpc01tZG5aMg?oc=5",
+  "title": "Công ty TNHH TMDV Hoàng Giang bị phạt 140 triệu đồng trong lĩnh vực mỹ phẩm",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Xử phạt Công ty TNHH TMDV Hoàng Giang 140 triệu đồng trong lĩnh vực mỹ phẩm",
+  "title_en": "Hoang Giang Trading and Service Co., Ltd. fined 140 million VND in the cosmetics sector",
+  "summary_vi": "Công ty TNHH TMDV Hoàng Giang bị cơ quan chức năng xử phạt vi phạm hành chính số tiền 140 triệu đồng do vi phạm các quy định trong lĩnh vực mỹ phẩm.",
+  "summary_en": "Hoang Giang Trading and Service Co., Ltd. was penalized with an administrative fine of 140 million VND by authorities for violations in the cosmetics sector.",
+  "key_points_vi": [
+   "Xử phạt Công ty TNHH TMDV Hoàng Giang số tiền 140 triệu đồng",
+   "Vi phạm trong lĩnh vực quản lý mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Fined Hoang Giang Trading and Service Co., Ltd. 140 million VND",
+   "Violation in cosmetic management"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "58c134933395",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkVzcl94a1ZyWGtNclN5VXZlSnhZRUs3TkExczYxQ19IMXJSczktZzdGaGhYV1QxcVJrNXBGX2ZqNTU1OHNWeUZpSzN6TVBpWnU1N1F4bE90RGlrUzJhN05JMkRGQWVlNkZzbGpHcHVHVlJ2Zmk3ZlhjUExlQ2JoN1dZeEtUMFNhcGc0NUdlMWVTbk1fRTVzanZVNEFwZ0NBMU5mUkdlZVZoTEtqLU5pb2pHYjU1a3hpbDhWaXVQdGlvR2dYMkE?oc=5",
+  "title": "Bộ Y tế thu hồi toàn quốc 2 loại kem dưỡng trắng da, trị nám, người tiêu dùng cần chú ý",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://cafebiz.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Bộ Y tế thu hồi toàn quốc 2 loại kem dưỡng trắng da, trị nám",
+  "title_en": "Ministry of Health recalls nationwide 2 types of skin whitening and melasma creams",
+  "summary_vi": "Bộ Y tế ban hành quyết định thu hồi trên toàn quốc đối với 2 loại kem dưỡng trắng da và trị nám. Người tiêu dùng được khuyến cáo chú ý kiểm tra và ngưng sử dụng các sản phẩm này.",
+  "summary_en": "The Ministry of Health issued a nationwide recall decision for 2 types of skin whitening and melasma creams. Consumers are advised to pay attention, check, and stop using these products.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 2 loại kem dưỡng trắng da, trị nám"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 2 skin whitening and melasma creams"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "a0c508fcbc75",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMkhEM21lZFpwMFp3NTZnRUpRbzRIaTNnRXNfal8zcVVSUWVEbGtIWlJsRlJwamJoZDlMNnd2Zk1BbjBUaFA5a291WDFhTkI4eEtsYm9waEhxTW9DZXJHbGlJRnJyUWVmbWc3bVdDekkxSnkxWnlTQm1sU3lfMTEzSG84d08xT203c0N6Q1J2NFRLdE1kMFR1dUtleTdSV1IzWXk2UFRfcTFNUzJLTGpfZ3l5SjFqLUpGUzgzRHJBUlJSY25TRnltSnl3VlRJRWQtUUlEVjl5NTB4Ympj?oc=5",
+  "title": "Công ty TNHH TMDV Hoàng Giang bị phạt 140 triệu đồng, buộc thu hồi và tiêu hủy 2 sản phẩm mỹ phẩm",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Xử phạt, buộc thu hồi và tiêu hủy 2 sản phẩm mỹ phẩm của Công ty TNHH TMDV Hoàng Giang",
+  "title_en": "Penalty, mandatory recall and destruction of 2 cosmetic products from Hoang Giang Trading and Service Co., Ltd.",
+  "summary_vi": "Công ty TNHH TMDV Hoàng Giang ngoài việc bị phạt tiền 140 triệu đồng còn phải chịu hình phạt bổ sung là buộc thu hồi và tiêu hủy 2 sản phẩm mỹ phẩm vi phạm.",
+  "summary_en": "Besides a 140 million VND fine, Hoang Giang Trading and Service Co., Ltd. is subject to additional penalties requiring the recall and destruction of 2 violating cosmetic products.",
+  "key_points_vi": [
+   "Phạt tiền 140 triệu đồng đối với Công ty TNHH TMDV Hoàng Giang",
+   "Buộc thu hồi và tiêu hủy 2 sản phẩm mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Fined 140 million VND against Hoang Giang Trading and Service Co., Ltd.",
+   "Mandatory recall and destruction of 2 cosmetic products"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "5e8ae5840daf",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb004alN5N3RSWDRITHZZWU9ySC1yS1RLUGNmMTB5cjdGUzQ3T0pCMHlOa1V5OTNqQVE2MG56XzBMOEs2V2FRLVlrTk1YdTJkXzlkZjEtU2hnRDdhM2Jla0JBNXN6T0RHN0EydU40VXVzZWhVN29HeVVVQklHSFQ4Mzk2VFlmbnZRODNpanBQWE5tUTQtclFZMg?oc=5",
+  "title": "Thu hồi mỹ phẩm của Cosmetic Garden và Dược phẩm Trang Ly",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://suckhoecong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi mỹ phẩm do Cosmetic Garden và Dược phẩm Trang Ly phân phối/sản xuất",
+  "title_en": "Recall of cosmetics distributed/manufactured by Cosmetic Garden and Trang Ly Pharmaceutical",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi các sản phẩm mỹ phẩm liên quan đến Cosmetic Garden và Công ty Dược phẩm Trang Ly nhằm đảm bảo an toàn chất lượng sản phẩm trên thị trường.",
+  "summary_en": "The Drug Administration of Vietnam issued a notification to recall cosmetic products associated with Cosmetic Garden and Trang Ly Pharmaceutical Company to ensure product quality safety in the market.",
+  "key_points_vi": [
+   "Thu hồi mỹ phẩm của Cosmetic Garden và Dược phẩm Trang Ly"
+  ],
+  "key_points_en": [
+   "Recall of cosmetics from Cosmetic Garden and Trang Ly Pharmaceutical"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "84c0fecb33c8",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3BzdDJsMW40LUdLYlZhZ2RlZFQ3M2Q3cm9QS0U5R3ppM0JacjIzUmpiYWR1eUFwM2VIZmpFeEFLUURiTWZTRU84RE53eXZ6R3lqRjE0RTVnRHZZMjFqUTFDZnlqU2V2alBTc3FmWjBaVWtnNENXbFVVNm45UTdadWhLZXc0bVhYRnUyVkNmbXNfaEdOQi1XUW5ZdzctYmI3RzBISWxZbUdFMVJJ?oc=5",
+  "title": "Hai mặt nạ tóc sai thành phần, doanh nghiệp Hoàng Giang bị phạt",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Hai mặt nạ tóc sai thành phần, doanh nghiệp Hoàng Giang bị phạt",
+  "title_en": "Two Hair Mask Products with Incorrect Ingredients Result in Penalty for Hoang Giang Company",
+  "summary_vi": "Cục Quản lý Dược thông tin về việc Công ty Hoàng Giang bị phạt tiền và thu hồi hai sản phẩm mặt nạ tóc do vi phạm về thành phần sản phẩm.",
+  "summary_en": "The DAV reports that Hoang Giang Company was fined and two hair mask products were recalled due to ingredient violations.",
+  "key_points_vi": [
+   "Công ty Hoàng Giang bị xử phạt vi phạm hành chính",
+   "Thu hồi hai sản phẩm mặt nạ tóc do sai thành phần"
+  ],
+  "key_points_en": [
+   "Hoang Giang Company received an administrative fine",
+   "Two hair mask products recalled due to incorrect ingredients"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "589bb082f35c",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFZXeXJpUlpyOHVISFlqY1ZlVmFPRHh2X082Vlh0ZlpETmY5MDJObFhURmlrWXR3c2NES0J1WmFhRmFpN1BsWHpyTHV2VXEwQjlkV3BaUEJYYmNFM25YMW9sUmJwRGw5LWs4SS1JZlk2c2tIcTF1ai1UVTQ1elJMbndKSkoxMmduQmtVVV9lRGFrYjdySFh0WW1wck5VQlJYNUw4eDBPZ0stXzdTQVhVQ1dB?oc=5",
+  "title": "Công ty Hoàng Giang bị phạt 140 triệu đồng, thu hồi hai sản phẩm mỹ phẩm",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://kienthuc.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Công ty Hoàng Giang bị phạt 140 triệu đồng, thu hồi hai sản phẩm mỹ phẩm",
+  "title_en": "Hoang Giang Company Fined 140 Million VND and Two Cosmetic Products Recalled",
+  "summary_vi": "Công ty Hoàng Giang bị xử phạt 140 triệu đồng và buộc thu hồi hai sản phẩm mỹ phẩm do vi phạm quy định về thành phần.",
+  "summary_en": "Hoang Giang Company was fined 140 million VND and forced to recall two cosmetic products due to violations of ingredient regulations.",
+  "key_points_vi": [
+   "Mức phạt tiền: 140 triệu đồng",
+   "Thu hồi hai sản phẩm mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Fine amount: 140 million VND",
+   "Recall of two cosmetic products"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
+ },
+ {
+  "id": "87dc099cae17",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUw4YnYyUFlBT2ZlcGQwNnh3RGNkLXhLODAyUklYWGgxc3VmRWR3UmhONU1KOURrbkV4N1JfUE00NGhyVUxKTmQ4dkhrY3FTdnN4V05fTjBad0l3MXE3dHY4Z2RRbFZrM09ncHlWRGpnMXBaWWJJZ2dCanVsbnM0WFB0WVh4ZDROTThMSjQ3dmJ4TURUM2prTEI3VXU1TlBOYmJz?oc=5",
+  "title": "Nhà thuốc phải trực 24/24 dịp Tết, xử lý nghiêm thuốc giả",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Nhà thuốc phải trực 24/24 dịp Tết, xử lý nghiêm thuốc giả",
+  "title_en": "Pharmacies Must Remain Open 24/7 During Tet Holiday, Strict Action Against Counterfeit Drugs",
+  "summary_vi": "Cục Quản lý Dược yêu cầu các nhà thuốc duy trì trực 24/24 trong dịp Tết và tăng cường kiểm tra, xử lý nghiêm các trường hợp buôn bán thuốc giả.",
+  "summary_en": "The DAV requires pharmacies to operate 24/7 during the Tet holiday and intensify inspections to strictly handle counterfeit drug trading.",
+  "key_points_vi": [
+   "Nhà thuốc duy trì trực 24/24 giờ",
+   "Xử lý nghiêm các hành vi buôn bán thuốc giả"
+  ],
+  "key_points_en": [
+   "Pharmacies to maintain 24/7 operation",
+   "Strict action against counterfeit drug trading"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "87dc099cae17",
+  "is_primary": true
+ },
+ {
+  "id": "933db91476e5",
+  "source_id": "pmda-whats-new",
+  "agency": "PMDA",
+  "source_name": "PMDA What's New (English)",
+  "first_seen": "2026-12-24T00:49:10+00:00",
+  "url": "https://www.pmda.go.jp/english/safety/info-services/ctp/0006.html",
+  "title": "PMDA Risk Communication: Onasemnogene abeparvovec etc. posted",
+  "published": "2026-12-23",
+  "excerpt": "",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "PMDA thông báo rủi ro: Onasemnogene abeparvovec và các sản phẩm khác",
+  "title_en": "PMDA Risk Communication: Onasemnogene abeparvovec and Other Products",
+  "summary_vi": "PMDA đăng tải thông tin rủi ro liên quan đến các sản phẩm liệu pháp gen và tế bào gồm Onasemnogene abeparvovec, Delandistrogene moxeparvovec và Voretigene neparvovec về nguy cơ phát triển khối u liên quan đến việc tích hợp DNA vector virus adeno vào bộ gen tế bào chủ.",
+  "summary_en": "PMDA posted risk information regarding cell and gene therapy products including Onasemnogene abeparvovec, Delandistrogene moxeparvovec, and Voretigene neparvovec concerning tumor development associated with the integration of adeno-associated viral vector DNA into the host genome.",
+  "key_points_vi": [
+   "Hoạt chất rà soát: Onasemnogene abeparvovec, Delandistrogene moxeparvovec, Voretigene neparvovec",
+   "Nguy cơ: Phát triển khối u do tích hợp DNA vector vào bộ gen chủ"
+  ],
+  "key_points_en": [
+   "Active ingredients under review: Onasemnogene abeparvovec, Delandistrogene moxeparvovec, Voretigene neparvovec",
+   "Risk: Tumor development associated with viral vector DNA integration"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Dược phẩm và Thiết bị Y tế Nhật Bản (PMDA) cùng Bộ Y tế, Lao động và Phúc lợi Nhật Bản (MHLW) thường xuyên theo dõi và đánh giá các tín hiệu an toàn đối với các sản phẩm y học tái tạo và liệu pháp tiên tiến sau lưu hành. Thông tin rủi ro này được đưa ra dựa trên sự tích lũy các báo cáo về lỗi/khiếm khuyết hoặc báo cáo biến cố bất lợi, cũng như dữ liệu từ chương trình Cảnh giác Dược giai đoạn đầu sau lưu hành (EPPV). Động thái này nhằm thông báo trước về các rủi ro đang trong quá trình đánh giá trước khi có quyết định chính thức về việc cập nhật nhãn thuốc.",
+   "background_en": "The Pharmaceuticals and Medical Devices Agency (PMDA) and the Ministry of Health, Labour and Welfare (MHLW) of Japan routinely review and communicate emerging safety signals for regenerative medical products based on post-marketing surveillance. This risk communication is initiated upon the accumulation of adverse event reports, product defect reports, or findings from the Early Post-marketing Phase Vigilance (EPPV). It serves as an early notice that specific risks are under evaluation before regulatory actions, such as label updates, are finalized.",
+   "details_vi": [
+    "Vào ngày 23/12/2026, PMDA đã đăng tải thông tin rủi ro đang trong quá trình đánh giá đối với ba sản phẩm liệu pháp gen sử dụng vector virus liên kết adeno (AAV), bao gồm Onasemnogene abeparvovec, Delandistrogene moxeparvovec và Voretigene neparvovec.",
+    "Rủi ro an toàn cụ thể đang được PMDA và MHLW thẩm định là nguy cơ phát triển khối u (tumor development) liên quan đến việc tích hợp DNA của vector virus liên kết adeno (AAV vector DNA) vào bộ gen của tế bào chủ.",
+    "Tín hiệu an toàn này được xác định thông qua việc tích lũy các báo cáo về biến cố bất lợi hoặc các báo cáo trong khuôn khổ chương trình Giám sát Dược phẩm Giai đoạn đầu Sau lưu hành (Early Post-marketing Phase Vigilance - EPPV).",
+    "PMDA lưu ý rằng sau khi quá trình đánh giá hoàn tất, các biện pháp can thiệp an toàn có thể được áp dụng, bao gồm khả năng sửa đổi mục 'Thận trọng' (PRECAUTIONS) trong tờ hướng dẫn sử dụng sản phẩm.",
+    "Khi quá trình đánh giá kết thúc, thông tin trong danh mục theo dõi sẽ được gỡ bỏ và kết quả điều tra chính thức cùng các khuyến cáo chỉnh sửa nhãn sẽ được công bố trên chuyên trang 'Revisions of PRECAUTIONS' của PMDA."
+   ],
+   "details_en": [
+    "On December 23, 2026, the PMDA published an ongoing risk evaluation regarding three adeno-associated viral (AAV) vector-based gene therapy products: Onasemnogene abeparvovec, Delandistrogene moxeparvovec, and Voretigene neparvovec.",
+    "The specific safety risk under investigation by PMDA and MHLW is tumor development associated with the integration of adeno-associated viral vector DNA into the host genome.",
+    "The risk signal was identified through the accumulation of adverse event or product defect reports, or data from Early Post-marketing Phase Vigilance (EPPV).",
+    "PMDA stated that safety measures, such as revisions to the 'PRECAUTIONS' section of electronic package inserts, might be implemented once the ongoing evaluation concludes.",
+    "Upon completion of the evaluation, the listing will be removed from this ongoing monitoring page, and the final investigation results along with required package insert revisions will be published on the PMDA's dedicated 'Revisions of PRECAUTIONS' webpage."
+   ],
+   "affected_vi": "Các đơn vị đăng ký lưu hành, cơ sở y tế và bệnh nhân đang điều trị bằng các sản phẩm liệu pháp gen sử dụng vector AAV (cụ thể gồm Onasemnogene abeparvovec, Delandistrogene moxeparvovec, Voretigene neparvovec).",
+   "affected_en": "Marketing authorization holders, healthcare providers, and patients receiving treatment with AAV-vector gene therapy products (specifically Onasemnogene abeparvovec, Delandistrogene moxeparvovec, and Voretigene neparvovec).",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "event_vi": "PMDA đăng tải thông tin rủi ro đang trong quá trình đánh giá đối với Onasemnogene abeparvovec, Delandistrogene moxeparvovec và Voretigene neparvovec liên quan đến nguy cơ phát triển khối u do tích hợp vector DNA.",
+     "event_en": "PMDA posted ongoing risk evaluation information for Onasemnogene abeparvovec, Delandistrogene moxeparvovec, and Voretigene neparvovec concerning the risk of tumor development associated with AAV vector DNA integration."
+    }
+   ],
+   "implications_vi": [
+    "Các bộ phận Đăng ký thuốc và Cảnh giác Dược (PV) quản lý các liệu pháp gen AAV cần chủ động rà soát dữ liệu an toàn nội bộ và theo dõi sát sao kết luận điều tra tiếp theo từ PMDA cũng như các cơ quan quản lý tham chiếu khác (như FDA, EMA).",
+    "Cần chuẩn bị phương án cập nhật hồ sơ đăng ký (mục Cảnh báo và Thận trọng trong Tờ hướng dẫn sử dụng / SmPC) trong trường hợp PMDA hoặc các cơ quan quản lý nghiêm ngặt (SRA) chính thức ra quyết định sửa đổi nhãn.",
+    "Bộ phận PV tại Việt Nam cần lưu ý giám sát chặt chẽ các báo cáo biến cố liên quan đến tân sinh/khối u ác tính hoặc lành tính trên các bệnh nhân đã tiếp nhận các liệu pháp gen này."
+   ],
+   "implications_en": [
+    "Regulatory affairs and pharmacovigilance teams managing AAV-based gene therapy products should review internal safety databases and monitor forthcoming conclusions from PMDA and other reference authorities (e.g., US FDA, EMA).",
+    "Holders should anticipate potential safety label updates (Warnings and Precautions in package inserts/SmPCs) if strict regulatory authorities mandate label revisions upon concluding their reviews.",
+    "Pharmacovigilance personnel should maintain close surveillance on adverse event reports concerning benign or malignant neoplasms in patients treated with these vector-based therapies."
+   ],
+   "source_excerpt": "æ¥æ¬èªãã¼ã¸ã¯ãã¡ã This webpage provides regenerative medical products risk information which has come under review by the PMDA and MHLW. Information provided here is as follows: Risk information suggested by a certain amount of accumulated information of defect or adverse event reports or Early Post-marketing Phase Vigilance (EPPV) Safety measures such as revision of PRECAUTIONS in the package insert of the product might be taken after the ongoing review. Note) When evaluations are completed, the information in the table below will be deleted. You will find the results of evaluation on the Revisions of PRECAUTIONS webpage. (Reference) Notice Concerning \"Standard Workflow for Consideration of Safety Measures Such as Revision of Electronic Drug Product Package Inserts\" [110 KB] Risk information for which some safety measures might be taken Date Nonproprietary Name Risk Information of Ongoing Evaluation Related Information Investigation Results December 23, 2026 Onasemnogene abeparvovec Delandistrogene moxeparvovec Voretigene neparvovec Tumor development associated with integration of adeno-associated viral vector DNA into the host genome ï¼ ï¼"
+  },
+  "cluster_id": "933db91476e5",
+  "is_primary": true
+ },
+ {
+  "id": "c48c20f58bc4",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-24T00:48:58+00:00",
+  "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
+  "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+  "published": "2026-12-23",
+  "excerpt": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM).",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Văn bản này được ban hành bởi Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA nhằm cập nhật các tiêu chuẩn an toàn trong việc thu gom máu và các thành phần máu. Tài liệu này nhằm giảm thiểu rủi ro lây truyền bệnh sốt rét (TTM) dựa trên tiến bộ khoa học và các phương pháp xét nghiệm sàng lọc mới. Bản hướng dẫn này chính thức hóa bản dự thảo ban hành vào tháng 01/2025 và thay thế hoàn toàn phiên bản cũ ban hành tháng 12/2022.",
+   "background_en": "This document was issued by the Center for Biologics Evaluation and Research (CBER) at the FDA to update safety standards for the collection of blood and blood components. It aims to reduce the risk of transfusion-transmitted malaria (TTM) based on scientific advancements and new screening testing methods. This guidance finalizes the draft guidance issued in January 2025 and fully supersedes the previous version dated December 2022.",
+   "details_vi": [
+    "Văn bản cung cấp các khuyến nghị cập nhật dành cho các cơ sở thu gom máu và thành phần máu nhằm giảm thiểu rủi ro lây truyền bệnh sốt rét (TTM) qua đường truyền máu.",
+    "Cung cấp hướng dẫn cụ thể về các quy trình bao gồm sàng lọc người hiến máu, xét nghiệm đơn vị hiến tặng, hoãn hiến máu và quản lý sản phẩm.",
+    "Khuyến nghị các cơ sở thực hiện xét nghiệm sàng lọc bằng xét nghiệm khuếch đại axit nucleic (NAT) đã được FDA cấp phép đối với Plasmodium species (spp.) - tác nhân gây bệnh sốt rét.",
+    "Phạm vi áp dụng của hướng dẫn bao gồm việc thu gom Máu toàn phần và các thành phần máu.",
+    "Huyết tương nguyên liệu (Source Plasma) được loại trừ khỏi yêu cầu sàng lọc yếu tố nguy cơ sốt rét và xét nghiệm Plasmodium spp. dựa trên quy định tại 21 CFR 630.15(b)(8).",
+    "Lý do loại trừ Huyết tương nguyên liệu là vì loại sản phẩm này trải qua các bước sản xuất tiếp theo có khả năng loại bỏ hoặc bất hoạt mầm bệnh Plasmodia spp. một cách hiệu quả, và các chế phẩm huyết tương sản xuất từ nguồn này chưa ghi nhận ca lây truyền sốt rét nào.",
+    "Văn bản này đánh dấu việc kết thúc giai đoạn dự thảo từ tháng 01/2025 và chính thức thay thế cho hướng dẫn ban hành tháng 12/2022.",
+    "Các bên liên quan có thể tiếp tục gửi ý kiến đóng góp trực tuyến hoặc bằng văn bản đến Dockets Management của FDA theo quy định tại 21 CFR 10.115(g)(5), với số Docket FDA-2000-D-0187."
+   ],
+   "details_en": [
+    "The document provides revised recommendations for blood establishments that collect blood and blood components to reduce the risk of transfusion-transmitted malaria (TTM).",
+    "It offers specific guidance on procedures including donor screening, donation testing, donor deferral, and product management.",
+    "It recommends testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species (spp.), the causative agent of malaria.",
+    "The recommendations apply to the collection of Whole Blood and blood components.",
+    "Source Plasma is excluded from the requirement to screen donors for malaria risk factors and test donations for Plasmodium spp., pursuant to 21 CFR 630.15(b)(8).",
+    "Source Plasma is exempted because it undergoes further manufacturing steps that effectively remove or inactivate Plasmodia spp., and licensed plasma derivatives manufactured from it have not transmitted malaria.",
+    "This guidance finalizes the draft guidance of the same title dated January 2025 and supersedes the guidance dated December 2022.",
+    "Stakeholders may submit online or written comments to the FDA Dockets Management at any time under 21 CFR 10.115(g)(5), referencing Docket Number FDA-2000-D-0187."
+   ],
+   "affected_vi": "Các cơ sở thu gom máu và thành phần máu, nhà sản xuất huyết tương nguyên liệu, các tổ chức quản lý liên quan đến chế phẩm sinh học và máu tại Hoa Kỳ.",
+   "affected_en": "Blood and blood component establishments, Source Plasma manufacturers, and relevant biological product regulatory entities in the United States.",
+   "timeline": [
+    {
+     "date": "2022-12",
+     "event_vi": "FDA ban hành phiên bản hướng dẫn trước đó về giảm thiểu rủi ro lây truyền bệnh sốt rét qua đường truyền máu.",
+     "event_en": "FDA issued the previous guidance document on reducing the risk of transfusion-transmitted malaria."
+    },
+    {
+     "date": "2025-01",
+     "event_vi": "FDA phát hành bản dự thảo hướng dẫn cùng tên để lấy ý kiến đóng góp.",
+     "event_en": "FDA issued the draft guidance of the same title for public comments."
+    },
+    {
+     "date": "2026-12-23",
+     "event_vi": "FDA chính thức ban hành văn bản hướng dẫn hoàn chỉnh (Final guidance), thay thế bản tháng 12/2022.",
+     "event_en": "FDA issued the final guidance document, superseding the December 2022 version."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp và cơ sở liên quan đến việc thu gom máu, huyết tương hoặc sản xuất chế phẩm sinh học từ máu tại Mỹ cần rà soát lại quy trình sàng lọc và xét nghiệm NAT đối với Plasmodium spp.",
+    "Lưu ý ngoại lệ đối với Huyết tương nguyên liệu (Source Plasma) để tối ưu hóa quy trình kiểm tra và tuân thủ đúng các yêu cầu pháp lý theo 21 CFR.",
+    "Theo dõi các bản cập nhật quy định tương tự từ cơ quan quản lý dược phẩm và sinh học (như CBER/FDA) đối với các sản phẩm máu và sinh phẩm."
+   ],
+   "implications_en": [
+    "Entities involved in collecting blood, plasma, or manufacturing blood-derived biologics in the US should review their screening procedures and NAT testing protocols for Plasmodium spp.",
+    "Note the specific exemption for Source Plasma to optimize testing workflows and ensure compliance with 21 CFR regulations.",
+    "Monitor for similar regulatory updates from regulatory authorities (such as CBER/FDA) regarding blood and biological products."
+   ],
+   "source_excerpt": "Docket Number: FDA-2000-D-0187 Issued by: Guidance Issuing Office Center for Biologics Evaluation and Research This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Specifically, this guidance provides recommendations for donor screening, donation testing, donor deferral, and product management to reduce the risk of TTM. We recommend testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species ( spp .), the causative agent of malaria. The recommendations contained in this guidance apply to the collection of Whole Blood and blood components, except Source Plasma. We do not require blood establishments to screen Source Plasma donors for malaria risk factors (see 21 CFR 630.15(b)(8)). Similarly, we do not recommend testing Source Plasma donations for Plasmodium spp . Source Plasma undergoes further manufacturing steps to effectively remove or inactivate pathogens such as Plasmodia spp . Licensed plasma derivatives manufactured from Source Plasma have not transmitted malaria. This guidance finalizes the draft guidance of the same title dated January 2025 and supersedes the guidance titled “Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria,” dated December 2022. Submit Comments Submit Comments Online You can submit online or written comments on any guidance at any time (see 21 CFR 10.115(g)(5)) If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2000-D-0187 . Questions? Contact Point Center for Biologics Evaluation and Research (CBER) Food and Drug Administration 10903 New Hampshire Ave Bldg. 71, Rm. 3103 Silver Spring, MD 20993-0002 industry.biologics@fda.hhs.gov (800) 835-4709 (240) 402-8010"
+  },
+  "title_vi": "Khuyến nghị nhằm giảm thiểu rủi ro lây truyền bệnh sốt rét qua đường truyền máu",
+  "title_en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+  "summary_vi": "Văn bản hướng dẫn này cung cấp các khuyến nghị sửa đổi của FDA dành cho các cơ sở thu gom máu và thành phần máu nhằm giảm thiểu rủi ro lây truyền bệnh sốt rét qua đường truyền máu (TTM). Tài liệu đưa ra các hướng dẫn cụ thể về sàng lọc người hiến máu, xét nghiệm đơn vị máu, hoãn hiến máu và quản lý sản phẩm. Khuyến nghị bao gồm việc sử dụng xét nghiệm khuếch đại axit nucleic (NAT) đã được FDA cấp phép để sàng lọc Plasmodium spp. cho các sản phẩm Máu toàn phần và thành phần máu. Quy định này không áp dụng cho Huyết tương nguyên liệu (Source Plasma) do sản phẩm này trải qua các bước sản xuất tiếp theo nhằm loại bỏ hoặc bất hoạt mầm bệnh. Văn bản này chính thức hóa bản dự thảo cùng tên phát hành tháng 01/2025 và thay thế hướng dẫn tháng 12/2022.",
+  "summary_en": "This guidance document provides FDA's revised recommendations to blood establishments that collect blood and blood components to reduce the risk of transfusion-transmitted malaria (TTM). The document outlines specific guidance on donor screening, donation testing, donor deferral, and product management. Recommendations include testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium spp. for Whole Blood and blood components. These recommendations do not apply to Source Plasma as it undergoes further manufacturing steps to remove or inactivate pathogens. This guidance finalizes the draft guidance of the same title issued in January 2025 and supersedes the guidance dated December 2022.",
+  "key_points_vi": [
+   "Cung cấp các khuyến nghị sửa đổi cho các cơ sở thu gom máu và thành phần máu nhằm giảm rủi ro lây truyền bệnh sốt rét (TTM).",
+   "Đưa ra các hướng dẫn cụ thể về sàng lọc người hiến máu, xét nghiệm đơn vị hiến tặng, hoãn hiến máu và quản lý sản phẩm.",
+   "Khuyến nghị sử dụng xét nghiệm NAT (nucleic acid test) đã được FDA cấp phép để sàng lọc Plasmodium species (spp.) đối với các mẫu hiến tặng.",
+   "Phạm vi áp dụng bao gồm Máu toàn phần và các thành phần máu, ngoại trừ Huyết tương nguyên liệu (Source Plasma).",
+   "Không yêu cầu sàng lọc yếu tố nguy cơ sốt rét hoặc xét nghiệm Plasmodium spp. đối với người hiến Huyết tương nguyên liệu theo 21 CFR 630.15(b)(8).",
+   "Huyết tương nguyên liệu được miễn trừ do trải qua các bước sản xuất tiếp theo giúp loại bỏ hoặc bất hoạt mầm bệnh hiệu quả.",
+   "Văn bản chính thức này thay thế cho bản hướng dẫn tháng 12/2022 và bản dự thảo phát hành tháng 01/2025.",
+   "Các bên liên quan có thể nộp ý kiến đóng góp trực tuyến hoặc bằng văn bản tới Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) bất cứ lúc nào."
+  ],
+  "key_points_en": [
+   "Provides revised recommendations for blood establishments collecting blood and blood components to reduce transfusion-transmitted malaria (TTM) risk.",
+   "Outlines specific guidance regarding donor screening, donation testing, donor deferral, and product management.",
+   "Recommends testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species (spp.).",
+   "Applies to the collection of Whole Blood and blood components, except Source Plasma.",
+   "Does not require screening Source Plasma donors for malaria risk factors or testing donations for Plasmodium spp. pursuant to 21 CFR 630.15(b)(8).",
+   "Source Plasma is exempted because it undergoes further manufacturing steps that effectively remove or inactivate pathogens.",
+   "This guidance finalizes the January 2025 draft guidance of the same title and supersedes the December 2022 guidance.",
+   "Stakeholders can submit online or written comments to the FDA at any time."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "detailed": true,
+  "cluster_id": "c48c20f58bc4",
+  "is_primary": true
+ },
+ {
+  "id": "ad917a1f7b08",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-24T00:48:58+00:00",
+  "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
+  "title": "Blood Guidances",
+  "published": "2026-12-23",
+  "excerpt": "This page contains a listing of Blood Guidances guidances.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Trang web này đóng vai trò là kho lưu trữ và danh mục tra cứu chính thức của FDA đối với toàn bộ các văn bản hướng dẫn và chính sách tuân thủ liên quan đến lĩnh vực máu và sản phẩm máu. Dữ liệu giúp các nhà quản lý, cơ sở thu gom máu và nhà sản xuất sinh phẩm dễ dàng tìm kiếm các tiêu chuẩn quy định hiện hành cũng như các dự thảo đang được lấy ý kiến.",
+   "background_en": "This webpage serves as the FDA's official repository and reference directory for all guidance documents and compliance policies related to blood and blood components. The data enables regulators, blood collection establishments, and biologic manufacturers to easily locate current regulatory standards as well as draft documents under review.",
+   "details_vi": [
+    "Trang web sắp xếp các tài liệu theo thứ tự thời gian giảm dần, cập nhật các hướng dẫn mới nhất đến tháng 12 năm 2026.",
+    "Các hướng dẫn mới nổi bật bao gồm dự thảo đề xuất xét nghiệm virus Human T-lymphotropic I và II cho các đơn vị máu hiến tặng (tháng 12/2026).",
+    "Bao gồm các khuyến nghị nhằm giảm thiểu rủi ro lây truyền virus viêm gan B qua truyền máu (tháng 11/2026).",
+    "Cung cấp các chính sách tuân thủ liên quan đến yêu cầu đủ điều kiện của người hiến máu về huyết áp, mạch và quy định giữ cách ly huyết tương nguyên liệu (tháng 10/2026).",
+    "Đưa ra các hướng dẫn về phát triển hệ thống thu gom, xử lý và bảo quản máu bằng phương pháp Buffy Coat (tháng 9/2026).",
+    "Liệt kê các quy định đánh giá người hiến máu, hoãn hiến và quản lý sản phẩm máu đối với dịch bệnh Ebola (tháng 6/2026) và bệnh sốt rét (tháng 1/2025).",
+    "Lưu trữ các văn bản hướng dẫn giai đoạn trước như quy định về COVID-19 convalescent plasma, nhãn mác thùng chứa máu, và thẩm định hệ thống máy tính.",
+    "Hệ thống cũng cung cấp thông tin liên hệ và hướng dẫn tìm kiếm tiêu đề trong trường hợp liên kết tài liệu gặp sự cố kỹ thuật."
+   ],
+   "details_en": [
+    "The webpage organizes documents in reverse chronological order, updating the latest guidances through December 2026.",
+    "Key new guidances include the draft recommendation for testing blood donations for Human T-lymphotropic Viruses I and II (December 2026).",
+    "Includes recommendations to reduce the risk of transfusion-transmitted Hepatitis B virus (November 2026).",
+    "Provides compliance policies regarding blood pressure and pulse donor eligibility requirements and source plasma quarantine hold requirements (October 2026).",
+    "Outlines recommendations for developing blood collection, processing, and storage systems using the Buffy Coat method (September 2026).",
+    "Lists rules for blood donor eligibility assessment, deferral, and product management in response to Ebola virus (June 2026) and malaria (January 2025).",
+    "Archives historical guidance documents covering COVID-19 convalescent plasma, blood container labels, and computer system validation.",
+    "The platform also offers contact information and title search instructions in case document links experience technical issues."
+   ],
+   "affected_vi": "Các cơ sở thu gom máu, ngân hàng máu, các nhà sản xuất chế phẩm từ máu, huyết tương nguyên liệu và doanh nghiệp sinh phẩm chịu sự quản lý của FDA.",
+   "affected_en": "Blood collection establishments, blood banks, manufacturers of blood and blood components, source plasma producers, and biologic enterprises regulated by the FDA.",
+   "timeline": [
+    {
+     "date": "2026-12",
+     "event_vi": "Ban hành dự thảo hướng dẫn xét nghiệm virus Human T-lymphotropic I và II cho máu hiến tặng",
+     "event_en": "Issuance of draft guidance on testing blood donations for Human T-lymphotropic Viruses I and II"
+    },
+    {
+     "date": "2026-11",
+     "event_vi": "Cập nhật khuyến nghị giảm rủi ro truyền nhiễm virus viêm gan B qua truyền máu",
+     "event_en": "Update on recommendations for reducing transfusion-transmitted Hepatitis B virus risk"
+    },
+    {
+     "date": "2026-10",
+     "event_vi": "Cập nhật chính sách tuân thủ về huyết áp, mạch và điều kiện hiến huyết tương nguyên liệu",
+     "event_en": "Update on compliance policy for blood pressure, pulse, and source plasma donation suitability"
+    },
+    {
+     "date": "2026-09",
+     "event_vi": "Ban hành hướng dẫn phương pháp Buffy Coat trong sản xuất thành phần máu",
+     "event_en": "Issuance of guidance on the Buffy Coat method for blood component manufacturing"
+    },
+    {
+     "date": "2026-06",
+     "event_vi": "Cập nhật hướng dẫn ứng phó virus Ebola đối với người hiến máu",
+     "event_en": "Update on blood donor eligibility recommendations in response to Ebola virus"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất và xuất khẩu sản phẩm sinh phẩm, chế phẩm máu sang thị trường Mỹ cần theo dõi sát sao danh mục này để cập nhật kịp thời các yêu cầu kiểm tra mầm bệnh mới nhất.",
+    "Cơ quan quản lý và nhà sản xuất trong nước có thể tham khảo cấu trúc phân loại tài liệu hướng dẫn của FDA để hoàn thiện hệ thống văn bản quy phạm pháp luật và tiêu chuẩn chất lượng máu.",
+    "Cần thường xuyên kiểm tra các liên kết tài liệu trực tuyến của FDA vì cơ quan này thường xuyên cập nhật, thay thế các bản dự thảo thành bản chính thức."
+   ],
+   "implications_en": [
+    "Enterprises manufacturing and exporting biological products and blood derivatives to the US market should closely monitor this directory to update the latest pathogen testing requirements.",
+    "Domestic regulatory authorities and manufacturers can reference FDA's guidance classification structure to improve local regulatory frameworks and blood quality standards.",
+    "Regularly verify online document links from the agency as draft guidelines are frequently updated and finalized over time."
+   ],
+   "source_excerpt": "Image Should you find a link that does not work within any Guidance document, Rule or other document posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Blood Guidances By Year Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry 12/2026 Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus 11/2026 Blood Pressure and Pulse Donor Eligibility Requirements – Compliance Policy 10/2026 Compliance Policy Regarding Blood and Blood Component Donation Suitability, Donor Eligibility and Source Plasma Quarantine Hold Requirements 10/2026 Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry 9/2026 Recommendations for Assessment of Blood Donor Eligibility, Donor Deferral and Blood Product Management in Response to Ebola Virus; Guidance for Industry 6/2026 Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria; Draft Guidance for Industry 1/2025 2024 to 2021 An Acceptable Circular of Information for the Use of Human Blood and Blood Components; Guidance for Industry 9/2024 Recommendations for Investigational and Licensed COVID-19 Convalescent Plasma; Guidance for Industry 7/2024 Blood Pressure and Pulse Donor Eligibility Requirements – Compliance Policy; Guidance for Industry 7/2024 Recognition and Use of a Standard for Uniform Blood and Blood Component Container Labels; Guidance for Industry 4/2024 Compliance Policy Regarding Blood and Blood Component Donation Suitability, Donor Eligibility and Source Plasma Quarantine Hold Requirements; Guidance for Industry 10/2023 Alternative Procedures for the Manufacture of Cold-Stored Platelets Intended for the Treatment of Active Bleeding when Conventional Platelets Are Not Available or Their Use Is Not Practical; Guidance for Industry 6/2023 Implementation of Acceptable Full-Length and Abbreviated Donor History Questionnaires and Accompanying Materials for Use in Screening Donors of Source Plasma; Guidance for Industry 6/2023 Implementation of Acceptable Full-Length and Abbreviated Donor History Questionnaires and Accompanying Materials for Use in Screening Donors of Blood and Blood Components; Guidance for Industry 5/2023 Recommendations for Evaluating Donor Eligibility Using Individual Risk-Based …"
+  },
+  "title_vi": "Danh mục Hướng dẫn về Máu của FDA",
+  "title_en": "FDA Blood Guidances List",
+  "summary_vi": "Trang web này cung cấp danh mục tổng hợp các văn bản hướng dẫn và chính sách tuân thủ của FDA liên quan đến máu, thành phần máu và huyết tương nguyên liệu (Source Plasma) qua các năm. Danh mục bao gồm các hướng dẫn chính thức và dự thảo đề cập đến việc sàng lọc người hiến máu, kiểm tra mầm bệnh, quản lý sản phẩm máu và các thủ tục sản xuất. Văn bản cập nhật các mốc tài liệu từ năm 1984 đến tháng 12 năm 2026 nhằm hỗ trợ các cơ sở huyết học và nhà sản xuất tuân thủ quy định quản lý sinh phẩm. Đây là nguồn tham khảo tra cứu tài liệu thường lệ cho các cơ quan quản lý và nhà sản xuất trong ngành. Trang web không quy định một hạn chót cụ thể chung mà liệt kê các thời hạn riêng lẻ theo từng văn bản.",
+  "summary_en": "This webpage provides a comprehensive listing of FDA guidance documents and compliance policies related to blood, blood components, and source plasma across multiple years. The directory includes final and draft guidances covering donor screening, pathogen testing, blood product management, and manufacturing procedures. It compiles documentation timelines from 1984 through December 2026 to assist blood establishments and manufacturers in complying with biologic regulations. This serves as a routine reference directory for regulatory authorities and industry stakeholders. The page does not specify a single general deadline but lists individual dates associated with each document.",
+  "key_points_vi": [
+   "Cung cấp danh mục toàn diện các hướng dẫn và chính sách tuân thủ của FDA về máu và sản phẩm máu từ năm 1984 đến năm 2026.",
+   "Bao gồm các dự thảo hướng dẫn mới nhất ban hành tháng 12/2026 về xét nghiệm virus Human T-lymphotropic loại I và II cho máu hiến tặng.",
+   "Liệt kê các hướng dẫn về giảm thiểu rủi ro truyền nhiễm virus viêm gan B (tháng 11/2026) và chính sách tuân thủ về huyết áp, mạch của người hiến tặng (tháng 10/2026).",
+   "Bao gồm quy định về phương pháp Buffy Coat trong sản xuất thành phần máu và các chính sách kiểm soát cách ly huyết tương nguyên liệu.",
+   "Cung cấp các hướng dẫn lịch sử và cập nhật liên quan đến sàng lọc virus Zika, COVID-19 convalescent plasma, và bệnh Creutzfeldt-Jakob.",
+   "Bao gồm các tiêu chuẩn về nhãn mác thùng chứa máu, thẩm định hệ thống máy tính cơ sở huyết học, và quy trình xử lý sản phẩm lạnh.",
+   "Cung cấp liên kết hỗ trợ tra cứu tên tài liệu và kênh liên hệ FDA trong trường hợp đường dẫn bị lỗi."
+  ],
+  "key_points_en": [
+   "Provides a comprehensive list of FDA guidances and compliance policies regarding blood and blood products from 1984 to 2026.",
+   "Includes the latest draft guidance issued in December 2026 on testing blood donations for Human T-lymphotropic Viruses I and II.",
+   "Lists recommendations for reducing transfusion-transmitted Hepatitis B virus risks (November 2026) and donor blood pressure and pulse compliance policies (October 2026).",
+   "Includes guidance on the Buffy Coat method for blood component manufacturing and source plasma quarantine hold requirements.",
+   "Covers historical and updated guidances related to Zika virus screening, COVID-19 convalescent plasma, and Creutzfeldt-Jakob disease.",
+   "Contains standards for blood and blood component container labels, blood establishment computer system validation, and cold-stored product processing.",
+   "Provides document title search support and FDA contact channels in case of broken links."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "detailed": true,
+  "cluster_id": "ad917a1f7b08",
+  "is_primary": true
+ },
+ {
   "id": "e87eeefcaf88",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -3363,7 +4389,51 @@
   "deadline": "2027-02-22",
   "relevant": true,
   "cluster_id": "be6be4d1a4aa",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Phát triển thuốc cho trẻ em luôn đối mặt với nhiều rào cản lớn do quy mô quần thể bệnh nhi nhỏ và việc thu nhận bệnh nhân tham gia thử nghiệm lâm sàng gặp nhiều khó khăn. Để giải quyết các thách thức này, Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) cùng Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER) thuộc FDA đã công bố dự thảo hướng dẫn nhằm thúc đẩy việc áp dụng các phương pháp thống kê Bayes có thông tin trong các chương trình phát triển thuốc nhi khoa.",
+   "background_en": "Pediatric drug development frequently encounters major hurdles due to limited pediatric patient populations and recruitment challenges in clinical trials. To address these issues, FDA's Center for Drug Evaluation and Research (CDER) and Center for Biologics Evaluation and Research (CBER) issued a draft guidance to promote the use of informative Bayesian statistical methods in pediatric drug development programs.",
+   "details_vi": [
+    "Dự thảo văn bản cung cấp các khuyến nghị chính thức của FDA về việc sử dụng các phương pháp thống kê Bayes có thông tin (informative Bayesian methods) trong các chương trình phát triển thuốc cho bệnh nhi.",
+    "Trọng tâm của hướng dẫn tập trung vào việc tận dụng hợp lý các nguồn dữ liệu sẵn có từ quần thể tham chiếu (thông thường là người trưởng thành) thông qua tiếp cận Bayes để hỗ trợ ngoại suy dữ liệu nhi khoa (pediatric extrapolation).",
+    "Bằng cách kết hợp thông tin sẵn có liên quan đến tham số quan tâm như hiệu quả điều trị, phương pháp Bayes có thông tin giúp giảm đáng kể số lượng bệnh nhi cần thu nhận vào thử nghiệm lâm sàng, tạo điều kiện cho trẻ em tiếp cận thuốc điều trị kịp thời hơn.",
+    "Hướng dẫn đưa ra các khung nguyên tắc cụ thể cho việc xây dựng các phân phối tiên nghiệm (prior distributions hay 'priors'), thiết kế nghiên cứu lâm sàng với cỡ mẫu phù hợp và thiết lập các tiêu chí đánh giá thành công về mặt hiệu quả khi tích hợp dữ liệu bên ngoài.",
+    "Phương pháp tiếp cận này cũng được thiết kế để giải quyết những thách thức thực tế như cỡ mẫu bệnh nhân hạn chế hoặc việc sử dụng các tiêu chí đánh giá lâm sàng có liên quan nhưng khác biệt giữa quần thể trẻ em và quần thể tham chiếu."
+   ],
+   "details_en": [
+    "This guidance document provides the Agency's formal recommendations for implementing informative Bayesian statistical methods within pediatric drug development programs.",
+    "The guidance focuses on appropriately leveraging existing information from reference populations (typically adults) through Bayesian approaches to support pediatric extrapolation.",
+    "By incorporating prior data related to parameters of interest such as treatment effect, informative Bayesian methods help reduce the number of pediatric patients needed in clinical trials, facilitating earlier access to pediatric medicines.",
+    "The document outlines frameworks for constructing prior distributions ('priors'), designing clinical trials with appropriate sample sizes, and establishing efficacy success criteria when incorporating external data sources.",
+    "These methodologies specifically address practical drug development challenges, including small pediatric sample sizes and the use of related but distinct endpoints between pediatric and adult reference populations."
+   ],
+   "affected_vi": "Các đơn vị tài trợ nghiên cứu, doanh nghiệp dược phẩm và sinh phẩm phát triển thuốc cho bệnh nhi hoặc mở rộng chỉ định sang đối tượng trẻ em, cùng các tổ chức nghiên cứu lâm sàng (CRO).",
+   "affected_en": "Clinical trial sponsors, pharmaceutical and biopharmaceutical companies developing pediatric drugs or expanding indications to pediatric populations, and contract research organizations (CROs).",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "event_vi": "FDA phát hành dự thảo hướng dẫn về phương pháp thống kê Bayes có thông tin trong thử nghiệm lâm sàng nhi khoa (Docket No. FDA-2026-D-10265).",
+     "event_en": "FDA issues the draft guidance on Informative Bayesian Methods in Pediatric Clinical Trials (Docket No. FDA-2026-D-10265)."
+    },
+    {
+     "date": "2027-02-22",
+     "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp công khai từ các bên liên quan đối với dự thảo hướng dẫn.",
+     "event_en": "Deadline for submitting public comments and feedback on the draft guidance."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp có chương trình phát triển thuốc cho bệnh nhi nên đánh giá khả năng áp dụng phương pháp thống kê Bayes nhằm tối ưu hóa cỡ mẫu và đẩy nhanh tiến độ thử nghiệm.",
+    "Cần chuẩn bị kỹ dữ liệu lâm sàng từ người lớn (quần thể tham chiếu) để đảm bảo cơ sở khoa học vững chắc khi xây dựng phân phối tiên nghiệm (priors) theo khuyến nghị của FDA.",
+    "Theo dõi phiên bản hướng dẫn chính thức và các tiền lệ phê duyệt của FDA để vận dụng lập luận ngoại suy dữ liệu khi chuẩn bị hồ sơ lâm sàng nộp cho các cơ quan quản lý dược."
+   ],
+   "implications_en": [
+    "Sponsors with pediatric development programs should evaluate the feasibility of Bayesian approaches to optimize sample sizes and accelerate trial execution.",
+    "Adult clinical data packages should be thoroughly characterized to provide a robust scientific foundation for constructing prior distributions compliant with FDA expectations.",
+    "Regulatory teams should monitor the finalization of this guidance and related approval precedents to support clinical extrapolation strategies in global registration dossiers."
+   ],
+   "source_excerpt": "Submit Comments by 02/22/2027 Submit Comments Online Although you can comment on any guidance at any time (see 21 CFR 10.115(g)(5)), to ensure that the FDA considers your comment on a draft guidance before it begins work on the final version of the guidance, submit either online or written comments on the draft guidance before the close date. If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2026-D-10265 Docket Number: FDA-2026-D-10265 Issued by: Guidance Issuing Office Center for Drug Evaluation and Research Center for Biologics Evaluation and Research This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs. The guidance specifically focuses on how to appropriately leverage existing information from reference populations (typically adults) through Bayesian approaches to support pediatric extrapolation. Informative Bayesian methods for statistical inference incorporate existing information related to a parameter of interest (e.g., the treatment effect) and many pediatric programs can have opportunities to leverage existing information through pediatric extrapolation (see Section II, Background). In these settings, Bayesian methods can help reduce the number of pediatric patients enrolled in a trial, facilitating more timely access to pediatric medicines. Furthermore, Bayesian methods can address challenges in pediatric drug development (e.g., small patient populations and use of related but different endpoints between the pediatric and reference populations) by providing frameworks for constructing prior distributions (also referred to as “priors”), designing trials with appropriate sample sizes, and setting efficacy success criteria when incorporating external data sources into pediatric clinical trial analyses."
+  }
  },
  {
   "id": "bdc1be87bf46",
@@ -4465,6 +5535,40 @@
   },
   "cluster_id": "408a798546d4",
   "is_primary": true
+ },
+ {
+  "id": "e97e8b42912b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-24T00:49:11+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGhncUtvM3JMTHVobXhmVmlPWFNTTVFXb05malBMdXp2SFA1UVRGbmg2MHVodzFDZXZIOHNSaTlsUzNSXy0xRG1iYXNNZXkyZzdsanhZN09mam80WEJDUzZFN0ZyT3Y0Znh0WUcyc292dUhWaTdOREpDbDd2c3kzY3l2V1VLWDRlQmw2bWxyNllEd1ZJY0hCYTBmLXVyTE9pV2Q1MWVUOHB4OGFPTExPXw?oc=5",
+  "title": "Cục Quản lý Dược thu hồi hàng loạt mỹ phẩm do Công ty Gia Hỷ nhập khẩu, phân phối",
+  "published": "2026-12-18",
+  "excerpt": "Nguồn: https://vietbao.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược thu hồi hàng loạt mỹ phẩm do Công ty Gia Hỷ nhập khẩu, phân phối",
+  "title_en": "DAV Recalls Multiple Cosmetics Imported and Distributed by Gia Hy Company",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi hàng loạt sản phẩm mỹ phẩm do Công ty Gia Hỷ nhập khẩu và phân phối.",
+  "summary_en": "The DAV issued a notice recalling a series of cosmetic products imported and distributed by Gia Hy Company.",
+  "key_points_vi": [
+   "Đơn vị có sản phẩm bị thu hồi: Công ty Gia Hỷ",
+   "Sản phẩm liên quan: Các mặt hàng mỹ phẩm nhập khẩu, phân phối"
+  ],
+  "key_points_en": [
+   "Company with recalled products: Gia Hy Company",
+   "Related products: Imported and distributed cosmetics"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa9e07d450d5",
+  "is_primary": false
  },
  {
   "id": "2d1350c63639",
@@ -6055,7 +7159,59 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "3aba32cb3f1c",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Khung pháp lý quản lý thử nghiệm lâm sàng của US FDA đã không có sửa đổi lớn nào kể từ năm 1987 và không còn phản ánh đúng sự phát triển của hệ sinh thái nghiên cứu y sinh hiện đại. Để giải quyết các rào cản hành chính và rút ngắn thời gian đưa phương pháp điều trị mới đến người bệnh, chính quyền Hoa Kỳ đã triển khai sáng kiến Operation TrialBlazer cách đây 6 tháng. Động thái này nhằm hiện đại hóa toàn diện quy trình thử nghiệm lâm sàng từ giai đoạn đầu trên người (first-in-human) đến giai đoạn muộn.",
+   "background_en": "The US FDA's regulatory framework governing clinical trials has not undergone major revisions since 1987 and does not reflect modern clinical research ecosystems. To eliminate unnecessary administrative barriers and accelerate patient access to novel therapies, the US Administration launched Operation TrialBlazer six months prior. This effort aims to comprehensively modernize clinical research spanning from early first-in-human studies through late-stage drug development.",
+   "details_vi": [
+    "FDA đã công bố đề xuất cải tổ toàn diện khung pháp lý thử nghiệm lâm sàng lần đầu tiên sau gần 40 năm, nhằm giảm thiểu gánh nặng hành chính và xác định rõ hơn trách nhiệm của nhà tài trợ nghiên cứu (sponsor) và nghiên cứu viên.",
+    "Quy tắc đề xuất yêu cầu các nhà tài trợ phải thực hiện các hoạt động quản lý chất lượng để nhận diện và giảm thiểu rủi ro, tương xứng với mức độ tác động tiềm tàng đến quyền lợi, sự an toàn của người tham gia và độ tin cậy của kết quả nghiên cứu.",
+    "Đề xuất làm rõ trách nhiệm giám sát nhằm giảm thiểu sự thiếu chắc chắn trong phân bổ trách nhiệm khi áp dụng các thiết kế thử nghiệm lâm sàng mới.",
+    "Cơ quan này cập nhật các yêu cầu nhằm phản ánh thực tế vận hành hiện đại, cho phép áp dụng các thiết kế nghiên cứu cải tiến, công nghệ y tế số (DHT) và các nguồn dữ liệu mới, đảm bảo tính toàn vẹn và độ tin cậy của dữ liệu phục vụ quyết định phê duyệt.",
+    "Quy tắc mới sẽ loại bỏ một số yêu cầu về thủ tục giấy tờ, tinh gọn các thông tin phải nộp cho FDA và đồng bộ hóa các quy định của Hoa Kỳ với các tiêu chuẩn quốc tế trong các hướng dẫn hài hòa.",
+    "Đồng thời, FDA đã lựa chọn 9 cặp Nhà tài trợ và Viện nghiên cứu đủ điều kiện (QRI) tham gia Chương trình Thí điểm IND rút gọn (Expedited IND Pilot Program) thuộc khuôn khổ Operation TrialBlazer.",
+    "Chương trình thí điểm nhận được hơn 100 hồ sơ đăng ký, hướng đến mục tiêu rút ngắn thời gian từ khi xác định hoạt chất đến khi khởi động thử nghiệm first-in-human thông qua việc kết hợp các nhà tài trợ với các viện nghiên cứu có chuyên môn sâu về phi lâm sàng, CMC và lâm sàng.",
+    "Các cặp được lựa chọn đại diện cho nhiều lĩnh vực điều trị như ung thư, bệnh hiếm và bệnh mạn tính, bao gồm đa dạng các dạng thuốc từ phân tử nhỏ đến liệu pháp tế bào và gen.",
+    "FDA tiếp tục duy trì toàn bộ thẩm quyền quản lý trong suốt chương trình, bao gồm quyền quyết định cho phép thử nghiệm tiến hành hay áp dụng lệnh tạm dừng nghiên cứu (clinical hold). Các hồ sơ không được chọn được khuyến khích sử dụng các kênh tương tác hiện có như cuộc họp INTERACT hoặc Pre-IND."
+   ],
+   "details_en": [
+    "The FDA proposed the first major overhaul of its clinical trial regulatory framework in nearly 40 years to reduce administrative burdens and better define responsibilities for sponsors and investigators.",
+    "Under the proposed rule, sponsors will be required to conduct quality management activities to identify and mitigate risks proportional to their impact on trial participants' rights, safety, and welfare, as well as the reliability of study results.",
+    "The proposal clarifies oversight responsibilities to eliminate uncertainty surrounding the allocation of roles when novel clinical investigation designs are implemented.",
+    "The regulatory update reflects modern operational realities by accommodating innovative trial designs, digital health technologies, and novel data sources while safeguarding regulatory data integrity and reliability.",
+    "Certain paperwork requirements will be eliminated and submission information will be streamlined, bringing FDA rules into closer alignment with global expectations and internationally harmonized guidelines.",
+    "Alongside the proposed rule, the FDA selected nine Sponsor and Qualified Research Institution (QRI) pairs to participate in the Expedited IND Pilot Program under Operation TrialBlazer.",
+    "Having received over 100 applications, the pilot program aims to compress timelines from drug discovery to first-in-human trials by leveraging QRI scientific expertise across nonclinical, CMC, and clinical disciplines.",
+    "The selected pairs span diverse therapeutic fields such as oncology, rare diseases, and chronic conditions, representing modalities ranging from small molecules to cell and gene therapies.",
+    "The FDA retains full regulatory authority throughout the pilot, including decisions on trial initiation and clinical holds. Sponsors not selected are encouraged to use existing interaction channels such as INTERACT and Pre-IND meetings."
+   ],
+   "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng, các viện nghiên cứu (QRI), nghiên cứu viên lâm sàng, và các tổ chức phát triển thuốc, sinh phẩm, liệu pháp tế bào và gen dự kiến tiến hành thử nghiệm lâm sàng tại Hoa Kỳ.",
+   "affected_en": "Clinical trial sponsors, qualified research institutions, clinical investigators, and biopharmaceutical developers conducting or preparing to conduct human clinical trials in the United States.",
+   "timeline": [
+    {
+     "date": "2026-06",
+     "event_vi": "Sáng kiến Operation TrialBlazer chính thức được công bố.",
+     "event_en": "Operation TrialBlazer initiative was officially announced."
+    },
+    {
+     "date": "2026-12-18",
+     "event_vi": "FDA công bố đề xuất cải tổ quy định thử nghiệm lâm sàng và công bố danh sách 9 cặp đơn vị tham gia Expedited IND Pilot Program.",
+     "event_en": "FDA issued the proposed clinical trial overhaul rule and announced nine sponsor-QRI pairs for the Expedited IND Pilot Program."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận đăng ký và nghiên cứu lâm sàng cần cập nhật xu hướng tiếp cận quản lý chất lượng dựa trên rủi ro (risk-based quality management) mà FDA đang hướng tới tương thích với ICH E6(R3).",
+    "Các nhóm phát triển giai đoạn sớm hướng đến thị trường Hoa Kỳ cần chủ động tận dụng các cơ chế tương tác sẵn có như INTERACT hoặc Pre-IND meetings để làm rõ các yêu cầu về phi lâm sàng và CMC.",
+    "Cần theo dõi các quy định chi tiết về ứng dụng công nghệ y tế số (DHT) và nguồn dữ liệu mới để chuẩn bị hồ sơ lâm sàng đáp ứng tiêu chuẩn toàn vẹn dữ liệu của các cơ quan tham chiếu quốc tế."
+   ],
+   "implications_en": [
+    "Clinical development and regulatory teams should align internal quality management procedures with the risk-based approaches highlighted by the FDA, consistent with modern ICH guidelines.",
+    "Sponsors planning early-phase trials targeting the US should actively leverage existing formal meeting pathways (e.g., INTERACT, Pre-IND) to optimize CMC and nonclinical readiness.",
+    "Teams should monitor emerging technical standards regarding digital health technologies (DHTs) and novel data sources to ensure clinical data integrity meets stringent regulatory review."
+   ],
+   "source_excerpt": "For Immediate Release: December 18, 2026 The U.S. Food and Drug Administration today advanced the Trump Administration’s Operation TrialBlazer with two actions: proposing the first major overhaul of its clinical trial regulatory framework in nearly 40 years and selecting nine sponsor–research institution pairs for a pilot program to accelerate first-in-human trials. Launched six months ago, Operation TrialBlazer aims to accelerate and modernize U.S. clinical trials from the earliest human studies through late-stage development. “Patients waiting for new treatments cannot afford unnecessary delays,” said HHS Secretary Robert F. Kennedy, Jr. “America leads the world in scientific discovery, and we must turn those discoveries into treatments that improve Americans’ lives. Through Operation TrialBlazer, we are putting patients first and strengthening America’s leadership in clinical research—without compromising safety or scientific integrity.” “Promising treatments should advance on the strength of the science, not be slowed by unnecessary administrative barriers,” said HHS Chief Counselor Chris Klomp . “Through Operation TrialBlazer, the Trump Administration is tackling both outdated regulations and the practical challenges of starting clinical trials. Our goal is a more efficient, predictable path from discovery to clinical research—with the rigorous evidence and patient protections Americans expect.” “The FDA regulations governing clinical trials have not been significantly revised since 1987 and do not reflect the modern-day ecosystem,” said Acting FDA Commissioner of Food and Drugs, Sara Brenner M.D., M.P.H. “The FDA is creating an optimized and nimble regulatory framework for clinical trials that facilitates innovation, maximizes participation, and protects Americans.” For decades, randomized clinical trials have served as the gold standard for evaluating the safety and effectiveness of new medical treatments. The FDA is doing its part to remove regulatory burden and modernize clinical research across the full continuum of drug development to ensure the United States remains the global standard for pharmaceutical innovation and regulatory rigor for the benefit of American patients and innovators. The proposed rule would reduce administrative burdens, better define the responsibilities of sponsors and investigators, support new ways of conducting clinical trials, and bring the FDA in line with international standards. These changes are expected to …"
+  }
  },
  {
   "id": "03c409d796b6",
@@ -6183,9 +7339,48 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "2df9bb5c77f3",
-  "is_primary": true
+  "is_primary": true,
+  "deep": {
+   "background_vi": "Bản tin từ RAPS ghi nhận thông tin về việc ICH ban hành các dự thảo hướng dẫn liên quan đến an toàn phi lâm sàng của oligonucleotide và mức phơi nhiễm hàng ngày cho phép (PDE) mới đối với dung môi tồn dư. Đồng thời, dữ liệu kèm theo phản ánh báo cáo của Văn phòng Trách nhiệm Chính phủ Hoa Kỳ (GAO) về việc thúc đẩy sản xuất thuốc generic tại Mỹ.",
+   "background_en": "RAPS reported that ICH has issued draft guidelines on the nonclinical safety of oligonucleotides and new permitted daily exposures (PDEs) for residual solvents. In addition, the accompanying text highlights a report by the US Government Accountability Office (GAO) on strengthening domestic generic drug manufacturing.",
+   "details_vi": [
+    "Theo tiêu đề được công bố, Hội đồng Quốc tế về Hài hòa hóa (ICH) đã ban hành các dự thảo hướng dẫn mới liên quan đến an toàn phi lâm sàng của các sản phẩm oligonucleotide và thiết lập các mức PDE mới cho dung môi tồn dư.",
+    "Bên cạnh đó, nội dung văn bản ghi nhận báo cáo mới từ GAO nhấn mạnh sự cần thiết phải cải thiện công tác dự báo nhu cầu trong tương lai nhằm gia tăng sản xuất thuốc generic nội địa tại Hoa Kỳ.",
+    "Báo cáo của GAO cũng khuyến nghị US FDA cần thiết lập các quy định rõ ràng hơn liên quan đến công nghệ sản xuất tiên tiến (advanced manufacturing technology), đồng thời đề xuất thực hiện các biện pháp giảm thiểu chi phí ứng dụng các phương pháp sản xuất tiên tiến này."
+   ],
+   "details_en": [
+    "As announced in the headline, the International Council for Harmonisation (ICH) has released draft guidelines addressing the nonclinical safety of oligonucleotides and new permitted daily exposures (PDEs) for residual solvents.",
+    "Additionally, the provided text highlights a report by the GAO emphasizing the need for improved future demand forecasting to bolster domestic generic drug manufacturing in the US.",
+    "The GAO report also recommends that the US FDA establish clearer regulations governing advanced manufacturing technology and make efforts to lower the costs associated with adopting advanced manufacturing methods."
+   ],
+   "affected_vi": "Các đơn vị nghiên cứu và phát triển thuốc oligonucleotide, các cơ sở sản xuất có liên quan đến việc kiểm soát dung môi tồn dư theo ICH, cũng như các nhà sản xuất thuốc generic tại thị trường Hoa Kỳ.",
+   "affected_en": "Developers of oligonucleotide therapeutics, manufacturers managing residual solvents under ICH guidelines, and generic drug manufacturers operating in the US market.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "event_vi": "RAPS đăng tải bản tin về dự thảo hướng dẫn của ICH và báo cáo liên quan",
+     "event_en": "RAPS publishes the update on ICH draft guidelines and related reporting"
+    },
+    {
+     "date": "2026-12-18",
+     "event_vi": "GAO phát hành báo cáo về sản xuất thuốc generic và công nghệ sản xuất tiên tiến tại Hoa Kỳ",
+     "event_en": "GAO releases report on generic drug manufacturing and advanced manufacturing technology in the US"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp phát triển thuốc oligonucleotide và kiểm soát tạp chất cần chủ động tra cứu các dự thảo hướng dẫn mới của ICH khi văn bản toàn văn được công bố để chuẩn bị hồ sơ phi lâm sàng và chỉ tiêu CMC phù hợp.",
+    "Bộ phận đăng ký và kiểm nghiệm cần cập nhật danh mục mức PDE mới cho dung môi tồn dư để rà soát tiêu chuẩn chất lượng nguyên liệu và thành phẩm.",
+    "Các đơn vị định hướng xuất khẩu generic sang Hoa Kỳ cần theo dõi các hướng dẫn và chính sách của US FDA về công nghệ sản xuất tiên tiến."
+   ],
+   "implications_en": [
+    "Sponsors developing oligonucleotide therapeutics and managing residual solvents should review the full ICH draft guidelines once accessible to align nonclinical testing and CMC specifications.",
+    "Regulatory and quality control teams should update internal standards with any revised residual solvent PDEs for active substances and finished products.",
+    "Companies planning generic product filings in the US should follow US FDA guidance developments regarding advanced manufacturing technologies."
+   ],
+   "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+  }
  },
  {
   "id": "01825bd39c4c",
@@ -6217,7 +7412,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "01825bd39c4c",
   "is_primary": true
  },

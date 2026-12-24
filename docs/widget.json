@@ -1,15 +1,55 @@
 {
- "updated_at": "2026-12-23T04:59:08+00:00",
+ "updated_at": "2026-12-24T00:57:52+00:00",
  "items": [
   {
-   "id": "6369fd72b675",
-   "agency": "FDA",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-22",
-   "title": "Tóm tắt Podcast Hướng dẫn | Dược động học ở bệnh…",
-   "brief": "",
-   "summary": "Văn bản này trình bày tóm tắt bản dự thảo hướng dẫn mới của FDA về dược động học ở bệnh nhân suy giảm chức năng gan thông qua nội dung phỏng vấn chuyên gia.",
+   "id": "755889088dc9",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-23",
+   "title": "Cảnh báo người tiêu dùng cẩn trọng với mỹ phẩm kém…",
+   "brief": "Khuyến cáo người tiêu dùng cẩn trọng với mỹ phẩm kém chất lượng",
+   "summary": "Cơ quan quản lý đưa ra khuyến cáo người tiêu dùng cần nâng cao cảnh giác và thận trọng khi lựa chọn, sử dụng các sản phẩm mỹ phẩm trên thị trường trước tình trạng nhiều sản phẩm kém chất lượng bị…",
+   "importance": 1
+  },
+  {
+   "id": "87dc099cae17",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-23",
+   "title": "Nhà thuốc phải trực 24/24 dịp Tết, xử lý nghiêm…",
+   "brief": "Nhà thuốc duy trì trực 24/24 giờ",
+   "summary": "Cục Quản lý Dược yêu cầu các nhà thuốc duy trì trực 24/24 trong dịp Tết và tăng cường kiểm tra, xử lý nghiêm các trường hợp buôn bán thuốc giả.",
+   "importance": 1
+  },
+  {
+   "id": "933db91476e5",
+   "agency": "PMDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-23",
+   "title": "PMDA thông báo rủi ro: Onasemnogene abeparvovec và…",
+   "brief": "Nguy cơ: Phát triển khối u do tích hợp DNA vector vào bộ gen chủ",
+   "summary": "PMDA đăng tải thông tin rủi ro liên quan đến các sản phẩm liệu pháp gen và tế bào gồm Onasemnogene abeparvovec, Delandistrogene moxeparvovec và Voretigene neparvovec về nguy cơ phát triển khối u…",
    "importance": 3
+  },
+  {
+   "id": "c48c20f58bc4",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-23",
+   "title": "Khuyến nghị nhằm giảm thiểu rủi ro lây truyền bệnh…",
+   "brief": "",
+   "summary": "Văn bản hướng dẫn này cung cấp các khuyến nghị sửa đổi của FDA dành cho các cơ sở thu gom máu và thành phần máu nhằm giảm thiểu rủi ro lây truyền bệnh sốt rét qua đường truyền máu (TTM).",
+   "importance": 2
+  },
+  {
+   "id": "ad917a1f7b08",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-23",
+   "title": "Danh mục Hướng dẫn về Máu của FDA",
+   "brief": "",
+   "summary": "Trang web này cung cấp danh mục tổng hợp các văn bản hướng dẫn và chính sách tuân thủ của FDA liên quan đến máu, thành phần máu và huyết tương nguyên liệu (Source Plasma) qua các năm.",
+   "importance": 1
   },
   {
    "id": "43888d44220b",
@@ -559,46 +599,6 @@
    "title": "Hướng dẫn nhanh về tài nguyên web của CBER",
    "brief": "Tổng hợp tài liệu đào tạo trực tuyến về quy định sinh phẩm của CBER.",
    "summary": "Cung cấp danh mục tổng hợp các tài nguyên trực tuyến của Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA.",
-   "importance": 1
-  },
-  {
-   "id": "395553dab1b2",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hợp tác quốc tế thúc đẩy các ưu tiên của cơ quan…",
-   "brief": "Đẩy mạnh sử dụng AI/ML trong dược cảnh giác phối hợp cùng EMA.",
-   "summary": "CBER tham gia các sáng kiến toàn cầu nhằm hiện đại hóa cơ quan, tăng cường sự linh hoạt trước các phát triển công nghệ đổi mới và nâng cao hiệu quả quản lý.",
-   "importance": 2
-  },
-  {
-   "id": "d9802620d30f",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hợp tác kỹ thuật thông qua các cam kết song phương…",
-   "brief": "Tăng cường sự tin cậy và hợp tác quy định song phương.",
-   "summary": "Chương trình quốc tế của CBER bao gồm hợp tác song phương chiến lược với các cơ quan quản lý khác nhằm tăng cường giám sát toàn cầu, giảm thiểu rủi ro chuỗi cung ứng, thúc đẩy hội tụ quy định và tận…",
-   "importance": 1
-  },
-  {
-   "id": "1e700656a305",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hòa hợp và hội tụ quy định thông qua các cam kết…",
-   "brief": "Hợp tác trong khuôn khổ IPRP giữa các cơ quan quản lý dược phẩm.",
-   "summary": "CBER tham gia các sáng kiến hòa hợp và hội tụ quy định quốc tế nhằm căn chỉnh các yêu cầu kỹ thuật cho việc phát triển và lưu hành dược phẩm.",
-   "importance": 2
-  },
-  {
-   "id": "c7dbe45aa734",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Tổng quan hoạt động quốc tế của Trung tâm Đánh giá…",
-   "brief": "Quản lý hoạt động quốc tế thông qua Văn phòng Giám đốc và Nhóm Quốc tế của CBER.",
-   "summary": "CBER duy trì các hoạt động quốc tế tập trung vào 4 lĩnh vực chức năng cốt lõi: trao đổi thông tin quản lý với đối tác quốc tế, thúc đẩy hòa hợp và hội tụ quy định đa phương, hợp tác kỹ thuật song…",
    "importance": 1
   }
  ]

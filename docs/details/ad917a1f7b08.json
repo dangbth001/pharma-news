@@ -1,0 +1,64 @@
+{
+ "background_vi": "Trang web này đóng vai trò là kho lưu trữ và danh mục tra cứu chính thức của FDA đối với toàn bộ các văn bản hướng dẫn và chính sách tuân thủ liên quan đến lĩnh vực máu và sản phẩm máu. Dữ liệu giúp các nhà quản lý, cơ sở thu gom máu và nhà sản xuất sinh phẩm dễ dàng tìm kiếm các tiêu chuẩn quy định hiện hành cũng như các dự thảo đang được lấy ý kiến.",
+ "background_en": "This webpage serves as the FDA's official repository and reference directory for all guidance documents and compliance policies related to blood and blood components. The data enables regulators, blood collection establishments, and biologic manufacturers to easily locate current regulatory standards as well as draft documents under review.",
+ "details_vi": [
+  "Trang web sắp xếp các tài liệu theo thứ tự thời gian giảm dần, cập nhật các hướng dẫn mới nhất đến tháng 12 năm 2026.",
+  "Các hướng dẫn mới nổi bật bao gồm dự thảo đề xuất xét nghiệm virus Human T-lymphotropic I và II cho các đơn vị máu hiến tặng (tháng 12/2026).",
+  "Bao gồm các khuyến nghị nhằm giảm thiểu rủi ro lây truyền virus viêm gan B qua truyền máu (tháng 11/2026).",
+  "Cung cấp các chính sách tuân thủ liên quan đến yêu cầu đủ điều kiện của người hiến máu về huyết áp, mạch và quy định giữ cách ly huyết tương nguyên liệu (tháng 10/2026).",
+  "Đưa ra các hướng dẫn về phát triển hệ thống thu gom, xử lý và bảo quản máu bằng phương pháp Buffy Coat (tháng 9/2026).",
+  "Liệt kê các quy định đánh giá người hiến máu, hoãn hiến và quản lý sản phẩm máu đối với dịch bệnh Ebola (tháng 6/2026) và bệnh sốt rét (tháng 1/2025).",
+  "Lưu trữ các văn bản hướng dẫn giai đoạn trước như quy định về COVID-19 convalescent plasma, nhãn mác thùng chứa máu, và thẩm định hệ thống máy tính.",
+  "Hệ thống cũng cung cấp thông tin liên hệ và hướng dẫn tìm kiếm tiêu đề trong trường hợp liên kết tài liệu gặp sự cố kỹ thuật."
+ ],
+ "details_en": [
+  "The webpage organizes documents in reverse chronological order, updating the latest guidances through December 2026.",
+  "Key new guidances include the draft recommendation for testing blood donations for Human T-lymphotropic Viruses I and II (December 2026).",
+  "Includes recommendations to reduce the risk of transfusion-transmitted Hepatitis B virus (November 2026).",
+  "Provides compliance policies regarding blood pressure and pulse donor eligibility requirements and source plasma quarantine hold requirements (October 2026).",
+  "Outlines recommendations for developing blood collection, processing, and storage systems using the Buffy Coat method (September 2026).",
+  "Lists rules for blood donor eligibility assessment, deferral, and product management in response to Ebola virus (June 2026) and malaria (January 2025).",
+  "Archives historical guidance documents covering COVID-19 convalescent plasma, blood container labels, and computer system validation.",
+  "The platform also offers contact information and title search instructions in case document links experience technical issues."
+ ],
+ "affected_vi": "Các cơ sở thu gom máu, ngân hàng máu, các nhà sản xuất chế phẩm từ máu, huyết tương nguyên liệu và doanh nghiệp sinh phẩm chịu sự quản lý của FDA.",
+ "affected_en": "Blood collection establishments, blood banks, manufacturers of blood and blood components, source plasma producers, and biologic enterprises regulated by the FDA.",
+ "timeline": [
+  {
+   "date": "2026-12",
+   "event_vi": "Ban hành dự thảo hướng dẫn xét nghiệm virus Human T-lymphotropic I và II cho máu hiến tặng",
+   "event_en": "Issuance of draft guidance on testing blood donations for Human T-lymphotropic Viruses I and II"
+  },
+  {
+   "date": "2026-11",
+   "event_vi": "Cập nhật khuyến nghị giảm rủi ro truyền nhiễm virus viêm gan B qua truyền máu",
+   "event_en": "Update on recommendations for reducing transfusion-transmitted Hepatitis B virus risk"
+  },
+  {
+   "date": "2026-10",
+   "event_vi": "Cập nhật chính sách tuân thủ về huyết áp, mạch và điều kiện hiến huyết tương nguyên liệu",
+   "event_en": "Update on compliance policy for blood pressure, pulse, and source plasma donation suitability"
+  },
+  {
+   "date": "2026-09",
+   "event_vi": "Ban hành hướng dẫn phương pháp Buffy Coat trong sản xuất thành phần máu",
+   "event_en": "Issuance of guidance on the Buffy Coat method for blood component manufacturing"
+  },
+  {
+   "date": "2026-06",
+   "event_vi": "Cập nhật hướng dẫn ứng phó virus Ebola đối với người hiến máu",
+   "event_en": "Update on blood donor eligibility recommendations in response to Ebola virus"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất và xuất khẩu sản phẩm sinh phẩm, chế phẩm máu sang thị trường Mỹ cần theo dõi sát sao danh mục này để cập nhật kịp thời các yêu cầu kiểm tra mầm bệnh mới nhất.",
+  "Cơ quan quản lý và nhà sản xuất trong nước có thể tham khảo cấu trúc phân loại tài liệu hướng dẫn của FDA để hoàn thiện hệ thống văn bản quy phạm pháp luật và tiêu chuẩn chất lượng máu.",
+  "Cần thường xuyên kiểm tra các liên kết tài liệu trực tuyến của FDA vì cơ quan này thường xuyên cập nhật, thay thế các bản dự thảo thành bản chính thức."
+ ],
+ "implications_en": [
+  "Enterprises manufacturing and exporting biological products and blood derivatives to the US market should closely monitor this directory to update the latest pathogen testing requirements.",
+  "Domestic regulatory authorities and manufacturers can reference FDA's guidance classification structure to improve local regulatory frameworks and blood quality standards.",
+  "Regularly verify online document links from the agency as draft guidelines are frequently updated and finalized over time."
+ ],
+ "source_excerpt": "Image Should you find a link that does not work within any Guidance document, Rule or other document posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Blood Guidances By Year Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry 12/2026 Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus 11/2026 Blood Pressure and Pulse Donor Eligibility Requirements – Compliance Policy 10/2026 Compliance Policy Regarding Blood and Blood Component Donation Suitability, Donor Eligibility and Source Plasma Quarantine Hold Requirements 10/2026 Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry 9/2026 Recommendations for Assessment of Blood Donor Eligibility, Donor Deferral and Blood Product Management in Response to Ebola Virus; Guidance for Industry 6/2026 Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria; Draft Guidance for Industry 1/2025 2024 to 2021 An Acceptable Circular of Information for the Use of Human Blood and Blood Components; Guidance for Industry 9/2024 Recommendations for Investigational and Licensed COVID-19 Convalescent Plasma; Guidance for Industry 7/2024 Blood Pressure and Pulse Donor Eligibility Requirements – Compliance Policy; Guidance for Industry 7/2024 Recognition and Use of a Standard for Uniform Blood and Blood Component Container Labels; Guidance for Industry 4/2024 Compliance Policy Regarding Blood and Blood Component Donation Suitability, Donor Eligibility and Source Plasma Quarantine Hold Requirements; Guidance for Industry 10/2023 Alternative Procedures for the Manufacture of Cold-Stored Platelets Intended for the Treatment of Active Bleeding when Conventional Platelets Are Not Available or Their Use Is Not Practical; Guidance for Industry 6/2023 Implementation of Acceptable Full-Length and Abbreviated Donor History Questionnaires and Accompanying Materials for Use in Screening Donors of Source Plasma; Guidance for Industry 6/2023 Implementation of Acceptable Full-Length and Abbreviated Donor History Questionnaires and Accompanying Materials for Use in Screening Donors of Blood and Blood Components; Guidance for Industry 5/2023 Recommendations for Evaluating Donor Eligibility Using Individual Risk-Based …"
+}
