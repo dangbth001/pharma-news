@@ -1,0 +1,61 @@
+{
+ "background_vi": "Ban quản trị Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã nhóm họp vào tháng 12 năm 2026 để thảo luận về các bước ngoặt lớn trong hệ thống quản lý dược phẩm của EU. Cuộc họp diễn ra sau khi các văn bản luật dược phẩm mới chính thức được công bố trên Tạp chí Chính thức của Liên minh Châu Âu vào ngày 3 tháng 12, đánh dấu cuộc cải cách sâu rộng nhất trong hơn hai thập kỷ qua.",
+ "background_en": "The Management Board of the European Medicines Agency (EMA) met in December 2026 to discuss major milestones in the EU pharmaceutical regulatory system. The meeting followed the official publication of the new pharmaceutical legislation texts in the Official Journal of the European Union on December 3, marking the most significant reform of the regulatory framework in over two decades.",
+ "details_vi": [
+  "Ban quản trị EMA đã chào mừng việc công bố các văn bản luật dược phẩm mới vào ngày 3 tháng 12, hướng tới mục tiêu thúc đẩy đổi mới, cải thiện khả năng tiếp cận thuốc và tăng cường an ninh nguồn cung trên toàn EU.",
+  "Mạng lưới quản lý dược phẩm châu Âu (EMRN) đang chuẩn bị chuyển hóa luật mới thành các thủ tục và hướng dẫn thực tế, rõ ràng và nhất quán. Đồng thời, Ban quản trị cũng nghe báo cáo cập nhật về công tác chuẩn bị cho sự có hiệu lực của Đạo luật Thuốc thiết yếu (Critical Medicines Act) dự kiến vào tháng 1 năm 2027.",
+  "Ban quản trị đã thông qua chương trình làm việc năm 2027, đặt ra các ưu tiên để ứng phó với các thay đổi lớn bao gồm luật dược phẩm mới, Không gian Dữ liệu Y tế Châu Âu, Đạo luật Thuốc thiết yếu và Đạo luật Công nghệ sinh học sắp tới.",
+  "Ngân sách năm 2027 của EMA được thông qua ở mức 657 triệu euro, tăng 5% so với năm 2026 do dự báo nguồn thu từ các hoạt động tính phí tăng. Tài liệu lập trình cho giai đoạn 2027-2029 và 2029-2030 cũng được thông qua.",
+  "Về thử nghiệm lâm sàng, Ban quản trị lưu ý sự ra mắt thành công của mô-đun an toàn trên Hệ thống Thông tin Thử nghiệm Lâm sàng (CTIS) và phê duyệt các yêu cầu nghiệp vụ để thích ứng CTIS 1.0 trong năm 2027 nhằm đẩy nhanh thời gian cấp phép.",
+  "Nền tảng CTIS 2.0 hiện đại hóa mới dự kiến đi vào hoạt động sớm nhất vào năm 2029 để hỗ trợ các tính năng bổ sung từ Đạo luật Công nghệ sinh học, đi kèm với cấu trúc quản governance đơn giản hóa.",
+  "EMA mở rộng khung OPEN sang lĩnh vực thuốc thú y, cho phép hợp tác đánh giá khoa học quốc tế với các cơ quan quản lý ngoài EU có thỏa thuận làm việc phù hợp trong khi vẫn giữ nguyên tính độc lập ra quyết định.",
+  "Cuộc họp đặc biệt của Ban quản trị sẽ diễn ra vào ngày 16 tháng 12 để đề cử ứng viên Giám đốc điều hành tiếp theo của EMA."
+ ],
+ "details_en": [
+  "The EMA Management Board welcomed the publication of the new pharmaceutical legislation texts on December 3, aiming to boost innovation, improve access to medicines, and strengthen security of supply across the EU.",
+  "The European medicines regulatory network (EMRN) is preparing to turn the new legislation into practical, clear procedures and guidance. The Board also received an update on preparations for the entry into force of the Critical Medicines Act, expected in January 2027.",
+  "The Board adopted the 2027 work programme, setting priorities to respond to major landscape changes including the new pharmaceutical legislation, the European Health Data Space, the Critical Medicines Act, and the upcoming Biotech Act.",
+  "EMA's budget for 2027 was adopted at 657 million euros, a 5% increase compared to 2026, driven by higher fee-related activity income. The programming documents for 2027-2029 and preliminary programming for 2028-2030 were also adopted.",
+  "Regarding clinical trials, the Board noted the successful go-live of the CTIS safety module and endorsed business requirements for adapting CTIS 1.0 in 2027 to support faster authorization timelines.",
+  "A modernized CTIS 2.0 platform is targeted to become operational as early as 2029 to support additional features from the upcoming Biotech Act, accompanied by a simplified governance structure.",
+  "EMA is extending its OPEN framework to veterinary medicinal products, allowing international scientific assessment collaboration with non-EU regulatory authorities while maintaining independent decision-making.",
+  "An extraordinary meeting of the Board will be held on December 16 to nominate a candidate for the next EMA Executive Director."
+ ],
+ "affected_vi": "Các nhà phát triển dược phẩm, nhà tài trợ thử nghiệm lâm sàng, cơ quan quản lý dược phẩm quốc gia tại EU và các bên liên quan trong hệ sinh thái nghiên cứu và đổi mới sáng tạo dược phẩm nhân y và thú y.",
+ "affected_en": "Pharmaceutical developers, clinical trial sponsors, national competent authorities in the EU, and stakeholders within the human and veterinary pharmaceutical research and innovation ecosystems.",
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "event_vi": "Công bố các văn bản luật dược phẩm mới trên Tạp chí Chính thức của Liên minh Châu Âu",
+   "event_en": "Publication of the new pharmaceutical legislation texts in the Official Journal of the European Union"
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "Cuộc họp Ban quản trị EMA công bố các điểm nổi bật tháng 12 năm 2026",
+   "event_en": "EMA Management Board highlights of December 2026 meeting published"
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "Cuộc họp đặc biệt của Ban quản trị để đề cử ứng viên Giám đốc điều hành tiếp theo của EMA",
+   "event_en": "Extraordinary meeting of the Board to nominate the next EMA Executive Director candidate"
+  },
+  {
+   "date": "2027-01",
+   "event_vi": "Dự kiến Đạo luật Thuốc thiết yếu chính thức có hiệu lực",
+   "event_en": "Expected entry into force of the Critical Medicines Act"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp dược phẩm cần theo dõi chặt chẽ việc chuyển hóa luật dược phẩm mới của EU thành các hướng dẫn chi tiết tác động đến thủ tục đăng ký thuốc.",
+  "Các nhà tài trợ thử nghiệm lâm sàng cần cập nhật các cải tiến và yêu cầu mới đối với hệ thống CTIS 1.0 trong năm 2027 và định hướng chuyển đổi sang CTIS 2.0.",
+  "Cơ quan quản lý và các công ty dược tại Việt Nam có thể tham khảo các xu hướng số hóa, quản lý chuỗi cung ứng thuốc thiết yếu và khung hợp tác quốc tế OPEN của EMA.",
+  "Theo dõi thông tin về việc bổ nhiệm Giám đốc điều hành mới của EMA vào giữa tháng 12 năm 2026 có thể mang lại cái nhìn về định hướng chiến lược sắp tới của cơ quan này."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies should closely monitor the translation of the new EU pharmaceutical legislation into detailed guidance affecting drug application procedures.",
+  "Clinical trial sponsors need to keep track of improvements and requirements for CTIS 1.0 throughout 2027 and the future transition toward CTIS 2.0.",
+  "Regulatory professionals and pharmaceutical companies in Vietnam can reference EMA's trends in digitalization, critical medicine supply chain management, and the OPEN international cooperation framework.",
+  "Monitoring the appointment of EMA's next Executive Director in mid-December 2026 may provide insights into the agency's upcoming strategic directions."
+ ],
+ "source_excerpt": "Image credit: © European Medicines Agency EMA Management Board: highlights of December 2026 meeting 11 December 2026 Board welcomes publication of new pharmaceutical legislation and adopts work programme for 2027 News Corporate New EU pharmaceutical legislation Clinical trials Medicines The Management Board welcomed the publication of the new pharmaceutical legislation texts in the Official Journal of the European Union on 3 December, marking the most significant reform of the European medicines regulatory framework in over two decades. The new legislation will boost innovation, improve access to medicines and strengthen security of supply across the EU. The European medicines regulatory network (the EMRN, consisting of EMA, the European Commission and national competent authorities) have been preparing together to turn the new legislation into practical, clear and consistent procedures and guidance, keeping patients’ needs at the centre and engaging stakeholders throughout. The Board also heard an update on the preparations for the entry into force of the Critical Medicines Act, expected in January 2027. The act is complementary to the new pharmaceutical legislation, aiming to reduce medicine shortages and create better supply security in the EU. The preparatory work includes an evaluation of vulnerabilities in the supply chains of a first set of medicines included in the Union list of critical medicines. Board adopts work programme and budget The Board adopted the work programme for 2027, which sets out the Agency’s priorities for the coming year. The document sets out how the Agency will respond to major developments in the European regulatory landscape, including the implementation of the new pharmaceutical legislation, the European Health Data Space and the upcoming Critical Medicines Act and Biotech Act, and other key legislative initiatives. The Board noted that these reforms will require significant transformation across the European medicines regulatory network, with a continued focus on innovation, digitalisation, data-driven decision-making and the responsible use of artificial intelligence. The criticality of these issues was also discussed in the context of an update on the ongoing and planned activities under the Network Data Steering Group (NDSG). The Board adopted the final programming document for 2027-2029 and the preliminary programming document for 2028-2030. The Agency's budget for 2027 of 657 million euros was also adopted, …"
+}

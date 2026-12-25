@@ -1,0 +1,44 @@
+{
+ "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) ban hành thông báo an toàn nhằm cảnh báo các cơ sở y tế về việc sử dụng sai mục đích các ống lấy máu xét nghiệm chẩn đoán in vitro (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân. Hành vi sử dụng off-label này xuất hiện trong các liệu pháp thẩm mỹ và điều trị, gây ra rủi ro nghiêm trọng về sức khỏe do các ống này không được kiểm soát hàm lượng nội độc tố (endotoxin).",
+ "background_en": "The U.S. Food and Drug Administration (FDA) issued a safety communication to warn health care providers against the off-label use of in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients. This practice has occurred in cosmetic and therapeutic procedures, posing severe health risks because these tubes do not control for endotoxin levels.",
+ "details_vi": [
+  "FDA phát hiện một số nhà cung cấp dịch vụ y tế đang sử dụng ống lấy máu IVD để lấy mẫu máu, ly tâm và tái tiêm huyết tương cho bệnh nhân cho các mục đích thẩm mỹ hoặc điều trị.",
+  "Các mục đích này bao gồm tiêm da đầu và tiêm nội khớp, vốn nằm ngoài mục đích sử dụng dự định (intended use) của các thiết bị IVD.",
+  "Các ống lấy máu IVD chỉ được phê duyệt là thiết bị y tế dùng một lần, vô trùng, để thu thập, xử lý mẫu máu và tách huyết thanh nhằm phục vụ xét nghiệm in vitro.",
+  "Nguyên nhân gây nguy hiểm là do ống IVD không bắt buộc phải kiểm chứng về việc kiểm soát nội độc tố (endotoxin/lipopolysaccharide) ở mức an toàn cho việc tiêm truyền vào cơ thể người.",
+  "Nội độc tố rất bền với nhiệt, không thể nhìn thấy bằng mắt thường và không bị phá hủy bởi các phương pháp tiệt trùng thông thường như hấp tiệt trùng (autoclaving), khiến ống dù vô trùng vẫn có thể chứa lượng độc tố nguy hiểm.",
+  "Việc tiếp xúc với nội độc tố dù ở hàm lượng rất nhỏ qua đường máu hoặc mô có thể gây ra phản ứng sinh nhiệt (pyrogenic reactions), phản ứng viêm nặng, sốc nhiễm khuẩn và tử vong.",
+  "FDA khuyến cáo cán bộ y tế không sử dụng ống IVD để chuẩn bị các thành phần máu tái tiêm, đồng thời phải xác minh tình trạng phê duyệt và chỉ định cụ thể của thiết bị qua cơ sở dữ liệu 510(k), PMA hoặc De Novo.",
+  "Cơ quan y tế cũng yêu cầu theo dõi sát sao các bệnh nhân từng nhận máu hoặc huyết tương xử lý bằng ống IVD không đúng chỉ định để phát hiện kịp thời các triệu chứng sốt, rét run, hạ huyết áp hoặc sốc nhiễm khuẩn."
+ ],
+ "details_en": [
+  "The FDA has learned that some health care providers are collecting blood in IVD blood collection tubes, centrifuging the samples, and reinjecting the resulting plasma into patients for cosmetic or therapeutic purposes.",
+  "These uses include scalp injections and intra-articular joint injections, which are completely outside the intended use of these medical devices.",
+  "IVD blood collection tubes are generally cleared by the FDA as evacuated, sterile, single-use devices intended to collect and handle blood specimens and separate serum for in vitro laboratory testing.",
+  "The primary risk stems from the fact that IVD blood collection tubes are not required to be validated for endotoxin control within limits safe for injection into humans.",
+  "Endotoxins are highly heat-stable, invisible, and not destroyed by standard sterilization methods like autoclaving, meaning a sterile-shipped tube can still contain dangerous levels of bacterial lipopolysaccharides.",
+  "Introducing even very small quantities of endotoxins into the bloodstream or tissues triggers clinically significant immune responses, including pyrogenic reactions, severe inflammatory responses, septic shock, and death.",
+  "Health care providers are instructed not to use IVD blood collection tubes to prepare blood components for reinjection, and must verify device authorization and indicated use through the 510(k), PMA, or De Novo databases.",
+  "Providers must also follow up with patients who previously received plasma prepared in unauthorized IVD tubes to monitor for acute signs of pyrogenic or inflammatory reactions such as fever, chills, or hypotension."
+ ],
+ "affected_vi": "Các cơ sở khám chữa bệnh, bác sĩ thẩm mỹ, nhân viên y tế thực hiện các thủ thuật huyết tương giàu tiểu cầu (PRP) hoặc huyết tương tự thân, cùng với các bệnh nhân tiếp nhận liệu pháp tiêm truyền máu/huyết tương.",
+ "affected_en": "Health care providers, aesthetic practitioners, medical staff performing autologous plasma or platelet-rich plasma (PRP) procedures, and patients receiving blood or plasma reinjection therapies.",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "FDA phát hành thông báo an toàn cảnh báo không sử dụng ống lấy máu IVD để chuẩn bị máu/thành phần máu tái tiêm cho bệnh nhân.",
+   "event_en": "The FDA issued a safety communication warning against the use of IVD blood collection tubes to prepare blood or blood components for patient reinjection."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát các vật tư, thiết bị đang sử dụng trong các thủ thuật liên quan đến huyết tương tự thân hoặc PRP tại các cơ sở y tế để đảm bảo không dùng nhầm ống lấy máu IVD xét nghiệm.",
+  "Kiểm tra tính pháp lý và chỉ định sử dụng được cấp phép của thiết bị thu gom máu, đảm bảo đáp ứng tiêu chuẩn kiểm soát nội độc tố (endotoxin) cho đường tiêm truyền.",
+  "Tăng cường theo dõi và giám sát chặt chẽ các phản ứng bất lợi cấp tính (sốt, rét run, hạ huyết áp) trên bệnh nhân sau khi thực hiện các thủ thuật tiêm truyền huyết tương tự thân."
+ ],
+ "implications_en": [
+  "Review medical supplies and equipment utilized in autologous plasma or PRP procedures to ensure that in vitro diagnostic (IVD) blood collection tubes are not improperly used.",
+  "Verify the regulatory authorization and specific indications for use of blood collection devices to ensure they comply with endotoxin control limits required for injectable products.",
+  "Enhance clinical monitoring and surveillance for acute adverse reactions, such as fever, chills, or hypotension, in patients undergoing autologous plasma reinjection procedures."
+ ],
+ "source_excerpt": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients. FDA has become aware that some health care providers are collecting blood in these tubes, centrifuging the samples, and reinjecting the resulting plasma into patients for cosmetic or therapeutic purposes, including scalp injections and intra-articular joint injections. These uses are outside the intended use of these devices and pose serious risks of pyrogenic reactions, severe inflammatory response, septic shock, and death because these tubes do not control for endotoxins. Recommendations for Patients Be aware that IVD blood collection tubes, including IVD blood collection tubes containing anticoagulants, are not safe for preparing blood or plasma for reinjection into your body. Discuss the devices being used with your health care provider. If you are considering a procedure involving the injection of your own plasma (autologous plasma or platelet rich plasma also referred to as PRP), ask your provider to confirm that the devices they use are specifically authorized by FDA for that purpose. Seek medical care immediately if you have recently received a plasma injection and experience severe inflammatory reactions, such as fever, chills, or low blood pressure. Report any problems or complications experienced from these procedures to FDA. Your report may provide information that helps improve patient safety. Recommendations for Health Care Providers Do not use IVD blood collection tubes to prepare blood components for reinjection into patients. If you perform autologous plasma procedures, use only devices that have been specifically authorized by FDA for that intended use, and only within the scope of the device's authorized indication. Prior to use in any patient care procedure, verify the device's FDA authorization and specific indicated use in the 510(k) Premarket Notification database, the Premarket Approval (PMA) database, or the De Novo database, each available at www.fda.gov/medical-devices . Because endotoxin reactions typically present acutely , follow up with any patients who previously received plasma or blood components prepared in IVD blood collection tubes not authorized for this intended use and monitor for any signs or symptoms of pyrogenic or inflammatory reactions, including fever, chills, hypotension, or signs of septic shock. If you have …"
+}

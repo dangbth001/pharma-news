@@ -1,0 +1,46 @@
+{
+ "background_vi": "Tài liệu kỹ thuật này của WHO cập nhật các hướng dẫn trước đó về thử nghiệm độ ổn định cho dược chất (API) và thành phẩm dược phẩm (FPP). Văn bản ra đời nhằm thiết lập gói dữ liệu độ ổn định cốt lõi phục vụ đăng ký thuốc, đặc biệt trong bối cảnh phân nhánh các điều kiện bảo quản cho Vùng khí hậu III và IV sau khi ICH rút hướng dẫn Q1F.",
+ "background_en": "This WHO technical document updates previous guidelines on stability testing for active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs). It was established to outline the core stability data package required for drug registration, particularly following the withdrawal of ICH Q1F and the divergence of storage conditions for Climatic Zones III and IV.",
+ "details_vi": [
+  "Hướng dẫn áp dụng cho cả dược chất (API) mới và hiện có, cũng như thành phẩm dược phẩm (FPP) dùng cho người, với các ngoại lệ hoặc yêu cầu bổ sung đối với sản phẩm sinh học theo ICH Q5C.",
+  "Mục đích của thử nghiệm độ ổn định là cung cấp bằng chứng về sự biến đổi chất lượng của API hoặc FPP theo thời gian dưới các yếu tố môi trường (nhiệt độ, độ ẩm, ánh sáng) và tương tác với tá dược, bao bì.",
+  "Đối với API, dữ liệu nghiên cứu độ ổn định dài hạn (long-term) từ tối thiểu ba lô thử nghiệm sơ bộ (primary batches) ở quy mô ít nhất là pilot phải được nộp tại thời điểm đăng ký.",
+  "Các điều kiện bảo quản dài hạn cho API và FPP thông thường bao gồm 25 °C ± 2 °C/60% RH ± 5% RH, hoặc 30 °C ± 2 °C/65% RH ± 5% RH, hoặc 30 °C ± 2 °C/75% RH ± 5% RH tùy theo vùng khí hậu lưu hành; điều kiện cấp tốc (accelerated) là 40 °C ± 2 °C/75% RH ± 5% RH.",
+  "Đối với FPP chứa dược chất hiện có (như thuốc generic), dữ liệu cần cung cấp từ ít nhất hai lô quy mô pilot, hoặc ít nhất một lô quy mô pilot và một lô nhỏ hơn đối với sản phẩm không phức tạp.",
+  "Định nghĩa \"thay đổi đáng kể\" (significant change) đối với FPP bao gồm sự sụt giảm hàm lượng API từ 5% trở lên so với ban đầu, sản phẩm phân hủy vượt giới hạn cho phép, hoặc không đạt chỉ tiêu về ngoại quan, lý tính, pH, độ hòa tan.",
+  "Đối với FPP đóng trong bao bì bán thấm (semi-permeable containers) chứa gốc nước, cần đánh giá thêm khả năng mất nước dưới điều kiện độ ẩm thấp (như 25 °C/40% RH hoặc 30 °C/35% RH).",
+  "Chương trình thử nghiệm độ ổn định đang tiến hành (ongoing stability studies) phải được duy trì để giám sát các lô sản xuất tiếp theo trong suốt hạn dùng hoặc thời gian tái kiểm tra (retest period)."
+ ],
+ "details_en": [
+  "The guidelines apply to new and existing active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs) for human use, with specific considerations for biologicals referring to ICH Q5C.",
+  "The purpose of stability testing is to provide evidence on how the quality of an API or FPP varies over time under environmental factors (temperature, humidity, light) and interactions with excipients or container-closure systems.",
+  "For APIs, long-term stability data from at least three primary batches manufactured at a minimum of pilot scale must be submitted at the time of registration.",
+  "Standard long-term storage conditions for APIs and FPPs include 25 °C ± 2 °C/60% RH ± 5% RH, 30 °C ± 2 °C/65% RH ± 5% RH, or 30 °C ± 2 °C/75% RH ± 5% RH depending on the intended climatic zone, while the accelerated condition is 40 °C ± 2 °C/75% RH ± 5% RH.",
+  "For FPPs containing existing APIs (e.g., generics), data must be provided on no fewer than two pilot-scale batches, or at least one pilot-scale batch and a smaller second batch for uncomplicated products.",
+  "A \"significant change\" for an FPP is defined as a 5% or more change in API assay content from initial value, any degradation product exceeding its acceptance criteria, or failure in physical attributes, pH, or dissolution.",
+  "For aqueous-based FPPs packaged in semi-permeable containers, potential water loss must be evaluated under low relative humidity conditions (such as 25 °C/40% RH or 30 °C/35% RH).",
+  "An ongoing stability program must be established to monitor future production batches through their assigned shelf-life or retest period."
+ ],
+ "affected_vi": "Các nhà sản xuất dược chất (API) và thành phẩm dược phẩm (FPP), các công ty đăng ký thuốc nộp hồ sơ vào chương trình tiền thẩm định của WHO hoặc các cơ quan quản lý tham chiếu tiêu chuẩn WHO.",
+ "affected_en": "Active pharmaceutical ingredient (API) and finished pharmaceutical product (FPP) manufacturers, and pharmaceutical companies submitting registration dossiers to WHO Prequalification or regulatory agencies referencing WHO standards.",
+ "timeline": [
+  {
+   "date": "2018",
+   "event_vi": "WHO ban hành Báo cáo Kỹ thuật TRS số 1010 bao gồm Phụ lục 10 về thử nghiệm độ ổn định.",
+   "event_en": "WHO published Technical Report Series No. 1010 containing Annex 10 on stability testing."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc tại các thị trường thuộc Vùng khí hậu IV (như Việt Nam) cần lưu ý lựa chọn điều kiện bảo quản dài hạn phù hợp (ví dụ 30 °C/75% RH hoặc 30 °C/65% RH) thay vì chỉ áp dụng điều kiện vùng I/II.",
+  "Hồ sơ kỹ thuật (Module 3.2.S và 3.2.P) cần chuẩn bị đầy đủ dữ liệu độ ổn định từ tối thiểu số lượng lô quy định (3 lô sơ bộ cho API và FPP thuốc mới; 2 lô hoặc kết hợp lô nhỏ cho thuốc generic).",
+  "Cần thiết lập đề cương và thực hiện nghiên cứu độ ổn định đang tiến hành (ongoing stability) cho các lô sản xuất thương mại hàng năm.",
+  "Cơ quan quản lý dược phẩm quốc gia (như DAV) thường tham chiếu các hướng dẫn của WHO để đánh giá các yêu cầu về độ ổn định đối với thuốc lưu hành tại Việt Nam."
+ ],
+ "implications_en": [
+  "Applicants registering products in Climatic Zone IV markets (such as Vietnam) should ensure long-term stability conditions are selected appropriately (e.g., 30 °C/75% RH or 30 °C/65% RH) rather than solely relying on Zone I/II conditions.",
+  "Technical dossiers (Modules 3.2.S and 3.2.P) must include robust stability data from the required minimum number of batches (3 primary batches for APIs and new drugs; 2 batches or a smaller second batch for generics).",
+  "Companies must establish protocols and execute ongoing stability studies for commercial production batches on an annual basis.",
+  "National regulatory authorities (such as DAV) frequently reference WHO guidelines when evaluating stability requirements for drugs marketed in Vietnam."
+ ],
+ "source_excerpt": "309 Annex 10 Stability testing of active pharmaceutical ingredients and finished pharmaceutical products Introduction and background The guidance on Stability testing of active pharmaceutical ingredients and finished pharmaceutical products was published as Annex 2 in the World Health Organization (WHO) Technical Report Series, No. 953, 2009 (1). The aim of these regulatory guidelines is to outline the core stability data package required for registration of active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs), replacing the previous WHO guidelines in this area. The guidelines cross-refer to the series of related documents published by the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) (2) and other WHO guidelines. It was recommended that at the time of their publication these guidelines should also be applied to products that are already being marketed, making allowance for an appropriate transition period, for example, they could become applicable upon re-registration or upon re-evaluation. The 2009 guidance not only followed the usual consultation process, but it was also the result of numerous discussions with the various regulatory forums, including ICH. As a result, the ICH parties withdrew one of their guidance texts (Q1F) and published the following text on their website: “Explanatory Note on the Withdrawal of ICH Q1F for the ICH Website ICH Q1 F Stability Data Package for Registration Applications in Climatic Zones III and IV defined storage conditions for stability testing in countries located in Climatic Zones III (hot and dry) and IV (hot and humid), i.e. countries not located in the ICH regions and not covered by ICH Q1 A (R2) Stability Testing for New Drug Substances and Drug Products. ICH Q1 F described harmonised global stability testing requirements in order to facilitate access to medicines by reducing the number of different storage conditions. In the course of the discussions which led to the development of the guideline, WHO conducted a survey amongst their member states to find consensus on 30 °C/65% [relative humidity] RH as the long- term storage conditions for hot and humid regions. As no significant objections were raised in this survey, 30 °C/65% RH was defined as the long-term storage condition for Climatic Zone III/IV countries in ICH Q1F. The document was adopted by the ICH Steering Committee in February 2003 and subsequently …"
+}

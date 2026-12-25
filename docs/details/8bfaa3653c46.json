@@ -1,0 +1,48 @@
+{
+ "background_vi": "Văn bản này là dự thảo bản sửa đổi lần thứ 2 của hướng dẫn EMA về các yêu cầu hồ sơ đăng ký đối với thuốc thú y kháng ung thư (VMP), nhằm mục đích tạo điều kiện thuận lợi cho việc phát triển các sản phẩm an toàn và hiệu quả để điều trị các bệnh nghiêm trọng, đe dọa tính mạng động vật. Bản sửa đổi này cập nhật các yêu cầu về tài liệu chất lượng (Phần 2), an toàn (Phần 3) bao gồm đánh giá an toàn cho người sử dụng và rủi ro môi trường, và hiệu quả (Phần 4) gồm nghiên cứu tiền lâm sàng và thử nghiệm lâm sàng. Phạm vi mở rộng bao gồm cả các hoạt chất phát triển riêng cho thú y và có thể ngoại suy sang động vật không lấy thịt khác ngoài chó và mèo.",
+ "background_en": "This document is the draft revision 2 of the EMA guideline on dossier requirements for anticancer veterinary medicinal products (VMPs), aiming to facilitate the development of safe and efficacious products for the treatment of serious, life-threatening conditions in animals. This revision updates the requirements for quality documentation (Part 2), safety documentation (Part 3) including user safety and environmental risk assessment, and efficacy documentation (Part 4) comprising pre-clinical studies and clinical trials. The scope is expanded to include active substances specifically developed for veterinary use and allows extrapolation to non-food producing animals other than dogs and cats.",
+ "details_vi": [
+  "Về tài liệu chất lượng (Phần 2), hướng dẫn yêu cầu nhà nộp đơn phải biện minh cho dạng bào chế đã chọn liên quan đến sự an toàn của người sử dụng và tính chính xác của liều lượng, trong đó viên nén bao phim là dạng ưu tiên dùng đường uống cho chất gây độc tế bào hoặc phản ứng với DNA để giảm thiểu rủi ro tiếp xúc.",
+  "Bao bì sơ cấp phải đáp ứng tiêu chuẩn kháng trẻ em (EN ISO 8317 hoặc EN ISO 14375) như vỉ bấm để tránh việc trẻ em tiếp cận nhiều đơn vị, đồng thời thiết kế dụng cụ pha tiêm/pha uống phải giảm thiểu nguy cơ phơi nhiễm và tích tụ chất thải nguy hại cho người dùng.",
+  "Về an toàn (Phần 3), đánh giá an toàn cho người sử dụng (user safety) phải được thực hiện toàn diện qua 3 pha (trước khi dùng, khi dùng, sau khi dùng) và áp dụng cách tiếp cận dựa trên giá trị ngưỡng hoặc phương pháp liều chuẩn dựa trên giới hạn dưới (BMD(L)) đối với chất không có ngưỡng như chất tác động trực tiếp vào DNA.",
+  "Đánh giá rủi ro môi trường (Phần 4/ERA) thông thường áp dụng Pha I theo VICH GL6 đối với loài không lấy thịt, tuy nhiên do tính chất độc hại tế bào của thuốc kháng ung thư, điều khoản 'tuy nhiên' có thể được kích hoạt để yêu cầu đánh giá Pha II phù hợp.",
+  "Về hiệu quả tiền lâm sàng (Phần 4), các nghiên cứu xác định liều và khẳng định liều phải mô tả rõ cơ chế tác dụng, định nghĩa độc tính giới hạn liều (DLT) và liều dung nạp tối đa (MTD) đối với chất độc tế bào, hoặc đánh giá qua các dấu ấn sinh học dược lực học (PD-biomarkers) và thời gian bệnh không tiến triển (TTP) đối với chất không độc tế bào."
+ ],
+ "details_en": [
+  "Regarding quality documentation (Part 2), the guideline requires applicants to justify the chosen pharmaceutical form in terms of user safety and accurate dosing, preferring coated tablets for oral administration of cytotoxic or DNA-reactive substances to minimize exposure risks.",
+  "Primary packaging must comply with child-resistant standards (EN ISO 8317 or EN ISO 14375) such as blister packs to prevent children from accessing multiple units, and the design of dosing devices for solutions must reduce user exposure and hazardous waste accumulation.",
+  "Regarding safety (Part 3), a comprehensive user safety risk assessment must be conducted across three phases (pre-administration, administration, and post-administration) applying either threshold-based approaches or non-threshold approaches such as benchmark dose lower confidence limit (BMD(L)) for direct DNA-reactive substances.",
+  "For environmental risk assessment (ERA), Phase I under VICH GL6 generally applies to non-food producing species, but due to the cytotoxic properties of anticancer VMPs, the 'however clause' may be triggered to require a tailored Phase II ERA.",
+  "Regarding pre-clinical efficacy (Part 4), dose determination and confirmation studies must describe the mode of action, define dose-limiting toxicities (DLT) and maximum tolerated doses (MTD) for cytotoxic substances, or utilize pharmacodynamic biomarkers (PD-biomarkers) and time to progression (TTP) endpoints for non-cytotoxic substances."
+ ],
+ "affected_vi": "Các doanh nghiệp dược thú y phát triển, nộp hồ sơ đăng ký thuốc kháng ung thư dùng cho chó, mèo và động vật không lấy thịt khác tại Liên minh Châu Âu.",
+ "affected_en": "Veterinary pharmaceutical companies developing and submitting marketing authorization dossiers for anticancer medicines intended for dogs, cats, and other non-food producing animals in the European Union.",
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "event_vi": "Ủy ban Thuốc thú y (CVMP) thông qua dự thảo để phát hành lấy ý kiến công khai.",
+   "event_en": "Adopted by CVMP for release for consultation."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "Bắt đầu giai đoạn tham vấn công khai bản dự thảo sửa đổi lần 2.",
+   "event_en": "Start of public consultation for draft revision 2."
+  },
+  {
+   "date": "2027-04-30",
+   "event_vi": "Hạn cuối cùng nhận ý kiến đóng góp cho bản dự thảo.",
+   "event_en": "End of consultation and deadline for comments."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà phát triển sản phẩm cần rà soát lại các yêu cầu về dạng bào chế (tránh dùng viên nén bẻ được, ưu tiên bao phim) và bao bì kháng trẻ em cho các dòng sản phẩm thuốc ung thư thú y.",
+  "Cần chuẩn bị phương pháp đánh giá an toàn người sử dụng (đặc biệt là tính toán cho chất tác động DNA không có ngưỡng) và chiến lược quản lý chất thải, chất thải bài tiết từ động vật được điều trị.",
+  "Cơ quan quản lý và nhà sản xuất tại Việt Nam khi tham chiếu hoặc soạn thảo quy định có thể tham khảo cấu trúc đánh giá chặt chẽ từ chất lượng, an toàn người dùng đến thử nghiệm lâm sàng/tiền lâm sàng chuyên biệt cho nhóm thuốc kháng ung thư thú y này."
+ ],
+ "implications_en": [
+  "Product developers should review pharmaceutical form requirements (avoiding divisible tablets, prioritizing coated formulations) and child-resistant packaging for veterinary anticancer product lines.",
+  "Applicants must prepare user safety assessment methodologies (especially non-threshold calculations for DNA-reactive substances) and management strategies for waste and excreta from treated animals.",
+  "Regulatory authorities and manufacturers in Vietnam referencing or drafting guidelines can utilize this structured framework ranging from quality and user safety to specialized preclinical and clinical trials for veterinary anticancer drugs."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 11 December 2026 1 EMA/CVMP/28510/2008-Rev.2 2 Committee for Veterinary Medicinal Products (CVMP) 3 Guideline on dossier requirements for anticancer 4 veterinary medicinal products 5 6 Adoption of guideline (revision 1) by CVMP 15 July 2021 Draft revised guideline (revision 2) agreed by Efficacy Working Party (EWP-V) October 2026 Adopted by CVMP for release for consultation 3 December 2026 Start of public consultation 11 December 2026 End of consultation (deadline for comments) 30 April 2027 7 This revision will replace the current version of the CVMP guideline on dossier requirements for 8 anticancer medicinal products for dogs and cats (EMEA/CVMP/28510/2008-Rev. 1). 9 10 Comments should be provided using this template. The completed comments form should be sent to 11 vet-guidelines@ema.europa.eu. 12 13 Keywords Veterinary medicinal product, medicine, oncology, anticancer drug 14 Guideline on dossier requirements for veterinary anticancer medicinal products EMA/CVMP/28510/2008-Rev.2 Page 2/27 Guideline on dossier requirements for veterinary 15 anticancer medicinal products 16 Table of contents 17 1. Introduction (background) .................................................................... 3 18 2. Scope .................................................................................................... 4 19 3. Legal basis ............................................................................................ 4 20 4. Quality documentation (Part 2) ............................................................. 5 21 4.1. Pharmaceutical form.......................................................................................... 5 22 4.2. Primary packaging ............................................................................................ 5 23 5. Safety documentation (Part 3) .............................................................. 5 24 5.1. Pharmacological data ......................................................................................... 5 25 5.2. Toxicological data ............................................................................................. 6 26 …"
+}

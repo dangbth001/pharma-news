@@ -1,5 +1,741 @@
 [
  {
+  "id": "b238a8081f2c",
+  "source_id": "federal-register",
+  "agency": "FDA",
+  "source_name": "Federal Register (FDA)",
+  "first_seen": "2026-12-25T00:49:28+00:00",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
+  "title": "[Notice] Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
+  "published": "2026-12-28",
+  "excerpt": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.\" The guidance document provides blood establishments that collect blood and blood components with FDA's revised recommendations to reduce the risk of transfusion- transmitted malaria (TTM). Specifically, the guidance provides recommendations for donor screening, donation testing, donor deferral, and product management to reduce the risk of TTM. The Agency recommends testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species (spp.), the causative agent of malaria. The guidance announced in this notice finalizes the draft guidance of the same title dated January 2025 and supersedes the guidance of the same title dated December 2022.",
+  "date_checked": true,
+  "category": "Guideline/Guidance mới",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Sốt rét lây truyền qua đường truyền máu (TTM) là một rủi ro an toàn sinh học đối với nguồn cung cấp máu và các chế phẩm từ máu. Nhằm tối ưu hóa các biện pháp kiểm soát và tận dụng tiến bộ công nghệ chẩn đoán, FDA đã công bố dự thảo hướng dẫn vào tháng 1/2025 để lấy ý kiến đóng góp. Dựa trên dữ liệu khoa học về nguy cơ lây truyền và phản hồi từ ngành y tế về các rào cản khi triển khai xét nghiệm chọn lọc kết hợp với phỏng vấn người hiến máu, FDA đã hoàn thiện và ban hành hướng dẫn chính thức này nhằm thay thế bản hướng dẫn cũ từ tháng 12/2022.",
+   "background_en": "Transfusion-transmitted malaria (TTM) poses a continuing biological safety risk to the blood supply and related blood components. To improve control measures and leverage advancements in diagnostic testing, the FDA released a draft guidance in January 2025 for stakeholder comment. Based on scientific evidence regarding transmission risks and industry feedback on the complexities of selective testing and donor questioning, the FDA finalized this guidance to supersede the previous version issued in December 2022.",
+   "details_vi": [
+    "Văn bản đưa ra khuyến cáo cập nhật cho các cơ sở thu gom máu và thành phần máu nhằm giảm thiểu nguy cơ TTM thông qua 4 trụ cột: sàng lọc người hiến, xét nghiệm máu hiến, trì hoãn người hiến và quản lý sản phẩm máu.",
+    "Về xét nghiệm hiến máu, FDA kết luận rằng có đầy đủ cơ sở khoa học để xác định việc xét nghiệm cho từng đơn vị máu hiến là cần thiết; cơ quan này khuyến cáo sử dụng xét nghiệm khuếch đại acid nucleic (NAT) đã được FDA cấp phép để tầm soát các loài Plasmodium spp.",
+    "Đối với dạng sản phẩm, hướng dẫn áp dụng cho máu toàn phần (Whole Blood) và các thành phần máu, nhưng loại trừ rõ ràng huyết tương nguồn (Source Plasma).",
+    "Các cơ sở không cần sàng lọc yếu tố nguy cơ sốt rét hoặc xét nghiệm Plasmodium spp. đối với người hiến huyết tương nguồn, bởi vì quy trình tinh chế các dẫn xuất huyết tương từ huyết tương nguồn đã có các công đoạn loại bỏ hoặc bất hoạt mầm bệnh hiệu quả và chưa từng ghi nhận ca truyền bệnh sốt rét nào.",
+    "FDA chấp thuận việc sử dụng các thiết bị khử tác nhân gây bệnh (pathogen reduction devices) đã được FDA phê duyệt có chỉ định chống lại Plasmodium falciparum cho các chế phẩm tiểu cầu và huyết tương để thay thế cho xét nghiệm NAT.",
+    "Sự thay đổi lớn nhất so với bản dự thảo tháng 1/2025 là việc loại bỏ chiến lược xét nghiệm có chọn lọc và chuyển sang xét nghiệm từng đơn vị hiến, nhằm giải quyết các trở ngại về mặt hậu cần cũng như hạn chế của việc dựa vào bảng câu hỏi sàng lọc người hiến.",
+    "Hướng dẫn này được ban hành theo quy định Thực hành Hướng dẫn Tốt (GGP) của FDA (21 CFR 10.115), không có giá trị bắt buộc thi hành về mặt pháp lý và cho phép các cơ sở áp dụng phương pháp tiếp cận thay thế nếu đáp ứng đầy đủ các quy định luật định hiện hành."
+   ],
+   "details_en": [
+    "The document updates FDA recommendations for blood establishments collecting blood and blood components across four key areas: donor screening, donation testing, donor deferral, and product management.",
+    "Regarding testing, the FDA determined that sufficient scientific evidence supports testing each individual donation using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium spp. to adequately mitigate TTM risk.",
+    "The scope encompasses Whole Blood and blood components, explicitly excluding Source Plasma from these recommendations.",
+    "Source Plasma donors do not require screening for malaria risk factors, nor do donations require testing, because further downstream manufacturing and fractionation effectively inactivate or remove Plasmodium parasites.",
+    "Blood establishments may use FDA-approved pathogen reduction devices indicated for Plasmodium falciparum on platelets and plasma as an acceptable alternative to testing.",
+    "The transition from selective testing in the January 2025 draft to testing every blood donation in this final document addresses concerns regarding operational complexity and the unreliability of donor self-reporting questionnaires.",
+    "Issued in compliance with Good Guidance Practices (21 CFR 10.115), this guidance reflects the Agency's current thinking, does not establish legally enforceable responsibilities, and allows alternative approaches that satisfy applicable statutory requirements."
+   ],
+   "affected_vi": "Các cơ sở thu gom, xử lý máu toàn phần và thành phần máu; nhà sản xuất sinh phẩm chẩn đoán NAT sàng lọc sốt rét; và các đơn vị sản xuất chế phẩm huyết tương tại Hoa Kỳ hoặc phân phối vào thị trường Hoa Kỳ.",
+   "affected_en": "Blood establishments collecting and processing Whole Blood and blood components, manufacturers of NAT donor screening assays for malaria, and plasma fractionation facilities operating in or supplying the U.S. market.",
+   "timeline": [
+    {
+     "date": "2022-12",
+     "event_vi": "FDA ban hành bản hướng dẫn trước đó về giảm thiểu nguy cơ sốt rét lây truyền qua truyền máu.",
+     "event_en": "FDA issued the previous final guidance on reducing transfusion-transmitted malaria risk."
+    },
+    {
+     "date": "2025-01-16",
+     "event_vi": "FDA công bố bản dự thảo hướng dẫn cập nhật (90 FR 4750) để lấy ý kiến đóng góp từ các bên liên quan.",
+     "event_en": "FDA announced the availability of the updated draft guidance (90 FR 4750) for public comment."
+    },
+    {
+     "date": "2026-12-28",
+     "event_vi": "FDA công bố văn bản hướng dẫn chính thức trên Federal Register (91 FR 86208), hoàn thiện dự thảo năm 2025 và thay thế hướng dẫn năm 2022.",
+     "event_en": "FDA published the notice of availability for the final guidance in the Federal Register (91 FR 86208), finalizing the 2025 draft and superseding the 2022 guidance."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận đăng ký thuốc và chất lượng sinh phẩm/chế phẩm máu cần lưu ý sự chuyển dịch từ sàng lọc bảng hỏi sang xét nghiệm NAT phổ quát trong các hướng dẫn quốc tế tiên tiến như FDA.",
+    "Đối với các hồ sơ đăng ký dẫn xuất huyết tương (plasma derivatives), hướng dẫn này củng cố tính hợp lý của việc miễn trừ xét nghiệm sàng lọc sốt rét đầu vào nhờ các quy trình bất hoạt/loại bỏ virus và ký sinh trùng đã được thẩm định trong CMC.",
+    "Các đơn vị phát triển kỹ thuật hoặc sinh phẩm chẩn đoán in vitro cần theo dõi các tiêu chuẩn cấp phép của FDA dành cho kít thử NAT phát hiện Plasmodium spp. dùng trong sàng lọc máu."
+   ],
+   "implications_en": [
+    "Regulatory affairs and quality teams for biological/blood-derived products should note the global regulatory shift from questionnaire-based donor deferral to universal NAT screening.",
+    "For plasma derivatives registration dossiers, this guidance reinforces the scientific justification that upstream malaria NAT screening is not required for Source Plasma due to robust, validated pathogen reduction steps in CMC manufacturing.",
+    "In vitro diagnostic developers should monitor FDA licensing standards for malaria NAT screening assays intended for blood donor screening."
+   ],
+   "source_excerpt": "86208 Federal Register / Vol. 91, No. 246 / Monday, December 28, 2026 / Notices SUMMARY: The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS’ intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA) federal agencies are also required to publish notice in the Federal Register concerning each proposed collection of information before the agency’s request is submitted to OMB for approval. DATES: Comments on the collection(s) of information must be received by the OMB desk officer by February 26, 2027. ADDRESSES: Written comments and recommendations for the proposed information collection should be sent within 60 days of publication of this notice to www.reginfo.gov/public/do/ PRAMain. Find this particular information collection by selecting ‘‘Currently under 60-day Review—Open for Public Comments’’ or by using the search function. To obtain copies of a supporting statement and any related forms for the proposed collection(s) summarized in this notice, please access the CMS PRA website by copying and pasting the following web address into your web browser: https://www.cms.gov/ Regulations-and-Guidance/Legislation/ PaperworkReductionActof1995/PRA- Listing. FOR FURTHER INFORMATION CONTACT: William Parham at (410) 786–4669. SUPPLEMENTARY INFORMATION: Under the Paperwork Reduction Act of 1995 (PRA) (44 U.S.C. 3501–3520), federal agencies must obtain approval from the Office of Management and Budget (OMB) for each collection of information they conduct or sponsor. The term ‘‘collection of information’’ is defined in 44 U.S.C. 3502(3) and 5 CFR 1320.3(c) and includes agency requests or requirements that members of the public submit reports, keep records, or provide information to a third party. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency’s functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden. Information Collection 1. Type of Information Collection Request: Revision of a currently approved collection; Title of Information Collection: Proposed …"
+  },
+  "title_vi": "Khuyến cáo nhằm giảm nguy cơ sốt rét lây truyền qua truyền máu; Hướng dẫn cho ngành; Ban hành văn bản chính thức",
+  "title_en": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
+  "summary_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo ban hành hướng dẫn chính thức mang tên 'Khuyến cáo nhằm giảm nguy cơ sốt rét lây truyền qua truyền máu' (Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria). Văn bản này cung cấp các khuyến cáo sửa đổi cho các cơ sở thu gom máu và các thành phần máu nhằm giảm thiểu nguy cơ sốt rét lây truyền qua truyền máu (TTM). Hướng dẫn áp dụng cho máu toàn phần (Whole Blood) và các thành phần máu, ngoại trừ huyết tương nguồn (Source Plasma). Điểm thay đổi cốt lõi so với dự thảo tháng 1/2025 là FDA khuyến cáo xét nghiệm toàn bộ các đơn vị máu hiến bằng xét nghiệm khuếch đại acid nucleic (NAT) đã được FDA cấp phép, thay vì chiến lược xét nghiệm chọn lọc trước đây. Hướng dẫn chính thức này thay thế hướng dẫn cùng tên ban hành vào tháng 12/2022 và có hiệu lực từ thời điểm công bố ngày 28/12/2026.",
+  "summary_en": "The U.S. Food and Drug Administration (FDA) is announcing the availability of a final guidance titled 'Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.' This guidance document provides blood establishments collecting blood and blood components with revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). The recommendations apply to Whole Blood and blood components, but exclude Source Plasma. A significant shift from the January 2025 draft guidance is the recommendation to test each blood donation using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species, replacing selective testing strategies. This final guidance supersedes the guidance of the same title issued in December 2022 and took effect upon publication on December 28, 2026.",
+  "key_points_vi": [
+   "FDA khuyến cáo xét nghiệm sàng lọc từng đơn vị máu hiến bằng xét nghiệm acid nucleic (NAT) đã được FDA phê duyệt đối với các loài ký sinh trùng sốt rét Plasmodium spp.",
+   "Phạm vi áp dụng của hướng dẫn bao gồm việc thu gom máu toàn phần (Whole Blood) và các chế phẩm máu, không áp dụng cho huyết tương nguồn (Source Plasma).",
+   "Huyết tương nguồn (Source Plasma) không bắt buộc phải sàng lọc yếu tố nguy cơ sốt rét hay xét nghiệm Plasmodium spp. do quy trình sản xuất các dẫn xuất huyết tương đã có các bước loại bỏ hoặc bất hoạt tác nhân gây bệnh hiệu quả.",
+   "Cho phép các cơ sở máu sử dụng các thiết bị khử mầm bệnh (pathogen reduction devices) đã được FDA phê duyệt (có chỉ định chống lại Plasmodium falciparum) đối với tiểu cầu và huyết tương thay thế cho việc xét nghiệm.",
+   "Hướng dẫn đưa ra các khuyến cáo chi tiết liên quan đến sàng lọc người hiến máu, xét nghiệm đơn vị hiến, tiêu chuẩn trì hoãn người hiến (donor deferral) và quản lý sản phẩm máu.",
+   "FDA quyết định chuyển sang khuyến cáo xét nghiệm phổ quát (từng đơn vị máu) thay cho chiến lược xét nghiệm chọn lọc do tính phức tạp, thách thức về mặt hậu cần và hạn chế từ việc hỏi tiền sử người hiến máu.",
+   "Văn bản chính thức này hoàn thiện bản dự thảo hướng dẫn ban hành vào tháng 1/2025 và thay thế hoàn toàn bản hướng dẫn trước đó từ tháng 12/2022."
+  ],
+  "key_points_en": [
+   "FDA recommends testing each blood donation using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species (spp.), the causative agent of malaria.",
+   "The guidance applies to the collection of Whole Blood and blood components, with an exception for Source Plasma.",
+   "Source Plasma is exempt from malaria donor risk factor screening and donation testing because manufacturing processes for licensed plasma derivatives effectively remove or inactivate pathogens.",
+   "Establishments may use FDA-approved pathogen reduction devices indicated for use against Plasmodium falciparum on platelets and plasma in lieu of NAT testing.",
+   "The guidance details specific measures regarding donor screening, donation testing, donor deferral criteria, and blood product management to reduce TTM risk.",
+   "Universal testing for each blood donation was adopted instead of selective testing based on feedback highlighting logistical challenges and the inherent limitations of donor questioning.",
+   "This guidance finalizes the draft guidance published in January 2025 and supersedes the earlier guidance document issued in December 2022."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "detailed": true,
+  "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26324.pdf",
+  "cluster_id": "b238a8081f2c",
+  "is_primary": true
+ },
+ {
+  "id": "93b2b9ee45f3",
+  "source_id": "federal-register",
+  "agency": "FDA",
+  "source_name": "Federal Register (FDA)",
+  "first_seen": "2026-12-25T00:49:28+00:00",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
+  "title": "[Notice] Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List",
+  "published": "2026-12-28",
+  "excerpt": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Pharmacy Compounding Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on scientific, technical, and medical issues concerning drug compounding under sections 503A and 503B of the Federal Food, Drug, and Cosmetic Act and, as required, any other product for which the Food and Drug Administration has regulatory responsibility. The meeting will be open to the public. FDA is establishing a docket for public comments on this document.",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Draft",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Theo Mục 503A của Luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act), các dược sĩ hoặc bác sĩ được cấp phép pha chế thuốc phải sử dụng các chất dược phẩm dạng nguyên liệu (bulk drug substances) đáp ứng các tiêu chuẩn chuyên khảo USP/NF hoặc phải nằm trong Danh mục chất dược phẩm dạng nguyên liệu được phép theo quy định (503A Bulks List). FDA tổ chức các cuộc họp Ủy ban Cố vấn Pha chế Dược phẩm nhằm thu thập ý kiến tư vấn khoa học, kỹ thuật và y tế về việc có nên đưa các chất dược phẩm dạng nguyên liệu được đề cử cụ thể vào danh mục này hay không.",
+   "background_en": "Under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act), human drug products compounded by licensed pharmacists or physicians must use bulk drug substances that comply with USP/NF monograph standards or appear on the 503A Bulk Drug Substances List established through regulations. FDA convenes Pharmacy Compounding Advisory Committee meetings to gather scientific, technical, and medical advice on whether specific nominated bulk drug substances should be included on this list.",
+   "details_vi": [
+    "FDA thông báo tổ chức cuộc họp của Ủy ban Cố vấn Pha chế Dược phẩm vào ngày 17 và 18 tháng 02 năm 2027 tại khuôn viên White Oak và trực tuyến.",
+    "Trong phiên họp ngày 17 tháng 02 năm 2027, ủy ban xem xét ba chất gồm Pegylated Mechano Growth Factor (PEG-MGF) dùng cho chữa lành vết thương, GHK-Cu dùng cho rụng tóc nội tiết tố nam, tổn thương da do ánh nắng và chữa lành vết thương, cùng Dihexa acetate dùng cho suy giảm nhận thức nhẹ và chứng mất trí nhớ.",
+    "Trong phiên họp ngày 18 tháng 02 năm 2027, ủy ban thảo luận về hai chất gồm Melanotan II dùng cho chứng rối loạn cương dương và Ropocamptide dùng cho chữa lành vết thương và u hắc tố.",
+    "Cơ quan thiết lập hồ sơ công khai mang số hiệu FDA-2026-N-15119 để tiếp nhận ý kiến đóng góp bằng văn bản và điện tử từ công chúng.",
+    "Hạn chót để gửi ý kiến góp ý đến hồ sơ công khai là ngày 10 tháng 02 năm 2027 trước 11:59 tối theo giờ Miền Đông; các ý kiến nộp muộn sẽ không được xem xét.",
+    "Cá nhân muốn đăng ký phát biểu trực tiếp hoặc trực tuyến trong phiên điều trần công khai mở phải thông báo cho người liên hệ trước 5:00 chiều ngày 22 tháng 01 năm 2027.",
+    "Tài liệu nền tảng sẽ được FDA công bố trên trang web của cơ quan chậm nhất là 2 ngày làm việc trước khi cuộc họp diễn ra.",
+    "Quy định nộp ý kiến chứa thông tin bảo mật thương mại đòi hỏi phải gửi hai bản gồm một bản chứa thông tin bảo mật và một bản đã che kín thông tin bảo mật để dán lên cổng thông tin công cộng."
+   ],
+   "details_en": [
+    "FDA announces a public advisory committee meeting of the Pharmacy Compounding Advisory Committee to be held on February 17 and 18, 2027, at the White Oak Campus and via online platforms.",
+    "During the session on February 17, 2027, the committee will evaluate three substances: Pegylated Mechano Growth Factor (PEG-MGF) for wound healing, GHK-Cu for androgenic alopecia, skin photodamage, and wound healing, and Dihexa acetate for mild cognitive impairment and dementia.",
+    "During the session on February 18, 2027, the committee will discuss two substances: Melanotan II for erectile dysfunction and Ropocamptide for wound healing and melanoma.",
+    "The agency has established a public docket under Docket No. FDA-2026-N-15119 to collect written and electronic comments from the public.",
+    "The deadline for submitting comments to the public docket is February 10, 2027, by 11:59 p.m. Eastern Time; late-filed comments will not be considered.",
+    "Individuals wishing to register for an oral presentation during the open public hearing session must notify the contact person by 5:00 p.m. Eastern Time on January 22, 2027.",
+    "Background materials will be made publicly available on the FDA website no later than 2 business days before the meeting.",
+    "Submissions containing confidential business information must follow the requirement to submit two total copies, one with confidential information marked and one redacted for public posting."
+   ],
+   "affected_vi": "Các cơ sở pha chế dược phẩm, dược sĩ, bác sĩ, các nhà tài trợ hoặc bên đề cử các chất dược phẩm dạng nguyên liệu, và cộng đồng quan tâm đến quy định pha chế thuốc theo Mục 503A của Luật FD&C.",
+   "affected_en": "Compounding pharmacies, pharmacists, physicians, sponsors or nominators of bulk drug substances, and the public interested in drug compounding regulations under Section 503A of the FD&C Act.",
+   "timeline": [
+    {
+     "date": "2027-01-22",
+     "event_vi": "Hạn chót đăng ký yêu cầu phát biểu ý kiến công khai tại cuộc họp.",
+     "event_en": "Deadline to submit requests to make oral public presentations at the meeting."
+    },
+    {
+     "date": "2027-01-27",
+     "event_vi": "Thời hạn người liên hệ thông báo cho người đăng ký về khung thời gian phát biểu.",
+     "event_en": "Date by which contact persons will notify interested persons regarding their speaking requests and timeframes."
+    },
+    {
+     "date": "2027-02-10",
+     "event_vi": "Hạn chót gửi ý kiến góp ý công khai vào hồ sơ điện tử FDA-2026-N-15119.",
+     "event_en": "Deadline for submitting public comments to docket FDA-2026-N-15119."
+    },
+    {
+     "date": "2027-02-17",
+     "event_vi": "Ngày họp đầu tiên của Ủy ban Cố vấn Pha chế Dược phẩm thảo luận các chất PEG-MGF, GHK-Cu và Dihexa acetate.",
+     "event_en": "First day of the Pharmacy Compounding Advisory Committee meeting discussing PEG-MGF, GHK-Cu, and Dihexa acetate."
+    },
+    {
+     "date": "2027-02-18",
+     "event_vi": "Ngày họp thứ hai của Ủy ban Cố vấn Pha chế Dược phẩm thảo luận các chất Melanotan II và Ropocamptide.",
+     "event_en": "Second day of the Pharmacy Compounding Advisory Committee meeting discussing Melanotan II and Ropocamptide."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát sao kết quả đánh giá của ủy ban đối với các chất dược phẩm dạng nguyên liệu được xem xét để nắm bắt xu hướng chính sách quản lý hoạt động pha chế thuốc vô trùng và không vô trùng tại Mỹ.",
+    "Doanh nghiệp và các bên liên quan có thể tham khảo quy trình nộp ý kiến công khai hoặc tài liệu nền tảng khi cần tham gia vào các tiến trình vận động chính sách hoặc giải trình kỹ thuật tương tự.",
+    "Lưu ý các mốc thời gian gấp gáp liên quan đến việc nộp dữ liệu ý kiến đóng góp trước ngày 10/02/2027 nếu có liên quan trực tiếp đến nguồn cung ứng nguyên liệu."
+   ],
+   "implications_en": [
+    "Closely monitor the committee's evaluation results regarding the reviewed bulk drug substances to understand policy trends regulating compounding practices in the US.",
+    "Stakeholders can reference the public comment submission process and background document availability procedures when participating in similar regulatory advocacy or technical justifications.",
+    "Take note of strict deadlines such as the February 10, 2027 comment closing date if operations involve the relevant bulk drug substances."
+   ],
+   "source_excerpt": "86210 Federal Register / Vol. 91, No. 246 / Monday, December 28, 2026 / Notices limitations of donor questioning, the final guidance recommends testing each blood donation for malaria. In addition to this change, editorial changes were made to improve clarity. The guidance announced in this notice finalizes the draft guidance of the same title dated January 2025 and supersedes the guidance of the same title dated December 2022. This guidance is being issued consistent with FDA’s good guidance practices regulation (21 CFR 10.115). The guidance represents the current thinking of FDA on ‘‘Recommendations to Reduce the Risk of Transfusion- Transmitted Malaria.’’ It does not establish any rights for any person and is not binding on FDA or the public. You can use an alternative approach if it satisfies the requirements of the applicable statutes and regulations. II. Paperwork Reduction Act of 1995 While this guidance contains no collection of information, it does refer to previously approved FDA collections of information. The previously approved collections of information are subject to review by the Office of Management and Budget (OMB) under the Paperwork Reduction Act of 1995 (PRA) (44 U.S.C. 3501–3521). The collections of information in 21 CFR part 601 and Form FDA 356h have been approved under OMB control number 0910–0338; and the collections of information in 21 CFR parts 606 and 630 have been approved under OMB control number 0910–0116. III. Electronic Access Persons with access to the internet may obtain the guidance at either https://www.fda.gov/vaccines-blood- biologics/guidance-compliance- regulatory-information-biologics/ biologics-guidances, https:// www.fda.gov/regulatory-information/ search-fda-guidance-documents, or https://www.regulations.gov. Grace R. Graham, Deputy Commissioner for Policy, Legislation, and International Affairs. [FR Doc. 2026–26324 Filed 12–23–26; 8:45 am] BILLING CODE 4164–01–P DEPARTMENT OF HEALTH AND HUMAN SERVICES Food and Drug Administration [Docket No. FDA–2026–N–15119] Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments—Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List AGENCY: Food and Drug Administration, HHS. ACTION: Notice; establishment of a public docket; request for comments. SUMMARY: The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Pharmacy Compounding …"
+  },
+  "title_vi": "Thông báo họp Ủy ban Cố vấn Pha chế Dược phẩm của FDA; Thiết lập Hồ sơ công khai; Yêu cầu góp ý về các chất dược phẩm dạng nguyên liệu được đề xuất đưa vào Danh mục chất dược phẩm dạng nguyên liệu theo Mục 503A",
+  "title_en": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments—Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List",
+  "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo về cuộc họp sắp tới của Ủy ban Cố vấn Pha chế Dược phẩm (Pharmacy Compounding Advisory Committee) sẽ diễn ra theo hình thức kết hợp trực tiếp và trực tuyến vào tháng 2 năm 2027. Mục đích của cuộc họp là để ủy ban thảo luận, đưa ra ý kiến tư vấn và khuyến nghị khoa học, kỹ thuật và y tế về các chất dược phẩm dạng nguyên liệu (bulk drug substances) được đề cử đưa vào Danh mục chất dược phẩm dạng nguyên liệu theo Mục 503A của Luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C Act). Các chất được xem xét trong cuộc họp gồm Pegylated Mechano Growth Factor (PEG-MGF), GHK-Cu, Dihexa acetate, Melanotan II và Ropocamptide cho các chỉ định khác nhau như chữa lành vết thương, rụng tóc và suy giảm nhận thức. FDA thiết lập một hồ sơ công khai (docket FDA-2026-N-15119) để tiếp nhận ý kiến đóng góp bằng văn bản từ công chúng cho đến hết ngày 10 tháng 02 năm 2027.",
+  "summary_en": "The Food and Drug Administration (FDA) announces an upcoming hybrid public advisory committee meeting of the Pharmacy Compounding Advisory Committee scheduled for February 2027. The purpose of the meeting is for the committee to discuss, provide advice, and make scientific, technical, and medical recommendations regarding bulk drug substances nominated for inclusion on the Section 503A Bulk Drug Substances List under the Federal Food, Drug, and Cosmetic Act (FD&C Act). Substances to be discussed include Pegylated Mechano Growth Factor (PEG-MGF), GHK-Cu, Dihexa acetate, Melanotan II, and Ropocamptide for various uses such as wound healing, alopecia, and cognitive impairment. FDA has established a public docket (FDA-2026-N-15119) to receive public comments until February 10, 2027.",
+  "key_points_vi": [
+   "Ủy ban Cố vấn Pha chế Dược phẩm của FDA sẽ tổ chức họp trực tiếp tại khuôn viên White Oak và trực tuyến qua nền tảng hội nghị truyền hình.",
+   "Cuộc họp diễn ra trong hai ngày: ngày 17 tháng 02 năm 2027 (từ 8:00 sáng đến 5:20 chiều) và ngày 18 tháng 02 năm 2027 (từ 8:00 sáng đến 2:20 chiều theo giờ Miền Đông).",
+   "Ngày 17/02/2027, ủy ban thảo luận về các chất: Pegylated Mechano Growth Factor (PEG-MGF) cho chỉ định chữa lành vết thương, GHK-Cu cho rụng tóc nội tiết tố nam, tổn thương da do ánh nắng và chữa lành vết thương, cùng Dihexa acetate cho suy giảm nhận thức nhẹ và chứng mất trí nhớ.",
+   "Ngày 18/02/2027, ủy ban thảo luận về các chất: Melanotan II cho chứng rối loạn cương dương và Ropocamptide cho chữa lành vết thương và u hắc tố (melanoma).",
+   "Hạn chót để gửi ý kiến đóng góp công khai qua cổng điện tử regulations.gov hoặc bằng văn bản đến hồ sơ số FDA-2026-N-15119 là ngày 10 tháng 02 năm 2027 lúc 11:59 tối theo giờ Miền Đông.",
+   "Các cá nhân muốn thuyết trình công khai bằng miệng trong phiên họp phải thông báo và nộp tóm tắt bằng chứng trước 5:00 chiều ngày 22 tháng 01 năm 2027.",
+   "Tài liệu nền tảng cho cuộc họp dự kiến sẽ được FDA công bố trên trang web của cơ quan chậm nhất là 2 ngày làm việc trước khi cuộc họp diễn ra.",
+   "Thông tin nộp chứa nội dung bảo mật thương mại phải tuân thủ hướng dẫn gửi hai bản (một bản đầy đủ đóng dấu bảo mật và một bản đã che thông tin bảo mật để công khai)."
+  ],
+  "key_points_en": [
+   "The FDA Pharmacy Compounding Advisory Committee will hold a public meeting in a hybrid format at the White Oak Campus and via an online teleconferencing/video conferencing platform.",
+   "The meeting is scheduled for two days: February 17, 2027 (8 a.m. to 5:20 p.m. ET) and February 18, 2027 (8 a.m. to 2:20 p.m. ET).",
+   "On February 17, 2027, the committee will discuss Pegylated Mechano Growth Factor (PEG-MGF) for wound healing, GHK-Cu for androgenic alopecia, skin photodamage, and wound healing, and Dihexa acetate for mild cognitive impairment and dementia.",
+   "On February 18, 2027, the committee will discuss Melanotan II for erectile dysfunction and Ropocamptide for wound healing and melanoma.",
+   "The deadline to submit electronic or written public comments to docket FDA-2026-N-15119 via regulations.gov is February 10, 2027, by 11:59 p.m. Eastern Time.",
+   "Individuals interested in making oral presentations during the open public hearing must notify the contact person and submit a brief statement by 5:00 p.m. Eastern Time on January 22, 2027.",
+   "FDA intends to make background materials available to the public no later than 2 business days before the meeting on the FDA website.",
+   "Submissions containing confidential business information must follow specific two-copy instructions (one confidential copy and one redacted public copy)."
+  ],
+  "deadline": "2027-02-10",
+  "relevant": true,
+  "detailed": true,
+  "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26316.pdf",
+  "cluster_id": "93b2b9ee45f3",
+  "is_primary": true
+ },
+ {
+  "id": "418eb1974f3d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzhGeW80UFBaZkRrYWxXSUc0QXF3a0dfQW5VSnpHY0hsOEVhMGJTdGZMYV9NdzZfcUNKSkEzZzFwQjVuNWMxUVJKamZDUFJNbzZNTmZkNUtFa09oU3lFbE9nWTJTSlA2Y3pjOW9sbmNTZWI2VXlQZEpoekpZVkYxUW9OWkQ1aWE5N1Ruc3I3aG9tc1BGeTc4Z2RTWnVxTS1rdkxPc19rbVlVdm1EM3lyVnVOa0d5dw?oc=5",
+  "title": "Quyết định 1119/QĐ-QLD 2026 thu hồi thuốc Meyer Vita BP vi phạm mức độ 2",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://luatvietnam.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi thuốc Meyer Vita BP vi phạm chất lượng mức độ 2",
+  "title_en": "Recall of Meyer Vita BP medicine due to level 2 quality violation",
+  "summary_vi": "Cục Quản lý Dược ra Quyết định 1119/QĐ-QLD 2026 thu hồi lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2. Việc thu hồi áp dụng trên phạm vi toàn quốc.",
+  "summary_en": "The Drug Administration of Vietnam issued Decision No. 1119/QĐ-QLD 2026 to recall the drug batch Meyer Vita BP due to a level 2 quality violation. The recall is implemented nationwide.",
+  "key_points_vi": [
+   "Tên thuốc: Meyer Vita BP",
+   "Mức độ vi phạm: Mức độ 2",
+   "Quyết định số: 1119/QĐ-QLD 2026"
+  ],
+  "key_points_en": [
+   "Product name: Meyer Vita BP",
+   "Violation level: Level 2",
+   "Decision number: 1119/QĐ-QLD 2026"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa37d31f325f",
+  "is_primary": false
+ },
+ {
+  "id": "7cd0aea7d07b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORURJclpvOW9aejRkNm5GMW9lQjgxZmx6N29sSXM0bUtGckNGb1YwQWdwMjY5ZWpMVWdLUWZFQVF4Z1hQOUJHb1llUkVmOThnblhsd2tuWFd6ZDBXMmlwUXdLd3dZUEVVelM2ZThORGhIRUJ6MmZ4Q0NYR29DcDdvTkVORzlDT3h6UHBLcFRTX3hwbkh3SkladG1DZEtKTE0y?oc=5",
+  "title": "Thu hồi 3 loại kem dưỡng trắng da, trị nám không đạt chất lượng",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://baolaocai.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 3 loại kem dưỡng trắng da, trị nám không đạt chất lượng",
+  "title_en": "Recall of 3 types of skin whitening and melasma treatment creams failing quality standards",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc 3 loại kem dưỡng trắng da và trị nám không đạt tiêu chuẩn chất lượng theo quy định.",
+  "summary_en": "The Drug Administration of Vietnam announced the nationwide recall of 3 types of skin whitening and melasma treatment creams that failed to meet quality standards.",
+  "key_points_vi": [
+   "Sản phẩm bị thu hồi: 3 loại kem dưỡng trắng da, trị nám",
+   "Lý do: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Recalled products: 3 types of whitening and melasma creams",
+   "Reason: Failure to meet quality standards"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "85862181f4c9",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbTFKZkdXSE9iZzRCRmVMSFExTkE5eUtDc2RqanYxdldwbkU2UlNNY2hoWHl3dmJTNFl6VHdNUlpiWnpkbG1nc0pWSkJiLXBWSXRySmhkRzE5VTJkcm12blUzRWsybU41Y3A2d1VldXVxVmRYUEVkRGlhVHhjVXdOMS1rOFFHZmwtMzVJaGNPazN5WU9iWUFORXZkWUJjOWpJMGY4eWNmNWluTktpRTdBbER5Ym5PckU?oc=5",
+  "title": "Mỹ phẩm Ngô Gia có hai lô mỹ phẩm bị thu hồi sau kiểm nghiệm chất lượng",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi hai lô mỹ phẩm Ngô Gia sau kiểm nghiệm chất lượng",
+  "title_en": "Recall of two batches of Ngo Gia cosmetics following quality testing",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi hai lô mỹ phẩm mang thương hiệu Ngô Gia sau khi kết quả kiểm nghiệm cho thấy không đạt chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall of two batches of Ngo Gia cosmetics after quality test results showed they failed to meet standards.",
+  "key_points_vi": [
+   "Thương hiệu: Ngô Gia",
+   "Số lượng: Hai lô mỹ phẩm",
+   "Lý do: Không đạt chất lượng qua kiểm nghiệm"
+  ],
+  "key_points_en": [
+   "Brand: Ngo Gia",
+   "Quantity: Two cosmetic batches",
+   "Reason: Failed quality testing"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "9b110e9e2412",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTzZtZWJqSFJvZ0NxT1Zad2tQcEliR2Fqb0xDMDA1UklYa3ZxclRMOEw3VXltUVR5OUpDOHVNckgxTTdLcWFTWGF4clRWVXZBaDYxMjZncXJyLUMwS1lKeENXVWxaM3ljTDcyZXlmb3JtMjRCeFVVcTFneWV1bUpRTjdoOGxUMHRnei1Ib09lNjNBQ0xLQnJQRFJYUV9Dc3ZVOWxkR252c0tLbGM3MmNNQUIwYWJyQQ?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi toàn quốc 2 mỹ phẩm của Công ty Hoàng Giang",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành, thu hồi toàn quốc 2 mỹ phẩm của Công ty Hoàng Giang",
+  "title_en": "Suspension of circulation and nationwide recall of 2 cosmetic products from Hoang Giang Company",
+  "summary_vi": "Cục Quản lý Dược ra thông báo đình chỉ lưu hành và thu hồi trên toàn quốc 2 sản phẩm mỹ phẩm do Công ty Hoàng Giang chịu trách nhiệm đưa ra thị trường.",
+  "summary_en": "The Drug Administration of Vietnam issued a notice to suspend circulation and recall nationwide 2 cosmetic products marketed by Hoang Giang Company.",
+  "key_points_vi": [
+   "Công ty chịu trách nhiệm: Công ty Hoàng Giang",
+   "Sản phẩm: 2 sản phẩm mỹ phẩm",
+   "Hình thức xử lý: Đình chỉ lưu hành và thu hồi toàn quốc"
+  ],
+  "key_points_en": [
+   "Responsible company: Hoang Giang Company",
+   "Products: 2 cosmetic products",
+   "Action: Circulation suspension and nationwide recall"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "6973a44c48a5",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUR0RUJZTkF6UG84RVZWc19ldkQ4dE1Lb0RhbU53RXNmOXIxUFRMYjJhZG9jbi13ZE4wS0F4YzFjZGM5aC1heUktZUllT01zYlN3a2dqdFZRZ0p4NnR1VlJRa1Eyb1I0SUV0TE5lTm5aSGpDRWtsaEJNSGxNOGxvMmxmN3NWczdVRHh3c1pSazRaTlcxaVZYeUdXdmdtb21LcllqUVNra3RYemhCMlAxUnRFNmhQZ3hTUFZ0OHk3WGRhRFRKQTVsZjFROWRpdmdyTVVOb3VPdmg?oc=5",
+  "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Công ty Meyer - BPC do vi phạm chất lượng mức độ 2",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://gocnhinphaply.nguoiduatin.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Công ty Meyer - BPC",
+  "title_en": "Nationwide recall of drug batch Meyer Vita BP by Meyer - BPC Company due to level 2 quality violation",
+  "summary_vi": "Cục Quản lý Dược quyết định thu hồi toàn quốc lô thuốc Meyer Vita BP do Công ty Meyer - BPC sản xuất do vi phạm chất lượng mức độ 2.",
+  "summary_en": "The Drug Administration of Vietnam decided to recall nationwide the drug batch Meyer Vita BP manufactured by Meyer - BPC Company due to a level 2 quality violation.",
+  "key_points_vi": [
+   "Nhà sản xuất: Công ty Meyer - BPC",
+   "Sản phẩm: Lô thuốc Meyer Vita BP",
+   "Mức độ vi phạm: Mức độ 2"
+  ],
+  "key_points_en": [
+   "Manufacturer: Meyer - BPC Company",
+   "Product: Meyer Vita BP drug batch",
+   "Violation level: Level 2"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa37d31f325f",
+  "is_primary": false
+ },
+ {
+  "id": "692025ab7eb9",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemF6M3RoNzFnTF9GWTh4TklEeDJIV2lTUXlEUkJ3bjhIV1pOOEZvT21kUzh6UnFLMWRjMFBtYmEwbGhvM3hGOHdHNmdpcmpwTlpKeTRLOWt6RjVyOE1BZkstMkVmVTN3RU9naTBzWlR6YkpDdF96YURXUjh0dUYxNHY1aHp2Z004YU9YdWRicHBMSUNUQk96M21uWU01SlJ2T0FmaTNVWHhfNDA?oc=5",
+  "title": "Thu hồi toàn quốc 2 sản phẩm mặt nạ tóc EVERYGREEN vi phạm quy định",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 2 sản phẩm mặt nạ tóc EVERYGREEN vi phạm quy định",
+  "title_en": "Nationwide recall of 2 EVERYGREEN hair mask products violating regulations",
+  "summary_vi": "Cục Quản lý Dược ban hành quyết định thu hồi trên phạm vi toàn quốc đối với 2 sản phẩm mặt nạ tóc nhãn hiệu EVERYGREEN do vi phạm các quy định quản lý.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall decision for 2 EVERYGREEN hair mask products due to regulatory violations.",
+  "key_points_vi": [
+   "Sản phẩm: 2 mặt nạ tóc EVERYGREEN",
+   "Phạm vi: Toàn quốc",
+   "Lý do: Vi phạm quy định"
+  ],
+  "key_points_en": [
+   "Products: 2 EVERYGREEN hair masks",
+   "Scope: Nationwide",
+   "Reason: Regulatory violation"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "cacdf3e2df15",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnlWdXlFbi1meWI5VURSWUs3RXNfTmlpWm5LbGxCWEdDUE9kQ0tsX0NKZVMxS1ZkdHE5VUdnSWtCVV8tXzJLaXVnVjlTVnNkekdkd0F1M3Y4NmVlY2hxbEhXTkd0VG1FbFZvNkw0dU0xREFIOUZlLVJaZXNlUHJxYkJZSzdDRTRNWDBqazRzczN3eHBkSTJZaWdaWGNmWDFzZS1JdU5BbEVET2MxTVFjVU80QjJqUDJx?oc=5",
+  "title": "Thu hồi toàn quốc lô kem Bạch Ngọc Linh do không đạt chỉ tiêu chất lượng",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô kem Bạch Ngọc Linh do không đạt chất lượng",
+  "title_en": "Nationwide recall of Bach Ngoc Linh cream batch due to failing quality standards",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi toàn quốc một lô sản phẩm kem Bạch Ngọc Linh do kết quả kiểm nghiệm không đạt chỉ tiêu chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of a batch of Bach Ngoc Linh cream because test results failed quality specifications.",
+  "key_points_vi": [
+   "Sản phẩm: Lô kem Bạch Ngọc Linh",
+   "Lý do: Không đạt chỉ tiêu chất lượng"
+  ],
+  "key_points_en": [
+   "Product: Bach Ngoc Linh cream batch",
+   "Reason: Failure to meet quality standards"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "2484f685478a",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGpjQkl6Qzlhbi1lWWZxRDNkZGVqS1pXWnpsbUlGOVZYMkE0c0cwZWNieUNhcHk2ZnZBWVRmeXV4MWN2ckREY21DaEQ1Z0dzSWVsYkdod28tY3RJU0szUmVIZDdUVTdYbG5BMEltclVyUE9iMXNQTzJ3QlJ6M3Z3TVluRzFLNVlJWFZhMXV0Q0tveUxvNXF2empCWXNldTNhVVppVUxLRTBZckdzeWlxclpwMFYtbDNHLTBGWTZjOGJZRkdHVG9RbjBialFMMDlQZ04wY1lQYVU?oc=5",
+  "title": "Thu hồi, tiêu hủy toàn quốc lô kem dưỡng trắng da body Milk Cream không đạt chỉ tiêu độ ổn định",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi, tiêu hủy toàn quốc lô kem dưỡng trắng da body Milk Cream không đạt độ ổn định",
+  "title_en": "Nationwide recall and destruction of Milk Cream body whitening cream batch failing stability requirements",
+  "summary_vi": "Cục Quản lý Dược yêu cầu thu hồi và tiêu hủy toàn quốc lô kem dưỡng trắng da body Milk Cream do không đạt chỉ tiêu độ ổn định theo quy định.",
+  "summary_en": "The Drug Administration of Vietnam requested the nationwide recall and destruction of a batch of Milk Cream body whitening cream due to failing stability specifications.",
+  "key_points_vi": [
+   "Sản phẩm: Lô kem dưỡng trắng da body Milk Cream",
+   "Biện pháp: Thu hồi và tiêu hủy toàn quốc",
+   "Lý do: Không đạt chỉ tiêu độ ổn định"
+  ],
+  "key_points_en": [
+   "Product: Milk Cream body whitening cream batch",
+   "Action: Nationwide recall and destruction",
+   "Reason: Failure to meet stability specifications"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "aa37d31f325f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmNoaEF1WG4td001NG5lNi1kdXQ0S0xjakpJeDNiUm45eTBHQ3FyOW1yOF9UYU1OamtfUHFZdGt3UERhVWtmTjhDbGtaRVp0VlRGdC1INXB0RkN1azAwdEhpdVczVDNtRTJLNXd2d21mbnN2c0thV1FjV1dTTFNCcHc5eXNKWmtpQUw0LTVwWDNXdkRRM1Vvb0t4SnVjc3I5STBkN3VrMTlidFJERGF3QmNSSlRieVZi?oc=5",
+  "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP vi phạm chất lượng mức độ 2",
+  "title_en": "Nationwide recall of drug batch Meyer Vita BP due to level 2 quality violation",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2, ảnh hưởng đến an toàn sử dụng.",
+  "summary_en": "The Drug Administration of Vietnam announced the nationwide recall of the Meyer Vita BP drug batch due to a level 2 quality violation affecting safety.",
+  "key_points_vi": [
+   "Sản phẩm: Lô thuốc Meyer Vita BP",
+   "Mức độ vi phạm: Mức độ 2",
+   "Phạm vi: Toàn quốc"
+  ],
+  "key_points_en": [
+   "Product: Meyer Vita BP drug batch",
+   "Violation level: Level 2",
+   "Scope: Nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa37d31f325f",
+  "is_primary": true
+ },
+ {
+  "id": "fcb7d2b6cc1c",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNLbUVIdmExdWJ0V3JEaDJNOE5UbFNvTVBDdHRyaE9oZDJselI5LV9uMHBoaVQyZUZpRHJZZzhBMmRiU3RLeF9ZR2pCY1Z3WDQycVFaSENwaWFpMll5aGdTUkRjODYyR0NBU1RnWTQ2czc0cU5vLS1EZ3FiUlk5Mmlkby1rQWtwVmZfdTJWanlkZl93ZXN6SHNmY0NVeHBPQjdSNUI4V04wVHFQQTBOT2tURlJlVlIxdU9NcWptaUV2ZUdxYXMzMWpDalljMS1xbWRZcQ?oc=5",
+  "title": "Thu hồi 41 mỹ phẩm do Trang Ly sản xuất: 11 doanh nghiệp liên quan khâu đưa hàng ra thị trường",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 sản phẩm mỹ phẩm do Trang Ly sản xuất và liên quan 11 doanh nghiệp phân phối",
+  "title_en": "Recall of 41 cosmetic products manufactured by Trang Ly involving 11 distribution companies",
+  "summary_vi": "Cục Quản lý Dược ra lệnh thu hồi 41 sản phẩm mỹ phẩm do Trang Ly sản xuất, liên quan đến 11 doanh nghiệp tham gia khâu phân phối và đưa hàng ra thị trường.",
+  "summary_en": "The Drug Administration of Vietnam ordered the recall of 41 cosmetic products manufactured by Trang Ly, involving 11 companies engaged in distribution and marketing.",
+  "key_points_vi": [
+   "Nhà sản xuất: Trang Ly",
+   "Số lượng sản phẩm: 41 mỹ phẩm",
+   "Số doanh nghiệp liên quan: 11 doanh nghiệp"
+  ],
+  "key_points_en": [
+   "Manufacturer: Trang Ly",
+   "Quantity: 41 cosmetic products",
+   "Involved companies: 11 companies"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "9ab990ce8b42",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmhjY2NnQWVUQjNVckNxN2ptaTc1eFJISDRvUHh6QmY5N3BSeWZKTlJLNFpBYmprdXNGb2tkLWtSbG5WQUpKMk5HQkNqSGowTXRHc1NqWkR2R25icmpGWnZaZVUzai1Hd3F4NW1SUjM1elVDc0pmeHo2N3dWYklQSmF5WkhkRlI0c291LUx3UmlfblVoX3ZBb01ERmdaeXZqQ3dTWUh4TQ?oc=5",
+  "title": "Công ty Hoàng Giang bị phạt 140 triệu đồng vì vi phạm về mỹ phẩm",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Công ty Hoàng Giang bị phạt 140 triệu đồng vì vi phạm về mỹ phẩm",
+  "title_en": "Hoang Giang Company fined 140 million VND for cosmetics violations",
+  "summary_vi": "Công ty Hoàng Giang đã bị xử phạt vi phạm hành chính số tiền 140 triệu đồng do có các vi phạm liên quan đến lĩnh vực mỹ phẩm.",
+  "summary_en": "Hoang Giang Company was administratively fined 140 million VND due to violations related to the cosmetics sector.",
+  "key_points_vi": [
+   "Mức phạt: 140 triệu đồng",
+   "Lĩnh vực vi phạm: Mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Fine amount: 140 million VND",
+   "Violation sector: Cosmetics"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "97c6d2028fdb",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREtXTWQxa2llVXhWRjNGRXBrcG5JQlVTa25LcVRsWUlYZGxtTGpPbS1fNzdFVFVibnc4eDJ0bVhMUlNocGRuWFAxOUlSZlhVVEpLTldaUm9RQ1NROS11RXVFQ3phVXBiVlBWdkE4aTltMzlXdnNrRFVYQmVsNjQ5Z0FtTWl2aFFSdndFNm9qUFhISng0a0NmVg?oc=5",
+  "title": "Thu hồi 3 lô kem dưỡng da, chống nắng do vi phạm chất lượng",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://vietnamnet.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 3 lô kem dưỡng da, chống nắng do vi phạm chất lượng",
+  "title_en": "Recalling 3 lots of skin cream and sunscreen due to quality violations",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi 3 lô sản phẩm kem dưỡng da và chống nắng trên thị trường do không đảm bảo tiêu chuẩn chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced the recall of 3 lots of skin cream and sunscreen products on the market due to failure to meet quality standards.",
+  "key_points_vi": [
+   "Sản phẩm bị thu hồi: 3 lô kem dưỡng da, chống nắng",
+   "Nguyên nhân: Vi phạm chất lượng"
+  ],
+  "key_points_en": [
+   "Products recalled: 3 lots of skin cream and sunscreen",
+   "Reason: Quality violations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "2189d57d2530",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1FDUnZqQzROcmk2ajFPSkkwMHpvS0hYY3RYR0hSUmNpb2ZlNUJPT0Q1U29Ua3VvRHhoQkNXbFlxR1p6Ym95OTVBX1BISzBmSE8zNWNWQk1ya2cyemZWWGNQZzUyRnlSRVFURlB2Zm14LXVremRlaGtiUEVySUMxR3Rlbl9MUTJodzRpYzZuOV9Lb0tSTG5NUnlycnFGdHF0czk4VDd5bk1wN0Nrb3dr?oc=5",
+  "title": "Cục Quản lý Dược yêu cầu ngừng dùng lô Meyer Vita BP vi phạm mức độ 2",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://kienthuc.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược yêu cầu ngừng dùng lô Meyer Vita BP vi phạm mức độ 2",
+  "title_en": "DAV requests discontinuation of level 2 violating lot Meyer Vita BP",
+  "summary_vi": "Cục Quản lý Dược đã có văn bản yêu cầu ngừng sử dụng lô sản phẩm Meyer Vita BP do vi phạm chất lượng mức độ 2.",
+  "summary_en": "The Drug Administration of Vietnam issued a document requesting the discontinuation of use for the Meyer Vita BP product lot due to a level 2 quality violation.",
+  "key_points_vi": [
+   "Sản phẩm: Lô Meyer Vita BP",
+   "Mức độ vi phạm: Mức độ 2",
+   "Yêu cầu: Ngừng sử dụng ngay"
+  ],
+  "key_points_en": [
+   "Product: Meyer Vita BP lot",
+   "Violation level: Level 2",
+   "Requirement: Immediately discontinue use"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "aa37d31f325f",
+  "is_primary": false
+ },
+ {
+  "id": "da0089010f74",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNERpUWZTWmgwRENIWGpmYWFGZWVIU3hWazhvbzZTaF91OXp1RmpfdFlqLXhnS0NGdnRBcWVweHdKRUhuOFNkWDR3UG81dU9iYlJscUg3dmZWQVpIRW5ya2lXeEhHY2RiX0swZ3BKblRjVnBxTERrWHVJblR4Y19yeA?oc=5",
+  "title": "Siết quản lý thị trường dược phẩm, ngăn chặn hàng giả",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://www.vietnam.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Siết quản lý thị trường dược phẩm, ngăn chặn hàng giả",
+  "title_en": "Tightening pharmaceutical market management and preventing counterfeit goods",
+  "summary_vi": "Cơ quan chức năng đẩy mạnh việc siết chặt quản lý thị trường dược phẩm nhằm mục đích kiểm soát chất lượng và ngăn chặn tình trạng hàng giả.",
+  "summary_en": "Authorities are stepping up efforts to tighten the management of the pharmaceutical market in order to control quality and prevent counterfeit goods.",
+  "key_points_vi": [
+   "Mục tiêu: Siết quản lý thị trường dược",
+   "Biện pháp: Ngăn chặn hàng giả"
+  ],
+  "key_points_en": [
+   "Objective: Tighten pharmaceutical market management",
+   "Measure: Prevent counterfeit goods"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "da0089010f74",
+  "is_primary": true
+ },
+ {
+  "id": "d5351742a645",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemdkZmY3MUlROU5rS2Via09wZWFGYjBNRGNCQW9HLTNzcGRHOWtLaTE5bFpDcm5CZGV2UTJydTl5ZkpoRktnYlVPVEhlem1MRzdjbzkyNlc4QUxzbnpQTk1XSXdQa3puemJ0bVl3bnlsTTZGMDBBSUxudUxaWVBCRTE1eGVrMERxdXloTGppVGtMeV80MXpiMV9KUXM?oc=5",
+  "title": "Kem dưỡng trắng da Milk Cream bị thu hồi trên toàn quốc",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://kienthuc.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Kem dưỡng trắng da Milk Cream bị thu hồi trên toàn quốc",
+  "title_en": "Milk Cream skin whitening cream recalled nationwide",
+  "summary_vi": "Sản phẩm kem dưỡng trắng da Milk Cream đã bị ra lệnh thu hồi trên phạm vi toàn quốc theo quy định quản lý mỹ phẩm.",
+  "summary_en": "Milk Cream skin whitening cream has been ordered for a nationwide recall under cosmetic management regulations.",
+  "key_points_vi": [
+   "Sản phẩm: Kem dưỡng trắng da Milk Cream",
+   "Phạm vi thu hồi: Toàn quốc"
+  ],
+  "key_points_en": [
+   "Product: Milk Cream skin whitening cream",
+   "Recall scope: Nationwide"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
   "id": "83cc24c235b6",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -32,7 +768,75 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "747495245ec3",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm1HZzdacVBKbjNDSUhONnl3UGlkREJEWlBHZXJmLXA4ODUwN3phdTJVYncyMVZMS3BYLUNnMjZpampjdkRSSjNERG1LaVFMb1p1Uk9nc01lUEdBRTdjNTJqdGQ4c3RycFgzSVI4WXZlOXlkcXVsak5xaURDbUV3UlZiWEQ3MXpiQWtFVkMyZFdkUkxHWm1taDE0VDFFYkh2TExyVGNtaVZwX19iSmc?oc=5",
+  "title": "Thu hồi toàn quốc kem dưỡng trắng da Bạch Ngọc Linh không đạt chất lượng",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://viettimes.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc kem dưỡng trắng da Bạch Ngọc Linh không đạt chất lượng",
+  "title_en": "Nationwide recall of substandard Bach Ngoc Linh skin whitening cream",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi toàn quốc đối với sản phẩm kem dưỡng trắng da Bạch Ngọc Linh do không đạt tiêu chuẩn chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall notice for Bach Ngoc Linh skin whitening cream due to failure to meet quality standards.",
+  "key_points_vi": [
+   "Sản phẩm: Kem dưỡng trắng da Bạch Ngọc Linh",
+   "Lý do: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Product: Bach Ngoc Linh skin whitening cream",
+   "Reason: Substandard quality"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
+  "id": "d0c0f0eee056",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1BNMTVoVG1uaGM4WVRVV1E5UG55RHFSM3VpRlhKWHdRRFJ2a3lwRlVqaGtUSlYwczVsczJ5bkVnNmlPRXJNa0FxWjl4MWVPcGZrbzdiSzlUYm9td0QtaDRkZGNzVTJFVjlwTUVpbEUzQWlDeDlkY2ZZWDUwWlJobHZ2X0FXRTJteDNncjYzQQ?oc=5",
+  "title": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://blogtamsu.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "title_en": "Recalling 41 types of cosmetics manufactured by a Hanoi company",
+  "summary_vi": "Quyết định thu hồi tổng cộng 41 loại mỹ phẩm đã được ban hành đối với các sản phẩm do một công ty sản xuất tại Hà Nội.",
+  "summary_en": "A decision to recall a total of 41 types of cosmetics has been issued for products manufactured by a company based in Hanoi.",
+  "key_points_vi": [
+   "Số lượng sản phẩm: 41 loại mỹ phẩm",
+   "Địa điểm công ty sản xuất: Hà Nội"
+  ],
+  "key_points_en": [
+   "Number of products: 41 types of cosmetics",
+   "Manufacturing company location: Hanoi"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -66,7 +870,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -100,7 +904,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -136,7 +940,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -170,7 +974,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -204,7 +1008,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -238,7 +1042,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -272,7 +1076,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -308,7 +1112,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -342,7 +1146,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -376,7 +1180,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -410,7 +1214,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -444,7 +1248,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -476,7 +1280,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -542,7 +1346,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -574,7 +1378,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -608,7 +1412,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -640,7 +1444,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -674,7 +1478,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -708,7 +1512,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -1056,7 +1860,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -1090,7 +1894,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -1124,7 +1928,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2025,7 +2829,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2044,8 +2848,8 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
-  "is_primary": false,
+  "cluster_id": "fe036b572465",
+  "is_primary": true,
   "title_vi": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng",
   "title_en": "Ministry of Health Recalls Nationwide Defective Cosmetic Batches",
   "summary_vi": "Bộ Y tế thực hiện việc thu hồi trên phạm vi toàn quốc đối với các lô mỹ phẩm không đạt tiêu chuẩn chất lượng theo quy định.",
@@ -2076,7 +2880,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false,
   "title_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi toàn quốc 122 sản phẩm mỹ phẩm",
   "title_en": "DAV Suspends Circulation and Recalls 122 Cosmetic Products Nationwide",
@@ -2127,7 +2931,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2146,7 +2950,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false,
   "title_vi": "Bộ Y tế thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm",
   "title_en": "Ministry of Health Recalls Series of Violating Cosmetic Products",
@@ -2178,7 +2982,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false,
   "title_vi": "Buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm không đạt chuẩn CGMP-ASEAN",
   "title_en": "122 Cosmetic Lines Mandated for Recall and Destruction Due to CGMP-ASEAN Non-Compliance",
@@ -2212,7 +3016,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false,
   "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
   "title_en": "Nationwide Recall and Destruction of 41 Cosmetic Products from Trang Ly Company",
@@ -2261,7 +3065,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2280,7 +3084,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false,
   "title_vi": "Đình chỉ lưu hành và thu hồi 165 mỹ phẩm cùng 2 lô dầu xả chưa đủ điều kiện",
   "title_en": "Suspension and Recall of 165 Cosmetics and 2 Conditioner Batches Lacking Conditions",
@@ -2365,7 +3169,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2401,7 +3205,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2437,7 +3241,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2473,7 +3277,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2509,7 +3313,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2545,7 +3349,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2581,7 +3385,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2617,7 +3421,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2653,7 +3457,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2689,7 +3493,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2723,7 +3527,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2757,7 +3561,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -2791,7 +3595,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -3464,7 +4268,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5108,6 +5912,42 @@
   "is_primary": true
  },
  {
+  "id": "b92a87c185b3",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-25T00:49:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN2NEMDRfY2ctRXhLcmh0SVBaeUxrZUtLenJBXy1OR0s3ZWxINHZScUJKMlJSUFJTWFdiRnlCcWNGd3lUZDVTRGU1eld3OVFNT1pEZUUwUjF1WlNNeEZOZ0dUN2U3ZmE4LXg2bkVjQlRuSnJJa3BYVzhLY25lQkFfX3Z2V1RtWlRvc29DTmxCQlpVeWJTTkFtdHhCNXA2ZEo4YmlKcUluVEtYaU9LVVJyYzFQS0JBZHBLbzBXbXVZaFhVMGF3ZGR6U0FULW94SFQ3TWN1aDlPN05CZksxYkc3b3FmbDBJeG5SZDNBM0FVNA?oc=5",
+  "title": "Thu hồi toàn quốc 51 loại dầu gội, sữa tắm, kem chống nắng nhập khẩu: Yêu cầu ngừng ngay việc kinh doanh, sử dụng sản phẩm",
+  "published": "2026-12-19",
+  "excerpt": "Nguồn: https://cafef.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 51 loại dầu gội, sữa tắm, kem chống nắng nhập khẩu: Yêu cầu ngừng ngay việc kinh doanh, sử dụng sản phẩm",
+  "title_en": "Nationwide recall of 51 imported shampoos, body washes, and sunscreens: Immediate halt of business and use required",
+  "summary_vi": "Cơ quan quản lý đã ban hành lệnh thu hồi toàn quốc đối với 51 loại sản phẩm nhập khẩu bao gồm dầu gội, sữa tắm và kem chống nắng, đồng thời yêu cầu các đơn vị dừng ngay hoạt động kinh doanh và sử dụng.",
+  "summary_en": "Regulatory authorities have issued a nationwide recall for 51 imported products including shampoos, body washes, and sunscreens, while requiring entities to immediately cease business and use.",
+  "key_points_vi": [
+   "Số lượng sản phẩm: 51 loại",
+   "Danh mục: Dầu gội, sữa tắm, kem chống nắng nhập khẩu",
+   "Yêu cầu: Ngừng kinh doanh và sử dụng ngay lập tức"
+  ],
+  "key_points_en": [
+   "Number of products: 51 types",
+   "Categories: Imported shampoos, body washes, sunscreens",
+   "Requirement: Immediately stop business operations and use"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "fe036b572465",
+  "is_primary": false
+ },
+ {
   "id": "b449d4d8194d",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -5174,7 +6014,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5210,7 +6050,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5246,7 +6086,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5280,7 +6120,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5567,7 +6407,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5713,8 +6553,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
-  "is_primary": true
+  "cluster_id": "fe036b572465",
+  "is_primary": false
  },
  {
   "id": "6d16ce3dd0e4",
@@ -5747,7 +6587,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5775,7 +6615,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -5803,7 +6643,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa9e07d450d5",
+  "cluster_id": "fe036b572465",
   "is_primary": false
  },
  {
@@ -9315,7 +10155,70 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "e203fb77379f",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đưa ra cảnh báo về việc các bộ kit tự thu thập mẫu máu xét nghiệm HIV đang được thương mại hóa tại Hoa Kỳ mà chưa có sự cho phép tiếp thị theo quy định. Cơ quan này không thể đảm bảo tính an toàn hoặc hiệu quả của các thiết bị này vì chúng chưa trải qua quá trình đánh giá và cấp phép quản lý phù hợp.",
+   "background_en": "The FDA is warning the public that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization. The agency lacks assurance of the safety and effectiveness of these devices as they have not undergone appropriate regulatory review and authorization.",
+   "details_vi": [
+    "Các bộ kit tự thu thập mẫu máu xét nghiệm HIV được thiết kế để người dùng tự thu thập và gửi mẫu máu qua đường bưu điện đến phòng xét nghiệm, khác biệt so với các sản phẩm tự xét nghiệm HIV không kê đơn được FDA phê duyệt để thực hiện và đọc kết quả tại nhà.",
+    "Hiện tại, FDA chưa cấp phép cho bất kỳ bộ kit tự thu thập mẫu máu nào (bao gồm cả dạng vết máu khô - dried blood spots) trên thị trường dùng cho xét nghiệm HIV.",
+    "Việc tự thu thập mẫu làm dấy lên các quan ngại về khả năng người dùng tự lấy mẫu an toàn, đúng cách, chất lượng vận chuyển mẫu, cũng như độ ổn định của mẫu trong thời gian vận chuyển và lưu kho trước khi xét nghiệm.",
+    "FDA đã ban hành thư cảnh báo (Warning Letter) đối với Blackfly Investments, LLC (kinh doanh dưới tên Molecular Testing Labs) vào ngày 11 tháng 10 năm 2024 vì vi phạm Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm.",
+    "Các thư cảnh báo tiếp theo liên quan đến kit tự thu thập mẫu HIV cũng đã được gửi cho Genetrace, Genovate, Germaphobix, ProDx Health và 4U Health trong khoảng thời gian từ tháng 1 năm 2026 đến tháng 3 năm 2026.",
+    "Người dùng đã sử dụng các kit chưa được cấp phép nên thảo luận với nhà cung cấp dịch vụ y tế về kết quả xét nghiệm và cân nhắc việc có cần xét nghiệm lại hay không.",
+    "FDA khuyến cáo người tiêu dùng và nhân viên y tế báo cáo các vấn đề gặp phải khi sử dụng kit tự thu thập mẫu máu xét nghiệm HIV thông qua Mẫu Báo cáo Tự nguyện Medwatch.",
+    "FDA đã phê duyệt hoặc thông quan một số xét nghiệm lâm sàng chẩn đoán HIV thực hiện bởi chuyên gia y tế, cũng như hai sản phẩm tự xét nghiệm HIV không kê đơn tại nhà gồm OraQuick HIV Self-Test (dùng dịch miệng) và INSTI HIV Self Test (dùng máu đầu ngón tay)."
+   ],
+   "details_en": [
+    "HIV blood sample self-collection kits are intended for self-collection and shipment of blood samples to a laboratory for later testing, differing from FDA-approved over-the-counter HIV self-tests performed and read at home.",
+    "Currently, there are no self-collection kits available on the market that the FDA has authorized to collect blood samples, including dried blood spots, for HIV testing.",
+    "Self-collection raises critical issues such as whether users can properly collect specimens, proper sample shipment, and specimen stability given the time lapse and shipping conditions between collection and testing.",
+    "The FDA issued a Warning Letter to Blackfly Investments, LLC, doing business as Molecular Testing Labs (MTL), on October 11, 2024, for violating the Federal Food, Drug, and Cosmetic Act by selling an unauthorized dried blood spot card self-collection kit.",
+    "Subsequent warning letters concerning HIV sample self-collection kits were issued to Genetrace, Genovate, Germaphobix, ProDx Health, and 4U Health between January 2026 and March 17, 2026.",
+    "Individuals who used an unauthorized HIV blood sample self-collection kit should discuss their test results with a health care provider to determine if retesting is medically indicated.",
+    "The FDA encourages consumers and health care professionals to report any problems experienced with HIV blood sample self-collection kits using the Medwatch Voluntary Reporting Form.",
+    "The FDA has approved or cleared clinical HIV tests performed by health care professionals, along with two over-the-counter HIV self-tests for home use: the OraQuick HIV Self-Test (using oral fluid) and the INSTI HIV Self Test (using fingerstick whole blood)."
+   ],
+   "affected_vi": "Người tiêu dùng, chuyên nghiệp y tế, các tổ chức cộng đồng, sở y tế, phòng khám và các nhà sản xuất thiết bị y tế/kit xét nghiệm HIV.",
+   "affected_en": "Consumers, health care professionals, community-based organizations, health departments, clinics, and medical device or HIV test kit manufacturers.",
+   "timeline": [
+    {
+     "date": "2024-10-11",
+     "event_vi": "FDA ban hành Thư cảnh báo cho Blackfly Investments, LLC (Molecular Testing Labs) về kit tự thu thập mẫu máu khô xét nghiệm HIV chưa được cấp phép.",
+     "event_en": "FDA issued a Warning Letter to Blackfly Investments, LLC (Molecular Testing Labs) regarding an unauthorized HIV dried blood spot self-collection kit."
+    },
+    {
+     "date": "2026-01-08",
+     "event_vi": "FDA ban hành thư cảnh báo cho Genetrace và Genovate.",
+     "event_en": "FDA issued warning letters to Genetrace and Genovate."
+    },
+    {
+     "date": "2026-01-09",
+     "event_vi": "FDA ban hành thư cảnh báo cho Germaphobix.",
+     "event_en": "FDA issued a warning letter to Germaphobix."
+    },
+    {
+     "date": "2026-02-10",
+     "event_vi": "FDA ban hành thư cảnh báo sửa đổi cho ProDx Health.",
+     "event_en": "FDA issued an amended warning letter to ProDx Health."
+    },
+    {
+     "date": "2026-03-17",
+     "event_vi": "FDA ban hành thư cảnh báo cho 4U Health.",
+     "event_en": "FDA issued a warning letter to 4U Health."
+    }
+   ],
+   "implications_vi": [
+    "Cần lưu ý rằng việc phân phối các bộ kit tự thu thập mẫu sinh học (như máu) để gửi đi xét nghiệm từ xa đòi hỏi phải có hành lang pháp lý và phê duyệt chặt chẽ từ cơ quan quản lý y tế.",
+    "Các doanh nghiệp cung cấp dịch vụ xét nghiệm hoặc sản phẩm chẩn đoán tại Việt Nam cần đảm bảo các sản phẩm kit tự thu thập mẫu hoặc kit xét nghiệm tại nhà phải tuân thủ đúng các quy định đăng ký lưu hành trang thiết bị y tế."
+   ],
+   "implications_en": [
+    "Distributing biological self-collection kits (such as blood samples) for remote laboratory testing requires rigorous regulatory frameworks and proper authorization from health authorities.",
+    "Companies providing diagnostic testing services or products should ensure that self-collection kits or home testing products fully comply with applicable medical device registration and marketing regulations."
+   ],
+   "source_excerpt": "Summary of the Issue: The Food and Drug Administration is advising the public, including consumers, health care professionals, community-based organizations, health departments, and clinics where HIV testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization. Without appropriate regulatory review and authorization, FDA lacks assurance of the safety and effectiveness of these medical devices. Therefore, the Agency does not know whether use of these HIV blood sample self-collection kits will reliably produce valid, accurate results when samples obtained with these kits are used in HIV testing. These kits are intended for use in the self-collection and shipment of a blood sample for later laboratory HIV testing. They differ from FDA-approved over-the-counter HIV self-tests that are intended for a person to perform and read at home. HIV Blood Sample Self-Collection Kit Information for Health Care Professionals and Consumers: Currently, there are no self-collection kits available on the market that FDA has authorized to collect blood samples, including dried blood spots, for HIV testing. Self-collection raises several issues of importance, including, for example, whether the user can safely and properly collect the specimen, if the sample has been properly shipped, and if there is adequate stability of the specimen given the time lapse between collection and testing and the potential impact of shipping conditions. On October 11, 2024, FDA issued a Warning Letter to Blackfly Investments, LLC doing business as Molecular Testing Labs (MTL). The Warning Letter notified the firm that the HIV serological diagnostic dried blood spot card self-collection kit MTL was offering for sale lacked required FDA marketing authorization, in violation of the Federal Food, Drug, and Cosmetic Act. FDA has not authorized this self-collection kit for any use, including to collect samples for HIV serological diagnostic testing. FDA subsequently issued warning letters concerning HIV sample self-collection kits to Genetrace (January 8, 2026), Genovate (January 8, 2026), Germaphobix (January 9, 2026), ProDx Health (amended letter February 10, 2026), and 4U Health (March 17, 2026). See the FDA warning letters linked in the reviewer sources below. Individuals who used an HIV blood sample self-collection kit that is not authorized by FDA should discuss with their health care provider the …"
+  }
  },
  {
   "id": "090555f89a57",
@@ -9555,7 +10458,52 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "1e7fe4a32b34",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) ban hành thông báo an toàn nhằm cảnh báo các cơ sở y tế về việc sử dụng sai mục đích các ống lấy máu xét nghiệm chẩn đoán in vitro (IVD) để thu thập và ly tâm máu nhằm tái tiêm cho bệnh nhân. Hành vi sử dụng off-label này xuất hiện trong các liệu pháp thẩm mỹ và điều trị, gây ra rủi ro nghiêm trọng về sức khỏe do các ống này không được kiểm soát hàm lượng nội độc tố (endotoxin).",
+   "background_en": "The U.S. Food and Drug Administration (FDA) issued a safety communication to warn health care providers against the off-label use of in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients. This practice has occurred in cosmetic and therapeutic procedures, posing severe health risks because these tubes do not control for endotoxin levels.",
+   "details_vi": [
+    "FDA phát hiện một số nhà cung cấp dịch vụ y tế đang sử dụng ống lấy máu IVD để lấy mẫu máu, ly tâm và tái tiêm huyết tương cho bệnh nhân cho các mục đích thẩm mỹ hoặc điều trị.",
+    "Các mục đích này bao gồm tiêm da đầu và tiêm nội khớp, vốn nằm ngoài mục đích sử dụng dự định (intended use) của các thiết bị IVD.",
+    "Các ống lấy máu IVD chỉ được phê duyệt là thiết bị y tế dùng một lần, vô trùng, để thu thập, xử lý mẫu máu và tách huyết thanh nhằm phục vụ xét nghiệm in vitro.",
+    "Nguyên nhân gây nguy hiểm là do ống IVD không bắt buộc phải kiểm chứng về việc kiểm soát nội độc tố (endotoxin/lipopolysaccharide) ở mức an toàn cho việc tiêm truyền vào cơ thể người.",
+    "Nội độc tố rất bền với nhiệt, không thể nhìn thấy bằng mắt thường và không bị phá hủy bởi các phương pháp tiệt trùng thông thường như hấp tiệt trùng (autoclaving), khiến ống dù vô trùng vẫn có thể chứa lượng độc tố nguy hiểm.",
+    "Việc tiếp xúc với nội độc tố dù ở hàm lượng rất nhỏ qua đường máu hoặc mô có thể gây ra phản ứng sinh nhiệt (pyrogenic reactions), phản ứng viêm nặng, sốc nhiễm khuẩn và tử vong.",
+    "FDA khuyến cáo cán bộ y tế không sử dụng ống IVD để chuẩn bị các thành phần máu tái tiêm, đồng thời phải xác minh tình trạng phê duyệt và chỉ định cụ thể của thiết bị qua cơ sở dữ liệu 510(k), PMA hoặc De Novo.",
+    "Cơ quan y tế cũng yêu cầu theo dõi sát sao các bệnh nhân từng nhận máu hoặc huyết tương xử lý bằng ống IVD không đúng chỉ định để phát hiện kịp thời các triệu chứng sốt, rét run, hạ huyết áp hoặc sốc nhiễm khuẩn."
+   ],
+   "details_en": [
+    "The FDA has learned that some health care providers are collecting blood in IVD blood collection tubes, centrifuging the samples, and reinjecting the resulting plasma into patients for cosmetic or therapeutic purposes.",
+    "These uses include scalp injections and intra-articular joint injections, which are completely outside the intended use of these medical devices.",
+    "IVD blood collection tubes are generally cleared by the FDA as evacuated, sterile, single-use devices intended to collect and handle blood specimens and separate serum for in vitro laboratory testing.",
+    "The primary risk stems from the fact that IVD blood collection tubes are not required to be validated for endotoxin control within limits safe for injection into humans.",
+    "Endotoxins are highly heat-stable, invisible, and not destroyed by standard sterilization methods like autoclaving, meaning a sterile-shipped tube can still contain dangerous levels of bacterial lipopolysaccharides.",
+    "Introducing even very small quantities of endotoxins into the bloodstream or tissues triggers clinically significant immune responses, including pyrogenic reactions, severe inflammatory responses, septic shock, and death.",
+    "Health care providers are instructed not to use IVD blood collection tubes to prepare blood components for reinjection, and must verify device authorization and indicated use through the 510(k), PMA, or De Novo databases.",
+    "Providers must also follow up with patients who previously received plasma prepared in unauthorized IVD tubes to monitor for acute signs of pyrogenic or inflammatory reactions such as fever, chills, or hypotension."
+   ],
+   "affected_vi": "Các cơ sở khám chữa bệnh, bác sĩ thẩm mỹ, nhân viên y tế thực hiện các thủ thuật huyết tương giàu tiểu cầu (PRP) hoặc huyết tương tự thân, cùng với các bệnh nhân tiếp nhận liệu pháp tiêm truyền máu/huyết tương.",
+   "affected_en": "Health care providers, aesthetic practitioners, medical staff performing autologous plasma or platelet-rich plasma (PRP) procedures, and patients receiving blood or plasma reinjection therapies.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "event_vi": "FDA phát hành thông báo an toàn cảnh báo không sử dụng ống lấy máu IVD để chuẩn bị máu/thành phần máu tái tiêm cho bệnh nhân.",
+     "event_en": "The FDA issued a safety communication warning against the use of IVD blood collection tubes to prepare blood or blood components for patient reinjection."
+    }
+   ],
+   "implications_vi": [
+    "Cần rà soát các vật tư, thiết bị đang sử dụng trong các thủ thuật liên quan đến huyết tương tự thân hoặc PRP tại các cơ sở y tế để đảm bảo không dùng nhầm ống lấy máu IVD xét nghiệm.",
+    "Kiểm tra tính pháp lý và chỉ định sử dụng được cấp phép của thiết bị thu gom máu, đảm bảo đáp ứng tiêu chuẩn kiểm soát nội độc tố (endotoxin) cho đường tiêm truyền.",
+    "Tăng cường theo dõi và giám sát chặt chẽ các phản ứng bất lợi cấp tính (sốt, rét run, hạ huyết áp) trên bệnh nhân sau khi thực hiện các thủ thuật tiêm truyền huyết tương tự thân."
+   ],
+   "implications_en": [
+    "Review medical supplies and equipment utilized in autologous plasma or PRP procedures to ensure that in vitro diagnostic (IVD) blood collection tubes are not improperly used.",
+    "Verify the regulatory authorization and specific indications for use of blood collection devices to ensure they comply with endotoxin control limits required for injectable products.",
+    "Enhance clinical monitoring and surveillance for acute adverse reactions, such as fever, chills, or hypotension, in patients undergoing autologous plasma reinjection procedures."
+   ],
+   "source_excerpt": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients. FDA has become aware that some health care providers are collecting blood in these tubes, centrifuging the samples, and reinjecting the resulting plasma into patients for cosmetic or therapeutic purposes, including scalp injections and intra-articular joint injections. These uses are outside the intended use of these devices and pose serious risks of pyrogenic reactions, severe inflammatory response, septic shock, and death because these tubes do not control for endotoxins. Recommendations for Patients Be aware that IVD blood collection tubes, including IVD blood collection tubes containing anticoagulants, are not safe for preparing blood or plasma for reinjection into your body. Discuss the devices being used with your health care provider. If you are considering a procedure involving the injection of your own plasma (autologous plasma or platelet rich plasma also referred to as PRP), ask your provider to confirm that the devices they use are specifically authorized by FDA for that purpose. Seek medical care immediately if you have recently received a plasma injection and experience severe inflammatory reactions, such as fever, chills, or low blood pressure. Report any problems or complications experienced from these procedures to FDA. Your report may provide information that helps improve patient safety. Recommendations for Health Care Providers Do not use IVD blood collection tubes to prepare blood components for reinjection into patients. If you perform autologous plasma procedures, use only devices that have been specifically authorized by FDA for that intended use, and only within the scope of the device's authorized indication. Prior to use in any patient care procedure, verify the device's FDA authorization and specific indicated use in the 510(k) Premarket Notification database, the Premarket Approval (PMA) database, or the De Novo database, each available at www.fda.gov/medical-devices . Because endotoxin reactions typically present acutely , follow up with any patients who previously received plasma or blood components prepared in IVD blood collection tubes not authorized for this intended use and monitor for any signs or symptoms of pyrogenic or inflammatory reactions, including fever, chills, hypotension, or signs of septic shock. If you have …"
+  }
  },
  {
   "id": "060c8a79014d",
@@ -9983,7 +10931,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1
+  "deep_tried": 2
  },
  {
   "id": "cfd2b4fd3209",
@@ -12340,7 +13288,65 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "d551eeb5bd49",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã ban hành Thư cảnh báo (Warning Letter) đối với cơ sở sản xuất thuốc OL Pharma Tech LLC sau đợt thanh tra diễn ra từ ngày 01/07 đến 10/07/2026. Cơ quan quản lý phát hiện nhiều vi phạm nghiêm trọng đối với quy định về Thực hành tốt sản xuất thuốc (CGMP) đối với thuốc thành phẩm không kê đơn (OTC), bao gồm việc không điều tra kết quả ngoài đặc tính kỹ thuật (OOS), thiếu kiểm soát phòng thí nghiệm và không thực hiện đầy đủ trách nhiệm của đơn vị chất lượng.",
+   "background_en": "The FDA issued a Warning Letter to drug manufacturing facility OL Pharma Tech LLC following an inspection conducted from July 1 to 10, 2026. The regulatory agency identified significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished over-the-counter (OTC) drug products, including failure to investigate out-of-specification (OOS) results, inadequate laboratory controls, and failure of the quality unit to fulfill its responsibilities.",
+   "details_vi": [
+    "Công ty không điều tra kỹ lưỡng các kết quả thử nghiệm vi sinh và hóa học OOS chưa được giải thích đối với thuốc thành phẩm OTC và nguyên liệu thành phần. Cơ sở đã thực hiện việc lặp lại thử nghiệm cho đến khi đạt kết quả mong muốn và bỏ qua các kết quả không đạt ban đầu mà không có cơ sở khoa học.",
+    "Hệ thống nước của công ty ghi nhận hơn 90 kết quả OOS từ tháng 1 đến tháng 6 năm 2026 nhưng không thực hiện đầy đủ thử nghiệm theo chuyên luận USP hoặc điều tra các kết quả đếm vi sinh vượt mức.",
+    "Cơ sở thiếu các nghiên cứu độ thích hợp của phương pháp kiểm nghiệm vi sinh cho thuốc thành phẩm và sử dụng phương pháp định lượng không đặc hiệu, không phân biệt được hoạt chất với các chất cản trở trong công thức.",
+    "Công ty không tiến hành thử nghiệm định danh đầy đủ cho các nguyên liệu đầu vào, đặc biệt là thiếu kiểm tra giới hạn đối với các thành phần có nguy cơ cao, vi phạm các yêu cầu về kiểm soát nguyên liệu theo quy định.",
+    "Đơn vị chất lượng (Quality Unit) thiếu sự giám sát và kiểm soát đầy đủ đối với các hoạt động sản xuất, không đảm bảo cơ sở vật chất phòng thí nghiệm thích hợp, thiếu lưu giữ đầy đủ hồ sơ sản xuất, hồ sơ kiểm nghiệm và thiếu dữ liệu độ ổn định dài hạn.",
+    "FDA yêu cầu công ty cung cấp đánh giá toàn diện, độc lập về hệ thống điều tra độ lệch, kết quả OOS, kế hoạch hành động khắc phục và phòng ngừa (CAPA), cũng như danh sách toàn bộ các kết quả OOS trên thị trường."
+   ],
+   "details_en": [
+    "The firm failed to thoroughly investigate unexplained microbiological and chemical out-of-specification (OOS) results for finished OTC drug products and components. The company practiced repeated testing until obtaining passing results and disregarded failing results without scientific justification.",
+    "The firm's water system recorded over 90 OOS results from January through June 2026 without performing required USP monograph testing or adequately investigating microbial count OOS results.",
+    "The facility lacked microbiological method suitability studies for finished products and used a non-specific assay method that could not differentiate the active ingredient from formulation interferences.",
+    "The company failed to conduct adequate identity testing on incoming components, specifically lacking required limit testing for high-risk drug components, violating raw material control requirements.",
+    "The Quality Unit lacked adequate oversight and control over operations, failing to ensure proper laboratory facilities, maintenance of complete manufacturing and testing records, and long-term stability data.",
+    "The FDA required the company to provide a comprehensive, independent assessment of its deviation and OOS investigation systems, a detailed CAPA action plan, and a complete table of all chemical and microbiological OOS results for products currently on the U.S. market."
+   ],
+   "affected_vi": "Cơ sở sản xuất thuốc không kê đơn (OTC) OL Pharma Tech LLC, các sản phẩm thuốc thành phẩm và nguyên liệu liên quan đang lưu hành tại thị trường Hoa Kỳ.",
+   "affected_en": "Over-the-counter (OTC) drug manufacturing facility OL Pharma Tech LLC, associated finished drug products, and components distributed in the U.S. market.",
+   "timeline": [
+    {
+     "date": "2026-07-01",
+     "event_vi": "FDA bắt đầu đợt thanh tra cơ sở sản xuất của OL Pharma Tech LLC.",
+     "event_en": "The FDA commenced an inspection of the OL Pharma Tech LLC manufacturing facility."
+    },
+    {
+     "date": "2026-07-10",
+     "event_vi": "Kết thúc đợt thanh tra cơ sở của FDA.",
+     "event_en": "The FDA facility inspection concluded."
+    },
+    {
+     "date": "2026-07-31",
+     "event_vi": "Công ty nộp văn bản phản hồi thông báo Form FDA 483.",
+     "event_en": "The company submitted its response to the Form FDA 483."
+    },
+    {
+     "date": "2026-12-09",
+     "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter).",
+     "event_en": "The FDA officially issued the Warning Letter."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất thuốc cần rà soát lại quy trình điều tra kết quả OOS, đảm bảo không lặp lại thử nghiệm 'testing into compliance' mà không có lý giải khoa học.",
+    "Cần đảm bảo tính thẩm định và độ thích hợp của phương pháp kiểm nghiệm vi sinh và hóa lý trước khi xuất xưởng sản phẩm.",
+    "Đơn vị chất lượng cần thực hiện đầy đủ quyền hạn và trách nhiệm trong việc giám sát dữ liệu phòng thí nghiệm, hồ sơ lô và chương trình độ ổn định.",
+    "Thắt chặt việc kiểm tra định danh nguyên liệu đầu vào, đặc biệt là kiểm soát các tạp chất nguy cơ cao đối với các tá dược và thành phần nhạy cảm."
+   ],
+   "implications_en": [
+    "Drug manufacturers must review OOS investigation procedures to ensure 'testing into compliance' practices without scientific justification are avoided.",
+    "Companies must ensure the validation and suitability of microbiological and physicochemical testing methods prior to product release.",
+    "Quality Units must fully exercise their authority and responsibility in overseeing laboratory data, batch records, and stability programs.",
+    "Tighten identity testing for incoming raw materials, especially controlling high-risk impurities for sensitive excipients and components."
+   ],
+   "source_excerpt": "Delivery Method: Via Electronic Mail - Delivery and Read Receipt Requested Product: Drugs Over-the-Counter Drugs Recipient: Recipient Name Mr. Joseph Sevany Recipient Title Chief Executive Officer OL Pharma Tech LLC 1666 E Lincoln Ave Madison Heights , MI 48071-4141 United States (b)(4) Issuing Office: Center for Drug Evaluation and Research (CDER) United States Secondary Issuing Offices United States December 9, 2026 WARNING LETTER Reference number: 320-27-30 To Mr. Sevany: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) inspection of your facility and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort, ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. FDA Inspection Violations were identified and documented during an inspection of your drug manufacturing facility, OL Pharma Tech LLC, at 1666 E. Lincoln Ave., Madison Heights, from July 1 to 10, 2026. This inspection was conducted as part of FDA’s public health responsibility to protect the public from unsafe, ineffective, and poor-quality drugs. This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211). Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. 351(a)(2)(B). We reviewed your July 31, 2026, response to our Form FDA 483 in detail. Violations of the Federal Food, Drug, and Cosmetic Act The following are violations identified during our inspection. As a reminder, this is not an all-inclusive list of violations that may exist at your facility. 1. Your firm failed to thoroughly investigate any unexplained discrepancy or failure of a batch or …"
+  }
  },
  {
   "id": "455c4c895aab",
@@ -16250,7 +17256,52 @@
    "Commitment to long-term stability testing"
   ],
   "deadline": "2016-03-01",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản hướng dẫn ngày 01 tháng 3 năm 2016 của WHO quy định yêu cầu nộp dữ liệu độ ổn định đối với các hồ sơ đăng ký tiền thẩm định thành phẩm dược phẩm (FPP) đã được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA). Quy định này nhằm đảm bảo chất lượng và tính an toàn của thuốc khi cung ứng vào các khu vực có điều kiện khí hậu nhiệt đới như vùng khí hậu III, IVa và IVb, khắc phục việc các SRA thường chỉ yêu cầu dữ liệu theo điều kiện vùng khí hậu II.",
+   "background_en": "The WHO guidance document dated 01 March 2016 sets out requirements for submitting stability data when applying for the prequalification of finished pharmaceutical products (FPPs) approved by stringent regulatory authorities (SRAs). This regulation aims to ensure product quality and safety when supplied to regions with tropical climatic conditions such as climatic zones III, IVa, and IVb, addressing the limitation that SRAs typically only require stability data according to zone II conditions.",
+   "details_vi": [
+    "Các nhà nộp hồ sơ xin tiền thẩm định FPP theo con đường SRA phải nộp kèm dữ liệu độ ổn định đã dùng để được SRA tham chiếu phê duyệt điều kiện bảo quản trên nhãn và hạn dùng.",
+    "Nếu có sẵn, dữ liệu độ ổn định vùng khí hậu IVb (30±2°C/75±5%RH) trên các lô sản xuất hoặc lô sơ cấp trong cùng bao bì thương mại được SRA phê duyệt cũng phải được cung cấp dưới dạng bảng kèm theo thảo luận phù hợp.",
+    "Trường hợp chưa có dữ liệu vùng khí hậu IVb tại thời điểm nộp hồ sơ, nhà nộp hồ sơ phải tiến hành thử nghiệm độ ổn định dài hạn ở điều kiện vùng IVb trong cùng bao bì càng sớm càng tốt.",
+    "Dữ liệu đầy đủ về độ ổn định dài hạn vùng IVb (tối thiểu 12 tháng) cùng với bộ dữ liệu SRA phải được nộp cho WHO, có thể thực hiện sau khi sản phẩm đã được tiền thẩm định.",
+    "Nhà sản xuất phải cung cấp cam kết bằng văn bản xác nhận ít nhất hai lô sản phẩm sẽ được đưa vào thử nghiệm độ ổn định dài hạn ở điều kiện vùng IVb trong bao bì được SRA phê duyệt, kèm theo ngày dự kiến có dữ liệu 12 tháng.",
+    "WHO sẽ không thay đổi thông tin sản phẩm đã được SRA phê duyệt, nhưng sẽ bổ sung khuyến nghị điều kiện bảo quản của WHO tại các phần khác của báo cáo đánh giá công khai (WHOPAR) nếu thấy cần thiết.",
+    "Tùy thuộc vào dữ liệu độ ổn định thực tế trong hồ sơ, WHO sẽ đưa ra các khuyến nghị bảo quản cụ thể cho từng trường hợp trên danh mục sản phẩm tiền thẩm định nhằm hỗ trợ các cơ quan mua sắm."
+   ],
+   "details_en": [
+    "Applicants applying for FPP prequalification via the SRA route must submit the stability data that was submitted to the reference SRA for the approval of label storage conditions and shelf-life.",
+    "If available, zone IVb stability data (30±2°C/75±5%RH) on primary or production batches in the same packaging approved for marketing by the reference SRA must also be provided in a tabulated format with appropriate discussion.",
+    "If zone IVb stability data are not available at the time of submission, applicants must initiate long-term stability testing at zone IVb conditions in the approved packaging as soon as possible.",
+    "Full long-term zone IVb data (at least 12 months) along with the reference SRA data set must be submitted to WHO, which can be done after product prequalification.",
+    "Applicants must provide a written commitment confirming that at least two batches will be put on long-term stability testing at zone IVb storage conditions in the SRA-approved packaging, along with an indication of when the 12-month data is expected.",
+    "WHO will not change the SRA-approved product information, but will add WHO-recommended storage conditions in other parts of the WHO Public Assessment Report (WHOPAR) if deemed necessary.",
+    "Depending on the actual dossier stability data, WHO will determine case-by-case recommended storage statements on the prequalification list to assist procurement agencies."
+   ],
+   "affected_vi": "Các nhà sản xuất và nộp hồ sơ đăng ký tiền thẩm định thành phẩm dược phẩm (FPP) tại WHO thông qua con đường tham chiếu cơ quan quản lý nghiêm ngặt (SRA).",
+   "affected_en": "Manufacturers and applicants submitting finished pharmaceutical products (FPPs) for WHO prequalification via the stringent regulatory authority (SRA) route.",
+   "timeline": [
+    {
+     "date": "2016-03-01",
+     "event_vi": "Ban hành tài liệu hướng dẫn về yêu cầu nộp dữ liệu độ ổn định đối với FPP được phê duyệt bởi SRA.",
+     "event_en": "Issuance of the guidance document on the request to submit stability data for SRA-approved FPPs."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp khi nộp hồ sơ tiền thẩm định WHO qua đường SRA cần chủ động chuẩn bị dữ liệu độ ổn định vùng khí hậu IVb hoặc lên kế hoạch thử nghiệm và cam kết tiến hành.",
+    "Lưu ý rằng việc tuân thủ tiêu chuẩn bảo quản vùng II của SRA có thể chưa đủ đối với các sản phẩm cung ứng vào thị trường có khí hậu nhiệt đới, đòi hỏi dữ liệu dài hạn ở 30°C/75%RH.",
+    "Cần theo dõi sát các hướng dẫn của WHO về biểu mẫu và định dạng bảng biểu dữ liệu độ ổn định khi nộp hồ sơ.",
+    "Xem xét các tuyên bố về điều kiện bảo quản khuyến nghị của WHO trong WHOPAR để áp dụng phù hợp cho việc phân phối sản phẩm tại các quốc gia vùng khí hậu III và IV."
+   ],
+   "implications_en": [
+    "Companies submitting WHO prequalification applications via the SRA route should proactively prepare zone IVb stability data or plan testing and provide a formal commitment.",
+    "Note that SRA compliance with zone II storage standards may be insufficient for products supplied into tropical climate markets, requiring long-term data at 30°C/75%RH.",
+    "Closely monitor WHO guidelines regarding templates and formatting for stability data tables when compiling dossiers.",
+    "Review WHO-recommended storage statements in the WHOPAR to appropriately apply them for product distribution in climatic zone III and IV countries."
+   ],
+   "source_excerpt": " Medicines Guidance Document 01 March 2016 Request to Submit Stability Data with the Submission of Documentation for Prequalification of Finished Pharmaceutical Products (FPPs) Approved by Stringent Regulatory Authorities (SRAs) 1 Request to Submit Stability Data with the Submission of Documentation for Prequalification of Finished Pharmaceutical Products (FPPs) Approved by Stringent Regulatory Authorities (SRAs) Applicants applying for prequalification of finished pharmaceutical products (FPPs) via the stringent regulatory authority (SRA) route should submit, with their application, the stability data submitted for approval of the label storage condition and shelf life by the reference SRA. If available, zone IVb stability data (data generated at 302C/75 5%RH) on the primary or production batches of the product in the same packaging as approved for marketing of the FPP in the reference SRA’s country/region should also be provided. The data should be provided in tabulated format, with appropriate discussion. If zone IVb stability data are not available by the time of submission, applicants should initiate as soon as possible long-term stability testing at zone IVb storage conditions in the same packaging as approved by the reference SRA for marketing of the product. Once available, the full long term zone IVb data (at minimum 12 months data to assess possible extrapolation), together with the data submitted for approval of the label storage condition and shelf life by the reference SRA (i.e. the full data set), should be submitted to WHO). This can be done after prequalification of the product. A written commitment should be provided confirming that at least two batches of the product will be put, as soon as possible, on long-term stability testing at zone IVb storage conditions in the same packaging as approved by the reference SRA for marketing of the product and that the SRA approved shelf life specifications and test procedures will apply. An indication of the date when the 12 months data can be expected should be included. The requested data are important in lieu of WHO’s stability requirements and to advise the procurement agencies (and recipient countries) of the WHO recommended label storage conditions for the FPP, i.e. storage conditions based on the WHO prequalification convention. This is important for safe use of medicinal products in the recipient countries with zone III, IVa and IVb climatic conditions. WHO PREQUALIFICATION REQUIREMENTS …"
+  }
  },
  {
   "id": "1fa17c206eb9",
@@ -16397,7 +17448,48 @@
    "Guidance on full and abridged assessment pathways"
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này là Phụ lục 4 trong Báo cáo kỹ thuật lần thứ 59 của Ủy ban Chuyên gia WHO về Tiêu chuẩn hóa Chế phẩm Dược phẩm (WHO Technical Report Series, số 1067, 2026). Văn bản quy định quy trình chuẩn hóa để tiền thẩm định các sản phẩm dược phẩm nhằm hỗ trợ các cơ quan Liên Hợp Quốc và quốc gia thành viên trong quyết định mua sắm thuốc thiết yếu.",
+   "background_en": "This document is Annex 4 from the 59th report of the WHO Expert Committee on Specifications for Pharmaceutical Preparations (WHO Technical Report Series, No. 1067, 2026). It establishes the standardized procedure for the prequalification of pharmaceutical products to support United Nations agencies and member states in procurement decisions for essential medicines.",
+   "details_vi": [
+    "Văn bản mô tả các nguyên tắc và bước thực hiện trong quy trình tiền thẩm định (prequalification) của WHO, bao gồm việc đánh giá hồ sơ sản phẩm, kiểm tra cơ sở sản xuất và các trung tâm thử nghiệm lâm sàng.",
+    "Quy trình áp dụng cho các sản phẩm dược phẩm ưu tiên phục vụ sức khỏe toàn cầu như phòng chống HIV/AIDS, sốt rét, lao, sức khỏe sinh sản và được mở rộng sang các bệnh không lây nhiễm như ung thư, tim mạch và đái tháo đường.",
+    "Ba con đường đánh giá chính gồm: Đường đánh giá đầy đủ (full assessment pathway) cho các sản phẩm thông thường, đường đánh giá rút gọn (abridged pathway) dựa trên phê duyệt của Cơ quan được WHO xếp hạng (WLA), và đường đánh giá đầy đủ có sự hỗ trợ/dựa trên cơ quan quản lý đạt mức độ trưởng thành ML3/ML4.",
+    "Quy trình chi tiết bao gồm việc nộp Thư bày tỏ quan tâm (EOI), sàng lọc hồ sơ, đánh giá hồ sơ chất lượng, an toàn, hiệu quả, kiểm tra GMP tại cơ sở sản xuất hoạt chất (API) và thành phẩm (FPP), cũng như kiểm tra GCP/GLP tại các tổ chức nghiên cứu hợp đồng (CRO).",
+    "WHO có thể miễn kiểm tra thực tế cơ sở sản xuất hoặc CRO nếu đã có báo cáo thanh tra từ WLA trong vòng 3 năm gần nhất kèm theo phản hồi thỏa đáng về các thiếu sót.",
+    "Các sản phẩm đạt tiêu chuẩn sẽ được đưa vào danh sách sản phẩm dược phẩm tiền thẩm định của WHO để làm cơ sở cho các cơ quan LHQ như UNICEF, UNFPA, UNAIDS và Quỹ Toàn cầu tiến hành mua sắm."
+   ],
+   "details_en": [
+    "The document outlines the principles and steps of the WHO prequalification procedure, which includes product dossier assessment, manufacturing site inspections, and clinical trial site evaluations.",
+    "The procedure applies to priority pharmaceutical products for global health conditions such as HIV/AIDS, malaria, tuberculosis, and reproductive health, with potential expansion to noncommunicable diseases like cancer, cardiovascular diseases, and diabetes.",
+    "Three main assessment pathways are defined: the full assessment pathway for multisource products, the abridged pathway for products approved by WHO-listed authorities (WLAs), and the full assessment pathway facilitated by access to ML3/ML4 national regulatory authority reports.",
+    "The procedural steps involve submitting an Expression of Interest (EOI), dossier screening, comprehensive technical evaluation of quality, safety, and efficacy data, GMP inspections of finished pharmaceutical product (FPP) and active pharmaceutical ingredient (API) facilities, and GCP/GLP inspections at contract research organizations (CROs).",
+    "WHO may waive its own inspection of a manufacturing site or CRO if an inspection has been conducted by a WLA within the last three years and relevant reports and deficiency responses are available for review.",
+    "Products meeting WHO-recommended standards are included in the WHO prequalified pharmaceutical products list, intended to guide procurement decisions by UN agencies such as UNICEF, UNFPA, UNAIDS, and the Global Fund."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm, nhà sản xuất hoạt chất (API), tổ chức nghiên cứu hợp đồng (CRO) có mong muốn tham gia chương trình cung ứng thuốc cho các cơ quan Liên Hợp Quốc và quốc tế.",
+   "affected_en": "Pharmaceutical manufacturers, active pharmaceutical ingredient (API) makers, and contract research organizations (CROs) seeking to supply products through United Nations and international procurement agencies.",
+   "timeline": [
+    {
+     "date": "2026",
+     "event_vi": "Ban hành Báo cáo kỹ thuật TRS số 1067 chứa Phụ lục 4 về quy trình tiền thẩm định sản phẩm dược phẩm.",
+     "event_en": "Publication of Technical Report Series No. 1067 containing Annex 4 on the procedure for prequalification of pharmaceutical products."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp dược phẩm Việt Nam muốn tham gia đấu thầu cung cấp thuốc qua các cơ quan quốc tế (như UNICEF, Quỹ Toàn cầu) cần tuân thủ chặt chẽ các yêu cầu về hồ sơ chất lượng, an toàn, hiệu quả theo chuẩn CTD của WHO.",
+    "Cần duy trì hệ thống chất lượng đạt chuẩn GMP, GCP, GLP và sẵn sàng đáp ứng các đợt thanh tra thực tế hoặc quy trình đánh giá dựa trên cơ chế reliance của WHO.",
+    "Theo dõi sát sao các thư mời bày tỏ quan tâm (EOI) được cập nhật định kỳ trên trang web tiền thẩm định của WHO để biết danh mục sản phẩm được tiếp nhận hồ sơ."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical companies aiming to supply medicines through international agencies (such as UNICEF or the Global Fund) must strictly adhere to WHO CTD format requirements for quality, safety, and efficacy dossiers.",
+    "Manufacturers must maintain robust GMP, GCP, and GLP compliance standards to prepare for potential WHO inspections or reliance-based assessments.",
+    "Closely monitor the periodically updated Invitations for Expressions of Interest (EOIs) published on the WHO prequalification website for eligible product categories."
+   ],
+   "source_excerpt": "141 Annex 4 Procedure for prequalification of pharmaceutical products For any further information or request, please send an email to the Norms and Standards for Pharmaceuticals (NSP) Team at WHO, at email nsp@who.int. Contents Abbreviations 143 1. Introduction 143 2. Glossary 144 3. Purpose and principles 146 4. Steps of the procedure 148 5. Invitation for expressions of interest 150 6. Data and information to be submitted 151 7. Screening of dossiers submitted 152 8. Dossier assessment 153 9. Site inspection 153 10. Reporting and communication of the results of the evaluation 155 11. Outcome of the prequalification procedure 156 12. Maintenance of prequalification status 157 13. Cost recovery 159 14. Confidentiality undertaking 159 15. Conflict of interest 160 16. Digital tools and submission platforms 161 Appendix 1 Full assessment pathway for multisource products 162 Appendix 2 Abridged assessment pathway for multisource or innovator products approved by WHO-listed authority (WLA) 164 142 WHO Technical Report Series, No. 1067, 2026 WHO Expert Committee on Specifications for Pharmaceutical Preparations Fifty-ninth report Appendix 3 Full assessment pathway for multisource products facilitated by access to ML3/ML4 national regulatory authority or regional regulatory system reports 166 Appendix 4 Characteristics of the prequalified pharmaceutical product to be made available for public access on the WHO website 168 143 Annex 4 Abbreviations API active pharmaceutical ingredient CRO contract research organization EOI expression of interest FPP finished pharmaceutical product GCP good clinical practices GLP good laboratory practices GMP good manufacturing practices HIV/AIDS human immunodeficiency virus/acquired immunodeficiency syndrome ML maturity level NRA national regulatory authority UNAIDS Joint United Nations Programme on HIV/AIDS UNFPA United Nations Population Fund UNICEF United Nations Children’s Fund WHO World Health Organization WLA WHO-listed authority 1. Introduction The World Health Organization (WHO) provides United Nations agencies with advice on the acceptability, in principle, of pharmaceutical products for procurement by such agencies. This activity of WHO aims to facilitate access to priority essential medicines that meet WHO-recommended norms and standards of acceptable quality, safety and efficacy. WHO undertakes a comprehensive evaluation of pharmaceutical products, based on information submitted by the manufacturers of such products …"
+  }
  },
  {
   "id": "d3ea0db5b9e1",
@@ -16430,7 +17522,54 @@
    "Addresses long-term storage conditions for Climatic Zones III and IV following the withdrawal of ICH Q1F."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu kỹ thuật này của WHO cập nhật các hướng dẫn trước đó về thử nghiệm độ ổn định cho dược chất (API) và thành phẩm dược phẩm (FPP). Văn bản ra đời nhằm thiết lập gói dữ liệu độ ổn định cốt lõi phục vụ đăng ký thuốc, đặc biệt trong bối cảnh phân nhánh các điều kiện bảo quản cho Vùng khí hậu III và IV sau khi ICH rút hướng dẫn Q1F.",
+   "background_en": "This WHO technical document updates previous guidelines on stability testing for active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs). It was established to outline the core stability data package required for drug registration, particularly following the withdrawal of ICH Q1F and the divergence of storage conditions for Climatic Zones III and IV.",
+   "details_vi": [
+    "Hướng dẫn áp dụng cho cả dược chất (API) mới và hiện có, cũng như thành phẩm dược phẩm (FPP) dùng cho người, với các ngoại lệ hoặc yêu cầu bổ sung đối với sản phẩm sinh học theo ICH Q5C.",
+    "Mục đích của thử nghiệm độ ổn định là cung cấp bằng chứng về sự biến đổi chất lượng của API hoặc FPP theo thời gian dưới các yếu tố môi trường (nhiệt độ, độ ẩm, ánh sáng) và tương tác với tá dược, bao bì.",
+    "Đối với API, dữ liệu nghiên cứu độ ổn định dài hạn (long-term) từ tối thiểu ba lô thử nghiệm sơ bộ (primary batches) ở quy mô ít nhất là pilot phải được nộp tại thời điểm đăng ký.",
+    "Các điều kiện bảo quản dài hạn cho API và FPP thông thường bao gồm 25 °C ± 2 °C/60% RH ± 5% RH, hoặc 30 °C ± 2 °C/65% RH ± 5% RH, hoặc 30 °C ± 2 °C/75% RH ± 5% RH tùy theo vùng khí hậu lưu hành; điều kiện cấp tốc (accelerated) là 40 °C ± 2 °C/75% RH ± 5% RH.",
+    "Đối với FPP chứa dược chất hiện có (như thuốc generic), dữ liệu cần cung cấp từ ít nhất hai lô quy mô pilot, hoặc ít nhất một lô quy mô pilot và một lô nhỏ hơn đối với sản phẩm không phức tạp.",
+    "Định nghĩa \"thay đổi đáng kể\" (significant change) đối với FPP bao gồm sự sụt giảm hàm lượng API từ 5% trở lên so với ban đầu, sản phẩm phân hủy vượt giới hạn cho phép, hoặc không đạt chỉ tiêu về ngoại quan, lý tính, pH, độ hòa tan.",
+    "Đối với FPP đóng trong bao bì bán thấm (semi-permeable containers) chứa gốc nước, cần đánh giá thêm khả năng mất nước dưới điều kiện độ ẩm thấp (như 25 °C/40% RH hoặc 30 °C/35% RH).",
+    "Chương trình thử nghiệm độ ổn định đang tiến hành (ongoing stability studies) phải được duy trì để giám sát các lô sản xuất tiếp theo trong suốt hạn dùng hoặc thời gian tái kiểm tra (retest period)."
+   ],
+   "details_en": [
+    "The guidelines apply to new and existing active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs) for human use, with specific considerations for biologicals referring to ICH Q5C.",
+    "The purpose of stability testing is to provide evidence on how the quality of an API or FPP varies over time under environmental factors (temperature, humidity, light) and interactions with excipients or container-closure systems.",
+    "For APIs, long-term stability data from at least three primary batches manufactured at a minimum of pilot scale must be submitted at the time of registration.",
+    "Standard long-term storage conditions for APIs and FPPs include 25 °C ± 2 °C/60% RH ± 5% RH, 30 °C ± 2 °C/65% RH ± 5% RH, or 30 °C ± 2 °C/75% RH ± 5% RH depending on the intended climatic zone, while the accelerated condition is 40 °C ± 2 °C/75% RH ± 5% RH.",
+    "For FPPs containing existing APIs (e.g., generics), data must be provided on no fewer than two pilot-scale batches, or at least one pilot-scale batch and a smaller second batch for uncomplicated products.",
+    "A \"significant change\" for an FPP is defined as a 5% or more change in API assay content from initial value, any degradation product exceeding its acceptance criteria, or failure in physical attributes, pH, or dissolution.",
+    "For aqueous-based FPPs packaged in semi-permeable containers, potential water loss must be evaluated under low relative humidity conditions (such as 25 °C/40% RH or 30 °C/35% RH).",
+    "An ongoing stability program must be established to monitor future production batches through their assigned shelf-life or retest period."
+   ],
+   "affected_vi": "Các nhà sản xuất dược chất (API) và thành phẩm dược phẩm (FPP), các công ty đăng ký thuốc nộp hồ sơ vào chương trình tiền thẩm định của WHO hoặc các cơ quan quản lý tham chiếu tiêu chuẩn WHO.",
+   "affected_en": "Active pharmaceutical ingredient (API) and finished pharmaceutical product (FPP) manufacturers, and pharmaceutical companies submitting registration dossiers to WHO Prequalification or regulatory agencies referencing WHO standards.",
+   "timeline": [
+    {
+     "date": "2018",
+     "event_vi": "WHO ban hành Báo cáo Kỹ thuật TRS số 1010 bao gồm Phụ lục 10 về thử nghiệm độ ổn định.",
+     "event_en": "WHO published Technical Report Series No. 1010 containing Annex 10 on stability testing."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp đăng ký thuốc tại các thị trường thuộc Vùng khí hậu IV (như Việt Nam) cần lưu ý lựa chọn điều kiện bảo quản dài hạn phù hợp (ví dụ 30 °C/75% RH hoặc 30 °C/65% RH) thay vì chỉ áp dụng điều kiện vùng I/II.",
+    "Hồ sơ kỹ thuật (Module 3.2.S và 3.2.P) cần chuẩn bị đầy đủ dữ liệu độ ổn định từ tối thiểu số lượng lô quy định (3 lô sơ bộ cho API và FPP thuốc mới; 2 lô hoặc kết hợp lô nhỏ cho thuốc generic).",
+    "Cần thiết lập đề cương và thực hiện nghiên cứu độ ổn định đang tiến hành (ongoing stability) cho các lô sản xuất thương mại hàng năm.",
+    "Cơ quan quản lý dược phẩm quốc gia (như DAV) thường tham chiếu các hướng dẫn của WHO để đánh giá các yêu cầu về độ ổn định đối với thuốc lưu hành tại Việt Nam."
+   ],
+   "implications_en": [
+    "Applicants registering products in Climatic Zone IV markets (such as Vietnam) should ensure long-term stability conditions are selected appropriately (e.g., 30 °C/75% RH or 30 °C/65% RH) rather than solely relying on Zone I/II conditions.",
+    "Technical dossiers (Modules 3.2.S and 3.2.P) must include robust stability data from the required minimum number of batches (3 primary batches for APIs and new drugs; 2 batches or a smaller second batch for generics).",
+    "Companies must establish protocols and execute ongoing stability studies for commercial production batches on an annual basis.",
+    "National regulatory authorities (such as DAV) frequently reference WHO guidelines when evaluating stability requirements for drugs marketed in Vietnam."
+   ],
+   "source_excerpt": "309 Annex 10 Stability testing of active pharmaceutical ingredients and finished pharmaceutical products Introduction and background The guidance on Stability testing of active pharmaceutical ingredients and finished pharmaceutical products was published as Annex 2 in the World Health Organization (WHO) Technical Report Series, No. 953, 2009 (1). The aim of these regulatory guidelines is to outline the core stability data package required for registration of active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs), replacing the previous WHO guidelines in this area. The guidelines cross-refer to the series of related documents published by the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) (2) and other WHO guidelines. It was recommended that at the time of their publication these guidelines should also be applied to products that are already being marketed, making allowance for an appropriate transition period, for example, they could become applicable upon re-registration or upon re-evaluation. The 2009 guidance not only followed the usual consultation process, but it was also the result of numerous discussions with the various regulatory forums, including ICH. As a result, the ICH parties withdrew one of their guidance texts (Q1F) and published the following text on their website: “Explanatory Note on the Withdrawal of ICH Q1F for the ICH Website ICH Q1 F Stability Data Package for Registration Applications in Climatic Zones III and IV defined storage conditions for stability testing in countries located in Climatic Zones III (hot and dry) and IV (hot and humid), i.e. countries not located in the ICH regions and not covered by ICH Q1 A (R2) Stability Testing for New Drug Substances and Drug Products. ICH Q1 F described harmonised global stability testing requirements in order to facilitate access to medicines by reducing the number of different storage conditions. In the course of the discussions which led to the development of the guideline, WHO conducted a survey amongst their member states to find consensus on 30 °C/65% [relative humidity] RH as the long- term storage conditions for hot and humid regions. As no significant objections were raised in this survey, 30 °C/65% RH was defined as the long-term storage condition for Climatic Zone III/IV countries in ICH Q1F. The document was adopted by the ICH Steering Committee in February 2003 and subsequently …"
+  }
  },
  {
   "id": "10d821023f6c",
@@ -16635,7 +17774,41 @@
   "deadline": "",
   "relevant": true,
   "detailed": false,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) đã ban hành bản sửa đổi năm 2017 về các yêu cầu đăng ký nhằm thiết lập tính có thể thay thế lẫn nhau (interchangeability) đối với thuốc generic đa nguồn. Văn bản này nhằm cập nhật các tiêu chuẩn kỹ thuật quốc tế trong việc đánh giá tương đương điều trị và đăng ký thuốc. Tài liệu được công bố chính thức trong Báo cáo Kỹ thuật WHO số 1003 (WHO Technical Report Series, No. 1003).",
+   "background_en": "The World Health Organization (WHO) has issued a 2017 revision of the guidelines on registration requirements to establish interchangeability for multisource (generic) pharmaceutical products. This document aims to update international technical standards for therapeutic equivalence evaluation and drug registration. It is officially published in the WHO Technical Report Series, No. 1003.",
+   "details_vi": [
+    "Tài liệu là bản sửa đổi năm 2017 về yêu cầu đăng ký thiết lập tính có thể thay thế lẫn nhau, được ban hành tại Phụ lục 6 của WHO Technical Report Series No. 1003.",
+    "Văn bản liên quan đến hệ thống các tài liệu kỹ thuật của WHO về tương đương sinh học, thuốc đối chứng và thuốc phối hợp liều cố định.",
+    "Các tài liệu đi kèm trong hệ thống bao gồm ghi chú nền tảng về danh sách sản phẩm dược phẩm đối chứng quốc tế năm 2017 (TRS 1003, Phụ lục 5) và hướng dẫn cho các tổ chức thực hiện nghiên cứu tương đương sinh học in vivo năm 2016 (TRS 996, Phụ lục 9).",
+    "Tài liệu cũng có liên hệ với hướng dẫn đăng ký thuốc phối hợp liều cố định năm 2005 (TRS 929, Phụ lục 5) và hướng dẫn lựa chọn sản phẩm dược phẩm đối chứng cho việc đánh giá tương đương của sản phẩm đa nguồn năm 2015 (TRS 992, Phụ lục 8)."
+   ],
+   "details_en": [
+    "The document is the 2017 revision of the guidelines on registration requirements to establish interchangeability, issued as Annex 6 of the WHO Technical Report Series No. 1003.",
+    "The text relates to WHO's system of technical documents on bioequivalence, comparator products, and fixed-dose combination products.",
+    "Accompanying documents within the system include general background notes on the list of international comparator pharmaceutical products for 2017 (TRS 1003, Annex 5) and guidance for organizations performing in vivo bioequivalence studies from 2016 (TRS 996, Annex 9).",
+    "The document is also linked to the guidelines for registration of fixed-dose combination medicinal products from 2005 (TRS 929, Annex 5) and guidance on the selection of comparator pharmaceutical products for equivalence assessment of multisource products from 2015 (TRS 992, Annex 8)."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm, các công ty đăng ký thuốc generic đa nguồn và các tổ chức thực hiện nghiên cứu tương đương sinh học chịu tác động trực tiếp từ các tiêu chuẩn kỹ thuật này.",
+   "affected_en": "Pharmaceutical manufacturers, companies registering multisource generic drugs, and organizations performing bioequivalence studies are directly affected by these technical standards.",
+   "timeline": [
+    {
+     "date": "2017",
+     "event_vi": "Công bố bản sửa đổi hướng dẫn thiết lập tính có thể thay thế lẫn nhau tại TRS 1003, Phụ lục 6 và ghi chú về danh sách sản phẩm đối chứng tại TRS 1003, Phụ lục 5.",
+     "event_en": "Publication of the revision of guidelines on establishing interchangeability in TRS 1003, Annex 6 and background notes on comparator products in TRS 1003, Annex 5."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp đăng ký thuốc cần rà soát lại các yêu cầu thử nghiệm tương đương sinh học và lựa chọn thuốc đối chứng theo cập nhật mới nhất của WHO.",
+    "Cơ quan quản lý và nhà sản xuất có thể tham chiếu các phụ lục của TRS 1003, TRS 996 và TRS 992 khi xây dựng hồ sơ chất lượng và tương đương điều trị."
+   ],
+   "implications_en": [
+    "Pharmaceutical applicants should review bioequivalence testing requirements and comparator product selection according to the latest WHO updates.",
+    "Regulatory authorities and manufacturers can reference the annexes of TRS 1003, TRS 996, and TRS 992 when compiling quality and therapeutic equivalence dossiers."
+   ]
+  }
  },
  {
   "id": "5430c16e7b09",
@@ -17658,7 +18831,56 @@
   "deadline": "2027-04-30",
   "relevant": true,
   "detailed": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản này là dự thảo bản sửa đổi lần thứ 2 của hướng dẫn EMA về các yêu cầu hồ sơ đăng ký đối với thuốc thú y kháng ung thư (VMP), nhằm mục đích tạo điều kiện thuận lợi cho việc phát triển các sản phẩm an toàn và hiệu quả để điều trị các bệnh nghiêm trọng, đe dọa tính mạng động vật. Bản sửa đổi này cập nhật các yêu cầu về tài liệu chất lượng (Phần 2), an toàn (Phần 3) bao gồm đánh giá an toàn cho người sử dụng và rủi ro môi trường, và hiệu quả (Phần 4) gồm nghiên cứu tiền lâm sàng và thử nghiệm lâm sàng. Phạm vi mở rộng bao gồm cả các hoạt chất phát triển riêng cho thú y và có thể ngoại suy sang động vật không lấy thịt khác ngoài chó và mèo.",
+   "background_en": "This document is the draft revision 2 of the EMA guideline on dossier requirements for anticancer veterinary medicinal products (VMPs), aiming to facilitate the development of safe and efficacious products for the treatment of serious, life-threatening conditions in animals. This revision updates the requirements for quality documentation (Part 2), safety documentation (Part 3) including user safety and environmental risk assessment, and efficacy documentation (Part 4) comprising pre-clinical studies and clinical trials. The scope is expanded to include active substances specifically developed for veterinary use and allows extrapolation to non-food producing animals other than dogs and cats.",
+   "details_vi": [
+    "Về tài liệu chất lượng (Phần 2), hướng dẫn yêu cầu nhà nộp đơn phải biện minh cho dạng bào chế đã chọn liên quan đến sự an toàn của người sử dụng và tính chính xác của liều lượng, trong đó viên nén bao phim là dạng ưu tiên dùng đường uống cho chất gây độc tế bào hoặc phản ứng với DNA để giảm thiểu rủi ro tiếp xúc.",
+    "Bao bì sơ cấp phải đáp ứng tiêu chuẩn kháng trẻ em (EN ISO 8317 hoặc EN ISO 14375) như vỉ bấm để tránh việc trẻ em tiếp cận nhiều đơn vị, đồng thời thiết kế dụng cụ pha tiêm/pha uống phải giảm thiểu nguy cơ phơi nhiễm và tích tụ chất thải nguy hại cho người dùng.",
+    "Về an toàn (Phần 3), đánh giá an toàn cho người sử dụng (user safety) phải được thực hiện toàn diện qua 3 pha (trước khi dùng, khi dùng, sau khi dùng) và áp dụng cách tiếp cận dựa trên giá trị ngưỡng hoặc phương pháp liều chuẩn dựa trên giới hạn dưới (BMD(L)) đối với chất không có ngưỡng như chất tác động trực tiếp vào DNA.",
+    "Đánh giá rủi ro môi trường (Phần 4/ERA) thông thường áp dụng Pha I theo VICH GL6 đối với loài không lấy thịt, tuy nhiên do tính chất độc hại tế bào của thuốc kháng ung thư, điều khoản 'tuy nhiên' có thể được kích hoạt để yêu cầu đánh giá Pha II phù hợp.",
+    "Về hiệu quả tiền lâm sàng (Phần 4), các nghiên cứu xác định liều và khẳng định liều phải mô tả rõ cơ chế tác dụng, định nghĩa độc tính giới hạn liều (DLT) và liều dung nạp tối đa (MTD) đối với chất độc tế bào, hoặc đánh giá qua các dấu ấn sinh học dược lực học (PD-biomarkers) và thời gian bệnh không tiến triển (TTP) đối với chất không độc tế bào."
+   ],
+   "details_en": [
+    "Regarding quality documentation (Part 2), the guideline requires applicants to justify the chosen pharmaceutical form in terms of user safety and accurate dosing, preferring coated tablets for oral administration of cytotoxic or DNA-reactive substances to minimize exposure risks.",
+    "Primary packaging must comply with child-resistant standards (EN ISO 8317 or EN ISO 14375) such as blister packs to prevent children from accessing multiple units, and the design of dosing devices for solutions must reduce user exposure and hazardous waste accumulation.",
+    "Regarding safety (Part 3), a comprehensive user safety risk assessment must be conducted across three phases (pre-administration, administration, and post-administration) applying either threshold-based approaches or non-threshold approaches such as benchmark dose lower confidence limit (BMD(L)) for direct DNA-reactive substances.",
+    "For environmental risk assessment (ERA), Phase I under VICH GL6 generally applies to non-food producing species, but due to the cytotoxic properties of anticancer VMPs, the 'however clause' may be triggered to require a tailored Phase II ERA.",
+    "Regarding pre-clinical efficacy (Part 4), dose determination and confirmation studies must describe the mode of action, define dose-limiting toxicities (DLT) and maximum tolerated doses (MTD) for cytotoxic substances, or utilize pharmacodynamic biomarkers (PD-biomarkers) and time to progression (TTP) endpoints for non-cytotoxic substances."
+   ],
+   "affected_vi": "Các doanh nghiệp dược thú y phát triển, nộp hồ sơ đăng ký thuốc kháng ung thư dùng cho chó, mèo và động vật không lấy thịt khác tại Liên minh Châu Âu.",
+   "affected_en": "Veterinary pharmaceutical companies developing and submitting marketing authorization dossiers for anticancer medicines intended for dogs, cats, and other non-food producing animals in the European Union.",
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "event_vi": "Ủy ban Thuốc thú y (CVMP) thông qua dự thảo để phát hành lấy ý kiến công khai.",
+     "event_en": "Adopted by CVMP for release for consultation."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "Bắt đầu giai đoạn tham vấn công khai bản dự thảo sửa đổi lần 2.",
+     "event_en": "Start of public consultation for draft revision 2."
+    },
+    {
+     "date": "2027-04-30",
+     "event_vi": "Hạn cuối cùng nhận ý kiến đóng góp cho bản dự thảo.",
+     "event_en": "End of consultation and deadline for comments."
+    }
+   ],
+   "implications_vi": [
+    "Các nhà phát triển sản phẩm cần rà soát lại các yêu cầu về dạng bào chế (tránh dùng viên nén bẻ được, ưu tiên bao phim) và bao bì kháng trẻ em cho các dòng sản phẩm thuốc ung thư thú y.",
+    "Cần chuẩn bị phương pháp đánh giá an toàn người sử dụng (đặc biệt là tính toán cho chất tác động DNA không có ngưỡng) và chiến lược quản lý chất thải, chất thải bài tiết từ động vật được điều trị.",
+    "Cơ quan quản lý và nhà sản xuất tại Việt Nam khi tham chiếu hoặc soạn thảo quy định có thể tham khảo cấu trúc đánh giá chặt chẽ từ chất lượng, an toàn người dùng đến thử nghiệm lâm sàng/tiền lâm sàng chuyên biệt cho nhóm thuốc kháng ung thư thú y này."
+   ],
+   "implications_en": [
+    "Product developers should review pharmaceutical form requirements (avoiding divisible tablets, prioritizing coated formulations) and child-resistant packaging for veterinary anticancer product lines.",
+    "Applicants must prepare user safety assessment methodologies (especially non-threshold calculations for DNA-reactive substances) and management strategies for waste and excreta from treated animals.",
+    "Regulatory authorities and manufacturers in Vietnam referencing or drafting guidelines can utilize this structured framework ranging from quality and user safety to specialized preclinical and clinical trials for veterinary anticancer drugs."
+   ],
+   "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 11 December 2026 1 EMA/CVMP/28510/2008-Rev.2 2 Committee for Veterinary Medicinal Products (CVMP) 3 Guideline on dossier requirements for anticancer 4 veterinary medicinal products 5 6 Adoption of guideline (revision 1) by CVMP 15 July 2021 Draft revised guideline (revision 2) agreed by Efficacy Working Party (EWP-V) October 2026 Adopted by CVMP for release for consultation 3 December 2026 Start of public consultation 11 December 2026 End of consultation (deadline for comments) 30 April 2027 7 This revision will replace the current version of the CVMP guideline on dossier requirements for 8 anticancer medicinal products for dogs and cats (EMEA/CVMP/28510/2008-Rev. 1). 9 10 Comments should be provided using this template. The completed comments form should be sent to 11 vet-guidelines@ema.europa.eu. 12 13 Keywords Veterinary medicinal product, medicine, oncology, anticancer drug 14 Guideline on dossier requirements for veterinary anticancer medicinal products EMA/CVMP/28510/2008-Rev.2 Page 2/27 Guideline on dossier requirements for veterinary 15 anticancer medicinal products 16 Table of contents 17 1. Introduction (background) .................................................................... 3 18 2. Scope .................................................................................................... 4 19 3. Legal basis ............................................................................................ 4 20 4. Quality documentation (Part 2) ............................................................. 5 21 4.1. Pharmaceutical form.......................................................................................... 5 22 4.2. Primary packaging ............................................................................................ 5 23 5. Safety documentation (Part 3) .............................................................. 5 24 5.1. Pharmacological data ......................................................................................... 5 25 5.2. Toxicological data ............................................................................................. 6 26 …"
+  }
  },
  {
   "id": "3b0e788ac258",
@@ -17798,7 +19020,69 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Ban quản trị Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã nhóm họp vào tháng 12 năm 2026 để thảo luận về các bước ngoặt lớn trong hệ thống quản lý dược phẩm của EU. Cuộc họp diễn ra sau khi các văn bản luật dược phẩm mới chính thức được công bố trên Tạp chí Chính thức của Liên minh Châu Âu vào ngày 3 tháng 12, đánh dấu cuộc cải cách sâu rộng nhất trong hơn hai thập kỷ qua.",
+   "background_en": "The Management Board of the European Medicines Agency (EMA) met in December 2026 to discuss major milestones in the EU pharmaceutical regulatory system. The meeting followed the official publication of the new pharmaceutical legislation texts in the Official Journal of the European Union on December 3, marking the most significant reform of the regulatory framework in over two decades.",
+   "details_vi": [
+    "Ban quản trị EMA đã chào mừng việc công bố các văn bản luật dược phẩm mới vào ngày 3 tháng 12, hướng tới mục tiêu thúc đẩy đổi mới, cải thiện khả năng tiếp cận thuốc và tăng cường an ninh nguồn cung trên toàn EU.",
+    "Mạng lưới quản lý dược phẩm châu Âu (EMRN) đang chuẩn bị chuyển hóa luật mới thành các thủ tục và hướng dẫn thực tế, rõ ràng và nhất quán. Đồng thời, Ban quản trị cũng nghe báo cáo cập nhật về công tác chuẩn bị cho sự có hiệu lực của Đạo luật Thuốc thiết yếu (Critical Medicines Act) dự kiến vào tháng 1 năm 2027.",
+    "Ban quản trị đã thông qua chương trình làm việc năm 2027, đặt ra các ưu tiên để ứng phó với các thay đổi lớn bao gồm luật dược phẩm mới, Không gian Dữ liệu Y tế Châu Âu, Đạo luật Thuốc thiết yếu và Đạo luật Công nghệ sinh học sắp tới.",
+    "Ngân sách năm 2027 của EMA được thông qua ở mức 657 triệu euro, tăng 5% so với năm 2026 do dự báo nguồn thu từ các hoạt động tính phí tăng. Tài liệu lập trình cho giai đoạn 2027-2029 và 2029-2030 cũng được thông qua.",
+    "Về thử nghiệm lâm sàng, Ban quản trị lưu ý sự ra mắt thành công của mô-đun an toàn trên Hệ thống Thông tin Thử nghiệm Lâm sàng (CTIS) và phê duyệt các yêu cầu nghiệp vụ để thích ứng CTIS 1.0 trong năm 2027 nhằm đẩy nhanh thời gian cấp phép.",
+    "Nền tảng CTIS 2.0 hiện đại hóa mới dự kiến đi vào hoạt động sớm nhất vào năm 2029 để hỗ trợ các tính năng bổ sung từ Đạo luật Công nghệ sinh học, đi kèm với cấu trúc quản governance đơn giản hóa.",
+    "EMA mở rộng khung OPEN sang lĩnh vực thuốc thú y, cho phép hợp tác đánh giá khoa học quốc tế với các cơ quan quản lý ngoài EU có thỏa thuận làm việc phù hợp trong khi vẫn giữ nguyên tính độc lập ra quyết định.",
+    "Cuộc họp đặc biệt của Ban quản trị sẽ diễn ra vào ngày 16 tháng 12 để đề cử ứng viên Giám đốc điều hành tiếp theo của EMA."
+   ],
+   "details_en": [
+    "The EMA Management Board welcomed the publication of the new pharmaceutical legislation texts on December 3, aiming to boost innovation, improve access to medicines, and strengthen security of supply across the EU.",
+    "The European medicines regulatory network (EMRN) is preparing to turn the new legislation into practical, clear procedures and guidance. The Board also received an update on preparations for the entry into force of the Critical Medicines Act, expected in January 2027.",
+    "The Board adopted the 2027 work programme, setting priorities to respond to major landscape changes including the new pharmaceutical legislation, the European Health Data Space, the Critical Medicines Act, and the upcoming Biotech Act.",
+    "EMA's budget for 2027 was adopted at 657 million euros, a 5% increase compared to 2026, driven by higher fee-related activity income. The programming documents for 2027-2029 and preliminary programming for 2028-2030 were also adopted.",
+    "Regarding clinical trials, the Board noted the successful go-live of the CTIS safety module and endorsed business requirements for adapting CTIS 1.0 in 2027 to support faster authorization timelines.",
+    "A modernized CTIS 2.0 platform is targeted to become operational as early as 2029 to support additional features from the upcoming Biotech Act, accompanied by a simplified governance structure.",
+    "EMA is extending its OPEN framework to veterinary medicinal products, allowing international scientific assessment collaboration with non-EU regulatory authorities while maintaining independent decision-making.",
+    "An extraordinary meeting of the Board will be held on December 16 to nominate a candidate for the next EMA Executive Director."
+   ],
+   "affected_vi": "Các nhà phát triển dược phẩm, nhà tài trợ thử nghiệm lâm sàng, cơ quan quản lý dược phẩm quốc gia tại EU và các bên liên quan trong hệ sinh thái nghiên cứu và đổi mới sáng tạo dược phẩm nhân y và thú y.",
+   "affected_en": "Pharmaceutical developers, clinical trial sponsors, national competent authorities in the EU, and stakeholders within the human and veterinary pharmaceutical research and innovation ecosystems.",
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "event_vi": "Công bố các văn bản luật dược phẩm mới trên Tạp chí Chính thức của Liên minh Châu Âu",
+     "event_en": "Publication of the new pharmaceutical legislation texts in the Official Journal of the European Union"
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "Cuộc họp Ban quản trị EMA công bố các điểm nổi bật tháng 12 năm 2026",
+     "event_en": "EMA Management Board highlights of December 2026 meeting published"
+    },
+    {
+     "date": "2026-12-16",
+     "event_vi": "Cuộc họp đặc biệt của Ban quản trị để đề cử ứng viên Giám đốc điều hành tiếp theo của EMA",
+     "event_en": "Extraordinary meeting of the Board to nominate the next EMA Executive Director candidate"
+    },
+    {
+     "date": "2027-01",
+     "event_vi": "Dự kiến Đạo luật Thuốc thiết yếu chính thức có hiệu lực",
+     "event_en": "Expected entry into force of the Critical Medicines Act"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp dược phẩm cần theo dõi chặt chẽ việc chuyển hóa luật dược phẩm mới của EU thành các hướng dẫn chi tiết tác động đến thủ tục đăng ký thuốc.",
+    "Các nhà tài trợ thử nghiệm lâm sàng cần cập nhật các cải tiến và yêu cầu mới đối với hệ thống CTIS 1.0 trong năm 2027 và định hướng chuyển đổi sang CTIS 2.0.",
+    "Cơ quan quản lý và các công ty dược tại Việt Nam có thể tham khảo các xu hướng số hóa, quản lý chuỗi cung ứng thuốc thiết yếu và khung hợp tác quốc tế OPEN của EMA.",
+    "Theo dõi thông tin về việc bổ nhiệm Giám đốc điều hành mới của EMA vào giữa tháng 12 năm 2026 có thể mang lại cái nhìn về định hướng chiến lược sắp tới của cơ quan này."
+   ],
+   "implications_en": [
+    "Pharmaceutical companies should closely monitor the translation of the new EU pharmaceutical legislation into detailed guidance affecting drug application procedures.",
+    "Clinical trial sponsors need to keep track of improvements and requirements for CTIS 1.0 throughout 2027 and the future transition toward CTIS 2.0.",
+    "Regulatory professionals and pharmaceutical companies in Vietnam can reference EMA's trends in digitalization, critical medicine supply chain management, and the OPEN international cooperation framework.",
+    "Monitoring the appointment of EMA's next Executive Director in mid-December 2026 may provide insights into the agency's upcoming strategic directions."
+   ],
+   "source_excerpt": "Image credit: © European Medicines Agency EMA Management Board: highlights of December 2026 meeting 11 December 2026 Board welcomes publication of new pharmaceutical legislation and adopts work programme for 2027 News Corporate New EU pharmaceutical legislation Clinical trials Medicines The Management Board welcomed the publication of the new pharmaceutical legislation texts in the Official Journal of the European Union on 3 December, marking the most significant reform of the European medicines regulatory framework in over two decades. The new legislation will boost innovation, improve access to medicines and strengthen security of supply across the EU. The European medicines regulatory network (the EMRN, consisting of EMA, the European Commission and national competent authorities) have been preparing together to turn the new legislation into practical, clear and consistent procedures and guidance, keeping patients’ needs at the centre and engaging stakeholders throughout. The Board also heard an update on the preparations for the entry into force of the Critical Medicines Act, expected in January 2027. The act is complementary to the new pharmaceutical legislation, aiming to reduce medicine shortages and create better supply security in the EU. The preparatory work includes an evaluation of vulnerabilities in the supply chains of a first set of medicines included in the Union list of critical medicines. Board adopts work programme and budget The Board adopted the work programme for 2027, which sets out the Agency’s priorities for the coming year. The document sets out how the Agency will respond to major developments in the European regulatory landscape, including the implementation of the new pharmaceutical legislation, the European Health Data Space and the upcoming Critical Medicines Act and Biotech Act, and other key legislative initiatives. The Board noted that these reforms will require significant transformation across the European medicines regulatory network, with a continued focus on innovation, digitalisation, data-driven decision-making and the responsible use of artificial intelligence. The criticality of these issues was also discussed in the context of an update on the ongoing and planned activities under the Network Data Steering Group (NDSG). The Board adopted the final programming document for 2027-2029 and the preliminary programming document for 2028-2030. The Agency's budget for 2027 of 657 million euros was also adopted, …"
+  }
  },
  {
   "id": "6e7c88f56fe0",
@@ -17833,7 +19117,57 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "EMA đã khuyến nghị cấp phép lưu hành có điều kiện (conditional marketing authorisation) cho thuốc Yorlivi chứa hoạt chất norucholic acid để điều trị cho người lớn mắc bệnh xơ hóa đường mật nguyên phát ống lớn (PSC). Văn bản này nhằm đáp ứng nhu cầu y tế chưa được đáp ứng cho các bệnh nhân có ít lựa chọn điều trị, khi các liệu pháp hiện tại không hiệu quả, không phù hợp hoặc không dung nạp.",
+   "background_en": "EMA has recommended granting a conditional marketing authorisation for Yorlivi containing the active substance norucholic acid to treat adults with large-duct primary sclerosing cholangitis (PSC). This action aims to address unmet medical needs for patients with limited treatment options when existing therapies do not work well enough, are not appropriate, or are not well tolerated.",
+   "details_vi": [
+    "Yorlivi (norucholic acid) được chỉ định điều trị cho người lớn mắc bệnh xơ hóa đường mật nguyên phát ống lớn (PSC) khi các lựa chọn điều trị hiện có không đáp ứng hoặc không phù hợp.",
+    "Thuốc là một axit mật biến tính, hoạt động bằng cách phản ứng với axit carbonic trong mật để tạo ra bicarbonate, giúp hút nước vào dịch mật, làm tăng lưu lượng qua ống dẫn và bảo vệ lớp niêm mạc ống mật khỏi bị tổn thương.",
+    "Yorlivi được bào chế dưới dạng viên nén bao phim 500 mg với liều đề xuất là ba viên uống một lần mỗi ngày.",
+    "Khuyến nghị của EMA dựa trên nghiên cứu then chốt gồm 301 bệnh nhân PSC so sánh Yorlivi với giả dược, đánh giá dựa trên tiêu chí kết hợp giữa giảm nồng độ kiềm phosphatase trong huyết thanh xuống dưới 1,5 lần giới hạn trên của mức bình thường và không làm nặng thêm tình trạng xơ hóa gan.",
+    "Kết quả nghiên cứu cho thấy tiêu chí kết hợp đạt được ở 15,1% bệnh nhân dùng Yorlivi (31/205) so với 4,2% ở nhóm giả dược (4/96).",
+    "Các tác dụng phụ phổ biến nhất của thuốc là ngứa và đau đầu; thuốc không được sử dụng cho người bị suy thận nặng.",
+    "Do được cấp phép lưu hành có điều kiện, công ty sản xuất là Dr Falk Pharma GmbH có nghĩa vụ phải thực hiện các nghiên cứu dài hạn về hiệu quả và độ an toàn của Yorlivi.",
+    "Ý kiến tích cực từ CHMP sẽ được chuyển tiếp tới Ủy ban Châu Âu để ra quyết định cuối cùng về việc cấp phép lưu hành trên toàn Liên minh Châu Âu."
+   ],
+   "details_en": [
+    "Yorlivi (norucholic acid) is indicated for the treatment of adults with large-duct primary sclerosing cholangitis (PSC) when existing treatment options are insufficient or inappropriate.",
+    "The medicine is a modified active substance thought to react with carbonic acid in bile to form bicarbonate, drawing water into bile to increase flow and protect the bile duct lining from damage.",
+    "Yorlivi will be available as 500 mg film-coated tablets, with a proposed dose of three tablets taken once daily.",
+    "EMA's recommendation is primarily based on a pivotal study involving 301 patients comparing Yorlivi with placebo, measuring a combined outcome of serum alkaline phosphatase reduction below 1.5 times the upper limit of normal and no worsening of liver scarring.",
+    "The combined effectiveness outcome was achieved in 15.1% of patients treated with Yorlivi (31 out of 205) compared to 4.2% of those given placebo (4 out of 96).",
+    "The most common side effects reported are itching and headache; the medicine must not be used by individuals with severe kidney problems.",
+    "As part of the conditional marketing authorisation, the applicant Dr Falk Pharma GmbH is required to conduct longer-term studies on the efficacy and safety of Yorlivi.",
+    "The CHMP positive opinion will now be sent to the European Commission to adopt a decision on an EU-wide marketing authorisation."
+   ],
+   "affected_vi": "Doanh nghiệp dược phẩm phát triển thuốc mồ côi (Dr Falk Pharma GmbH), bệnh nhân mắc bệnh xơ hóa đường mật nguyên phát ống lớn (PSC) tại Liên minh Châu Âu và các cơ quan quản lý dược phẩm liên quan.",
+   "affected_en": "Orphan drug pharmaceutical developers (Dr Falk Pharma GmbH), adult patients with large-duct primary sclerosing cholangitis (PSC) in the European Union, and relevant regulatory bodies.",
+   "timeline": [
+    {
+     "date": "2014-07-04",
+     "event_vi": "Yorlivi được chỉ định là thuốc mồ côi (orphan medicinal product) để điều trị bệnh xơ hóa đường mật nguyên phát.",
+     "event_en": "Yorlivi was designated as an orphan medicinal product for the treatment of primary sclerosing cholangitis."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "CHMP của EMA ra khuyến nghị cấp phép lưu hành có điều kiện cho Yorlivi.",
+     "event_en": "EMA's CHMP recommended granting a conditional marketing authorisation for Yorlivi."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi quyết định chính thức tiếp theo từ Ủy ban Châu Âu (EC) về việc cấp phép lưu hành cho hoạt chất norucholic acid.",
+    "Lưu ý cơ chế cấp phép lưu hành có điều kiện (conditional marketing authorisation) của EMA đối với các thuốc điều trị bệnh hiếm gặp có nhu cầu y tế chưa được đáp ứng.",
+    "Cập nhật dữ liệu an toàn và hiệu quả từ các nghiên cứu dài hạn tiếp theo của nhà sản xuất Dr Falk Pharma GmbH."
+   ],
+   "implications_en": [
+    "Monitor the subsequent formal decision from the European Commission regarding the marketing authorisation for norucholic acid.",
+    "Take note of EMA's conditional marketing authorisation pathway utilized for orphan medicines addressing unmet medical needs.",
+    "Keep track of ongoing long-term efficacy and safety data generated by the applicant Dr Falk Pharma GmbH."
+   ],
+   "source_excerpt": "New medicine for rare progressive bile duct disease recommended for authorisation 11 December 2026 Yorlivi is intended for patients with large-duct primary sclerosing cholangitis who have limited treatment options News Human EMA has recommended granting a conditional marketing authorisation in the European Union for Yorlivi (norucholic acid) for treating adults with large-duct primary sclerosing cholangitis (PSC) when existing treatments do not work well enough, are not appropriate or are not well tolerated. Primary sclerosing cholangitis is a rare, chronic inflammatory disease of the bile ducts, the channels that carry bile from the liver to the small intestine. In people with large-duct PSC, inflammation and scarring can cause narrowing of the larger bile ducts, leading to bile acids building up in the liver. Over time, the disease can cause scarring in the liver, and patients may eventually need a liver transplant, which is the only treatment known to extend their lives. Yorlivi contains the active substance norucholic acid, a modified bile acid that is thought to work by helping to flush the bile ducts. Norucholic acid is thought to react with carbonic acid in the bile to form bicarbonate, which helps draw water into the bile, increasing flow through the ducts. The bicarbonate may also protect the lining of the bile ducts from damage by bile acids. Yorlivi will be available as 500 mg film-coated tablets. The proposed dose is three tablets once daily. EMA’s recommendation is mainly based on results from a pivotal study involving 301 patients with primary sclerosing cholangitis which compared Yorlivi with placebo. The main measure of effectiveness combined two outcomes: a reduction in the level of serum alkaline phosphatase (an indicator of bile duct and liver damage) to less than 1.5 times the upper limit of normal, and no worsening of liver scarring based on the examination of liver tissue samples. In this study, the combined outcome was achieved in 15.1% of patients treated with Yorlivi (31 out of 205), compared with 4.2% of those given placebo (4 out of 96). With respect to safety, the most common side effects with Yorlivi are itching and headache. The medicine should not be used by people with severe kidney problems. Yorlivi is recommended for a conditional marketing authorisation, one of the EU regulatory mechanisms to facilitate early access to medicines that fulfil an unmet medical need. This type of approval allows the Agency to recommend a …"
+  }
  },
  {
   "id": "5c7940d76a2c",
@@ -17868,7 +19202,63 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Ủy ban các sản phẩm thuốc dùng cho con người (CHMP) thuộc Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã tổ chức kỳ họp định kỳ từ ngày 7 đến 10 tháng 12 năm 2026 để xem xét và đưa ra các khuyến nghị chuyên môn về cấp phép lưu hành cũng như mở rộng chỉ định cho các thuốc mới tại Liên minh Châu Âu.",
+   "background_en": "The Committee for Medicinal Products for Human Use (CHMP) at the European Medicines Agency (EMA) held its regular meeting from December 7 to 10, 2026, to review and issue scientific recommendations on marketing authorization and therapeutic indication extensions for medicinal products in the European Union.",
+   "details_vi": [
+    "CHMP đã đưa ra khuyến nghị tích cực, chấp thuận cấp phép cho 10 loại thuốc mới, bao gồm cả các sản phẩm thuốc mồ côi, thuốc sinh học tương tự và vaccine.",
+    "Các thuốc mới được khuyến nghị cấp phép bao gồm: Ambelvist (gadoquatrane) dùng cho chẩn đoán hình ảnh MRI; Beqalzi (sonrotoclax) cấp phép có điều kiện cho bệnh ung thư biểu mô tế bào màng phổi tái phát hoặc kháng trị; Lipfendra và Secorzio (enlicitide) dùng cho tăng cholesterol máu; mFlusiva (vaccine cúm mRNA) phòng bệnh cúm cho người từ 50 tuổi trở lên.",
+    "Các thuốc mới đáng chú ý khác bao gồm Pasatru (garetosmab) - điều trị đầu tiên tại EU ngăn ngừa chứng cốt hóa lạc chỗ ở bệnh nhân mắc hội chứng FOP; Tachymist (etripamil) điều trị nhịp nhanh kịch phát trên thất; Talemqi (taletrectinib) điều trị ung thư phổi không phải tế bào nhỏ dương tính ROS1; Yorlivi (norucholic acid) cấp phép có điều kiện cho bệnh xơ hóa đường mật nguyên phát; và thuốc sinh học tương tự Bevqolva (bevacizumab).",
+    "Ủy ban đã đưa ra ý kiến tiêu cực, khuyến nghị từ chối cấp phép lưu hành đối với thuốc Pimjetmi (pimicotinib) dùng cho u tế bào khổng lồ bao gân.",
+    "CHMP cũng thông qua 8 khuyến nghị mở rộng chỉ định điều trị cho các thuốc đang lưu hành, trong đó có Gazyvaro (obinutuzumab) cho bệnh lý thận màng nguyên phát, cùng với các thuốc Aqneursa, Eliquis, Fetcroja, Fintepla, Keytruda, Sogroya và Sunlenca.",
+    "Đơn đăng ký thay đổi cách sử dụng đối với thuốc Verquvo (vericiguat) trong điều trị suy tim mạn tính đã chính thức bị rút lại bởi nhà nộp hồ sơ."
+   ],
+   "details_en": [
+    "The CHMP adopted positive opinions recommending the approval of 10 new medicines, encompassing orphan drugs, biosimilars, and vaccines.",
+    "Newly recommended medicines include Ambelvist (gadoquatrane) for MRI contrast enhancement; Beqalzi (sonrotoclax) granted conditional marketing authorization for relapsed or refractory mantle cell lymphoma; Lipfendra and Secorzio (enlicitide) for hypercholesterolaemia; and mFlusiva (influenza mRNA vaccine) for seasonal influenza prevention in adults aged 50 and older.",
+    "Other notable new approvals include Pasatru (garetosmab), the first EU treatment to prevent heterotopic ossification in FOP patients; Tachymist (etripamil) for paroxysmal supraventricular tachycardia; Talemqi (taletrectinib) for ROS1-positive non-small cell lung cancer; Yorlivi (norucholic acid) conditionally approved for primary sclerosing cholangitis; and the biosimilar Bevqolva (bevacizumab).",
+    "The committee adopted a negative opinion recommending the refusal of marketing authorization for Pimjetmi (pimicotinib) intended for tenosynovial giant cell tumour.",
+    "The CHMP adopted 8 recommendations for therapeutic indication extensions for already authorized drugs, notably including Gazyvaro (obinutuzumab) for primary membranous nephropathy, alongside Aqneursa, Eliquis, Fetcroja, Fintepla, Keytruda, Sogroya, and Sunlenca.",
+    "The application to change the use of Verquvo (vericiguat) for chronic heart failure was officially withdrawn by the applicant."
+   ],
+   "affected_vi": "Các doanh nghiệp dược phẩm, nhà sản xuất và nộp hồ sơ xin cấp phép lưu hành sản phẩm tại châu Âu, đặc biệt là các công ty sở hữu các hoạt chất gadoquatrane, sonrotoclax, enlicitide, garetosmab, taletrectinib, norucholic acid và các thuốc được mở rộng chỉ định.",
+   "affected_en": "Pharmaceutical companies, manufacturers, and regulatory applicants holding marketing applications in Europe, specifically those associated with gadoquatrane, sonrotoclax, enlicitide, garetosmab, taletrectinib, norucholic acid, and the products undergoing label extensions.",
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "event_vi": "Bắt đầu kỳ họp định kỳ tháng 12 năm 2026 của Ủy ban CHMP.",
+     "event_en": "Start of the CHMP December 2026 regular meeting."
+    },
+    {
+     "date": "2026-12-10",
+     "event_vi": "Kết thúc kỳ họp CHMP và thông qua các quyết định về sản phẩm thuốc.",
+     "event_en": "Conclusion of the CHMP meeting and adoption of decisions on medicinal products."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "EMA công bố các điểm nhấn và kết quả chính thức của kỳ họp CHMP tháng 12 năm 2026.",
+     "event_en": "EMA published the meeting highlights and official outcomes of the December 2026 CHMP meeting."
+    },
+    {
+     "date": "2026-12-14",
+     "event_vi": "Cập nhật điều chỉnh số lượng khuyến nghị mở rộng chỉ định từ 9 xuống 8.",
+     "event_en": "Updated adjustment changing the number of therapeutic indication extensions from 9 to 8."
+    }
+   ],
+   "implications_vi": [
+    "Cán bộ làm công tác đăng ký thuốc tại Việt Nam nên theo dõi quyết định phê duyệt chính thức từ Ủy ban Châu Âu (EC) đối với các hoạt chất mới như gadoquatrane, sonrotoclax, taletrectinib để tham khảo khi chuẩn bị hồ sơ đăng ký thuốc mới tại Cục Quản lý Dược (DAV).",
+    "Theo dõi sát các dữ liệu EPAR (Báo cáo đánh giá công khai của châu Âu) đối với các thuốc mồ côi như Pasatru và Yorlivi để nắm bắt tiêu chuẩn đánh giá lâm sàng đối với các bệnh hiếm.",
+    "Lưu ý thông tin từ chối cấp phép đối với Pimjetmi để có cái nhìn toàn diện về tiêu chuẩn đánh giá lợi ích - nguy cơ của EMA đối với các chỉ định điều trị u tế bào khổng lồ bao gân."
+   ],
+   "implications_en": [
+    "Regulatory affairs professionals in Vietnam should monitor the upcoming European Commission (EC) decisions regarding new active substances such as gadoquatrane, sonrotoclax, and taletrectinib for future reference in local drug registration dossiers submitted to DAV.",
+    "Closely track the European Public Assessment Reports (EPAR) for orphan drugs like Pasatru and Yorlivi to understand clinical evaluation benchmarks for rare diseases.",
+    "Take note of the negative opinion regarding Pimjetmi to gain insights into EMA's benefit-risk assessment standards for tenosynovial giant cell tumour indications."
+   ],
+   "source_excerpt": "Image credit: © Marcos Osorio/Stocksy | stock.adobe.com Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026 11 December 2026 10 new medicines recommended for approval; another 8 medicines recommended for extension of their therapeutic indications News Human Medicines Ten new medicines recommended for approval EMA’s human medicines committee (CHMP) recommended 10 medicines for approval at its December 2026 meeting. Ambelvist (gadoquatrane) received a positive opinion for contrast-enhanced magnetic resonance imaging (MRI) to improve visualisation of pathologies when diagnostic information is essential and not available with unenhanced MRI. The CHMP recommended granting a conditional marketing authorisation for Beqalzi (sonrotoclax), for the treatment of adults with relapsed or refractory mantle cell lymphoma (an aggressive cancer of a type of white blood cell called B lymphocytes) who have previously been treated with anti-CD20 directed therapy and a Bruton’s tyrosine kinase (BTK) inhibitor. Beqalzi offers an additional therapeutic option with a different mechanism of action (BCL2 inhibition), which is particularly relevant in the last-line setting, where other approved treatment options have been exhausted. The committee adopted positive opinions for Lipfendra (enlicitide) and its duplicate Secorzio (enlicitide), for the treatment of adults with primary hypercholesterolaemia (high blood cholesterol levels) or mixed dyslipidaemia (abnormal levels of fat in the blood). The committee recommended granting a marketing authorisation for mFlusiva (influenza mRNA vaccine), a messenger RNA vaccine for protecting people aged 50 years and older against seasonal influenza (flu). The committee adopted a positive opinion for Pasatru (garetosmab), the first treatment in the EU to prevent the formation of new bone outside the skeleton, known as heterotopic ossification, in adults with fibrodysplasia ossificans progressiva (FOP). FOP is a very rare genetic condition in which bone forms in muscles and other soft tissues, such as tendons and ligaments. Over time, the extra bone can lock joints, severely restrict movement and lead to disability. Current care focuses on avoiding injuries and relieving symptoms but does not prevent new bone from forming outside the skeleton. See more details in the news announcement in the grid below. Tachymist (etrimapil) received a positive opinion to convert the heartbeat to normal in adults …"
+  }
  },
  {
   "id": "91db0675a924",

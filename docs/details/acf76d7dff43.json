@@ -1,0 +1,33 @@
+{
+ "background_vi": "Tổ chức Y tế Thế giới (WHO) đã ban hành bản sửa đổi năm 2017 về các yêu cầu đăng ký nhằm thiết lập tính có thể thay thế lẫn nhau (interchangeability) đối với thuốc generic đa nguồn. Văn bản này nhằm cập nhật các tiêu chuẩn kỹ thuật quốc tế trong việc đánh giá tương đương điều trị và đăng ký thuốc. Tài liệu được công bố chính thức trong Báo cáo Kỹ thuật WHO số 1003 (WHO Technical Report Series, No. 1003).",
+ "background_en": "The World Health Organization (WHO) has issued a 2017 revision of the guidelines on registration requirements to establish interchangeability for multisource (generic) pharmaceutical products. This document aims to update international technical standards for therapeutic equivalence evaluation and drug registration. It is officially published in the WHO Technical Report Series, No. 1003.",
+ "details_vi": [
+  "Tài liệu là bản sửa đổi năm 2017 về yêu cầu đăng ký thiết lập tính có thể thay thế lẫn nhau, được ban hành tại Phụ lục 6 của WHO Technical Report Series No. 1003.",
+  "Văn bản liên quan đến hệ thống các tài liệu kỹ thuật của WHO về tương đương sinh học, thuốc đối chứng và thuốc phối hợp liều cố định.",
+  "Các tài liệu đi kèm trong hệ thống bao gồm ghi chú nền tảng về danh sách sản phẩm dược phẩm đối chứng quốc tế năm 2017 (TRS 1003, Phụ lục 5) và hướng dẫn cho các tổ chức thực hiện nghiên cứu tương đương sinh học in vivo năm 2016 (TRS 996, Phụ lục 9).",
+  "Tài liệu cũng có liên hệ với hướng dẫn đăng ký thuốc phối hợp liều cố định năm 2005 (TRS 929, Phụ lục 5) và hướng dẫn lựa chọn sản phẩm dược phẩm đối chứng cho việc đánh giá tương đương của sản phẩm đa nguồn năm 2015 (TRS 992, Phụ lục 8)."
+ ],
+ "details_en": [
+  "The document is the 2017 revision of the guidelines on registration requirements to establish interchangeability, issued as Annex 6 of the WHO Technical Report Series No. 1003.",
+  "The text relates to WHO's system of technical documents on bioequivalence, comparator products, and fixed-dose combination products.",
+  "Accompanying documents within the system include general background notes on the list of international comparator pharmaceutical products for 2017 (TRS 1003, Annex 5) and guidance for organizations performing in vivo bioequivalence studies from 2016 (TRS 996, Annex 9).",
+  "The document is also linked to the guidelines for registration of fixed-dose combination medicinal products from 2005 (TRS 929, Annex 5) and guidance on the selection of comparator pharmaceutical products for equivalence assessment of multisource products from 2015 (TRS 992, Annex 8)."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm, các công ty đăng ký thuốc generic đa nguồn và các tổ chức thực hiện nghiên cứu tương đương sinh học chịu tác động trực tiếp từ các tiêu chuẩn kỹ thuật này.",
+ "affected_en": "Pharmaceutical manufacturers, companies registering multisource generic drugs, and organizations performing bioequivalence studies are directly affected by these technical standards.",
+ "timeline": [
+  {
+   "date": "2017",
+   "event_vi": "Công bố bản sửa đổi hướng dẫn thiết lập tính có thể thay thế lẫn nhau tại TRS 1003, Phụ lục 6 và ghi chú về danh sách sản phẩm đối chứng tại TRS 1003, Phụ lục 5.",
+   "event_en": "Publication of the revision of guidelines on establishing interchangeability in TRS 1003, Annex 6 and background notes on comparator products in TRS 1003, Annex 5."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc cần rà soát lại các yêu cầu thử nghiệm tương đương sinh học và lựa chọn thuốc đối chứng theo cập nhật mới nhất của WHO.",
+  "Cơ quan quản lý và nhà sản xuất có thể tham chiếu các phụ lục của TRS 1003, TRS 996 và TRS 992 khi xây dựng hồ sơ chất lượng và tương đương điều trị."
+ ],
+ "implications_en": [
+  "Pharmaceutical applicants should review bioequivalence testing requirements and comparator product selection according to the latest WHO updates.",
+  "Regulatory authorities and manufacturers can reference the annexes of TRS 1003, TRS 996, and TRS 992 when compiling quality and therapeutic equivalence dossiers."
+ ]
+}

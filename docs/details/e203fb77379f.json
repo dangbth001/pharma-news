@@ -1,0 +1,62 @@
+{
+ "background_vi": "FDA đưa ra cảnh báo về việc các bộ kit tự thu thập mẫu máu xét nghiệm HIV đang được thương mại hóa tại Hoa Kỳ mà chưa có sự cho phép tiếp thị theo quy định. Cơ quan này không thể đảm bảo tính an toàn hoặc hiệu quả của các thiết bị này vì chúng chưa trải qua quá trình đánh giá và cấp phép quản lý phù hợp.",
+ "background_en": "The FDA is warning the public that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization. The agency lacks assurance of the safety and effectiveness of these devices as they have not undergone appropriate regulatory review and authorization.",
+ "details_vi": [
+  "Các bộ kit tự thu thập mẫu máu xét nghiệm HIV được thiết kế để người dùng tự thu thập và gửi mẫu máu qua đường bưu điện đến phòng xét nghiệm, khác biệt so với các sản phẩm tự xét nghiệm HIV không kê đơn được FDA phê duyệt để thực hiện và đọc kết quả tại nhà.",
+  "Hiện tại, FDA chưa cấp phép cho bất kỳ bộ kit tự thu thập mẫu máu nào (bao gồm cả dạng vết máu khô - dried blood spots) trên thị trường dùng cho xét nghiệm HIV.",
+  "Việc tự thu thập mẫu làm dấy lên các quan ngại về khả năng người dùng tự lấy mẫu an toàn, đúng cách, chất lượng vận chuyển mẫu, cũng như độ ổn định của mẫu trong thời gian vận chuyển và lưu kho trước khi xét nghiệm.",
+  "FDA đã ban hành thư cảnh báo (Warning Letter) đối với Blackfly Investments, LLC (kinh doanh dưới tên Molecular Testing Labs) vào ngày 11 tháng 10 năm 2024 vì vi phạm Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm.",
+  "Các thư cảnh báo tiếp theo liên quan đến kit tự thu thập mẫu HIV cũng đã được gửi cho Genetrace, Genovate, Germaphobix, ProDx Health và 4U Health trong khoảng thời gian từ tháng 1 năm 2026 đến tháng 3 năm 2026.",
+  "Người dùng đã sử dụng các kit chưa được cấp phép nên thảo luận với nhà cung cấp dịch vụ y tế về kết quả xét nghiệm và cân nhắc việc có cần xét nghiệm lại hay không.",
+  "FDA khuyến cáo người tiêu dùng và nhân viên y tế báo cáo các vấn đề gặp phải khi sử dụng kit tự thu thập mẫu máu xét nghiệm HIV thông qua Mẫu Báo cáo Tự nguyện Medwatch.",
+  "FDA đã phê duyệt hoặc thông quan một số xét nghiệm lâm sàng chẩn đoán HIV thực hiện bởi chuyên gia y tế, cũng như hai sản phẩm tự xét nghiệm HIV không kê đơn tại nhà gồm OraQuick HIV Self-Test (dùng dịch miệng) và INSTI HIV Self Test (dùng máu đầu ngón tay)."
+ ],
+ "details_en": [
+  "HIV blood sample self-collection kits are intended for self-collection and shipment of blood samples to a laboratory for later testing, differing from FDA-approved over-the-counter HIV self-tests performed and read at home.",
+  "Currently, there are no self-collection kits available on the market that the FDA has authorized to collect blood samples, including dried blood spots, for HIV testing.",
+  "Self-collection raises critical issues such as whether users can properly collect specimens, proper sample shipment, and specimen stability given the time lapse and shipping conditions between collection and testing.",
+  "The FDA issued a Warning Letter to Blackfly Investments, LLC, doing business as Molecular Testing Labs (MTL), on October 11, 2024, for violating the Federal Food, Drug, and Cosmetic Act by selling an unauthorized dried blood spot card self-collection kit.",
+  "Subsequent warning letters concerning HIV sample self-collection kits were issued to Genetrace, Genovate, Germaphobix, ProDx Health, and 4U Health between January 2026 and March 17, 2026.",
+  "Individuals who used an unauthorized HIV blood sample self-collection kit should discuss their test results with a health care provider to determine if retesting is medically indicated.",
+  "The FDA encourages consumers and health care professionals to report any problems experienced with HIV blood sample self-collection kits using the Medwatch Voluntary Reporting Form.",
+  "The FDA has approved or cleared clinical HIV tests performed by health care professionals, along with two over-the-counter HIV self-tests for home use: the OraQuick HIV Self-Test (using oral fluid) and the INSTI HIV Self Test (using fingerstick whole blood)."
+ ],
+ "affected_vi": "Người tiêu dùng, chuyên nghiệp y tế, các tổ chức cộng đồng, sở y tế, phòng khám và các nhà sản xuất thiết bị y tế/kit xét nghiệm HIV.",
+ "affected_en": "Consumers, health care professionals, community-based organizations, health departments, clinics, and medical device or HIV test kit manufacturers.",
+ "timeline": [
+  {
+   "date": "2024-10-11",
+   "event_vi": "FDA ban hành Thư cảnh báo cho Blackfly Investments, LLC (Molecular Testing Labs) về kit tự thu thập mẫu máu khô xét nghiệm HIV chưa được cấp phép.",
+   "event_en": "FDA issued a Warning Letter to Blackfly Investments, LLC (Molecular Testing Labs) regarding an unauthorized HIV dried blood spot self-collection kit."
+  },
+  {
+   "date": "2026-01-08",
+   "event_vi": "FDA ban hành thư cảnh báo cho Genetrace và Genovate.",
+   "event_en": "FDA issued warning letters to Genetrace and Genovate."
+  },
+  {
+   "date": "2026-01-09",
+   "event_vi": "FDA ban hành thư cảnh báo cho Germaphobix.",
+   "event_en": "FDA issued a warning letter to Germaphobix."
+  },
+  {
+   "date": "2026-02-10",
+   "event_vi": "FDA ban hành thư cảnh báo sửa đổi cho ProDx Health.",
+   "event_en": "FDA issued an amended warning letter to ProDx Health."
+  },
+  {
+   "date": "2026-03-17",
+   "event_vi": "FDA ban hành thư cảnh báo cho 4U Health.",
+   "event_en": "FDA issued a warning letter to 4U Health."
+  }
+ ],
+ "implications_vi": [
+  "Cần lưu ý rằng việc phân phối các bộ kit tự thu thập mẫu sinh học (như máu) để gửi đi xét nghiệm từ xa đòi hỏi phải có hành lang pháp lý và phê duyệt chặt chẽ từ cơ quan quản lý y tế.",
+  "Các doanh nghiệp cung cấp dịch vụ xét nghiệm hoặc sản phẩm chẩn đoán tại Việt Nam cần đảm bảo các sản phẩm kit tự thu thập mẫu hoặc kit xét nghiệm tại nhà phải tuân thủ đúng các quy định đăng ký lưu hành trang thiết bị y tế."
+ ],
+ "implications_en": [
+  "Distributing biological self-collection kits (such as blood samples) for remote laboratory testing requires rigorous regulatory frameworks and proper authorization from health authorities.",
+  "Companies providing diagnostic testing services or products should ensure that self-collection kits or home testing products fully comply with applicable medical device registration and marketing regulations."
+ ],
+ "source_excerpt": "Summary of the Issue: The Food and Drug Administration is advising the public, including consumers, health care professionals, community-based organizations, health departments, and clinics where HIV testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization. Without appropriate regulatory review and authorization, FDA lacks assurance of the safety and effectiveness of these medical devices. Therefore, the Agency does not know whether use of these HIV blood sample self-collection kits will reliably produce valid, accurate results when samples obtained with these kits are used in HIV testing. These kits are intended for use in the self-collection and shipment of a blood sample for later laboratory HIV testing. They differ from FDA-approved over-the-counter HIV self-tests that are intended for a person to perform and read at home. HIV Blood Sample Self-Collection Kit Information for Health Care Professionals and Consumers: Currently, there are no self-collection kits available on the market that FDA has authorized to collect blood samples, including dried blood spots, for HIV testing. Self-collection raises several issues of importance, including, for example, whether the user can safely and properly collect the specimen, if the sample has been properly shipped, and if there is adequate stability of the specimen given the time lapse between collection and testing and the potential impact of shipping conditions. On October 11, 2024, FDA issued a Warning Letter to Blackfly Investments, LLC doing business as Molecular Testing Labs (MTL). The Warning Letter notified the firm that the HIV serological diagnostic dried blood spot card self-collection kit MTL was offering for sale lacked required FDA marketing authorization, in violation of the Federal Food, Drug, and Cosmetic Act. FDA has not authorized this self-collection kit for any use, including to collect samples for HIV serological diagnostic testing. FDA subsequently issued warning letters concerning HIV sample self-collection kits to Genetrace (January 8, 2026), Genovate (January 8, 2026), Germaphobix (January 9, 2026), ProDx Health (amended letter February 10, 2026), and 4U Health (March 17, 2026). See the FDA warning letters linked in the reviewer sources below. Individuals who used an HIV blood sample self-collection kit that is not authorized by FDA should discuss with their health care provider the …"
+}

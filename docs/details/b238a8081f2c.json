@@ -1,0 +1,52 @@
+{
+ "background_vi": "Sốt rét lây truyền qua đường truyền máu (TTM) là một rủi ro an toàn sinh học đối với nguồn cung cấp máu và các chế phẩm từ máu. Nhằm tối ưu hóa các biện pháp kiểm soát và tận dụng tiến bộ công nghệ chẩn đoán, FDA đã công bố dự thảo hướng dẫn vào tháng 1/2025 để lấy ý kiến đóng góp. Dựa trên dữ liệu khoa học về nguy cơ lây truyền và phản hồi từ ngành y tế về các rào cản khi triển khai xét nghiệm chọn lọc kết hợp với phỏng vấn người hiến máu, FDA đã hoàn thiện và ban hành hướng dẫn chính thức này nhằm thay thế bản hướng dẫn cũ từ tháng 12/2022.",
+ "background_en": "Transfusion-transmitted malaria (TTM) poses a continuing biological safety risk to the blood supply and related blood components. To improve control measures and leverage advancements in diagnostic testing, the FDA released a draft guidance in January 2025 for stakeholder comment. Based on scientific evidence regarding transmission risks and industry feedback on the complexities of selective testing and donor questioning, the FDA finalized this guidance to supersede the previous version issued in December 2022.",
+ "details_vi": [
+  "Văn bản đưa ra khuyến cáo cập nhật cho các cơ sở thu gom máu và thành phần máu nhằm giảm thiểu nguy cơ TTM thông qua 4 trụ cột: sàng lọc người hiến, xét nghiệm máu hiến, trì hoãn người hiến và quản lý sản phẩm máu.",
+  "Về xét nghiệm hiến máu, FDA kết luận rằng có đầy đủ cơ sở khoa học để xác định việc xét nghiệm cho từng đơn vị máu hiến là cần thiết; cơ quan này khuyến cáo sử dụng xét nghiệm khuếch đại acid nucleic (NAT) đã được FDA cấp phép để tầm soát các loài Plasmodium spp.",
+  "Đối với dạng sản phẩm, hướng dẫn áp dụng cho máu toàn phần (Whole Blood) và các thành phần máu, nhưng loại trừ rõ ràng huyết tương nguồn (Source Plasma).",
+  "Các cơ sở không cần sàng lọc yếu tố nguy cơ sốt rét hoặc xét nghiệm Plasmodium spp. đối với người hiến huyết tương nguồn, bởi vì quy trình tinh chế các dẫn xuất huyết tương từ huyết tương nguồn đã có các công đoạn loại bỏ hoặc bất hoạt mầm bệnh hiệu quả và chưa từng ghi nhận ca truyền bệnh sốt rét nào.",
+  "FDA chấp thuận việc sử dụng các thiết bị khử tác nhân gây bệnh (pathogen reduction devices) đã được FDA phê duyệt có chỉ định chống lại Plasmodium falciparum cho các chế phẩm tiểu cầu và huyết tương để thay thế cho xét nghiệm NAT.",
+  "Sự thay đổi lớn nhất so với bản dự thảo tháng 1/2025 là việc loại bỏ chiến lược xét nghiệm có chọn lọc và chuyển sang xét nghiệm từng đơn vị hiến, nhằm giải quyết các trở ngại về mặt hậu cần cũng như hạn chế của việc dựa vào bảng câu hỏi sàng lọc người hiến.",
+  "Hướng dẫn này được ban hành theo quy định Thực hành Hướng dẫn Tốt (GGP) của FDA (21 CFR 10.115), không có giá trị bắt buộc thi hành về mặt pháp lý và cho phép các cơ sở áp dụng phương pháp tiếp cận thay thế nếu đáp ứng đầy đủ các quy định luật định hiện hành."
+ ],
+ "details_en": [
+  "The document updates FDA recommendations for blood establishments collecting blood and blood components across four key areas: donor screening, donation testing, donor deferral, and product management.",
+  "Regarding testing, the FDA determined that sufficient scientific evidence supports testing each individual donation using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium spp. to adequately mitigate TTM risk.",
+  "The scope encompasses Whole Blood and blood components, explicitly excluding Source Plasma from these recommendations.",
+  "Source Plasma donors do not require screening for malaria risk factors, nor do donations require testing, because further downstream manufacturing and fractionation effectively inactivate or remove Plasmodium parasites.",
+  "Blood establishments may use FDA-approved pathogen reduction devices indicated for Plasmodium falciparum on platelets and plasma as an acceptable alternative to testing.",
+  "The transition from selective testing in the January 2025 draft to testing every blood donation in this final document addresses concerns regarding operational complexity and the unreliability of donor self-reporting questionnaires.",
+  "Issued in compliance with Good Guidance Practices (21 CFR 10.115), this guidance reflects the Agency's current thinking, does not establish legally enforceable responsibilities, and allows alternative approaches that satisfy applicable statutory requirements."
+ ],
+ "affected_vi": "Các cơ sở thu gom, xử lý máu toàn phần và thành phần máu; nhà sản xuất sinh phẩm chẩn đoán NAT sàng lọc sốt rét; và các đơn vị sản xuất chế phẩm huyết tương tại Hoa Kỳ hoặc phân phối vào thị trường Hoa Kỳ.",
+ "affected_en": "Blood establishments collecting and processing Whole Blood and blood components, manufacturers of NAT donor screening assays for malaria, and plasma fractionation facilities operating in or supplying the U.S. market.",
+ "timeline": [
+  {
+   "date": "2022-12",
+   "event_vi": "FDA ban hành bản hướng dẫn trước đó về giảm thiểu nguy cơ sốt rét lây truyền qua truyền máu.",
+   "event_en": "FDA issued the previous final guidance on reducing transfusion-transmitted malaria risk."
+  },
+  {
+   "date": "2025-01-16",
+   "event_vi": "FDA công bố bản dự thảo hướng dẫn cập nhật (90 FR 4750) để lấy ý kiến đóng góp từ các bên liên quan.",
+   "event_en": "FDA announced the availability of the updated draft guidance (90 FR 4750) for public comment."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "FDA công bố văn bản hướng dẫn chính thức trên Federal Register (91 FR 86208), hoàn thiện dự thảo năm 2025 và thay thế hướng dẫn năm 2022.",
+   "event_en": "FDA published the notice of availability for the final guidance in the Federal Register (91 FR 86208), finalizing the 2025 draft and superseding the 2022 guidance."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký thuốc và chất lượng sinh phẩm/chế phẩm máu cần lưu ý sự chuyển dịch từ sàng lọc bảng hỏi sang xét nghiệm NAT phổ quát trong các hướng dẫn quốc tế tiên tiến như FDA.",
+  "Đối với các hồ sơ đăng ký dẫn xuất huyết tương (plasma derivatives), hướng dẫn này củng cố tính hợp lý của việc miễn trừ xét nghiệm sàng lọc sốt rét đầu vào nhờ các quy trình bất hoạt/loại bỏ virus và ký sinh trùng đã được thẩm định trong CMC.",
+  "Các đơn vị phát triển kỹ thuật hoặc sinh phẩm chẩn đoán in vitro cần theo dõi các tiêu chuẩn cấp phép của FDA dành cho kít thử NAT phát hiện Plasmodium spp. dùng trong sàng lọc máu."
+ ],
+ "implications_en": [
+  "Regulatory affairs and quality teams for biological/blood-derived products should note the global regulatory shift from questionnaire-based donor deferral to universal NAT screening.",
+  "For plasma derivatives registration dossiers, this guidance reinforces the scientific justification that upstream malaria NAT screening is not required for Source Plasma due to robust, validated pathogen reduction steps in CMC manufacturing.",
+  "In vitro diagnostic developers should monitor FDA licensing standards for malaria NAT screening assays intended for blood donor screening."
+ ],
+ "source_excerpt": "86208 Federal Register / Vol. 91, No. 246 / Monday, December 28, 2026 / Notices SUMMARY: The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS’ intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA) federal agencies are also required to publish notice in the Federal Register concerning each proposed collection of information before the agency’s request is submitted to OMB for approval. DATES: Comments on the collection(s) of information must be received by the OMB desk officer by February 26, 2027. ADDRESSES: Written comments and recommendations for the proposed information collection should be sent within 60 days of publication of this notice to www.reginfo.gov/public/do/ PRAMain. Find this particular information collection by selecting ‘‘Currently under 60-day Review—Open for Public Comments’’ or by using the search function. To obtain copies of a supporting statement and any related forms for the proposed collection(s) summarized in this notice, please access the CMS PRA website by copying and pasting the following web address into your web browser: https://www.cms.gov/ Regulations-and-Guidance/Legislation/ PaperworkReductionActof1995/PRA- Listing. FOR FURTHER INFORMATION CONTACT: William Parham at (410) 786–4669. SUPPLEMENTARY INFORMATION: Under the Paperwork Reduction Act of 1995 (PRA) (44 U.S.C. 3501–3520), federal agencies must obtain approval from the Office of Management and Budget (OMB) for each collection of information they conduct or sponsor. The term ‘‘collection of information’’ is defined in 44 U.S.C. 3502(3) and 5 CFR 1320.3(c) and includes agency requests or requirements that members of the public submit reports, keep records, or provide information to a third party. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency’s functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden. Information Collection 1. Type of Information Collection Request: Revision of a currently approved collection; Title of Information Collection: Proposed …"
+}

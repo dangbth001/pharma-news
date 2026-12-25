@@ -1,0 +1,57 @@
+{
+ "background_vi": "FDA đã ban hành Thư cảnh báo (Warning Letter) đối với cơ sở sản xuất thuốc OL Pharma Tech LLC sau đợt thanh tra diễn ra từ ngày 01/07 đến 10/07/2026. Cơ quan quản lý phát hiện nhiều vi phạm nghiêm trọng đối với quy định về Thực hành tốt sản xuất thuốc (CGMP) đối với thuốc thành phẩm không kê đơn (OTC), bao gồm việc không điều tra kết quả ngoài đặc tính kỹ thuật (OOS), thiếu kiểm soát phòng thí nghiệm và không thực hiện đầy đủ trách nhiệm của đơn vị chất lượng.",
+ "background_en": "The FDA issued a Warning Letter to drug manufacturing facility OL Pharma Tech LLC following an inspection conducted from July 1 to 10, 2026. The regulatory agency identified significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished over-the-counter (OTC) drug products, including failure to investigate out-of-specification (OOS) results, inadequate laboratory controls, and failure of the quality unit to fulfill its responsibilities.",
+ "details_vi": [
+  "Công ty không điều tra kỹ lưỡng các kết quả thử nghiệm vi sinh và hóa học OOS chưa được giải thích đối với thuốc thành phẩm OTC và nguyên liệu thành phần. Cơ sở đã thực hiện việc lặp lại thử nghiệm cho đến khi đạt kết quả mong muốn và bỏ qua các kết quả không đạt ban đầu mà không có cơ sở khoa học.",
+  "Hệ thống nước của công ty ghi nhận hơn 90 kết quả OOS từ tháng 1 đến tháng 6 năm 2026 nhưng không thực hiện đầy đủ thử nghiệm theo chuyên luận USP hoặc điều tra các kết quả đếm vi sinh vượt mức.",
+  "Cơ sở thiếu các nghiên cứu độ thích hợp của phương pháp kiểm nghiệm vi sinh cho thuốc thành phẩm và sử dụng phương pháp định lượng không đặc hiệu, không phân biệt được hoạt chất với các chất cản trở trong công thức.",
+  "Công ty không tiến hành thử nghiệm định danh đầy đủ cho các nguyên liệu đầu vào, đặc biệt là thiếu kiểm tra giới hạn đối với các thành phần có nguy cơ cao, vi phạm các yêu cầu về kiểm soát nguyên liệu theo quy định.",
+  "Đơn vị chất lượng (Quality Unit) thiếu sự giám sát và kiểm soát đầy đủ đối với các hoạt động sản xuất, không đảm bảo cơ sở vật chất phòng thí nghiệm thích hợp, thiếu lưu giữ đầy đủ hồ sơ sản xuất, hồ sơ kiểm nghiệm và thiếu dữ liệu độ ổn định dài hạn.",
+  "FDA yêu cầu công ty cung cấp đánh giá toàn diện, độc lập về hệ thống điều tra độ lệch, kết quả OOS, kế hoạch hành động khắc phục và phòng ngừa (CAPA), cũng như danh sách toàn bộ các kết quả OOS trên thị trường."
+ ],
+ "details_en": [
+  "The firm failed to thoroughly investigate unexplained microbiological and chemical out-of-specification (OOS) results for finished OTC drug products and components. The company practiced repeated testing until obtaining passing results and disregarded failing results without scientific justification.",
+  "The firm's water system recorded over 90 OOS results from January through June 2026 without performing required USP monograph testing or adequately investigating microbial count OOS results.",
+  "The facility lacked microbiological method suitability studies for finished products and used a non-specific assay method that could not differentiate the active ingredient from formulation interferences.",
+  "The company failed to conduct adequate identity testing on incoming components, specifically lacking required limit testing for high-risk drug components, violating raw material control requirements.",
+  "The Quality Unit lacked adequate oversight and control over operations, failing to ensure proper laboratory facilities, maintenance of complete manufacturing and testing records, and long-term stability data.",
+  "The FDA required the company to provide a comprehensive, independent assessment of its deviation and OOS investigation systems, a detailed CAPA action plan, and a complete table of all chemical and microbiological OOS results for products currently on the U.S. market."
+ ],
+ "affected_vi": "Cơ sở sản xuất thuốc không kê đơn (OTC) OL Pharma Tech LLC, các sản phẩm thuốc thành phẩm và nguyên liệu liên quan đang lưu hành tại thị trường Hoa Kỳ.",
+ "affected_en": "Over-the-counter (OTC) drug manufacturing facility OL Pharma Tech LLC, associated finished drug products, and components distributed in the U.S. market.",
+ "timeline": [
+  {
+   "date": "2026-07-01",
+   "event_vi": "FDA bắt đầu đợt thanh tra cơ sở sản xuất của OL Pharma Tech LLC.",
+   "event_en": "The FDA commenced an inspection of the OL Pharma Tech LLC manufacturing facility."
+  },
+  {
+   "date": "2026-07-10",
+   "event_vi": "Kết thúc đợt thanh tra cơ sở của FDA.",
+   "event_en": "The FDA facility inspection concluded."
+  },
+  {
+   "date": "2026-07-31",
+   "event_vi": "Công ty nộp văn bản phản hồi thông báo Form FDA 483.",
+   "event_en": "The company submitted its response to the Form FDA 483."
+  },
+  {
+   "date": "2026-12-09",
+   "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter).",
+   "event_en": "The FDA officially issued the Warning Letter."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất thuốc cần rà soát lại quy trình điều tra kết quả OOS, đảm bảo không lặp lại thử nghiệm 'testing into compliance' mà không có lý giải khoa học.",
+  "Cần đảm bảo tính thẩm định và độ thích hợp của phương pháp kiểm nghiệm vi sinh và hóa lý trước khi xuất xưởng sản phẩm.",
+  "Đơn vị chất lượng cần thực hiện đầy đủ quyền hạn và trách nhiệm trong việc giám sát dữ liệu phòng thí nghiệm, hồ sơ lô và chương trình độ ổn định.",
+  "Thắt chặt việc kiểm tra định danh nguyên liệu đầu vào, đặc biệt là kiểm soát các tạp chất nguy cơ cao đối với các tá dược và thành phần nhạy cảm."
+ ],
+ "implications_en": [
+  "Drug manufacturers must review OOS investigation procedures to ensure 'testing into compliance' practices without scientific justification are avoided.",
+  "Companies must ensure the validation and suitability of microbiological and physicochemical testing methods prior to product release.",
+  "Quality Units must fully exercise their authority and responsibility in overseeing laboratory data, batch records, and stability programs.",
+  "Tighten identity testing for incoming raw materials, especially controlling high-risk impurities for sensitive excipients and components."
+ ],
+ "source_excerpt": "Delivery Method: Via Electronic Mail - Delivery and Read Receipt Requested Product: Drugs Over-the-Counter Drugs Recipient: Recipient Name Mr. Joseph Sevany Recipient Title Chief Executive Officer OL Pharma Tech LLC 1666 E Lincoln Ave Madison Heights , MI 48071-4141 United States (b)(4) Issuing Office: Center for Drug Evaluation and Research (CDER) United States Secondary Issuing Offices United States December 9, 2026 WARNING LETTER Reference number: 320-27-30 To Mr. Sevany: This warning letter advises you of significant violations identified during a U.S. Food and Drug Administration (FDA) inspection of your facility and provides you an opportunity to address them. Promptly address any violations described in this letter, and as part of that effort, ensure that you allocate appropriate resources to fully address them and prevent their recurrence. This is not intended to be an all-inclusive list of the violations that may exist at your facility. It is your responsibility to ensure that your firm complies with all requirements of federal law, including FDA regulations. Failure to adequately address any violations may result in regulatory or legal action without further notice including, without limitation, seizure and injunction. FDA Inspection Violations were identified and documented during an inspection of your drug manufacturing facility, OL Pharma Tech LLC, at 1666 E. Lincoln Ave., Madison Heights, from July 1 to 10, 2026. This inspection was conducted as part of FDA’s public health responsibility to protect the public from unsafe, ineffective, and poor-quality drugs. This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211). Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug products are adulterated within the meaning of section 501(a)(2)(B) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. 351(a)(2)(B). We reviewed your July 31, 2026, response to our Form FDA 483 in detail. Violations of the Federal Food, Drug, and Cosmetic Act The following are violations identified during our inspection. As a reminder, this is not an all-inclusive list of violations that may exist at your facility. 1. Your firm failed to thoroughly investigate any unexplained discrepancy or failure of a batch or …"
+}

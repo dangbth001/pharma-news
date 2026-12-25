@@ -1,0 +1,44 @@
+{
+ "background_vi": "Văn bản hướng dẫn ngày 01 tháng 3 năm 2016 của WHO quy định yêu cầu nộp dữ liệu độ ổn định đối với các hồ sơ đăng ký tiền thẩm định thành phẩm dược phẩm (FPP) đã được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA). Quy định này nhằm đảm bảo chất lượng và tính an toàn của thuốc khi cung ứng vào các khu vực có điều kiện khí hậu nhiệt đới như vùng khí hậu III, IVa và IVb, khắc phục việc các SRA thường chỉ yêu cầu dữ liệu theo điều kiện vùng khí hậu II.",
+ "background_en": "The WHO guidance document dated 01 March 2016 sets out requirements for submitting stability data when applying for the prequalification of finished pharmaceutical products (FPPs) approved by stringent regulatory authorities (SRAs). This regulation aims to ensure product quality and safety when supplied to regions with tropical climatic conditions such as climatic zones III, IVa, and IVb, addressing the limitation that SRAs typically only require stability data according to zone II conditions.",
+ "details_vi": [
+  "Các nhà nộp hồ sơ xin tiền thẩm định FPP theo con đường SRA phải nộp kèm dữ liệu độ ổn định đã dùng để được SRA tham chiếu phê duyệt điều kiện bảo quản trên nhãn và hạn dùng.",
+  "Nếu có sẵn, dữ liệu độ ổn định vùng khí hậu IVb (30±2°C/75±5%RH) trên các lô sản xuất hoặc lô sơ cấp trong cùng bao bì thương mại được SRA phê duyệt cũng phải được cung cấp dưới dạng bảng kèm theo thảo luận phù hợp.",
+  "Trường hợp chưa có dữ liệu vùng khí hậu IVb tại thời điểm nộp hồ sơ, nhà nộp hồ sơ phải tiến hành thử nghiệm độ ổn định dài hạn ở điều kiện vùng IVb trong cùng bao bì càng sớm càng tốt.",
+  "Dữ liệu đầy đủ về độ ổn định dài hạn vùng IVb (tối thiểu 12 tháng) cùng với bộ dữ liệu SRA phải được nộp cho WHO, có thể thực hiện sau khi sản phẩm đã được tiền thẩm định.",
+  "Nhà sản xuất phải cung cấp cam kết bằng văn bản xác nhận ít nhất hai lô sản phẩm sẽ được đưa vào thử nghiệm độ ổn định dài hạn ở điều kiện vùng IVb trong bao bì được SRA phê duyệt, kèm theo ngày dự kiến có dữ liệu 12 tháng.",
+  "WHO sẽ không thay đổi thông tin sản phẩm đã được SRA phê duyệt, nhưng sẽ bổ sung khuyến nghị điều kiện bảo quản của WHO tại các phần khác của báo cáo đánh giá công khai (WHOPAR) nếu thấy cần thiết.",
+  "Tùy thuộc vào dữ liệu độ ổn định thực tế trong hồ sơ, WHO sẽ đưa ra các khuyến nghị bảo quản cụ thể cho từng trường hợp trên danh mục sản phẩm tiền thẩm định nhằm hỗ trợ các cơ quan mua sắm."
+ ],
+ "details_en": [
+  "Applicants applying for FPP prequalification via the SRA route must submit the stability data that was submitted to the reference SRA for the approval of label storage conditions and shelf-life.",
+  "If available, zone IVb stability data (30±2°C/75±5%RH) on primary or production batches in the same packaging approved for marketing by the reference SRA must also be provided in a tabulated format with appropriate discussion.",
+  "If zone IVb stability data are not available at the time of submission, applicants must initiate long-term stability testing at zone IVb conditions in the approved packaging as soon as possible.",
+  "Full long-term zone IVb data (at least 12 months) along with the reference SRA data set must be submitted to WHO, which can be done after product prequalification.",
+  "Applicants must provide a written commitment confirming that at least two batches will be put on long-term stability testing at zone IVb storage conditions in the SRA-approved packaging, along with an indication of when the 12-month data is expected.",
+  "WHO will not change the SRA-approved product information, but will add WHO-recommended storage conditions in other parts of the WHO Public Assessment Report (WHOPAR) if deemed necessary.",
+  "Depending on the actual dossier stability data, WHO will determine case-by-case recommended storage statements on the prequalification list to assist procurement agencies."
+ ],
+ "affected_vi": "Các nhà sản xuất và nộp hồ sơ đăng ký tiền thẩm định thành phẩm dược phẩm (FPP) tại WHO thông qua con đường tham chiếu cơ quan quản lý nghiêm ngặt (SRA).",
+ "affected_en": "Manufacturers and applicants submitting finished pharmaceutical products (FPPs) for WHO prequalification via the stringent regulatory authority (SRA) route.",
+ "timeline": [
+  {
+   "date": "2016-03-01",
+   "event_vi": "Ban hành tài liệu hướng dẫn về yêu cầu nộp dữ liệu độ ổn định đối với FPP được phê duyệt bởi SRA.",
+   "event_en": "Issuance of the guidance document on the request to submit stability data for SRA-approved FPPs."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp khi nộp hồ sơ tiền thẩm định WHO qua đường SRA cần chủ động chuẩn bị dữ liệu độ ổn định vùng khí hậu IVb hoặc lên kế hoạch thử nghiệm và cam kết tiến hành.",
+  "Lưu ý rằng việc tuân thủ tiêu chuẩn bảo quản vùng II của SRA có thể chưa đủ đối với các sản phẩm cung ứng vào thị trường có khí hậu nhiệt đới, đòi hỏi dữ liệu dài hạn ở 30°C/75%RH.",
+  "Cần theo dõi sát các hướng dẫn của WHO về biểu mẫu và định dạng bảng biểu dữ liệu độ ổn định khi nộp hồ sơ.",
+  "Xem xét các tuyên bố về điều kiện bảo quản khuyến nghị của WHO trong WHOPAR để áp dụng phù hợp cho việc phân phối sản phẩm tại các quốc gia vùng khí hậu III và IV."
+ ],
+ "implications_en": [
+  "Companies submitting WHO prequalification applications via the SRA route should proactively prepare zone IVb stability data or plan testing and provide a formal commitment.",
+  "Note that SRA compliance with zone II storage standards may be insufficient for products supplied into tropical climate markets, requiring long-term data at 30°C/75%RH.",
+  "Closely monitor WHO guidelines regarding templates and formatting for stability data tables when compiling dossiers.",
+  "Review WHO-recommended storage statements in the WHOPAR to appropriately apply them for product distribution in climatic zone III and IV countries."
+ ],
+ "source_excerpt": " Medicines Guidance Document 01 March 2016 Request to Submit Stability Data with the Submission of Documentation for Prequalification of Finished Pharmaceutical Products (FPPs) Approved by Stringent Regulatory Authorities (SRAs) 1 Request to Submit Stability Data with the Submission of Documentation for Prequalification of Finished Pharmaceutical Products (FPPs) Approved by Stringent Regulatory Authorities (SRAs) Applicants applying for prequalification of finished pharmaceutical products (FPPs) via the stringent regulatory authority (SRA) route should submit, with their application, the stability data submitted for approval of the label storage condition and shelf life by the reference SRA. If available, zone IVb stability data (data generated at 302C/75 5%RH) on the primary or production batches of the product in the same packaging as approved for marketing of the FPP in the reference SRA’s country/region should also be provided. The data should be provided in tabulated format, with appropriate discussion. If zone IVb stability data are not available by the time of submission, applicants should initiate as soon as possible long-term stability testing at zone IVb storage conditions in the same packaging as approved by the reference SRA for marketing of the product. Once available, the full long term zone IVb data (at minimum 12 months data to assess possible extrapolation), together with the data submitted for approval of the label storage condition and shelf life by the reference SRA (i.e. the full data set), should be submitted to WHO). This can be done after prequalification of the product. A written commitment should be provided confirming that at least two batches of the product will be put, as soon as possible, on long-term stability testing at zone IVb storage conditions in the same packaging as approved by the reference SRA for marketing of the product and that the SRA approved shelf life specifications and test procedures will apply. An indication of the date when the 12 months data can be expected should be included. The requested data are important in lieu of WHO’s stability requirements and to advise the procurement agencies (and recipient countries) of the WHO recommended label storage conditions for the FPP, i.e. storage conditions based on the WHO prequalification convention. This is important for safe use of medicinal products in the recipient countries with zone III, IVa and IVb climatic conditions. WHO PREQUALIFICATION REQUIREMENTS …"
+}
