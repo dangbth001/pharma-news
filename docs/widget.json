@@ -1,16 +1,6 @@
 {
- "updated_at": "2026-12-25T01:14:33+00:00",
+ "updated_at": "2026-12-26T00:53:02+00:00",
  "items": [
-  {
-   "id": "b238a8081f2c",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-28",
-   "title": "Khuyến cáo nhằm giảm nguy cơ sốt rét lây truyền…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo ban hành hướng dẫn chính thức mang tên 'Khuyến cáo nhằm giảm nguy cơ sốt rét lây truyền qua truyền máu' (Recommendations to Reduce the…",
-   "importance": 3
-  },
   {
    "id": "93b2b9ee45f3",
    "agency": "FDA",
@@ -20,6 +10,56 @@
    "brief": "",
    "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo về cuộc họp sắp tới của Ủy ban Cố vấn Pha chế Dược phẩm (Pharmacy Compounding Advisory Committee) sẽ diễn ra theo hình thức kết hợp trực…",
    "importance": 2
+  },
+  {
+   "id": "3b77edd29888",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-25",
+   "title": "Bảo đảm cung ứng, không để thiếu thuốc cấp cứu và…",
+   "brief": "Chủ động kế hoạch dự trữ và cung ứng thuốc cho dịp Tết",
+   "summary": "Cơ quan quản lý chỉ đạo các đơn vị y tế và doanh nghiệp dược chủ động kế hoạch dự trữ, cung ứng thuốc, không để xảy ra tình trạng thiếu thuốc phục vụ cấp cứu và điều trị bệnh nhân trong dịp Tết.",
+   "importance": 1
+  },
+  {
+   "id": "f5541aa4d7fe",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-25",
+   "title": "Luật Dược sửa đổi: Tăng cường tiếp cận thuốc và…",
+   "brief": "Mở rộng cơ hội tiếp cận thuốc cho người bệnh",
+   "summary": "Báo chí phản ánh các nội dung trọng tâm của Luật Dược sửa đổi, hướng tới mục tiêu tạo thuận lợi hơn cho người dân tiếp cận thuốc và tăng cường tính minh bạch trong quản lý giá thuốc.",
+   "importance": 2
+  },
+  {
+   "id": "d3ef0635f7e9",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-25",
+   "title": "Tháo gỡ điểm nghẽn nhằm giảm phụ thuộc vào nguyên…",
+   "brief": "Giảm phụ thuộc vào chuỗi cung ứng nguyên liệu dược phẩm nhập khẩu.",
+   "summary": "Bài viết bàn về các giải pháp tháo gỡ khó khăn về mặt chính sách và thủ tục nhằm phát triển nguồn nguyên liệu dược trong nước.",
+   "importance": 2
+  },
+  {
+   "id": "b2800ff0f6d6",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-25",
+   "title": "Bộ Y tế chỉ đạo đảm bảo nguồn cung và kiểm soát…",
+   "brief": "Tăng cường thanh tra, kiểm soát giá thuốc, nghiêm cấm hành vi đầu cơ tăng giá.",
+   "summary": "Bộ Y tế yêu cầu các cơ quan chức năng, cơ sở y tế và doanh nghiệp dược phẩm bảo đảm cung ứng đủ thuốc và bình ổn giá thuốc phục vụ nhu cầu điều trị trong dịp Tết Nguyên đán 2027.",
+   "importance": 2
+  },
+  {
+   "id": "656c582e2b95",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-24",
+   "title": "Bản tin sáng 25/12: Siết quản lý thị trường dược…",
+   "brief": "",
+   "summary": "Bản tin thời sự tổng hợp đưa tin về việc tăng cường siết chặt quản lý thị trường dược phẩm nhằm ngăn chặn hàng giả, thuốc giả. Đây là tin tổng hợp báo chí bao gồm nhiều nội dung xã hội khác nhau.",
+   "importance": 1
   },
   {
    "id": "aa37d31f325f",
@@ -559,46 +599,6 @@
    "title": "FDA cập nhật trang thông tin các xét nghiệm bệnh…",
    "brief": "",
    "summary": "Trang thông tin của CBER thuộc FDA liệt kê các xét nghiệm bệnh truyền nhiễm đang được quản lý, bao gồm các xét nghiệm sàng lọc người hiến tặng đối với HIV, viêm gan B, viêm gan C, Chagas, West Nile…",
-   "importance": 1
-  },
-  {
-   "id": "bb8806d013f5",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Danh mục đầy đủ các xét nghiệm sàng lọc người hiến…",
-   "brief": "",
-   "summary": "FDA cung cấp danh mục chi tiết các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV.",
-   "importance": 1
-  },
-  {
-   "id": "8b82a20706be",
-   "agency": "DAV",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-16",
-   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
-   "brief": "",
-   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
-   "importance": 2
-  },
-  {
-   "id": "808772b81368",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
-   "importance": 2
-  },
-  {
-   "id": "f593c3a938ca",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-16",
-   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
-   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
-   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
    "importance": 1
   }
  ]
