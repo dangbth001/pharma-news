@@ -1,0 +1,55 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã phát triển một chuỗi hướng dẫn dành cho các nhà tài trợ dự định sử dụng dữ liệu thế giới thực (RWD) trong nghiên cứu lâm sàng để hỗ trợ các quyết định quản lý. Hoạt động này nằm trong chiến lược rộng hơn của MHRA về việc ứng dụng RWD và bằng chứng thế giới thực (RWE) trong quá trình ra quyết định quản lý theo Chiến lược dữ liệu MHRA 2024 - 2027 và Chiến lược MHRA đến năm 2030.",
+ "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) has developed a series of guidance for sponsors planning to use real-world data (RWD) in clinical studies to support regulatory decisions. This supports the MHRA’s wider work on the use of RWD and real-world evidence (RWE) in regulatory decision making, including work set out in the MHRA Data Strategy 2024 to 2027 and MHRA Strategy to 2030.",
+ "details_vi": [
+  "Chuỗi hướng dẫn của MHRA cung cấp các điểm cần cân nhắc khi lập kế hoạch nghiên cứu lâm sàng sử dụng RWD, bao gồm việc đánh giá chất lượng và tính phù hợp của nguồn RWD cho mục đích dự định.",
+  "Hướng dẫn cốt lõi bao gồm các điểm cần xem xét khi lập kế hoạch thử nghiệm ngẫu nhiên có đối chứng (RCT) tiềm năng sử dụng nguồn RWD để hỗ trợ quyết định quản lý, bao gồm cả ủy quyền thử nghiệm lâm sàng và thiết kế thử nghiệm về lựa chọn tiêu chí chính và yêu cầu dữ liệu an toàn.",
+  "MHRA cũng ban hành hướng dẫn cụ thể về việc sử dụng nhánh đối chứng ngoài (external control arms - ECA) dựa trên RWD, cung cấp các nguyên tắc chính và điểm cần cân nhắc khi lập kế hoạch thử nghiệm lâm sàng có bao gồm ECA.",
+  "Các thử nghiệm ngẫu nhiên có đối chứng vẫn là phương pháp ưu tiên khi khả thi, trong khi các nhóm đối chứng ngoài được xem xét trên cơ sở từng trường hợp cụ thể tùy thuộc vào hoàn cảnh nghiên cứu, chất lượng và tính phù hợp của dữ liệu có sẵn, và khả năng giải quyết sai lệch tiềm ẩn.",
+  "Phạm vi áp dụng của chuỗi hướng dẫn này bao gồm các nghiên cứu bất kể vị trí địa lý, hỗ trợ cho việc nộp hồ sơ xin phê duyệt quản lý.",
+  "Vào tháng 12 năm 2026, MHRA đã cập nhật trang hướng dẫn, chính thức xuất bản hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và tích hợp các tài liệu tham khảo đến Trung tâm Kiến thức và Hướng dẫn RWE cũng như Chiến lược MHRA đến năm 2030."
+ ],
+ "details_en": [
+  "The MHRA guidance series provides points to consider when planning clinical studies using RWD, including the evaluation of the quality and suitability of RWD sources for their intended use.",
+  "Core guidance covers points to consider when planning a prospective randomised controlled trial (RCT) using RWD sources intended to support a regulatory decision, addressing clinical trial authorisation, clinical trial design, choice of endpoints, and safety data requirements.",
+  "The MHRA also issued specific guidance on the use of external control arms (ECA) based on RWD, outlining key principles and points to consider for clinical trial sponsors planning trials that include an RWD ECA.",
+  "Randomised controlled trials remain the preferred approach where feasible, while external controls are considered on a case-by-case basis depending on study circumstances, data quality and suitability, and the ability to address potential bias.",
+  "The guidance series applies to studies regardless of geographical location, intended to support regulatory submissions.",
+  "In December 2026, the MHRA updated its guidance page, officially publishing the guideline on RWD-based external control arms and adding references to the Real-World Evidence Knowledge and Guidance Hub and the MHRA Strategy to 2030."
+ ],
+ "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng, doanh nghiệp dược phẩm tiến hành nghiên cứu lâm sàng có sử dụng RWD và RWE, hoặc nộp hồ sơ đăng ký thuốc tham chiếu tiêu chuẩn của MHRA.",
+ "affected_en": "Clinical trial sponsors and pharmaceutical companies conducting clinical studies utilising RWD and RWE, or submitting regulatory applications referencing MHRA standards.",
+ "timeline": [
+  {
+   "date": "2021-12-16",
+   "event_vi": "MHRA công bố lần đầu chuỗi hướng dẫn về việc sử dụng RWD trong nghiên cứu lâm sàng.",
+   "event_en": "First publication of the MHRA guidance on the use of real-world data in clinical studies."
+  },
+  {
+   "date": "2025-05-20",
+   "event_vi": "MHRA công bố dự thảo hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và tiến hành tham vấn ý kiến.",
+   "event_en": "Information published about the draft guideline on the use of External Control Arms Based on Real-World Data and related consultation."
+  },
+  {
+   "date": "2025-07-17",
+   "event_vi": "Cập nhật đóng cửa giai đoạn tham vấn ý kiến đối với dự thảo hướng dẫn ECA.",
+   "event_en": "Updated to reflect closing of consultation period for the draft ECA guideline."
+  },
+  {
+   "date": "2026-12-08",
+   "event_vi": "MHRA xuất bản chính thức hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và cập nhật các liên kết đến Trung tâm Kiến thức RWE.",
+   "event_en": "Publication of the MHRA guideline on the use of external control arms based on real-world data and inclusion of references to the RWE Knowledge Hub."
+  }
+ ],
+ "implications_vi": [
+  "Các nhóm đăng ký thuốc và nghiên cứu lâm sàng cần theo dõi sát sao các tiêu chuẩn mới của MHRA khi thiết kế nghiên cứu có sử dụng RWD hoặc nhánh đối chứng ngoài (ECA).",
+  "Cần lưu ý cách tiếp cận đánh giá chất lượng nguồn dữ liệu thế giới thực và tính sẵn sàng giải quyết sai lệch dữ liệu theo đúng nguyên tắc mà MHRA đề ra.",
+  "Tham khảo các tài liệu từ Trung tâm Kiến thức và Hướng dẫn RWE của MHRA để áp dụng chuẩn hóa vào hồ sơ nộp lên cơ quan quản lý."
+ ],
+ "implications_en": [
+  "Regulatory affairs and clinical research teams should closely monitor MHRA's new standards when designing clinical studies utilizing RWD or external control arms (ECA).",
+  "Attention should be paid to the approach of assessing RWD source quality and addressing potential data biases according to MHRA's principles.",
+  "Reference materials from the MHRA Real-World Evidence Knowledge and Guidance Hub should be utilized to standardize submissions to regulatory authorities."
+ ],
+ "source_excerpt": "Guidance MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions Points to consider when using real-world data in clinical studies From: Medicines and Healthcare products Regulatory Agency Published: 16 December 2021 Last updated: 8 December 2026 — See all updates Documents MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions HTML MHRA guideline on randomised controlled trials using real-world data to support regulatory decisions HTML MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions HTML Details Overview The MHRA has developed a series of guidance for sponsors planning to use real-world data (RWD) in clinical studies to support regulatory decisions. The guidance provides points to consider when planning these studies, including the quality and suitability of RWD for its intended use. The series also provides guidance on using RWD in randomised controlled trials and as an external control arm. The guidance applies to studies regardless of geographical location. The guidance series supports the MHRA’s wider work on the use of RWD and real-world evidence (RWE) in regulatory decision making, including work set out in the MHRA Data Strategy 2024 to 2027 and MHRA Strategy to 2030. Further MHRA resources on RWD and RWE can be found in the MHRA RWE Knowledge and Guidance Hub . Published guidance MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions This provides an introduction to the MHRA’s RWD guideline series, and points to consider when evaluating whether a RWD source is of sufficient quality for the intended use. MHRA guideline on randomised controlled trials using real-world data to support regulatory decisions This provides points to consider when planning a prospective randomised trial using RWD sources with the intention of using the trial to support a regulatory decision. The guideline covers clinical trial authorisation (if applying for approval to run such a trial wholly or in part in the UK), and clinical trial design including choice of endpoints and safety data requirements. MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions This provides clinical trial sponsors with points to consider and key principles when planning a clinical trial that will include a RWD external control arm (ECA), with the intention of …"
+}

@@ -1,114 +1,44 @@
 {
- "updated_at": "2026-12-26T00:53:02+00:00",
+ "updated_at": "2026-12-27T00:56:55+00:00",
  "items": [
   {
-   "id": "93b2b9ee45f3",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-28",
-   "title": "Thông báo họp Ủy ban Cố vấn Pha chế Dược phẩm của…",
-   "brief": "",
-   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo về cuộc họp sắp tới của Ủy ban Cố vấn Pha chế Dược phẩm (Pharmacy Compounding Advisory Committee) sẽ diễn ra theo hình thức kết hợp trực…",
-   "importance": 2
-  },
-  {
-   "id": "3b77edd29888",
-   "agency": "DAV",
-   "category": "Tin khác",
-   "date": "2026-12-25",
-   "title": "Bảo đảm cung ứng, không để thiếu thuốc cấp cứu và…",
-   "brief": "Chủ động kế hoạch dự trữ và cung ứng thuốc cho dịp Tết",
-   "summary": "Cơ quan quản lý chỉ đạo các đơn vị y tế và doanh nghiệp dược chủ động kế hoạch dự trữ, cung ứng thuốc, không để xảy ra tình trạng thiếu thuốc phục vụ cấp cứu và điều trị bệnh nhân trong dịp Tết.",
-   "importance": 1
-  },
-  {
-   "id": "f5541aa4d7fe",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-25",
-   "title": "Luật Dược sửa đổi: Tăng cường tiếp cận thuốc và…",
-   "brief": "Mở rộng cơ hội tiếp cận thuốc cho người bệnh",
-   "summary": "Báo chí phản ánh các nội dung trọng tâm của Luật Dược sửa đổi, hướng tới mục tiêu tạo thuận lợi hơn cho người dân tiếp cận thuốc và tăng cường tính minh bạch trong quản lý giá thuốc.",
-   "importance": 2
-  },
-  {
-   "id": "d3ef0635f7e9",
-   "agency": "DAV",
-   "category": "Tin khác",
-   "date": "2026-12-25",
-   "title": "Tháo gỡ điểm nghẽn nhằm giảm phụ thuộc vào nguyên…",
-   "brief": "Giảm phụ thuộc vào chuỗi cung ứng nguyên liệu dược phẩm nhập khẩu.",
-   "summary": "Bài viết bàn về các giải pháp tháo gỡ khó khăn về mặt chính sách và thủ tục nhằm phát triển nguồn nguyên liệu dược trong nước.",
-   "importance": 2
-  },
-  {
-   "id": "b2800ff0f6d6",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-25",
-   "title": "Bộ Y tế chỉ đạo đảm bảo nguồn cung và kiểm soát…",
-   "brief": "Tăng cường thanh tra, kiểm soát giá thuốc, nghiêm cấm hành vi đầu cơ tăng giá.",
-   "summary": "Bộ Y tế yêu cầu các cơ quan chức năng, cơ sở y tế và doanh nghiệp dược phẩm bảo đảm cung ứng đủ thuốc và bình ổn giá thuốc phục vụ nhu cầu điều trị trong dịp Tết Nguyên đán 2027.",
-   "importance": 2
-  },
-  {
-   "id": "656c582e2b95",
-   "agency": "DAV",
-   "category": "Tin khác",
-   "date": "2026-12-24",
-   "title": "Bản tin sáng 25/12: Siết quản lý thị trường dược…",
-   "brief": "",
-   "summary": "Bản tin thời sự tổng hợp đưa tin về việc tăng cường siết chặt quản lý thị trường dược phẩm nhằm ngăn chặn hàng giả, thuốc giả. Đây là tin tổng hợp báo chí bao gồm nhiều nội dung xã hội khác nhau.",
-   "importance": 1
-  },
-  {
-   "id": "aa37d31f325f",
+   "id": "f5a76aee061a",
    "agency": "DAV",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-24",
-   "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP vi phạm…",
-   "brief": "Sản phẩm: Lô thuốc Meyer Vita BP",
-   "summary": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2, ảnh hưởng đến an toàn sử dụng.",
-   "importance": 2
-  },
-  {
-   "id": "da0089010f74",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-24",
-   "title": "Siết quản lý thị trường dược phẩm, ngăn chặn hàng…",
-   "brief": "Mục tiêu: Siết quản lý thị trường dược",
-   "summary": "Cơ quan chức năng đẩy mạnh việc siết chặt quản lý thị trường dược phẩm nhằm mục đích kiểm soát chất lượng và ngăn chặn tình trạng hàng giả.",
-   "importance": 2
-  },
-  {
-   "id": "43888d44220b",
-   "agency": "FDA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-22",
-   "title": "Thông báo an toàn sản phẩm nhi khoa của FDA",
-   "brief": "Cập nhật cảnh báo an toàn sản phẩm nhi khoa",
-   "summary": "FDA cập nhật bảng danh sách các cảnh báo an toàn mới liên quan đến sản phẩm nhi khoa, bao gồm thiết bị y tế, thực phẩm và dược phẩm.",
+   "date": "2026-12-26",
+   "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP không đạt…",
+   "brief": "Thu hồi toàn quốc lô thuốc Meyer Vita BP",
+   "summary": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt tiêu chuẩn chất lượng.",
    "importance": 3
   },
   {
-   "id": "08dc17964d44",
-   "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-22",
-   "title": "Thư cảnh báo (Warning Letter) gửi S.S.S. Company…",
-   "brief": "FDA đã gửi thư cảnh báo cho S.S.S.",
-   "summary": "FDA đã gửi thư cảnh báo cho S.S.S. Company sau khi thanh tra phát hiện vi phạm nghiêm trọng về thực hành tốt sản xuất thuốc (CGMP).",
-   "importance": 3
+   "id": "ae606d62ed05",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-26",
+   "title": "Siết chặt quản lý thị trường mỹ phẩm",
+   "brief": "Tăng cường kiểm tra và quản lý thị trường mỹ phẩm",
+   "summary": "Các cơ quan chức năng tăng cường siết chặt quản lý thị trường mỹ phẩm nhằm đảm bảo chất lượng và tuân thủ pháp luật.",
+   "importance": 1
   },
   {
-   "id": "fe036b572465",
+   "id": "16605251a069",
    "agency": "DAV",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-22",
-   "title": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt…",
-   "brief": "Thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng.",
-   "summary": "Bộ Y tế thực hiện việc thu hồi trên phạm vi toàn quốc đối với các lô mỹ phẩm không đạt tiêu chuẩn chất lượng theo quy định.",
+   "date": "2026-12-26",
+   "title": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+   "brief": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+   "summary": "Cục Quản lý Dược ra quyết định thu hồi 152 số tiếp nhận phiếu công bố sản phẩm mỹ phẩm đối với 9 doanh nghiệp.",
+   "importance": 2
+  },
+  {
+   "id": "bc86c390dfd7",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-25",
+   "title": "Bộ Y tế yêu cầu bảo đảm đủ thuốc dịp Tết Nguyên…",
+   "brief": "Bảo đảm cung ứng đủ thuốc khám chữa bệnh",
+   "summary": "Bộ Y tế ban hành yêu cầu các đơn vị liên quan triển khai các biện pháp bảo đảm cung ứng đủ thuốc khám chữa bệnh, không để xảy ra tình trạng thiếu thuốc phục vụ người bệnh trong dịp Tết.",
    "importance": 2
   },
   {
@@ -600,6 +530,76 @@
    "brief": "",
    "summary": "Trang thông tin của CBER thuộc FDA liệt kê các xét nghiệm bệnh truyền nhiễm đang được quản lý, bao gồm các xét nghiệm sàng lọc người hiến tặng đối với HIV, viêm gan B, viêm gan C, Chagas, West Nile…",
    "importance": 1
+  },
+  {
+   "id": "bb8806d013f5",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-17",
+   "title": "Danh mục đầy đủ các xét nghiệm sàng lọc người hiến…",
+   "brief": "",
+   "summary": "FDA cung cấp danh mục chi tiết các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV.",
+   "importance": 1
+  },
+  {
+   "id": "8b82a20706be",
+   "agency": "DAV",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-16",
+   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
+   "brief": "",
+   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
+   "importance": 2
+  },
+  {
+   "id": "808772b81368",
+   "agency": "EMA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
+   "importance": 2
+  },
+  {
+   "id": "f593c3a938ca",
+   "agency": "FDA",
+   "category": "Tin khác",
+   "date": "2026-12-16",
+   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
+   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
+   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
+   "importance": 1
+  },
+  {
+   "id": "4ebe25d7d08e",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của…",
+   "brief": "",
+   "summary": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen.",
+   "importance": 3
+  },
+  {
+   "id": "090555f89a57",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-16",
+   "title": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào…",
+   "brief": "",
+   "summary": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER).",
+   "importance": 3
+  },
+  {
+   "id": "71394119aae3",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-16",
+   "title": "FDA tổng hợp các thông báo an toàn và nguồn cung…",
+   "brief": "",
+   "summary": "FDA cập nhật cổng thông tin tổng hợp các thông báo an toàn và tính sẵn có của chế phẩm sinh học trong năm 2026.",
+   "importance": 2
   }
  ]
 }

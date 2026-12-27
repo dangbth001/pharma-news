@@ -1,0 +1,63 @@
+{
+ "background_vi": "FDA đã ghi nhận tỷ lệ phản ứng dị ứng và quá mẫn tăng cao hơn dự kiến đối với một số sản phẩm Immune Globulin Intravenous (IGIV) và Immune Globulin Subcutaneous (IGSC). Để đảm bảo an toàn cho người bệnh, các nhà sản xuất đã thực hiện thu hồi tự nguyện các lô sản phẩm cụ thể liên quan đến vấn đề này.",
+ "background_en": "The FDA has observed an increased reporting rate of allergic and hypersensitivity reactions associated with certain Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) products. As a precautionary measure to ensure patient safety, manufacturers have initiated voluntary withdrawals of the specific affected product lots.",
+ "details_vi": [
+  "Các phản ứng dị ứng, quá mẫn và phản vệ là những rủi ro đã được biết đến đối với các sản phẩm globulin miễn dịch.",
+  "Tuy nhiên, sự gia tăng tỷ lệ báo cáo các phản ứng này, bao gồm cả những trường hợp có ý nghĩa lâm sàng, đã dẫn đến quyết định thu hồi tự nguyện từ phía nhà sản xuất.",
+  "Danh sách các sản phẩm bị thu hồi bao gồm Yimmugo (Biotest AG), Alyglo (GC Biopharma Corp.), Gammaked (Grifols for Kedrion) và Gamunex-C (Grifols).",
+  "Người sử dụng cần kiểm tra ngay lập tức kho hàng để xác định sự hiện diện của các lô hàng bị ảnh hưởng. Nếu phát hiện, cần ngừng sử dụng ngay lập tức và trả lại sản phẩm cho nơi cung cấp để được thay thế.",
+  "Các lô bị ảnh hưởng bao gồm 11 lô cụ thể với hạn dùng trải dài từ tháng 4 năm 2027 đến tháng 5 năm 2029."
+ ],
+ "details_en": [
+  "Hypersensitivity and anaphylactic/anaphylactoid reactions are documented known risks associated with immune globulin products.",
+  "The voluntary withdrawal was prompted by a higher-than-expected rate of reported allergic/hypersensitivity reactions, some of which were considered medically significant.",
+  "The affected products involve multiple lots of Yimmugo (Biotest AG), Alyglo (GC Biopharma Corp.), Gammaked (Grifols for Kedrion), and Gamunex-C (Grifols).",
+  "Healthcare providers and facilities are instructed to immediately examine their inventory for the identified lot numbers.",
+  "If affected product is found, usage must cease immediately, and the product should be returned to the point of purchase for replacement."
+ ],
+ "affected_vi": "Các cơ sở y tế, nhà phân phối và bệnh nhân đang sử dụng các sản phẩm IGIV/IGSC cụ thể từ các nhà sản xuất Biotest AG, GC Biopharma Corp., và Grifols.",
+ "affected_en": "Healthcare facilities, distributors, and patients currently utilizing specific IGIV/IGSC products from manufacturers Biotest AG, GC Biopharma Corp., and Grifols.",
+ "timeline": [
+  {
+   "date": "2026-07-30",
+   "event_vi": "Ngày thu hồi tự nguyện các lô Alyglo 394C25018, 394C25019, 394C25020.",
+   "event_en": "Voluntary withdrawal date for Alyglo lots 394C25018, 394C25019, 394C25020."
+  },
+  {
+   "date": "2026-08-11",
+   "event_vi": "Ngày thu hồi tự nguyện các lô Gammaked B13K127733 và Gamunex-C B23L053203.",
+   "event_en": "Voluntary withdrawal date for Gammaked lot B13K127733 and Gamunex-C lot B23L053203."
+  },
+  {
+   "date": "2026-08-13",
+   "event_vi": "Ngày thu hồi tự nguyện các lô Yimmugo C795145 và C795165.",
+   "event_en": "Voluntary withdrawal date for Yimmugo lots C795145 and C795165."
+  },
+  {
+   "date": "2026-10-07",
+   "event_vi": "Ngày thu hồi tự nguyện lô Yimmugo C795314.",
+   "event_en": "Voluntary withdrawal date for Yimmugo lot C795314."
+  },
+  {
+   "date": "2026-10-26",
+   "event_vi": "Ngày thu hồi tự nguyện các lô Yimmugo C795235 và C795344.",
+   "event_en": "Voluntary withdrawal date for Yimmugo lots C795235 and C795344."
+  },
+  {
+   "date": "2026-12-10",
+   "event_vi": "Ngày thu hồi tự nguyện lô Yimmugo C795175.",
+   "event_en": "Voluntary withdrawal date for Yimmugo lot C795175."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận quản lý chất lượng/đăng ký thuốc cần rà soát danh mục thuốc đang lưu hành tại Việt Nam để kiểm tra xem có các lô hàng hoặc sản phẩm tương tự bị ảnh hưởng hay không.",
+  "Cần theo dõi các cảnh báo từ Cục Quản lý Dược (DAV) liên quan đến các sản phẩm nêu trên.",
+  "Đảm bảo quy trình truy xuất nguồn gốc (traceability) để kịp thời khoanh vùng nếu các lô hàng này được nhập khẩu vào thị trường trong nước."
+ ],
+ "implications_en": [
+  "Regulatory and Quality departments should cross-reference existing product inventories in Vietnam to determine if any of the affected lots have been imported.",
+  "Monitor official communications from the Drug Administration of Vietnam (DAV) regarding safety alerts for these specific products.",
+  "Ensure robust traceability procedures are in place to facilitate swift product recall if any affected lots are identified within the local supply chain."
+ ],
+ "source_excerpt": "2026 Safety and Availability Communications As a precautionary measure, the following lots of Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) have been voluntarily withdrawn by the manufacturers due to a higher rate of allergic/hypersensitivity type reactions, some of which were considered medically significant. Hypersensitivity and anaphylactic/anaphylactoid reactions are a known risk with immune globulin products. Please examine your stock immediately to determine if you have any vials from these lots. If you have product from these lots, please cease use immediately. Return the affected product to the point of purchase to receive replacement product. Product Lot Date of Voluntary Withdrawal Expiration Date Manufacturer Yimmugo lot # C795175 10-Dec-2026 30-Sep-2027 Biotest AG Yimmugo lot # C795235 26-Oct-2026 30-Nov-2027 Biotest AG Yimmugo lot # C795344 26-Oct-2026 30-Apr-2027 Biotest AG Alyglo Lot # 394C25018 30-Jul-2026 01-May-2028 GC Biopharma Corp. Alyglo Lot # 394C25019 30-Jul-2026 08-May-2028 GC Biopharma Corp. Alyglo Lot # 394C25020 30-Jul-2026 11-May-2028 GC Biopharma Corp. Gammaked Lot # B13K127733 11-Aug-2026 19-Oct-2028 Grifols for Kedrion Gamunex-C Lot # B23L053203 11-Aug-2026 30-Apr-2029 Grifols Yimmugo Lot # C795145 13-Aug-2026 31-Oct-2027 Biotest AG Yimmugo Lot # C795165 13-Aug-2026 30-Sep-2027 Biotest AG Yimmugo lot # C795314 07-Oct-2026 30-Apr-2027 Biotest AG"
+}

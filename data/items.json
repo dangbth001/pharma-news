@@ -208,6 +208,344 @@
   "is_primary": true
  },
  {
+  "id": "37a62c9996bb",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZEp4TjM4WjB0QVZieGxPdFlYWEdvdDZXVVFFdkk2MHQ3WWZXOVJTQllkNmVuR2FWaWJidFJkUG5zbFQtZmtpcElPbm4wcjhVZk1lWTU2SldKWGprUk5zeEh0WkR2TVlMd00tT3QtTEZzdW1QZTJOVlk5NnJYY3ZxTUczUHVoRmg5R2QySnFiZk04OF9rVFZfWjlLc2tSUWlLVm4zZlV0LXlxWkZ5WHp5endsUnhZbEFFLWNoV2pUTnJZQzVYLVh3YUdRbTgyTG5Zc0llWQ?oc=5",
+  "title": "Cục Quản lý Dược thu hồi 152 số tiếp nhận Phiếu công bố mỹ phẩm của 9 doanh nghiệp",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://hangthat.thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược thu hồi 152 số tiếp nhận Phiếu công bố mỹ phẩm của 9 doanh nghiệp",
+  "title_en": "DAV revokes 152 cosmetic product notification receipt numbers from 9 enterprises",
+  "summary_vi": "Cục Quản lý Dược đã ra quyết định thu hồi 152 số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm của 9 doanh nghiệp theo quy định.",
+  "summary_en": "The Drug Administration of Vietnam has decided to revoke 152 cosmetic product notification receipt numbers from 9 enterprises.",
+  "key_points_vi": [
+   "Thu hồi 152 số tiếp nhận Phiếu công bố mỹ phẩm",
+   "Liên quan đến 9 doanh nghiệp"
+  ],
+  "key_points_en": [
+   "Revocation of 152 cosmetic notification numbers",
+   "Involving 9 enterprises"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "16605251a069",
+  "is_primary": false
+ },
+ {
+  "id": "f5a76aee061a",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVlmWnRkUjJCOUU0Y2U4UGNFd0E5QVV1OEFjeGRBUGtPSTAwZVJOcWdlM0dWdGNrMTBoQTZacjJyWHdyM1I0aE1YV2pRYUg3c18xWHJCSDNOcjIya3JnTmk5cFZGcFRRd1JEWEl6NGRfZjZLVjZiNDlIZ1B1dHBqMHlNaDhXcmpLUFRDNFpSM3VqbTJrU0hsLUdvb2gzT0ZQ?oc=5",
+  "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP không đạt chất lượng",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://vtv.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP không đạt chất lượng",
+  "title_en": "Nationwide recall of substandard Meyer Vita BP drug batch",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt tiêu chuẩn chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of the Meyer Vita BP drug batch due to failure to meet quality standards.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc lô thuốc Meyer Vita BP",
+   "Lý do: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Nationwide recall of Meyer Vita BP batch",
+   "Reason: Substandard quality"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "f5a76aee061a",
+  "is_primary": true
+ },
+ {
+  "id": "ae606d62ed05",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oT3BKX2xkTzdiMW9FUEVPVmxYWmVyR2tiT1dmd3BJTkdvdnJocm43bnpLZHdkclk2a1VadVhFZjViVXhFdFo2LTI0WXFzX1VyMWhCTHVGbUFXOTJ6bXBqX0drcXUzY0JSX0U5VDlPdWdIUDExX29xZmtlVQ?oc=5",
+  "title": "Siết quản lý thị trường mỹ phẩm",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Siết chặt quản lý thị trường mỹ phẩm",
+  "title_en": "Tightening management of the cosmetic market",
+  "summary_vi": "Các cơ quan chức năng tăng cường siết chặt quản lý thị trường mỹ phẩm nhằm đảm bảo chất lượng và tuân thủ pháp luật.",
+  "summary_en": "Authorities are stepping up efforts to tighten management of the cosmetic market to ensure quality and legal compliance.",
+  "key_points_vi": [
+   "Tăng cường kiểm tra và quản lý thị trường mỹ phẩm"
+  ],
+  "key_points_en": [
+   "Enhancing inspection and management of the cosmetics market"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "ae606d62ed05",
+  "is_primary": true
+ },
+ {
+  "id": "61c360bfc3f4",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU1FpbEd6MGlmSlBBOW9PM1FJTW04UFVJT0V1M2t1OF9uUEJ3SkdEdUlOT3lBajZwcjEzckZmQV91c3hnTV9LU2ZnODlBeVA0YTdOX21TclFBYVFDb0hxNkxobkRuQmdjWXk1T3diMWlTb0syMVBLN0J3VFA4dWhOZ18wNjlJc05VRGM2b1czWjJwRFdiaEVfRkVmS0pGQlpKVGd3eU9ZUTY2WXBlZV9MdngwQndaVDRMNkJwbEFuR1pjc2QzSnFOMU8yaTB6UUw5R1E?oc=5",
+  "title": "Huế, Bến Tre kiểm tra, giám sát thu hồi lô thuốc Meyer Vita BP do Meyer - BPC sản xuất",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://thanhtra.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Huế, Bến Tre kiểm tra, giám sát thu hồi lô thuốc Meyer Vita BP do Meyer - BPC sản xuất",
+  "title_en": "Hue and Ben Tre inspect and monitor the recall of Meyer Vita BP manufactured by Meyer - BPC",
+  "summary_vi": "Địa phương tại Huế và Bến Tre tiến hành kiểm tra, giám sát việc thu hồi lô thuốc Meyer Vita BP sản xuất bởi công ty Meyer - BPC.",
+  "summary_en": "Localities in Hue and Ben Tre are inspecting and monitoring the recall of the Meyer Vita BP drug batch produced by Meyer - BPC.",
+  "key_points_vi": [
+   "Giám sát thu hồi lô thuốc Meyer Vita BP tại địa phương",
+   "Doanh nghiệp sản xuất: Meyer - BPC"
+  ],
+  "key_points_en": [
+   "Local monitoring of Meyer Vita BP recall",
+   "Manufacturer: Meyer - BPC"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "f5a76aee061a",
+  "is_primary": false
+ },
+ {
+  "id": "d37a007dd85f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1RJQ29pd2tleElrQjFka3E4bXdfb0ktRjBMNF9oOWN3cUplNVVUQjgxcGJhaGNldFUtRmpBSEl1RDlqMjZGWFhSVEY0SVYzLThtOXMxX3VxRVZhclBmYXR1U1locGxiOTViSkRUM0ppeHhkc1I1d3hTOE0yUUduUmlSQQ?oc=5",
+  "title": "Thu hồi toàn quốc 122 sản phẩm mỹ phẩm của Cosmetic Garden Việt Nam do vi phạm quy định sản xuất",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://moneyf.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 122 sản phẩm mỹ phẩm của Cosmetic Garden Việt Nam do vi phạm quy định sản xuất",
+  "title_en": "Nationwide recall of 122 cosmetic products of Cosmetic Garden Vietnam due to manufacturing violations",
+  "summary_vi": "Cục Quản lý Dược tiến hành thu hồi toàn quốc 122 sản phẩm mỹ phẩm của Công ty Cosmetic Garden Việt Nam do vi phạm các quy định về sản xuất.",
+  "summary_en": "The Drug Administration of Vietnam has issued a nationwide recall for 122 cosmetic products from Cosmetic Garden Vietnam due to manufacturing violations.",
+  "key_points_vi": [
+   "Thu hồi 122 sản phẩm mỹ phẩm",
+   "Đơn vị: Cosmetic Garden Việt Nam",
+   "Lý do: Vi phạm quy định sản xuất"
+  ],
+  "key_points_en": [
+   "Recall of 122 cosmetic products",
+   "Company: Cosmetic Garden Vietnam",
+   "Reason: Manufacturing regulation violations"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "16605251a069",
+  "is_primary": false
+ },
+ {
+  "id": "16605251a069",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUE9TZ2VEOUxjYjVMUlFxaE01bDZfb1M2c0J6VDZYOTlkQTY2V2RHTlIxVENuNndGT0N0aHgwcEpRMjN1YTA5anRoaUMxMXA3TEY0Q3hwRzQwTHFRemYzdXcxM0xQRW5EZlpLUUhkNGVoa292SUNESGdIWWQtNkdaRUN3dnZDVWc1cEhpTE5URURWQzQ?oc=5",
+  "title": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://www.sggp.org.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+  "title_en": "Revocation of 152 cosmetic notification numbers of 9 enterprises",
+  "summary_vi": "Cục Quản lý Dược ra quyết định thu hồi 152 số tiếp nhận phiếu công bố sản phẩm mỹ phẩm đối với 9 doanh nghiệp.",
+  "summary_en": "The Drug Administration of Vietnam decided to revoke 152 cosmetic product notification receipt numbers issued to 9 enterprises.",
+  "key_points_vi": [
+   "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp"
+  ],
+  "key_points_en": [
+   "Revocation of 152 cosmetic notification numbers of 9 enterprises"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "16605251a069",
+  "is_primary": true
+ },
+ {
+  "id": "fa302a24b8e4",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQek5NY1FvQndLOE1BcEN6aFN2QmZsOVdzMVJGcjhoSzI2bDc2ZkNjdDN3S0dLZU5vWWJsRC0xV3RtaXU5TjRDQkdWd1hFMzRKMUF4bVRVWVVMdU1fRlZsTXU0SUI1Q3Y2LW9Wc19KdVRlWVlkU2EtSGFDRWlJX09rV05HaTBHSTd2bVpoSHVnMzBGVFo0Um9xMFNHNG1laXpMazB0NmdDNDI5b2ROb3g2RVZyLTk1UjZhNmVqZVE0YXo5SFotN2hDbXY5VUZPMmc1NDNNT1Q5X0lpYVRuTGdnaUg3aTJxcDA?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm không đạt tiêu chuẩn chất lượng của Công ty TNHH sản xuất mỹ phẩm Ngô Gia",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm không đạt tiêu chuẩn chất lượng của Công ty TNHH sản xuất mỹ phẩm Ngô Gia",
+  "title_en": "Suspension of distribution, recall, and destruction of substandard cosmetics from Ngo Gia Cosmetic Production Co., Ltd.",
+  "summary_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm không đạt chất lượng do Công ty TNHH sản xuất mỹ phẩm Ngô Gia sản xuất.",
+  "summary_en": "Suspension of distribution, recall, and destruction of substandard cosmetic products manufactured by Ngo Gia Cosmetic Production Co., Ltd.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và tiêu hủy mỹ phẩm không đạt chất lượng",
+   "Công ty TNHH sản xuất mỹ phẩm Ngô Gia"
+  ],
+  "key_points_en": [
+   "Suspension and destruction of substandard cosmetics",
+   "Ngo Gia Cosmetic Production Co., Ltd."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "16605251a069",
+  "is_primary": false
+ },
+ {
+  "id": "0ca99fb14243",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSy1GR05odF81LS1YcTUxT21Ea0VzOVNIemh1bjlfNzlqYXAxa2VBZGxMeXNHVlVEVWpMWnFpUHF6MUU3X3VjN0JLQzNkT3pSMlpYTmNjN3lNTmlXVWE2REhHOS04Qzhac2JTSXRnaV90S2lmZlJUUWVobWVNQWNab3hqbw?oc=5",
+  "title": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://moneyf.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+  "title_en": "Nationwide recall of 2 unauthorized batches of Herba Luxe conditioner",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi toàn quốc 2 lô sản phẩm dầu xả Herba Luxe do chưa được cấp phép lưu hành.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 2 batches of Herba Luxe conditioner because they lacked marketing authorization.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe",
+   "Lý do: Chưa được cấp phép lưu hành"
+  ],
+  "key_points_en": [
+   "Nationwide recall of 2 Herba Luxe conditioner batches",
+   "Reason: Unlicensed for circulation"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "16605251a069",
+  "is_primary": false
+ },
+ {
+  "id": "25297c6f3363",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmk5aWRnQXV5UDVXdlBRSW9wWDFhYXJ2UGRjajVFRGtEUHgtekpjNW1aTGotSXhKWkRsa0h0NmV3VHNFUk9YTVFFdzV5YVJ6VFBoSXR6aEEzVzlxRDFQNTFRaG1RNGlubGxTdmtvQ1NFbEwwOC0wVlViNFFMQkVNc25IcHFwSS03ZjhuaVB5amZQUQ?oc=5",
+  "title": "Thu hồi lô thuốc bổ sung vitamin B do không đạt chất lượng",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://blogtamsu.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi lô thuốc bổ sung vitamin B do không đạt chất lượng",
+  "title_en": "Recall of vitamin B supplement drug batches due to failure to meet quality standards",
+  "summary_vi": "Cơ quan chức năng ra quyết định thu hồi lô thuốc bổ sung vitamin B do không đạt tiêu chuẩn chất lượng quy định.",
+  "summary_en": "Authorities issued a recall for batches of vitamin B supplements due to failure to meet established quality standards.",
+  "key_points_vi": [
+   "Thu hồi lô thuốc bổ sung vitamin B",
+   "Nguyên nhân: Không đạt chất lượng"
+  ],
+  "key_points_en": [
+   "Recall of vitamin B supplement batches",
+   "Reason: Failure to meet quality standards"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "f5a76aee061a",
+  "is_primary": false
+ },
+ {
+  "id": "bc86c390dfd7",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-27T00:45:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTkta0VBN3FaT3VxZVZtSWVpdTIycDVOQlIzb0dBLTh5VlVRZllJbnZ6cllzYlZtVk5ZZkxXR0Zha2Z1VnVENlFMR3l2S0FoNTFXTUFFdUJDakpkcllrQnFacGk2SHEyZGlYRVVobHZxbnFoYko2djBGV255cm1rSGl3Sng5MXVfUFBtUDBiUmp5X3ZORTRWckt1bzJSRE1nWE1SdHBVdDh3eFZ5dENoZUE0LVFsRkZtaElicVdmWFFtUFF4VWpwaVNqWE0xWFNs?oc=5",
+  "title": "Bộ Y tế yêu cầu bảo đảm đủ thuốc, không để thiếu thuốc dịp Tết Nguyên đán Đinh Mùi 2027",
+  "published": "2026-12-25",
+  "excerpt": "Nguồn: https://suckhoedoisong.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Bộ Y tế yêu cầu bảo đảm đủ thuốc dịp Tết Nguyên đán Đinh Mùi 2027",
+  "title_en": "Ministry of Health requires ensuring adequate drug supply for the 2027 Lunar New Year",
+  "summary_vi": "Bộ Y tế ban hành yêu cầu các đơn vị liên quan triển khai các biện pháp bảo đảm cung ứng đủ thuốc khám chữa bệnh, không để xảy ra tình trạng thiếu thuốc phục vụ người bệnh trong dịp Tết.",
+  "summary_en": "The Ministry of Health issued a requirement for relevant units to implement measures ensuring an adequate supply of medicines for medical examination and treatment, preventing any drug shortages during the Tet holiday.",
+  "key_points_vi": [
+   "Bảo đảm cung ứng đủ thuốc khám chữa bệnh",
+   "Áp dụng cho các cơ sở y tế và đơn vị dược phẩm dịp Tết 2027"
+  ],
+  "key_points_en": [
+   "Ensure adequate supply of medicines for treatment",
+   "Applies to medical and pharmaceutical facilities during the 2027 Tet holiday"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "bc86c390dfd7",
+  "is_primary": true
+ },
+ {
   "id": "0359e24e04bb",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -238,7 +576,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -270,7 +608,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -302,7 +640,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -334,7 +672,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -436,7 +774,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -470,7 +808,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -538,7 +876,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -572,7 +910,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -606,7 +944,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -640,8 +978,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "b2800ff0f6d6",
-  "is_primary": true
+  "cluster_id": "bc86c390dfd7",
+  "is_primary": false
  },
  {
   "id": "4b8bc093ca28",
@@ -674,7 +1012,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -708,7 +1046,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -742,7 +1080,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -776,7 +1114,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "b2800ff0f6d6",
+  "cluster_id": "bc86c390dfd7",
   "is_primary": false
  },
  {
@@ -840,7 +1178,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -874,7 +1212,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -910,7 +1248,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -946,7 +1284,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -982,7 +1320,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -1018,7 +1356,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1052,7 +1390,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1088,7 +1426,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1124,8 +1462,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
-  "is_primary": true
+  "cluster_id": "f5a76aee061a",
+  "is_primary": false
  },
  {
   "id": "fcb7d2b6cc1c",
@@ -1160,7 +1498,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1194,7 +1532,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1228,7 +1566,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1264,7 +1602,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "aa37d31f325f",
+  "cluster_id": "f5a76aee061a",
   "is_primary": false
  },
  {
@@ -1332,7 +1670,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1368,7 +1706,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1402,7 +1740,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1436,7 +1774,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1470,7 +1808,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1504,7 +1842,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1540,7 +1878,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1574,7 +1912,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1608,7 +1946,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1642,7 +1980,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1676,7 +2014,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1712,7 +2050,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1746,7 +2084,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1780,7 +2118,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1814,7 +2152,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1848,7 +2186,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1880,7 +2218,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1946,7 +2284,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -1978,7 +2316,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2012,7 +2350,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2044,7 +2382,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2078,7 +2416,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2112,7 +2450,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2460,7 +2798,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2494,7 +2832,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -2528,7 +2866,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3429,7 +3767,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3448,8 +3786,8 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
-  "is_primary": true,
+  "cluster_id": "3f377ac425a1",
+  "is_primary": false,
   "title_vi": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng",
   "title_en": "Ministry of Health Recalls Nationwide Defective Cosmetic Batches",
   "summary_vi": "Bộ Y tế thực hiện việc thu hồi trên phạm vi toàn quốc đối với các lô mỹ phẩm không đạt tiêu chuẩn chất lượng theo quy định.",
@@ -3480,7 +3818,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false,
   "title_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi toàn quốc 122 sản phẩm mỹ phẩm",
   "title_en": "DAV Suspends Circulation and Recalls 122 Cosmetic Products Nationwide",
@@ -3531,7 +3869,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3550,7 +3888,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false,
   "title_vi": "Bộ Y tế thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm",
   "title_en": "Ministry of Health Recalls Series of Violating Cosmetic Products",
@@ -3582,7 +3920,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false,
   "title_vi": "Buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm không đạt chuẩn CGMP-ASEAN",
   "title_en": "122 Cosmetic Lines Mandated for Recall and Destruction Due to CGMP-ASEAN Non-Compliance",
@@ -3616,7 +3954,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false,
   "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
   "title_en": "Nationwide Recall and Destruction of 41 Cosmetic Products from Trang Ly Company",
@@ -3665,7 +4003,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3684,7 +4022,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false,
   "title_vi": "Đình chỉ lưu hành và thu hồi 165 mỹ phẩm cùng 2 lô dầu xả chưa đủ điều kiện",
   "title_en": "Suspension and Recall of 165 Cosmetics and 2 Conditioner Batches Lacking Conditions",
@@ -3769,7 +4107,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3805,7 +4143,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3841,7 +4179,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3877,7 +4215,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3913,7 +4251,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3949,7 +4287,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -3985,7 +4323,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4021,7 +4359,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4057,7 +4395,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4093,7 +4431,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4127,7 +4465,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4161,8 +4499,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
-  "is_primary": false
+  "cluster_id": "3f377ac425a1",
+  "is_primary": true
  },
  {
   "id": "fc6c91220843",
@@ -4195,7 +4533,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -4868,7 +5206,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -6544,7 +6882,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -6614,7 +6952,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -6650,7 +6988,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -6686,7 +7024,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -6720,7 +7058,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -7007,7 +7345,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -7153,7 +7491,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -7187,7 +7525,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -7215,7 +7553,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -7243,7 +7581,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "fe036b572465",
+  "cluster_id": "3f377ac425a1",
   "is_primary": false
  },
  {
@@ -20295,7 +20633,57 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) thông báo Ủy ban các sản phẩm thuốc dùng cho người (CHMP) đã đưa ra ý kiến tích cực, khuyến nghị cấp phép lưu hành cho thuốc Tachymist chứa hoạt chất etripamil. Văn bản này đánh dấu bước tiến quan trọng trong việc đánh giá hồ sơ thuốc mới phục vụ điều trị tim mạch.",
+   "background_en": "The European Medicines Agency (EMA) announced that the Committee for Medicinal Products for Human Use (CHMP) has adopted a positive opinion recommending the granting of a marketing authorisation for the medicinal product Tachymist containing the active substance etripamil. This milestone reflects the regulatory progress in evaluating new cardiovascular medications.",
+   "details_vi": [
+    "Vào ngày 10 tháng 12 năm 2026, CHMP đã thông qua ý kiến tích cực, đề xuất cấp phép lưu hành cho sản phẩm Tachymist do công ty FGK Representative Service GmbH nộp hồ sơ.",
+    "Tachymist được bào chế dưới dạng vòi xịt mũi 70 mg, có hoạt chất chính là etripamil thuộc nhóm dẫn xuất phenylalkylamine ức chế kênh canxi với mã ATC C08DA03.",
+    "Thuốc được chỉ định để chuyển nhịp các cơn nhịp nhanh kịch phát trên thất (PSVT) sang nhịp xoang bình thường ở người lớn.",
+    "Cơ chế hoạt động của etripamil là làm giảm lượng canxi đi vào tế bào ở nút nhĩ thất (AV), thành động mạch và cơ tim, từ đó làm chậm các tín hiệu điện và phá vỡ vòng lặp giữ nhịp tim đập quá nhanh.",
+    "Lợi ích của Tachymist đã được chứng minh qua nghiên cứu ngẫu nhiên, mù đôi cho thấy khả năng trở lại nhịp xoang nhanh hơn và tỷ lệ trở lại nhịp xoang trong vòng 30 phút cao hơn so với giả dược.",
+    "Các tác dụng phụ phổ biến nhất bao gồm khó chịu ở mũi, nghẹt mũi, sổ mũi, kích ứng họng và chảy máu cam.",
+    "Việc điều trị bằng Tachymist phải do bác sĩ có kinh nghiệm trong việc quản lý chứng loạn nhịp tim khởi đầu.",
+    "Các khuyến nghị chi tiết về việc sử dụng thuốc sẽ được công bố trong Bản tóm tắt đặc tính sản phẩm (SmPC) trên trang web của EMA sau khi Ủy ban Châu Âu (European Commission) chính thức cấp phép."
+   ],
+   "details_en": [
+    "On 10 December 2026, the CHMP adopted a positive opinion recommending a marketing authorisation for the product Tachymist, with FGK Representative Service GmbH as the applicant.",
+    "Tachymist is supplied as a 70 mg nasal spray containing etripamil, a calcium channel blocker and phenylalkylamine derivative with the ATC code C08DA03.",
+    "The medicine is indicated for the conversion of paroxysmal supraventricular tachycardia (PSVT) episodes to sinus rhythm in adults.",
+    "Etripamil acts by reducing calcium entry into cells in the atrioventricular (AV) node, arterial walls, and heart muscle, thereby slowing electrical signals and breaking the loop causing rapid heartbeats.",
+    "The benefits of Tachymist include a faster return to sinus rhythm and a higher likelihood of conversion within 30 minutes compared to placebo, as demonstrated in a randomized, double-blind study.",
+    "The most common side effects include nasal discomfort, nasal congestion, rhinorrhoea, throat irritation, and epistaxis.",
+    "Treatment with Tachymist must be initiated by a physician experienced in managing arrhythmias.",
+    "Detailed recommendations for use will be detailed in the Summary of Product Characteristics (SmPC), published on the EMA website once the European Commission grants the marketing authorisation."
+   ],
+   "affected_vi": "Doμπ nghiệp nộp hồ sơ đăng ký thuốc, các nhà sản xuất dược phẩm quan tâm đến sản phẩm chứa etripamil dạng xịt mũi, và các chuyên gia y tế chuyên ngành tim mạch điều trị chứng loạn nhịp tim ở người lớn.",
+   "affected_en": "Marketing authorisation applicants, pharmaceutical manufacturers focusing on etripamil nasal spray products, and healthcare professionals specializing in cardiology for adult arrhythmia management.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "event_vi": "CHMP thông qua ý kiến tích cực khuyến nghị cấp phép lưu hành cho Tachymist.",
+     "event_en": "The CHMP adopted a positive opinion recommending marketing authorisation for Tachymist."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "EMA chính thức công bố thông tin và báo cáo EPAR trên trang thông tin điện tử.",
+     "event_en": "EMA formally published the information and EPAR report on its official website."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi quyết định phê duyệt chính thức tiếp theo từ Ủy ban Châu Âu (European Commission) để cập nhật tình trạng pháp lý của thuốc.",
+    "Tham khảo tài liệu EPAR và SmPC sắp tới của EMA khi cần nghiên cứu về dữ liệu tiền lâm sàng, lâm sàng và quản lý rủi ro của hoạt chất etripamil dạng xịt mũi.",
+    "Lưu ý các yêu cầu về chỉ định và khởi trị dưới sự giám sát của bác sĩ chuyên khoa tim mạch đối với dạng bào chế và đường dùng mới này."
+   ],
+   "implications_en": [
+    "Monitor subsequent official approval decisions from the European Commission to update the product's regulatory status.",
+    "Refer to upcoming EMA EPAR and SmPC documentation when researching preclinical, clinical, and risk management data for nasal etripamil formulations.",
+    "Note the specific indication requirements and initiation under the supervision of a cardiologist for this novel dosage form and route of administration."
+   ],
+   "source_excerpt": "Tachymist RSS Opinion EMA has issued an opinion on this medicine etripamil Medicine Human Opinion Application under evaluation CHMP opinion European Commission decision Overview On 10 December 2026, the Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion, recommending the granting of a marketing authorisation for the medicinal product Tachymist, intended for the conversion of paroxysmal supraventricular tachycardia (PSVT) episodes to sinus rhythm in adults. The applicant for this medicinal product is FGK Representative Service GmbH. Tachymist will be available as 70 mg nasal spray. The active substance of Tachymist is etripamil, a calcium channel blocker, phenylalkylamine derivative (ATC code: C08DA03). Etripamil reduces the amount of calcium entering cells in the atrioventricular (AV) node, the walls of arteries and the heart muscle. In the AV node, this slows electrical signals and can break the loop that keeps the heart beating too fast. This can restore a normal heart rhythm during an episode of paroxysmal supraventricular tachycardia. The benefits of Tachymist are a faster return to sinus rhythm and a greater likelihood of returning to sinus rhythm within 30 minutes, compared with placebo, as shown in a randomised, double-blind study. The most common side effects with Tachymist include nasal discomfort, nasal congestion, rhinorrhoea, throat irritation and epistaxis. The full indication is: Tachymist is indicated for the conversion of paroxysmal supraventricular tachycardia (PSVT) episodes to sinus rhythm in adults. Treatment with Tachymist should be initiated by a physician experienced in the management of arrhythmias. Detailed recommendations for the use of this product will be described in the summary of product characteristics (SmPC), which will be published on the EMA website in all official European Union languages after the marketing authorisation has been granted by the European Commission. CHMP summary of positive opinion for Tachymist Adopted Reference number: EMADOC-1829012207-81903 English Opens in a new window (en) (PDF - 136.68 KB) First published: 11/12/2026 Product details Name of medicine Tachymist Active substance Etripamil International non-proprietary name (INN) or common name etripamil Therapeutic area (MeSH) Tachycardia, Supraventricular Anatomical therapeutic chemical (ATC) code C08DA03 EMA product number EMEA/H/C/006292 Marketing authorisation applicant FGK Representative Service GmbH Opinion status …"
+  }
  },
  {
   "id": "e6f77805a3d5",
@@ -20330,7 +20718,55 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Vào ngày 10 tháng 12 năm 2026, Ủy ban Các sản phẩm thuốc dùng cho người (CHMP) trực thuộc EMA đã đưa ra ý kiến tích cực, khuyến nghị cấp phép lưu hành có điều kiện cho thuốc Beqalzi (sonrotoclax). Đây là một loại thuốc mới nhằm đáp ứng nhu cầu y tế chưa được đáp ứng trong việc điều trị ung thư biểu mô dòng tế bào màng (MCL) tái phát hoặc kháng trị.",
+   "background_en": "On December 10, 2026, the Committee for Medicinal Products for Human Use (CHMP) of the EMA adopted a positive opinion recommending a conditional marketing authorisation for Beqalzi (sonrotoclax). This new medicine aims to address an unmet medical need in the treatment of relapsed or refractory mantle cell lymphoma (MCL).",
+   "details_vi": [
+    "CHMP đã thông qua ý kiến tích cực vào ngày 10 tháng 12 năm 2026, đề nghị cấp phép lưu hành có điều kiện cho thuốc Beqalzi do công ty BeOne Medicines Netherlands B.V. đăng ký.",
+    "Hoạt chất chính của thuốc là sonrotoclax, một chất kháng tân sinh hoạt động bằng cách ức chế protein chống apoptosis B cell lymphoma-2 (BCL-2) để gây ra hiện tượng chết tế bào theo chương trình ở tế bào ung thư.",
+    "Beqalzi được bào chế dưới dạng viên nén bao phim với các hàm lượng 1 mg, 5 mg, 20 mg và 80 mg.",
+    "Chỉ định đầy đủ của thuốc là dùng đơn trị liệu để điều trị cho bệnh nhân trưởng thành mắc ung thư biểu mô dòng tế bào màng (MCL) tái phát hoặc kháng trị, những người trước đây đã được điều trị bằng liệu pháp kháng CD20 và chất ức chế Bruton’s tyrosine kinase (BTK).",
+    "Việc điều trị phải được khởi đầu và giám sát bởi bác sĩ có kinh nghiệm trong việc sử dụng các thuốc chống ung thư.",
+    "Lợi ích của Beqalzi là khả năng tạo ra đáp ứng lâm sàng ở bệnh nhân MCL tái phát và kháng trị, trong khi các tác dụng phụ phổ biến nhất bao gồm giảm bạch cầu trung tính, giảm tiểu cầu, thiếu máu và nhiễm trùng.",
+    "Giấy phép lưu hành có điều kiện được cấp do thuốc đáp ứng nhu cầu y tế chưa được đáp ứng, trong đó lợi ích sức khỏe cộng đồng của việc có thuốc ngay lập tức vượt trội hơn rủi ro do dữ liệu chưa đầy đủ hoàn toàn, đòi hỏi nhà sản xuất phải cung cấp thêm dữ liệu lâm sàng toàn diện trong tương lai."
+   ],
+   "details_en": [
+    "The CHMP adopted a positive opinion on December 10, 2026, recommending a conditional marketing authorisation for the medicinal product Beqalzi, submitted by the applicant BeOne Medicines Netherlands B.V.",
+    "The active substance of Beqalzi is sonrotoclax, an antineoplastic agent that acts by inhibiting the anti-apoptotic protein B cell lymphoma-2 (BCL-2), which is overexpressed in cancer, thereby inducing apoptosis.",
+    "Beqalzi will be available as film-coated tablets in strengths of 1 mg, 5 mg, 20 mg, and 80 mg.",
+    "The full indication is as monotherapy for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL) who have previously been treated with anti-CD20 directed therapy and a Bruton’s tyrosine kinase (BTK) inhibitor.",
+    "Treatment must be initiated and supervised by a physician experienced in the use of anticancer medicinal products.",
+    "The benefit of Beqalzi lies in its ability to induce responses in patients with relapsed and refractory MCL, with the most common side effects including neutropenia, thrombocytopenia, anaemia, and infections.",
+    "A conditional marketing authorisation was granted because the product fulfills an unmet medical need where immediate availability outweighs the risks from less comprehensive data, with the requirement for the holder to provide comprehensive clinical data at a later stage."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển dược phẩm BeOne Medicines Netherlands B.V., các nhà ung thư học, và bệnh nhân trưởng thành mắc ung thư biểu mô dòng tế bào màng (MCL) tái phát hoặc kháng trị tại Liên minh Châu Âu.",
+   "affected_en": "Pharmaceutical developer BeOne Medicines Netherlands B.V., oncologists, and adult patients with relapsed or refractory mantle cell lymphoma (MCL) in the European Union.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "event_vi": "CHMP thông qua ý kiến tích cực khuyến nghị cấp phép lưu hành có điều kiện cho Beqalzi.",
+     "event_en": "CHMP adopted a positive opinion recommending a conditional marketing authorisation for Beqalzi."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "Công bố báo cáo đánh giá công khai của Châu Âu (EPAR) và tóm tắt ý kiến tích cực của CHMP.",
+     "event_en": "Publication of the European public assessment report (EPAR) and CHMP summary of positive opinion."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi quyết định phê duyệt chính thức tiếp theo từ Ủy ban Châu Âu (European Commission) để cập nhật tình trạng pháp lý của sản phẩm.",
+    "Tham khảo thông tin tóm tắt đặc tính sản phẩm (SmPC) Châu Âu khi được công bố chính thức để nắm bắt thông tin chi tiết về liều dùng, an toàn và dữ liệu lâm sàng của sonrotoclax.",
+    "Lưu ý cơ chế hoạt động ức chế BCL-2 và nhóm bệnh nhân chỉ định (MCL tái phát/kháng trị sau kháng CD20 và BTK inhibitor) đối với công tác nghiên cứu hoặc đánh giá hồ sơ sản phẩm ung thư tương tự."
+   ],
+   "implications_en": [
+    "Monitor the subsequent official marketing authorisation decision from the European Commission to update the regulatory status of the product.",
+    "Consult the upcoming European Summary of Product Characteristics (SmPC) for detailed dosing, safety profiles, and clinical data regarding sonrotoclax.",
+    "Take note of the BCL-2 inhibition mechanism and the specific target patient population (relapsed/refractory MCL post anti-CD20 and BTK inhibitor) for future reference in oncology drug development or dossier evaluations."
+   ],
+   "source_excerpt": "Beqalzi RSS Opinion EMA has issued an opinion on this medicine sonrotoclax Medicine Human Opinion Application under evaluation CHMP opinion European Commission decision Overview On 10 December 2026, the Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion, recommending the granting of a conditional marketing authorisation for the medicinal product Beqalzi, intended for the treatment of relapsed or refractory mantle cell lymphoma (MCL). The applicant for this medicinal product is BeOne Medicines Netherlands B.V.. Beqalzi will be available as 1 mg, 5 mg, 20 mg and 80 mg film-coated tablets. The active substance of Beqalzi is sonrotoclax, an antineoplastic agent (ATC code: not yet assigned). Sonrotoclax acts by inhibiting B cell lymphoma-2 (BCL-2), an anti-apoptotic protein overexpressed in cancer, thus inducing apoptosis of cells. The benefit of Beqalzi is its ability to induce responses in patients with relapsed and refractory mantle cell lymphoma. The most common side effects with Beqalzi include neutropenia, thrombocytopenia, anaemia and infections. The full indication is: Beqalzi as monotherapy is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL) who have previously been treated with anti-CD20 directed therapy and a Bruton’s tyrosine kinase (BTK) inhibitor. Treatment should be initiated and supervised by a physician experienced in the use of anticancer medicinal products. Detailed recommendations for the use of this product will be described in the summary of product characteristics (SmPC), which will be published on the EMA website in all official European Union languages after the marketing authorisation has been granted by the European Commission. A conditional marketing authorisation is granted to a medicinal product that fulfils an unmet medical need when the benefit to public health of immediate availability outweighs the risk inherent in the fact that additional data are still required. The marketing authorisation holder is expected to provide comprehensive clinical data at a later stage. CHMP summary of positive opinion for Beqalzi Adopted Reference number: EMADOC-1829012207-82754 English Opens in a new window (en) (PDF - 142.33 KB) First published: 11/12/2026 Product details Name of medicine Beqalzi Active substance sonrotoclax International non-proprietary name (INN) or common name sonrotoclax Therapeutic area (MeSH) Lymphoma, Mantle-Cell Anatomical therapeutic …"
+  }
  },
  {
   "id": "0d4101ce2124",
@@ -20713,7 +21149,56 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Thiếu hụt phức hợp pyruvate dehydrogenase complex deficiency (PDCD) nguyên phát là một rối loạn di truyền hiếm gặp và đe dọa tính mạng, thường phát triển ở trẻ sơ sinh hoặc trẻ nhỏ, gây ra các vấn đề nghiêm trọng về thần kinh và chuyển hóa. Trước thời điểm này, chưa có phương pháp điều trị nào được FDA phê duyệt cho căn bệnh suy nhược này, khiến bệnh nhân và gia đình gặp nhiều khó khăn. Văn bản này đánh dấu mốc FDA phê duyệt Kindosys (sodium dichloroacetate) làm liệu pháp đầu tiên điều trị bệnh lý nói trên.",
+   "background_en": "Primary pyruvate dehydrogenase complex deficiency (PDCD) is a rare, life-threatening inherited disorder that typically develops in infancy or early childhood, causing serious neurological and metabolic problems. Prior to this approval, there were no FDA-approved treatments for this devastating condition, leaving patients and their families with limited options. This announcement marks the FDA's approval of Kindosys (sodium dichloroacetate) as the first therapy for this disease.",
+   "details_vi": [
+    "FDA đã chính thức phê duyệt thuốc Kindosys (hoạt chất sodium dichloroacetate) dưới dạng dung dịch uống để điều trị thiếu hụt phức hợp pyruvate dehydrogenase complex deficiency (PDCD) nguyên phát ở bệnh nhân.",
+    "Thuốc này cũng có thể được dùng thông qua ống thông dạ dày (feeding tube) để hỗ trợ quá trình đưa thuốc vào cơ thể cho trẻ nhỏ hoặc bệnh nhân khó nuốt.",
+    "Kindosys hoạt động bằng cách ức chế một loại enzyme vốn làm giảm hoạt động của phức hợp PDC, từ đó giúp các tế bào khôi phục khả năng sản xuất năng lượng.",
+    "Hiệu quả của thuốc được đánh giá dựa trên ba nguồn dữ liệu gồm thử nghiệm lâm sàng ngẫu nhiên đối chứng với giả dược (NCT02616484), nghiên cứu lịch sử tự nhiên hồi cứu về tỷ lệ sống sót, và dữ liệu từ chương trình tiếp cận mở rộng (Expanded Access Program).",
+    "Kết quả phân tích tỷ lệ sống sót cho thấy bệnh nhân được điều trị bằng sodium dichloroacetate giảm khoảng 83% nguy cơ tử vong trong giai đoạn 3,5 năm so với nhóm chứng không điều trị.",
+    "Trước khi bắt đầu dùng Kindosys, bệnh nhân cần thực hiện xét nghiệm gen để xác định cách cơ thể chuyển hóa thuốc, yếu tố này ảnh hưởng trực tiếp đến việc điều chỉnh liều lượng.",
+    "Các tác dụng phụ phổ biến nhất bao gồm nhiễm trùng đường hô hấp, run, tiêu chảy, ho, yếu cơ, chảy nước mũi và phát ban.",
+    "Thuốc cũng đi kèm các cảnh báo về rủi ro nghiêm trọng như bệnh lý thần kinh ngoại biên (peripheral neuropathy), nhiễm toan ceton (ketoacidosis), và tác dụng bất lợi đến sự phát triển của thai nhi trong thời kỳ mang thai theo nghiên cứu trên động vật.",
+    "Kindosys đã nhận được các cơ chế hỗ trợ từ FDA bao gồm Fast Track (Lộ trình nhanh), Orphan Drug (Thuốc mồ côi), Rare Pediatric Disease (Bệnh nhi hiếm) và Priority Review (Xem xét ưu tiên).",
+    "Sản phẩm được phê duyệt cấp cho công ty Saol Therapeutics Inc."
+   ],
+   "details_en": [
+    "The FDA officially approved Kindosys (sodium dichloroacetate) as an oral solution to treat primary pyruvate dehydrogenase complex deficiency (PDCD) in patients.",
+    "The drug can also be administered through a feeding tube to assist patients who have difficulty swallowing, such as infants and young children.",
+    "Kindosys works by blocking an enzyme that normally suppresses PDC activity, allowing cells to restore their energy production pathways.",
+    "The effectiveness of Kindosys was evaluated using data from three sources: a randomized, placebo-controlled clinical trial (NCT02616484), a retrospective natural history study on survival outcomes, and data from the FDA's Expanded Access Program.",
+    "A survival analysis comparing treated patients to matched untreated patients demonstrated an approximately 83% reduction in the risk of death over a 3.5-year period for those receiving Kindosys.",
+    "Before starting treatment with Kindosys, patients should undergo a genetic test to determine how their body processes the drug, which directly impacts dosing.",
+    "The most common side effects reported include respiratory infections, tremor, diarrhea, cough, muscle weakness, runny nose, and rash.",
+    "The product labeling also carries risks of serious peripheral neuropathy, ketoacidosis, and adverse effects on fetal development during pregnancy based on animal studies.",
+    "Kindosys received Fast Track, Orphan Drug, Rare Pediatric Disease, and Priority Review designations from the FDA.",
+    "The approval was granted to Saol Therapeutics Inc."
+   ],
+   "affected_vi": "Trẻ sơ sinh và trẻ nhỏ mắc bệnh thiếu hụt phức hợp pyruvate dehydrogenase complex deficiency (PDCD) nguyên phát, cùng với các công ty dược phẩm phát triển thuốc điều trị bệnh hiếm.",
+   "affected_en": "Infants and young children with primary pyruvate dehydrogenase complex deficiency (PDCD), along with pharmaceutical companies developing treatments for rare diseases.",
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "event_vi": "FDA chính thức phê duyệt Kindosys (sodium dichloroacetate) làm liệu pháp đầu tiên điều trị PDCD nguyên phát.",
+     "event_en": "The FDA officially approved Kindosys (sodium dichloroacetate) as the first therapy for primary PDCD."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi việc ứng dụng các nguồn dữ liệu thực tế (real-world data) và bằng chứng thực tế (real-world evidence) trong việc đánh giá và phê duyệt thuốc hiếm của cơ quan quản lý.",
+    "Lưu ý các yêu cầu về xét nghiệm gen sàng lọc trước khi chỉ định thuốc đối với các liệu pháp điều trị đích nhắm vào bệnh di truyền hiếm gặp.",
+    "Xem xét các cơ chế ưu tiên phát triển thuốc như Fast Track, Orphan Drug, và Priority Review khi lập kế hoạch phát triển sản phẩm tương tự tại thị trường quốc tế."
+   ],
+   "implications_en": [
+    "Monitor the utilization of real-world data and real-world evidence by regulatory bodies in evaluating and approving treatments for rare diseases.",
+    "Take note of pre-treatment genetic testing requirements associated with targeted therapies for rare inherited metabolic disorders.",
+    "Consider expedited regulatory pathways such as Fast Track, Orphan Drug, and Priority Review designations when planning similar product developments internationally."
+   ],
+   "source_excerpt": "For Immediate Release: December 11, 2026 The U.S. Food and Drug Administration today approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. PDCD generally develops in infancy or early childhood and can cause serious neurological problems. Kindosys targets the enzyme defect that causes primary PDCD, improving the body's ability to produce energy in affected cells. \"Until today, there was no FDA-approved treatment for primary pyruvate dehydrogenase complex deficiency, a devastating disease that most often affects infants and young children,\" said Acting FDA Commissioner Sara Brenner, M.D., M.P.H. \"For the first time, patients and their families have a treatment that directly targets the underlying cause of the disease and is shown to improve survival.\" Primary PDCD is a rare inherited disorder in which the body cannot properly convert food into usable energy at the cellular level. In patients with primary PDCD, the pyruvate dehydrogenase complex (PDC), an enzyme system involved in energy production, does not function as it should, resulting in insufficient energy reaching the brain and nervous system and a harmful buildup of byproducts in the blood. The disorder can cause neurological problems, including developmental delays, muscle weakness, and seizures, as well as life-threatening metabolic emergencies. Kindosys blocks an enzyme that normally suppresses PDC activity, allowing cells to restore their energy production. The drug is taken as an oral solution and may also be given through a feeding tube. The effectiveness of Kindosys was evaluated using data from three sources that include clinical trial and real-world data: a randomized, placebo-controlled clinical trial ( NCT02616484) ; a retrospective natural history study describing survival outcomes of patients with primary PDCD; and data from patients who received the drug through the FDA’s Expanded Access Program . In a survival analysis comparing patients treated with sodium dichloroacetate to matched untreated patients, those who received Kindosys had an approximately 83% reduction in the risk of death over a 3.5-year period. “Today’s approval demonstrates the FDA’s commitment to rigorously evaluating available evidence, including real-world evidence, and applying appropriate regulatory flexibility to support approval of new treatments for patients with serious …"
+  }
  },
  {
   "id": "dbf3128e30cd",
@@ -20816,7 +21301,57 @@
   ],
   "deadline": "",
   "relevant": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã chính thức phê duyệt thuốc viên nén Foundayo (orforglipron) dành cho người lớn mắc bệnh đái tháo đường týp 2 nhằm cải thiện việc kiểm soát đường huyết. Thuốc này được sử dụng kết hợp với chế độ ăn kiêng và tập luyện thể lực. Trước đây, Foundayo đã được FDA chấp thuận cho chỉ định kiểm soát cân nặng ở bệnh nhân béo phì hoặc thừa cân.",
+   "background_en": "The FDA has officially approved Foundayo (orforglipron) tablets for the improvement of glycemic control in adults with type 2 diabetes mellitus. The medication is intended for use in conjunction with a reduced-calorie diet and increased physical activity. Foundayo was previously approved for weight management in adults with obesity or overweight with related comorbidities.",
+   "details_vi": [
+    "Foundayo (orforglipron) là thuốc chủ vận thụ thể GLP-1 đường uống, được phê duyệt để kiểm soát đường huyết ở bệnh nhân đái tháo đường týp 2.",
+    "Hiệu quả của thuốc được đánh giá qua năm thử nghiệm lâm sàng, trong đó Foundayo được sử dụng đơn trị liệu hoặc kết hợp với các thuốc tiểu đường khác như metformin, sulfonylureas, SGLT2 inhibitors và insulin glargine.",
+    "Kết quả cho thấy bệnh nhân sử dụng Foundayo liều dùng một lần mỗi ngày đạt được sự sụt giảm đáng kể chỉ số HbA1c so với nhóm đối chứng.",
+    "Các tác dụng phụ phổ biến bao gồm buồn nôn, tiêu chảy, nôn mửa, đau đầu, mệt mỏi, rụng tóc và chóng mặt.",
+    "Thuốc đi kèm các cảnh báo nghiêm trọng về viêm tụy, các vấn đề dạ dày, mất nước gây tổn thương thận, hạ đường huyết khi dùng kèm insulin/sulfonylureas, phản ứng dị ứng, bệnh võng mạc tiểu đường, bệnh túi mật cấp tính và rủi ro hít sặc khi gây mê.",
+    "Đặc biệt, Foundayo bao gồm cảnh báo mới về bệnh thần kinh thị giác thiếu máu cục bộ trước không do viêm động mạch (NAION) và cảnh báo đóng khung (boxed warning) về nguy cơ gây khối u tế bào C tuyến giáp.",
+    "Chống chỉ định dùng thuốc cho bệnh nhân có tiền sử cá nhân hoặc gia đình mắc ung thư tuyến giáp thể tủy hoặc hội chứng Multiple Endocrine Neoplasia 2.",
+    "Hồ sơ đăng ký này đã được đánh giá thông qua chương trình thí điểm Sứ mệnh ưu tiên quốc gia (CNPV) của FDA nhằm đẩy nhanh việc phê duyệt các liệu pháp ưu tiên y tế công cộng."
+   ],
+   "details_en": [
+    "Foundayo (orforglipron) is an oral GLP-1 receptor agonist approved to improve glycemic control in adults with type 2 diabetes.",
+    "The drug's efficacy was studied across five clinical trials, where Foundayo was assessed as monotherapy or as an add-on to other diabetes treatments including metformin, sulfonylureas, SGLT2 inhibitors, and insulin glargine.",
+    "In all five trials, patients taking Foundayo once daily demonstrated a meaningful reduction in hemoglobin A1C compared to placebo or other established diabetes therapies.",
+    "Commonly reported adverse reactions include nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness.",
+    "Safety warnings and precautions include pancreatitis, gastrointestinal disorders, dehydration linked to kidney injury, hypoglycemia, serious allergic reactions, diabetic retinopathy, acute gallbladder disease, and pulmonary aspiration during anesthesia.",
+    "The label includes a new warning regarding non-arteritic anterior ischemic optic neuropathy (NAION) and a boxed warning for the risk of thyroid C-cell tumors.",
+    "The medication is contraindicated in patients with a personal or family history of medullary thyroid cancer or patients with Multiple Endocrine Neoplasia syndrome 2.",
+    "The application was reviewed under the Commissioner’s National Priority Voucher (CNPV) pilot program to accelerate access to high-priority public health therapies."
+   ],
+   "affected_vi": "Các nhà sản xuất thuốc chuyển hóa, bác sĩ điều trị đái tháo đường và bệnh nhân mắc đái tháo đường týp 2 tại Hoa Kỳ là những đối tượng chịu tác động chính bởi phê duyệt này.",
+   "affected_en": "Manufacturers of metabolic medications, clinicians specializing in diabetes management, and adult patients with type 2 diabetes in the United States are primarily affected by this approval.",
+   "timeline": [
+    {
+     "date": "2026-11-09",
+     "event_vi": "FDA phát hành thông báo an toàn thuốc liên quan đến NAION.",
+     "event_en": "FDA released a Drug Safety Communication regarding NAION."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "FDA phê duyệt Foundayo cho chỉ định đái tháo đường týp 2.",
+     "event_en": "FDA approved Foundayo for the indication of type 2 diabetes mellitus."
+    }
+   ],
+   "implications_vi": [
+    "Các chuyên viên đăng ký thuốc cần lưu ý danh mục cảnh báo an toàn mới (đặc biệt là NAION) để cập nhật cho các sản phẩm cùng nhóm GLP-1 tương tự.",
+    "Theo dõi chặt chẽ dữ liệu lâm sàng đối với các thuốc GLP-1 đang trong quá trình đăng ký hoặc kiểm soát hậu mãi tại Việt Nam.",
+    "Cần rà soát lại thông tin kê đơn (PI) và tờ hướng dẫn sử dụng (SmPC) nếu thuốc này dự kiến nộp hồ sơ đăng ký tại Việt Nam, đặc biệt lưu ý các chống chỉ định về ung thư tuyến giáp."
+   ],
+   "implications_en": [
+    "Regulatory affairs professionals should take note of the new safety warnings, particularly NAION, to ensure relevant product labels are reviewed and updated where applicable.",
+    "Monitor clinical data developments for GLP-1 receptor agonists currently under registration or post-market surveillance in Vietnam.",
+    "Review the Prescribing Information (PI) for Foundayo if an application for market authorization is planned in Vietnam, focusing on the contraindications related to thyroid cancer."
+   ],
+   "source_excerpt": "The U.S. Food and Drug Administration has approved Foundayo (orforglipron) tablets to improve glycemic control in adults with type 2 diabetes mellitus. Foundayo should be used in conjunction with a reduced-calorie diet and increased physical activity. Foundayo was previously approved to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight with at least one weight-related co-existing condition. Condition Type 2 diabetes mellitus is a chronic disease that causes high blood glucose (blood sugar) levels because the body does not make enough insulin or does not use insulin effectively. Insulin helps regulate blood glucose by moving glucose from the blood into cells and by reducing the amount of glucose produced by the liver. Data Supporting Foundayo The effectiveness of Foundayo, when used along with diet and exercise to reduce blood glucose, was studied in five clinical trials in adults with inadequately controlled type 2 diabetes. Foundayo was studied alone and in combination with other diabetes medications, including metformin, sulfonylureas, sodium-glucose cotransporter-2 (SGLT2) inhibitors, and/or insulin glargine. In these trials, Foundayo taken once daily was compared with placebo or other approved treatments for type 2 diabetes (dapagliflozin, oral semaglutide, or insulin glargine). In all five trials, adults taking Foundayo once daily had a meaningful reduction in hemoglobin A1C (A1C), a measure of average blood glucose, when used alone or as an add-on to other diabetes medications. Safety Information Foundayo’s safety findings were generally consistent with the known safety profiles of other GLP-1 receptor agonists. The most commonly reported side effects were nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness. Foundayo also has warnings and precautions for inflammation of the pancreas (pancreatitis), stomach problems, dehydration that can lead to kidney injury, hypoglycemia (low blood glucose) when combined with insulin or sulfonylureas, serious allergic reactions, diabetic retinopathy (damage to the eye’s retina), acute gallbladder disease, and pulmonary aspiration (breathing stomach contents into the lungs) during general anesthesia or deep sedation. There is also a new warning for non-arteritic anterior ischemic optic neuropathy (NAION, described in the November 9, 2026, Drug Safety Communication ). Foundayo has a boxed warning for the risk of thyroid C-cell …"
+  }
  },
  {
   "id": "30300248f840",
@@ -21454,7 +21989,44 @@
   "relevant": true,
   "cluster_id": "d83622e1d89d",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã chính thức ban hành hướng dẫn về việc ứng dụng dữ liệu thực tế (RWD) để thiết lập các nhóm chứng ngoài trong các thử nghiệm lâm sàng. Động thái này nhằm mục tiêu tối ưu hóa quy trình đánh giá lâm sàng thông qua việc tận dụng nguồn dữ liệu sẵn có để hỗ trợ các quyết định quản lý.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has officially published guidance on the application of real-world data (RWD) to construct external control arms for clinical trials. This initiative aims to optimize the clinical evaluation process by leveraging existing data sources to support regulatory decision-making.",
+   "details_vi": [
+    "Hướng dẫn mới của MHRA tập trung vào việc sử dụng RWD để xây dựng nhóm chứng ngoài (external control arms), cung cấp các tiêu chuẩn kỹ thuật cần thiết cho các nhà phát triển thuốc.",
+    "Việc sử dụng nhóm chứng ngoài dựa trên RWD có thể giúp giảm bớt nhu cầu tuyển dụng bệnh nhân cho các nhóm đối chứng truyền thống, từ đó đẩy nhanh tiến độ thử nghiệm lâm sàng đối với các bệnh hiếm hoặc các lĩnh vực chưa có phương pháp điều trị hiệu quả.",
+    "Các nhà tài trợ thử nghiệm cần đảm bảo chất lượng dữ liệu, phương pháp luận thống kê và tính minh bạch khi lựa chọn và phân tích RWD để đảm bảo các kết quả có thể so sánh được với nhóm thử nghiệm chính.",
+    "Hướng dẫn này nhằm mục đích thiết lập khuôn khổ tin cậy để MHRA xem xét các dữ liệu thực tế như một thành phần bổ trợ trong hồ sơ đăng ký thuốc."
+   ],
+   "details_en": [
+    "The new MHRA guidance focuses on the use of RWD to construct external control arms, providing necessary technical standards for drug developers.",
+    "The use of RWD-based external control arms can potentially reduce the need for patient recruitment in traditional control groups, thereby accelerating clinical trial timelines for rare diseases or areas with high unmet medical needs.",
+    "Trial sponsors are required to ensure data quality, statistical methodology, and transparency when selecting and analyzing RWD to ensure findings are comparable to the primary treatment arm.",
+    "The guidance aims to establish a robust framework for the MHRA to consider real-world data as a supporting component within regulatory drug submissions."
+   ],
+   "affected_vi": "Các đơn vị tài trợ thử nghiệm lâm sàng, các công ty dược phẩm đang phát triển thuốc tại thị trường Vương quốc Anh và các tổ chức nghiên cứu lâm sàng (CRO).",
+   "affected_en": "Clinical trial sponsors, pharmaceutical companies developing medicines for the UK market, and contract research organizations (CROs).",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "event_vi": "MHRA chính thức công bố hướng dẫn về RWD và nhóm chứng ngoài.",
+     "event_en": "MHRA officially published the guidance on RWD and external control arms."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi các tiêu chuẩn về chất lượng dữ liệu của MHRA để áp dụng cho các kế hoạch phát triển lâm sàng quốc tế.",
+    "Các doanh nghiệp có thể nghiên cứu khả năng sử dụng RWD để tăng tính hiệu quả khi thiết kế thử nghiệm cho các thuốc có chỉ định đặc biệt tại các thị trường có quy định tương đương.",
+    "Rà soát sự tương đồng giữa hướng dẫn của MHRA và các hướng dẫn hiện có của EMA hoặc FDA để đảm bảo tính nhất quán của dữ liệu lâm sàng toàn cầu."
+   ],
+   "implications_en": [
+    "Monitor the MHRA's quality standards for data to apply in international clinical development plans.",
+    "Companies should explore the feasibility of utilizing RWD to improve efficiency when designing trials for drugs with specific indications in markets with comparable regulations.",
+    "Review the alignment between the MHRA guidance and existing EMA or FDA guidelines to ensure the consistency of global clinical data."
+   ],
+   "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+  }
  },
  {
   "id": "7ebe02469473",
@@ -21853,7 +22425,71 @@
    "Users should return affected products to the point of purchase for replacement."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã ghi nhận tỷ lệ phản ứng dị ứng và quá mẫn tăng cao hơn dự kiến đối với một số sản phẩm Immune Globulin Intravenous (IGIV) và Immune Globulin Subcutaneous (IGSC). Để đảm bảo an toàn cho người bệnh, các nhà sản xuất đã thực hiện thu hồi tự nguyện các lô sản phẩm cụ thể liên quan đến vấn đề này.",
+   "background_en": "The FDA has observed an increased reporting rate of allergic and hypersensitivity reactions associated with certain Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) products. As a precautionary measure to ensure patient safety, manufacturers have initiated voluntary withdrawals of the specific affected product lots.",
+   "details_vi": [
+    "Các phản ứng dị ứng, quá mẫn và phản vệ là những rủi ro đã được biết đến đối với các sản phẩm globulin miễn dịch.",
+    "Tuy nhiên, sự gia tăng tỷ lệ báo cáo các phản ứng này, bao gồm cả những trường hợp có ý nghĩa lâm sàng, đã dẫn đến quyết định thu hồi tự nguyện từ phía nhà sản xuất.",
+    "Danh sách các sản phẩm bị thu hồi bao gồm Yimmugo (Biotest AG), Alyglo (GC Biopharma Corp.), Gammaked (Grifols for Kedrion) và Gamunex-C (Grifols).",
+    "Người sử dụng cần kiểm tra ngay lập tức kho hàng để xác định sự hiện diện của các lô hàng bị ảnh hưởng. Nếu phát hiện, cần ngừng sử dụng ngay lập tức và trả lại sản phẩm cho nơi cung cấp để được thay thế.",
+    "Các lô bị ảnh hưởng bao gồm 11 lô cụ thể với hạn dùng trải dài từ tháng 4 năm 2027 đến tháng 5 năm 2029."
+   ],
+   "details_en": [
+    "Hypersensitivity and anaphylactic/anaphylactoid reactions are documented known risks associated with immune globulin products.",
+    "The voluntary withdrawal was prompted by a higher-than-expected rate of reported allergic/hypersensitivity reactions, some of which were considered medically significant.",
+    "The affected products involve multiple lots of Yimmugo (Biotest AG), Alyglo (GC Biopharma Corp.), Gammaked (Grifols for Kedrion), and Gamunex-C (Grifols).",
+    "Healthcare providers and facilities are instructed to immediately examine their inventory for the identified lot numbers.",
+    "If affected product is found, usage must cease immediately, and the product should be returned to the point of purchase for replacement."
+   ],
+   "affected_vi": "Các cơ sở y tế, nhà phân phối và bệnh nhân đang sử dụng các sản phẩm IGIV/IGSC cụ thể từ các nhà sản xuất Biotest AG, GC Biopharma Corp., và Grifols.",
+   "affected_en": "Healthcare facilities, distributors, and patients currently utilizing specific IGIV/IGSC products from manufacturers Biotest AG, GC Biopharma Corp., and Grifols.",
+   "timeline": [
+    {
+     "date": "2026-07-30",
+     "event_vi": "Ngày thu hồi tự nguyện các lô Alyglo 394C25018, 394C25019, 394C25020.",
+     "event_en": "Voluntary withdrawal date for Alyglo lots 394C25018, 394C25019, 394C25020."
+    },
+    {
+     "date": "2026-08-11",
+     "event_vi": "Ngày thu hồi tự nguyện các lô Gammaked B13K127733 và Gamunex-C B23L053203.",
+     "event_en": "Voluntary withdrawal date for Gammaked lot B13K127733 and Gamunex-C lot B23L053203."
+    },
+    {
+     "date": "2026-08-13",
+     "event_vi": "Ngày thu hồi tự nguyện các lô Yimmugo C795145 và C795165.",
+     "event_en": "Voluntary withdrawal date for Yimmugo lots C795145 and C795165."
+    },
+    {
+     "date": "2026-10-07",
+     "event_vi": "Ngày thu hồi tự nguyện lô Yimmugo C795314.",
+     "event_en": "Voluntary withdrawal date for Yimmugo lot C795314."
+    },
+    {
+     "date": "2026-10-26",
+     "event_vi": "Ngày thu hồi tự nguyện các lô Yimmugo C795235 và C795344.",
+     "event_en": "Voluntary withdrawal date for Yimmugo lots C795235 and C795344."
+    },
+    {
+     "date": "2026-12-10",
+     "event_vi": "Ngày thu hồi tự nguyện lô Yimmugo C795175.",
+     "event_en": "Voluntary withdrawal date for Yimmugo lot C795175."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận quản lý chất lượng/đăng ký thuốc cần rà soát danh mục thuốc đang lưu hành tại Việt Nam để kiểm tra xem có các lô hàng hoặc sản phẩm tương tự bị ảnh hưởng hay không.",
+    "Cần theo dõi các cảnh báo từ Cục Quản lý Dược (DAV) liên quan đến các sản phẩm nêu trên.",
+    "Đảm bảo quy trình truy xuất nguồn gốc (traceability) để kịp thời khoanh vùng nếu các lô hàng này được nhập khẩu vào thị trường trong nước."
+   ],
+   "implications_en": [
+    "Regulatory and Quality departments should cross-reference existing product inventories in Vietnam to determine if any of the affected lots have been imported.",
+    "Monitor official communications from the Drug Administration of Vietnam (DAV) regarding safety alerts for these specific products.",
+    "Ensure robust traceability procedures are in place to facilitate swift product recall if any affected lots are identified within the local supply chain."
+   ],
+   "source_excerpt": "2026 Safety and Availability Communications As a precautionary measure, the following lots of Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) have been voluntarily withdrawn by the manufacturers due to a higher rate of allergic/hypersensitivity type reactions, some of which were considered medically significant. Hypersensitivity and anaphylactic/anaphylactoid reactions are a known risk with immune globulin products. Please examine your stock immediately to determine if you have any vials from these lots. If you have product from these lots, please cease use immediately. Return the affected product to the point of purchase to receive replacement product. Product Lot Date of Voluntary Withdrawal Expiration Date Manufacturer Yimmugo lot # C795175 10-Dec-2026 30-Sep-2027 Biotest AG Yimmugo lot # C795235 26-Oct-2026 30-Nov-2027 Biotest AG Yimmugo lot # C795344 26-Oct-2026 30-Apr-2027 Biotest AG Alyglo Lot # 394C25018 30-Jul-2026 01-May-2028 GC Biopharma Corp. Alyglo Lot # 394C25019 30-Jul-2026 08-May-2028 GC Biopharma Corp. Alyglo Lot # 394C25020 30-Jul-2026 11-May-2028 GC Biopharma Corp. Gammaked Lot # B13K127733 11-Aug-2026 19-Oct-2028 Grifols for Kedrion Gamunex-C Lot # B23L053203 11-Aug-2026 30-Apr-2029 Grifols Yimmugo Lot # C795145 13-Aug-2026 31-Oct-2027 Biotest AG Yimmugo Lot # C795165 13-Aug-2026 30-Sep-2027 Biotest AG Yimmugo lot # C795314 07-Oct-2026 30-Apr-2027 Biotest AG"
+  }
  },
  {
   "id": "92ec08a1de11",
@@ -22439,7 +23075,50 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "272b24f97dd1",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) đã ban hành hướng dẫn mới về việc sử dụng Dữ liệu thực tế (RWD) để tạo nhóm đối chứng ngoại lai trong các thử nghiệm lâm sàng. Văn bản này nằm trong chuỗi hướng dẫn rộng hơn của MHRA nhằm hiện đại hóa công tác quản lý quy định và đưa các loại thuốc hiệu quả đến với bệnh nhân nhanh hơn. Hướng dẫn nhằm hỗ trợ các quyết định quản lý khi thử nghiệm ngẫu nhiên có đối chứng truyền thống gặp khó khăn về tính khả thi hoặc đạo đức.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has published a new guideline on the use of real-world data (RWD) to form external control arms in clinical trials. This guideline is part of a broader series by MHRA aimed at modernising regulation and bringing effective medicines to patients sooner. It is designed to support regulatory decisions when traditional randomized controlled trials are infeasible or unethical.",
+   "details_vi": [
+    "MHRA đã công bố hướng dẫn mới về việc sử dụng dữ liệu thực tế để hình thành các nhóm đối chứng ngoại lai nhằm hỗ trợ các quyết định quản lý đối với thuốc mới.",
+    "Mặc dù các thử nghiệm có đối chứng ngẫu nhiên (RCT) đầy đủ lực mẫu vẫn được ưu tiên sử dụng khi có thể, hướng dẫn giải thích cách dùng RWD làm nhóm đối chứng ngoại lai trong trường hợp RCT truyền thống không khả thi hoặc không phù hợp về mặt đạo đức.",
+    "Hướng dẫn nêu rõ phương án ưu tiên là thử nghiệm ngẫu nhiên có nhóm đối chứng nội bộ được bổ sung bằng nhóm đối chứng ngoại lai, thay vì chỉ sử dụng thiết kế đơn nhánh với một nhóm đối chứng ngoại lai duy nhất.",
+    "Giao thức nghiên cứu (protocol) phải đạt tiêu chuẩn, phong cách và mức độ chi tiết tương đương với một thử nghiệm ngẫu nhiên có đối chứng truyền thống.",
+    "Protocol bắt buộc phải cung cấp sự biện minh vững chắc cho việc lựa chọn nguồn dữ liệu và các phương pháp xây dựng nhóm đối chứng ngoại lai.",
+    "Các nguồn sai lệch tiềm ẩn (potential sources of bias) phải được nhận diện và thảo luận trong protocol, kèm theo chi tiết về cách thức khám phá và xử lý các sai lệch này.",
+    "Để giảm thiểu sai lệch khi so sánh các nhóm, nhóm đối chứng ngoại lai cần phải tương đồng tối đa với nhóm thử nghiệm, bao gồm đặc điểm bệnh nhân, thông tin thu thập và thời điểm đánh giá."
+   ],
+   "details_en": [
+    "The MHRA has published a new guideline on using real-world data to form external control arms in clinical trials intended to support regulatory decisions for new medicines.",
+    "While fully powered randomized controlled trials (RCTs) should be used where possible, the guideline explains how RWD can serve as an external control where a traditional RCT is infeasible or unethical.",
+    "The guideline indicates a preference for a randomized trial with an internal control arm augmented with external controls, rather than a single-arm trial relying solely on an external control.",
+    "The trial protocol must adhere to the same standard, style, and level of detail expected for a traditional randomized controlled trial.",
+    "Protocols must provide robust justification for the selection of included data sources and the methodologies used to construct the external control arm.",
+    "Potential sources of bias must be identified and discussed within the protocol, along with specific details on how these biases will be explored and addressed.",
+    "To minimize bias during group comparisons, the external control arm should mirror the trial group as closely as possible, including patient characteristics, collected information, and the timing of assessments."
+   ],
+   "affected_vi": "Các nhà phát triển dược phẩm, nhà tài trợ thử nghiệm lâm sàng và các nhà nghiên cứu đang chuẩn bị hồ sơ nộp lên MHRA cho các loại thuốc mới.",
+   "affected_en": "Pharmaceutical developers, clinical trial sponsors, and researchers preparing submissions to the MHRA for new medicines.",
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "event_vi": "MHRA chính thức công bố hướng dẫn mới về việc sử dụng RWD làm nhóm đối chứng ngoại lai trong thử nghiệm lâm sàng.",
+     "event_en": "The MHRA officially published the new guideline on the use of RWD as external control arms in clinical trials."
+    }
+   ],
+   "implications_vi": [
+    "Các nhà phát triển dược phẩm có thể cân nhắc áp dụng hướng dẫn này khi thiết kế thử nghiệm lâm sàng cho các trường hợp khó thực hiện RCT truyền thống.",
+    "Cần đảm bảo protocol thử nghiệm lâm sàng sử dụng RWD đạt mức độ chi tiết và tiêu chuẩn cao, giải trình rõ ràng về nguồn dữ liệu và kiểm soát sai lệch.",
+    "Theo dõi sát các tài liệu hướng dẫn tiếp theo trong chuỗi chuyên đề về RWD của MHRA để cập nhật các yêu cầu quản lý mới nhất."
+   ],
+   "implications_en": [
+    "Drug developers may consider applying this guideline when designing clinical trials where traditional RCTs are challenging to conduct.",
+    "It is essential to ensure that clinical trial protocols utilizing RWD meet high standards of detail, with clear justifications for data sources and rigorous bias management.",
+    "Closely monitor subsequent guidance documents in the MHRA's RWD series to stay updated on evolving regulatory requirements."
+   ],
+   "source_excerpt": "Press release New MHRA guideline on use of real world data external control arms in clinical trials MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions. From: Medicines and Healthcare products Regulatory Agency Published: 8 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) has today published a new guideline on the use of real-world data to form external control arms in clinical trials intended to support regulatory decisions. This new MHRA guideline is part of a wider series on the use of real-world data to support regulatory decisions. Professor Jacob George, Chief Medical and Scientific Officer said: “We are modernising regulation to bring effective medicines to patients sooner. Today’s guideline will help developers design clinical trials that use real-world data as an external control to provide evidence on the safety and efficacy of new medicines. Appropriate use of real world data could make clinical studies more efficient and provide evidence that better reflects patients in clinical practice.” The MHRA maintains that a fully powered randomised controlled trial should be used where possible. However, the new guideline explains how real-world data can be used as an external control where a traditional randomised controlled trial may be infeasible or unethical. Today’s guideline includes the following points: A randomised trial with an internal control arm which is augmented with external controls is preferred to a single-arm trial with only an external control. The protocol for the trial should be of the same standard, style and level of detail as would be expected for a traditional randomised controlled trial. It must provide robust justification for the selection of the data sources included and the methods for constructing the external control arm. Potential sources of bias should be identified and discussed in the protocol along with details of how these will be explored and addressed. To minimise bias when comparing groups, the external control arm should be as similar as possible to the trial group, including patient characteristics, the information collected and the timing of assessments. Notes to editors The Medicines and Healthcare products Regulatory Agency (MHRA) is responsible for regulating all medicines and medical devices in the UK by ensuring they work and are acceptably safe. All our work is underpinned by robust …"
+  }
  },
  {
   "id": "855f248e3fc2",
@@ -22641,7 +23320,63 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "7dba0686242a",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã phát triển một chuỗi hướng dẫn dành cho các nhà tài trợ dự định sử dụng dữ liệu thế giới thực (RWD) trong nghiên cứu lâm sàng để hỗ trợ các quyết định quản lý. Hoạt động này nằm trong chiến lược rộng hơn của MHRA về việc ứng dụng RWD và bằng chứng thế giới thực (RWE) trong quá trình ra quyết định quản lý theo Chiến lược dữ liệu MHRA 2024 - 2027 và Chiến lược MHRA đến năm 2030.",
+   "background_en": "The Medicines and Healthcare products Regulatory Agency (MHRA) has developed a series of guidance for sponsors planning to use real-world data (RWD) in clinical studies to support regulatory decisions. This supports the MHRA’s wider work on the use of RWD and real-world evidence (RWE) in regulatory decision making, including work set out in the MHRA Data Strategy 2024 to 2027 and MHRA Strategy to 2030.",
+   "details_vi": [
+    "Chuỗi hướng dẫn của MHRA cung cấp các điểm cần cân nhắc khi lập kế hoạch nghiên cứu lâm sàng sử dụng RWD, bao gồm việc đánh giá chất lượng và tính phù hợp của nguồn RWD cho mục đích dự định.",
+    "Hướng dẫn cốt lõi bao gồm các điểm cần xem xét khi lập kế hoạch thử nghiệm ngẫu nhiên có đối chứng (RCT) tiềm năng sử dụng nguồn RWD để hỗ trợ quyết định quản lý, bao gồm cả ủy quyền thử nghiệm lâm sàng và thiết kế thử nghiệm về lựa chọn tiêu chí chính và yêu cầu dữ liệu an toàn.",
+    "MHRA cũng ban hành hướng dẫn cụ thể về việc sử dụng nhánh đối chứng ngoài (external control arms - ECA) dựa trên RWD, cung cấp các nguyên tắc chính và điểm cần cân nhắc khi lập kế hoạch thử nghiệm lâm sàng có bao gồm ECA.",
+    "Các thử nghiệm ngẫu nhiên có đối chứng vẫn là phương pháp ưu tiên khi khả thi, trong khi các nhóm đối chứng ngoài được xem xét trên cơ sở từng trường hợp cụ thể tùy thuộc vào hoàn cảnh nghiên cứu, chất lượng và tính phù hợp của dữ liệu có sẵn, và khả năng giải quyết sai lệch tiềm ẩn.",
+    "Phạm vi áp dụng của chuỗi hướng dẫn này bao gồm các nghiên cứu bất kể vị trí địa lý, hỗ trợ cho việc nộp hồ sơ xin phê duyệt quản lý.",
+    "Vào tháng 12 năm 2026, MHRA đã cập nhật trang hướng dẫn, chính thức xuất bản hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và tích hợp các tài liệu tham khảo đến Trung tâm Kiến thức và Hướng dẫn RWE cũng như Chiến lược MHRA đến năm 2030."
+   ],
+   "details_en": [
+    "The MHRA guidance series provides points to consider when planning clinical studies using RWD, including the evaluation of the quality and suitability of RWD sources for their intended use.",
+    "Core guidance covers points to consider when planning a prospective randomised controlled trial (RCT) using RWD sources intended to support a regulatory decision, addressing clinical trial authorisation, clinical trial design, choice of endpoints, and safety data requirements.",
+    "The MHRA also issued specific guidance on the use of external control arms (ECA) based on RWD, outlining key principles and points to consider for clinical trial sponsors planning trials that include an RWD ECA.",
+    "Randomised controlled trials remain the preferred approach where feasible, while external controls are considered on a case-by-case basis depending on study circumstances, data quality and suitability, and the ability to address potential bias.",
+    "The guidance series applies to studies regardless of geographical location, intended to support regulatory submissions.",
+    "In December 2026, the MHRA updated its guidance page, officially publishing the guideline on RWD-based external control arms and adding references to the Real-World Evidence Knowledge and Guidance Hub and the MHRA Strategy to 2030."
+   ],
+   "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng, doanh nghiệp dược phẩm tiến hành nghiên cứu lâm sàng có sử dụng RWD và RWE, hoặc nộp hồ sơ đăng ký thuốc tham chiếu tiêu chuẩn của MHRA.",
+   "affected_en": "Clinical trial sponsors and pharmaceutical companies conducting clinical studies utilising RWD and RWE, or submitting regulatory applications referencing MHRA standards.",
+   "timeline": [
+    {
+     "date": "2021-12-16",
+     "event_vi": "MHRA công bố lần đầu chuỗi hướng dẫn về việc sử dụng RWD trong nghiên cứu lâm sàng.",
+     "event_en": "First publication of the MHRA guidance on the use of real-world data in clinical studies."
+    },
+    {
+     "date": "2025-05-20",
+     "event_vi": "MHRA công bố dự thảo hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và tiến hành tham vấn ý kiến.",
+     "event_en": "Information published about the draft guideline on the use of External Control Arms Based on Real-World Data and related consultation."
+    },
+    {
+     "date": "2025-07-17",
+     "event_vi": "Cập nhật đóng cửa giai đoạn tham vấn ý kiến đối với dự thảo hướng dẫn ECA.",
+     "event_en": "Updated to reflect closing of consultation period for the draft ECA guideline."
+    },
+    {
+     "date": "2026-12-08",
+     "event_vi": "MHRA xuất bản chính thức hướng dẫn về việc sử dụng nhánh đối chứng ngoài dựa trên RWD và cập nhật các liên kết đến Trung tâm Kiến thức RWE.",
+     "event_en": "Publication of the MHRA guideline on the use of external control arms based on real-world data and inclusion of references to the RWE Knowledge Hub."
+    }
+   ],
+   "implications_vi": [
+    "Các nhóm đăng ký thuốc và nghiên cứu lâm sàng cần theo dõi sát sao các tiêu chuẩn mới của MHRA khi thiết kế nghiên cứu có sử dụng RWD hoặc nhánh đối chứng ngoài (ECA).",
+    "Cần lưu ý cách tiếp cận đánh giá chất lượng nguồn dữ liệu thế giới thực và tính sẵn sàng giải quyết sai lệch dữ liệu theo đúng nguyên tắc mà MHRA đề ra.",
+    "Tham khảo các tài liệu từ Trung tâm Kiến thức và Hướng dẫn RWE của MHRA để áp dụng chuẩn hóa vào hồ sơ nộp lên cơ quan quản lý."
+   ],
+   "implications_en": [
+    "Regulatory affairs and clinical research teams should closely monitor MHRA's new standards when designing clinical studies utilizing RWD or external control arms (ECA).",
+    "Attention should be paid to the approach of assessing RWD source quality and addressing potential data biases according to MHRA's principles.",
+    "Reference materials from the MHRA Real-World Evidence Knowledge and Guidance Hub should be utilized to standardize submissions to regulatory authorities."
+   ],
+   "source_excerpt": "Guidance MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions Points to consider when using real-world data in clinical studies From: Medicines and Healthcare products Regulatory Agency Published: 16 December 2021 Last updated: 8 December 2026 — See all updates Documents MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions HTML MHRA guideline on randomised controlled trials using real-world data to support regulatory decisions HTML MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions HTML Details Overview The MHRA has developed a series of guidance for sponsors planning to use real-world data (RWD) in clinical studies to support regulatory decisions. The guidance provides points to consider when planning these studies, including the quality and suitability of RWD for its intended use. The series also provides guidance on using RWD in randomised controlled trials and as an external control arm. The guidance applies to studies regardless of geographical location. The guidance series supports the MHRA’s wider work on the use of RWD and real-world evidence (RWE) in regulatory decision making, including work set out in the MHRA Data Strategy 2024 to 2027 and MHRA Strategy to 2030. Further MHRA resources on RWD and RWE can be found in the MHRA RWE Knowledge and Guidance Hub . Published guidance MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions This provides an introduction to the MHRA’s RWD guideline series, and points to consider when evaluating whether a RWD source is of sufficient quality for the intended use. MHRA guideline on randomised controlled trials using real-world data to support regulatory decisions This provides points to consider when planning a prospective randomised trial using RWD sources with the intention of using the trial to support a regulatory decision. The guideline covers clinical trial authorisation (if applying for approval to run such a trial wholly or in part in the UK), and clinical trial design including choice of endpoints and safety data requirements. MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions This provides clinical trial sponsors with points to consider and key principles when planning a clinical trial that will include a RWD external control arm (ECA), with the intention of …"
+  }
  },
  {
   "id": "0109543f532c",
@@ -22766,7 +23501,38 @@
   "relevant": true,
   "cluster_id": "dbd0c648b458",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã công bố hướng dẫn giải thích lộ trình thực thi theo từng giai đoạn đối với luật cải cách dược phẩm mới. Việc này nhằm làm rõ các khía cạnh pháp lý khác nhau của bộ luật mới cho các bên liên quan trong ngành dược phẩm.",
+   "background_en": "The European Medicines Agency (EMA) released guidance explaining the phased implementation timeline for the new pharmaceutical legislation. This aims to clarify various aspects of the new law for stakeholders in the pharmaceutical industry.",
+   "details_vi": [
+    "EMA đã phát hành hướng dẫn vào ngày 8 tháng 12 năm 2026, trình bày chi tiết về quá trình thực thi theo từng giai đoạn của đạo luật cải cách dược phẩm mới.",
+    "Tài liệu hướng dẫn giúp làm rõ nhiều khía cạnh khác nhau của bộ luật mới đối với các hoạt động quản lý dược phẩm tại Liên minh Châu Âu."
+   ],
+   "details_en": [
+    "The EMA released guidance on 8 December 2026 detailing the phased implementation process of the new pharmaceutical reform legislation.",
+    "The guidance document clarifies various aspects of the new law regarding pharmaceutical regulatory activities within the European Union."
+   ],
+   "affected_vi": "Các doanh nghiệp dược phẩm, nhà phát triển sản phẩm và cơ quan quản lý hoạt động tại thị trường Liên minh Châu Âu chịu tác động trực tiếp từ lộ trình cải cách này.",
+   "affected_en": "Pharmaceutical companies, product developers, and regulatory bodies operating within the European Union market are directly affected by this reform timeline.",
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "event_vi": "EMA phát hành hướng dẫn về lộ trình thực thi luật cải cách dược phẩm mới.",
+     "event_en": "EMA released guidance on the timeline for implementing the new pharmaceutical reform legislation."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp có sản phẩm lưu hành hoặc đang nộp hồ sơ tại EU cần theo dõi sát sao lộ trình thực thi từng giai đoạn của EMA.",
+    "Cần rà soát các chiến lược phát triển và đăng ký thuốc để đảm bảo tuân thủ các quy định mới từ đạo luật cải cách dược phẩm."
+   ],
+   "implications_en": [
+    "Companies with products marketed or under review in the EU should closely monitor EMA's phased implementation timeline.",
+    "Regulatory strategies and drug submissions should be reviewed to ensure compliance with the new pharmaceutical reform legislation."
+   ],
+   "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+  }
  },
  {
   "id": "b4a648b11a4b",
@@ -23129,7 +23895,62 @@
    "Distributed in the US by US distribution partner Glenmark Pharmaceuticals Inc."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Gland Pharma Ltd. thực hiện thu hồi tự nguyện 2 lô sản phẩm Phytonadione Injectable Emulsion USP 10 mg/mL tại thị trường Mỹ do phản ánh ống tiêm thủy tinh khó bẻ, gây vỡ mảnh và thương tích cho người sử dụng. Sự việc này làm dấy lên quan ngại về chất lượng bao bì sơ cấp và an toàn cho nhân viên y tế khi thao tác.",
+   "background_en": "Gland Pharma Ltd. is voluntarily recalling two batches of Phytonadione Injectable Emulsion USP 10 mg/mL in the US market due to reports of difficulty breaking open glass ampuls, causing glass shattering and user injuries. This event raises concerns regarding primary packaging quality and healthcare personnel safety during handling.",
+   "details_vi": [
+    "Công ty Gland Pharma Ltd. (Ấn Độ) tiến hành thu hồi tự nguyện ở mức độ người sử dụng/bệnh viện đối với 2 lô sản phẩm Phytonadione Injectable Emulsion, USP 10 mg/mL, dạng ống đơn liều 1 mL.",
+    "Sản phẩm được phân phối tại Mỹ thông qua đối tác Glenmark Pharmaceuticals Inc., USA bắt đầu từ ngày 20 tháng 02 năm 2026.",
+    "Nguyên nhân thu hồi xuất phát từ các phản hồi của khách hàng về việc ống ampul khó bẻ, dẫn đến hiện tượng vỡ hoặc nứt mảnh thủy tinh khi mở, gây nguy cơ thương tích.",
+    "Tính đến thời điểm thông báo, công ty đã ghi nhận 16 khiếu nại từ nhân viên y tế liên quan đến khó khăn khi bẻ ống, trong đó có 5 trường hợp ghi nhận vết cắt hoặc rách da cho nhân viên y tế.",
+    "Các lô bị thu hồi bao gồm số lô G2710017 và G2710018, có cùng hạn sử dụng đến tháng 11 năm 2027, mang số NDC 68462-758-25 (hộp ngoài), 68462-758-05 (khay) và 68462-758-01 (ống ampul).",
+    "Phytonadione Injectable Emulsion là thuốc được chỉ định điều trị các rối loạn đông máu do thiếu hụt Vitamin K hoặc ảnh hưởng đến hoạt động của Vitamin K, cũng như phòng ngừa và điều trị bệnh xuất huyết ở trẻ sơ sinh.",
+    "Glenmark Pharmaceuticals đang thông báo bằng văn bản cho các khách hàng nhà thuốc, nhà bán buôn và bán lẻ, đồng thời sắp xếp việc trả lại sản phẩm thu hồi thông qua Inmar Rx Solutions."
+   ],
+   "details_en": [
+    "Gland Pharma Ltd. (India) is voluntarily recalling two batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose 1 mL ampuls to the user/hospital level.",
+    "The product was distributed in the United States by its distribution partner, Glenmark Pharmaceuticals Inc., USA, beginning on February 20, 2026.",
+    "The recall is due to customer complaints regarding difficulty breaking open the ampuls, resulting in glass shattering and potential injuries when opening.",
+    "The company has received sixteen complaints from healthcare providers reporting difficulty snapping the ampul open, including five reports of cuts or lacerations to healthcare personnel.",
+    "The recalled lots include batch numbers G2710017 and G2710018, with an expiration date of November 2027, and NDC numbers 68462-758-25 (outer carton), 68462-758-05 (tray), and 68462-758-01 (ampul).",
+    "Phytonadione Injectable Emulsion is indicated for coagulation disorders caused by Vitamin K deficiency or interference, and for the prevention and treatment of hemorrhagic disease of the newborn.",
+    "Glenmark Pharmaceuticals is notifying pharmacy, wholesale, and retail customers via written letters and arranging for the return of the recalled product through Inmar Rx Solutions."
+   ],
+   "affected_vi": "Các cơ sở y tế, nhà phân phối, nhà thuốc, bệnh nhân và nhân viên y tế tại Mỹ sử dụng hoặc phân phối sản phẩm Phytonadione Injectable Emulsion, USP 10 mg/mL thuộc hai lô G2710017 và G2710018.",
+   "affected_en": "Healthcare facilities, distributors, pharmacies, patients, and healthcare personnel in the US utilizing or distributing the recalled batches G2710017 and G2710018 of Phytonadione Injectable Emulsion, USP 10 mg/mL.",
+   "timeline": [
+    {
+     "date": "2026-02-20",
+     "event_vi": "Bắt đầu phân phối các lô sản phẩm thu hồi tại thị trường Hoa Kỳ.",
+     "event_en": "Distribution of the recalled product lots began in the United States."
+    },
+    {
+     "date": "2026-12-07",
+     "event_vi": "Công ty Gland Pharma Ltd. chính thức ban hành thông báo thu hồi.",
+     "event_en": "Gland Pharma Ltd. officially issued the company announcement for the recall."
+    },
+    {
+     "date": "2026-12-08",
+     "event_vi": "FDA công bố thông báo thu hồi trên hệ thống MedWatch.",
+     "event_en": "FDA published the recall notice on the MedWatch system."
+    }
+   ],
+   "implications_vi": [
+    "Cần rà soát các sản phẩm thuốc tiêm đóng ống thủy tinh (ampul) tại đơn vị để kiểm tra thiết kế vạch bẻ (score-line) và chất lượng bao bì sơ cấp nhằm tránh lỗi tương tự.",
+    "Theo dõi chặt chẽ các cảnh báo an toàn từ cơ quan quản lý quốc tế (FDA, EMA) liên quan đến lỗi bao bì có thể gây thương tích trực tiếp cho nhân viên y tế.",
+    "Lưu ý đánh giá kỹ yếu tố độ bền cơ học và tính dễ thao tác của bao bì ống tiêm trong quá trình nộp hồ sơ đăng ký thuốc (CMC).",
+    "Cập nhật thông tin thu hồi để thông báo kịp thời cho các bên liên quan nếu sản phẩm có lưu hành tương tự tại thị trường trong nước."
+   ],
+   "implications_en": [
+    "Review injectable products packaged in glass ampuls within portfolio to inspect score-line designs and primary packaging quality to prevent similar defects.",
+    "Closely monitor safety alerts from international regulatory agencies (FDA, EMA) regarding packaging defects that may cause direct injuries to medical personnel.",
+    "Pay attention to thoroughly evaluating mechanical strength and user-handling aspects of ampul packaging during CMC dossier preparation for drug registration.",
+    "Update recall information to promptly notify relevant stakeholders if similar products are distributed locally."
+   ],
+   "source_excerpt": "Summary Company Announcement Date: December 07, 2026 FDA Publish Date: December 08, 2026 Product Type: Drugs Reason for Announcement: Recall Reason Description Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury. Company Name: Gland Pharma Ltd. Brand Name: Brand Name(s) Glenmark Product Description: Product Description Phytonadione Injectable Emulsion, USP 10mg/mL Company Announcement Gland Pharma Ltd., India, is voluntarily recalling two (2) batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose ampul, 1 mL, to the user/hospital level. Gland’s U.S. distribution partner, Glenmark Pharmaceuticals Inc., USA, has received customer complaints regarding difficulty breaking open the Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose 1 mL ampuls, resulting in reported instances of glass shattering and user injury. Risk Statement: If an ampul breaks or shatters during opening, there is a reasonable probability that cuts or lacerations may occur, which may require prompt medical intervention to prevent injury or permanent impairment of hand or finger function. Gland Pharma Ltd., through its U.S. distribution partner, has received sixteen (16) complaints from healthcare providers, who have reported difficulty snapping the ampul open, including instances in which the ampul broke or shattered. Of those sixteen (16) complaints, five (5) included reports of cuts or lacerations to healthcare personnel. Phytonadione Injectable Emulsion, USP is indicated for coagulation disorders caused by low levels of clotting factors (II, VII, IX, and X) due to Vitamin K deficiency or interference with Vitamin K activity. This includes coagulation disorders resulting from anticoagulant medications (such as coumarin or indanedione derivatives), antibacterial therapy, other drugs that interfere with Vitamin K metabolism (e.g., salicylates), and conditions that limit Vitamin K absorption or synthesis. It is also indicated for the prevention and treatment of hemorrhagic disease of the newborn. Phytonadione Injectable Emulsion, USP, 10 mg/mL, is packaged in a single dose ampul with a 1mL fill in a 1 mL ampul, 5 ampuls per tray, and 5 trays per outer carton. See table for NDC numbers, batch number and expiration date. The recalled product can also be identified through the labels attached below. The recall includes the lot numbers and expiration dates listed below: Sr. No. Product NDC # …"
+  }
  },
  {
   "id": "4d7ff343563e",
@@ -23162,7 +23983,59 @@
    "Adopts and incorporates by reference standards from the International Electrotechnical Commission (IEC)."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tiêu chuẩn hiệu suất sản phẩm điện tử đối với các sản phẩm đèn tắm nắng và đèn cực tím (UV) sử dụng trong các sản phẩm này đã không được sửa đổi cơ bản từ năm 1985. FDA ban hành quy tắc cuối cùng này nhằm cải thiện an toàn người tiêu dùng, hiện đại hóa các yêu cầu kỹ thuật cho phù hợp với khoa học hiện đại, áp dụng và kết hợp bằng cách viện dẫn các tiêu chuẩn từ Ủy ban Kỹ thuật Điện Quốc tế (IEC).",
+   "background_en": "The electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products was last substantively amended in 1985. FDA is issuing this final rule to improve consumer safety, modernize technical requirements to reflect current science, and adopt and incorporate by reference standards from the International Electrotechnical Commission (IEC).",
+   "details_vi": [
+    "FDA sửa đổi tiêu chuẩn hiệu suất sản phẩm điện tử đối với các sản phẩm đèn tắm nắng (sunlamp products) và đèn UV dùng trong các sản phẩm này nhằm phản ánh kiến thức khoa học hiện tại và hài hòa với các tiêu chuẩn quốc tế của IEC.",
+    "Quy định yêu cầu các nhà sản xuất đèn UV và kính bảo vệ phải tuân thủ các nghĩa vụ bổ sung về lập báo cáo (báo cáo sản phẩm, báo cáo bổ sung, báo cáo thường niên) và duy trì hồ sơ thử nghiệm, hồ sơ phân phối.",
+    "Cập nhật định nghĩa, bao gồm việc thêm thuật ngữ 'protective goggles' vào định nghĩa 'protective eyewear', bổ sung định nghĩa 'luminous transmittance', và làm rõ phạm vi áp dụng đối với giường và buồng tắm nắng cũng như các sản phẩm để bàn.",
+    "Thiết lập giới hạn tuyệt đối đối với bức xạ UVC thay vì giới hạn tỷ lệ giữa UVC và UVB, với ngưỡng giới hạn UVC là 0,03 W/m2 ở khoảng cách phơi sáng khuyến nghị ngắn nhất và dải bước sóng UVC được xác định từ 200 đến 280 nm.",
+    "Kết hợp bằng cách viện dẫn các tiêu chuẩn IEC 60335-2-27 (Edition 7.0, 2024-01 cùng Corrigendum 1 năm 2025) và IEC 61228 (Edition 3.0, 2020-11).",
+    "Giới hạn khoảng thời gian hẹn giờ tối đa không vượt quá liều lượng có hiệu quả sinh học (erythemal-effective) là 500 joules trên mét vuông (J/m2) và thời gian tối đa không bao giờ vượt quá 35 phút.",
+    "Yêu cầu điều khiển dừng thủ công (quick-stop control) phải dễ dàng tiếp cận và dễ dàng nhận biết đối với người sử dụng.",
+    "Sửa đổi ngôn ngữ, định dạng và vị trí của nhãn cảnh báo trên tất cả các sản phẩm đèn tắm nắng để thân thiện hơn với người dùng, đồng thời yêu cầu cảnh báo rõ ràng rằng các cá nhân thuộc Loại da I không bao giờ được sử dụng sản phẩm này."
+   ],
+   "details_en": [
+    "FDA is amending the electronic product performance standard for sunlamp products and UV lamps intended for use in sunlamp products to reflect current scientific knowledge and harmonize more closely with IEC international standards.",
+    "The regulation requires manufacturers of UV lamps and protective eyewear to fulfill additional reporting obligations (including product reports, supplemental reports, and annual reports) and maintain test and distribution records.",
+    "Definitions are updated, including adding 'protective goggles' to 'protective eyewear', defining 'luminous transmittance', and clarifying that sunlamp products include tanning beds, booths, and tabletop devices.",
+    "An absolute UVC limit replaces the previous UVC-to-UVB ratio limit, setting the UVC irradiance limit at 0.03 W/m2 at the shortest recommended exposure distance with a wavelength range of 200 to 280 nm.",
+    "Incorporates by reference standards IEC 60335-2-27 (Edition 7.0, 2024-01 with Corrigendum 1 of 2025) and IEC 61228 (Edition 3.0, 2020-11).",
+    "Limits the maximum timer interval so that it does not exceed an erythemal-effective dose of 500 joules per square meter (J/m2), with a hard cap of 35 minutes.",
+    "Requires a manual quick-stop control that is easily accessible and readily identifiable to the user.",
+    "Modifies the language, formatting, and placement of warning labels on all sunlamp products, including a mandatory warning stating that Skin Type I individuals should never use sunlamp products."
+   ],
+   "affected_vi": "Các nhà sản xuất sản phẩm đèn tắm nắng, nhà sản xuất đèn UV dùng trong đèn tắm nắng, nhà sản xuất kính bảo vệ mắt, và các cơ sở kinh doanh dịch vụ tắm nắng trong nhà.",
+   "affected_en": "Manufacturers of sunlamp products, manufacturers of UV lamps intended for use in sunlamp products, manufacturers of protective eyewear, and indoor tanning facility operators.",
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "event_vi": "Quy tắc cuối cùng (Final rule) được ban hành và công bố trên Công báo Liên bang Mỹ (Federal Register).",
+     "event_en": "Final rule issued and published in the Federal Register."
+    },
+    {
+     "date": "2027-12-08",
+     "event_vi": "Ngày có hiệu lực chính thức của quy tắc cuối cùng và việc phê duyệt tích hợp bằng cách viện dẫn tài liệu.",
+     "event_en": "Effective date of the final rule and the incorporation by reference of certain materials."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất hoặc xuất khẩu đèn UV và kính bảo vệ sang thị trường Mỹ cần rà soát lại các yêu cầu thử nghiệm, hồ sơ báo cáo kỹ thuật và nghĩa vụ nộp báo cáo định kỳ theo quy định mới.",
+    "Cần cập nhật các tiêu chuẩn kỹ thuật chiếu xạ, giới hạn UVC (200-280 nm, tối đa 0,03 W/m2) và các tiêu chuẩn IEC được viện dẫn (IEC 60335-2-27 Ed. 7.0 và IEC 61228 Ed. 3.0) trong quá trình thiết kế và kiểm nghiệm chất lượng sản phẩm.",
+    "Kiểm tra lại hệ thống nhãn mác, cảnh báo rủi ro trên sản phẩm, tài liệu hướng dẫn sử dụng và thông tin catalog/trang web thương mại điện tử để đảm bảo tuân thủ đúng nội dung cảnh báo mới của FDA.",
+    "Đảm bảo các sản phẩm đèn tắm nắng được trang bị nút dừng khẩn cấp (quick-stop control) đáp ứng tiêu chuẩn dễ tiếp cận và dễ nhận biết về mặt thị giác lẫn xúc giác."
+   ],
+   "implications_en": [
+    "Companies manufacturing or exporting UV lamps and protective eyewear to the US market must review testing requirements, technical reporting dossiers, and recurring reporting obligations under the new regulations.",
+    "Technical specifications for irradiance, the UVC limit (200-280 nm, max 0.03 W/m2), and the incorporated IEC standards (IEC 60335-2-27 Ed. 7.0 and IEC 61228 Ed. 3.0) must be updated in product design and quality testing protocols.",
+    "Product labeling, risk warnings, user manuals, and commercial catalog/webpage contents must be verified to ensure full compliance with FDA's updated warning requirements.",
+    "Ensure sunlamp products are equipped with an easily accessible and visually/tactilely identifiable quick-stop control."
+   ],
+   "source_excerpt": "80080 Federal Register / Vol. 91, No. 234 / Tuesday, December 8, 2026 / Rules and Regulations Order Formulation and Enforcement Division, STOP 0231-Room 2530, 1400 Independence Ave SW, Washington, DC 20250; email: Erin.Taylor@usda.gov; telephone: 202–720–7311. SUPPLEMENTARY INFORMATION: This direct final rule will remove part 1135, ‘‘Milk in the Western Marketing Area,’’ (Western Order) from title 7 of the CFR. The Western Order was established on September 1, 1999, as part of Federal milk marketing order reform (Order Reform) (64 FR 47898). On August 18, 2003, a proposed rule was published in the Federal Register, titled ‘‘Milk in the Pacific Northwest and Western Marketing Areas; Tentative Decision on Proposed Amendments and Opportunity to File Written Exceptions to Tentative Marketing Agreement and to Order’’ (68 FR 49375). Following publication of the proposed rule, USDA held a producer referendum to approve the tentatively adopted amendments, as mandated by the Agricultural Marketing Agreement Act of 1937 (AMAA) the statute providing for milk marketing orders. The producer referendum in the Western Order did not obtain the necessary two-thirds percent for adopting an amended order. On January 13, 2004, USDA issued a proposed termination of the order with an opportunity to submit comments (69 FR 1957). On February 24, 2004, following review of the comments, USDA published a final rule declaring the Western Order would be terminated effective April 1, 2004 (69 FR 8327). Section 553(b)(3)(B) of the Administrative Procedure Act (APA) (5 U.S.C. 551 et seq.) authorizes agencies to dispense with prior notice and comment for rules when the agency for ‘‘good cause’’ finds that those procedures are ‘‘impracticable, unnecessary, or contrary to the public interest.’’ Under this section, an agency, upon finding good cause, may issue a final rule without first publishing a proposed rule. Removing the Western Order regulation will provide transparency and may reduce confusion for producers, handlers, and other stakeholders. Further, because of the 2004 termination of the Western Order and its lack of effect for the last 22 years, AMS views this action as noncontroversial and anticipates no adverse public comment. This rule will become effective, as published in this document, February 8, 2027 without further action, unless adverse comments are received on or before January 7, 2027. Adverse comments are considered to be those comments that suggest the rule should …"
+  }
  },
  {
   "id": "16ff8bc24865",
@@ -24144,7 +25017,72 @@
    "Certain provisions apply from December 23, 2026, including regulatory sandboxes and incentives for antimicrobial resistance."
   ],
   "deadline": "2026-12-23",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "EMA chào mừng việc công bố Bộ luật Dược phẩm mới của EU (NPL) trên Công báo Liên minh Châu Âu, đánh dấu cuộc cải cách khung pháp lý dược phẩm lớn nhất trong hơn hai thập kỷ. Văn bản này bao gồm Quy định (EU) 2026/2648 và Chỉ thị (EU) 2026/2649 nhằm hiện đại hóa quy trình phát triển, cấp phép và cung ứng thuốc, đồng thời hỗ trợ đổi mới sáng tạo, cải thiện khả năng tiếp cận thuốc và tăng cường an ninh nguồn cung.",
+   "background_en": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL) in the Official Journal of the European Union, concluding the legislative process of the most significant reform of the European medicines regulatory framework in over two decades. The legislation comprises Regulation (EU) 2026/2648 and Directive (EU) 2026/2649, designed to modernize how medicines are developed, authorized, and made available while supporting innovation, improving access, and enhancing supply security.",
+   "details_vi": [
+    "Bộ luật Dược phẩm mới của EU chính thức được công bố với các văn bản pháp lý gồm Quy định (EU) 2026/2648 và Chỉ thị (EU) 2026/2649.",
+    "Thời gian đánh giá khoa học cho các loại thuốc mới sẽ được rút ngắn từ 210 ngày xuống còn 180 ngày.",
+    "Cấu trúc ủy ban khoa học về thuốc dùng cho người của EMA sẽ được tinh giản từ 5 ủy ban xuống còn 2 ủy ban chính: Ủy ban về các sản phẩm thuốc dùng cho người (CHMP) và Ủy ban Đánh giá Nguy cơ Cảnh giác Dược (PRAC).",
+    "Luật mới thiết lập khung pháp lý cho 'regulatory sandboxes' (hộp cát quản lý) nhằm cho phép các nhà phát triển thử nghiệm các giải pháp đổi mới sáng tạo cho thuốc trong môi trường có kiểm soát dưới sự giám sát của cơ quan quản lý.",
+    "Giới thiệu cơ chế ưu đãi mới nhằm giải quyết tình trạng kháng thuốc kháng sinh (AMR), bao gồm chứng từ độc quyền dữ liệu có thể chuyển nhượng (transferable data exclusivity voucher) dành cho các loại thuốc kháng sinh ưu tiên.",
+    "Tăng cường các công cụ phòng ngừa và quản lý tình trạng thiếu hụt thuốc, bao gồm yêu cầu báo cáo sớm hơn cho doanh nghiệp, đánh giá tính dễ bị tổn thương của chuỗi cung ứng thuốc thiết yếu và kế hoạch phòng ngừa thiếu hụt bắt buộc đối với thuốc kê đơn.",
+    "Một số quy định cụ thể sẽ có hiệu lực thi hành ngay từ ngày 23/12/2026, trong khi toàn bộ đạo luật sẽ chính thức được áp dụng đầy đủ từ tháng 12/2028."
+   ],
+   "details_en": [
+    "The new EU pharmaceutical legislation has been officially published, comprising Regulation (EU) 2026/2648 and Directive (EU) 2026/2649.",
+    "The scientific assessment timeline for new medicines will be reduced from 210 days to 180 days.",
+    "EMA's scientific committee structure for human medicines will be streamlined from five committees down to two: the Committee for Human Medicinal Products (CHMP) and the Pharmacovigilance Risk Assessment Committee (PRAC).",
+    "A regulatory sandboxes framework is established to help developers test innovative solutions for medicines in a controlled environment under regulatory supervision.",
+    "New incentives to address antimicrobial resistance (AMR) are introduced, including a global novelty: a transferable data exclusivity voucher for priority antimicrobial medicines.",
+    "Stronger tools to prevent and manage medicine shortages are introduced, featuring enhanced monitoring, earlier reporting requirements for companies, supply chain vulnerability evaluations, and mandatory shortage prevention plans for prescription medicines.",
+    "Certain provisions enter into force immediately on December 23, 2026, while the legislation as a whole will enter into application in December 2028."
+   ],
+   "affected_vi": "Tác động đến các doanh nghiệp dược phẩm phát triển và thương mại hóa thuốc tại thị trường EU, các cơ quan có thẩm quyền quốc gia tại các nước thành viên EU, cũng như bệnh nhân và hệ thống y tế công cộng nhờ khung pháp lý hiện đại hóa và minh bạch hơn.",
+   "affected_en": "Affects pharmaceutical companies developing and commercializing medicines in the EU market, national competent authorities across EU member states, as well as patients and public health systems through a modernized and more agile regulatory framework.",
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "event_vi": "EMA thông báo và cập nhật thông tin chi tiết về việc công bố Bộ luật Dược phẩm mới.",
+     "event_en": "EMA announced and updated details regarding the publication of the new pharmaceutical legislation."
+    },
+    {
+     "date": "2026-12-07",
+     "event_vi": "Ủy ban Châu Âu tổ chức hội nghị đa bên về việc triển khai Bộ luật Dược phẩm mới tại Brussels.",
+     "event_en": "The European Commission hosted a multi-stakeholder conference on the implementation of the new pharmaceutical legislation in Brussels."
+    },
+    {
+     "date": "2026-12-23",
+     "event_vi": "Bộ luật Dược phẩm mới chính thức có hiệu lực thi hành, áp dụng trước một số quy định về regulatory sandboxes và chứng từ độc quyền dữ liệu kháng sinh.",
+     "event_en": "The new legislation enters into force, with specific provisions on regulatory sandboxes and antimicrobial data exclusivity vouchers applying immediately."
+    },
+    {
+     "date": "2027-01-31",
+     "event_vi": "Hạn chót nhận ý kiến góp ý công khai cho hướng dẫn thực hiện chứng từ độc quyền dữ liệu có thể chuyển nhượng.",
+     "event_en": "Deadline for public consultation on guidance supporting the implementation of the transferable data exclusivity voucher."
+    },
+    {
+     "date": "2028-12",
+     "event_vi": "Bộ luật Dược phẩm mới chính thức được áp dụng toàn diện.",
+     "event_en": "The new pharmaceutical legislation enters into full application."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp có sản phẩm nộp hồ sơ tại EU cần cập nhật lộ trình đánh giá mới với thời gian xét duyệt rút ngắn xuống 180 ngày.",
+    "Theo dõi sát sao các hướng dẫn chi tiết và tài liệu Hỏi-Đáp (FAQ) do EMA ban hành trong giai đoạn chuyển tiếp 2 năm để chuẩn bị tuân thủ các quy định về chuỗi cung ứng và phòng ngừa thiếu thuốc.",
+    "Đối với các nhà phát triển thuốc kháng sinh ưu tiên, cần tận dụng cơ hội tham gia góp ý cho hướng dẫn về chứng từ độc quyền dữ liệu trước hạn chót 31/01/2027.",
+    "Cơ quan quản lý và các công ty dược tại Việt Nam có định hướng xuất khẩu sang EU cần nghiên cứu kỹ lưỡng các tiêu chuẩn mới về môi trường, kháng thuốc (AMR) và hệ thống kiểm soát nguồn cung."
+   ],
+   "implications_en": [
+    "Companies with upcoming regulatory submissions in the EU should factor in the updated and shortened scientific assessment timeline of 180 days.",
+    "Closely monitor detailed guidance documents and FAQ materials issued by EMA during the two-year transition phase to ensure compliance with new supply chain and shortage prevention mandates.",
+    "Developers of priority antimicrobials should review and participate in the public consultation on guidance for transferable data exclusivity vouchers before the January 31, 2027 deadline.",
+    "Vietnamese pharmaceutical companies and regulatory bodies targeting the EU market should thoroughly analyze the new standards regarding environmental protection, antimicrobial resistance (AMR), and supply chain controls."
+   ],
+   "source_excerpt": "Image credit: © Marcos Osorio/Stocksy | stock.adobe.com EMA welcomes publication of new EU pharmaceutical legislation 3 December 2026 A new chapter for medicines regulation, innovation and patients across Europe News Human Veterinary New EU pharmaceutical legislation Innovation Medicines EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the European medicines regulatory framework in more than two decades. The new legislation strengthens the EU's ability to support innovation, improve access to medicines and enhance supply security, while maintaining the EU's high standards of quality, safety and efficacy. The final texts of the new legislation are now published in the Official Journal of the European Union in all EU languages: Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 . The legislation will enter into force on 23 December 2026 and will enter into application in December 2028. Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more agile and patient-centred regulatory framework that will improve access to innovative treatments, especially where there are unmet needs. It will strengthen Europe's competitiveness in life sciences and enhance our ability to prevent and address medicine shortages. EMA is working together with partners and stakeholders across the European medicines regulatory network to turn these ambitions into tangible benefits for patients and public health. EMA’s Executive Director, Emer Cooke The legislation will modernise how medicines are developed, authorised and made available to patients across the EU. It will simplify structures and procedures which have been introduced by different pieces of legislation over the years. Key elements include a reduction in scientific assessment times for new medicines (210 to 180 days) and a more streamlined regulatory environment with EMA simplifying its committee structure for human medicines from five scientific committees to two: the Committee for Human Medicinal Products (CHMP) and the Pharmacovigilance Risk Assessment Committee (PRAC). This leaner structure will be supported by strengthened scientific expertise and increased involvement of patient and healthcare professional representation. The legislation will also provide greater support for innovation, including enhanced support for industry during …"
+  }
  },
  {
   "id": "b3110c700809",
@@ -24459,7 +25397,54 @@
    "Approved via accelerated pathway based on phase 2 PROSPECT study showing a 68% overall response rate."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã cấp phép phê duyệt theo cơ chế đẩy nhanh (accelerated approval) cho Velexbru (tirabrutinib) nhằm đáp ứng nhu cầu y tế chưa được đáp ứng đối với bệnh u lympho hệ thần kinh trung ương nguyên phát (primary central nervous system lymphoma). Đây là một dạng ung thư hiếm gặp, ác tính và khó điều trị, trước đây chưa có thuốc nào được FDA phê duyệt đặc hiệu. Quyết định này giúp mang lại một lựa chọn điều trị đường uống mới cho bệnh nhân trưởng thành đã kháng hoặc tái phát sau các phác đồ trước đó.",
+   "background_en": "The FDA granted accelerated approval to Velexbru (tirabrutinib) to address an unmet medical need for primary central nervous system lymphoma, a rare, aggressive, and historically underserved cancer. This decision provides a new oral treatment option for adult patients who have relapsed or progressed after previous regimens.",
+   "details_vi": [
+    "FDA chính thức cấp phép phê duyệt theo cơ chế đẩy nhanh (accelerated approval) cho thuốc Velexbru chứa hoạt chất tirabrutinib do Deciphera Pharmaceuticals, LLC phát triển.",
+    "Chỉ định điều trị dành cho người lớn mắc bệnh u lympho hệ thần kinh trung ương nguyên phát đã trải qua ít nhất một phác đồ điều trị trước đó, bao gồm phác đồ có chứa liều cao methotrexate.",
+    "Velexbru là liệu pháp điều trị dạng uống, hoạt động bằng cách ức chế men Bruton tyrosine kinase (BTK) để ngăn chặn các tín hiệu giúp tế bào B ung thư phát triển và sinh trưởng.",
+    "Cơ chế phê duyệt đẩy nhanh dựa trên tỷ lệ đáp ứng điều trị và thời gian kéo dài đáp ứng từ dữ liệu của Phần A thuộc nghiên cứu pha 2 PROSPECT (NCT04947319) trên 47 bệnh nhân trưởng thành.",
+    "Kết quả thử nghiệm lâm sàng ghi nhận tỷ lệ bệnh nhân có đáp ứng (khối u thu nhỏ hoặc không còn phát hiện được) là 68%, với thời gian đáp ứng trung bình ước tính là 9,3 tháng.",
+    "Việc tiếp tục được duy trì phê duyệt cho chỉ định này sẽ phụ thuộc vào kết quả xác thực từ thử nghiệm lâm sàng xác nhận (confirmatory trial) hiện đang được tiến hành.",
+    "Các tác dụng phụ phổ biến nhất chiếm từ 15% trở lên bao gồm phát ban, té ngã, mệt mỏi, đau đầu, buồn nôn, táo bón, tiêu chảy, nôn mửa, chóng mặt và nhiễm trùng đường tiết niệu.",
+    "Thuốc cũng mang các cảnh báo về nguy cơ gây nhiễm trùng, phản ứng da nghiêm trọng, giảm tế bào máu, chảy máu, tổn thương gan, ung thư mới và nguy cơ gây hại cho thai nhi.",
+    "Trước đó, Velexbru đã được công nhận là thuốc mồ côi (Orphan Drug designation) nhằm hỗ trợ phát triển các liệu pháp điều trị bệnh hiếm."
+   ],
+   "details_en": [
+    "The FDA granted accelerated approval to Velexbru (tirabrutinib), developed by Deciphera Pharmaceuticals, LLC.",
+    "The indication covers adult patients with primary central nervous system lymphoma who have received at least one prior treatment regimen, including a high-dose methotrexate-based regimen.",
+    "Velexbru is an oral therapy that works by inhibiting Bruton tyrosine kinase (BTK) to block signals essential for the growth and survival of cancerous B cells.",
+    "The accelerated approval was based on the proportion of patients responding to treatment and the response duration, supported by Part A of the phase 2 PROSPECT study (NCT04947319) involving 47 adult patients.",
+    "Clinical trial results showed a 68% overall response rate, meaning the cancer shrank or was undetectable, with an estimated median response duration of 9.3 months.",
+    "Continued approval for this indication is contingent upon the verification of clinical benefit in an ongoing confirmatory trial.",
+    "The most common adverse reactions occurring in 15% or more of patients include rash, fall, fatigue, headache, nausea, constipation, diarrhea, vomiting, dizziness, and urinary tract infection.",
+    "The product labeling includes warnings regarding risks of infections, severe skin reactions, reduced blood cell counts, hemorrhage, hepatotoxicity, second primary malignancies, and embryo-fetal toxicity.",
+    "Velexbru previously received Orphan Drug designation to incentivize the development of treatments for rare diseases."
+   ],
+   "affected_vi": "Bệnh nhân trưởng thành mắc u lympho hệ thần kinh trung ương nguyên phát đã qua ít nhất một phác đồ, các nhà phát triển dược phẩm và công ty Deciphera Pharmaceuticals, LLC.",
+   "affected_en": "Adult patients with primary central nervous system lymphoma who have failed prior therapy, pharmaceutical developers, and Deciphera Pharmaceuticals, LLC.",
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "event_vi": "FDA chính thức cấp phép phê duyệt đẩy nhanh cho Velexbru (tirabrutinib).",
+     "event_en": "The FDA granted accelerated approval to Velexbru (tirabrutinib)."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi dữ liệu lâm sàng từ thử nghiệm xác nhận (confirmatory trial) của tirabrutinib khi nhà sản xuất cập nhật tiến độ với cơ quan quản lý.",
+    "Lưu ý cơ chế phê duyệt đẩy nhanh (accelerated approval) dựa trên tiêu chí thay thế hoặc dữ liệu đáp ứng khối u đối với các thuốc điều trị ung thư huyết học hiếm gặp.",
+    "Tham khảo dữ liệu an toàn và hiệu quả của thuốc mồ côi (Orphan Drug) trong điều trị u lympho hệ thần kinh trung ương khi đánh giá các sản phẩm tương tự."
+   ],
+   "implications_en": [
+    "Monitor clinical data updates from the ongoing confirmatory trial for tirabrutinib as reported to regulatory authorities.",
+    "Note the application of the accelerated approval pathway relying on tumor response endpoints for rare hematologic malignancies.",
+    "Review the safety and efficacy profile of this Orphan Drug product when assessing similar targeted therapies for central nervous system lymphomas."
+   ],
+   "source_excerpt": "For Immediate Release: December 03, 2026 The U.S. Food and Drug Administration today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer. Velexbru is an oral therapy for adults who have already received at least one prior treatment regimen, including a high-dose methotrexate-based regimen. Its approval reflects the agency’s commitment to addressing unmet medical needs and fostering innovation for people with rare cancers. In 2025, more than half of the novel cancer therapies approved by the FDA were for rare cancer indications, and today’s approval is part of that ongoing effort. “Primary CNS lymphoma is one of the most challenging problems in oncology — a disease that is rare, aggressive, and historically underserved by drug development,” said Angelo de Claro, M.D., director of the FDA’s Oncology Center of Excellence . “Patients facing this disease deserve the same commitment to progress as those with more common cancers. That is why we will continue working with researchers and drug developers to turn scientific advances into meaningful treatment options.” Primary central nervous system lymphoma is a form of non-Hodgkin lymphoma, a group of cancers that occur when white blood cells called lymphocytes multiply uncontrollably. Primary central nervous system lymphoma usually originates in B cells, a type of lymphocyte that normally helps fight infection. The disease develops in the brain, spinal cord, eyes, or membranes surrounding the brain and spinal cord, and at diagnosis, there is no evidence of lymphoma elsewhere in the body. Only about 1,500 new cases are diagnosed each year in the United States. This cancer can grow quickly and can be difficult to treat, particularly when it returns or does not respond to initial therapy. Velexbru blocks Bruton tyrosine kinase, or BTK, a protein involved in signals that help B cells grow and survive. Blocking these signals may help limit the growth of cancerous cells. The FDA’s accelerated approval pathway allows earlier approval of treatments for serious conditions with unmet medical needs, based on findings reasonably likely to predict a benefit. Velexbru received accelerated approval based on the proportion of patients whose cancer responded to treatment and the duration of those responses. The approval was supported by Part A of the PROSPECT study ( NCT04947319 ), a …"
+  }
  },
  {
   "id": "524d5d9d273b",

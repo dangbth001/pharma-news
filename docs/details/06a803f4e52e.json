@@ -1,0 +1,54 @@
+{
+ "background_vi": "Gland Pharma Ltd. thực hiện thu hồi tự nguyện 2 lô sản phẩm Phytonadione Injectable Emulsion USP 10 mg/mL tại thị trường Mỹ do phản ánh ống tiêm thủy tinh khó bẻ, gây vỡ mảnh và thương tích cho người sử dụng. Sự việc này làm dấy lên quan ngại về chất lượng bao bì sơ cấp và an toàn cho nhân viên y tế khi thao tác.",
+ "background_en": "Gland Pharma Ltd. is voluntarily recalling two batches of Phytonadione Injectable Emulsion USP 10 mg/mL in the US market due to reports of difficulty breaking open glass ampuls, causing glass shattering and user injuries. This event raises concerns regarding primary packaging quality and healthcare personnel safety during handling.",
+ "details_vi": [
+  "Công ty Gland Pharma Ltd. (Ấn Độ) tiến hành thu hồi tự nguyện ở mức độ người sử dụng/bệnh viện đối với 2 lô sản phẩm Phytonadione Injectable Emulsion, USP 10 mg/mL, dạng ống đơn liều 1 mL.",
+  "Sản phẩm được phân phối tại Mỹ thông qua đối tác Glenmark Pharmaceuticals Inc., USA bắt đầu từ ngày 20 tháng 02 năm 2026.",
+  "Nguyên nhân thu hồi xuất phát từ các phản hồi của khách hàng về việc ống ampul khó bẻ, dẫn đến hiện tượng vỡ hoặc nứt mảnh thủy tinh khi mở, gây nguy cơ thương tích.",
+  "Tính đến thời điểm thông báo, công ty đã ghi nhận 16 khiếu nại từ nhân viên y tế liên quan đến khó khăn khi bẻ ống, trong đó có 5 trường hợp ghi nhận vết cắt hoặc rách da cho nhân viên y tế.",
+  "Các lô bị thu hồi bao gồm số lô G2710017 và G2710018, có cùng hạn sử dụng đến tháng 11 năm 2027, mang số NDC 68462-758-25 (hộp ngoài), 68462-758-05 (khay) và 68462-758-01 (ống ampul).",
+  "Phytonadione Injectable Emulsion là thuốc được chỉ định điều trị các rối loạn đông máu do thiếu hụt Vitamin K hoặc ảnh hưởng đến hoạt động của Vitamin K, cũng như phòng ngừa và điều trị bệnh xuất huyết ở trẻ sơ sinh.",
+  "Glenmark Pharmaceuticals đang thông báo bằng văn bản cho các khách hàng nhà thuốc, nhà bán buôn và bán lẻ, đồng thời sắp xếp việc trả lại sản phẩm thu hồi thông qua Inmar Rx Solutions."
+ ],
+ "details_en": [
+  "Gland Pharma Ltd. (India) is voluntarily recalling two batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose 1 mL ampuls to the user/hospital level.",
+  "The product was distributed in the United States by its distribution partner, Glenmark Pharmaceuticals Inc., USA, beginning on February 20, 2026.",
+  "The recall is due to customer complaints regarding difficulty breaking open the ampuls, resulting in glass shattering and potential injuries when opening.",
+  "The company has received sixteen complaints from healthcare providers reporting difficulty snapping the ampul open, including five reports of cuts or lacerations to healthcare personnel.",
+  "The recalled lots include batch numbers G2710017 and G2710018, with an expiration date of November 2027, and NDC numbers 68462-758-25 (outer carton), 68462-758-05 (tray), and 68462-758-01 (ampul).",
+  "Phytonadione Injectable Emulsion is indicated for coagulation disorders caused by Vitamin K deficiency or interference, and for the prevention and treatment of hemorrhagic disease of the newborn.",
+  "Glenmark Pharmaceuticals is notifying pharmacy, wholesale, and retail customers via written letters and arranging for the return of the recalled product through Inmar Rx Solutions."
+ ],
+ "affected_vi": "Các cơ sở y tế, nhà phân phối, nhà thuốc, bệnh nhân và nhân viên y tế tại Mỹ sử dụng hoặc phân phối sản phẩm Phytonadione Injectable Emulsion, USP 10 mg/mL thuộc hai lô G2710017 và G2710018.",
+ "affected_en": "Healthcare facilities, distributors, pharmacies, patients, and healthcare personnel in the US utilizing or distributing the recalled batches G2710017 and G2710018 of Phytonadione Injectable Emulsion, USP 10 mg/mL.",
+ "timeline": [
+  {
+   "date": "2026-02-20",
+   "event_vi": "Bắt đầu phân phối các lô sản phẩm thu hồi tại thị trường Hoa Kỳ.",
+   "event_en": "Distribution of the recalled product lots began in the United States."
+  },
+  {
+   "date": "2026-12-07",
+   "event_vi": "Công ty Gland Pharma Ltd. chính thức ban hành thông báo thu hồi.",
+   "event_en": "Gland Pharma Ltd. officially issued the company announcement for the recall."
+  },
+  {
+   "date": "2026-12-08",
+   "event_vi": "FDA công bố thông báo thu hồi trên hệ thống MedWatch.",
+   "event_en": "FDA published the recall notice on the MedWatch system."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát các sản phẩm thuốc tiêm đóng ống thủy tinh (ampul) tại đơn vị để kiểm tra thiết kế vạch bẻ (score-line) và chất lượng bao bì sơ cấp nhằm tránh lỗi tương tự.",
+  "Theo dõi chặt chẽ các cảnh báo an toàn từ cơ quan quản lý quốc tế (FDA, EMA) liên quan đến lỗi bao bì có thể gây thương tích trực tiếp cho nhân viên y tế.",
+  "Lưu ý đánh giá kỹ yếu tố độ bền cơ học và tính dễ thao tác của bao bì ống tiêm trong quá trình nộp hồ sơ đăng ký thuốc (CMC).",
+  "Cập nhật thông tin thu hồi để thông báo kịp thời cho các bên liên quan nếu sản phẩm có lưu hành tương tự tại thị trường trong nước."
+ ],
+ "implications_en": [
+  "Review injectable products packaged in glass ampuls within portfolio to inspect score-line designs and primary packaging quality to prevent similar defects.",
+  "Closely monitor safety alerts from international regulatory agencies (FDA, EMA) regarding packaging defects that may cause direct injuries to medical personnel.",
+  "Pay attention to thoroughly evaluating mechanical strength and user-handling aspects of ampul packaging during CMC dossier preparation for drug registration.",
+  "Update recall information to promptly notify relevant stakeholders if similar products are distributed locally."
+ ],
+ "source_excerpt": "Summary Company Announcement Date: December 07, 2026 FDA Publish Date: December 08, 2026 Product Type: Drugs Reason for Announcement: Recall Reason Description Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury. Company Name: Gland Pharma Ltd. Brand Name: Brand Name(s) Glenmark Product Description: Product Description Phytonadione Injectable Emulsion, USP 10mg/mL Company Announcement Gland Pharma Ltd., India, is voluntarily recalling two (2) batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose ampul, 1 mL, to the user/hospital level. Gland’s U.S. distribution partner, Glenmark Pharmaceuticals Inc., USA, has received customer complaints regarding difficulty breaking open the Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose 1 mL ampuls, resulting in reported instances of glass shattering and user injury. Risk Statement: If an ampul breaks or shatters during opening, there is a reasonable probability that cuts or lacerations may occur, which may require prompt medical intervention to prevent injury or permanent impairment of hand or finger function. Gland Pharma Ltd., through its U.S. distribution partner, has received sixteen (16) complaints from healthcare providers, who have reported difficulty snapping the ampul open, including instances in which the ampul broke or shattered. Of those sixteen (16) complaints, five (5) included reports of cuts or lacerations to healthcare personnel. Phytonadione Injectable Emulsion, USP is indicated for coagulation disorders caused by low levels of clotting factors (II, VII, IX, and X) due to Vitamin K deficiency or interference with Vitamin K activity. This includes coagulation disorders resulting from anticoagulant medications (such as coumarin or indanedione derivatives), antibacterial therapy, other drugs that interfere with Vitamin K metabolism (e.g., salicylates), and conditions that limit Vitamin K absorption or synthesis. It is also indicated for the prevention and treatment of hemorrhagic disease of the newborn. Phytonadione Injectable Emulsion, USP, 10 mg/mL, is packaged in a single dose ampul with a 1mL fill in a 1 mL ampul, 5 ampuls per tray, and 5 trays per outer carton. See table for NDC numbers, batch number and expiration date. The recalled product can also be identified through the labels attached below. The recall includes the lot numbers and expiration dates listed below: Sr. No. Product NDC # …"
+}

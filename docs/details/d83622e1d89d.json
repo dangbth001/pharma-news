@@ -1,0 +1,36 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã chính thức ban hành hướng dẫn về việc ứng dụng dữ liệu thực tế (RWD) để thiết lập các nhóm chứng ngoài trong các thử nghiệm lâm sàng. Động thái này nhằm mục tiêu tối ưu hóa quy trình đánh giá lâm sàng thông qua việc tận dụng nguồn dữ liệu sẵn có để hỗ trợ các quyết định quản lý.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has officially published guidance on the application of real-world data (RWD) to construct external control arms for clinical trials. This initiative aims to optimize the clinical evaluation process by leveraging existing data sources to support regulatory decision-making.",
+ "details_vi": [
+  "Hướng dẫn mới của MHRA tập trung vào việc sử dụng RWD để xây dựng nhóm chứng ngoài (external control arms), cung cấp các tiêu chuẩn kỹ thuật cần thiết cho các nhà phát triển thuốc.",
+  "Việc sử dụng nhóm chứng ngoài dựa trên RWD có thể giúp giảm bớt nhu cầu tuyển dụng bệnh nhân cho các nhóm đối chứng truyền thống, từ đó đẩy nhanh tiến độ thử nghiệm lâm sàng đối với các bệnh hiếm hoặc các lĩnh vực chưa có phương pháp điều trị hiệu quả.",
+  "Các nhà tài trợ thử nghiệm cần đảm bảo chất lượng dữ liệu, phương pháp luận thống kê và tính minh bạch khi lựa chọn và phân tích RWD để đảm bảo các kết quả có thể so sánh được với nhóm thử nghiệm chính.",
+  "Hướng dẫn này nhằm mục đích thiết lập khuôn khổ tin cậy để MHRA xem xét các dữ liệu thực tế như một thành phần bổ trợ trong hồ sơ đăng ký thuốc."
+ ],
+ "details_en": [
+  "The new MHRA guidance focuses on the use of RWD to construct external control arms, providing necessary technical standards for drug developers.",
+  "The use of RWD-based external control arms can potentially reduce the need for patient recruitment in traditional control groups, thereby accelerating clinical trial timelines for rare diseases or areas with high unmet medical needs.",
+  "Trial sponsors are required to ensure data quality, statistical methodology, and transparency when selecting and analyzing RWD to ensure findings are comparable to the primary treatment arm.",
+  "The guidance aims to establish a robust framework for the MHRA to consider real-world data as a supporting component within regulatory drug submissions."
+ ],
+ "affected_vi": "Các đơn vị tài trợ thử nghiệm lâm sàng, các công ty dược phẩm đang phát triển thuốc tại thị trường Vương quốc Anh và các tổ chức nghiên cứu lâm sàng (CRO).",
+ "affected_en": "Clinical trial sponsors, pharmaceutical companies developing medicines for the UK market, and contract research organizations (CROs).",
+ "timeline": [
+  {
+   "date": "2026-12-10",
+   "event_vi": "MHRA chính thức công bố hướng dẫn về RWD và nhóm chứng ngoài.",
+   "event_en": "MHRA officially published the guidance on RWD and external control arms."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi các tiêu chuẩn về chất lượng dữ liệu của MHRA để áp dụng cho các kế hoạch phát triển lâm sàng quốc tế.",
+  "Các doanh nghiệp có thể nghiên cứu khả năng sử dụng RWD để tăng tính hiệu quả khi thiết kế thử nghiệm cho các thuốc có chỉ định đặc biệt tại các thị trường có quy định tương đương.",
+  "Rà soát sự tương đồng giữa hướng dẫn của MHRA và các hướng dẫn hiện có của EMA hoặc FDA để đảm bảo tính nhất quán của dữ liệu lâm sàng toàn cầu."
+ ],
+ "implications_en": [
+  "Monitor the MHRA's quality standards for data to apply in international clinical development plans.",
+  "Companies should explore the feasibility of utilizing RWD to improve efficiency when designing trials for drugs with specific indications in markets with comparable regulations.",
+  "Review the alignment between the MHRA guidance and existing EMA or FDA guidelines to ensure the consistency of global clinical data."
+ ],
+ "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+}

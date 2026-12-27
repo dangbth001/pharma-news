@@ -1,0 +1,51 @@
+{
+ "background_vi": "Tiêu chuẩn hiệu suất sản phẩm điện tử đối với các sản phẩm đèn tắm nắng và đèn cực tím (UV) sử dụng trong các sản phẩm này đã không được sửa đổi cơ bản từ năm 1985. FDA ban hành quy tắc cuối cùng này nhằm cải thiện an toàn người tiêu dùng, hiện đại hóa các yêu cầu kỹ thuật cho phù hợp với khoa học hiện đại, áp dụng và kết hợp bằng cách viện dẫn các tiêu chuẩn từ Ủy ban Kỹ thuật Điện Quốc tế (IEC).",
+ "background_en": "The electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products was last substantively amended in 1985. FDA is issuing this final rule to improve consumer safety, modernize technical requirements to reflect current science, and adopt and incorporate by reference standards from the International Electrotechnical Commission (IEC).",
+ "details_vi": [
+  "FDA sửa đổi tiêu chuẩn hiệu suất sản phẩm điện tử đối với các sản phẩm đèn tắm nắng (sunlamp products) và đèn UV dùng trong các sản phẩm này nhằm phản ánh kiến thức khoa học hiện tại và hài hòa với các tiêu chuẩn quốc tế của IEC.",
+  "Quy định yêu cầu các nhà sản xuất đèn UV và kính bảo vệ phải tuân thủ các nghĩa vụ bổ sung về lập báo cáo (báo cáo sản phẩm, báo cáo bổ sung, báo cáo thường niên) và duy trì hồ sơ thử nghiệm, hồ sơ phân phối.",
+  "Cập nhật định nghĩa, bao gồm việc thêm thuật ngữ 'protective goggles' vào định nghĩa 'protective eyewear', bổ sung định nghĩa 'luminous transmittance', và làm rõ phạm vi áp dụng đối với giường và buồng tắm nắng cũng như các sản phẩm để bàn.",
+  "Thiết lập giới hạn tuyệt đối đối với bức xạ UVC thay vì giới hạn tỷ lệ giữa UVC và UVB, với ngưỡng giới hạn UVC là 0,03 W/m2 ở khoảng cách phơi sáng khuyến nghị ngắn nhất và dải bước sóng UVC được xác định từ 200 đến 280 nm.",
+  "Kết hợp bằng cách viện dẫn các tiêu chuẩn IEC 60335-2-27 (Edition 7.0, 2024-01 cùng Corrigendum 1 năm 2025) và IEC 61228 (Edition 3.0, 2020-11).",
+  "Giới hạn khoảng thời gian hẹn giờ tối đa không vượt quá liều lượng có hiệu quả sinh học (erythemal-effective) là 500 joules trên mét vuông (J/m2) và thời gian tối đa không bao giờ vượt quá 35 phút.",
+  "Yêu cầu điều khiển dừng thủ công (quick-stop control) phải dễ dàng tiếp cận và dễ dàng nhận biết đối với người sử dụng.",
+  "Sửa đổi ngôn ngữ, định dạng và vị trí của nhãn cảnh báo trên tất cả các sản phẩm đèn tắm nắng để thân thiện hơn với người dùng, đồng thời yêu cầu cảnh báo rõ ràng rằng các cá nhân thuộc Loại da I không bao giờ được sử dụng sản phẩm này."
+ ],
+ "details_en": [
+  "FDA is amending the electronic product performance standard for sunlamp products and UV lamps intended for use in sunlamp products to reflect current scientific knowledge and harmonize more closely with IEC international standards.",
+  "The regulation requires manufacturers of UV lamps and protective eyewear to fulfill additional reporting obligations (including product reports, supplemental reports, and annual reports) and maintain test and distribution records.",
+  "Definitions are updated, including adding 'protective goggles' to 'protective eyewear', defining 'luminous transmittance', and clarifying that sunlamp products include tanning beds, booths, and tabletop devices.",
+  "An absolute UVC limit replaces the previous UVC-to-UVB ratio limit, setting the UVC irradiance limit at 0.03 W/m2 at the shortest recommended exposure distance with a wavelength range of 200 to 280 nm.",
+  "Incorporates by reference standards IEC 60335-2-27 (Edition 7.0, 2024-01 with Corrigendum 1 of 2025) and IEC 61228 (Edition 3.0, 2020-11).",
+  "Limits the maximum timer interval so that it does not exceed an erythemal-effective dose of 500 joules per square meter (J/m2), with a hard cap of 35 minutes.",
+  "Requires a manual quick-stop control that is easily accessible and readily identifiable to the user.",
+  "Modifies the language, formatting, and placement of warning labels on all sunlamp products, including a mandatory warning stating that Skin Type I individuals should never use sunlamp products."
+ ],
+ "affected_vi": "Các nhà sản xuất sản phẩm đèn tắm nắng, nhà sản xuất đèn UV dùng trong đèn tắm nắng, nhà sản xuất kính bảo vệ mắt, và các cơ sở kinh doanh dịch vụ tắm nắng trong nhà.",
+ "affected_en": "Manufacturers of sunlamp products, manufacturers of UV lamps intended for use in sunlamp products, manufacturers of protective eyewear, and indoor tanning facility operators.",
+ "timeline": [
+  {
+   "date": "2026-12-08",
+   "event_vi": "Quy tắc cuối cùng (Final rule) được ban hành và công bố trên Công báo Liên bang Mỹ (Federal Register).",
+   "event_en": "Final rule issued and published in the Federal Register."
+  },
+  {
+   "date": "2027-12-08",
+   "event_vi": "Ngày có hiệu lực chính thức của quy tắc cuối cùng và việc phê duyệt tích hợp bằng cách viện dẫn tài liệu.",
+   "event_en": "Effective date of the final rule and the incorporation by reference of certain materials."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất hoặc xuất khẩu đèn UV và kính bảo vệ sang thị trường Mỹ cần rà soát lại các yêu cầu thử nghiệm, hồ sơ báo cáo kỹ thuật và nghĩa vụ nộp báo cáo định kỳ theo quy định mới.",
+  "Cần cập nhật các tiêu chuẩn kỹ thuật chiếu xạ, giới hạn UVC (200-280 nm, tối đa 0,03 W/m2) và các tiêu chuẩn IEC được viện dẫn (IEC 60335-2-27 Ed. 7.0 và IEC 61228 Ed. 3.0) trong quá trình thiết kế và kiểm nghiệm chất lượng sản phẩm.",
+  "Kiểm tra lại hệ thống nhãn mác, cảnh báo rủi ro trên sản phẩm, tài liệu hướng dẫn sử dụng và thông tin catalog/trang web thương mại điện tử để đảm bảo tuân thủ đúng nội dung cảnh báo mới của FDA.",
+  "Đảm bảo các sản phẩm đèn tắm nắng được trang bị nút dừng khẩn cấp (quick-stop control) đáp ứng tiêu chuẩn dễ tiếp cận và dễ nhận biết về mặt thị giác lẫn xúc giác."
+ ],
+ "implications_en": [
+  "Companies manufacturing or exporting UV lamps and protective eyewear to the US market must review testing requirements, technical reporting dossiers, and recurring reporting obligations under the new regulations.",
+  "Technical specifications for irradiance, the UVC limit (200-280 nm, max 0.03 W/m2), and the incorporated IEC standards (IEC 60335-2-27 Ed. 7.0 and IEC 61228 Ed. 3.0) must be updated in product design and quality testing protocols.",
+  "Product labeling, risk warnings, user manuals, and commercial catalog/webpage contents must be verified to ensure full compliance with FDA's updated warning requirements.",
+  "Ensure sunlamp products are equipped with an easily accessible and visually/tactilely identifiable quick-stop control."
+ ],
+ "source_excerpt": "80080 Federal Register / Vol. 91, No. 234 / Tuesday, December 8, 2026 / Rules and Regulations Order Formulation and Enforcement Division, STOP 0231-Room 2530, 1400 Independence Ave SW, Washington, DC 20250; email: Erin.Taylor@usda.gov; telephone: 202–720–7311. SUPPLEMENTARY INFORMATION: This direct final rule will remove part 1135, ‘‘Milk in the Western Marketing Area,’’ (Western Order) from title 7 of the CFR. The Western Order was established on September 1, 1999, as part of Federal milk marketing order reform (Order Reform) (64 FR 47898). On August 18, 2003, a proposed rule was published in the Federal Register, titled ‘‘Milk in the Pacific Northwest and Western Marketing Areas; Tentative Decision on Proposed Amendments and Opportunity to File Written Exceptions to Tentative Marketing Agreement and to Order’’ (68 FR 49375). Following publication of the proposed rule, USDA held a producer referendum to approve the tentatively adopted amendments, as mandated by the Agricultural Marketing Agreement Act of 1937 (AMAA) the statute providing for milk marketing orders. The producer referendum in the Western Order did not obtain the necessary two-thirds percent for adopting an amended order. On January 13, 2004, USDA issued a proposed termination of the order with an opportunity to submit comments (69 FR 1957). On February 24, 2004, following review of the comments, USDA published a final rule declaring the Western Order would be terminated effective April 1, 2004 (69 FR 8327). Section 553(b)(3)(B) of the Administrative Procedure Act (APA) (5 U.S.C. 551 et seq.) authorizes agencies to dispense with prior notice and comment for rules when the agency for ‘‘good cause’’ finds that those procedures are ‘‘impracticable, unnecessary, or contrary to the public interest.’’ Under this section, an agency, upon finding good cause, may issue a final rule without first publishing a proposed rule. Removing the Western Order regulation will provide transparency and may reduce confusion for producers, handlers, and other stakeholders. Further, because of the 2004 termination of the Western Order and its lack of effect for the last 22 years, AMS views this action as noncontroversial and anticipates no adverse public comment. This rule will become effective, as published in this document, February 8, 2027 without further action, unless adverse comments are received on or before January 7, 2027. Adverse comments are considered to be those comments that suggest the rule should …"
+}

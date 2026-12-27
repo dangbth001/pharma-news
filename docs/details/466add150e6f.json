@@ -1,0 +1,64 @@
+{
+ "background_vi": "EMA chào mừng việc công bố Bộ luật Dược phẩm mới của EU (NPL) trên Công báo Liên minh Châu Âu, đánh dấu cuộc cải cách khung pháp lý dược phẩm lớn nhất trong hơn hai thập kỷ. Văn bản này bao gồm Quy định (EU) 2026/2648 và Chỉ thị (EU) 2026/2649 nhằm hiện đại hóa quy trình phát triển, cấp phép và cung ứng thuốc, đồng thời hỗ trợ đổi mới sáng tạo, cải thiện khả năng tiếp cận thuốc và tăng cường an ninh nguồn cung.",
+ "background_en": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL) in the Official Journal of the European Union, concluding the legislative process of the most significant reform of the European medicines regulatory framework in over two decades. The legislation comprises Regulation (EU) 2026/2648 and Directive (EU) 2026/2649, designed to modernize how medicines are developed, authorized, and made available while supporting innovation, improving access, and enhancing supply security.",
+ "details_vi": [
+  "Bộ luật Dược phẩm mới của EU chính thức được công bố với các văn bản pháp lý gồm Quy định (EU) 2026/2648 và Chỉ thị (EU) 2026/2649.",
+  "Thời gian đánh giá khoa học cho các loại thuốc mới sẽ được rút ngắn từ 210 ngày xuống còn 180 ngày.",
+  "Cấu trúc ủy ban khoa học về thuốc dùng cho người của EMA sẽ được tinh giản từ 5 ủy ban xuống còn 2 ủy ban chính: Ủy ban về các sản phẩm thuốc dùng cho người (CHMP) và Ủy ban Đánh giá Nguy cơ Cảnh giác Dược (PRAC).",
+  "Luật mới thiết lập khung pháp lý cho 'regulatory sandboxes' (hộp cát quản lý) nhằm cho phép các nhà phát triển thử nghiệm các giải pháp đổi mới sáng tạo cho thuốc trong môi trường có kiểm soát dưới sự giám sát của cơ quan quản lý.",
+  "Giới thiệu cơ chế ưu đãi mới nhằm giải quyết tình trạng kháng thuốc kháng sinh (AMR), bao gồm chứng từ độc quyền dữ liệu có thể chuyển nhượng (transferable data exclusivity voucher) dành cho các loại thuốc kháng sinh ưu tiên.",
+  "Tăng cường các công cụ phòng ngừa và quản lý tình trạng thiếu hụt thuốc, bao gồm yêu cầu báo cáo sớm hơn cho doanh nghiệp, đánh giá tính dễ bị tổn thương của chuỗi cung ứng thuốc thiết yếu và kế hoạch phòng ngừa thiếu hụt bắt buộc đối với thuốc kê đơn.",
+  "Một số quy định cụ thể sẽ có hiệu lực thi hành ngay từ ngày 23/12/2026, trong khi toàn bộ đạo luật sẽ chính thức được áp dụng đầy đủ từ tháng 12/2028."
+ ],
+ "details_en": [
+  "The new EU pharmaceutical legislation has been officially published, comprising Regulation (EU) 2026/2648 and Directive (EU) 2026/2649.",
+  "The scientific assessment timeline for new medicines will be reduced from 210 days to 180 days.",
+  "EMA's scientific committee structure for human medicines will be streamlined from five committees down to two: the Committee for Human Medicinal Products (CHMP) and the Pharmacovigilance Risk Assessment Committee (PRAC).",
+  "A regulatory sandboxes framework is established to help developers test innovative solutions for medicines in a controlled environment under regulatory supervision.",
+  "New incentives to address antimicrobial resistance (AMR) are introduced, including a global novelty: a transferable data exclusivity voucher for priority antimicrobial medicines.",
+  "Stronger tools to prevent and manage medicine shortages are introduced, featuring enhanced monitoring, earlier reporting requirements for companies, supply chain vulnerability evaluations, and mandatory shortage prevention plans for prescription medicines.",
+  "Certain provisions enter into force immediately on December 23, 2026, while the legislation as a whole will enter into application in December 2028."
+ ],
+ "affected_vi": "Tác động đến các doanh nghiệp dược phẩm phát triển và thương mại hóa thuốc tại thị trường EU, các cơ quan có thẩm quyền quốc gia tại các nước thành viên EU, cũng như bệnh nhân và hệ thống y tế công cộng nhờ khung pháp lý hiện đại hóa và minh bạch hơn.",
+ "affected_en": "Affects pharmaceutical companies developing and commercializing medicines in the EU market, national competent authorities across EU member states, as well as patients and public health systems through a modernized and more agile regulatory framework.",
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "event_vi": "EMA thông báo và cập nhật thông tin chi tiết về việc công bố Bộ luật Dược phẩm mới.",
+   "event_en": "EMA announced and updated details regarding the publication of the new pharmaceutical legislation."
+  },
+  {
+   "date": "2026-12-07",
+   "event_vi": "Ủy ban Châu Âu tổ chức hội nghị đa bên về việc triển khai Bộ luật Dược phẩm mới tại Brussels.",
+   "event_en": "The European Commission hosted a multi-stakeholder conference on the implementation of the new pharmaceutical legislation in Brussels."
+  },
+  {
+   "date": "2026-12-23",
+   "event_vi": "Bộ luật Dược phẩm mới chính thức có hiệu lực thi hành, áp dụng trước một số quy định về regulatory sandboxes và chứng từ độc quyền dữ liệu kháng sinh.",
+   "event_en": "The new legislation enters into force, with specific provisions on regulatory sandboxes and antimicrobial data exclusivity vouchers applying immediately."
+  },
+  {
+   "date": "2027-01-31",
+   "event_vi": "Hạn chót nhận ý kiến góp ý công khai cho hướng dẫn thực hiện chứng từ độc quyền dữ liệu có thể chuyển nhượng.",
+   "event_en": "Deadline for public consultation on guidance supporting the implementation of the transferable data exclusivity voucher."
+  },
+  {
+   "date": "2028-12",
+   "event_vi": "Bộ luật Dược phẩm mới chính thức được áp dụng toàn diện.",
+   "event_en": "The new pharmaceutical legislation enters into full application."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp có sản phẩm nộp hồ sơ tại EU cần cập nhật lộ trình đánh giá mới với thời gian xét duyệt rút ngắn xuống 180 ngày.",
+  "Theo dõi sát sao các hướng dẫn chi tiết và tài liệu Hỏi-Đáp (FAQ) do EMA ban hành trong giai đoạn chuyển tiếp 2 năm để chuẩn bị tuân thủ các quy định về chuỗi cung ứng và phòng ngừa thiếu thuốc.",
+  "Đối với các nhà phát triển thuốc kháng sinh ưu tiên, cần tận dụng cơ hội tham gia góp ý cho hướng dẫn về chứng từ độc quyền dữ liệu trước hạn chót 31/01/2027.",
+  "Cơ quan quản lý và các công ty dược tại Việt Nam có định hướng xuất khẩu sang EU cần nghiên cứu kỹ lưỡng các tiêu chuẩn mới về môi trường, kháng thuốc (AMR) và hệ thống kiểm soát nguồn cung."
+ ],
+ "implications_en": [
+  "Companies with upcoming regulatory submissions in the EU should factor in the updated and shortened scientific assessment timeline of 180 days.",
+  "Closely monitor detailed guidance documents and FAQ materials issued by EMA during the two-year transition phase to ensure compliance with new supply chain and shortage prevention mandates.",
+  "Developers of priority antimicrobials should review and participate in the public consultation on guidance for transferable data exclusivity vouchers before the January 31, 2027 deadline.",
+  "Vietnamese pharmaceutical companies and regulatory bodies targeting the EU market should thoroughly analyze the new standards regarding environmental protection, antimicrobial resistance (AMR), and supply chain controls."
+ ],
+ "source_excerpt": "Image credit: © Marcos Osorio/Stocksy | stock.adobe.com EMA welcomes publication of new EU pharmaceutical legislation 3 December 2026 A new chapter for medicines regulation, innovation and patients across Europe News Human Veterinary New EU pharmaceutical legislation Innovation Medicines EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the European medicines regulatory framework in more than two decades. The new legislation strengthens the EU's ability to support innovation, improve access to medicines and enhance supply security, while maintaining the EU's high standards of quality, safety and efficacy. The final texts of the new legislation are now published in the Official Journal of the European Union in all EU languages: Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 . The legislation will enter into force on 23 December 2026 and will enter into application in December 2028. Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more agile and patient-centred regulatory framework that will improve access to innovative treatments, especially where there are unmet needs. It will strengthen Europe's competitiveness in life sciences and enhance our ability to prevent and address medicine shortages. EMA is working together with partners and stakeholders across the European medicines regulatory network to turn these ambitions into tangible benefits for patients and public health. EMA’s Executive Director, Emer Cooke The legislation will modernise how medicines are developed, authorised and made available to patients across the EU. It will simplify structures and procedures which have been introduced by different pieces of legislation over the years. Key elements include a reduction in scientific assessment times for new medicines (210 to 180 days) and a more streamlined regulatory environment with EMA simplifying its committee structure for human medicines from five scientific committees to two: the Committee for Human Medicinal Products (CHMP) and the Pharmacovigilance Risk Assessment Committee (PRAC). This leaner structure will be supported by strengthened scientific expertise and increased involvement of patient and healthcare professional representation. The legislation will also provide greater support for innovation, including enhanced support for industry during …"
+}

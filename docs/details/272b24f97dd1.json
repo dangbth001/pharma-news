@@ -1,0 +1,42 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) đã ban hành hướng dẫn mới về việc sử dụng Dữ liệu thực tế (RWD) để tạo nhóm đối chứng ngoại lai trong các thử nghiệm lâm sàng. Văn bản này nằm trong chuỗi hướng dẫn rộng hơn của MHRA nhằm hiện đại hóa công tác quản lý quy định và đưa các loại thuốc hiệu quả đến với bệnh nhân nhanh hơn. Hướng dẫn nhằm hỗ trợ các quyết định quản lý khi thử nghiệm ngẫu nhiên có đối chứng truyền thống gặp khó khăn về tính khả thi hoặc đạo đức.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has published a new guideline on the use of real-world data (RWD) to form external control arms in clinical trials. This guideline is part of a broader series by MHRA aimed at modernising regulation and bringing effective medicines to patients sooner. It is designed to support regulatory decisions when traditional randomized controlled trials are infeasible or unethical.",
+ "details_vi": [
+  "MHRA đã công bố hướng dẫn mới về việc sử dụng dữ liệu thực tế để hình thành các nhóm đối chứng ngoại lai nhằm hỗ trợ các quyết định quản lý đối với thuốc mới.",
+  "Mặc dù các thử nghiệm có đối chứng ngẫu nhiên (RCT) đầy đủ lực mẫu vẫn được ưu tiên sử dụng khi có thể, hướng dẫn giải thích cách dùng RWD làm nhóm đối chứng ngoại lai trong trường hợp RCT truyền thống không khả thi hoặc không phù hợp về mặt đạo đức.",
+  "Hướng dẫn nêu rõ phương án ưu tiên là thử nghiệm ngẫu nhiên có nhóm đối chứng nội bộ được bổ sung bằng nhóm đối chứng ngoại lai, thay vì chỉ sử dụng thiết kế đơn nhánh với một nhóm đối chứng ngoại lai duy nhất.",
+  "Giao thức nghiên cứu (protocol) phải đạt tiêu chuẩn, phong cách và mức độ chi tiết tương đương với một thử nghiệm ngẫu nhiên có đối chứng truyền thống.",
+  "Protocol bắt buộc phải cung cấp sự biện minh vững chắc cho việc lựa chọn nguồn dữ liệu và các phương pháp xây dựng nhóm đối chứng ngoại lai.",
+  "Các nguồn sai lệch tiềm ẩn (potential sources of bias) phải được nhận diện và thảo luận trong protocol, kèm theo chi tiết về cách thức khám phá và xử lý các sai lệch này.",
+  "Để giảm thiểu sai lệch khi so sánh các nhóm, nhóm đối chứng ngoại lai cần phải tương đồng tối đa với nhóm thử nghiệm, bao gồm đặc điểm bệnh nhân, thông tin thu thập và thời điểm đánh giá."
+ ],
+ "details_en": [
+  "The MHRA has published a new guideline on using real-world data to form external control arms in clinical trials intended to support regulatory decisions for new medicines.",
+  "While fully powered randomized controlled trials (RCTs) should be used where possible, the guideline explains how RWD can serve as an external control where a traditional RCT is infeasible or unethical.",
+  "The guideline indicates a preference for a randomized trial with an internal control arm augmented with external controls, rather than a single-arm trial relying solely on an external control.",
+  "The trial protocol must adhere to the same standard, style, and level of detail expected for a traditional randomized controlled trial.",
+  "Protocols must provide robust justification for the selection of included data sources and the methodologies used to construct the external control arm.",
+  "Potential sources of bias must be identified and discussed within the protocol, along with specific details on how these biases will be explored and addressed.",
+  "To minimize bias during group comparisons, the external control arm should mirror the trial group as closely as possible, including patient characteristics, collected information, and the timing of assessments."
+ ],
+ "affected_vi": "Các nhà phát triển dược phẩm, nhà tài trợ thử nghiệm lâm sàng và các nhà nghiên cứu đang chuẩn bị hồ sơ nộp lên MHRA cho các loại thuốc mới.",
+ "affected_en": "Pharmaceutical developers, clinical trial sponsors, and researchers preparing submissions to the MHRA for new medicines.",
+ "timeline": [
+  {
+   "date": "2026-12-08",
+   "event_vi": "MHRA chính thức công bố hướng dẫn mới về việc sử dụng RWD làm nhóm đối chứng ngoại lai trong thử nghiệm lâm sàng.",
+   "event_en": "The MHRA officially published the new guideline on the use of RWD as external control arms in clinical trials."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà phát triển dược phẩm có thể cân nhắc áp dụng hướng dẫn này khi thiết kế thử nghiệm lâm sàng cho các trường hợp khó thực hiện RCT truyền thống.",
+  "Cần đảm bảo protocol thử nghiệm lâm sàng sử dụng RWD đạt mức độ chi tiết và tiêu chuẩn cao, giải trình rõ ràng về nguồn dữ liệu và kiểm soát sai lệch.",
+  "Theo dõi sát các tài liệu hướng dẫn tiếp theo trong chuỗi chuyên đề về RWD của MHRA để cập nhật các yêu cầu quản lý mới nhất."
+ ],
+ "implications_en": [
+  "Drug developers may consider applying this guideline when designing clinical trials where traditional RCTs are challenging to conduct.",
+  "It is essential to ensure that clinical trial protocols utilizing RWD meet high standards of detail, with clear justifications for data sources and rigorous bias management.",
+  "Closely monitor subsequent guidance documents in the MHRA's RWD series to stay updated on evolving regulatory requirements."
+ ],
+ "source_excerpt": "Press release New MHRA guideline on use of real world data external control arms in clinical trials MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions. From: Medicines and Healthcare products Regulatory Agency Published: 8 December 2026 The Medicines and Healthcare products Regulatory Agency (MHRA) has today published a new guideline on the use of real-world data to form external control arms in clinical trials intended to support regulatory decisions. This new MHRA guideline is part of a wider series on the use of real-world data to support regulatory decisions. Professor Jacob George, Chief Medical and Scientific Officer said: “We are modernising regulation to bring effective medicines to patients sooner. Today’s guideline will help developers design clinical trials that use real-world data as an external control to provide evidence on the safety and efficacy of new medicines. Appropriate use of real world data could make clinical studies more efficient and provide evidence that better reflects patients in clinical practice.” The MHRA maintains that a fully powered randomised controlled trial should be used where possible. However, the new guideline explains how real-world data can be used as an external control where a traditional randomised controlled trial may be infeasible or unethical. Today’s guideline includes the following points: A randomised trial with an internal control arm which is augmented with external controls is preferred to a single-arm trial with only an external control. The protocol for the trial should be of the same standard, style and level of detail as would be expected for a traditional randomised controlled trial. It must provide robust justification for the selection of the data sources included and the methods for constructing the external control arm. Potential sources of bias should be identified and discussed in the protocol along with details of how these will be explored and addressed. To minimise bias when comparing groups, the external control arm should be as similar as possible to the trial group, including patient characteristics, the information collected and the timing of assessments. Notes to editors The Medicines and Healthcare products Regulatory Agency (MHRA) is responsible for regulating all medicines and medical devices in the UK by ensuring they work and are acceptably safe. All our work is underpinned by robust …"
+}

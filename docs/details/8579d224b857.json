@@ -1,0 +1,49 @@
+{
+ "background_vi": "FDA đã chính thức phê duyệt thuốc viên nén Foundayo (orforglipron) dành cho người lớn mắc bệnh đái tháo đường týp 2 nhằm cải thiện việc kiểm soát đường huyết. Thuốc này được sử dụng kết hợp với chế độ ăn kiêng và tập luyện thể lực. Trước đây, Foundayo đã được FDA chấp thuận cho chỉ định kiểm soát cân nặng ở bệnh nhân béo phì hoặc thừa cân.",
+ "background_en": "The FDA has officially approved Foundayo (orforglipron) tablets for the improvement of glycemic control in adults with type 2 diabetes mellitus. The medication is intended for use in conjunction with a reduced-calorie diet and increased physical activity. Foundayo was previously approved for weight management in adults with obesity or overweight with related comorbidities.",
+ "details_vi": [
+  "Foundayo (orforglipron) là thuốc chủ vận thụ thể GLP-1 đường uống, được phê duyệt để kiểm soát đường huyết ở bệnh nhân đái tháo đường týp 2.",
+  "Hiệu quả của thuốc được đánh giá qua năm thử nghiệm lâm sàng, trong đó Foundayo được sử dụng đơn trị liệu hoặc kết hợp với các thuốc tiểu đường khác như metformin, sulfonylureas, SGLT2 inhibitors và insulin glargine.",
+  "Kết quả cho thấy bệnh nhân sử dụng Foundayo liều dùng một lần mỗi ngày đạt được sự sụt giảm đáng kể chỉ số HbA1c so với nhóm đối chứng.",
+  "Các tác dụng phụ phổ biến bao gồm buồn nôn, tiêu chảy, nôn mửa, đau đầu, mệt mỏi, rụng tóc và chóng mặt.",
+  "Thuốc đi kèm các cảnh báo nghiêm trọng về viêm tụy, các vấn đề dạ dày, mất nước gây tổn thương thận, hạ đường huyết khi dùng kèm insulin/sulfonylureas, phản ứng dị ứng, bệnh võng mạc tiểu đường, bệnh túi mật cấp tính và rủi ro hít sặc khi gây mê.",
+  "Đặc biệt, Foundayo bao gồm cảnh báo mới về bệnh thần kinh thị giác thiếu máu cục bộ trước không do viêm động mạch (NAION) và cảnh báo đóng khung (boxed warning) về nguy cơ gây khối u tế bào C tuyến giáp.",
+  "Chống chỉ định dùng thuốc cho bệnh nhân có tiền sử cá nhân hoặc gia đình mắc ung thư tuyến giáp thể tủy hoặc hội chứng Multiple Endocrine Neoplasia 2.",
+  "Hồ sơ đăng ký này đã được đánh giá thông qua chương trình thí điểm Sứ mệnh ưu tiên quốc gia (CNPV) của FDA nhằm đẩy nhanh việc phê duyệt các liệu pháp ưu tiên y tế công cộng."
+ ],
+ "details_en": [
+  "Foundayo (orforglipron) is an oral GLP-1 receptor agonist approved to improve glycemic control in adults with type 2 diabetes.",
+  "The drug's efficacy was studied across five clinical trials, where Foundayo was assessed as monotherapy or as an add-on to other diabetes treatments including metformin, sulfonylureas, SGLT2 inhibitors, and insulin glargine.",
+  "In all five trials, patients taking Foundayo once daily demonstrated a meaningful reduction in hemoglobin A1C compared to placebo or other established diabetes therapies.",
+  "Commonly reported adverse reactions include nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness.",
+  "Safety warnings and precautions include pancreatitis, gastrointestinal disorders, dehydration linked to kidney injury, hypoglycemia, serious allergic reactions, diabetic retinopathy, acute gallbladder disease, and pulmonary aspiration during anesthesia.",
+  "The label includes a new warning regarding non-arteritic anterior ischemic optic neuropathy (NAION) and a boxed warning for the risk of thyroid C-cell tumors.",
+  "The medication is contraindicated in patients with a personal or family history of medullary thyroid cancer or patients with Multiple Endocrine Neoplasia syndrome 2.",
+  "The application was reviewed under the Commissioner’s National Priority Voucher (CNPV) pilot program to accelerate access to high-priority public health therapies."
+ ],
+ "affected_vi": "Các nhà sản xuất thuốc chuyển hóa, bác sĩ điều trị đái tháo đường và bệnh nhân mắc đái tháo đường týp 2 tại Hoa Kỳ là những đối tượng chịu tác động chính bởi phê duyệt này.",
+ "affected_en": "Manufacturers of metabolic medications, clinicians specializing in diabetes management, and adult patients with type 2 diabetes in the United States are primarily affected by this approval.",
+ "timeline": [
+  {
+   "date": "2026-11-09",
+   "event_vi": "FDA phát hành thông báo an toàn thuốc liên quan đến NAION.",
+   "event_en": "FDA released a Drug Safety Communication regarding NAION."
+  },
+  {
+   "date": "2026-12-11",
+   "event_vi": "FDA phê duyệt Foundayo cho chỉ định đái tháo đường týp 2.",
+   "event_en": "FDA approved Foundayo for the indication of type 2 diabetes mellitus."
+  }
+ ],
+ "implications_vi": [
+  "Các chuyên viên đăng ký thuốc cần lưu ý danh mục cảnh báo an toàn mới (đặc biệt là NAION) để cập nhật cho các sản phẩm cùng nhóm GLP-1 tương tự.",
+  "Theo dõi chặt chẽ dữ liệu lâm sàng đối với các thuốc GLP-1 đang trong quá trình đăng ký hoặc kiểm soát hậu mãi tại Việt Nam.",
+  "Cần rà soát lại thông tin kê đơn (PI) và tờ hướng dẫn sử dụng (SmPC) nếu thuốc này dự kiến nộp hồ sơ đăng ký tại Việt Nam, đặc biệt lưu ý các chống chỉ định về ung thư tuyến giáp."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals should take note of the new safety warnings, particularly NAION, to ensure relevant product labels are reviewed and updated where applicable.",
+  "Monitor clinical data developments for GLP-1 receptor agonists currently under registration or post-market surveillance in Vietnam.",
+  "Review the Prescribing Information (PI) for Foundayo if an application for market authorization is planned in Vietnam, focusing on the contraindications related to thyroid cancer."
+ ],
+ "source_excerpt": "The U.S. Food and Drug Administration has approved Foundayo (orforglipron) tablets to improve glycemic control in adults with type 2 diabetes mellitus. Foundayo should be used in conjunction with a reduced-calorie diet and increased physical activity. Foundayo was previously approved to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight with at least one weight-related co-existing condition. Condition Type 2 diabetes mellitus is a chronic disease that causes high blood glucose (blood sugar) levels because the body does not make enough insulin or does not use insulin effectively. Insulin helps regulate blood glucose by moving glucose from the blood into cells and by reducing the amount of glucose produced by the liver. Data Supporting Foundayo The effectiveness of Foundayo, when used along with diet and exercise to reduce blood glucose, was studied in five clinical trials in adults with inadequately controlled type 2 diabetes. Foundayo was studied alone and in combination with other diabetes medications, including metformin, sulfonylureas, sodium-glucose cotransporter-2 (SGLT2) inhibitors, and/or insulin glargine. In these trials, Foundayo taken once daily was compared with placebo or other approved treatments for type 2 diabetes (dapagliflozin, oral semaglutide, or insulin glargine). In all five trials, adults taking Foundayo once daily had a meaningful reduction in hemoglobin A1C (A1C), a measure of average blood glucose, when used alone or as an add-on to other diabetes medications. Safety Information Foundayo’s safety findings were generally consistent with the known safety profiles of other GLP-1 receptor agonists. The most commonly reported side effects were nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness. Foundayo also has warnings and precautions for inflammation of the pancreas (pancreatitis), stomach problems, dehydration that can lead to kidney injury, hypoglycemia (low blood glucose) when combined with insulin or sulfonylureas, serious allergic reactions, diabetic retinopathy (damage to the eye’s retina), acute gallbladder disease, and pulmonary aspiration (breathing stomach contents into the lungs) during general anesthesia or deep sedation. There is also a new warning for non-arteritic anterior ischemic optic neuropathy (NAION, described in the November 9, 2026, Drug Safety Communication ). Foundayo has a boxed warning for the risk of thyroid C-cell …"
+}
