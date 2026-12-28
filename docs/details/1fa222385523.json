@@ -1,0 +1,43 @@
+{
+ "background_vi": "MHRA đã đưa ra hướng dẫn giám sát tạm thời đối với thuốc Duvyzat (givinostat) sau khi ghi nhận nhiều báo cáo quốc tế về các trường hợp tử vong ở bệnh nhân mắc bệnh loạn dưỡng cơ Duchenne (DMD). Cơ quan quản lý đang đề xuất cập nhật thông tin sản phẩm và các biện pháp giảm thiểu rủi ro liên quan đến kéo dài khoảng QT, trong khi chờ kết quả rà soát độc lập cuối cùng.",
+ "background_en": "The MHRA has issued interim monitoring advice for Duvyzat (givinostat) following international reports of deaths in patients with Duchenne muscular dystrophy (DMD). The regulatory authority is proposing product information updates and risk mitigation measures related to QT prolongation while awaiting the final independent review.",
+ "details_vi": [
+  "MHRA khuyến cáo tiếp tục tránh sử dụng Duvyzat ở những bệnh nhân có nguy cơ cao bị loạn nhịp thất, bao gồm người mắc hội chứng QT dài bẩm sinh, bệnh mạch vành, rối loạn điện giải hoặc đang dùng các thuốc gây kéo dài khoảng QT.",
+  "Cán bộ y tế cần thực hiện điện tâm đồ (ECG) trước khi khởi trị, trong vòng 2-4 tuần sau khi bắt đầu dùng givinostat, và sau đó mỗi 6 tháng một lần theo hướng dẫn lâm sàng của Duchenne Care UK (North Star).",
+  "Theo dõi điện tâm đồ lưu động 24 giờ (Holter ECG) cần được thực hiện ở thời điểm ban đầu (baseline) và lặp lại khi bệnh nhân đạt liều ổn định.",
+  "Điện giải đồ huyết thanh bao gồm kali, magiê và canxi phải được theo dõi với tần suất tương đương xét nghiệm máu huyết học: mỗi 2 tuần trong 2 tháng đầu điều trị, vào tháng thứ 3, và sau đó mỗi 3 tháng.",
+  "Duvyzat (givinostat) thuộc nhóm thuốc có tam giác đen (black triangle medicine), chịu sự giám sát bổ sung và mọi nghi ngờ về phản ứng có hại cần được báo cáo qua hệ thống Yellow Card."
+ ],
+ "details_en": [
+  "The MHRA advises continuing to avoid using Duvyzat in patients at increased risk for ventricular arrhythmias, such as those with congenital long QT syndrome, coronary artery disease, electrolyte disturbances, or those taking other medicines known to cause QT prolongation.",
+  "Healthcare professionals must obtain ECGs before initiating treatment, within 2-4 weeks after starting givinostat, and every 6 months thereafter, in line with Duchenne Care UK (North Star) clinical guidance.",
+  "A 24-hour ambulatory ECG monitoring must be undertaken at baseline and repeated when the patient is on a stable dose of medication.",
+  "Serum electrolytes including potassium, magnesium, and calcium must be monitored at the same frequency as haematological bloods: every 2 weeks for the first 2 months of treatment, at month 3, and every 3 months thereafter.",
+  "Duvyzat (givinostat) is a black triangle medicine subject to additional monitoring, and all suspected adverse drug reactions must be reported via the Yellow Card scheme."
+ ],
+ "affected_vi": "Bệnh nhân mắc chứng loạn dưỡng cơ Duchenne (DMD) đang điều trị bằng Duvyzat (givinostat), các bác sĩ chuyên khoa thần kinh, tim mạch, nhi khoa và các cán bộ y tế kê đơn thuốc này.",
+ "affected_en": "Patients with Duchenne muscular dystrophy (DMD) treated with Duvyzat (givinostat), specialists in neurology, cardiology, paediatrics, and healthcare professionals prescribing this medication.",
+ "timeline": [
+  {
+   "date": "2025-11",
+   "event_vi": "Nhãn hàng phát hành thông báo gửi đến nhân viên y tế (DHPC) về các ca tử vong quốc tế ở bệnh nhân DMD dùng Duvyzat.",
+   "event_en": "The Marketing Authorisation holder issued a Direct Healthcare Professional Communication (DHPC) regarding international deaths in DMD patients taking Duvyzat."
+  },
+  {
+   "date": "2026-11-05",
+   "event_vi": "MHRA công bố cập nhật Drug Safety Update, đưa ra hướng dẫn giám sát tạm thời và đề xuất thay đổi thông tin sản phẩm.",
+   "event_en": "The MHRA published a Drug Safety Update providing interim monitoring advice and proposed product information changes."
+  }
+ ],
+ "implications_vi": [
+  "Cần theo dõi sát các cập nhật tiếp theo từ MHRA và EMA về thông tin kê đơn chính thức của givinostat.",
+  "Rà soát quy trình theo dõi an toàn tim mạch (ECG, điện giải đồ) đối với các thuốc có nguy cơ kéo dài khoảng QT tương tự tại cơ sở điều trị nếu có.",
+  "Lưu ý các yêu cầu giám sát bổ sung đối với thuốc thuộc danh mục theo dõi đặc biệt (black triangle)."
+ ],
+ "implications_en": [
+  "Closely monitor future updates from the MHRA and EMA regarding the official prescribing information for givinostat.",
+  "Review cardiovascular safety monitoring procedures (ECGs, electrolytes) for drugs with similar QT prolongation risks in clinical settings where applicable.",
+  "Note the additional monitoring requirements for medicines under special safety tracking (black triangle)."
+ ],
+ "source_excerpt": "Duvyzat®▼ (givinostat): interim advice on risk mitigation measures following reports of deaths in patients while taking givinostat There have been several reports internationally of deaths in patients with Duchenne muscular dystrophy (DMD) while being treated with Duvyzat® (givinostat). Following a review of these cases and associated evidence, the MHRA has proposed updates to the product information. From: Medicines and Healthcare products Regulatory Agency Published: 5 November 2026 Therapeutic area: Cardiovascular disease and lipidology , Neurology , Paediatrics and neonatology and Pharmacy Published: 5 November 2026 Summary There have been several reports internationally of deaths in patients with Duchenne muscular dystrophy (DMD) while being treated with Duvyzat® (givinostat). Following a review of these cases and associated evidence, the MHRA has proposed updates to the product information. Interim monitoring advice is being provided by the MHRA based on these proposals, pending independent review and finalisation of the MHRA’s position. Advice for Healthcare Professionals: continue to refrain from using Duvyzat® in patients at increased risk for ventricular arrhythmias, such as those with congenital long QT syndrome, coronary artery disease, electrolyte disturbances, or those taking other medicines known to cause QT prolongation continue to follow the Duchenne Care UK (North Star) clinical guidance, which provides information on cardiac monitoring and clinical monitoring obtain ECGs before initiating treatment, within 2-4 weeks after starting givinostat, and then every 6 months thereafter, in line with Duchenne Care UK (North Star) clinical guidance. The guidance also provides advice on thresholds for cardiology input. Additionally, the MHRA advises that 24-hour ambulatory ECG monitoring should also be undertaken at baseline, and repeated when the patient is on a stable dose of medication the MHRA also advises that serum electrolytes (including potassium, magnesium and calcium) should be monitored at the same frequency as haematological bloods every 2 weeks for the first 2 months of treatment, at month 3, and then every 3 months thereafter Duvyzat®▼ (givinostat) is a black triangle medicine and is subject to additional monitoring. Report ALL suspected adverse drug reactions associated with Duvyzat® on a Yellow Card Advice for Healthcare Professionals to Provide to Patients: a small number of deaths have been reported outside the UK in people with …"
+}

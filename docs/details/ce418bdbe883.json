@@ -1,0 +1,55 @@
+{
+ "background_vi": "Các đơn xin cấp phép thuốc cho bệnh hiếm đang chiếm tỷ trọng ngày càng lớn trong tổng số hoạt chất mới và chỉ định mới được các cơ quan quản lý xem xét. Tuy nhiên, các nghiên cứu lâm sàng trong lĩnh vực này thường gặp khó khăn do quần thể bệnh nhân rất nhỏ và biểu hiện bệnh không đồng nhất, đòi hỏi phải tận dụng dữ liệu lịch sử tự nhiên và sổ đăng ký bệnh nhân. Do thiếu sự hài hòa về kỳ vọng quản lý giữa các cơ quan, dữ liệu được tạo ra thường không đạt tiêu chuẩn phù hợp để sử dụng (fit-for-use) trong việc ra quyết định quản. Ủy ban Quản lý ICH đã phê duyệt Bản thảo Khái niệm E24 vào tháng 11 năm 2026 để xây dựng bộ hướng dẫn chung.",
+ "background_en": "Rare disease applications constitute a significant share of New Active Substances and indication expansions reviewed by regulatory authorities. However, clinical trials in rare disease drug development are conducted in small populations and complicated by heterogeneous disease manifestations, necessitating the leverage of natural history and patient registry data. Due to a lack of harmonized regulatory expectations, generated data are often deemed not fit-for-use for regulatory decision-making. The ICH Management Committee endorsed the E24 Concept Paper in November 2026 to establish a harmonized guidance.",
+ "details_vi": [
+  "Hướng dẫn ICH E24 mới sẽ cung cấp các nguyên tắc cấp cao, được hài hòa hóa nhằm hỗ trợ việc sử dụng thích hợp dữ liệu lịch sử tự nhiên và sổ đăng ký trong phát triển thuốc bệnh hiếm.",
+  "Phạm vi ứng dụng quản lý của dữ liệu bao gồm: định hướng thiết kế và thực hiện thử nghiệm lâm sàng (lựa chọn bệnh nhân, thời gian thử nghiệm, lựa chọn tiêu chí đánh giá, ngẫu nhiên hóa và kế hoạch thống kê); hỗ trợ phát triển và sử dụng biomarker cũng như các đánh giá kết quả lâm sàng.",
+  "Dữ liệu này cũng đóng góp vào việc đánh giá tính an toàn và hiệu quả của sản phẩm, đồng thời tạo nền tảng cho việc theo dõi dài hạn bao gồm các nghiên cứu hậu mại đối với các liệu pháp được phê duyệt.",
+  "Sản phẩm bàn giao cốt lõi của hướng dẫn sẽ bao gồm định nghĩa và phân loại các nghiên cứu lịch sử tự nhiên và sổ đăng ký, cùng với các nguyên tắc tạo lập, đánh giá và phân tích dữ liệu phục vụ mục đích quản lý.",
+  "Nhóm làm việc chuyên trách (EWG) sẽ phối hợp với nhóm E23 EWG để đảm bảo sự thống nhất và tránh trùng lặp về các nguyên tắc chung thu thập dữ liệu thực tế (RWD), trong khi E24 tập trung vào các cân nhắc đặc thù của bệnh hiếm.",
+  "Kế hoạch tổng thể đặt mục tiêu hoàn thành hướng dẫn trong vòng 3 năm kể từ khi thành lập nhóm làm việc, với mốc thời gian đạt Bước 2a/2b vào quý 2 năm 2028 và Bước 4 thông qua Hướng dẫn chính thức vào quý 2 năm 2029."
+ ],
+ "details_en": [
+  "The new ICH E24 Guideline will provide high-level, harmonized, principles-based guidance to support the appropriate use of natural history and registry data for rare disease drug development.",
+  "The intended regulatory uses of the data include informing clinical trial design and conduct (patient selection, trial duration, endpoint selection, randomization factors, and statistical planning); and supporting the development and use of biomarkers and clinical outcome assessments.",
+  "The data will also contribute to the evaluation of product efficacy and safety, while forming the foundation for long-term follow-up including post-marketing studies for approved therapies.",
+  "Core deliverables of the guideline include definitions and types of natural history studies and registries, alongside principles for generating, evaluating, and analyzing natural history and registry data for regulatory uses.",
+  "The Expert Working Group will coordinate with the E23 EWG to ensure alignment and avoid duplication on general real-world data collection principles, while E24 focuses specifically on rare disease considerations.",
+  "The overall plan aims to complete the guideline within 3 years of the working group's appointment, targeting Steps 2a/2b endorsement by Q2 2028 and Step 4 adoption of the Final Guideline by Q2 2029."
+ ],
+ "affected_vi": "Các công ty dược phẩm phát triển thuốc điều trị bệnh hiếm, nhà nghiên cứu học thuật, nhóm vận động bệnh nhân và các cơ quan quản lý dược phẩm trên toàn cầu.",
+ "affected_en": "Pharmaceutical sponsors developing rare disease treatments, academic researchers, patient advocacy groups, and global regulatory authorities.",
+ "timeline": [
+  {
+   "date": "2026-11-15",
+   "event_vi": "Ủy ban Quản lý ICH phê duyệt Bản thảo Khái niệm E24 (ICH MC Endorsement of E24 Concept Paper)",
+   "event_en": "ICH Management Committee endorsed the E24 Concept Paper"
+  },
+  {
+   "date": "2028-Q2",
+   "event_vi": "Ký kết tài liệu kỹ thuật Bước 1 / phê duyệt Bước 2a/b bản thảo hướng dẫn E24 và phát hành để lấy ý kiến công khai",
+   "event_en": "Step 1 sign-off of E24 Technical Document / Step 2 a/b endorsement of draft E24 Guideline and release for public consultation"
+  },
+  {
+   "date": "2028-Q4",
+   "event_vi": "Bắt đầu phát triển tài liệu đào tạo của EWG và tương tác với các bên liên quan",
+   "event_en": "Begin development of E24 EWG Training Materials and Stakeholder Engagement"
+  },
+  {
+   "date": "2029-Q2",
+   "event_vi": "Ký kết tài liệu Bước 3 của bản thảo hướng dẫn E24 / thông qua Bước 4 Hướng dẫn E24 chính thức",
+   "event_en": "Step 3 documents and sign-off of draft E24 Guideline / Step 4 adoption of Final E24 Guideline"
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược phẩm tại Việt Nam có phát triển sản phẩm thuốc cho bệnh hiếm cần theo dõi sát tiến trình của guideline E24 để chuẩn hóa cách tiếp cận dữ liệu lịch sử tự nhiên và sổ đăng ký bệnh nhân.",
+  "Cần lưu ý các tiêu chuẩn về chất lượng dữ liệu, thiết kế nghiên cứu và phương pháp phân tích khi sử dụng dữ liệu thế giới thực (RWD) cho việc nộp hồ sơ đăng ký thuốc bệnh hiếm.",
+  "Cơ quan quản lý tại Việt Nam (DAV) thường tham chiếu các tiêu chuẩn quốc tế của ICH khi xem xét các bộ dữ liệu phức tạp hoặc dữ liệu từ quần thể bệnh nhân nhỏ, do đó việc tuân thủ sớm các nguyên tắc fit-for-use sẽ giúp gia tăng tính khả thi của hồ sơ."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies developing rare disease therapies should closely monitor the progress of the E24 guideline to standardize their approach to natural history data and patient registries.",
+  "Attention should be paid to data quality standards, study designs, and analytic methods when utilizing real-world data for rare disease drug marketing authorization applications.",
+  "Regulatory authorities such as DAV frequently reference ICH standards when reviewing complex datasets or data from small patient populations, making early compliance with fit-for-use principles beneficial for submission feasibility."
+ ],
+ "source_excerpt": "E24: Natural History Studies and Patient Registries to Advance Rare Disease Drug Development Endorsed by the Management Committee on 15 November 2026 1. Background to the proposal and statement of the perceived problem Rare disease applications constitute a significant share of New Active Substances (NAS) and indication expansions reviewed by regulatory authorities. Regulatory agencies have observed a consistent upward trend in the proportion of NAS marketing applications and approvals for rare diseases. These marketing applications are often for serious and life-threatening rare conditions with limited or no available therapies. Clinical trials in rare disease drug development are conducted in small or very small study populations and are further complicated by heterogeneous disease manifestations. Consequently, generating and leveraging fit-for-use natural history and registry data is imperative to advance drug development in rare diseases. These data can be critical to inform the design and conduct of clinical trials and can contribute to assessments of safety and efficacy. Despite the increasing use of natural history and registry data in rare disease drug development, natural history studies and patient registries are often established without a clear understanding of the requirements for their intended regulatory use. As a result, generated data may not be suitable for regulatory use, resulting in limited utility in supporting the development of rare disease treatments. 2. Type of harmonisation action proposed The new Guideline will provide high-level, harmonised, principles-based guidance to support the appropriate use of natural history and registry data for rare disease drug development. Establishing harmonised expectations for different regulatory uses will inform the design and conduct of natural history studies and patient registries, increasing the potential for the data generated to be fit-for-use. 3. Issues to be resolved and expected deliverable(s) Issues to be resolved: Challenges with Rare Disease Drug Development The lack of a well-characterised natural history, including information on disease course, clinical outcomes, biomarkers, and prognostic factors, limits the ability to inform clinical trial design in rare diseases. In addition, the small and often heterogeneous patient populations pose challenges to conducting adequately sized, randomised clinical trials. Given these challenges, it is critical to strive for high-quality natural …"
+}

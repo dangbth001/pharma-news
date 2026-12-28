@@ -1,0 +1,47 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) đã ban hành thông báo thu hồi Class 2 đối với thuốc Brintellix (vortioxetine) do Quadrant Pharmaceuticals Ltd nhập khẩu song song. Sự cố xuất phát từ lỗi đóng gói, trong đó các vỉ thuốc 5 mg bị đặt nhầm vào vỏ hộp carton dán nhãn 10 mg.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has issued a Class 2 recall for Brintellix (vortioxetine), imported by Quadrant Pharmaceuticals Ltd. The action was triggered by a packaging error where 5 mg tablet blisters were incorrectly placed inside cartons labelled as 10 mg.",
+ "details_vi": [
+  "Lô bị ảnh hưởng mang số hiệu 2856920/4245Z (MAX 4245Z), với hạn dùng đến tháng 08/2029.",
+  "Sự cố ảnh hưởng đến các vỉ thuốc 5 mg được đóng gói nhầm trong vỏ hộp ngoài ghi hàm lượng 10 mg.",
+  "Việc thu hồi được thực hiện ở mức độ Class 2, nhằm mục đích ngăn chặn việc bệnh nhân sử dụng sai liều lượng.",
+  "Đối với nhân viên y tế, MHRA yêu cầu kiểm tra toàn bộ tồn kho các lô nhập khẩu song song (PLPI: 20774/2321) và cách ly các đơn vị sản phẩm thuộc lô bị ảnh hưởng.",
+  "Rủi ro lâm sàng chính khi dùng nhầm liều thấp hơn (5 mg thay vì 10 mg) là giảm hiệu quả điều trị, dẫn đến nguy cơ tái phát các triệu chứng trầm cảm.",
+  "Bệnh nhân được khuyến cáo kiểm tra đối chiếu giữa hàm lượng ghi trên vỉ thuốc và vỏ hộp, đồng thời liên hệ hiệu thuốc nếu phát hiện sự không đồng nhất."
+ ],
+ "details_en": [
+  "The affected lot is batch number 2856920/4245Z (secondary batch number MAX 4245Z), with an expiry date of 08/2029.",
+  "The defect involves 5 mg Brintellix tablets being incorrectly packed within secondary cartons labelled as 10 mg.",
+  "The recall is classified as Class 2, aimed at preventing patient exposure to incorrect dosage strengths.",
+  "Healthcare professionals are instructed to quarantine all existing stock of these specific parallel-imported packs (PLPI: 20774/2321) and return them to the supplier.",
+  "The clinical risk of taking the lower dose (5 mg instead of 10 mg) is reduced efficacy, which may lead to the persistence or worsening of depressive symptoms.",
+  "Patients are advised to verify that the strength on their tablet blisters matches the strength printed on the carton and their prescription."
+ ],
+ "affected_vi": "Các cơ sở phân phối, nhà thuốc, bác sĩ kê đơn và bệnh nhân đang sử dụng thuốc Brintellix 10 mg (nhập khẩu song song bởi Quadrant Pharmaceuticals Ltd).",
+ "affected_en": "Distribution centers, pharmacies, general practitioners, and patients currently prescribed Brintellix 10 mg (parallel-imported by Quadrant Pharmaceuticals Ltd).",
+ "timeline": [
+  {
+   "date": "2026-10-07",
+   "event_vi": "Ngày bắt đầu phân phối lô thuốc bị ảnh hưởng.",
+   "event_en": "Date when the affected batch was first distributed."
+  },
+  {
+   "date": "2026-11-24",
+   "event_vi": "MHRA công bố quyết định thu hồi Class 2.",
+   "event_en": "MHRA issued the Class 2 recall notification."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát quy trình nhập khẩu song song để đảm bảo tính đồng nhất giữa nhãn hộp ngoài và vỉ thuốc bên trong.",
+  "Kiểm tra lại quy trình kiểm soát chất lượng tại kho trung chuyển đối với các thuốc đã dán lại nhãn (re-labelling).",
+  "Theo dõi các thông báo thu hồi tương tự từ các cơ quan quản lý dược phẩm quốc tế (như MHRA, EMA) để kịp thời rà soát tồn kho tại Việt Nam (nếu có các sản phẩm tương tự).",
+  "Tăng cường kiểm tra cảm quan sản phẩm đối với các sản phẩm nhập khẩu dạng đóng gói lại."
+ ],
+ "implications_en": [
+  "Review parallel import procedures to ensure consistency between secondary carton labelling and primary blister content.",
+  "Audit quality control processes in warehouses, specifically for products that undergo re-labelling.",
+  "Monitor global drug recall alerts (e.g., MHRA, EMA) to proactively assess any potential impact on local supply chains.",
+  "Enhance visual inspection protocols for incoming batches of re-packed or parallel-imported medicinal products."
+ ],
+ "source_excerpt": "Class 2 Medicines Recall: Quadrant Pharmaceuticals Limited (Parallel Import), Brintellix 5 mg film-coated tablets, EL(26)A/49 Quadrant Pharmaceuticals Ltd is recalling one batch of Brintellix 5 mg film-coated tablets (mislabelled as 10 mg tablets) due to a labelling error with the product strength impacting an unknown number of units. From: Medicines and Healthcare products Regulatory Agency Published: 24 November 2026 Message type: Medicines recall/notification Medical specialty: Dispensing GP practices and Pharmacy Issued: 24 November 2026 DMRC reference number DMRC- 41342836 Marketing Authorisation Holder Quadrant Pharmaceuticals Limited (Parallel Import) Medicine Details Brintellix 5 mg Film-coated tablets (incorrectly packed as Brintellix 10 mg Film-coated tablets) PLPI: 20774/2321 Active Ingredient: vortioxetine GTIN (5 mg tablets): 05 060537 816784 GTIN (10 mg tablets): 05 060537 816791 Affected Lot Batch Numbers Batch No. Expiry Date Pack Size First Distributed 2856920/4245Z (MAX 4245Z) 08/2029 28 film-coated tablets 07/10/2026 Background Quadrant Pharmaceuticals Ltd is recalling one batch of Brintellix 5 mg film-coated tablets (mislabelled as 10 mg tablets) due to a labelling error with the product strength impacting an unknown number of units. A number of packs containing Brintellix 5 mg film-coated tablets have been supplied in sealed cartons labelled as Brintellix 10 mg film-coated tablets. Only the parallel imported packs are impacted by this defect. Advice for Healthcare Professionals Check any parallel imported packs of Brintellix 10 mg tablets with the batch number 2856920 and secondary batch number MAX 4245Z. If you are in receipt of these tablets, quarantine all remaining stock and return it to your supplier using your supplier’s approved process. Where possible, patients provided with a parallel imported Brintellix 10 mg pack from this batch should be contacted and told to confirm the strength stated on the tablet blisters matches that on the carton and their prescribed medication. Should a patient be in possession of a pack with the incorrect medicine, pharmacy teams should exercise their professional judgement to supply the correct medication. Should a patient prescribed Brintellix 10 mg inadvertently take Brintellix 5 mg, the clinical risk to the patient is possible reduced effectiveness. This can cause a persistence or worsening of depressive symptoms, recurrence of major depressive episodes and, in susceptible patients, potentially …"
+}

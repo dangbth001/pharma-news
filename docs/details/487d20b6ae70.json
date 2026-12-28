@@ -1,0 +1,55 @@
+{
+ "background_vi": "B. Braun Medical Inc. đã phát động thu hồi dòng sản phẩm dây truyền máu Streamline dùng cho máy lọc máu Dialog+ do lỗi trong quá trình sản xuất. Lỗi này xuất phát từ việc thiếu bước bôi dung môi trong khâu lắp ráp, dẫn đến liên kết lỏng lẻo tại đầu nối máy lọc máu và tiềm ẩn nguy cơ nghiêm trọng cho bệnh nhân chạy thận.",
+ "background_en": "B. Braun Medical Inc. initiated a recall for the Streamline Bloodline Set used with the Dialog+ hemodialysis system due to a manufacturing defect. The issue stems from a missed solvent application step during assembly, resulting in inadequate bonding at the dialyzer connector and posing serious potential risks to hemodialysis patients.",
+ "details_vi": [
+  "Sản phẩm bị thu hồi là Streamline Bloodline Set dùng cho hệ thống lọc máu Dialog+, model SL-2010M2096, với các UDI-DI gồm 04046964367786 và 04046964367779.",
+  "Các lô bị ảnh hưởng cụ thể bao gồm: A2600099, A2600128 và A2600136.",
+  "Nguyên nhân thu hồi do thiếu bước bôi dung môi bắt buộc trong quá trình lắp ráp, khiến đầu nối dây truyền máu không được liên kết đầy đủ và có thể bị tách rời hoặc rò rỉ trong quá trình mồi (priming) hoặc điều trị.",
+  "Sự cố có thể dẫn đến mất máu ngoài cơ thể, đông máu và tắc nghẽn mạch máu, hoặc không khí xâm nhập vào mạch máu gây thuyên tắc khí trong những trường hợp cực kỳ hiếm hoi.",
+  "Tính đến ngày 23/11/2026, nhà sản xuất đã ghi nhận 17 trường hợp thương tích nghiêm trọng nhưng chưa ghi nhận tử vong liên quan đến vấn đề này.",
+  "FDA đã xếp loại đây là đợt thu hồi mức độ Loại I (Class I Recall), là loại thu hồi nghiêm trọng nhất đối với thiết bị y tế.",
+  "Các cơ sở y tế và nhà phân phối được yêu cầu rà soát hàng tồn kho, ngừng sử dụng, cách ly sản phẩm và tiến hành trả lại cho nhà sản xuất kèm theo việc phản hồi Biểu mẫu Xác nhận Thu hồi Thiết bị Y tế cập nhật."
+ ],
+ "details_en": [
+  "The recalled product is the Streamline Bloodline Set for the Dialog+ Hemodialysis System, model SL-2010M2096, with UDI-DI 04046964367786 and 04046964367779.",
+  "Specific impacted lots include A2600099, A2600128, and A2600136.",
+  "The recall is due to the omission of a required solvent application step during assembly, causing inadequate bonding of the dialyzer connector which may detach or leak during priming or treatment.",
+  "This defect can lead to extracorporeal blood loss, clotting and occlusion of the blood circuit, or air ingress into the blood circuit with extremely rare risks of air embolism.",
+  "As of November 23, 2026, B. Braun Medical Inc. has reported 17 serious injuries and no deaths associated with this issue.",
+  "The FDA has classified this action as a Class I Recall, the most serious type of medical device recall.",
+  "Healthcare facilities and distributors are instructed to check inventory, cease use, quarantine affected products, return them to the manufacturer, and submit an updated Medical Device Recall Acknowledgment Form."
+ ],
+ "affected_vi": "Các cơ sở y tế, bệnh viện, trung tâm chạy thận nhân tạo, nhà phân phối và bệnh nhân đang sử dụng hệ thống lọc máu Dialog+ với bộ dây truyền máu Streamline thuộc các lô bị ảnh hưởng tại Hoa Kỳ.",
+ "affected_en": "Healthcare facilities, hospitals, hemodialysis centers, distributors, and patients utilizing the Dialog+ hemodialysis system with Streamline Bloodline Sets from the impacted lots in the U.S.",
+ "timeline": [
+  {
+   "date": "2026-10-20",
+   "event_vi": "B. Braun Medical Inc. gửi thư thông báo cho khách hàng bị ảnh hưởng về sự cố.",
+   "event_en": "B. Braun Medical Inc. sent a letter notifying affected customers of the issue."
+  },
+  {
+   "date": "2026-11-02",
+   "event_vi": "FDA phát hành thông báo Cảnh báo sớm (Early Alert) về vấn đề thiết bị có nguy cơ cao.",
+   "event_en": "The FDA issued an Early Alert communication to notify the public of a potentially high-risk device issue."
+  },
+  {
+   "date": "2026-11-23",
+   "event_vi": "B. Braun gửi thư cập nhật khuyến nghị các hành động thu hồi, cách ly và phản hồi biểu mẫu xác nhận.",
+   "event_en": "B. Braun sent an updated letter recommending actions including quarantine, product return, and acknowledgment form submission."
+  },
+  {
+   "date": "2026-12-01",
+   "event_vi": "FDA cập nhật thông tin, chính thức phân loại đây là đợt thu hồi Loại I và cập nhật số liệu thương tích.",
+   "event_en": "The FDA updated its communication to classify the issue as a Class I Recall and provided updates on recommended actions and injuries."
+  }
+ ],
+ "implications_vi": [
+  "Các cơ sở nhập khẩu và phân phối thiết bị y tế/dụng cụ kết hợp thuốc tại Việt Nam cần rà soát lại các lô hàng nhập khẩu từ B. Braun liên quan đến dòng sản phẩm dây truyền máu Streamline cho máy Dialog+.",
+  "Theo dõi chặt chẽ các cảnh báo an toàn từ FDA và nhà sản xuất đối với các thiết bị y tế loại kết hợp hoặc phụ trợ cho quá trình điều trị sinh học, lọc máu."
+ ],
+ "implications_en": [
+  "Medical device and drug-device combination importers and distributors in Vietnam should review their import shipments from B. Braun regarding Streamline bloodline sets for Dialog+ machines.",
+  "Closely monitor safety alerts issued by the FDA and manufacturers concerning medical devices used as accessories in biological or dialysis treatments."
+ ],
+ "source_excerpt": "This is an update to an Early Alert. The recommendations for what to do with the devices below and the number of reported serious injuries have changed . This recall involves removing certain devices from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it. Affected Product The FDA is aware that B. Braun Medical Inc. has issued a letter to affected customers recommending certain Hemodialysis Bloodlines be removed from where they are used or sold. Affected devices: Product Description: Streamline Bloodline Set for Dialog+ Model: SL-2010M2096 UDI-DI: 04046964367786; 04046964367779 Impacted Lots: A2600099, A2600128, A2600136 What to Do Ensure all users are informed of the recall. Identify and quarantine all affected devices. On October 20, 2026, B. Braun Medical Inc. sent a letter notifying affected customers of this issue. On November 23, 2026, B. Braun Medical Inc. sent an updated letter recommending the following actions: Ensure all users in your organization and other concerned persons are informed about this recall. If you are a distributor, please forward this notice to your consignees. Determine inventory of the affected items, cease use and quarantine product subject to recall. Return affected product to the manufacturer. If you have previously responded to prior notifications, B. Braun Medical Inc. is requesting you reply with an updated Medical Device Recall Acknowledgment Form confirming you are aware of the updated letter. Reason for Recall B.Braun Medical Inc. stated that the required solvent application step during assembly was not performed, resulting in inadequate bonding of the dialyzer connector. As a result, the bloodline connector may detach or leak during priming or dialysis treatment, potentially leading to blood loss, clotting and occlusion of the extracorporeal circuit, and/or air ingress into the blood circuit. If the arterial tubing detaches, partially separates, or leaks during dialysis treatment, blood may be lost from the extracorporeal circuit, and the treatment may need to be interrupted while the bloodline is replaced. In some cases, blood loss may also occur due to clotting and occlusion of the bloodline, requiring replacement of the extracorporeal circuit. Hemodialysis patients are medically fragile, and extracorporeal blood loss may require clinical assessment, corrective treatment, professional medical …"
+}

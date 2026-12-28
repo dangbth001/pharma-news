@@ -1,0 +1,55 @@
+{
+ "background_vi": "Merit Medical Systems đã ban hành thông báo thu hồi thiết bị y tế khẩn cấp cập nhật đối với hệ thống ống thông Surfacer Inside-Out Access Catheter System do rủi ro đầu ống thông bị tách rời. Thông báo ngày 25 tháng 11 năm 2026 này thay thế cho thông báo ban đầu ngày 9 tháng 10 năm 2026 và được FDA xếp loại là mức độ nghiêm trọng nhất.",
+ "background_en": "Merit Medical Systems issued an updated Urgent Medical Device Recall Notice for the Surfacer Inside-Out Access Catheter System due to the risk of catheter tip separation. This November 25, 2026 notice supersedes the initial October 9, 2026 notice and has been classified by the FDA as the most serious type of recall.",
+ "details_vi": [
+  "Sản phẩm bị thu hồi là hệ thống ống thông Surfacer Inside-Out Access Catheter System, mã số danh mục (Catalog Item) 600200/F, số lô (Lot Number) 3437520000, 3438950000, H3410062 và H3561463, mã UDI 00884450419809.",
+  "Nguyên nhân thu hồi là do phần đầu cản quang của bộ phận đưa dụng cụ Workstation Sheath Introducer có thể bị tách rời, không hoạt động như dự định và có khả năng trở thành dị vật trong mạch máu.",
+  "Sự cố này có thể dẫn đến các hậu quả nghiêm trọng bao gồm huyết khối, thuyên tắc phổi và tổn thương mạch máu (như xuất huyết và tổn thương mô mềm) trong quá trình cố gắng loại bỏ dị vật.",
+  "Tính đến ngày 24 tháng 11 năm 2026, nhà sản xuất đã ghi nhận 2 trường hợp thương tích nghiêm trọng và không có ca tử vong nào liên quan đến vấn đề này.",
+  "Khách hàng và cơ sở y tế được yêu cầu ngay lập tức ngừng sử dụng, rà soát kho hàng, thu hồi và cách ly toàn bộ các kit sản phẩm bị ảnh hưởng, bao gồm cả những linh kiện đã giữ lại theo hướng dẫn thu hồi trước đó.",
+  "Merit Medical sẽ ngừng kinh doanh luôn dòng sản phẩm này nên sẽ không cung cấp sản phẩm thay thế mà chỉ thực hiện việc hoàn trả và cấp tín dụng sau khi nhận lại sản phẩm cùng Phiếu phản hồi khách hàng (CRF)."
+ ],
+ "details_en": [
+  "The affected product is the Surfacer Inside-Out Access Catheter System, Catalog Item 600200/F, Lot Numbers 3437520000, 3438950000, H3410062, and H3561463, with UDI 00884450419809.",
+  "The recall is due to the radiopaque tip of the Workstation Sheath Introducer potentially separating, failing to function as intended, and remaining as a vascular foreign body.",
+  "This issue may lead to serious consequences including thrombosis, pulmonary embolus, and vascular damage (such as hemorrhage and soft tissue injury) during foreign body extraction attempts.",
+  "As of November 24, 2026, the manufacturer has reported two serious injuries and no deaths associated with this issue.",
+  "Customers and medical facilities are instructed to immediately discontinue use, review inventory, remove, and quarantine all affected product kits and components, including any retained under prior recall instructions.",
+  "Merit Medical is discontinuing the Surfacer Inside-Out Access Catheter System and will not provide replacement products; instead, credit will be issued after product return and completion of the Customer Response Form (CRF)."
+ ],
+ "affected_vi": "Các cơ sở khám chữa bệnh, nhà phân phối và nhân viên y tế đang sử dụng hoặc lưu trữ hệ thống ống thông Surfacer Inside-Out Access Catheter System dành cho bệnh nhân tắc nghẽn tĩnh mạch phần trên cơ thể.",
+ "affected_en": "Healthcare facilities, distributors, and medical staff using or storing the Surfacer Inside-Out Access Catheter System for patients with upper body venous occlusions.",
+ "timeline": [
+  {
+   "date": "2026-10-09",
+   "event_vi": "Merit Medical phát hành thông báo thu hồi ban đầu đối với hệ thống ống thông Surfacer Inside-Out.",
+   "event_en": "Merit Medical issued the initial recall notice for the Surfacer Inside-Out Access Catheter System."
+  },
+  {
+   "date": "2026-11-24",
+   "event_vi": "Thời điểm ghi nhận dữ liệu về 2 trường hợp thương tích nghiêm trọng liên quan đến sự cố.",
+   "event_en": "The cutoff date reporting two serious injuries associated with the issue."
+  },
+  {
+   "date": "2026-11-25",
+   "event_vi": "Merit Medical phát hành Thông báo thu hồi thiết bị y tế khẩn cấp cập nhật, thay thế thông báo tháng 10.",
+   "event_en": "Merit Medical issued an updated Urgent Medical Device Recall Notice, superseding the October notice."
+  },
+  {
+   "date": "2026-12-02",
+   "event_vi": "FDA công bố cảnh báo thu hồi thiết bị y tế đối với hệ thống ống thông của Merit Medical.",
+   "event_en": "FDA published the medical device recall alert regarding Merit Medical's catheter system."
+  }
+ ],
+ "implications_vi": [
+  "Mặc dù dữ liệu này đề cập đến thiết bị y tế (medical device) chứ không phải thuốc, các chuyên gia làm công tác quản lý chất lượng và đăng ký lưu hành cần lưu ý quy trình xử lý thu hồi cấp độ cao từ nhà sản xuất.",
+  "Rà soát kho hàng thực tế tại các đơn vị phân phối hoặc thử nghiệm lâm sàng (nếu có sử dụng thiết bị tương tự) để đảm bảo không còn lưu giữ các số lô bị thu hồi.",
+  "Theo dõi sát sao các thông báo thu hồi từ cơ quan quản lý quốc tế (FDA) để kịp thời nắm bắt thông tin ngừng kinh doanh sản phẩm hoặc thay đổi chuỗi cung ứng."
+ ],
+ "implications_en": [
+  "Although this data pertains to a medical device rather than a drug, regulatory and quality assurance professionals should note the high-level recall management procedures implemented by the manufacturer.",
+  "Review local inventories within distribution networks or clinical trials (if applicable) to ensure no affected lot numbers remain stored.",
+  "Closely monitor international regulatory agency alerts (such as FDA) to promptly identify product discontinuations or supply chain changes."
+ ],
+ "source_excerpt": "This recall involves removing devices from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it. Affected Product The FDA is aware that Merit Medical Systems issued an updated Urgent Medical Device Recall Notice on November 25, 2026, to affected customers recommending all Surfacer Inside-Out Access Catheter Systems be removed from where they are used or sold. The November 25, 2026, notice supersedes Merit Medical’s initial October 9th, 2026, notice on this issue. Affected devices: Catalog Item Description Lot Number UDI 600200/F Surfacer Inside-Out Access Catheter System Merit Medical ETO 3437520000 3438950000 H3410062 H3561463 00884450419809 What to Do Immediately discontinue the use of the affected kits of the Surfacer Inside-Out Access Catheter System, including any components retained under the prior recall instructions. On November 25, 2026, Merit Medical Systems sent all affected customers an updated Urgent Medical Device Recall Notice recommending the following actions: Immediately discontinue the use of the affected kits of the Surfacer Inside-Out Access Catheter System, including any components retained under the prior recall instructions. Immediately review your inventory for the affected kits identified in the affected product table and the attached Customer Response Form (CRF) provided with the Recall Notice, including any components retained under the prior recall instructions. Immediately remove all affected kits and components from shelves and other locations where they are available for use or distribution. Segregate and quarantine all affected product in a secure, designated area to prevent use or distribution pending return to Merit Medical. Do not leave any affected product on the shelf. Ensure that applicable personnel within your organization are aware of the revised recall and understand that this notice supersedes the October 9, 2026 notice. To help ensure this awareness, after removing and quarantining all affected product, post the revised notice where the product was previously stored. The posting is intended to alert personnel that the product has been recalled and is not available for use, and that the prior instructions for point-of-use destruction and use of the remaining components with alternative sheaths no longer apply. Do not leave affected product on the shelf with the notice. The label in the image below …"
+}

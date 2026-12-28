@@ -208,6 +208,348 @@
   "is_primary": true
  },
  {
+  "id": "d37adf380d72",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2gzNUdHTjVlY3I0ZFBDWnROTTZhX2stNC1HaUs4OWtqM1NLY0lLZjZzeUVTUTFqTkdwblRHa2gtT2hYYUtjaVA3ZlpTM1pBTGtmSWxaekRwcktiMzB2SVlzY2dUSEIzMjJBN3dZNXZMVW13YUJQU2h0OEdaNlFQV0o3T1NTRWRQMElkNjAtR09ZeDlPZmdnNldOVFgxclJwa1EwM0l3?oc=5",
+  "title": "Thu hồi 152 số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://suckhoedoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 152 số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm",
+  "title_en": "Revocation of 152 receipt numbers for cosmetic product declaration forms",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi 152 số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm của nhiều thương hiệu khác nhau trên thị trường.",
+  "summary_en": "The Drug Administration of Vietnam announced the revocation of 152 receipt numbers for cosmetic product declaration forms of various brands in the market.",
+  "key_points_vi": [
+   "Thu hồi 152 số tiếp nhận Phiếu công bố mỹ phẩm",
+   "Áp dụng cho nhiều nhãn hiệu mỹ phẩm quen thuộc"
+  ],
+  "key_points_en": [
+   "Revocation of 152 cosmetic declaration receipt numbers",
+   "Applies to various familiar cosmetic brands"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d82478511925",
+  "is_primary": false
+ },
+ {
+  "id": "e62d63fd59ed",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1AtUlg3ZlpNWVpDVVBxbzZwUm9CODNnZXFZcEhsOGVQWkRWb0ZtaXd1NTZiUXVPQTZTNjQ0MXMxelpRa3lwN18wX3NvYmxNdG5rV2xPajVLQ0JWOGNxbTRiZGVtbjg1Ty1BVW9ManVxNzhEcU1VcHJublRxTWd1WXFZRnBZRDZhbGtuRHNRSksydkRpcldQNy1RZHd1eTVnbktPLXI5UHNTd2dfczlIS0lLQjBTeUZvRkdWTTExMEwtcmZIV19vc2lHaG9hRmJDclNGOA?oc=5",
+  "title": "Cục Quản lý Dược đình chỉ lưu hành, thu hồi toàn quốc 2 sản phẩm mỹ phẩm EVERYGREEN",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://hangthat.thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược đình chỉ lưu hành, thu hồi toàn quốc 2 sản phẩm mỹ phẩm EVERYGREEN",
+  "title_en": "DAV suspends distribution and issues nationwide recall for 2 EVERYGREEN cosmetic products",
+  "summary_vi": "Cục Quản lý Dược tiến hành đình chỉ lưu hành và thu hồi trên toàn quốc đối với 2 sản phẩm mỹ phẩm mang nhãn hiệu EVERYGREEN do vi phạm quy định.",
+  "summary_en": "The Drug Administration of Vietnam suspended the distribution and issued a nationwide recall for 2 cosmetic products under the EVERYGREEN brand due to regulatory violations.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành và thu hồi toàn quốc",
+   "Sản phẩm thuộc nhãn hiệu EVERYGREEN"
+  ],
+  "key_points_en": [
+   "Nationwide suspension and recall",
+   "Products under the EVERYGREEN brand"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d82478511925",
+  "is_primary": false
+ },
+ {
+  "id": "d82478511925",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGZ5dy1MR2VSUkxMV2hUSnFONUxLR29GdzkwOXB3VTJBQzV1V0l1Z0ItRDF6UWxXRzd2dWdfVU9Jclc0M3pZaXF6aVltWk1LbG1PMEpZSTRZVlczRFo4LXZDTnQ2WHlvVmM3dmgzX0o0THRFVHFzVmdRQkFyZWNtSDlyT3lmZHpKdFExbS0tN1VqTFpuZ28zLWFNY3Q?oc=5",
+  "title": "Thu hồi 152 số công bố của nhiều thương hiệu mỹ phẩm quen thuộc",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 152 số công bố của nhiều thương hiệu mỹ phẩm quen thuộc",
+  "title_en": "Recall of 152 declaration numbers for multiple familiar cosmetic brands",
+  "summary_vi": "Cơ quan chức năng tiến hành thu hồi 152 số công bố sản phẩm mỹ phẩm thuộc về nhiều thương hiệu quen thuộc trên thị trường.",
+  "summary_en": "Authorities have recalled 152 cosmetic product declaration numbers belonging to multiple familiar brands on the market.",
+  "key_points_vi": [
+   "Thu hồi 152 số công bố mỹ phẩm",
+   "Ảnh hưởng đến nhiều thương hiệu quen thuộc"
+  ],
+  "key_points_en": [
+   "Recall of 152 cosmetic declaration numbers",
+   "Affects multiple familiar brands"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d82478511925",
+  "is_primary": true
+ },
+ {
+  "id": "c61f2b54955e",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkF6MDE1bEhIWWFUN1hqUEtMTXZWd1FJSVlTbVFoWWh2WnZFTVVvQThmYkZaVWV5dDZ3YlBRZ0Z5QTJudWRqNVlrZWFlM2o1dEw3ZWFjNmpPQ3BjbzQ2VE1TU2hRa1lTR29wNDNycXQyZEVHNl9UR0RCWXlLQXpvZElOb2dQdkdHem45VlBfZjJPTDZjR08xaTdickY?oc=5",
+  "title": "Hơn 43% thủ tục hành chính, cấp phép dược và mỹ phẩm được cắt giảm",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://cand.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Hơn 43% thủ tục hành chính, cấp phép dược và mỹ phẩm được cắt giảm",
+  "title_en": "Over 43% of administrative procedures and licensing for pharmaceuticals and cosmetics are cut",
+  "summary_vi": "Cục Quản lý Dược ghi nhận tỷ lệ cắt giảm hơn 43% các thủ tục hành chính và cấp phép trong lĩnh vực dược và mỹ phẩm nhằm tạo thuận lợi cho doanh nghiệp.",
+  "summary_en": "The Drug Administration of Vietnam reported a reduction of over 43% in administrative and licensing procedures in the pharmaceutical and cosmetic sectors to facilitate businesses.",
+  "key_points_vi": [
+   "Cắt giảm hơn 43% thủ tục hành chính dược và mỹ phẩm",
+   "Nhằm cải cách và đơn giản hóa thủ tục cấp phép"
+  ],
+  "key_points_en": [
+   "Cut over 43% of pharmaceutical and cosmetic administrative procedures",
+   "Aiming to reform and simplify licensing procedures"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "c61f2b54955e",
+  "is_primary": true
+ },
+ {
+  "id": "202d3464afde",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkFTQTlEcDBXZEJOZGtCa19VbzVhbzN1N255MloydDQ4T2syYjc0cjFDeW5xMEs1WHI1dlY4ZTdWSzAxS01lRXg3NHVIMTZJY1JhcnBhakNNNnBsX0hxdnVaY3EzemkzWWxRbE9ELTU1UjFJY3lQQ2dfOWhSTFZmTHNuOVBTU1lrQ0dsZ0NZMXV4U3dtSzlnMGpyU2Z6S3Ni?oc=5",
+  "title": "Thu hồi số công bố 152 mỹ phẩm, nhiều loại dầu gội, sữa rửa mặt trong danh sách",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://vietnamnet.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi số công bố 152 mỹ phẩm, gồm nhiều dầu gội, sữa rửa mặt",
+  "title_en": "Revocation of declaration numbers for 152 cosmetics, including various Shampoos and facial cleansers",
+  "summary_vi": "Danh sách thu hồi 152 số công bố sản phẩm mỹ phẩm bao gồm nhiều mặt hàng thông dụng như dầu gội và sữa rửa mặt.",
+  "summary_en": "The revocation list of 152 cosmetic product declaration numbers includes various common items such as shampoos and facial cleansers.",
+  "key_points_vi": [
+   "Thu hồi 152 số công bố mỹ phẩm",
+   "Bao gồm các sản phẩm dầu gội, sữa rửa mặt"
+  ],
+  "key_points_en": [
+   "Revocation of 152 cosmetic declaration numbers",
+   "Includes shampoos and facial cleansers"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d82478511925",
+  "is_primary": false
+ },
+ {
+  "id": "7c1f2e36e4c5",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmw0TXlnZlQxQll0RzZOaEt2R29SUTFJYTFVM3c5OEtZYzhJS1B0MTg2TEViRnA2enA1Ylh2cnBrQ2lYYklrVTkyREQxN1BobXFrTGIxQkdmc1JXUmZFdGNCOFNBMmZrUmg1UVhVdnAzNU4zSHpmY3Z4XzcxNmpYYnNFZnNsbjBKNV8xbW9wVWdzRzRHNlFVMDNGeGhsSE83RFFkaExOT3diUFlIdUU0RFY1Sl8yVXdGMEFCWG1mNW4?oc=5",
+  "title": "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP do vi phạm chất lượng mức độ 2",
+  "title_en": "Nationwide recall of Meyer Vita BP drug batch due to level 2 quality violation",
+  "summary_vi": "Cục Quản lý Dược ra quyết định thu hồi trên toàn quốc đối với lô thuốc Meyer Vita BP do vi phạm tiêu chuẩn chất lượng mức độ 2.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall for a batch of Meyer Vita BP due to a level 2 quality standard violation.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc lô thuốc Meyer Vita BP",
+   "Nguyên nhân: vi phạm chất lượng mức độ 2"
+  ],
+  "key_points_en": [
+   "Nationwide recall of Meyer Vita BP drug batch",
+   "Reason: Level 2 quality violation"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "7c1f2e36e4c5",
+  "is_primary": true
+ },
+ {
+  "id": "e188c5d2e170",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRW5MVEZSR0NlN3hpVU5wR19XYkxqUGQzVklBUWVCcTBPa1BfM0NDWDdTanEtWlZDQlMySEhaSXVaZHJWYVRVTnUtN3BycGI1UUpKdFFMX0dvUW53c0ZHOVdDQ3lMMkp0aDFydU9CZnphU25Va0hFVmQwZWl6R2dLd3dnclFWY0I3ZzhWWEk4X2EwZzF2dzh4UlBtY2ZUa2ZqOHRQSXVn?oc=5",
+  "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://www.24h.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+  "title_en": "Nationwide recall of Meyer Vita BP drug batch by Meyer - BPC",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên phạm vi toàn quốc lô sản phẩm thuốc Meyer Vita BP do công ty Meyer - BPC sản xuất.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of the Meyer Vita BP drug batch manufactured by Meyer - BPC.",
+  "key_points_vi": [
+   "Thu hồi toàn quốc lô thuốc Meyer Vita BP",
+   "Doanh nghiệp sản xuất: Meyer - BPC"
+  ],
+  "key_points_en": [
+   "Nationwide recall of Meyer Vita BP drug batch",
+   "Manufacturer: Meyer - BPC"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "7c1f2e36e4c5",
+  "is_primary": false
+ },
+ {
+  "id": "5a39ae31a63c",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY09nWUxuWlNvenB2bEt6cGFqUlpTUTA2SkRCY2t4UkcyUV8yRzM5QlBLZURHMkdMTHZDVldDeHpnamhOX1NKZHAwV3Q0Ym1GTTlnd0RaTk9SRXRWWnQ0Ri1MTS1oNXNIdEwwTHU3RUt6ZWNWeUQxQTJqZU13RlpsVmowaE5tVnZzeVMzQlBMQ0VMTVpCcEp4MDFzbVZacjdwU0x0MFdnaDdNTzA2TFRRQW8xR01UUE5yNlNVZk81SG5TZ0FUWm9n?oc=5",
+  "title": "Sheshi, Doctor Angel, Dr.Erika và loạt nhãn mỹ phẩm bị đình chỉ lưu hành vì vi phạm CGMP-ASEAN",
+  "published": "2026-12-27",
+  "excerpt": "Nguồn: https://nguoiquansat.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Sheshi, Doctor Angel, Dr.Erika và loạt nhãn mỹ phẩm bị đình chỉ lưu hành vì vi phạm CGMP-ASEAN",
+  "title_en": "Sheshi, Doctor Angel, Dr.Erika and a series of cosmetic brands suspended from circulation for CGMP-ASEAN violations",
+  "summary_vi": "Nhiều nhãn hiệu mỹ phẩm bao gồm Sheshi, Doctor Angel, Dr.Erika bị Cục Quản lý Dược đình chỉ lưu hành do các vi phạm liên quan đến tiêu chuẩn CGMP-ASEAN.",
+  "summary_en": "Multiple cosmetic brands including Sheshi, Doctor Angel, and Dr.Erika have been suspended from circulation by the Drug Administration of Vietnam due to violations related to CGMP-ASEAN standards.",
+  "key_points_vi": [
+   "Đình chỉ lưu hành loạt nhãn hiệu mỹ phẩm",
+   "Lý do vi phạm tiêu chuẩn CGMP-ASEAN",
+   "Các nhãn hiệu gồm Sheshi, Doctor Angel, Dr.Erika..."
+  ],
+  "key_points_en": [
+   "Suspension of circulation for multiple cosmetic brands",
+   "Reason: Violation of CGMP-ASEAN standards",
+   "Brands include Sheshi, Doctor Angel, Dr.Erika..."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d82478511925",
+  "is_primary": false
+ },
+ {
+  "id": "3dccfbe95e8d",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTm45UEx0OHc5ZW94SmZWdnJIMWJ0VG44ZnBISldXcTZ5Z18xU3hac1JDUkNjVF94QmFnTzl2OXM0UnM5Wk1ITjJMQWJoRUEtZDFxZ2IzUTJmbWxNR2loa3lOalN2M3M3akZXTWFRYTNVWWdtSWM5NUl5dnBONW9uY05JVXh4d0Z3QmIyMHZPZGFpbmJLUlZPLTdOVlpvY2NpMERrR0FzTFR5RmphOXBZQg?oc=5",
+  "title": "Tỉ lệ thuốc giả tại Việt Nam giảm còn 0,02%, vẫn tiềm ẩn nguy cơ trên mạng",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Tỉ lệ thuốc giả tại Việt Nam giảm còn 0,02%, nguy cơ tiềm ẩn trên mạng",
+  "title_en": "Vietnam Counterfeit Drug Rate Drops to 0.02%, Risks Remain Online",
+  "summary_vi": "Tỉ lệ thuốc giả tại thị trường Việt Nam được ghi nhận giảm xuống mức 0,02%, phản ánh nỗ lực kiểm soát chất lượng thuốc lưu hành. Dù vậy, cơ quan chức năng cảnh báo nguy cơ kinh doanh và lưu thông thuốc giả trên môi trường mạng vẫn diễn biến phức tạp.",
+  "summary_en": "The rate of counterfeit drugs in Vietnam has reportedly decreased to 0.02%, reflecting ongoing market surveillance efforts. However, authorities caution that illicit sales and distribution of counterfeit pharmaceuticals online continue to pose latent risks.",
+  "key_points_vi": [
+   "Tỉ lệ thuốc giả giảm xuống còn 0,02%",
+   "Tiềm ẩn nguy cơ vi phạm và buôn bán thuốc giả trên không gian mạng"
+  ],
+  "key_points_en": [
+   "Counterfeit drug rate reduced to 0.02%",
+   "Latent risks persist regarding illicit pharmaceutical trade on online platforms"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "3dccfbe95e8d",
+  "is_primary": true
+ },
+ {
+  "id": "a8b60811ae86",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-28T00:50:12+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3ozZEU5YmpGWlpYRlZaMXRpN0NsYm44UDZ6OW9xZnp2ZlBjWUFIanNVYkpyNFdsUXhpVlg2MVNsY1dLRVRPUmsxVUNnbUEyNmVQdzN2TUlaendzTk1qOVJsT3FSWkVsRHpLV1RPbEhaSGVBaDluN1ZnNGVZUUt2aFVteHJ2UVRFZDV5LWVsa2xQMjdyczdyd090cHVacjg3YmdqYUtCZjg?oc=5",
+  "title": "Huế, Bến Tre kiểm tra, giám sát thu hồi lô thuốc Meyer Vita BP do Meyer - BPC sản xuất",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://www.vietnam.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Huế và Bến Tre kiểm tra, giám sát thu hồi lô thuốc Meyer Vita BP của Meyer - BPC",
+  "title_en": "Hue and Ben Tre Supervise Recall of Meyer Vita BP Batch by Meyer - BPC",
+  "summary_vi": "Cơ quan y tế tại Huế và Bến Tre thực hiện kiểm tra, giám sát việc thu hồi lô thuốc Meyer Vita BP do Công ty Liên doanh Meyer - BPC sản xuất. Biện pháp này nhằm đảm bảo toàn bộ thuốc thuộc lô vi phạm được thu hồi triệt để khỏi hệ thống phân phối và sử dụng.",
+  "summary_en": "Health authorities in Hue and Ben Tre are supervising the recall of a batch of Meyer Vita BP manufactured by Meyer - BPC. The action ensures that the affected batch is thoroughly removed from circulation and clinical use.",
+  "key_points_vi": [
+   "Thu hồi lô thuốc Meyer Vita BP do Meyer - BPC sản xuất",
+   "Sở Y tế Thừa Thiên Huế và Bến Tre tiến hành kiểm tra, giám sát quá trình thu hồi"
+  ],
+  "key_points_en": [
+   "Recall of Meyer Vita BP batch manufactured by Meyer - BPC",
+   "Local health departments in Hue and Ben Tre conduct oversight of the recall process"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "7c1f2e36e4c5",
+  "is_primary": false
+ },
+ {
   "id": "37a62c9996bb",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -238,7 +580,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "16605251a069",
+  "cluster_id": "d82478511925",
   "is_primary": false
  },
  {
@@ -271,9 +613,9 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
-  "is_primary": true
+  "deep_tried": 2,
+  "cluster_id": "7c1f2e36e4c5",
+  "is_primary": false
  },
  {
   "id": "ae606d62ed05",
@@ -338,7 +680,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -374,7 +716,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "16605251a069",
+  "cluster_id": "d82478511925",
   "is_primary": false
  },
  {
@@ -405,9 +747,9 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
-  "cluster_id": "16605251a069",
-  "is_primary": true
+  "deep_tried": 2,
+  "cluster_id": "d82478511925",
+  "is_primary": false
  },
  {
   "id": "fa302a24b8e4",
@@ -440,7 +782,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "16605251a069",
+  "cluster_id": "d82478511925",
   "is_primary": false
  },
  {
@@ -474,7 +816,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "16605251a069",
+  "cluster_id": "d82478511925",
   "is_primary": false
  },
  {
@@ -508,7 +850,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -541,7 +883,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "bc86c390dfd7",
   "is_primary": true
  },
@@ -576,7 +918,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -608,7 +950,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -640,7 +982,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -672,7 +1014,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -739,7 +1081,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "f5541aa4d7fe",
   "is_primary": true
  },
@@ -774,7 +1116,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -808,7 +1150,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -841,7 +1183,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "d3ef0635f7e9",
   "is_primary": true
  },
@@ -876,7 +1218,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -910,7 +1252,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -944,7 +1286,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1012,7 +1354,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1046,7 +1388,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1080,7 +1422,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1178,7 +1520,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1320,7 +1662,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1462,7 +1804,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1602,7 +1944,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "7c1f2e36e4c5",
   "is_primary": false
  },
  {
@@ -1635,7 +1977,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "da0089010f74",
   "is_primary": true
  },
@@ -25811,7 +26153,63 @@
    "Required return of affected products and submission of customer response form within 10 business days"
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Merit Medical Systems đã ban hành thông báo thu hồi thiết bị y tế khẩn cấp cập nhật đối với hệ thống ống thông Surfacer Inside-Out Access Catheter System do rủi ro đầu ống thông bị tách rời. Thông báo ngày 25 tháng 11 năm 2026 này thay thế cho thông báo ban đầu ngày 9 tháng 10 năm 2026 và được FDA xếp loại là mức độ nghiêm trọng nhất.",
+   "background_en": "Merit Medical Systems issued an updated Urgent Medical Device Recall Notice for the Surfacer Inside-Out Access Catheter System due to the risk of catheter tip separation. This November 25, 2026 notice supersedes the initial October 9, 2026 notice and has been classified by the FDA as the most serious type of recall.",
+   "details_vi": [
+    "Sản phẩm bị thu hồi là hệ thống ống thông Surfacer Inside-Out Access Catheter System, mã số danh mục (Catalog Item) 600200/F, số lô (Lot Number) 3437520000, 3438950000, H3410062 và H3561463, mã UDI 00884450419809.",
+    "Nguyên nhân thu hồi là do phần đầu cản quang của bộ phận đưa dụng cụ Workstation Sheath Introducer có thể bị tách rời, không hoạt động như dự định và có khả năng trở thành dị vật trong mạch máu.",
+    "Sự cố này có thể dẫn đến các hậu quả nghiêm trọng bao gồm huyết khối, thuyên tắc phổi và tổn thương mạch máu (như xuất huyết và tổn thương mô mềm) trong quá trình cố gắng loại bỏ dị vật.",
+    "Tính đến ngày 24 tháng 11 năm 2026, nhà sản xuất đã ghi nhận 2 trường hợp thương tích nghiêm trọng và không có ca tử vong nào liên quan đến vấn đề này.",
+    "Khách hàng và cơ sở y tế được yêu cầu ngay lập tức ngừng sử dụng, rà soát kho hàng, thu hồi và cách ly toàn bộ các kit sản phẩm bị ảnh hưởng, bao gồm cả những linh kiện đã giữ lại theo hướng dẫn thu hồi trước đó.",
+    "Merit Medical sẽ ngừng kinh doanh luôn dòng sản phẩm này nên sẽ không cung cấp sản phẩm thay thế mà chỉ thực hiện việc hoàn trả và cấp tín dụng sau khi nhận lại sản phẩm cùng Phiếu phản hồi khách hàng (CRF)."
+   ],
+   "details_en": [
+    "The affected product is the Surfacer Inside-Out Access Catheter System, Catalog Item 600200/F, Lot Numbers 3437520000, 3438950000, H3410062, and H3561463, with UDI 00884450419809.",
+    "The recall is due to the radiopaque tip of the Workstation Sheath Introducer potentially separating, failing to function as intended, and remaining as a vascular foreign body.",
+    "This issue may lead to serious consequences including thrombosis, pulmonary embolus, and vascular damage (such as hemorrhage and soft tissue injury) during foreign body extraction attempts.",
+    "As of November 24, 2026, the manufacturer has reported two serious injuries and no deaths associated with this issue.",
+    "Customers and medical facilities are instructed to immediately discontinue use, review inventory, remove, and quarantine all affected product kits and components, including any retained under prior recall instructions.",
+    "Merit Medical is discontinuing the Surfacer Inside-Out Access Catheter System and will not provide replacement products; instead, credit will be issued after product return and completion of the Customer Response Form (CRF)."
+   ],
+   "affected_vi": "Các cơ sở khám chữa bệnh, nhà phân phối và nhân viên y tế đang sử dụng hoặc lưu trữ hệ thống ống thông Surfacer Inside-Out Access Catheter System dành cho bệnh nhân tắc nghẽn tĩnh mạch phần trên cơ thể.",
+   "affected_en": "Healthcare facilities, distributors, and medical staff using or storing the Surfacer Inside-Out Access Catheter System for patients with upper body venous occlusions.",
+   "timeline": [
+    {
+     "date": "2026-10-09",
+     "event_vi": "Merit Medical phát hành thông báo thu hồi ban đầu đối với hệ thống ống thông Surfacer Inside-Out.",
+     "event_en": "Merit Medical issued the initial recall notice for the Surfacer Inside-Out Access Catheter System."
+    },
+    {
+     "date": "2026-11-24",
+     "event_vi": "Thời điểm ghi nhận dữ liệu về 2 trường hợp thương tích nghiêm trọng liên quan đến sự cố.",
+     "event_en": "The cutoff date reporting two serious injuries associated with the issue."
+    },
+    {
+     "date": "2026-11-25",
+     "event_vi": "Merit Medical phát hành Thông báo thu hồi thiết bị y tế khẩn cấp cập nhật, thay thế thông báo tháng 10.",
+     "event_en": "Merit Medical issued an updated Urgent Medical Device Recall Notice, superseding the October notice."
+    },
+    {
+     "date": "2026-12-02",
+     "event_vi": "FDA công bố cảnh báo thu hồi thiết bị y tế đối với hệ thống ống thông của Merit Medical.",
+     "event_en": "FDA published the medical device recall alert regarding Merit Medical's catheter system."
+    }
+   ],
+   "implications_vi": [
+    "Mặc dù dữ liệu này đề cập đến thiết bị y tế (medical device) chứ không phải thuốc, các chuyên gia làm công tác quản lý chất lượng và đăng ký lưu hành cần lưu ý quy trình xử lý thu hồi cấp độ cao từ nhà sản xuất.",
+    "Rà soát kho hàng thực tế tại các đơn vị phân phối hoặc thử nghiệm lâm sàng (nếu có sử dụng thiết bị tương tự) để đảm bảo không còn lưu giữ các số lô bị thu hồi.",
+    "Theo dõi sát sao các thông báo thu hồi từ cơ quan quản lý quốc tế (FDA) để kịp thời nắm bắt thông tin ngừng kinh doanh sản phẩm hoặc thay đổi chuỗi cung ứng."
+   ],
+   "implications_en": [
+    "Although this data pertains to a medical device rather than a drug, regulatory and quality assurance professionals should note the high-level recall management procedures implemented by the manufacturer.",
+    "Review local inventories within distribution networks or clinical trials (if applicable) to ensure no affected lot numbers remain stored.",
+    "Closely monitor international regulatory agency alerts (such as FDA) to promptly identify product discontinuations or supply chain changes."
+   ],
+   "source_excerpt": "This recall involves removing devices from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it. Affected Product The FDA is aware that Merit Medical Systems issued an updated Urgent Medical Device Recall Notice on November 25, 2026, to affected customers recommending all Surfacer Inside-Out Access Catheter Systems be removed from where they are used or sold. The November 25, 2026, notice supersedes Merit Medical’s initial October 9th, 2026, notice on this issue. Affected devices: Catalog Item Description Lot Number UDI 600200/F Surfacer Inside-Out Access Catheter System Merit Medical ETO 3437520000 3438950000 H3410062 H3561463 00884450419809 What to Do Immediately discontinue the use of the affected kits of the Surfacer Inside-Out Access Catheter System, including any components retained under the prior recall instructions. On November 25, 2026, Merit Medical Systems sent all affected customers an updated Urgent Medical Device Recall Notice recommending the following actions: Immediately discontinue the use of the affected kits of the Surfacer Inside-Out Access Catheter System, including any components retained under the prior recall instructions. Immediately review your inventory for the affected kits identified in the affected product table and the attached Customer Response Form (CRF) provided with the Recall Notice, including any components retained under the prior recall instructions. Immediately remove all affected kits and components from shelves and other locations where they are available for use or distribution. Segregate and quarantine all affected product in a secure, designated area to prevent use or distribution pending return to Merit Medical. Do not leave any affected product on the shelf. Ensure that applicable personnel within your organization are aware of the revised recall and understand that this notice supersedes the October 9, 2026 notice. To help ensure this awareness, after removing and quarantining all affected product, post the revised notice where the product was previously stored. The posting is intended to alert personnel that the product has been recalled and is not available for use, and that the prior instructions for point-of-use destruction and use of the remaining components with alternative sheaths no longer apply. Do not leave affected product on the shelf with the notice. The label in the image below …"
+  }
  },
  {
   "id": "a179c86d1247",
@@ -25925,7 +26323,63 @@
    "17 serious injuries reported"
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "B. Braun Medical Inc. đã phát động thu hồi dòng sản phẩm dây truyền máu Streamline dùng cho máy lọc máu Dialog+ do lỗi trong quá trình sản xuất. Lỗi này xuất phát từ việc thiếu bước bôi dung môi trong khâu lắp ráp, dẫn đến liên kết lỏng lẻo tại đầu nối máy lọc máu và tiềm ẩn nguy cơ nghiêm trọng cho bệnh nhân chạy thận.",
+   "background_en": "B. Braun Medical Inc. initiated a recall for the Streamline Bloodline Set used with the Dialog+ hemodialysis system due to a manufacturing defect. The issue stems from a missed solvent application step during assembly, resulting in inadequate bonding at the dialyzer connector and posing serious potential risks to hemodialysis patients.",
+   "details_vi": [
+    "Sản phẩm bị thu hồi là Streamline Bloodline Set dùng cho hệ thống lọc máu Dialog+, model SL-2010M2096, với các UDI-DI gồm 04046964367786 và 04046964367779.",
+    "Các lô bị ảnh hưởng cụ thể bao gồm: A2600099, A2600128 và A2600136.",
+    "Nguyên nhân thu hồi do thiếu bước bôi dung môi bắt buộc trong quá trình lắp ráp, khiến đầu nối dây truyền máu không được liên kết đầy đủ và có thể bị tách rời hoặc rò rỉ trong quá trình mồi (priming) hoặc điều trị.",
+    "Sự cố có thể dẫn đến mất máu ngoài cơ thể, đông máu và tắc nghẽn mạch máu, hoặc không khí xâm nhập vào mạch máu gây thuyên tắc khí trong những trường hợp cực kỳ hiếm hoi.",
+    "Tính đến ngày 23/11/2026, nhà sản xuất đã ghi nhận 17 trường hợp thương tích nghiêm trọng nhưng chưa ghi nhận tử vong liên quan đến vấn đề này.",
+    "FDA đã xếp loại đây là đợt thu hồi mức độ Loại I (Class I Recall), là loại thu hồi nghiêm trọng nhất đối với thiết bị y tế.",
+    "Các cơ sở y tế và nhà phân phối được yêu cầu rà soát hàng tồn kho, ngừng sử dụng, cách ly sản phẩm và tiến hành trả lại cho nhà sản xuất kèm theo việc phản hồi Biểu mẫu Xác nhận Thu hồi Thiết bị Y tế cập nhật."
+   ],
+   "details_en": [
+    "The recalled product is the Streamline Bloodline Set for the Dialog+ Hemodialysis System, model SL-2010M2096, with UDI-DI 04046964367786 and 04046964367779.",
+    "Specific impacted lots include A2600099, A2600128, and A2600136.",
+    "The recall is due to the omission of a required solvent application step during assembly, causing inadequate bonding of the dialyzer connector which may detach or leak during priming or treatment.",
+    "This defect can lead to extracorporeal blood loss, clotting and occlusion of the blood circuit, or air ingress into the blood circuit with extremely rare risks of air embolism.",
+    "As of November 23, 2026, B. Braun Medical Inc. has reported 17 serious injuries and no deaths associated with this issue.",
+    "The FDA has classified this action as a Class I Recall, the most serious type of medical device recall.",
+    "Healthcare facilities and distributors are instructed to check inventory, cease use, quarantine affected products, return them to the manufacturer, and submit an updated Medical Device Recall Acknowledgment Form."
+   ],
+   "affected_vi": "Các cơ sở y tế, bệnh viện, trung tâm chạy thận nhân tạo, nhà phân phối và bệnh nhân đang sử dụng hệ thống lọc máu Dialog+ với bộ dây truyền máu Streamline thuộc các lô bị ảnh hưởng tại Hoa Kỳ.",
+   "affected_en": "Healthcare facilities, hospitals, hemodialysis centers, distributors, and patients utilizing the Dialog+ hemodialysis system with Streamline Bloodline Sets from the impacted lots in the U.S.",
+   "timeline": [
+    {
+     "date": "2026-10-20",
+     "event_vi": "B. Braun Medical Inc. gửi thư thông báo cho khách hàng bị ảnh hưởng về sự cố.",
+     "event_en": "B. Braun Medical Inc. sent a letter notifying affected customers of the issue."
+    },
+    {
+     "date": "2026-11-02",
+     "event_vi": "FDA phát hành thông báo Cảnh báo sớm (Early Alert) về vấn đề thiết bị có nguy cơ cao.",
+     "event_en": "The FDA issued an Early Alert communication to notify the public of a potentially high-risk device issue."
+    },
+    {
+     "date": "2026-11-23",
+     "event_vi": "B. Braun gửi thư cập nhật khuyến nghị các hành động thu hồi, cách ly và phản hồi biểu mẫu xác nhận.",
+     "event_en": "B. Braun sent an updated letter recommending actions including quarantine, product return, and acknowledgment form submission."
+    },
+    {
+     "date": "2026-12-01",
+     "event_vi": "FDA cập nhật thông tin, chính thức phân loại đây là đợt thu hồi Loại I và cập nhật số liệu thương tích.",
+     "event_en": "The FDA updated its communication to classify the issue as a Class I Recall and provided updates on recommended actions and injuries."
+    }
+   ],
+   "implications_vi": [
+    "Các cơ sở nhập khẩu và phân phối thiết bị y tế/dụng cụ kết hợp thuốc tại Việt Nam cần rà soát lại các lô hàng nhập khẩu từ B. Braun liên quan đến dòng sản phẩm dây truyền máu Streamline cho máy Dialog+.",
+    "Theo dõi chặt chẽ các cảnh báo an toàn từ FDA và nhà sản xuất đối với các thiết bị y tế loại kết hợp hoặc phụ trợ cho quá trình điều trị sinh học, lọc máu."
+   ],
+   "implications_en": [
+    "Medical device and drug-device combination importers and distributors in Vietnam should review their import shipments from B. Braun regarding Streamline bloodline sets for Dialog+ machines.",
+    "Closely monitor safety alerts issued by the FDA and manufacturers concerning medical devices used as accessories in biological or dialysis treatments."
+   ],
+   "source_excerpt": "This is an update to an Early Alert. The recommendations for what to do with the devices below and the number of reported serious injuries have changed . This recall involves removing certain devices from where they are used or sold. The FDA has identified this recall as the most serious type. This device may cause serious injury or death if you continue to use it. Affected Product The FDA is aware that B. Braun Medical Inc. has issued a letter to affected customers recommending certain Hemodialysis Bloodlines be removed from where they are used or sold. Affected devices: Product Description: Streamline Bloodline Set for Dialog+ Model: SL-2010M2096 UDI-DI: 04046964367786; 04046964367779 Impacted Lots: A2600099, A2600128, A2600136 What to Do Ensure all users are informed of the recall. Identify and quarantine all affected devices. On October 20, 2026, B. Braun Medical Inc. sent a letter notifying affected customers of this issue. On November 23, 2026, B. Braun Medical Inc. sent an updated letter recommending the following actions: Ensure all users in your organization and other concerned persons are informed about this recall. If you are a distributor, please forward this notice to your consignees. Determine inventory of the affected items, cease use and quarantine product subject to recall. Return affected product to the manufacturer. If you have previously responded to prior notifications, B. Braun Medical Inc. is requesting you reply with an updated Medical Device Recall Acknowledgment Form confirming you are aware of the updated letter. Reason for Recall B.Braun Medical Inc. stated that the required solvent application step during assembly was not performed, resulting in inadequate bonding of the dialyzer connector. As a result, the bloodline connector may detach or leak during priming or dialysis treatment, potentially leading to blood loss, clotting and occlusion of the extracorporeal circuit, and/or air ingress into the blood circuit. If the arterial tubing detaches, partially separates, or leaks during dialysis treatment, blood may be lost from the extracorporeal circuit, and the treatment may need to be interrupted while the bloodline is replaced. In some cases, blood loss may also occur due to clotting and occlusion of the bloodline, requiring replacement of the extracorporeal circuit. Hemodialysis patients are medically fragile, and extracorporeal blood loss may require clinical assessment, corrective treatment, professional medical …"
+  }
  },
  {
   "id": "573f124f536c",
@@ -26967,7 +27421,63 @@
   "relevant": true,
   "cluster_id": "ce418bdbe883",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Các đơn xin cấp phép thuốc cho bệnh hiếm đang chiếm tỷ trọng ngày càng lớn trong tổng số hoạt chất mới và chỉ định mới được các cơ quan quản lý xem xét. Tuy nhiên, các nghiên cứu lâm sàng trong lĩnh vực này thường gặp khó khăn do quần thể bệnh nhân rất nhỏ và biểu hiện bệnh không đồng nhất, đòi hỏi phải tận dụng dữ liệu lịch sử tự nhiên và sổ đăng ký bệnh nhân. Do thiếu sự hài hòa về kỳ vọng quản lý giữa các cơ quan, dữ liệu được tạo ra thường không đạt tiêu chuẩn phù hợp để sử dụng (fit-for-use) trong việc ra quyết định quản. Ủy ban Quản lý ICH đã phê duyệt Bản thảo Khái niệm E24 vào tháng 11 năm 2026 để xây dựng bộ hướng dẫn chung.",
+   "background_en": "Rare disease applications constitute a significant share of New Active Substances and indication expansions reviewed by regulatory authorities. However, clinical trials in rare disease drug development are conducted in small populations and complicated by heterogeneous disease manifestations, necessitating the leverage of natural history and patient registry data. Due to a lack of harmonized regulatory expectations, generated data are often deemed not fit-for-use for regulatory decision-making. The ICH Management Committee endorsed the E24 Concept Paper in November 2026 to establish a harmonized guidance.",
+   "details_vi": [
+    "Hướng dẫn ICH E24 mới sẽ cung cấp các nguyên tắc cấp cao, được hài hòa hóa nhằm hỗ trợ việc sử dụng thích hợp dữ liệu lịch sử tự nhiên và sổ đăng ký trong phát triển thuốc bệnh hiếm.",
+    "Phạm vi ứng dụng quản lý của dữ liệu bao gồm: định hướng thiết kế và thực hiện thử nghiệm lâm sàng (lựa chọn bệnh nhân, thời gian thử nghiệm, lựa chọn tiêu chí đánh giá, ngẫu nhiên hóa và kế hoạch thống kê); hỗ trợ phát triển và sử dụng biomarker cũng như các đánh giá kết quả lâm sàng.",
+    "Dữ liệu này cũng đóng góp vào việc đánh giá tính an toàn và hiệu quả của sản phẩm, đồng thời tạo nền tảng cho việc theo dõi dài hạn bao gồm các nghiên cứu hậu mại đối với các liệu pháp được phê duyệt.",
+    "Sản phẩm bàn giao cốt lõi của hướng dẫn sẽ bao gồm định nghĩa và phân loại các nghiên cứu lịch sử tự nhiên và sổ đăng ký, cùng với các nguyên tắc tạo lập, đánh giá và phân tích dữ liệu phục vụ mục đích quản lý.",
+    "Nhóm làm việc chuyên trách (EWG) sẽ phối hợp với nhóm E23 EWG để đảm bảo sự thống nhất và tránh trùng lặp về các nguyên tắc chung thu thập dữ liệu thực tế (RWD), trong khi E24 tập trung vào các cân nhắc đặc thù của bệnh hiếm.",
+    "Kế hoạch tổng thể đặt mục tiêu hoàn thành hướng dẫn trong vòng 3 năm kể từ khi thành lập nhóm làm việc, với mốc thời gian đạt Bước 2a/2b vào quý 2 năm 2028 và Bước 4 thông qua Hướng dẫn chính thức vào quý 2 năm 2029."
+   ],
+   "details_en": [
+    "The new ICH E24 Guideline will provide high-level, harmonized, principles-based guidance to support the appropriate use of natural history and registry data for rare disease drug development.",
+    "The intended regulatory uses of the data include informing clinical trial design and conduct (patient selection, trial duration, endpoint selection, randomization factors, and statistical planning); and supporting the development and use of biomarkers and clinical outcome assessments.",
+    "The data will also contribute to the evaluation of product efficacy and safety, while forming the foundation for long-term follow-up including post-marketing studies for approved therapies.",
+    "Core deliverables of the guideline include definitions and types of natural history studies and registries, alongside principles for generating, evaluating, and analyzing natural history and registry data for regulatory uses.",
+    "The Expert Working Group will coordinate with the E23 EWG to ensure alignment and avoid duplication on general real-world data collection principles, while E24 focuses specifically on rare disease considerations.",
+    "The overall plan aims to complete the guideline within 3 years of the working group's appointment, targeting Steps 2a/2b endorsement by Q2 2028 and Step 4 adoption of the Final Guideline by Q2 2029."
+   ],
+   "affected_vi": "Các công ty dược phẩm phát triển thuốc điều trị bệnh hiếm, nhà nghiên cứu học thuật, nhóm vận động bệnh nhân và các cơ quan quản lý dược phẩm trên toàn cầu.",
+   "affected_en": "Pharmaceutical sponsors developing rare disease treatments, academic researchers, patient advocacy groups, and global regulatory authorities.",
+   "timeline": [
+    {
+     "date": "2026-11-15",
+     "event_vi": "Ủy ban Quản lý ICH phê duyệt Bản thảo Khái niệm E24 (ICH MC Endorsement of E24 Concept Paper)",
+     "event_en": "ICH Management Committee endorsed the E24 Concept Paper"
+    },
+    {
+     "date": "2028-Q2",
+     "event_vi": "Ký kết tài liệu kỹ thuật Bước 1 / phê duyệt Bước 2a/b bản thảo hướng dẫn E24 và phát hành để lấy ý kiến công khai",
+     "event_en": "Step 1 sign-off of E24 Technical Document / Step 2 a/b endorsement of draft E24 Guideline and release for public consultation"
+    },
+    {
+     "date": "2028-Q4",
+     "event_vi": "Bắt đầu phát triển tài liệu đào tạo của EWG và tương tác với các bên liên quan",
+     "event_en": "Begin development of E24 EWG Training Materials and Stakeholder Engagement"
+    },
+    {
+     "date": "2029-Q2",
+     "event_vi": "Ký kết tài liệu Bước 3 của bản thảo hướng dẫn E24 / thông qua Bước 4 Hướng dẫn E24 chính thức",
+     "event_en": "Step 3 documents and sign-off of draft E24 Guideline / Step 4 adoption of Final E24 Guideline"
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp dược phẩm tại Việt Nam có phát triển sản phẩm thuốc cho bệnh hiếm cần theo dõi sát tiến trình của guideline E24 để chuẩn hóa cách tiếp cận dữ liệu lịch sử tự nhiên và sổ đăng ký bệnh nhân.",
+    "Cần lưu ý các tiêu chuẩn về chất lượng dữ liệu, thiết kế nghiên cứu và phương pháp phân tích khi sử dụng dữ liệu thế giới thực (RWD) cho việc nộp hồ sơ đăng ký thuốc bệnh hiếm.",
+    "Cơ quan quản lý tại Việt Nam (DAV) thường tham chiếu các tiêu chuẩn quốc tế của ICH khi xem xét các bộ dữ liệu phức tạp hoặc dữ liệu từ quần thể bệnh nhân nhỏ, do đó việc tuân thủ sớm các nguyên tắc fit-for-use sẽ giúp gia tăng tính khả thi của hồ sơ."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical companies developing rare disease therapies should closely monitor the progress of the E24 guideline to standardize their approach to natural history data and patient registries.",
+    "Attention should be paid to data quality standards, study designs, and analytic methods when utilizing real-world data for rare disease drug marketing authorization applications.",
+    "Regulatory authorities such as DAV frequently reference ICH standards when reviewing complex datasets or data from small patient populations, making early compliance with fit-for-use principles beneficial for submission feasibility."
+   ],
+   "source_excerpt": "E24: Natural History Studies and Patient Registries to Advance Rare Disease Drug Development Endorsed by the Management Committee on 15 November 2026 1. Background to the proposal and statement of the perceived problem Rare disease applications constitute a significant share of New Active Substances (NAS) and indication expansions reviewed by regulatory authorities. Regulatory agencies have observed a consistent upward trend in the proportion of NAS marketing applications and approvals for rare diseases. These marketing applications are often for serious and life-threatening rare conditions with limited or no available therapies. Clinical trials in rare disease drug development are conducted in small or very small study populations and are further complicated by heterogeneous disease manifestations. Consequently, generating and leveraging fit-for-use natural history and registry data is imperative to advance drug development in rare diseases. These data can be critical to inform the design and conduct of clinical trials and can contribute to assessments of safety and efficacy. Despite the increasing use of natural history and registry data in rare disease drug development, natural history studies and patient registries are often established without a clear understanding of the requirements for their intended regulatory use. As a result, generated data may not be suitable for regulatory use, resulting in limited utility in supporting the development of rare disease treatments. 2. Type of harmonisation action proposed The new Guideline will provide high-level, harmonised, principles-based guidance to support the appropriate use of natural history and registry data for rare disease drug development. Establishing harmonised expectations for different regulatory uses will inform the design and conduct of natural history studies and patient registries, increasing the potential for the data generated to be fit-for-use. 3. Issues to be resolved and expected deliverable(s) Issues to be resolved: Challenges with Rare Disease Drug Development The lack of a well-characterised natural history, including information on disease course, clinical outcomes, biomarkers, and prognostic factors, limits the ability to inform clinical trial design in rare diseases. In addition, the small and often heterogeneous patient populations pose challenges to conducting adequately sized, randomised clinical trials. Given these challenges, it is critical to strive for high-quality natural …"
+  }
  },
  {
   "id": "e4a1c73ad003",
@@ -27346,7 +27856,55 @@
    "Patients advised to verify blister strength against prescribed dose"
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) đã ban hành thông báo thu hồi Class 2 đối với thuốc Brintellix (vortioxetine) do Quadrant Pharmaceuticals Ltd nhập khẩu song song. Sự cố xuất phát từ lỗi đóng gói, trong đó các vỉ thuốc 5 mg bị đặt nhầm vào vỏ hộp carton dán nhãn 10 mg.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has issued a Class 2 recall for Brintellix (vortioxetine), imported by Quadrant Pharmaceuticals Ltd. The action was triggered by a packaging error where 5 mg tablet blisters were incorrectly placed inside cartons labelled as 10 mg.",
+   "details_vi": [
+    "Lô bị ảnh hưởng mang số hiệu 2856920/4245Z (MAX 4245Z), với hạn dùng đến tháng 08/2029.",
+    "Sự cố ảnh hưởng đến các vỉ thuốc 5 mg được đóng gói nhầm trong vỏ hộp ngoài ghi hàm lượng 10 mg.",
+    "Việc thu hồi được thực hiện ở mức độ Class 2, nhằm mục đích ngăn chặn việc bệnh nhân sử dụng sai liều lượng.",
+    "Đối với nhân viên y tế, MHRA yêu cầu kiểm tra toàn bộ tồn kho các lô nhập khẩu song song (PLPI: 20774/2321) và cách ly các đơn vị sản phẩm thuộc lô bị ảnh hưởng.",
+    "Rủi ro lâm sàng chính khi dùng nhầm liều thấp hơn (5 mg thay vì 10 mg) là giảm hiệu quả điều trị, dẫn đến nguy cơ tái phát các triệu chứng trầm cảm.",
+    "Bệnh nhân được khuyến cáo kiểm tra đối chiếu giữa hàm lượng ghi trên vỉ thuốc và vỏ hộp, đồng thời liên hệ hiệu thuốc nếu phát hiện sự không đồng nhất."
+   ],
+   "details_en": [
+    "The affected lot is batch number 2856920/4245Z (secondary batch number MAX 4245Z), with an expiry date of 08/2029.",
+    "The defect involves 5 mg Brintellix tablets being incorrectly packed within secondary cartons labelled as 10 mg.",
+    "The recall is classified as Class 2, aimed at preventing patient exposure to incorrect dosage strengths.",
+    "Healthcare professionals are instructed to quarantine all existing stock of these specific parallel-imported packs (PLPI: 20774/2321) and return them to the supplier.",
+    "The clinical risk of taking the lower dose (5 mg instead of 10 mg) is reduced efficacy, which may lead to the persistence or worsening of depressive symptoms.",
+    "Patients are advised to verify that the strength on their tablet blisters matches the strength printed on the carton and their prescription."
+   ],
+   "affected_vi": "Các cơ sở phân phối, nhà thuốc, bác sĩ kê đơn và bệnh nhân đang sử dụng thuốc Brintellix 10 mg (nhập khẩu song song bởi Quadrant Pharmaceuticals Ltd).",
+   "affected_en": "Distribution centers, pharmacies, general practitioners, and patients currently prescribed Brintellix 10 mg (parallel-imported by Quadrant Pharmaceuticals Ltd).",
+   "timeline": [
+    {
+     "date": "2026-10-07",
+     "event_vi": "Ngày bắt đầu phân phối lô thuốc bị ảnh hưởng.",
+     "event_en": "Date when the affected batch was first distributed."
+    },
+    {
+     "date": "2026-11-24",
+     "event_vi": "MHRA công bố quyết định thu hồi Class 2.",
+     "event_en": "MHRA issued the Class 2 recall notification."
+    }
+   ],
+   "implications_vi": [
+    "Cần rà soát quy trình nhập khẩu song song để đảm bảo tính đồng nhất giữa nhãn hộp ngoài và vỉ thuốc bên trong.",
+    "Kiểm tra lại quy trình kiểm soát chất lượng tại kho trung chuyển đối với các thuốc đã dán lại nhãn (re-labelling).",
+    "Theo dõi các thông báo thu hồi tương tự từ các cơ quan quản lý dược phẩm quốc tế (như MHRA, EMA) để kịp thời rà soát tồn kho tại Việt Nam (nếu có các sản phẩm tương tự).",
+    "Tăng cường kiểm tra cảm quan sản phẩm đối với các sản phẩm nhập khẩu dạng đóng gói lại."
+   ],
+   "implications_en": [
+    "Review parallel import procedures to ensure consistency between secondary carton labelling and primary blister content.",
+    "Audit quality control processes in warehouses, specifically for products that undergo re-labelling.",
+    "Monitor global drug recall alerts (e.g., MHRA, EMA) to proactively assess any potential impact on local supply chains.",
+    "Enhance visual inspection protocols for incoming batches of re-packed or parallel-imported medicinal products."
+   ],
+   "source_excerpt": "Class 2 Medicines Recall: Quadrant Pharmaceuticals Limited (Parallel Import), Brintellix 5 mg film-coated tablets, EL(26)A/49 Quadrant Pharmaceuticals Ltd is recalling one batch of Brintellix 5 mg film-coated tablets (mislabelled as 10 mg tablets) due to a labelling error with the product strength impacting an unknown number of units. From: Medicines and Healthcare products Regulatory Agency Published: 24 November 2026 Message type: Medicines recall/notification Medical specialty: Dispensing GP practices and Pharmacy Issued: 24 November 2026 DMRC reference number DMRC- 41342836 Marketing Authorisation Holder Quadrant Pharmaceuticals Limited (Parallel Import) Medicine Details Brintellix 5 mg Film-coated tablets (incorrectly packed as Brintellix 10 mg Film-coated tablets) PLPI: 20774/2321 Active Ingredient: vortioxetine GTIN (5 mg tablets): 05 060537 816784 GTIN (10 mg tablets): 05 060537 816791 Affected Lot Batch Numbers Batch No. Expiry Date Pack Size First Distributed 2856920/4245Z (MAX 4245Z) 08/2029 28 film-coated tablets 07/10/2026 Background Quadrant Pharmaceuticals Ltd is recalling one batch of Brintellix 5 mg film-coated tablets (mislabelled as 10 mg tablets) due to a labelling error with the product strength impacting an unknown number of units. A number of packs containing Brintellix 5 mg film-coated tablets have been supplied in sealed cartons labelled as Brintellix 10 mg film-coated tablets. Only the parallel imported packs are impacted by this defect. Advice for Healthcare Professionals Check any parallel imported packs of Brintellix 10 mg tablets with the batch number 2856920 and secondary batch number MAX 4245Z. If you are in receipt of these tablets, quarantine all remaining stock and return it to your supplier using your supplier’s approved process. Where possible, patients provided with a parallel imported Brintellix 10 mg pack from this batch should be contacted and told to confirm the strength stated on the tablet blisters matches that on the carton and their prescribed medication. Should a patient be in possession of a pack with the incorrect medicine, pharmacy teams should exercise their professional judgement to supply the correct medication. Should a patient prescribed Brintellix 10 mg inadvertently take Brintellix 5 mg, the clinical risk to the patient is possible reduced effectiveness. This can cause a persistence or worsening of depressive symptoms, recurrence of major depressive episodes and, in susceptible patients, potentially …"
+  }
  },
  {
   "id": "b7cccd7ab96c",
@@ -28600,7 +29158,64 @@
    "Deadline for submission: 15 June 2026"
   ],
   "deadline": "2026-06-15",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "EMA ban hành khuyến nghị hàng năm về thành phần kháng nguyên cho vắc-xin cúm mùa dựa trên dữ liệu giám sát toàn cầu của WHO. Bản cập nhật tháng 11/2026 chính thức bổ sung các yêu cầu kỹ thuật đối với vắc-xin cúm mRNA nhằm đảm bảo hiệu quả bảo vệ cho mùa cúm 2026/2027.",
+   "background_en": "EMA issues annual recommendations on the antigenic composition of seasonal influenza vaccines based on global surveillance data from the WHO. The November 2026 update officially includes technical requirements for mRNA influenza vaccines to ensure protective efficacy for the 2026/2027 influenza season.",
+   "details_vi": [
+    "EMA công bố chủng virus/trình tự được khuyến nghị cho vắc-xin cúm mùa 2026/2027, bao gồm các loại vắc-xin nuôi cấy trên trứng, tế bào và vắc-xin mRNA (axit nucleic).",
+    "Đối với vắc-xin nuôi cấy trên trứng hoặc vắc-xin sống giảm độc lực (LAIV), các chủng bao gồm: A/Missouri/11/2025 (H1N1)pdm09, A/Darwin/1454/2025 (H3N2) và B/Tokyo/EIS13-175/2025 (B/Victoria).",
+    "Đối với vắc-xin nuôi cấy trên tế bào hoặc vắc-xin mRNA, các chủng bao gồm: A/Missouri/11/2025 (H1N1)pdm09, A/Darwin/1415/2025 (H3N2) và B/Pennsylvania/14/2025 (B/Victoria).",
+    "Dòng virus B/Yamagata không còn được khuyến nghị đưa vào vắc-xin do không còn lưu hành trong thực tế từ tháng 03/2020.",
+    "Đối với các khu vực vẫn yêu cầu vắc-xin tứ giá (chứa hai chủng cúm B), nhà sản xuất có thể cân nhắc sử dụng chủng B/Phuket/3073/2013 (dòng B/Yamagata) theo khuyến nghị trước đây của WHO.",
+    "Tài liệu cũng cập nhật Phụ lục I về các thuốc thử tiêu chuẩn hóa vắc-xin do các phòng thí nghiệm tham chiếu WHO cung cấp.",
+    "Các nhà sản xuất vắc-xin cần tuân thủ các trình tự protein cụ thể cho các sản phẩm vắc-xin mRNA để đảm bảo sự khớp nối với các chủng virus mục tiêu."
+   ],
+   "details_en": [
+    "EMA has published the recommended virus strains/sequences for the 2026/2027 seasonal influenza vaccine, covering egg-based, cell-based, and mRNA (nucleic acid) vaccines.",
+    "For egg-based or live-attenuated influenza vaccines (LAIV), recommended strains include: A/Missouri/11/2025 (H1N1)pdm09, A/Darwin/1454/2025 (H3N2), and B/Tokyo/EIS13-175/2025 (B/Victoria lineage).",
+    "For cell-based or nucleic acid-based vaccines, recommended strains include: A/Missouri/11/2025 (H1N1)pdm09, A/Darwin/1415/2025 (H3N2), and B/Pennsylvania/14/2025 (B/Victoria lineage).",
+    "The B/Yamagata lineage is no longer recommended for inclusion in seasonal influenza vaccines as it has not been detected in circulation since March 2020.",
+    "For regions still requiring quadrivalent vaccines, manufacturers may consider using the B/Phuket/3073/2013 (B/Yamagata lineage) strain, in accordance with previous WHO recommendations.",
+    "The document includes an updated Annex I, specifying reagents for vaccine standardisation available from WHO Essential Regulatory Laboratories.",
+    "Manufacturers of mRNA influenza vaccines must align protein sequences with the specified target virus strains to ensure vaccine efficacy."
+   ],
+   "affected_vi": "Các nhà sản xuất vắc-xin cúm cung ứng cho thị trường EU, các cơ quan kiểm nghiệm chất lượng và các tổ chức đăng ký thuốc cần cập nhật hồ sơ theo chủng virus mới cho mùa 2026/2027.",
+   "affected_en": "Influenza vaccine manufacturers supplying the EU market, quality control agencies, and regulatory affairs departments must update their dossiers with the new virus strains for the 2026/2027 season.",
+   "timeline": [
+    {
+     "date": "2026-05-04",
+     "event_vi": "Sửa đổi lần đầu bổ sung chủng B-Victoria cho vắc-xin trứng và H1N1, H3N2 cho vắc-xin sống giảm độc lực.",
+     "event_en": "First amendment to include B-Victoria for egg-based vaccines and H1N1, H3N2 for live-attenuated vaccines."
+    },
+    {
+     "date": "2026-05-21",
+     "event_vi": "Sửa đổi bổ sung chủng A/H3N2 cho vắc-xin tế bào và chủng dòng B cho vắc-xin sống giảm độc lực.",
+     "event_en": "Amendment to include A/H3N2 for cell-based vaccines and B-lineage for live-attenuated vaccines."
+    },
+    {
+     "date": "2026-11-05",
+     "event_vi": "Sửa đổi bổ sung khuyến nghị cho vắc-xin cúm mRNA và cập nhật Phụ lục I.",
+     "event_en": "Amendment to include recommendations for mRNA influenza vaccines and update Annex I."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp cần rà soát lại quy trình sản xuất vắc-xin cúm để cập nhật các chủng virus mới theo đúng phương pháp sản xuất (trứng/tế bào/mRNA).",
+    "Chủ động liên hệ với các phòng thí nghiệm tham chiếu của WHO (NIBSC, TGA, CBER/FDA) để tiếp cận thuốc thử tiêu chuẩn hóa theo danh mục trong Phụ lục I.",
+    "Đối với vắc-xin tứ giá, cần cân nhắc chiến lược sử dụng chủng B/Yamagata dựa trên yêu cầu cụ thể của từng thị trường mục tiêu.",
+    "Cập nhật hồ sơ đăng ký thuốc (variations) cho mùa cúm 2026/2027 theo hướng dẫn của CHMP/EMA.",
+    "Cục Quản lý Dược Việt Nam thường xuyên tham chiếu các khuyến nghị của EMA và WHO; các đơn vị nhập khẩu nên chuẩn bị hồ sơ theo đúng chủng mới này để đảm bảo tiến độ cấp phép."
+   ],
+   "implications_en": [
+    "Manufacturers should review influenza vaccine production processes to incorporate new virus strains according to their specific platform (egg/cell/mRNA).",
+    "Proactively contact WHO Essential Regulatory Laboratories (NIBSC, TGA, CBER/FDA) to secure standardisation reagents listed in Annex I.",
+    "For quadrivalent vaccines, strategize the use of the B/Yamagata strain based on the specific requirements of target markets.",
+    "Submit regulatory variations for the 2026/2027 season in alignment with CHMP/EMA guidance.",
+    "The Drug Administration of Vietnam (DAV) often references EMA and WHO recommendations; importers should prepare dossiers based on these strains to ensure timely registration."
+   ],
+   "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 12 November 2026 EMA/CHMP/BWP/62405/2026 Committee for Medicinal Products for Human Use (CHMP) BWP Vaccines Quality Operational Expert Group (BV-OEG) Influenza Meeting Amended1 EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027 The meeting of the Biologics Working Party (BWP) vaccines quality operational expert group (BV-OEG) influenza meeting was convened in order to recommend the virus strains/ sequences for the manufacture of seasonal influenza vaccine for 2026/2027. Having considered the information on international surveillance by WHO presented by the representative of the WHO Collaborating Centre for Reference and Research on Influenza at the Francis Crick Institute (UK), the BV-OEG influenza meeting, consisting of experts on influenza from the Member States, considered that the WHO recommendation on the composition of vaccines for 2026/2027 should be followed. The following is recommended: Egg-based or Live attenuated Vaccines 1 Amended 04 May 2026 to include recommendations for a suitable B-Victoria lineage virus for seasonal egg-derived vaccines and suitable H1N1 and H3N2 viruses for seasonal live attenuated influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. Amended again on 21 May to include recommendations for a suitable A/H3N2 virus for seasonal cell-derived vaccines and a suitable B-lineage virus for seasonal live attenuated influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. Amended again on 05 November 2026 to include recommendations for mRNA Influenza vaccines. Annex I (Reagents for vaccine standardisation) has also been updated. EU recommendations for the seasonal influenza vaccine composition for the season 2026/2027 Page 2/6 • an A/Missouri/11/2025 (H1N1)pdm09-like virus; • an A/Darwin/1454/2025 (H3N2)-like virus; and • a B/Tokyo/EIS13-175/2025 (B/Victoria lineage)-like virus. Cell-derived or nucleic acid-based vaccines • an A/Missouri/11/2025 (H1N1)pdm09-like virus; • an A/Darwin/1415/2025 (H3N2)-like virus; and • a B/Pennsylvania/14/2025 (B/Victoria …"
+  }
  },
  {
   "id": "26e7b3b8765d",
@@ -29851,7 +30466,51 @@
    "Mandates ECG at baseline, weeks 2-4, and every 6 months; 24-hour ambulatory ECG at baseline and stable dose; routine serum electrolyte monitoring"
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "MHRA đã đưa ra hướng dẫn giám sát tạm thời đối với thuốc Duvyzat (givinostat) sau khi ghi nhận nhiều báo cáo quốc tế về các trường hợp tử vong ở bệnh nhân mắc bệnh loạn dưỡng cơ Duchenne (DMD). Cơ quan quản lý đang đề xuất cập nhật thông tin sản phẩm và các biện pháp giảm thiểu rủi ro liên quan đến kéo dài khoảng QT, trong khi chờ kết quả rà soát độc lập cuối cùng.",
+   "background_en": "The MHRA has issued interim monitoring advice for Duvyzat (givinostat) following international reports of deaths in patients with Duchenne muscular dystrophy (DMD). The regulatory authority is proposing product information updates and risk mitigation measures related to QT prolongation while awaiting the final independent review.",
+   "details_vi": [
+    "MHRA khuyến cáo tiếp tục tránh sử dụng Duvyzat ở những bệnh nhân có nguy cơ cao bị loạn nhịp thất, bao gồm người mắc hội chứng QT dài bẩm sinh, bệnh mạch vành, rối loạn điện giải hoặc đang dùng các thuốc gây kéo dài khoảng QT.",
+    "Cán bộ y tế cần thực hiện điện tâm đồ (ECG) trước khi khởi trị, trong vòng 2-4 tuần sau khi bắt đầu dùng givinostat, và sau đó mỗi 6 tháng một lần theo hướng dẫn lâm sàng của Duchenne Care UK (North Star).",
+    "Theo dõi điện tâm đồ lưu động 24 giờ (Holter ECG) cần được thực hiện ở thời điểm ban đầu (baseline) và lặp lại khi bệnh nhân đạt liều ổn định.",
+    "Điện giải đồ huyết thanh bao gồm kali, magiê và canxi phải được theo dõi với tần suất tương đương xét nghiệm máu huyết học: mỗi 2 tuần trong 2 tháng đầu điều trị, vào tháng thứ 3, và sau đó mỗi 3 tháng.",
+    "Duvyzat (givinostat) thuộc nhóm thuốc có tam giác đen (black triangle medicine), chịu sự giám sát bổ sung và mọi nghi ngờ về phản ứng có hại cần được báo cáo qua hệ thống Yellow Card."
+   ],
+   "details_en": [
+    "The MHRA advises continuing to avoid using Duvyzat in patients at increased risk for ventricular arrhythmias, such as those with congenital long QT syndrome, coronary artery disease, electrolyte disturbances, or those taking other medicines known to cause QT prolongation.",
+    "Healthcare professionals must obtain ECGs before initiating treatment, within 2-4 weeks after starting givinostat, and every 6 months thereafter, in line with Duchenne Care UK (North Star) clinical guidance.",
+    "A 24-hour ambulatory ECG monitoring must be undertaken at baseline and repeated when the patient is on a stable dose of medication.",
+    "Serum electrolytes including potassium, magnesium, and calcium must be monitored at the same frequency as haematological bloods: every 2 weeks for the first 2 months of treatment, at month 3, and every 3 months thereafter.",
+    "Duvyzat (givinostat) is a black triangle medicine subject to additional monitoring, and all suspected adverse drug reactions must be reported via the Yellow Card scheme."
+   ],
+   "affected_vi": "Bệnh nhân mắc chứng loạn dưỡng cơ Duchenne (DMD) đang điều trị bằng Duvyzat (givinostat), các bác sĩ chuyên khoa thần kinh, tim mạch, nhi khoa và các cán bộ y tế kê đơn thuốc này.",
+   "affected_en": "Patients with Duchenne muscular dystrophy (DMD) treated with Duvyzat (givinostat), specialists in neurology, cardiology, paediatrics, and healthcare professionals prescribing this medication.",
+   "timeline": [
+    {
+     "date": "2025-11",
+     "event_vi": "Nhãn hàng phát hành thông báo gửi đến nhân viên y tế (DHPC) về các ca tử vong quốc tế ở bệnh nhân DMD dùng Duvyzat.",
+     "event_en": "The Marketing Authorisation holder issued a Direct Healthcare Professional Communication (DHPC) regarding international deaths in DMD patients taking Duvyzat."
+    },
+    {
+     "date": "2026-11-05",
+     "event_vi": "MHRA công bố cập nhật Drug Safety Update, đưa ra hướng dẫn giám sát tạm thời và đề xuất thay đổi thông tin sản phẩm.",
+     "event_en": "The MHRA published a Drug Safety Update providing interim monitoring advice and proposed product information changes."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi sát các cập nhật tiếp theo từ MHRA và EMA về thông tin kê đơn chính thức của givinostat.",
+    "Rà soát quy trình theo dõi an toàn tim mạch (ECG, điện giải đồ) đối với các thuốc có nguy cơ kéo dài khoảng QT tương tự tại cơ sở điều trị nếu có.",
+    "Lưu ý các yêu cầu giám sát bổ sung đối với thuốc thuộc danh mục theo dõi đặc biệt (black triangle)."
+   ],
+   "implications_en": [
+    "Closely monitor future updates from the MHRA and EMA regarding the official prescribing information for givinostat.",
+    "Review cardiovascular safety monitoring procedures (ECGs, electrolytes) for drugs with similar QT prolongation risks in clinical settings where applicable.",
+    "Note the additional monitoring requirements for medicines under special safety tracking (black triangle)."
+   ],
+   "source_excerpt": "Duvyzat®▼ (givinostat): interim advice on risk mitigation measures following reports of deaths in patients while taking givinostat There have been several reports internationally of deaths in patients with Duchenne muscular dystrophy (DMD) while being treated with Duvyzat® (givinostat). Following a review of these cases and associated evidence, the MHRA has proposed updates to the product information. From: Medicines and Healthcare products Regulatory Agency Published: 5 November 2026 Therapeutic area: Cardiovascular disease and lipidology , Neurology , Paediatrics and neonatology and Pharmacy Published: 5 November 2026 Summary There have been several reports internationally of deaths in patients with Duchenne muscular dystrophy (DMD) while being treated with Duvyzat® (givinostat). Following a review of these cases and associated evidence, the MHRA has proposed updates to the product information. Interim monitoring advice is being provided by the MHRA based on these proposals, pending independent review and finalisation of the MHRA’s position. Advice for Healthcare Professionals: continue to refrain from using Duvyzat® in patients at increased risk for ventricular arrhythmias, such as those with congenital long QT syndrome, coronary artery disease, electrolyte disturbances, or those taking other medicines known to cause QT prolongation continue to follow the Duchenne Care UK (North Star) clinical guidance, which provides information on cardiac monitoring and clinical monitoring obtain ECGs before initiating treatment, within 2-4 weeks after starting givinostat, and then every 6 months thereafter, in line with Duchenne Care UK (North Star) clinical guidance. The guidance also provides advice on thresholds for cardiology input. Additionally, the MHRA advises that 24-hour ambulatory ECG monitoring should also be undertaken at baseline, and repeated when the patient is on a stable dose of medication the MHRA also advises that serum electrolytes (including potassium, magnesium and calcium) should be monitored at the same frequency as haematological bloods every 2 weeks for the first 2 months of treatment, at month 3, and then every 3 months thereafter Duvyzat®▼ (givinostat) is a black triangle medicine and is subject to additional monitoring. Report ALL suspected adverse drug reactions associated with Duvyzat® on a Yellow Card Advice for Healthcare Professionals to Provide to Patients: a small number of deaths have been reported outside the UK in people with …"
+  }
  },
  {
   "id": "aa6db86a6819",
@@ -29956,7 +30615,48 @@
    "Granted under the Accelerated Approval Program based on overall response rate."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã cấp phép đẩy nhanh (accelerated approval) cho Rybrevant Faspro (amivantamab và hyaluronidase-lpuj) vào ngày 05/11/2026. Đây là loại thuốc mới được chấp thuận đầu tiên trong vòng 10 năm qua dành cho bệnh nhân mắc ung thư biểu mô tế bào vảy đầu và cổ (HNSCC) tái phát hoặc di căn đã tiến triển sau hóa trị chứa platinum.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) on November 05, 2026. This represents the first approval in 10 years of a drug for patients with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) who had received prior platinum-based chemotherapy.",
+   "details_vi": [
+    "FDA đã phê duyệt đẩy nhanh cho Rybrevant Faspro (amivantamab và hyaluronidase-lpuj) để điều trị cho bệnh nhân trưởng thành mắc ung thư biểu mô tế bào vảy đầu và cổ (HNSCC) tái phát hoặc di căn có bệnh tiến triển sau hoặc trong quá trình hóa trị chứa platinum và liệu pháp miễn dịch.",
+    "Thuốc không được chỉ định để điều trị cho bệnh nhân mắc ung thư biểu mô tế bào vảy vùng hầu họng liên quan đến virus u nhú ở người (HPV).",
+    "Quyết định phê duyệt dựa trên kết quả từ một thử nghiệm lâm sàng mở, đa trung tâm trên 102 bệnh nhân, cho thấy tỷ lệ đáp ứng tổng thể (overall response rate) đạt 42%, trong đó 56% số bệnh nhân có thời gian đáp ứng kéo dài từ sáu tháng trở lên.",
+    "Chương trình Phê duyệt Đẩy nhanh (Accelerated Approval Program) cho phép phê duyệt sớm dựa trên các tiêu chí thay thế hoặc trung gian như tỷ lệ đáp ứng tổng thể và thời gian đáp ứng, đòi hỏi phải có các nghiên cứu xác nhận để chứng minh lợi ích lâm sàng dài hạn.",
+    "Thông tin kê đơn của thuốc đưa ra các cảnh báo và thận trọng quan trọng liên quan đến quá mẫn và phản ứng liên quan đến dùng thuốc, bệnh phổi kẽ (ILD)/viêm phổi, phản ứng da liễu, độc tính trên mắt và nguy cơ gây hại cho thai nhi.",
+    "Rybrevant Faspro trước đó đã được FDA trao chứng nhận Liệu pháp Đột phá (Breakthrough Therapy designation) cho chỉ định này và thuốc được cấp phép cho công ty Janssen Biotech, Inc."
+   ],
+   "details_en": [
+    "The FDA granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherapy and immunotherapy.",
+    "Rybrevant Faspro is not indicated as a treatment for patients with oropharyngeal squamous cell carcinoma that is associated with human papillomavirus (HPV).",
+    "Approval was based on an open-label, multicenter clinical trial involving 102 patients showing an overall response rate of 42%, with 56% of responding patients experiencing a response lasting six months or longer.",
+    "The Accelerated Approval Program allows for earlier approval based on surrogate or intermediate endpoints such as overall response rate and duration of response, with the requirement of confirmatory studies to verify long-term clinical benefit.",
+    "The prescribing information includes warnings and precautions for hypersensitivity and administration-related reactions, interstitial lung disease (ILD)/pneumonitis, dermatologic adverse reactions, ocular toxicity, and embryo-fetal toxicity.",
+    "The FDA previously granted Rybrevant Faspro Breakthrough Therapy designation for this indication, and the approval was granted to Janssen Biotech, Inc."
+   ],
+   "affected_vi": "Bệnh nhân trưởng thành mắc ung thư biểu mô tế bào vảy đầu và cổ (HNSCC) tái phát hoặc di căn đã tiến triển sau hóa trị chứa platinum và liệu pháp miễn dịch, cùng với nhà sản xuất Janssen Biotech, Inc.",
+   "affected_en": "Adult patients with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherapy and immunotherapy, alongside the manufacturer Janssen Biotech, Inc.",
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "event_vi": "FDA cấp phép đẩy nhanh (accelerated approval) cho Rybrevant Faspro trong điều trị HNSCC.",
+     "event_en": "The FDA granted accelerated approval to Rybrevant Faspro for the treatment of HNSCC."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát các cập nhật dữ liệu từ nghiên cứu xác nhận hậu mãi của nhà sản xuất để đánh giá lợi ích lâm sàng dài hạn của sự kết hợp hoạt chất này.",
+    "Lưu ý các yêu cầu về cảnh báo an toàn đặc biệt đối với bệnh phổi kẽ, phản ứng quá mẫn và độc tính da liễu khi xem xét hồ sơ thuốc ung thư điều trị HNSCC.",
+    "Cập nhật thông tin về việc sử dụng liệu pháp kết hợp chứa hyaluronidase và amivantamab trong bối cảnh điều trị ung thư đầu cổ tái phát/di căn."
+   ],
+   "implications_en": [
+    "Monitor updates on post-marketing confirmatory trial data to evaluate the long-term clinical benefit of this combination therapy.",
+    "Take note of specific safety warnings and precautions regarding interstitial lung disease, hypersensitivity reactions, and dermatologic toxicities in oncology regulatory dossiers.",
+    "Keep track of the clinical application of amivantamab and hyaluronidase combination therapies for recurrent or metastatic head and neck cancers."
+   ],
+   "source_excerpt": "For Immediate Release: November 05, 2026 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherapy and immunotherapy. HNSCC is an aggressive, life-threatening disease for which there is a high unmet need for effective therapies. Rybrevant Faspro is not indicated as a treatment for patients with oropharyngeal squamous cell carcinoma that is associated with human papillomavirus (HPV). Approval was based on trial results showing that more than double the percentage of patients responded to the drug compared to currently approved therapies. This is the first approval in 10 years of a drug for patients with recurrent or metastatic HNSCC who had received prior platinum-based chemotherapy. “Today’s approval represents a meaningful step forward for patients with head and neck squamous cell carcinoma, a disease where treatment options have historically been limited and outcomes remain poor,” said Angelo De Claro, M.D., director of the FDA’s Oncology Center of Excellence . “This therapy offers patients and their physicians a new option with the potential to make a real difference in people’s lives.” The Accelerated Approval Program allows for earlier approval of drugs that treat serious conditions and fill an unmet medical need based on surrogate or intermediate endpoints. In this case, accelerated approval of Rybrevant Faspro was granted based on overall response rate and duration of response. Since it is not yet confirmed whether this will translate into a clinically meaningful benefit in long-term outcomes, the FDA has required confirmatory studies to verify and describe clinical benefit. In an open-label, multicenter clinical trial involving 102 patients with recurrent or metastatic HNSCC, Rybrevant Faspro had an overall response rate of 42%, meaning these patients saw their tumor either decrease in size or disappear. Of those patients who had a response, 56% had a response lasting six months or longer. Currently approved therapies are associated with an overall response rate of around 20% or less and poor outcomes. The prescribing information for use as a single agent includes warnings and precautions for hypersensitivity and administration-related reactions, interstitial lung disease (ILD)/pneumonitis, dermatologic …"
+  }
  },
  {
   "id": "f270a679d62c",
@@ -29991,7 +30691,44 @@
    "Docket Number: FDA-2024-D-5942."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA ban hành hướng dẫn chính thức nhằm cung cấp các khuyến nghị xét nghiệm máu và thành phần máu đối với virus viêm gan B (HBV). Văn bản này được phát hành bởi Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) nhằm giảm thiểu rủi ro lây truyền HBV qua đường truyền máu theo các quy định hiện hành.",
+   "background_en": "The FDA has issued a final guidance providing testing recommendations for blood and blood components regarding hepatitis B virus (HBV). This document was issued by the Center for Biologics Evaluation and Research (CBER) to reduce the risk of transfusion-transmitted HBV in accordance with current regulations.",
+   "details_vi": [
+    "Hướng dẫn áp dụng cho các cơ sở thu gom máu và thành phần máu, bao gồm cả huyết tương nguồn (Source Plasma), máu toàn phần (Whole Blood) và các thành phần máu khác.",
+    "Theo quy định tại Title 21 của Bộ luật Liên bang (CFR) phần 630.3(h)(1)(ii), HBV là một tác nhân nhiễm trùng liên quan đến truyền máu (RTTI). Do đó, các đơn vị thu gom phải tuân thủ các yêu cầu về xét nghiệm, hoãn hiến máu và thông báo cho người hiến theo các mục 21 CFR 610.40, 21 CFR 610.41 và 21 CFR 630.40.",
+    "Theo 21 CFR 610.40(a)(1), các cơ sở thu gom bắt buộc phải xét nghiệm mọi đơn vị máu hoặc thành phần máu dùng để truyền hoặc dùng trong sản xuất sản phẩm (bao gồm cả thiết bị y tế) để tìm bằng chứng nhiễm HBV.",
+    "Các cơ sở phải sử dụng một hoặc nhiều xét nghiệm sàng lọc đã được FDA cấp phép, phê duyệt hoặc thông quan theo đúng hướng dẫn của nhà sản xuất nhằm đáp ứng yêu cầu xét nghiệm và giảm thiểu rủi ro truyền nhiễm RTTI theo 21 CFR 610.40(b).",
+    "Người nộp hồ sơ và các bên liên quan có thể tiếp tục gửi ý kiến đóng góp trực tuyến hoặc bằng văn bản đến Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) tại bất kỳ thời điểm nào kèm theo số Docket FDA-2024-D-5942."
+   ],
+   "details_en": [
+    "The guidance applies to blood establishments that collect blood and blood components, including Source Plasma, Whole Blood, and other blood components.",
+    "Under Title 21 of the Code of Federal Regulations (CFR) 630.3(h)(1)(ii), HBV is a relevant transfusion-transmitted infection (RTTI). Therefore, collection establishments are subject to testing, donor deferral, and donor notification requirements under 21 CFR 610.40, 21 CFR 610.41, and 21 CFR 630.40.",
+    "Per 21 CFR 610.40(a)(1), establishments collecting blood and blood components must test each donation intended for transfusion or for manufacturing a product (including medical devices) for evidence of HBV infection.",
+    "Establishments must use one or more screening tests licensed, approved, or cleared by the FDA in accordance with the manufacturer's instructions to meet testing requirements and adequately reduce the risk of RTTI transmission pursuant to 21 CFR 610.40(b).",
+    "Interested parties may submit online or written comments on the guidance at any time to the FDA Dockets Management, referencing Docket Number FDA-2024-D-5942."
+   ],
+   "affected_vi": "Các cơ sở thu gom máu và thành phần máu, bao gồm cả huyết tương nguồn (Source Plasma), và các nhà sản xuất sản phẩm sinh học hoặc thiết bị y tế sử dụng máu hoặc thành phần máu làm nguyên liệu.",
+   "affected_en": "Blood and blood component establishments, including Source Plasma collections, as well as manufacturers of biological products or medical devices utilizing human blood or blood components.",
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "event_vi": "FDA ban hành tài liệu hướng dẫn chính thức về khuyến nghị xét nghiệm giảm thiểu rủi ro lây truyền HBV.",
+     "event_en": "The FDA issued the final guidance document on recommendations for reducing the risk of transfusion-transmitted hepatitis B virus."
+    }
+   ],
+   "implications_vi": [
+    "Các đơn vị sản xuất và kiểm nghiệm huyết tương, sinh phẩm có nguồn gốc từ máu cần rà soát lại các quy trình xét nghiệm sàng lọc HBV để đảm bảo đáp ứng tiêu chuẩn tham chiếu.",
+    "Theo dõi sát các yêu cầu pháp lý của FDA về kiểm soát RTTI đối với các sản phẩm sinh học nhập khẩu hoặc thử nghiệm liên quan đến máu người."
+   ],
+   "implications_en": [
+    "Establishments manufacturing plasma-derived or blood-derived biological products should review their HBV screening and testing procedures to ensure alignment with reference standards.",
+    "Closely monitor FDA regulatory requirements regarding RTTI control for imported biological products or those utilizing human blood components."
+   ],
+   "source_excerpt": "Docket Number: FDA-2024-D-5942 Issued by: Guidance Issuing Office Center for Biologics Evaluation and Research We, FDA, are providing you, blood establishments that collect blood and blood components, including Source Plasma, with recommendations for testing blood and blood components for hepatitis B virus (HBV) to reduce the risk of transfusion-transmitted HBV. The recommendations contained in this guidance apply to the collection of Whole Blood and blood components, including Source Plasma. HBV is a relevant transfusion-transmitted infection (RTTI) (Title 21 of the Code of Federal Regulations (CFR) 630.3(h)(1)(ii)) and, therefore, subject to the testing requirements in 21 CFR 610.40, the donor deferral requirements in 21 CFR 610.41 and the donor notification requirements in 21 CFR 630.40. Under 21 CFR 610.40(a)(1), an establishment that collects blood and blood components must test each donation of human blood or blood components for transfusion or for use in manufacturing a product, including donations intended as a component of, or used to manufacture, a medical device, for evidence of infection due to HBV. In addition, under 21 CFR 610.40(b), establishments must use, in accordance with the manufacturer’s instructions, one or more screening tests that FDA has licensed, approved or cleared as necessary to meet the testing requirement and to reduce adequately and appropriately the risk of transmission of RTTIs. This guidance provides recommendations for testing blood donations to reduce adequately and appropriately the risk of HBV transmission under these regulations. Submit Comments Submit Comments Online You can submit online or written comments on any guidance at any time (see 21 CFR 10.115(g)(5)) If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2024-D-5942 . Questions? Contact Point Center for Biologics Evaluation and Research (CBER) Food and Drug Administration 10903 New Hampshire Ave Bldg. 71, Rm. 3103 Silver Spring, MD 20993-0002 industry.biologics@fda.hhs.gov (800) 835-4709 (240) 402-8010"
+  }
  },
  {
   "id": "ae2418d0ea2f",
@@ -30164,7 +30901,52 @@
    "Administered via intramuscular injection using the CELLECTRA 5PSP electroporation device."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "U nhú đường hô hấp tái phát (RRP) là một bệnh lý mạn tính hiếm gặp do virus HPV (tuýp 6 và/hoặc 11) gây ra, khiến bệnh nhân phải trải qua các ca phẫu thuật lặp đi lặp lại để cắt bỏ khối u đường thở mà không có thuốc chữa khỏi hoàn toàn. Để giải quyết nhu cầu y tế chưa được đáp ứng này, FDA đã cấp phép phê duyệt đẩy nhanh cho Voceryq, liệu pháp miễn dịch dựa trên DNA plasmid đầu tiên tại Mỹ dành cho người lớn mắc bệnh RRP.",
+   "background_en": "Recurrent respiratory papillomatosis (RRP) is a rare, chronic disease caused by HPV types 6 and/or 11, forcing patients into cycles of repeated surgeries without a definitive cure. To address this unmet medical need, the FDA granted accelerated approval to Voceryq, the first plasmid DNA-based immunotherapy in the U.S. for adult patients with RRP.",
+   "details_vi": [
+    "FDA đã phê duyệt đẩy nhanh (accelerated approval) cho sản phẩm Voceryq (doruxapapogene ralaplasmid và lalikinogene sifuplasmid-gxfd) do công ty Inovio Pharmaceuticals, Inc. sản xuất để điều trị người lớn mắc bệnh u nhú đường hô hấp tái phát (RRP).",
+    "Đây là liệu pháp miễn dịch dựa trên DNA plasmid đầu tiên tại Mỹ, hoạt động bằng cách đưa hai plasmid chứa mã di truyền cho các protein HPV cụ thể và phân tử tăng cường miễn dịch IL-12 vào tế bào để kích thích hệ miễn dịch tấn công các tế bào nhiễm HPV 6 và 11.",
+    "Thuốc được quản lý theo đường tiêm bắp (IM) thông qua thiết bị chuyên dụng CELLECTRA 5PSP sử dụng kỹ thuật điện di (electroporation) để tạo lỗ tạm thời trên màng tế bào, giúp đưa DNA vào trong tế bào.",
+    "Quyết định phê duyệt đẩy nhanh dựa trên dữ liệu thử nghiệm lâm sàng cho thấy thuốc giúp giảm tần suất phẫu thuật — một tiêu chí trung gian có khả năng dự báo lợi ích lâm sàng; nhà sản xuất bắt buộc phải thực hiện các thử nghiệm hậu mãi để xác thực lợi ích này.",
+    "Trong thử nghiệm lâm sàng nhãn mở đa trung tâm trên 32 người lớn có ít nhất 2 ca phẫu thuật trong 12 tháng trước đó, có 7 trong tổng số 26 bệnh nhân (27%) có ít nhất 3 ca phẫu thuật ban đầu đã không cần bất kỳ sự can thiệp phẫu thuật nào trong năm đầu tiên sau điều trị.",
+    "Các phản ứng bất lợi phổ biến nhất của Voceryq bao gồm phản ứng tại chỗ tiêm, đau đầu, mệt mỏi, tăng huyết áp, buồn nôn và chóng mặt; các tác dụng phụ liên quan đến kỹ thuật điện di gồm co cơ ngắn, chảy máu tạm thời tại chỗ tiêm, lo âu, phản ứng phế vị và đau tại chỗ tiêm.",
+    "Trước đó, Voceryq đã được FDA trao các danh hiệu Liệu pháp đột phá (Breakthrough Therapy) và Thuốc mồ côi (Orphan Drug)."
+   ],
+   "details_en": [
+    "The FDA granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd), manufactured by Inovio Pharmaceuticals, Inc., for the treatment of adults with recurrent respiratory papillomatosis (RRP).",
+    "This is the first plasmid DNA-based immunotherapy in the U.S., delivering two plasmids containing genetic instructions for specific HPV proteins and the immune-enhancing molecule IL-12 to stimulate the immune system to attack cells infected with HPV types 6 and 11.",
+    "The therapy is administered via intramuscular (IM) injection using the CELLECTRA 5PSP Device, which utilizes electroporation to temporarily create pores in cell membranes to facilitate drug delivery into cells.",
+    "The accelerated approval was based on clinical trial data showing a reduction in the frequency of surgical procedures—an intermediate clinical endpoint reasonably likely to predict clinical benefit; the manufacturer is required to conduct post-approval trials to verify clinical benefit.",
+    "In an open-label multicenter clinical trial of 32 adults with at least two surgeries in the prior 12 months, 7 out of 26 patients (27%) with at least three baseline surgeries required no surgical intervention during the first year following treatment.",
+    "The most commonly reported adverse reactions for Voceryq include injection site reactions, headache, fatigue, hypertension, nausea, and dizziness; adverse effects associated with electroporation include brief muscle contractions, temporary injection site bleeding, anxiety, vasovagal reactions, and injection site pain.",
+    "Voceryq previously received Breakthrough Therapy and Orphan Drug designations from the FDA."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển sinh phẩm và liệu pháp gen/DNA, các nhà nghiên cứu lâm sàng, bệnh nhân trưởng thành mắc bệnh u nhú đường hô hấp tái phát (RRP).",
+   "affected_en": "Biologics and gene/DNA therapy developers, clinical researchers, and adult patients diagnosed with recurrent respiratory papillomatosis (RRP).",
+   "timeline": [
+    {
+     "date": "2026-10-30",
+     "event_vi": "FDA cấp phép phê duyệt đẩy nhanh (accelerated approval) cho Voceryq.",
+     "event_en": "The FDA granted accelerated approval for Voceryq."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi xu hướng đánh giá và phê duyệt các liệu pháp sinh học dựa trên DNA plasmid và thiết bị phối hợp tiêm điện di (electroporation) tại các cơ quan quản lý lớn như FDA.",
+    "Lưu ý các yêu cầu về thử nghiệm lâm sàng hậu mãi bắt buộc đối với các sản phẩm được phê duyệt theo cơ chế đẩy nhanh dựa trên tiêu chí trung gian.",
+    "Nghiên cứu hồ sơ chất lượng, tiền lâm sàng và lâm sàng của các liệu pháp miễn dịch hiếm gặp khi lập chiến lược phát triển sản phẩm sinh học mới.",
+    "Cập nhật các tiêu chí đánh giá lâm sàng đối với các bệnh mạn tính hiếm gặp đòi hỏi can thiệp lặp lại như RRP."
+   ],
+   "implications_en": [
+    "Monitor regulatory trends regarding the evaluation and approval of plasmid DNA-based biological therapies combined with electroporation administration devices by major agencies like FDA.",
+    "Take note of mandatory post-approval clinical trial requirements for products granted accelerated approval based on intermediate clinical endpoints.",
+    "Examine quality, preclinical, and clinical dossiers of rare disease immunotherapies when formulating new biological product development strategies.",
+    "Update clinical evaluation criteria for rare chronic diseases that necessitate repeated interventions such as RRP."
+   ],
+   "source_excerpt": "For Immediate Release: October 30, 2026 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP), a rare disease caused by human papillomavirus (HPV) that leads to the formation of small, wart-like growths in the patient’s airways. This approval, the first for a plasmid DNA-based immunotherapy in the U.S., offers patients a new therapeutic option that targets the root cause of RRP and has been shown to reduce the burden of surgical intervention, representing an important step forward for a patient population with limited treatment options. “Adults living with recurrent respiratory papillomatosis often face an exhausting and relentless cycle of repeated surgeries, managing their disease, but never truly escaping it. Today’s approval represents a meaningful scientific breakthrough: a plasmid DNA-based immunotherapy that harnesses the body’s own immune system to fight the underlying cause of RRP,” said Karim Mikhail, B. Pharm., M.S., Director of the Center for Biologics Evaluation and Research (CBER) . “For patients, that could mean fewer surgeries, fewer disruptions, and more time living their lives on their own terms. The FDA is proud to help bring that possibility within reach.” The agency based this accelerated approval on clinical trial data showing Voceryq helps reduce the frequency of surgical procedures required to remove growths in adult patients with RRP — an intermediate clinical endpoint reasonably likely to predict clinical benefit. The accelerated approval pathway allows the FDA to approve drugs or biologics for serious or life-threatening conditions based on an effect on a surrogate or intermediate clinical endpoint reasonably likely to predict clinical benefit. The manufacturer must conduct post-approval clinical trials to verify and describe Voceryq’s clinical benefit. RRP is a rare, chronic disease in which wart-like growths caused by HPV types 6 and/or 11 form in the airways, most often around the larynx (voice box), particularly the vocal cords. These growths, called papillomas, can cause symptoms like hoarseness, chronic cough, and voice changes, and in severe cases can spread to other parts of the respiratory tract, causing difficulty breathing. While surgery can remove the growths, there is no cure, and the virus persists in the tissue even after the growths are removed, so …"
+  }
  },
  {
   "id": "625bb4a5ca10",

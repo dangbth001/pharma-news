@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-27T00:56:55+00:00",
+ "updated_at": "2026-12-28T01:10:24+00:00",
  "items": [
   {
-   "id": "f5a76aee061a",
+   "id": "d82478511925",
    "agency": "DAV",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-26",
-   "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP không đạt…",
+   "date": "2026-12-27",
+   "title": "Thu hồi 152 số công bố của nhiều thương hiệu mỹ…",
+   "brief": "Thu hồi 152 số công bố mỹ phẩm",
+   "summary": "Cơ quan chức năng tiến hành thu hồi 152 số công bố sản phẩm mỹ phẩm thuộc về nhiều thương hiệu quen thuộc trên thị trường.",
+   "importance": 2
+  },
+  {
+   "id": "c61f2b54955e",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-27",
+   "title": "Hơn 43% thủ tục hành chính, cấp phép dược và mỹ…",
+   "brief": "Cắt giảm hơn 43% thủ tục hành chính dược và mỹ phẩm",
+   "summary": "Cục Quản lý Dược ghi nhận tỷ lệ cắt giảm hơn 43% các thủ tục hành chính và cấp phép trong lĩnh vực dược và mỹ phẩm nhằm tạo thuận lợi cho doanh nghiệp.",
+   "importance": 2
+  },
+  {
+   "id": "7c1f2e36e4c5",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-27",
+   "title": "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP do…",
    "brief": "Thu hồi toàn quốc lô thuốc Meyer Vita BP",
-   "summary": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt tiêu chuẩn chất lượng.",
+   "summary": "Cục Quản lý Dược ra quyết định thu hồi trên toàn quốc đối với lô thuốc Meyer Vita BP do vi phạm tiêu chuẩn chất lượng mức độ 2.",
    "importance": 3
   },
   {
-   "id": "ae606d62ed05",
+   "id": "3dccfbe95e8d",
    "agency": "DAV",
    "category": "Tin khác",
    "date": "2026-12-26",
-   "title": "Siết chặt quản lý thị trường mỹ phẩm",
-   "brief": "Tăng cường kiểm tra và quản lý thị trường mỹ phẩm",
-   "summary": "Các cơ quan chức năng tăng cường siết chặt quản lý thị trường mỹ phẩm nhằm đảm bảo chất lượng và tuân thủ pháp luật.",
+   "title": "Tỉ lệ thuốc giả tại Việt Nam giảm còn 0,02%, nguy…",
+   "brief": "Tỉ lệ thuốc giả giảm xuống còn 0,02%",
+   "summary": "Tỉ lệ thuốc giả tại thị trường Việt Nam được ghi nhận giảm xuống mức 0,02%, phản ánh nỗ lực kiểm soát chất lượng thuốc lưu hành.",
    "importance": 1
-  },
-  {
-   "id": "16605251a069",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-26",
-   "title": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
-   "brief": "Thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
-   "summary": "Cục Quản lý Dược ra quyết định thu hồi 152 số tiếp nhận phiếu công bố sản phẩm mỹ phẩm đối với 9 doanh nghiệp.",
-   "importance": 2
-  },
-  {
-   "id": "bc86c390dfd7",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-25",
-   "title": "Bộ Y tế yêu cầu bảo đảm đủ thuốc dịp Tết Nguyên…",
-   "brief": "Bảo đảm cung ứng đủ thuốc khám chữa bệnh",
-   "summary": "Bộ Y tế ban hành yêu cầu các đơn vị liên quan triển khai các biện pháp bảo đảm cung ứng đủ thuốc khám chữa bệnh, không để xảy ra tình trạng thiếu thuốc phục vụ người bệnh trong dịp Tết.",
-   "importance": 2
   },
   {
    "id": "c81e0b05310d",
