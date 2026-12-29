@@ -1,0 +1,47 @@
+{
+ "background_vi": "FDA phát hành cảnh báo sớm về việc Galt Medical Corporation tiến hành thu hồi sản phẩm VTI Valved Tearaway Introducer do lỗi sản xuất liên quan đến dụng cụ ép phun. Vấn đề này khiến thiết bị có nguy cơ không tách rời đúng theo thiết kế trong quá trình can thiệp lâm sàng, tạo ra rủi ro tiềm ẩn đối với sức khỏe người bệnh.",
+ "background_en": "The FDA issued an early alert regarding the recall of VTI Valved Tearaway Introducers by Galt Medical Corporation due to a manufacturing defect involving molding tooling. This issue causes the device to potentially fail to split as intended during clinical procedures, posing potential health risks to patients.",
+ "details_vi": [
+  "Galt Medical Corporation đã gửi thư thu hồi thiết bị y tế khẩn cấp đến các khách hàng bị ảnh hưởng, khuyến cáo loại bỏ các sản phẩm VTI Valved Tearaway Introducers khỏi vị trí sử dụng hoặc kinh doanh.",
+  "Các sản phẩm bị ảnh hưởng bao gồm: Galt/VTI Introducer Set, PFM Medical Inc. Valved Tearaway Introducer Set, và Non-Sterile Bulk Product – Valved Tearaway Introducer.",
+  "Nguyên nhân cốt lõi của lỗi sản xuất là do việc sử dụng dụng cụ không khớp hoặc bị hỏng để đúc bộ phận hub có thể tách rời của thiết bị VTI.",
+  "Lỗi này không thể phát hiện được cho đến khi thiết bị được sử dụng trong thủ thuật tiếp cận lâm sàng. Nếu thiết bị không tách rời theo dự kiến, có thể phải tháo ra và thay thế bằng ống thông khác.",
+  "Hậu quả bất lợi tiềm ẩn đối với sức khỏe bao gồm xuất huyết, lưu giữ mảnh vỡ thiết bị, chậm trễ thủ thuật, thuyên tắc, huyết khối, tổn hại chức năng ống thông và mất đường truyền mạch máu.",
+  "Tính đến ngày 18 tháng 12 năm 2026, Galt chưa ghi nhận trường hợp thương tích nghiêm trọng hoặc tử vong nào liên quan đến vấn đề này.",
+  "Khách hàng được yêu cầu ngừng sử dụng và phân phối sản phẩm có số lô bị ảnh hưởng, kiểm tra kho, cách ly thiết bị và điền vào Phiếu phản hồi chỉnh sửa hiện trường (Field Correction Reply Forms) để trả lại sản phẩm, nhận tín dụng và đặt hàng thay thế."
+ ],
+ "details_en": [
+  "Galt Medical Corporation issued an Urgent Medical Device Recall letter to affected customers, recommending the removal of certain VTI Valved Tearaway Introducers from where they are used or sold.",
+  "Affected products include: Galt/VTI Introducer Set, PFM Medical Inc. Valved Tearaway Introducer Set, and Non-Sterile Bulk Product – Valved Tearaway Introducer.",
+  "The primary cause of the manufacturing defect was the use of mismatched or damaged tooling to mold the splittable hub component of the VTI device.",
+  "The defect cannot be identified until the device is used during a clinical access procedure. If the device does not split as intended, it may need to be removed and replaced with another introducer.",
+  "Potential adverse health consequences include hemorrhage, retention of a device fragment, procedural delay, embolization, thrombosis, compromised catheter function, and loss of vascular access.",
+  "As of December 18, 2026, Galt has not reported any serious injuries or deaths associated with this issue.",
+  "Customers are instructed to discontinue use and distribution of affected lots, examine inventory, quarantine the devices, and complete Field Correction Reply Forms to return products, receive credits, and order replacements."
+ ],
+ "affected_vi": "Các cơ sở y tế, nhân viên y tế và bệnh nhân sử dụng bộ dụng cụ đưa ống thông VTI Valved Tearaway Introducers của Galt Medical Corporation.",
+ "affected_en": "Healthcare facilities, medical professionals, and patients utilizing VTI Valved Tearaway Introducers manufactured by Galt Medical Corporation.",
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "event_vi": "Galt gửi thư thông báo thu hồi khẩn cấp cho khách hàng và khuyến cáo các hành động xử lý hàng tồn kho, cách ly sản phẩm.",
+   "event_en": "Galt sent an urgent recall notification letter to customers and recommended inventory actions and product quarantine."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "FDA phát hành cảnh báo sớm (Early Alert) về vấn đề thu hồi thiết bị y tế có rủi ro cao tiềm ẩn.",
+   "event_en": "The FDA issued an Early Alert regarding the potentially high-risk medical device recall issue."
+  }
+ ],
+ "implications_vi": [
+  "Rà soát lại kho hàng và các hợp đồng cung ứng nếu có nhập khẩu hoặc sử dụng các dòng sản phẩm introducer liên quan đến Galt Medical Corporation.",
+  "Theo dõi sát các thông báo bổ sung từ FDA hoặc cơ quan quản lý sở tại trong trường hợp sản phẩm có lưu hành quốc tế.",
+  "Đảm bảo quy trình tiếp nhận cảnh báo an toàn thiết bị y tế (device recall) được vận hành hiệu quả tại các cơ sở phân phối."
+ ],
+ "implications_en": [
+  "Review inventories and supply contracts if importing or utilizing introducer product lines associated with Galt Medical Corporation.",
+  "Monitor subsequent FDA updates or notices from local regulatory authorities regarding international product distribution.",
+  "Ensure robust internal processes for handling medical device safety alerts and recalls within distribution facilities."
+ ],
+ "source_excerpt": "CDRH is issuing this Early Alert to notify the public of a potentially high-risk device issue. The FDA will keep the public informed and update this web page as significant new information becomes available. Affected Product The FDA is aware that Galt Medical Corporation (Galt) has issued an Urgent Medical Device Recall letter to affected customers recommending certain VTI Valved Tearaway Introducers be removed from where they are used or sold. Affected devices: Galt/VTI Introducer Set PFM Medical Inc. Valved Tearaway Introducer Set Non-Sterile Bulk Product – Valved Tearaway Introducer Full List of Affected Product What to Do Do not use affected sheath introducers. Identify, remove, and quarantine affected devices until they can be returned to Galt. On December 18, 2026, Galt sent all affected customers a letter recommending the following actions: Discontinue use and distribution of the products with the affected lot numbers. Examine your inventory, remove, and quarantine any identified devices with the affected lot numbers. Ensure all applicable personnel within the vicinity of device activation carefully read the content of this notification. If affected product has been transferred to a different location, please ensure that location and personnel receive a copy of this notification. Fill out the Field Correction Reply Forms and follow the instructions provided by Galt in the customer letter to return affected product, receive credits, and order replacements. Check this web page for updates. The FDA is currently reviewing information about this potentially high-risk device issue and will keep the public informed as significant new information becomes available. Reason for Alert Galt stated that VTI Valved Tearaway Introducers may not split as intended because of a manufacturing defect. The primary cause of the manufacturing defect in the VTI product was the use of mismatched or damaged tooling to mold the splitable hub component of the VTI device. The defect cannot be identified until the VTI device is used during a clinical access procedure. If the device does not split as intended, it may need to be removed and replaced with another introducer. Potential adverse health consequences include hemorrhage, retention of a device fragment, procedural delay, embolization, thrombosis, compromised catheter function, and loss of vascular access. As of December 18, 2026, Galt has not reported any serious injuries or deaths associated with this issue. Device Use …"
+}

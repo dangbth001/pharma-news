@@ -1,0 +1,43 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã hoàn tất việc đánh giá các hành động khắc phục do Công ty TNHH Dược phẩm Giang Tô Hằng Thụy (Jiangsu Hengrui Pharmaceuticals Co., Ltd.) thực hiện. Động thái này nhằm phản hồi lại Thư cảnh báo Warning Letter số 320-24-51 mà FDA đã ban hành trước đó vào ngày 11 tháng 7 năm 2024 đối với cơ sở của công ty.",
+ "background_en": "The United States Food and Drug Administration (FDA) has completed an evaluation of corrective actions taken by Jiangsu Hengrui Pharmaceuticals Co., Ltd. This follows up on the previous Warning Letter numbered 320-24-51 issued by the agency to the firm's facility on July 11, 2024.",
+ "details_vi": [
+  "FDA thông báo đã hoàn tất đánh giá các hành động khắc phục của công ty đối với các vi phạm được nêu trong Thư cảnh báo số 320-24-51 phát hành ngày 11/7/2024.",
+  "Dựa trên đánh giá, FDA ghi nhận công ty dường như đã giải quyết được các vi phạm liên quan đến quy định CGMP đối với thuốc thành phẩm.",
+  "Cơ quan lưu ý rằng bức thư này không miễn trừ cho công ty và hãng dược trách nhiệm phải tiếp tục thực hiện mọi bước cần thiết để đảm bảo duy trì tuân thủ Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm.",
+  "FDA sẽ tiếp tục đánh giá tính đầy đủ và bền vững của các biện pháp khắc phục này thông qua các đợt thanh tra và hoạt động quản lý trong tương lai.",
+  "Trong trường hợp phát hiện vi phạm mới tại các cuộc thanh tra sau hoặc qua các nguồn khác, FDA giữ quyền tiến hành các hành động pháp lý tiếp theo."
+ ],
+ "details_en": [
+  "The FDA announced the completion of its evaluation regarding the firm's corrective actions addressing the violations cited in Warning Letter 320-24-51 issued on July 11, 2024.",
+  "Based on the evaluation, the agency noted that the firm appears to have addressed the violations concerning CGMP for finished pharmaceuticals.",
+  "The agency emphasized that this letter does not relieve the firm or its management from the responsibility of taking all necessary steps to ensure sustained compliance with the Federal Food, Drug, and Cosmetic Act.",
+  "Future FDA inspections and regulatory activities will continue to assess the adequacy and sustainability of these corrections.",
+  "The letter does not preclude future regulatory actions if subsequent inspections or other means reveal new violations."
+ ],
+ "affected_vi": "Công ty TNHH Dược phẩm Giang Tô Hằng Thụy (Jiangsu Hengrui Pharmaceuticals Co., Ltd.) tại Lianyungang, Trung Quốc (Mã số cơ sở FEI: 3007373503).",
+ "affected_en": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. located in Lianyungang, China (Facility Establishment Identifier FEI: 3007373503).",
+ "timeline": [
+  {
+   "date": "2024-07-11",
+   "event_vi": "FDA ban hành Thư cảnh báo số 320-24-51 đối với cơ sở của Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+   "event_en": "FDA issued Warning Letter 320-24-51 to the facility of Jiangsu Hengrui Pharmaceuticals Co., Ltd."
+  },
+  {
+   "date": "2026-12-15",
+   "event_vi": "FDA ký văn bản thông báo hoàn tất đánh giá hành động khắc phục và giải quyết vi phạm.",
+   "event_en": "FDA signed the closeout evaluation letter indicating violations have been addressed."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất dược phẩm có cơ sở gia công hoặc xuất khẩu thuốc vào thị trường Mỹ cần duy trì nghiêm ngặt các tiêu chuẩn CGMP để tránh vướng vào Thư cảnh báo của FDA.",
+  "Việc đóng Thư cảnh báo (closeout) là tiền đề quan trọng để cơ sở khôi phục hoàn toàn trạng thái tuân thủ, tránh các rủi ro bị từ chối xem xét hồ sơ thuốc mới (ANDA/NDA) hoặc bị cấm nhập khẩu.",
+  "Các nhà sản xuất nên chủ động theo dõi và duy trì tính bền vững của hệ thống chất lượng sau khi đã nộp báo cáo khắc phục cho cơ quan quản lý."
+ ],
+ "implications_en": [
+  "Pharmaceutical manufacturers with facilities producing drugs for the US market must maintain strict compliance with CGMP standards to avoid FDA Warning Letters.",
+  "The resolution of a Warning Letter is a crucial milestone for facilities to restore full compliance status and prevent risks such as application holds for ANDAs/NDAs or import alerts.",
+  "Manufacturers should proactively monitor and sustain the effectiveness of their quality systems after submitting corrective action reports to regulatory authorities."
+ ],
+ "source_excerpt": "Reference #: FEI 3007373503 Product: Drugs Recipient: Recipient Name Mr. Pan Kai Recipient Title President of Dosage Form Branch Jiangsu Hengrui Pharmaceuticals Co., Ltd. 38 Huanghe Road, Economic & Technological Development Zone Lianyungang, Jiangsu 222047 China Issuing Office: Center for Drug Evaluation and Research (CDER) United States Secondary Issuing Offices United States Dear Mr. Kai: The Food and Drug Administration (FDA) has completed an evaluation of your firm’s corrective actions in response to our Warning Letter 320-24-51 dated July 11, 2024. Based on our evaluation, it appears that you have addressed the violations contained in this Warning Letter. Future FDA inspections and regulatory activities will further assess the adequacy and sustainability of these corrections. This letter does not relieve you or your firm from the responsibility of taking all necessary steps to assure sustained compliance with the Federal Food, Drug, and Cosmetic Act and its implementing regulations or with other relevant legal authority. The FDA expects you and your firm to maintain compliance and will continue to monitor your state of compliance. This letter will not preclude any future regulatory action should violations be observed during a subsequent inspection or through other means. Sincerely, /S/ Sai Dharmaraj Compliance Officer Division of Drug Quality I"
+}

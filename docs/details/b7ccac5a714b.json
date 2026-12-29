@@ -1,0 +1,71 @@
+{
+ "background_vi": "Chương trình Phí Người dùng Thuốc theo Chuyên khảo Không kê đơn (OMUFA) được Quốc hội Mỹ thông qua theo Đạo luật CARES vào ngày 27 tháng 3 năm 2020 nhằm cải cách và hiện đại hóa việc quản lý các loại thuốc OTC không cần đơn thuốc phê duyệt trước. Được mô hình hóa dựa trên thành công của PDUFA, OMUFA cho phép FDA thu phí từ các cơ sở sản xuất để đảm bảo nguồn tài chính ổn định cho các hoạt động thẩm định và quản lý chuyên khảo OTC theo các mục tiêu hiệu suất đã cam kết.",
+ "background_en": "The Over-The-Counter Monograph Drug User Fee Program (OMUFA) was enacted by the U.S. Congress under the CARES Act on March 27, 2020, to reform and modernize the regulation of OTC drugs marketed without pre-market approval applications. Modeled after the success of PDUFA, OMUFA authorizes the FDA to assess and collect user fees from manufacturing facilities to secure stable funding for OTC monograph regulatory activities in accordance with agreed-upon performance goals.",
+ "details_vi": [
+  "Văn bản thông báo mức phí cơ sở vật chất và phí yêu cầu đặt hàng chuyên khảo (OMOR) cho năm tài chính (FY) 2026 và 2027.",
+  "Đối với cơ sở sản xuất thuốc chuyên khảo (MDF), mức phí là $19,188 cho FY 2026 và tăng lên $47,891 cho FY 2027.",
+  "Đối với tổ chức sản xuất theo hợp đồng (CMO), mức phí là $12,792 cho FY 2026 và $31,927 cho FY 2027.",
+  "Phí OMOR Tier 1 được ấn định ở mức $587,529 cho FY 2026 và $614,608 cho FY 2027; mức phí Tier 2 là $117,505 cho FY 2026 và $122,921 cho FY 2027.",
+  "Theo Sắc lệnh Tổng thống 14247, FDA chính thức ngừng chấp nhận thanh toán bằng giấy từ ngày 1 tháng 10 năm 2025.",
+  "Tất cả các khoản thanh toán phí phải được thực hiện bằng đồng USD rút từ ngân hàng Mỹ thông qua séc điện tử (ACH/eCheck), thẻ tín dụng hoặc chuyển khoản ngân hàng trực tuyến.",
+  "FDA đã công bố danh sách các cơ sở đã thanh toán và cơ sở còn nợ phí OMUFA vào tháng 12 năm 2026 trên trang thông tin điện tử chính thức của cơ quan này.",
+  "Hộp thư điện tử tập trung mới được đưa vào hoạt động để tiếp nhận mọi thông tin trao đổi về phí người dùng là FDAUserFees@fda.hhs.gov."
+ ],
+ "details_en": [
+  "The document announces facility user fee rates and OTC Monograph Order Request (OMOR) fee rates for fiscal years (FY) 2026 and 2027.",
+  "For Monograph Drug Facilities (MDF), the fee is set at $19,188 for FY 2026 and increases to $47,891 for FY 2027.",
+  "For Contract Manufacturing Organizations (CMO), the fee is set at $12,792 for FY 2026 and $31,927 for FY 2027.",
+  "OMOR Tier 1 fees are set at $587,529 for FY 2026 and $614,608 for FY 2027; Tier 2 fees are $117,505 for FY 2026 and $122,921 for FY 2027.",
+  "Pursuant to Executive Order 14247, the FDA officially discontinued accepting paper-based payments starting October 1, 2025.",
+  "All fee payments must be made in U.S. currency drawn on a U.S. bank via electronic check (ACH), credit card, or online wire transfer.",
+  "The FDA published updated OMUFA paid facilities and arrears lists in December 2026 on its official website.",
+  "A new centralized email inbox has been established to handle all user fee communications at FDAUserFees@fda.hhs.gov."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất, gia công thuốc không kê đơn (OTC) theo chuyên khảo có đăng ký cơ sở tại thị trường Hoa Kỳ hoặc xuất khẩu thuốc OTC vào thị trường này chịu tác động trực tiếp bởi nghĩa vụ nộp phí OMUFA và tuân thủ phương thức thanh toán điện tử mới.",
+ "affected_en": "Manufacturers and contract manufacturing organizations of OTC monograph drugs with facilities registered in the U.S. market or exporting OTC drugs to the U.S. are directly impacted by OMUFA fee obligations and the requirement to use new electronic payment methods.",
+ "timeline": [
+  {
+   "date": "2020-03-27",
+   "event_vi": "Đạo luật CARES được ban hành, chính thức thiết lập chương trình OMUFA.",
+   "event_en": "The CARES Act was signed into law, formally establishing the OMUFA program."
+  },
+  {
+   "date": "2025-10-01",
+   "event_vi": "FDA chính thức ngừng tiếp nhận các hình thức thanh toán phí bằng giấy.",
+   "event_en": "FDA officially stopped accepting paper-based fee payments."
+  },
+  {
+   "date": "2025-12-29",
+   "event_vi": "FDA công bố mức phí OMOR cho năm tài chính 2026.",
+   "event_en": "FDA published OMOR fee rates for fiscal year 2026."
+  },
+  {
+   "date": "2026-03-18",
+   "event_vi": "FDA công bố mức phí cơ sở vật chất thuốc OTC cho năm tài chính 2026.",
+   "event_en": "FDA announced OTC monograph drug facility fee rates for fiscal year 2026."
+  },
+  {
+   "date": "2026-07-29",
+   "event_vi": "FDA công bố mức phí cơ sở vật chất và phí OMOR cho năm tài chính 2027.",
+   "event_en": "FDA announced FY 2027 rates for OTC monograph drug facility fees and OMOR fees."
+  },
+  {
+   "date": "2026-12-22",
+   "event_vi": "FDA cập nhật và công bố danh sách các cơ sở đã thanh toán và nợ phí OMUFA.",
+   "event_en": "FDA published updated OMUFA arrears and paid facilities lists."
+  }
+ ],
+ "implications_vi": [
+  "Các công ty dược phẩm Việt Nam có nhà máy gia công hoặc xuất khẩu sản phẩm OTC sang Mỹ cần cập nhật biểu phí OMUFA mới cho năm tài chính 2026 và 2027 để chuẩn bị ngân sách phù hợp.",
+  "Cần chuyển đổi hoàn toàn sang hình thức thanh toán điện tử (ACH, thẻ tín dụng, chuyển khoản trực tuyến) qua tài khoản ngân hàng Mỹ vì FDA đã từ chối mọi hình thức thanh toán bằng giấy.",
+  "Theo dõi sát danh sách cơ sở đã nộp phí và còn nợ phí trên cổng thông tin của FDA để tránh bị liệt kê vào danh sách nợ cước (Arrears List) gây ảnh hưởng đến việc phân phối sản phẩm.",
+  "Sử dụng đúng địa chỉ email đầu mối mới (FDAUserFees@fda.hhs.gov) cho tất cả các giao dịch và thắc mắc liên quan đến phí người dùng của FDA."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies with manufacturing or contract facilities exporting OTC products to the U.S. should update their budgets according to the new OMUFA fee schedules for FY 2026 and 2027.",
+  "Transition completely to electronic payment methods (ACH, credit card, wire transfer) drawn on a U.S. bank, as the FDA no longer accepts paper payments.",
+  "Closely monitor the FDA paid and arrears facility lists to avoid being placed on the arrears list, which could impact product distribution.",
+  "Use the new centralized email address (FDAUserFees@fda.hhs.gov) for all communications and inquiries regarding FDA user fees."
+ ],
+ "source_excerpt": "H. R. 748 One Hundred Sixteenth Congress of the United States of America AT THE SECOND SESSION Begun and held at the City of Washington on Friday, the third day of January, two thousand and twenty An Act To amend the Internal Revenue Code of 1986 to repeal the excise tax on high cost employer-sponsored health coverage. Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. SHORT TITLE. This Act may be cited as the ‘‘Coronavirus Aid, Relief, and Economic Security Act’’ or the ‘‘CARES Act’’. SEC. 2. TABLE OF CONTENTS. The table of contents for this Act is as follows: Sec. 1. Short title. Sec. 2. Table of contents. Sec. 3. References. DIVISION A—KEEPING WORKERS PAID AND EMPLOYED, HEALTH CARE SYSTEM ENHANCEMENTS, AND ECONOMIC STABILIZATION TITLE I—KEEPING AMERICAN WORKERS PAID AND EMPLOYED ACT Sec. 1101. Definitions. Sec. 1102. Paycheck protection program. Sec. 1103. Entrepreneurial development. Sec. 1104. State trade expansion program. Sec. 1105. Waiver of matching funds requirement under the women’s business cen- ter program. Sec. 1106. Loan forgiveness. Sec. 1107. Direct appropriations. Sec. 1108. Minority business development agency. Sec. 1109. United States Treasury Program Management Authority. Sec. 1110. Emergency EIDL grants. Sec. 1111. Resources and services in languages other than English. Sec. 1112. Subsidy for certain loan payments. Sec. 1113. Bankruptcy. Sec. 1114. Emergency rulemaking authority. TITLE II—ASSISTANCE FOR AMERICAN WORKERS, FAMILIES, AND BUSINESSES Subtitle A—Unemployment Insurance Provisions Sec. 2101. Short title. Sec. 2102. Pandemic Unemployment Assistance. Sec. 2103. Emergency unemployment relief for governmental entities and nonprofit organizations. Sec. 2104. Emergency increase in unemployment compensation benefits. Sec. 2105. Temporary full Federal funding of the first week of compensable regular unemployment for States with no waiting week. Sec. 2106. Emergency State staffing flexibility. Sec. 2107. Pandemic emergency unemployment compensation. Sec. 2108. Temporary financing of short-time compensation payments in States with programs in law. Sec. 2109. Temporary financing of short-time compensation agreements. H. R. 748—2 Sec. 2110. Grants for short-time compensation programs. Sec. 2111. Assistance and guidance in implementing programs. Sec. 2112. Waiver of the 7-day waiting period for benefits under the Railroad Un- employment Insurance Act. Sec. 2113. …"
+}

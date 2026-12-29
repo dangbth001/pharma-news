@@ -1,0 +1,52 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành Thư cảnh báo (Warning Letter) đối với nhà máy sản xuất dược phẩm của công ty Jiangsu Hengrui Pharmaceuticals Co., Ltd. tại Lianyungang, Trung Quốc, sau cuộc thanh tra từ ngày 08 đến 16/01/2024. Văn bản này phản ánh các vi phạm nghiêm trọng về Quy định Thực hành sản xuất tốt (CGMP) đối với thuốc thành phẩm, bao gồm lỗi hệ thống đảm bảo chất lượng, tính toàn vẹn dữ liệu và thiết kế khu vực vô trùng.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) issued a Warning Letter to the drug manufacturing facility of Jiangsu Hengrui Pharmaceuticals Co., Ltd. located in Lianyungang, China, following an inspection conducted from January 8 to 16, 2024. This letter highlights significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals, including serious quality assurance deficiencies, data integrity lapses, and inadequate aseptic processing facility design.",
+ "details_vi": [
+  "Bộ phận kiểm soát chất lượng (QA) của nhà máy không thực hiện đầy đủ trách nhiệm đảm bảo thuốc được sản xuất tuân thủ CGMP, thiếu sự giám sát đối với tính tin cậy của dữ liệu.",
+  "Thanh tra FDA phát hiện các hồ sơ CGMP gốc bị vứt bỏ, chất đống trong túi bên dưới xe ô tô và trong thùng rác; đồng thời quản lý sản xuất được quyền truy cập tự do vào các biểu mẫu hồ sơ lô trống không qua sự phát hành của QA.",
+  "Quản lý sản xuất đã nhiều lần tự in các bản sao hồ sơ sản xuất, hồ sơ media fill, kiểm tra ngoại quan, và thẩm định quy trình chưa kiểm soát; khi nhân viên báo cáo lỗi, họ sẽ in bản mới để nhân viên chép lại và hủy bỏ bản cũ.",
+  "Thiết kế khu vực vô trùng không đảm bảo sự tách biệt vật lý đầy đủ giữa khu vực cấp độ A chuyển tiếp và khu vực cấp độ B xung quanh, chỉ ngăn cách bằng màng nhựa plastic, có nguy cơ gây nhiễm chéo và mất độ vô trùng.",
+  "Nhà máy thiếu các nghiên cứu dòng khí (smoke studies) động để chứng minh luồng không khí hoạt động trong quá trình chuyển giao thiết bị và sản phẩm giữa khu vực cấp độ A và B.",
+  "FDA yêu cầu nhà máy cung cấp đánh giá rủi ro toàn diện về các mối hazard nhiễm khuẩn, kế hoạch khắc phục chi tiết cho hệ thống tài liệu, đánh giá độc lập về tính toàn vẹn dữ liệu và chiến lược quản lý tổng thể bao gồm kế hoạch CAPA toàn cầu."
+ ],
+ "details_en": [
+  "The firm's quality control unit failed to exercise its responsibility to ensure manufactured drug products comply with CGMP and meet established specifications, lacking proper oversight and reliability of quality data.",
+  "FDA investigators discovered discarded original CGMP records stacked in bags underneath a vehicle and in trash cans, alongside unconstrained access by the production manager to blank, unissued production batch records.",
+  "The production manager repeatedly printed uncontrolled blank copies of production, media fill, visual inspection, and validation records; when errors occurred, employees transcribed information onto new records while old ones were discarded.",
+  "The aseptic processing facility design lacked adequate physical separation between transitional Grade A areas and surrounding Grade B areas, separated only by plastic strips, compromising sterility and increasing cross-contamination risks.",
+  "The facility lacked dynamic smoke studies to properly evaluate and qualify airflow patterns during the active transfer of sterile equipment and drug product vials between Grade A and Grade B areas.",
+  "FDA demanded a comprehensive contamination hazards risk assessment, a detailed documentation remediation plan, an independent data integrity assessment, and an overarching management strategy including a global CAPA plan."
+ ],
+ "affected_vi": "Nhà máy sản xuất dược phẩm của Jiangsu Hengrui Pharmaceuticals Co., Ltd. (FEI 3007373503) tại số 38 đường Hoàng Hà, Khu Phát triển Kinh tế và Công nghệ, Lianyungang, Giang Tô, Trung Quốc; các thuốc thành phẩm phân phối vào thị trường Mỹ.",
+ "affected_en": "The drug manufacturing facility of Jiangsu Hengrui Pharmaceuticals Co., Ltd. (FEI 3007373503) located at 38 Huanghe Road, Economic and Technological Development Zone, Lianyungang, Jiangsu, China; finished drug products intended for the U.S. market.",
+ "timeline": [
+  {
+   "date": "2024-01-16",
+   "event_vi": "FDA kết thúc đợt thanh tra tại cơ sở của Jiangsu Hengrui Pharmaceuticals.",
+   "event_en": "FDA concluded the inspection at the Jiangsu Hengrui Pharmaceuticals facility."
+  },
+  {
+   "date": "2024-03-07",
+   "event_vi": "Nhà máy nộp văn bản phản hồi đối với biên bản thanh tra Form FDA 483.",
+   "event_en": "The firm submitted its response to the Form FDA 483 inspection observations."
+  },
+  {
+   "date": "2024-07-11",
+   "event_vi": "FDA chính thức ban hành Thư cảnh báo (Warning Letter 320-24-51).",
+   "event_en": "FDA officially issued the Warning Letter (320-24-51)."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất dược phẩm cần rà soát nghiêm ngặt hệ thống phát hành, kiểm soát và lưu trữ hồ sơ lô, đặc biệt ngăn chặn tình trạng in sẵn biểu mẫu trắng và chép lại hồ sơ nhằm đảm bảo tính toàn vẹn dữ liệu (data integrity).",
+  "Cần kiểm tra thiết kế hệ thống phòng sạch và khu vực vô trùng (aseptic processing), đảm bảo các khu vực cấp độ sạch có phân tách vật lý rõ ràng và thực hiện đầy đủ nghiên cứu dòng khí (smoke studies) ở điều kiện động.",
+  "Bộ phận Đảm bảo chất lượng (QA) phải được trao quyền độc lập và nguồn lực đầy đủ để giám sát toàn bộ hoạt động sản xuất, kiểm nghiệm và phê duyệt xuất xưởng lô.",
+  "Lưu ý quy định của FDA về việc có thể từ chối phê duyệt các hồ sơ đăng ký thuốc mới (NDA/ANDA) hoặc bổ sung có liên quan đến cơ sở sản xuất này cho đến khi các vi phạm được khắc phục hoàn toàn."
+ ],
+ "implications_en": [
+  "Pharmaceutical manufacturers must strictly review their batch record issuance, control, and archiving systems, specifically preventing the printing and use of unissued blank forms to ensure absolute data integrity.",
+  "Facility designs for cleanrooms and aseptic processing areas must be evaluated to ensure proper physical separation between graded areas and validated with dynamic smoke studies.",
+  "The Quality Assurance (QA) unit must be granted independent authority and sufficient resources to effectively oversee all manufacturing, testing, and batch disposition operations.",
+  "Note FDA's policy to withhold approval of new drug applications (NDAs/ANDAs) or supplements listing this facility until all CGMP violations are fully resolved and verified."
+ ],
+ "source_excerpt": "Delivery Method: VIA UPS Product: Drugs Recipient: Recipient Name Mr. Hongbin Dai Recipient Title Chief Executive Officer of Hengrui Pharma Jiangsu Hengrui Pharmaceuticals Co., Ltd. 1288 Haike Road Pudong Xinqu Shanghai Shi , 201210 China Issuing Office: Center for Drug Evaluation and Research (CDER) United States Warning Letter 320-24-51 July 11, 2024 Dear Mr. Dai: The U.S. Food and Drug Administration (FDA) inspected your drug manufacturing facility, Jiangsu Hengrui Pharmaceuticals Co., Ltd., FEI 3007373503, at 38 Huanghe Road, Economic and Technological Development Zone, Lianyungang, from January 8 to 16, 2024. This warning letter summarizes significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. See Title 21 Code of Federal Regulations (CFR), parts 210 and 211 (21 CFR parts 210 and 211). Because your methods, facilities, or controls for manufacturing, processing, packing, or holding do not conform to CGMP, your drug product are adulterated within the meaning of section 501(a)(2)(B) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. 351(a)(2)(B). We reviewed your March 7, 2024 response to our Form FDA 483 in detail and acknowledge receipt of your subsequent correspondence. During our inspection, our investigators observed specific violations including, but not limited to, the following. 1. Your firm’s quality control unit failed to exercise its responsibility to ensure drug products manufactured are in compliance with CGMP, and meet established specifications for identity, strength, quality, and purity (21 CFR 211.22). Your firm failed to provide adequate oversight and ensure the reliability of data related to the quality of finished drug products manufactured at your facility. For example, our inspection documented serious quality assurance (QA) deficiencies, such as discarded original CGMP records found stacked in a bag underneath a vehicle and in a nearby trash can, as well as your production manager’s unrestricted access to blank production batch records and other CGMP documents without QA issuance. Your QA department was not exercising its basic responsibilities for the oversight and control over the adequacy and reliability of all CGMP data at your facility. In addition, your QA department is responsible for ensuring your employees understand and adhere to batch issuance procedures and data integrity principles. Your production manager repeatedly accessed and printed …"
+}

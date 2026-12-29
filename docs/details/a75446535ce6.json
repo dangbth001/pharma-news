@@ -1,0 +1,57 @@
+{
+ "background_vi": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) ban hành tài liệu Hỏi - Đáp (EMA/243145/2025 Rev. 2) nhằm làm rõ các yêu cầu đối với Chủ sở hữu Giấy phép Lưu hành (MAH) khi kết thúc giai đoạn thí điểm phát hiện tín hiệu trên cơ sở dữ liệu EudraVigilance. Việc này tuân theo Quy định Thực thi (EU) 2025/1466 sửa đổi Quy định (EU) số 520/2012, chính thức khép lại giai đoạn thí điểm áp dụng cho danh mục hoạt chất hạn chế bắt đầu từ năm 2018.",
+ "background_en": "The European Medicines Agency (EMA) issued a Questions and Answers document (EMA/243145/2025 Rev. 2) to clarify requirements for Marketing Authorisation Holders (MAHs) upon the conclusion of the signal detection pilot phase in the EudraVigilance database. This follows the amendment under Commission Implementing Regulation (EU) 2025/1466 which amends Implementing Regulation (EU) No 520/2012, officially terminating the pilot phase that applied to a limited list of active substances since 2018.",
+ "details_vi": [
+  "Theo Điều 18, khoản 2 của Quy định Thực thi được sửa đổi, giai đoạn thí điểm phát hiện tín hiệu trong EudraVigilance đã chấm dứt và tất cả các MAH có sản phẩm được cấp phép tại EEA phải giám sát dữ liệu trên EudraVigilance như một nguồn thông tin an toàn bổ sung.",
+  "Việc bãi bỏ Điều 21, khoản 2 có hiệu lực từ tháng 08/2025 đồng nghĩa với việc các MAH không còn phải nộp các tín hiệu đã được xác thực cho EMA và các Cơ quan Quản lý Quốc gia (NCAs) thông qua biểu mẫu thông báo tín hiệu độc lập (standalone signal notification form).",
+  "Các tín hiệu phát hiện từ mọi nguồn, bao gồm EudraVigilance, phải được xử lý theo quy trình quản lý tín hiệu nội bộ của MAH, tuân thủ hướng dẫn tại GVP Module IX.B và các hành động tiếp theo phải dựa trên khung pháp lý hiện hành của EU.",
+  "MAH phải cập nhật các thay đổi quy trình cảnh giác dược và quản lý tín hiệu, mô tả cách thức giám sát EudraVigilance và kết hợp với các nguồn dữ liệu khác với tần suất tương xứng với rủi ro, hồ sơ an toàn và đặc tính của sản phẩm.",
+  "Dữ liệu EudraVigilance cần được sử dụng trong các bước xác thực và đánh giá của quy trình quản lý tín hiệu, đồng thời phải được tích hợp khi phản hồi các yêu cầu rà soát tích lũy hoặc phân tích từ PRAC.",
+  "Các MAH có sản phẩm được cấp phép tại Bắc Ireland (NI) cũng có nghĩa vụ phải giám sát dữ liệu trong EudraVigilance ngay cả khi không có giấy phép tại một Quốc gia Thành viên EU/EEA nào khác.",
+  "Trong thời gian chờ cập nhật GVP Module IX dự kiến vào Quý 2/2026, các MAH vẫn phải thực thi ngay lập tức các thay đổi theo Quy định Thực thi (EU) 2025/1466 đã có hiệu lực từ tháng 08/2025 và tháng 02/2026."
+ ],
+ "details_en": [
+  "Under the revised Article 18, paragraph 2 of the Implementing Regulation, the signal detection pilot phase in EudraVigilance has terminated, and all MAHs with products authorized in the EEA must monitor EudraVigilance data as an additional source of safety information.",
+  "The deletion of Article 21, paragraph 2, effective from August 2025, means MAHs are no longer required to submit validated signals to the EMA and NCAs via a standalone signal notification form.",
+  "Signals detected from all sources, including EudraVigilance, must now be handled according to the MAH's internal signal management process in line with GVP Module IX.B guidance, utilizing the existing EU legal framework for any required actions.",
+  "MAHs must describe these procedural updates in their pharmacovigilance and signal management systems, detailing how EudraVigilance data will be monitored and combined with other sources at a frequency proportionate to the product's risk, safety profile, and characteristics.",
+  "EudraVigilance data should be utilized during the validation and evaluation stages of signal management and integrated into responses requested by the PRAC for cumulative reviews and analyses.",
+  "MAHs with products authorized in Northern Ireland (NI) are also required to monitor EudraVigilance data even if they do not hold authorizations in an EU/EEA Member State.",
+  "Pending the update of GVP Module IX scheduled for Q2 2026, MAHs are expected to implement the changes outlined in Implementing Regulation (EU) 2025/1466 which became applicable in August 2025 and February 2026."
+ ],
+ "affected_vi": "Tất cả các Chủ sở hữu Giấy phép Lưu hành (MAH) có sản phẩm thuốc được cấp phép tại Khu vực Kinh tế Châu Âu (EEA) và Bắc Ireland (NI).",
+ "affected_en": "All Marketing Authorisation Holders (MAHs) with medicinal products authorized in the European Economic Area (EEA) and Northern Ireland (NI).",
+ "timeline": [
+  {
+   "date": "2018-02-22",
+   "event_vi": "Khởi động giai đoạn thí điểm phát hiện tín hiệu trên EudraVigilance cho một số hoạt chất hạn chế.",
+   "event_en": "Launch of the signal detection pilot phase in EudraVigilance focused on a limited list of active substances."
+  },
+  {
+   "date": "2025-08",
+   "event_vi": "Quy định sửa đổi về việc bãi bỏ nghĩa vụ nộp biểu mẫu thông báo tín hiệu độc lập chính thức có hiệu lực.",
+   "event_en": "Amendment regarding the deletion of the standalone signal notification form obligation took effect."
+  },
+  {
+   "date": "2026-01-28",
+   "event_vi": "EMA phát hành tài liệu Hỏi - Đáp sửa đổi lần 2 (EMA/243145/2025 Rev. 2).",
+   "event_en": "EMA published the revised Questions and Answers document (EMA/243145/2025 Rev. 2)."
+  },
+  {
+   "date": "2026-Q2",
+   "event_vi": "Dự kiến cập nhật Hướng dẫn Thực hành Cảnh giác Dược GVP Module IX.",
+   "event_en": "Scheduled implementation of the update to Good Pharmacovigilance Practices (GVP) Module IX."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp dược Việt Nam có thuốc xuất khẩu hoặc duy trì giấy phép tại thị trường EU/EEA cần rà soát và cập nhật hệ thống cảnh giác dược (pharmacovigilance system) cùng SOP quản lý tín hiệu.",
+  "Đảm bảo tích hợp việc giám sát cơ sở dữ liệu EudraVigilance vào quy trình định kỳ, không chỉ dựa vào các nguồn thông tin an toàn truyền thống.",
+  "Lưu ý việc không còn sử dụng biểu mẫu thông báo tín hiệu độc lập (standalone form), thay vào đó phải xử lý tín hiệu qua quy trình nội bộ và phản ánh qua báo cáo định kỳ PSUR hoặc các thủ tục biến trí (variation) cập nhật thông tin sản phẩm."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies with products exported to or authorized in the EU/EEA market should review and update their pharmacovigilance systems and signal management SOPs.",
+  "Ensure EudraVigilance database monitoring is formally integrated into routine procedures rather than relying solely on traditional safety sources.",
+  "Take note that standalone signal notification forms are no longer used; instead, signals must be managed via internal processes and reflected through PSUR submissions or product information variation applications."
+ ],
+ "source_excerpt": "Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands An agency of the European Union Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us Send us a question Go to www.ema.europa.eu/contact Telephone +31 (0)88 781 6000 © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged. 28 January 2026 EMA/243145/2025 Rev. 2* European Medicines Agency Questions and Answers on Implementing Regulation (EU) 2025/1466: Amendment of Regulation (EU) No 520/2012 and Conclusion of the Signal Detection in EudraVigilance Pilot by MAHs This document provides clarification on key topics of interest to Marketing Authorisation Holders (MAHs) regarding the termination of the signal detection pilot in EudraVigilance by MAHs. These changes follow the revision of Implementing Regulation (EU) No 520/2012. *Note: This revision includes - Clarification to Question 4 in alignment with the applicable regulatory framework. - Amendment to Question 5: The update to the (GVP) IX is scheduled to be implemented in Q2 2026 and other updates to the Implementing Regulation that take effect as of February 2026. - Amendment to Question 3: This section has been updated to include an additional paragraph offering further clarification on key concepts that required greater explanation. The revision enhances transparency and supports a clearer understanding of the intended requirements. - Editorial changes Table of Contents 1. What is the impact of the revision of Article 18, paragraph 2 of the Implementing Regulation (EU) No 520/2012 regarding the pilot phase of signal detection in EudraVigilance by MAHs? ................................................................................................................... 2 2. What is the impact of the deletion of Article 21 paragraph 2 of the Implementing Regulation (EU) No 520/2012? ..................................................................................... 2 3. What are the expectations for MAHs regarding the implementation of Article 18, paragraph 2 of Implementing Regulation (EU) No 520/2012? ........................................... 2 4. Do MAHs with products authorised in Northern Ireland (NI) need to monitor the data in EudraVigilance? ....................................................................................................... 3 5. What MAHs need to do from the moment the IR is published until GVP IX is updated? ..... 3 Questions and …"
+}

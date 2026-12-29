@@ -1,0 +1,38 @@
+{
+ "background_vi": "Sốt rét là một tác nhân gây bệnh nghiêm trọng có thể lây truyền qua truyền máu. FDA ban hành hướng dẫn này nhằm cập nhật các biện pháp phòng ngừa dựa trên những tiến bộ trong kỹ thuật xét nghiệm và quản lý an toàn máu, thay thế các tài liệu hướng dẫn lỗi thời từ năm 2022 và dự thảo đầu năm 2025.",
+ "background_en": "Malaria is a significant pathogen that can be transmitted through blood transfusions. FDA issued this guidance to update preventive measures based on advancements in testing technology and blood safety management, superseding the outdated 2022 guidance and the January 2025 draft.",
+ "details_vi": [
+  "Hướng dẫn đưa ra các quy trình chuẩn hóa cho các cơ sở tiếp nhận máu trong việc sàng lọc, xét nghiệm và trì hoãn người hiến máu nhằm giảm tối đa nguy cơ TTM.",
+  "Đối với xét nghiệm sàng lọc, FDA yêu cầu sử dụng NAT đã được cấp phép để phát hiện Plasmodium spp. Đây là phương pháp chủ chốt để đảm bảo an toàn cho các đơn vị máu toàn phần và thành phần máu.",
+  "Quy định này áp dụng cho toàn bộ hoạt động thu gom máu toàn phần và các thành phần máu, ngoại trừ Source Plasma.",
+  "Đối với Source Plasma, do đặc thù quy trình sản xuất có các bước loại bỏ và bất hoạt virus/ký sinh trùng hiệu quả, các cơ sở không bắt buộc phải sàng lọc hoặc xét nghiệm Plasmodium spp. đối với nguồn này.",
+  "Văn bản này chính thức hóa các tiêu chuẩn mới nhất, thay thế cho bản dự thảo tháng 01/2025 và hướng dẫn cũ năm 2022, đánh dấu sự thay đổi trong kỳ vọng quản lý rủi ro của FDA."
+ ],
+ "details_en": [
+  "The guidance outlines standardized procedures for blood establishments regarding donor screening, testing, and deferral to minimize TTM risks.",
+  "For screening, FDA mandates the use of licensed NAT to detect Plasmodium spp., serving as the primary safeguard for Whole Blood and blood components.",
+  "These requirements apply comprehensively to the collection of Whole Blood and blood components, with the exception of Source Plasma.",
+  "Source Plasma is exempt from malaria screening and testing due to established downstream manufacturing processes that effectively remove or inactivate Plasmodia spp.",
+  "This document finalizes the January 2025 draft and supersedes the 2022 guidance, establishing current regulatory expectations for malaria risk mitigation."
+ ],
+ "affected_vi": "Các cơ sở tiếp nhận, thu gom và xử lý máu, các nhà sản xuất chế phẩm máu (ngoại trừ các đơn vị chuyên biệt về Source Plasma).",
+ "affected_en": "Blood establishments, blood collection facilities, and manufacturers of blood products (excluding facilities dedicated solely to Source Plasma).",
+ "timeline": [
+  {
+   "date": "2026-12-27",
+   "event_vi": "Ngày ban hành chính thức hướng dẫn.",
+   "event_en": "Official issuance date of the guidance."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị cần rà soát lại quy trình vận hành tiêu chuẩn (SOP) về sàng lọc người hiến máu để đảm bảo tuân thủ tiêu chuẩn NAT mới nhất.",
+  "Cần kiểm tra lại các thiết bị và bộ kit xét nghiệm đang sử dụng để đảm bảo đã được FDA cấp phép cho mục đích này.",
+  "Phân loại rõ các sản phẩm máu là máu toàn phần/thành phần máu và Source Plasma để áp dụng quy trình kiểm soát sốt rét phù hợp."
+ ],
+ "implications_en": [
+  "Establishments should review and update Standard Operating Procedures (SOPs) for donor screening to ensure compliance with the latest NAT standards.",
+  "Verify that all laboratory testing equipment and kits utilized are FDA-licensed for detecting Plasmodium spp.",
+  "Ensure clear segregation between Whole Blood/blood components and Source Plasma to apply correct malaria control protocols."
+ ],
+ "source_excerpt": "Docket Number: FDA-2000-D-0187 Issued by: Guidance Issuing Office Center for Biologics Evaluation and Research This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Specifically, this guidance provides recommendations for donor screening, donation testing, donor deferral, and product management to reduce the risk of TTM. We recommend testing blood donations using an FDA-licensed donor screening nucleic acid test (NAT) for Plasmodium species ( spp .), the causative agent of malaria. The recommendations contained in this guidance apply to the collection of Whole Blood and blood components, except Source Plasma. We do not require blood establishments to screen Source Plasma donors for malaria risk factors (see 21 CFR 630.15(b)(8)). Similarly, we do not recommend testing Source Plasma donations for Plasmodium spp . Source Plasma undergoes further manufacturing steps to effectively remove or inactivate pathogens such as Plasmodia spp . Licensed plasma derivatives manufactured from Source Plasma have not transmitted malaria. This guidance finalizes the draft guidance of the same title dated January 2025 and supersedes the guidance titled “Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria,” dated December 2022. Recently Issued Biologics Guidance Documents Submit Comments Submit Comments Online You can submit online or written comments on any guidance at any time (see 21 CFR 10.115(g)(5)) If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2000-D-0187 . Questions? Contact Point Center for Biologics Evaluation and Research (CBER) Food and Drug Administration 10903 New Hampshire Ave Bldg. 71, Rm. 3103 Silver Spring, MD 20993-0002 industry.biologics@fda.hhs.gov (800) 835-4709 (240) 402-8010"
+}

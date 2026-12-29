@@ -1,0 +1,55 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã công bố tài liệu hỏi đáp (FAQs) giải thích về hiệu lực của Giấy phép sử dụng khẩn cấp (EUA) và các sản phẩm y tế khi tình trạng y tế khẩn cấp kết thúc. Vào ngày 29/06/2026, Bộ trưởng Bộ Y tế và Dịch vụ Nhân sinh Hoa Kỳ (HHS) đã xác định chấm dứt hiệu lực ủy quyền sử dụng khẩn cấp đối với một số thiết bị y tế, bao gồm thiết bị chẩn đoán in vitro SARS-CoV-2 và thiết bị bảo vệ hô hấp, có hiệu lực từ ngày 26/12/2026.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) has published Frequently Asked Questions (FAQs) explaining the status of Emergency Use Authorizations (EUAs) and medical products when a public health emergency ends. On June 29, 2026, the HHS Secretary determined that circumstances no longer justify the emergency use authorization for certain medical devices, including SARS-CoV-2 in vitro diagnostics and personal respiratory protective devices, effective December 26, 2026.",
+ "details_vi": [
+  "Kể từ ngày 26/12/2026, tất cả các EUA trước đây đối với thiết bị y tế liên quan đến COVID-19 chính thức hết hiệu lực theo quyết định của Bộ trưởng HHS ngày 29/06/2026.",
+  "Tài liệu phân biệt rõ giữa Tuyên bố tình trạng y tế khẩn cấp (PHE) theo Mục 319 của Đạo luật Dịch vụ Y tế Công cộng (PHS) và Tuyên bố EUA theo Mục 564 của Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm (FD&C).",
+  "Tuyên bố PHE theo Mục 319 không trao quyền cho FDA cấp EUA; trong khi tuyên bố EUA theo Mục 564 độc lập và có thể tiếp tục duy trì hiệu lực vượt quá thời hạn của tuyên bố PHE nếu các điều kiện theo luật định vẫn được đáp ứng.",
+  "Khi một tuyên bố EUA bị chấm dứt, thông báo sẽ được đăng trên Công báo Liên bang (Federal Register), khởi động một giai đoạn chuyển tiếp hợp lý để xử lý sản phẩm đúng quy định.",
+  "Theo Mục 564(f)(2) của Đạo luật FD&C, việc sử dụng sản phẩm chưa được phê duyệt vẫn có thể tiếp tục đối với bệnh nhân đã được dùng thuốc/thiết bị trong thời gian tuyên bố còn hiệu lực, theo đánh giá cần thiết của bác sĩ.",
+  "FDA khuyến nghị các nhà sản xuất thiết bị y tế có EUA liên quan đến COVID-19 nên tham khảo tài liệu hướng dẫn 'Transition Plan for Medical Devices Issued Emergency Use Authorizations (EUAs) Related to Coronavirus Disease 2019 (COVID-19)' để chuyển sang hoạt động bình thường."
+ ],
+ "details_en": [
+  "As of December 26, 2026, all previous COVID-19 device EUAs are no longer authorized based on the HHS Secretary's determination on June 29, 2026.",
+  "The document clarifies the distinction between a Public Health Emergency (PHE) declaration under section 319 of the Public Health Service (PHS) Act and EUA declarations under section 564 of the Federal Food, Drug, and Cosmetic (FD&C) Act.",
+  "A section 319 PHE declaration does not enable the FDA to issue EUAs, whereas an EUA declaration under section 564 is distinct and may remain in effect beyond the duration of the section 319 PHE declaration if all statutory conditions are met.",
+  "If an EUA declaration is terminated, a notice of termination will be published in the Federal Register, initiating a reasonable transition period to allow for proper product dispositioning.",
+  "Under section 564(f)(2) of the FD&C Act, authorization for an unapproved product may continue for a patient to whom it was administered while the declaration remained effective, as deemed necessary by the patient's physician.",
+  "FDA encourages manufacturers of devices issued EUAs related to COVID-19 to review the guidance titled 'Transition Plan for Medical Devices Issued Emergency Use Authorizations (EUAs) Related to Coronavirus Disease 2019 (COVID-19)' to transition to normal operations."
+ ],
+ "affected_vi": "Các nhà sản xuất thiết bị y tế, bộ xét nghiệm chẩn đoán in vitro (IVD) SARS-CoV-2, thiết bị bảo vệ hô hấp, cơ sở y tế và các nhà tài trợ sản phẩm đang có sản phẩm lưu hành theo giấy phép EUA của FDA.",
+ "affected_en": "Manufacturers of medical devices, SARS-CoV-2 in vitro diagnostic (IVD) tests, personal respiratory protective devices, healthcare facilities, and product sponsors with products distributed under FDA EUAs.",
+ "timeline": [
+  {
+   "date": "2020-02-04",
+   "event_vi": "Bộ trưởng HHS ban hành quyết định theo mục 564 của Đạo luật FD&C về tình trạng khẩn cấp liên quan đến nCoV/COVID-19.",
+   "event_en": "The HHS Secretary issued a determination under section 564 of the FD&C Act regarding the public health emergency involving nCoV/COVID-19."
+  },
+  {
+   "date": "2023-05-11",
+   "event_vi": "Tuyên bố PHE theo mục 319 của PHS Act cho COVID-19 kết thúc sau nhiều lần gia hạn.",
+   "event_en": "The section 319 PHE declaration for COVID-19 ended after multiple extensions."
+  },
+  {
+   "date": "2026-06-29",
+   "event_vi": "Bộ trưởng HHS xác định chấm dứt hiệu lực ủy quyền khẩn cấp đối với chẩn đoán in vitro SARS-CoV-2, thiết bị bảo vệ hô hấp và thiết bị y tế khác.",
+   "event_en": "The HHS Secretary determined that circumstances no longer justify emergency use authorization for SARS-CoV-2 IVDs, personal respiratory protective devices, and other medical devices."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "FDA công bố trang FAQs cập nhật về việc chấm dứt các EUA và kế hoạch chuyển tiếp.",
+   "event_en": "FDA published updated FAQs regarding the termination of EUAs and transition plans."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất thiết bị y tế và chẩn đoán in vitro đang có sản phẩm theo diện EUA cần rà soát gấp kế hoạch chuyển tiếp (Transition Plan) để hoàn tất thủ tục đăng ký lưu hành chính thức trước thời điểm chấm dứt.",
+  "Cần theo dõi sát các thông báo trên Federal Register của HHS và FDA để nắm bắt chính xác thời điểm chấm dứt hiệu lực của từng nhóm sản phẩm cụ thể.",
+  "Đội ngũ đăng ký cần lưu ý sự khác biệt pháp lý giữa tình trạng khẩn cấp y tế công cộng (PHE) và các tuyên bố theo Mục 564 khi đánh giá hiệu lực pháp lý của giấy phép sản phẩm."
+ ],
+ "implications_en": [
+  "Manufacturers of medical devices and IVDs operating under EUAs must urgently review transition plans to complete regular marketing authorization submissions prior to termination deadlines.",
+  "Closely monitor Federal Register notices from HHS and FDA to track precise termination timelines for specific product categories.",
+  "Regulatory affairs professionals should note the legal distinction between PHE declarations and section 564 declarations when assessing the regulatory validity of product authorizations."
+ ],
+ "source_excerpt": "On June 29, 2026, the HHS Secretary determined that circumstances no longer exist justifying the authorization of emergency use of (1) in vitro diagnostics for detection and/or diagnosis of the SARS-CoV-2 virus; (2) personal respiratory protective devices; and (3) medical devices, including alternative products used as medical devices. On the basis of this determination, the HHS declarations authorizing emergency use of these medical devices for COVID-19 were terminated, effective December 26, 2026. As of December 26, 2026, all previous COVID-19 device emergency use authorizations (EUAs) are no longer authorized. The FDA is in the process of updating relevant COVID-19 EUA webpages. Updates will be posted as they become available. The FDA encourages manufacturers of devices issued EUAs related to COVID-19 to review the Transition Plan for Medical Devices Issued Emergency Use Authorizations (EUAs) Related to Coronavirus Disease 2019 (COVID-19) guidance, which outlines the FDA's recommendations and expectations to such manufacturers to transition to normal operations when the declarations that allowed for FDA to issue EUAs under section 564 of the Federal Food, Drug, and Cosmetic Act end. On this page: Questions and answers | Related links | Product-specific information | Contact FDA Questions and answers Q1: Can Emergency Use Authorizations (EUAs) continue after the public health emergency is over? If so, can FDA continue to issue EUAs after the public health emergency is over? A: There are several types of declarations and determinations related to emergencies, including public health emergencies, which serve different purposes. People asking this question are usually referencing the declaration by the U.S. Department of Health and Human Services (HHS) Secretary that a public health emergency exists under section 319 of the Public Health Service (PHS) Act . Under section 319 of the PHS Act, the HHS Secretary can issue a determination (also referred to as a “declaration”) that a “public health emergency” (PHE) exists. The declaration generally lasts for 90 days, but may be extended by the HHS Secretary. After each extension, the declaration lasts for 90 days or until the HHS Secretary declares the emergency no longer exists, whichever occurs first. A section 319 PHE declaration does not enable FDA to issue EUAs. A section 319 PHE declaration allows HHS to take appropriate actions in response to the emergency consistent with other authorities, including: …"
+}

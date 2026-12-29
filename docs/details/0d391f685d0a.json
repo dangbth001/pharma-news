@@ -1,0 +1,104 @@
+{
+ "background_vi": "FDA công bố báo cáo tổng hợp các thông tin an toàn mới và tín hiệu rủi ro tiềm ẩn được xác định từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS) trong khoảng thời gian từ tháng 4 đến tháng 6 năm 2023. Báo cáo chi tiết các đánh giá của cơ quan quản lý và các hành động cập nhật nhãn thuốc kê đơn tương ứng nhằm đảm bảo an toàn cho người bệnh.",
+ "background_en": "The FDA published a summary report of new safety information and potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS) between April and June 2023. The report details regulatory evaluations and corresponding prescription drug labeling updates implemented to ensure patient safety.",
+ "details_vi": [
+  "Đối với Acetadote (acetylcysteine), nhãn thuốc đã được cập nhật vào tháng 11 năm 2024 tại các mục Cảnh báo và Thận trọng, Phản ứng có hại và Quá liều để mô tả các kết quả tử vong liên quan đến quá liều acetylcysteine, bao gồm hội chứng urê huyết huyết tán, co giật/phù não và số phản vệ.",
+  "Nhóm thuốc ức chế aromatase gồm Arimidex, Aromasin và Femara đã cập nhật mục Phản ứng có hại vào tháng 12 năm 2024 để bổ sung thông tin về các rối loạn gân.",
+  "Các sản phẩm chứa sulfamethoxazole và trimethoprim (như Bactrim, Septra) đã cập nhật phần Thông tin cho bệnh nhân vào tháng 6 năm 2024 để bổ sung phản ứng quá mẫn và suy hô hấp cấp tính.",
+  "Các thuốc điều trị đa xơ cứng như Bafiertam, Tecfidera và Vumerity đã cập nhật mục Cảnh báo và Thận trọng, Phản ứng có hại và Hướng dẫn tư vấn bệnh nhân vào tháng 12 năm 2023 về tình trạng xuất huyết tiêu hóa.",
+  "Các thuốc nhóm Bisphosphonate (Actonel, Atelvia, Binosto, Fosamax, Reclast...) đã cập nhật nhãn và Hướng dẫn sử dụng thuốc vào tháng 2 năm 2026 để bổ sung thông tin về gãy xương không điển hình ngoài xương đùi.",
+  "Các thuốc kháng thụ thể peptide liên quan đến gen calcitonin (CGRP) như Aimovig, Ajovy, Emgality và Nurtec ODT đã cập nhật nhãn vào tháng 3 năm 2025 để bổ sung hiện tượng Raynaud.",
+  "Thuốc Mounjaro (tirzepatide) đã cập nhật các mục Chống chỉ định, Cảnh báo và Thận trọng vào tháng 7 năm 2023 để bao gồm các phản ứng quá mẫn nghiêm trọng như số phản vệ và phù mạch.",
+  "Nhiều sản phẩm khác như Brilinta, Bylvay, Galzin, Givlaari, nhóm HMG-CoA reductase inhibitors, Isoniazid, Sutab, Tabrecta và Vyvgart cũng ghi nhận các cập nhật nhãn thuốc liên quan đến các nguy cơ rủi ro khác nhau trong khoảng thời gian từ năm 2023 đến năm 2026."
+ ],
+ "details_en": [
+  "For Acetadote (acetylcysteine), the Prescribing Information was updated in November 2024 under Warnings and Precautions, Adverse Reactions, and Overdosage to describe fatal outcomes associated with overdosage, including hemolytic uremic syndrome, seizure/cerebral edema, and anaphylaxis.",
+  "Aromatase inhibitors including Arimidex, Aromasin, and Femara had their Adverse Reactions section updated in December 2024 to include information regarding tendon disorders.",
+  "Products containing sulfamethoxazole and trimethoprim (such as Bactrim and Septra) updated their Patient Information section in June 2024 to include hypersensitivity, acute respiratory failure, and expanded symptoms.",
+  "Multiple sclerosis therapies Bafiertam, Tecfidera, and Vumerity updated their Warnings and Precautions, Adverse Reactions, and Patient Counseling Information sections in December 2023 to include gastrointestinal hemorrhage.",
+  "Bisphosphonates (Actonel, Atelvia, Binosto, Fosamax, Reclast, etc.) updated their labeling and Medication Guide in February 2026 to include non-femoral atypical fracture information.",
+  "CGRP receptor antagonists (Aimovig, Ajovy, Emgality, Nurtec ODT, etc.) updated their labeling in March 2025 to include Raynaud’s phenomenon.",
+  "Mounjaro (tirzepatide) updated its Contraindications and Warnings and Precautions sections in July 2023 to include serious hypersensitivity reactions, including anaphylaxis and angioedema.",
+  "Various other products including Brilinta, Bylvay, Galzin, Givlaari, HMG-CoA reductase inhibitors, Isoniazid, Sutab, Tabrecta, and Vyvgart also received labeling updates regarding various risks between 2023 and 2026."
+ ],
+ "affected_vi": "Các nhà sản xuất và chủ sở hữu giấy phép lưu hành của các thuốc kê đơn nằm trong danh mục đánh giá tín hiệu an toàn của FDA (bao gồm cả thuốc biệt dược gốc và thuốc generic tương ứng).",
+ "affected_en": "Manufacturers and marketing authorization holders of prescription drug products included in the FDA's safety signal evaluations, including both brand-name and generic equivalents.",
+ "timeline": [
+  {
+   "date": "2023-07",
+   "event_vi": "Cập nhật nhãn thuốc Mounjaro và một số thuốc HMG-CoA reductase inhibitors.",
+   "event_en": "Updated labeling for Mounjaro and certain HMG-CoA reductase inhibitors."
+  },
+  {
+   "date": "2023-10",
+   "event_vi": "Cập nhật nhãn sản phẩm loratadine và Sutab liên quan đến nhầm lẫn thuốc và chất hút ẩm.",
+   "event_en": "Updated labeling for certain loratadine products and Sutab regarding wrong drug errors and desiccants."
+  },
+  {
+   "date": "2023-12",
+   "event_vi": "Cập nhật nhãn cho Vumerity, Vyvgart và Vyvgart Hytrulo về xuất huyết tiêu hóa và phản ứng phản vệ.",
+   "event_en": "Updated labeling for Vumerity, Vyvgart, and Vyvgart Hytrulo regarding gastrointestinal hemorrhage and anaphylaxis."
+  },
+  {
+   "date": "2024-03",
+   "event_vi": "Cập nhật nhãn cho Bylvay, Livmarli và Tabrecta.",
+   "event_en": "Updated labeling for Bylvay, Livmarli, and Tabrecta."
+  },
+  {
+   "date": "2024-04",
+   "event_vi": "Cập nhật nhãn cho Galzin và Givlaari về viêm tụy cấp và thiếu đồng dẫn đến giảm tế bào máu.",
+   "event_en": "Updated labeling for Galzin and Givlaari regarding acute pancreatitis and cytopenias."
+  },
+  {
+   "date": "2024-05",
+   "event_vi": "Cập nhật nhãn cho Exelon Patch về kéo dài khoảng QT và Torsade de pointes.",
+   "event_en": "Updated labeling for Exelon Patch regarding QTc prolongation and Torsade de pointes."
+  },
+  {
+   "date": "2024-06",
+   "event_vi": "Cập nhật phần Thông tin bệnh nhân cho Bactrim và Septra.",
+   "event_en": "Updated Patient Information section for Bactrim and Septra."
+  },
+  {
+   "date": "2024-07",
+   "event_vi": "Cập nhật nhãn cho các liệu pháp thay thế enzyme, thuốc cản quang chứa gadolinium và Midazolam.",
+   "event_en": "Updated labeling for enzyme replacement therapies, gadolinium-based contrast agents, and Midazolam."
+  },
+  {
+   "date": "2024-11",
+   "event_vi": "Cập nhật nhãn cho Acetadote về các kịch bản quá liều gây tử vong.",
+   "event_en": "Updated labeling for Acetadote regarding fatal overdose outcomes."
+  },
+  {
+   "date": "2024-12",
+   "event_vi": "Cập nhật nhãn cho các thuốc ức chế aromatase liên quan đến rối loạn gân.",
+   "event_en": "Updated labeling for aromatase inhibitors regarding tendon disorders."
+  },
+  {
+   "date": "2025-02",
+   "event_vi": "Cập nhật nhãn cho Isoniazid liên quan đến phản ứng da nghiêm trọng.",
+   "event_en": "Updated labeling for Isoniazid regarding severe cutaneous adverse reactions."
+  },
+  {
+   "date": "2025-03",
+   "event_vi": "Cập nhật nhãn cho nhóm thuốc đối kháng thụ thể CGRP về hiện tượng Raynaud.",
+   "event_en": "Updated labeling for CGRP receptor antagonists regarding Raynaud's phenomenon."
+  },
+  {
+   "date": "2026-02",
+   "event_vi": "Cập nhật nhãn cho các thuốc nhóm Bisphosphonate liên quan đến gãy xương không điển hình ngoài xương đùi.",
+   "event_en": "Updated labeling for bisphosphonates regarding non-femoral atypical fracture."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký thuốc cần rà soát các hoạt chất tương ứng trong danh mục để kiểm tra xem tờ hướng dẫn sử dụng (SmPC/PIL) tại Việt Nam đã cập nhật các cảnh báo an toàn mới này chưa.",
+  "Theo dõi sát các thông báo cập nhật nhãn từ FDA đối với các thuốc đang có hồ sơ đăng ký lưu hành tại Việt Nam có tham chiếu tiêu chuẩn FDA.",
+  "Chủ động cập nhật nội dung cảnh báo, phản ứng có hại và chống chỉ định vào hồ sơ đăng ký thuốc khi có yêu cầu từ cơ quan quản lý dược phẩm."
+ ],
+ "implications_en": [
+  "Regulatory affairs teams should review the corresponding active ingredients to check whether local SmPCs and PILs incorporate these newly identified safety warnings.",
+  "Closely monitor FDA labeling update announcements for products with marketing authorization dossiers referencing FDA standards in Vietnam.",
+  "Proactively update warning sections, adverse reactions, and contraindications in drug registration dossiers when required by regulatory authorities."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of September 24, 2026) Acetadote (acetylcysteine) Overdose Updated The “Warnings and Precautions,” “Adverse Reactions,” and “Overdosage” sections of the Prescribing Information were updated in November 2024 to describe fatal outcomes associated with acetylcysteine overdosage, including hemolytic uremic syndrome, seizure/cerebral edema, and anaphylaxis. Acetadote labeling Aromatase inhibitors Arimidex (anastrozole) Aromasin (exemestane) Femara (letrozole) Tendon disorders Updated The “Adverse Reactions” section of the labeling was updated in December 2024 to include information about tendon disorders. Example: Aromasin labeling Avonex (interferon beta-1a) Betaseron (interferon beta-1b) Extavia (interferon beta-1b) Plegridy (peginterferon beta-1a) Rebif (interferon beta-1a) Myocardial infarction FDA decided no action is necessary at this time based on available information. Bactrim (sulfamethoxazole and trimethoprim) Septra (trimethoprim and sulfamethoxazole) Sulfatrim (sulfamethoxazole and trimethoprim) Generic products containing sulfamethoxazole and trimethoprim Acute respiratory failure Updated The “Information for Patients” section of the labeling was updated in June 2024 to include hypersensitivity and other serious reactions and expanded the list of symptoms warranting immediate medical attention. Example: Bactrim labeling Bafiertam (monomethyl fumarate) Tecfidera (dimethyl fumarate) Vumerity (diroximel fumarate) Gastrointestinal hemorrhage Updated The “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling Information” sections of the labeling were updated in December 2023 to include gastrointestinal hemorrhage. Example: Vumerity labeling Bisphosphonates Actonel (risedronate sodium) Atelvia (risedronate sodium) Binosto (alendronate sodium) Boniva (ibandronate sodium) Fosamax (alendronate sodium) Fosamax Plus D (alendronate sodium/cholecalciferol) Reclast (zoledronic acid) Non-femoral atypical fracture Updated The “Warnings and Precautions” and “Adverse Reactions” sections of the labeling and Medication Guide for Actonel, Atelvia, …"
+}

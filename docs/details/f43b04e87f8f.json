@@ -1,0 +1,56 @@
+{
+ "background_vi": "FDA phát hành cảnh báo sớm đối với các dòng máy bơm tiêm truyền Plum Duo và Solo Precision IV Pumps do nhà sản xuất ICU Medical phát hiện hai lỗi phần mềm liên quan đến quy trình vận hành. Các lỗi này có thể dẫn đến sai lệch thông số giữa bệnh nhân và chương trình truyền dịch hoặc nguy cơ truyền thuốc sớm hơn dự kiến. Cơ quan quản lý đang theo dõi sát sao vấn đề và yêu cầu nhà sản xuất triển khai thư hiệu chỉnh thiết bị y tế khẩn cấp.",
+ "background_en": "The FDA is issuing an Early Alert for Plum Duo and Solo Precision IV Pumps after manufacturer ICU Medical identified two software workflow issues. These issues can potentially cause discrepancies between patient and infusion program parameters or premature medication delivery. The regulatory agency is monitoring the situation closely and has requested the manufacturer to issue an urgent medical device correction letter.",
+ "details_vi": [
+  "ICU Medical đã gửi thư hiệu chỉnh thiết bị y tế khẩn cấp tới các khách hàng bị ảnh hưởng để cập nhật hướng dẫn sử dụng cho các dòng máy bơm tiêm truyền Plum Duo và Solo Precision IV Pumps.",
+  "Các sản phẩm bị ảnh hưởng bao gồm máy Plum Duo Precision IV Pump phiên bản v1.2.x (Mã định danh UDI: +M335400021 và +M335400031) và máy Plum Solo Precision IV Pump phiên bản v1.0.x (Mã định danh UDI: +M335400011).",
+  "Lỗi thứ nhất liên quan đến quy trình làm việc trong liệu trình dựa trên cân nặng hoặc diện tích cơ thể (BSA), có thể gây ra sự sai lệch giữa thông số bệnh nhân và thông số chương trình truyền dịch hiển thị trên giao diện.",
+  "Cụ thể, nếu người dùng lập trình liệu trình, sau đó chỉnh sửa thông số bệnh nhân và thông số truyền dịch, máy có thể hiển thị thông báo thay đổi chưa lưu; nếu chọn YES và tiếp tục mà không đổi thông số bệnh nhân, máy sẽ thực hiện chương trình truyền ban đầu nhưng hiển thị thông số bệnh nhân đã sửa, tiềm ẩn nguy cơ quá liều hoặc thiếu liều.",
+  "Để tránh lỗi thứ nhất, nếu màn hình hiển thị Unsaved Changes, người dùng cần chọn NO hoặc tiến hành chỉnh sửa lại cân nặng hoặc BSA trước khi tiếp tục.",
+  "Lỗi thứ hai xảy ra khi người dùng lập trình cả hai đường truyền cùng lúc nhưng không muốn đường truyền phụ tự động chạy sau khi đường truyền chính hoàn tất.",
+  "Kiểm tra nội bộ phát hiện máy có thể tự động bắt đầu đường truyền phụ ngay cả khi người dùng chọn tùy chọn dừng truyền giữa các liều (Callback with Delivery Stop), dẫn đến việc thuốc được truyền sớm hơn dự kiến.",
+  "Để khắc phục lỗi thứ hai, người dùng có thể đặt đường truyền phụ ở chế độ Chờ (Standby) trong quá trình lập trình và thủ công khởi động lại khi có chỉ định lâm sàng phù hợp.",
+  "Tính đến ngày 09 tháng 12 năm 2026, chưa có báo cáo nào về thương tích nghiêm trọng hoặc tử vong liên quan đến hai vấn đề này."
+ ],
+ "details_en": [
+  "ICU Medical has issued an urgent medical device correction letter to affected customers recommending updated use instructions for Plum Duo and Plum Solo Precision IV Pumps.",
+  "Affected products include Plum Duo Precision IV Pump version v1.2.x (UDI: +M335400021 and +M335400031) and Plum Solo Precision IV Pump version v1.0.x (UDI: +M335400011).",
+  "The first issue involves a workflow in weight or BSA-based therapies that may cause a discrepancy between patient parameters and infusion program parameters displayed on the user interface.",
+  "Specifically, if a user programs a therapy, modifies a patient parameter, and then modifies an infusion parameter, the pump may display an Unsaved Changes message; selecting YES and proceeding without changing the patient parameter causes the pump to deliver as originally programmed while displaying the modified patient parameter, potentially leading to over or under delivery.",
+  "To prevent the first issue, if the Unsaved Changes message appears, the user should select NO or modify the weight or BSA before proceeding.",
+  "The second issue occurs when a user programs both lines simultaneously but does not want the secondary line to start automatically after the primary line completes.",
+  "Internal testing found that the pump may start the secondary line even when the user selects the Callback with Delivery Stop option, resulting in medication delivery prior to the intended user review.",
+  "To mitigate the second issue, users can place the secondary line in Standby during programming and manually start it when clinically appropriate.",
+  "As of December 9, 2026, ICU Medical has not reported any serious injuries or deaths associated with either of these issues."
+ ],
+ "affected_vi": "Các cơ sở y tế, bệnh nhân và nhân viên y tế sử dụng máy bơm tiêm truyền Plum Duo Precision IV Pump phiên bản v1.2.x và Plum Solo Precision IV Pump phiên bản v1.0.x.",
+ "affected_en": "Healthcare facilities, patients, and clinical users utilizing Plum Duo Precision IV Pump version v1.2.x and Plum Solo Precision IV Pump version v1.0.x.",
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "event_vi": "Tính đến ngày này, chưa ghi nhận ca thương tích nghiêm trọng hoặc tử vong nào liên quan đến các lỗi phần mềm.",
+   "event_en": "As of this date, no serious injuries or deaths associated with these software issues have been reported."
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "ICU Medical gửi thư thông báo và khuyến nghị hành động khắc phục cho các khách hàng sử dụng thiết bị bị ảnh hưởng.",
+   "event_en": "ICU Medical sent a notification letter recommending corrective actions to affected customers."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "FDA phát hành cảnh báo sớm (Early Alert) về vấn đề thiết bị y tế có rủi ro cao.",
+   "event_en": "The FDA issued an Early Alert regarding the potentially high-risk device issue."
+  }
+ ],
+ "implications_vi": [
+  "Các cơ sở khám chữa bệnh tại Việt Nam đang sử dụng thiết bị bơm tiêm truyền nhập khẩu từ ICU Medical cần rà soát lại số model và phiên bản phần mềm theo danh sách cảnh báo.",
+  "Đội ngũ kỹ thuật và điều dưỡng cần được phổ biến ngay lập tức về các hướng dẫn xử lý tình huống khi xuất hiện thông báo 'Unsaved Changes' hoặc khi cài đặt chế độ 'Callback' cho đường truyền phụ.",
+  "Theo dõi sát thông tin cập nhật từ nhà sản xuất hoặc cơ quan quản lý y tế về các bản vá phần mềm chính thức trong thời gian tới."
+ ],
+ "implications_en": [
+  "Healthcare facilities in Vietnam utilizing imported infusion pumps from ICU Medical should review device model numbers and software versions against the alert list.",
+  "Clinical engineering and nursing staff must be immediately briefed on handling instructions when 'Unsaved Changes' messages appear or when configuring 'Callback' modes for secondary lines.",
+  "Monitor upcoming updates from the manufacturer or health regulatory authorities regarding permanent software patches."
+ ],
+ "source_excerpt": "CDRH is issuing this Early Alert to notify the public of a potentially high-risk device issue. The FDA will keep the public informed and update this web page as significant new information becomes available. Affected Product The FDA is aware that ICU Medical has issued an “Urgent Medical Device Correction” letter to affected customers recommending all Plum Duo and Plum Solo Precision IV Pumps have updated use instructions. Affected devices: List Number Product Name Unique Device Identifier 400020401 Plum Duo Precision IV Pump v1.2.x +M335400021 400020403 Plum Duo Precision IV Pump v1.2.x +M335400031 400010401 Plum Solo Precision IV Pump v1.0.x +M335400011 What to Do Identify all infusion pumps in your possession and ensure all current or potential users of the devices are aware of the two issues. On December 16, 2026, ICU Medical sent all affected customers a letter recommending the following actions: Identify all affected infusion pumps in your possession and ensure all users or potential users of these pumps are immediately made aware of these issues. Issue 1 - If the pump displays the Unsaved Changes message (shown below in Step 4 of Issue 1): If the User selects NO, the issue does not occur, and the User can Confirm and Start the updated infusion program. If the User selects YES, when the pump displays the Patient Parameter screen, the User needs to modify the weight or BSA before proceeding to prevent this issue from occurring. Issue 2 - If the User programs both lines at the same time but does not want the secondary line to start automatically after the primary line completes, the secondary line can be placed in Standby during programming. When the Loading Dose or Bolus infusion is complete, the pump will trigger a Loading Dose Complete or Bolus Complete alarm, providing notification to the User. The User can then manually start the secondary line when clinically appropriate. Check this web page for updates. The FDA is currently reviewing information about this potentially high-risk device issue and will keep the public informed as significant new information becomes available Reason for Alert ICU Medical stated that it has identified two issues with Plum Duo and Plum Solo Precision IV Pumps: Issue 1: Internal testing identified a workflow that may cause a discrepancy between the patient parameters and the infusion program parameters displayed on the user interface for a weight or BSA based therapy. The pump may start the original infusion program …"
+}

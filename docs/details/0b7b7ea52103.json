@@ -1,0 +1,100 @@
+{
+ "background_vi": "FDA công bố báo cáo tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được xác định từ Hệ thống Giám sát Sự cố Bất lợi của FDA (AEMS) trong quý 4 năm 2020. Tài liệu này ghi nhận các đánh giá an toàn và các hành động quản lý tiếp theo, bao gồm việc cập nhật nhãn thuốc cho nhiều hoạt chất và biệt dược khác nhau. Mục tiêu của báo cáo là thông báo kịp thời cho cán bộ y tế và nhà sản xuất về các nguy cơ tiềm ẩn mới phát sinh từ dữ liệu hậu mãi.",
+ "background_en": "The FDA published a summary of new safety information and potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS) for the fourth quarter of 2020. This document records safety evaluations and subsequent regulatory actions, including product labeling updates for various active ingredients and brand-name drugs. The objective is to timely inform healthcare professionals and manufacturers of newly emerging potential risks derived from post-market data.",
+ "details_vi": [
+  "Acetaminophen: Liên quan đến hội chứng Stevens-Johnson, FDA đã ban hành đề xuất lệnh hành chính nhằm sửa đổi Chuyên khảo thuốc OTC M013 để bổ sung cảnh báo về phản ứng da nghiêm trọng vào tháng 6 năm 2024.",
+  "Ajovy (fremanezumab-vfrm) và Vyepti (eptinezumab-jjmr): Các mục 'Chống chỉ định', 'Cảnh báo và Thận trọng', 'Phản ứng có hại' và 'Thông tin tư vấn bệnh nhân' đã được cập nhật vào tháng 9 năm 2021 để bổ sung thông tin về phản ứng phản vệ.",
+  "Ống hít Albuterol sulfate: Ghi nhận sự cố chất lượng liên quan đến lỗi thiết bị/không phun thuốc; FDA xác định chưa cần hành động bổ sung dựa trên thông tin hiện có, đồng thời ghi nhận đợt thu hồi tự nguyện ở mức độ bán lẻ.",
+  "Alunbrig, Xalkori, Zykadia: Nhãn thuốc đã được cập nhật từ tháng 9 đến tháng 10 năm 2021 để bổ sung nguy cơ phản ứng mẫn cảm ánh sáng vào các phần liên quan.",
+  "Ameluz, Gleolan, Levulan Kerastick: Riêng Ameluz được cập nhật thông tin quá mẫn vào tháng 5 năm 2021; Gleolan và Levulan Kerastick được FDA đánh giá là đã có nhãn đầy đủ và không cần hành động thêm.",
+  "Các sản phẩm chứa Metronidazole (như Flagyl, Pylera, Solosec, v.v.): Cập nhật phần 'Chống chỉ định', 'Cảnh báo' và 'Phản ứng có hại' vào tháng 12 năm 2021 về nguy cơ nhiễm độc gan không hồi phục/suy gan cấp ở bệnh nhân mắc hội chứng Cockayne.",
+  "Các sản phẩm chứa Fluorouracil (Carac, Efudex, Fluoroplex, Tolak): Nhãn thùng chứa, vỏ hộp và thông tin bệnh nhân đã được sửa đổi từ tháng 10 năm 2021 đến tháng 8 năm 2022 để hướng dẫn bảo quản đúng cách, tránh phơi nhiễm vô ý.",
+  "Definity, Definity RT, Lumason: Nhãn được cập nhật vào tháng 4 năm 2021 để bổ sung thông tin về quá mẫn với polyethylene glycol (dị ứng hóa chất).",
+  "Thuốc ức chế SGLT2 (Farxiga, Jardiance, Invokana, v.v.): Đánh giá về nhiễmtoan ceton do đái tháo đường ở bệnh nhân ĐTĐ tuýp 1, FDA kết luận nhãn hiện tại đã đầy đủ và chưa cần hành động quản lý thêm.",
+  "Các thuốc nhuận tràng chứa PEG (GoLytely, MiraLAX, MoviPrep, NuLytely, Plenvu): Cập nhật vào tháng 5 năm 2021 về nguy cơ hít sặc (aspiration) và lưu ý không trộn với chất làm đặc gốc tinh bột.",
+  "Nplate (romiplostim): Nhãn và bao bì được sửa đổi vào tháng 2 năm 2022 để giải quyết vấn đề nhầm lẫn liều lượng và hàm lượng thuốc có trong lọ do lượng dư (overfill).",
+  "Padcev (enfortumab vendotin-ejfv): Nhãn được cập nhật vào tháng 3 năm 2021 bổ sung phản ứng có hại da nghiêm trọng, bao gồm hội chứng Stevens-Johnson.",
+  "Piqray (alpelisib): Cập nhật thông tin về viêm đại tràng (colitis) vào nhãn vào tháng 5 năm 2022.",
+  "Pitocin và các sản phẩm chứa Oxytocin: Nhãn bao bì được cập nhật vào tháng 9 năm 2022 nhằm ngăn ngừa nhầm lẫn giữa các hàm lượng được lưu hành.",
+  "Prolia (denosumab): Cập nhật thông tin về viêm mạch quá mẫn (hypersensitivity vasculitis) vào tháng 5 năm 2021.",
+  "Sarclisa (isatuximab-irfc): Cập nhật thông tin về phản ứng phản vệ vào nhãn vào tháng 3 năm 2021."
+ ],
+ "details_en": [
+  "Acetaminophen: Regarding Stevens-Johnson Syndrome, the FDA issued a proposed administrative order in June 2024 to amend the OTC Monograph M013 to require a warning about severe skin reactions.",
+  "Ajovy (fremanezumab-vfrm) and Vyepti (eptinezumab-jjmr): The 'Contraindications', 'Warnings and Precautions', 'Adverse Reactions', and 'Patient Counseling Information' sections were updated in September 2021 to include anaphylactic reactions.",
+  "Albuterol sulfate inhaler: Regarding product quality issues due to device malfunctions, the FDA determined no action is necessary at this time based on available data, noting a retail-level voluntary recall.",
+  "Alunbrig, Xalkori, Zykadia: Labeling was updated between September and October 2021 to include photosensitivity reactions.",
+  "Ameluz, Gleolan, Levulan Kerastick: Ameluz labeling was updated for hypersensitivity in May 2021; Gleolan and Levulan Kerastick were deemed adequately labeled with no further action needed.",
+  "Metronidazole-containing products (such as Flagyl, Pylera, Solosec, etc.): Contraindications, warnings, and adverse reactions were updated in December 2021 regarding irreversible hepatotoxicity/acute liver failure in Cockayne syndrome patients.",
+  "Fluorouracil products (Carac, Efudex, Fluoroplex, Tolak): Container labels, carton labeling, and patient info were revised between October 2021 and August 2022 for proper storage to mitigate unintended exposures.",
+  "Definity, Definity RT, Lumason: Labeling was updated in April 2021 to include hypersensitivity to polyethylene glycol.",
+  "SGLT2 inhibitors (Farxiga, Jardiance, Invokana, etc.): Regarding diabetic ketoacidosis in Type 1 diabetes, the FDA determined the last approved labeling is adequate and no further action is needed.",
+  "PEG-containing products (GoLytely, MiraLAX, MoviPrep, NuLytely, Plenvu): Labeling was updated in May 2021 to include the risk of aspiration and instructions not to mix with starch-based thickeners.",
+  "Nplate (romiplostim): Container label, carton labeling, dosage and administration, and description were revised in February 2022 to address dosing confusion with vial overfill.",
+  "Padcev (enfortumab vendotin-ejfv): Labeling was updated in March 2021 to include severe cutaneous adverse reactions, including Stevens-Johnson syndrome.",
+  "Piqray (alpelisib): Labeling was updated in May 2022 to include colitis.",
+  "Pitocin and Oxytocin-containing products: Container and carton labeling were updated in September 2022 to prevent confusion among marketed dosage strengths.",
+  "Prolia (denosumab): The adverse reactions section was updated in May 2021 to include vasculitis.",
+  "Sarclisa (isatuximab-irfc): Warnings, precautions, and patient information were updated in March 2021 to include anaphylactic reactions."
+ ],
+ "affected_vi": "Các nhà sản xuất, đơn vị đăng ký thuốc và phân phối các sản phẩm dược phẩm chứa các hoạt chất nằm trong danh mục rủi ro của FDA; cán bộ y tế và bệnh nhân sử dụng các loại thuốc này.",
+ "affected_en": "Manufacturers, marketing authorization holders, and distributors of drug products containing active ingredients listed in the FDA safety review; healthcare professionals and patients using these medications.",
+ "timeline": [
+  {
+   "date": "2021-03",
+   "event_vi": "Cập nhật nhãn thuốc cho Padcev và Sarclisa liên quan đến phản ứng da nghiêm trọng và phản ứng phản vệ.",
+   "event_en": "Labeling updates for Padcev and Sarclisa regarding severe skin reactions and anaphylactic reactions."
+  },
+  {
+   "date": "2021-04",
+   "event_vi": "Cập nhật nhãn thuốc Definity và các sản phẩm tương tự về quá mẫn với polyethylene glycol.",
+   "event_en": "Labeling update for Definity and related products regarding hypersensitivity to polyethylene glycol."
+  },
+  {
+   "date": "2021-05",
+   "event_vi": "Cập nhật nhãn cho Ameluz (quá mẫn), các thuốc nhuận tràng chứa PEG (nguy cơ hít sặc), và Prolia (viêm mạch quá mẫn).",
+   "event_en": "Labeling updates for Ameluz (hypersensitivity), PEG laxatives (aspiration risk), and Prolia (hypersensitivity vasculitis)."
+  },
+  {
+   "date": "2021-09",
+   "event_vi": "Cập nhật nhãn cho Ajovy, Vyepti (phản phản vệ) và nhóm thuốc Alunbrig, Xalkori, Zykadia (mẫn cảm ánh sáng).",
+   "event_en": "Labeling updates for Ajovy, Vyepti (anaphylaxis) and Alunbrig, Xalkori, Zykadia (photosensitivity)."
+  },
+  {
+   "date": "2021-12",
+   "event_vi": "Cập nhật nhãn các sản phẩm chứa metronidazole về nguy cơ suy gan cấp ở bệnh nhân hội chứng Cockayne.",
+   "event_en": "Labeling update for metronidazole-containing products regarding acute liver failure in Cockayne syndrome patients."
+  },
+  {
+   "date": "2022-02",
+   "event_vi": "Sửa đổi nhãn và bao bì Nplate để giải quyết nhầm lẫn về liều lượng và lượng thuốc trong lọ.",
+   "event_en": "Revision of Nplate labeling and packaging to address dosing confusion and vial overfill."
+  },
+  {
+   "date": "2022-05",
+   "event_vi": "Cập nhật nhãn Piqray bổ sung thông tin về viêm đại tràng.",
+   "event_en": "Labeling update for Piqray to include colitis."
+  },
+  {
+   "date": "2022-09",
+   "event_vi": "Cập nhật nhãn bao bì Pitocin và các sản phẩm oxytocin để tránh nhầm lẫn hàm lượng.",
+   "event_en": "Labeling and packaging update for Pitocin and oxytocin products to prevent strength confusion."
+  },
+  {
+   "date": "2024-06",
+   "event_vi": "FDA ban hành đề xuất lệnh hành chính sửa đổi chuyên khảo OTC M013 đối với acetaminophen.",
+   "event_en": "FDA issued a proposed administrative order to amend OTC monograph M013 for acetaminophen."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận đăng ký và đảm bảo chất lượng cần rà soát các nhãn thuốc và tờ hướng dẫn sử dụng tương ứng nếu đang lưu hành hoặc có hồ sơ xin cấp phép chứa các hoạt chất được cảnh báo.",
+  "Theo dõi sát các cập nhật nhãn tham chiếu từ cơ quan quản lý FDA để chủ động cập nhật TCCS và nội dung nhãn tại Việt Nam khi có yêu cầu hoặc tiêu chuẩn tham chiếu.",
+  "Lưu ý các lỗi thiết bị, lỗi đóng gói hoặc nhầm lẫn hàm lượng (như trường hợp Nplate, Oxytocin) trong khâu thiết kế bao bì và kiểm soát chất lượng."
+ ],
+ "implications_en": [
+  "Regulatory affairs and quality assurance departments should review product labels and package leaflets for products containing the flagged active ingredients if marketed or under regulatory review.",
+  "Closely monitor reference labeling updates from the FDA to proactively update local specifications and labeling content when reference standards are applied.",
+  "Pay attention to device malfunctions, packaging errors, or strength confusions (such as Nplate and Oxytocin cases) during packaging design and quality control."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of July 7, 2026) Acetaminophen Stevens-Johnson Syndrome Updated FDA has issued a proposed administrative order to amend the Internal Analgesic, Antipyretic, and Antirheumatic Drug Products for Over-the-Counter Human Use (OTC Monograph M013) to require the addition of a warning to alert consumers that use of acetaminophen may cause severe skin reactions (see 89 FR 50593, June 14, 2024). See also: FDA issues agency-initiated proposed order regarding OTC monograph drugs containing acetaminophen | FDA Ajovy (fremanezumab-vfrm) Vyepti (eptinezumab-jjmr) Anaphylactic reaction Updated The “Contraindications”, “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling Information” sections of the labeling were updated in September 2021 to include information about anaphylactic reactions. Example: Ajovy labeling Albuterol sulfate inhaler Product quality issue due to device malfunctions/failure to dispense Updated FDA determined that no action is necessary at this time based on available information. An FDA Alert was issued alerting health care professionals and patients of a voluntary recall of all unexpired albuterol sulfate inhalation aerosol manufactured by Catalent Pharma Solutions for Perrigo Pharmaceutical Company at the retail level. Alunbrig (brigatinib) Xalkori (crizotinib) Zykadia (ceritinib) Photosensitivity reaction Updated The “Adverse Reactions”, “Patient Counseling Information”, and “Medication Guide” sections of the labeling were updated between September 2021 and October 2021 to include information about photosensitivity. Example: Alunbrig labeling Ameluz (aminolevulinic acid hydrochloride) Gleolan (aminolevulinic acid hydrochloride) Levulan Kerastick (5-aminolevulinic acid hydrochloride) Hypersensitivity Updated The “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling Information” sections of the labeling for Ameluz were updated in May 2021 to include information on hypersensitivity. Ameluz labeling FDA determined that the last approved labeling for Gleoland and Levulan Kerastick are adequately labeled for …"
+}

@@ -1,0 +1,67 @@
+{
+ "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã công bố báo cáo quý 4 năm 2024 về các thông tin an toàn mới hoặc tín hiệu tiềm ẩn của rủi ro nghiêm trọng được xác định từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS). Báo cáo này tổng hợp kết quả rà soát dữ liệu an toàn thuốc, xác định các nguy cơ mới và đưa ra các hành động quản lý tương ứng đối với nhiều hoạt chất và sản phẩm sinh học.",
+ "background_en": "The U.S. Food and Drug Administration (FDA) published its Q4 2024 report on new safety information or potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS). This report summarizes drug safety data evaluations, identifies emerging risks, and outlines corresponding regulatory actions across various active substances and biological products.",
+ "details_vi": [
+  "Báo cáo liệt kê các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được phát hiện từ hệ thống AEMS trong giai đoạn từ tháng 10 đến tháng 12 năm 2024, kèm theo các cập nhật bổ sung tính đến tháng 6 năm 2026.",
+  "Đối với các sản phẩm chứa cetirizine và levocetirizine, FDA ghi nhận hội chứng cai thuốc, cụ thể là ngứa dội ngược (rebound pruritus), dẫn đến việc cập nhật nhãn thuốc kê đơn và nhãn OTC (Drug Facts) vào giữa năm 2025.",
+  "Thuốc tiêm Cyklokapron (tranexamic acid) được cập nhật nhãn với Cảnh báo Đen (Boxed Warning) và các phần liên quan do lỗi nhầm đường dùng (tiêm nội tủy vô ý thay vì tiêm tĩnh mạch), được thông báo trong cảnh báo của FDA vào tháng 10 năm 2025.",
+  "Các sản phẩm GnRH agonists như Eligard, Lupron, Trelstar, Vantas và Zoladex đã được cập nhật nhãn vào giữa năm 2026 để bổ sung rủi ro về hành vi tự tử và tự gây thương tích.",
+  "Sản phẩm Veozah (fezolinetant) được cập nhật thông tin về tổn thương gan do thuốc (hepatotoxicity), bao gồm việc bổ sung Cảnh báo Đen vào tháng 12 năm 2024.",
+  "Nhiều sản phẩm khác như Briviact (hội chứng Stevens-Johnson), Cabometyx/Cometriq (suy tim), Cellcept (phản ứng phản vệ), và Palynziq (nhiễm trùng tại chỗ tiêm) cũng được cập nhật nhãn theo kết quả rà soát của FDA.",
+  "Một số trường hợp đang được FDA tiếp tục đánh giá sự cần thiết phải có hành động quản lý, bao gồm các thuốc chống trầm cảm liên quan đến chứng cai nghiện khởi phát catatonia, Dupixent với u lympho tế bào T da, và các chất chủ vận thụ thể GLP-1 với bệnh lý thần kinh thị giác thiếu máu cục bộ trước không do động mạch (NAION)."
+ ],
+ "details_en": [
+  "The report lists potential signals of serious risks and new safety information identified from the AEMS system between October and December 2024, along with additional updates as of June 29, 2026.",
+  "For products containing cetirizine and levocetirizine, drug withdrawal syndrome specifically rebound pruritus was identified, leading to updates in prescription product labeling and over-the-counter Drug Facts labels in mid-2025.",
+  "Cyklokapron (tranexamic acid) injection labeling was updated with a Boxed Warning and relevant sections due to wrong route of administration errors (inadvertent intrathecal administration instead of intravenous), supported by an FDA alert in October 2025.",
+  "GnRH agonists including Eligard, Lupron, Trelstar, Vantas, and Zoladex had their labeling updated between May and June 2026 to include the risk of suicidal and self-injurious behaviors.",
+  "Veozah (fezolinetant) labeling was updated in December 2024 to include information regarding drug-induced liver injury, including the addition of a Boxed Warning.",
+  "Various other products such as Briviact (Stevens-Johnson syndrome), Cabometyx/Cometriq (cardiac failure), Cellcept (anaphylactic reactions), and Palynziq (injection site infections) underwent label updates following FDA evaluations.",
+  "Several signals remain under FDA evaluation to determine the need for regulatory action, including antidepressants and discontinuation-emergent cataplexy, Dupixent and cutaneous T-cell lymphoma, and GLP-1 receptor agonists and non-arteritic anterior ischemic optic neuropathy (NAION)."
+ ],
+ "affected_vi": "Doanh nghiệp sản xuất và đăng ký lưu ý các thuốc chứa hoạt chất nằm trong danh mục rà soát, các đơn vị phân phối sản phẩm sinh học (như IGIV/IGSC), cùng các chuyên gia y tế kê đơn và quản lý chất lượng thuốc.",
+ "affected_en": "Pharmaceutical manufacturers and marketing authorization holders of the listed active substances, distributors of biological products (such as IGIV/IGSC), and healthcare professionals prescribing and managing drug safety.",
+ "timeline": [
+  {
+   "date": "2024-09-12",
+   "event_vi": "FDA phát hành Cảnh báo An toàn Thuốc liên quan đến Veozah.",
+   "event_en": "FDA issued a Drug Safety Communication regarding Veozah."
+  },
+  {
+   "date": "2024-12",
+   "event_vi": "Nhãn của Veozah được cập nhật Cảnh báo Đen và thông tin về độc tính gan.",
+   "event_en": "Veozah labeling was updated to include a Boxed Warning and hepatotoxicity information."
+  },
+  {
+   "date": "2025-05-16",
+   "event_vi": "FDA ban hành Cảnh báo An toàn Thuốc yêu cầu cảnh báo ngứa dữ dội sau khi dừng cetirizine hoặc levocetirizine.",
+   "event_en": "FDA issued a Drug Safety Communication requiring warnings about severe itching after stopping cetirizine or levocetirizine."
+  },
+  {
+   "date": "2025-10-21",
+   "event_vi": "FDA phát hành Cảnh báo cập nhật đối với Cyklokapron về lỗi sai đường dùng.",
+   "event_en": "An updated FDA Alert was issued regarding wrong route administration for Cyklokapron."
+  },
+  {
+   "date": "2026-01",
+   "event_vi": "FDA phê duyệt Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS) cho Nexplanon.",
+   "event_en": "FDA approved a Risk Evaluation and Mitigation Strategy (REMS) for Nexplanon."
+  },
+  {
+   "date": "2026-05",
+   "event_vi": "Nhãn các sản phẩm methotrexate đường uống được cập nhật để siết chặt cảnh báo về sai sót lịch dùng hàng ngày.",
+   "event_en": "Oral methotrexate labeling was updated to strengthen warnings regarding daily schedule administration errors."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận Đăng ký thuốc tại Việt Nam cần theo dõi sát các cập nhật nhãn (Warnings and Precautions, Boxed Warning) từ FDA để chủ động rà soát và cập nhật tờ hướng dẫn sử dụng tương ứng cho các thuốc tương đương đang lưu hành hoặc chuẩn bị nộp hồ sơ.",
+  "Cần chú ý các tín hiệu an toàn đang được FDA đánh giá lại (như GLP-1 receptor agonists với NAION hay thuốc chống trầm cảm) để cập nhật dữ liệu an toàn định kỳ (PSUR/PBRER) khi nộp tại cơ quan quản lý.",
+  "Lưu ý các lỗi kê đơn/sai đường dùng nghiêm trọng (như tranexamic acid) để đề xuất biện pháp giảm thiểu rủi ro tại cơ sở khám chữa bệnh."
+ ],
+ "implications_en": [
+  "Regulatory affairs teams in Vietnam should closely monitor FDA label updates (Warnings and Precautions, Boxed Warnings) to proactively review and update package inserts for equivalent products currently marketed or under submission.",
+  "Attention should be paid to safety signals currently under FDA evaluation (such as GLP-1 receptor agonists and NAION, or antidepressants) for inclusion in periodic safety update reports (PSUR/PBRER) submitted to regulatory authorities.",
+  "Take note of severe medication errors or wrong route administration risks (such as tranexamic acid) to propose risk minimization measures in clinical settings."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of June 29, 2026) Alecensa (alectinib) capsules Alunbrig (brigatinib) tablets Lorbrena (lorlatinib) tablets Zykadia (ceritinib) capsules; tablets Optic neuropathy Updated FDA determined that no action was necessary at the time based on available information. Antidepressants Selective serotonin reuptake inhibitors (SSRIs) Serotonin-norepinephrine reuptake inhibitors (SNRIs), including selective norepinephrine reuptake inhibitors Tricyclic antidepressants (TCAs) Monoamine oxidase inhibitors (MAOIs) Bupropion-containing products Mirtazapine-containing products Nefazodone-containing products Trazodone-containing products Vilazodone-containing products Trintellix (vortioxetine) tablets Atomoxetine-containing products Qelbree (viloxazine extended-release capsules) FDA-approved combination products containing one or more antidepressant(s) Discontinuation-emergent cataplexy FDA is evaluating the need for regulatory action. Balversa (erdafitinib) tablets Cataract Updated FDA determined that no action was necessary at the time based on available information. Balversa (erdafitinib) tablets Epiphyseal disorders Updated The “Use in Specific Populations” section of the labeling was updated in October 2025 to include information about epiphysiolysis. Balversa labeling Bivigam Immune Globulin Intravenous (Human) Increased hypersensitivity reactions in patients receiving certain product lots Voluntary Lot Withdrawals of Immune Globulin Intravenous (IGIV) and Immune Globulin Subcutaneous (IGSC) for Increased Reports of Allergic/Hypersensitivity Reactions Blincyto (blinatumomab) for injection Columvi (glofitamab-gxbm) injection Elrexfio (elranatamab-bcmm) injection Epkinly (epcoritamab-bysp) injection Imdelltra (tarlatamab-dlle) for injection Kimmtrak (tebentafusp-tebn) injection Talvey (talquetamab-tgvs) injection Tecvayli (teclistamab-cqyv) injection Hemophagocytic lymphohistiocytosis Updated The “Warnings and Precautions” section of the labeling for Blincyto and the “Adverse Reactions” section of the labeling for Epkinly were updated in September and October 2025 to …"
+}

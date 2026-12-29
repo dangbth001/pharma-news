@@ -1,0 +1,76 @@
+{
+ "background_vi": "FDA định kỳ công bố các thông tin an toàn mới hoặc tín hiệu tiềm ẩn về rủi ro nghiêm trọng được phát hiện từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS) nhằm thông báo cho các bên liên quan. Dữ liệu quý 3 năm 2024 này ghi nhận các đánh giá và hành động cập nhật nhãn mác đối với nhiều loại thuốc điều trị ung thư, bệnh tự miễn, thuốc tiêm truyền và các sản phẩm sinh học.",
+ "background_en": "The FDA periodically releases new safety information or potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS) to inform stakeholders. This Q3 2024 dataset records evaluations and labeling updates for various oncology drugs, autoimmune disease treatments, injectable infusions, and biologic products.",
+ "details_vi": [
+  "Đối với nhóm thuốc điều trị ung thư gồm Alecensa (alectinib), Alunbrig (brigatinib), và Xalkori (crizotinib), tín hiệu về phản ứng có hại da nặng (severe cutaneous adverse reaction) đã được đánh giá, và FDA xác định chưa cần hành động nào tại thời điểm đó dựa trên thông tin sẵn có.",
+  "Các thuốc tiêm truyền gồm Cardene IV, một số thuốc chứa vasopressin, Myxredlin, Nexterone, và Zosyn đã được ghi nhận vấn đề về nhãn hộp hoặc bao bì dễ gây nhầm lẫn (look-alike container labels or carton labeling), dẫn đến việc cập nhật nhãn mác từ tháng 11 năm 2024 đến tháng 3 năm 2025.",
+  "Các sản phẩm daptomycin dạng tiêm (Cubicin, Cubicin RF, Dapzura RT) liên quan đến nguy cơ tăng kali máu (hyperkalemia) đã được cập nhật phần 'Adverse Reactions' trong nhãn vào tháng 4 và tháng 5 năm 2025.",
+  "Thuốc Entyvio (vedolizumab) dạng tiêm liên quan đến nguy cơ nhiễm trùng (infections and infestations) đã được cập nhật phần 'Warnings and Precautions' và Hướng dẫn sử dụng thuốc (Medication Guide) vào tháng 2 năm 2026.",
+  "Các sản phẩm dạng uống chứa dapsone đã được cập nhật phần 'Precautions' và 'Adverse Reactions' vào tháng 4 năm 2025 để bổ sung thông tin về nguy cơ giảm HbA1c giả tạo (glycosylated hemoglobin decreased).",
+  "Nhóm thuốc điều trị xơ nang (CFTR modulators) gồm Kalydeco, Orkambi, Symdeko, và Trikafta được đánh giá về nguy cơ tổn thương gan do thuốc (drug-induced liver injury). Trong đó, nhãn của Trikafta đã được cập nhật các phần Liều lượng, Cảnh báo, Phản ứng có hại và Thông tin tư vấn bệnh nhân vào tháng 12 năm 2024, đồng thời bổ sung Cảnh báo đóng hộp (Boxed Warning) và Phê duyệt Hướng dẫn sử dụng mới; các thuốc còn lại trong nhóm chưa cần hành động thêm theo đánh giá của FDA.",
+  "Các thuốc Lenvima và Nexavar được đánh giá về hội chứng ly giải khối u (tumor lysis syndrome) và FDA xác định chưa cần hành động vào thời điểm đó.",
+  "Thuốc tiêm Syfovre (pegcetacoplan) được cập nhật phần 'Contraindications' và 'Adverse Reactions' vào tháng 12 năm 2024 để bổ sung thông tin về quá mẫn (hypersensitivity).",
+  "Thuốc điều trị liệu pháp gen Zolgensma (onasemnogene abeparvovec-xioi) được cập nhật phần 'Warnings and Precautions', 'Postmarketing Experience', và 'Patient Counseling Information' vào tháng 2 năm 2025 để bổ sung thông tin về phản ứng quá mẫn bao gồm phản vệ và phản ứng liên quan đến truyền dịch."
+ ],
+ "details_en": [
+  "For oncology products Alecensa (alectinib), Alunbrig (brigatinib), and Xalkori (crizotinib), potential signals for severe cutaneous adverse reactions were evaluated, and the FDA determined that no action was necessary at the time based on available information.",
+  "Injectable products including Cardene IV, certain vasopressin injections, Myxredlin, Nexterone, and Zosyn were identified with look-alike container labels or carton labeling contributing to wrong drug errors, leading to label updates between November 2024 and March 2025.",
+  "Daptomycin for injection products (Cubicin, Cubicin RF, Dapzura RT) associated with the risk of hyperkalemia had their 'Adverse Reactions' sections updated in April and May 2025.",
+  "Entyvio (vedolizumab) injection associated with infections and infestations had its 'Warnings and Precautions' section and Medication Guide updated in February 2026.",
+  "Generic oral products containing dapsone had their 'Precautions' and 'Adverse Reactions' sections updated in April 2025 to include information regarding the risk of falsely low glycated hemoglobin (HbA1c).",
+  "Cystic fibrosis transmembrane conductance regulator (CFTR) modulators including Kalydeco, Orkambi, Symdeko, and Trikafta were evaluated for drug-induced liver injury. Trikafta labels were updated in December 2024 across multiple sections including a new Boxed Warning and Medication Guide, while no action was deemed necessary at the time for Kalydeco, Orkambi, and Symdeko.",
+  "Lenvima and Nexavar were evaluated for tumor lysis syndrome, and the FDA determined no action was necessary at the time.",
+  "Syfovre (pegcetacoplan injection) had its 'Contraindications' and 'Adverse Reactions' sections updated in December 2024 to include hypersensitivity information.",
+  "Zolgensma (onasemnogene abeparvovec-xioi) suspension had its 'Warnings and Precautions', 'Postmarketing Experience', and 'Patient Counseling Information' sections updated in February 2025 to include hypersensitivity including anaphylaxis and infusion-related reactions."
+ ],
+ "affected_vi": "Các công ty dược phẩm có sản phẩm đăng ký lưu hành thuộc danh mục thuốc được nêu (bao gồm cả biệt dược gốc và thuốcgeneric tương ứng), các nhà sản xuất có liên quan đến nhãn bao bì sản phẩm tiêm truyền, và các cán bộ y tế, bệnh nhân điều trị các bệnh lý ung thư, tự miễn, xơ nang, truyền nhiễm.",
+ "affected_en": "Pharmaceutical companies with marketing authorizations for the listed drug products (including reference and generic equivalents), manufacturers associated with injectable container and carton labeling, as well as healthcare professionals and patients treating oncology, autoimmune diseases, cystic fibrosis, and infectious conditions.",
+ "timeline": [
+  {
+   "date": "2024-11",
+   "event_vi": "Bắt đầu cập nhật nhãn bao bì và thùng đựng cho các thuốc tiêm truyền để giảm lỗi nhầm thuốc.",
+   "event_en": "Initiation of carton and container labeling updates for injectable products to minimize wrong drug errors."
+  },
+  {
+   "date": "2024-12",
+   "event_vi": "Cập nhật nhãn và bổ sung Boxed Warning cho Trikafta; cập nhật chống chỉ định và phản ứng có hại cho Syfovre.",
+   "event_en": "Label updates and addition of Boxed Warning for Trikafta; contraindications and adverse reactions updates for Syfovre."
+  },
+  {
+   "date": "2025-03",
+   "event_vi": "Hoàn tất giai đoạn cập nhật nhãn bao bì cho nhóm thuốc tiêm truyền.",
+   "event_en": "Completion period for container and carton labeling updates for the specified injectable products."
+  },
+  {
+   "date": "2025-04",
+   "event_vi": "Cập nhật thông tin tăng kali máu cho Cubicin và giảm HbA1c giả tạo cho các sản phẩm dapsone đường uống.",
+   "event_en": "Updates regarding hyperkalemia for Cubicin and falsely low HbA1c for oral dapsone products."
+  },
+  {
+   "date": "2025-05",
+   "event_vi": "Hoàn tất các cập nhật liên quan đến tăng kali máu cho dòng sản phẩm daptomycin.",
+   "event_en": "Completion of updates regarding hyperkalemia for daptomycin product line."
+  },
+  {
+   "date": "2025-02",
+   "event_vi": "Cập nhật thông tin phản ứng liên quan đến truyền dịch và quá mẫn cho Zolgensma.",
+   "event_en": "Updates regarding infusion-related reactions and hypersensitivity for Zolgensma."
+  },
+  {
+   "date": "2026-02",
+   "event_vi": "Cập nhật phần Cảnh báo & Thận trọng và Hướng dẫn sử dụng cho Entyvio liên quan đến nguy cơ nhiễm trùng.",
+   "event_en": "Updates to the Warnings and Precautions section and Medication Guide for Entyvio regarding infection risks."
+  }
+ ],
+ "implications_vi": [
+  "Các nhà đăng ký thuốc tại Việt Nam có sản phẩm chứa các hoạt chất tương tự (như daptomycin, vedolizumab, dapsone, elexacaftor/tezacaftor/ivacaftor, pegcetacoplan, onasemnogene abeparvovec) cần chủ động rà soát tờ hướng dẫn sử dụng và nhãn sản phẩm trong nước để cập nhật các cảnh báo an toàn mới tương đương.",
+  "Đối với các sản phẩm thuốc tiêm truyền đa dạng, doanh nghiệp cần lưu ý thiết kế nhãn hộp và bao bì trực tiếp nhằm tránh nhầm lẫn (look-alike), tuân thủ các thực hành tốt về thiết kế nhãn.",
+  "Cần theo dõi sát các thông báo thay đổi nhãn mác cập nhật từ các cơ quan quản lý dược quốc tế lớn (FDA, EMA) để làm cơ sở nộp hồ sơ thay đổi bổ sung (variation) tại Cục Quản lý Dược (DAV)."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals in Vietnam managing products containing similar active ingredients (such as daptomycin, vedolizumab, dapsone, elexacaftor/tezacaftor/ivacaftor, pegcetacoplan, onasemnogene abeparvovec) should proactively review local package leaflets and labeling to incorporate corresponding safety warnings.",
+  "For injectable products, manufacturers should pay attention to container and carton label design to prevent look-alike errors and ensure adherence to good labeling practices.",
+  "Closely monitor label update announcements from major international regulatory agencies (FDA, EMA) as a basis for submitting variation applications to the Drug Administration of Vietnam (DAV)."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of June 29, 2026) Alecensa (alectinib) capsules Alunbrig (brigatinib) tablets Xalkori (crizotinib) capsules Xalkori (crizotinib) oral pellets Severe cutaneous adverse reaction Updated FDA determined that no action was necessary at the time based on available information. Cardene IV (nicardipine hydrochloride) in sodium chloride injection Certain vasopressin in sodium chloride injection Myxredlin (human insulin) in sodium chloride injection Nexterone (amiodarone hydrochloride) Premixed Injection Zosyn (piperacillin sodium and tazobactam sodium) injection Look alike container labels or carton labeling that may contribute to wrong drug errors Updated The carton and container labeling were updated between November 2024 and March 2025 to minimize the risk of wrong drug errors. Example: Nexterone labeling Cubicin (daptomycin for injection) Cubicin RF (daptomycin for injection) Dapzura RT (daptomycin for injection) Hyperkalemia Updated The “Adverse Reactions” section of the labeling was updated in April and May 2025 to include information about hyperkalemia. Example: Cubicin labeling Entyvio (vedolizumab) injection Infections and infestations Updated The “Warnings and Precautions” section of the labeling and Medication Guide were updated in February 2026 to include information about infections. Entyvio labeling Generic products available in oral dosage form containing dapsone Glycosylated hemoglobin decreased Updated The “Precautions” and “Adverse Reactions” sections of the labeling were updated in April 2025 to include information about the risk of falsely low glycated hemoglobin (HbA1c). Kalydeco (ivacaftor) tablets Kalydeco (ivacaftor) oral granules Orkambi (lumacaftor and ivacaftor) tablets Orkambi (lumacaftor and ivacaftor) oral granules Symdeko (tezacaftor/ivacaftor) tablets; (ivacaftor) tablets Trikafta (elexacaftor, tezacaftor, and ivacaftor tablets; ivacaftor tablets), co-packaged Trikafta (elexacaftor, tezacaftor, and ivacaftor oral granules; ivacaftor oral granules), co-packaged Drug-induced liver injury Updated The “Dosage and Administration”, …"
+}

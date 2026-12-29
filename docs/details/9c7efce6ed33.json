@@ -1,0 +1,78 @@
+{
+ "background_vi": "Trung tâm Đánh giá và Nghiên cứu Thuốc (CDER) thuộc FDA công bố danh sách cập nhật các phê duyệt thuốc generic đầu tiên (first generics) trong năm 2026. Chương trình này nhằm mục đích thúc đẩy các lựa chọn điều trị an toàn, hiệu quả, chất lượng cao với chi phí phải chăng hơn cho người bệnh bằng cách cấp phép cho các nhà sản xuất đưa ra thị trường các sản phẩm thay thế generic.",
+ "background_en": "The FDA's Center for Drug Evaluation and Research (CDER) published an updated list of first generic drug approvals for 2026. This initiative aims to promote safe, effective, and high-quality alternative treatments at more affordable costs for patients by authorizing manufacturers to market generic drug products.",
+ "details_vi": [
+  "FDA định nghĩa thuốc generic đầu tiên (first generics) là phê duyệt đầu tiên cho phép một nhà sản xuất thương mại hóa sản phẩm thuốc generic tại Hoa Kỳ.",
+  "Cơ quan này coi các thuốc generic đầu tiên đóng vai trò quan trọng đối với sức khỏe cộng đồng và ưu tiên xem xét các hồ sơ Abbreviated New Drug Application (ANDA) này.",
+  "Danh sách ghi nhận các phê duyệt ANDA từ tháng 4/2026 đến tháng 10/2026 bao gồm nhiều hoạt chất đa dạng như amifampridine phosphate (điều trị hội chứng nhược cơ Lambert-Eaton), upadacitinib ER (điều trị viêm khớp dạng thấp), và lutetium Lu-177 dotate (điều trị u nội tiết thần kinh đường tiêu hóa tụy).",
+  "Nhiều công ty dược phẩm và hoạt chất quan trọng khác cũng nằm trong danh sách phê duyệt như dapagliflozin (giảm nguy cơ suy giảm eGFR, bệnh thận mạn tính, tử vong do tim mạch), nintedanib esylate (điều trị xơ phổi vô căn), và ferric carboxymaltose (điều trị thiếu máu thiếu sắt).",
+  "FDA lưu ý rằng các thuốc đã được phê duyệt không phải lúc nào cũng có sẵn trên thị trường vào hoặc sau ngày phê duyệt, do đó người dùng cần liên hệ trực tiếp với nhà nộp hồ sơ ANDA để biết thêm thông tin về tình trạng sẵn có của sản phẩm."
+ ],
+ "details_en": [
+  "The FDA defines first generics as the first approval permitting a manufacturer to market a generic drug product in the United States.",
+  "The agency considers first generics important to public health and prioritizes the review of these Abbreviated New Drug Application (ANDA) submissions.",
+  "The recorded ANDA approvals from April 2026 through October 2026 cover a wide range of active ingredients such as amifampridine phosphate (for Lambert-Eaton myasthenic syndrome), upadacitinib ER (for rheumatoid arthritis), and lutetium Lu-177 dotate (for gastroenteropancreatic neuroendocrine tumors).",
+  "Multiple other drug companies and key active ingredients are included in the approval list, such as dapagliflozin (to reduce the risk of sustained eGFR decline, chronic kidney disease, cardiovascular death), nintedanib esylate (for idiopathic pulmonary fibrosis), and ferric carboxymaltose (for iron deficiency anemia).",
+  "The FDA notes that approved drugs are not always available on or after the listed approval date, and advises contacting the listed ANDA applicant for information regarding product availability."
+ ],
+ "affected_vi": "Các nhà sản xuất thuốc generic nộp hồ sơ ANDA tại Hoa Kỳ, các công ty dược phẩm và bệnh nhân cần tiếp cận các lựa chọn điều trị giá cả phải chăng.",
+ "affected_en": "Generic drug manufacturers submitting ANDA applications in the United States, pharmaceutical companies, and patients requiring access to affordable treatment options.",
+ "timeline": [
+  {
+   "date": "2026-10-30",
+   "event_vi": "Phê duyệt ANDA cho Amifampridine Phosphate Tablet của Lupin Limited.",
+   "event_en": "ANDA approval for Amifampridine Phosphate Tablet by Lupin Limited."
+  },
+  {
+   "date": "2026-10-19",
+   "event_vi": "Phê duyệt ANDA cho Estradiol and Levonorgestrel ER Film của Zydus Pharmaceuticals.",
+   "event_en": "ANDA approval for Estradiol and Levonorgestrel ER Film by Zydus Pharmaceuticals."
+  },
+  {
+   "date": "2026-10-16",
+   "event_vi": "Phê duyệt ANDA cho Upadacitinib ER Tablet của Aurobindo Pharma Limited.",
+   "event_en": "ANDA approval for Upadacitinib ER Tablet by Aurobindo Pharma Limited."
+  },
+  {
+   "date": "2026-10-15",
+   "event_vi": "Phê duyệt ANDA cho Meloxicam Oral Suspension của Novitium Pharma LLC.",
+   "event_en": "ANDA approval for Meloxicam Oral Suspension by Novitium Pharma LLC."
+  },
+  {
+   "date": "2026-09-24",
+   "event_vi": "Phê duyệt ANDA cho Linaclotide Capsule và Crisaborole Ointment.",
+   "event_en": "ANDA approval for Linaclotide Capsule and Crisaborole Ointment."
+  },
+  {
+   "date": "2026-09-21",
+   "event_vi": "Phê duyệt ANDA cho Lutetium Lu-177 Dotate Injection của Lantheus Medical Imaging, Inc.",
+   "event_en": "ANDA approval for Lutetium Lu-177 Dotate Injection by Lantheus Medical Imaging, Inc."
+  },
+  {
+   "date": "2026-08-31",
+   "event_vi": "Phê duyệt ANDA cho Difelikefalin Injection của Qilu Pharmaceutical.",
+   "event_en": "ANDA approval for Difelikefalin Injection by Qilu Pharmaceutical."
+  },
+  {
+   "date": "2026-04-06",
+   "event_vi": "Loạt phê duyệt ANDA lớn cho các sản phẩm chứa Dapagliflozin và dạng kết hợp.",
+   "event_en": "Major batch of ANDA approvals for Dapagliflozin-containing and combination products."
+  },
+  {
+   "date": "2026-04-02",
+   "event_vi": "Phê duyệt ANDA cho Nintedanib Esylate Capsule từ nhiều công ty khác nhau.",
+   "event_en": "ANDA approval for Nintedanib Esylate Capsule from various companies."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các quyết định phê duyệt thuốc generic đầu tiên của FDA để nắm bắt thời điểm các bằng sáng chế gốc (patent) hết hạn hoặc bị thách thức.",
+  "Phân tích chiến lược nộp hồ sơ tương đương sinh học (bioequivalence) và đánh giá chất lượng (CMC) cho các sản phẩm generic phức tạp tại thị trường quốc tế.",
+  "Tham khảo danh mục này để cập nhật xu hướng phát triển danh mục sản phẩm của các công ty dược phẩm generic lớn trên toàn cầu."
+ ],
+ "implications_en": [
+  "Monitor FDA's first generic drug approvals to track when originator patents expire or are successfully challenged.",
+  "Analyze bioequivalence submission strategies and Chemistry, Manufacturing, and Controls (CMC) evaluations for complex generic products in international markets.",
+  "Reference this portfolio to update product pipeline trends of major global generic pharmaceutical companies."
+ ],
+ "source_excerpt": "Each year, FDA’s Center for Drug Evaluation and Research (CDER) approves a wide range of new drug products. FDA provides the scientific and regulatory advice needed to bring safe, effective, high-quality generic alternatives to market, which in turn creates more affordable treatment options for patients. “First generics” are just what they sound like—the first approval by FDA which permits a manufacturer to market a generic drug product in the United States. FDA considers first generics to be important to public health, and prioritizes review of these submissions. Note: Approved drugs are not always available on or after the listed approval date. Please contact the listed ANDA applicant for more information about a drug product’s availability. First Generic Drug Approvals 2026* ANDA Number Generic Name ANDA Applicant Brand Name ANDA Approval Date ANDA Indication+ 95 217996 Amifampridine Phosphate Tablet Lupin Limited Firdapse Tablet 10/30/2026 For the treatment of Lambert-Eaton myasthenic syndrome (LEMS) in adults and pediatric patients 6 years of age and older. 94 220407 Estradiol and Levonorgestrel ER Film Zydus Pharmaceuticals (USA) Inc. Climara Pro ER Film 10/19/2026 For the treatment of moderate to severe vasomotor symptoms due to menopause and prevention of postmenopausal osteoporosis. 93 218866 Upadacitinib ER Tablet Aurobindo Pharma Limited Rinvoq ER Tablet 10/16/2026 For the treatment of adults with moderately to severely active rheumatoid arthritis who have had an inadequate response or intolerance to one or more TNF blockers. 92 220010 Meloxicam Oral Suspension Novitium Pharma LLC Meloxicam Oral Suspension 10/15/2026 For relief of the signs and symptoms of osteoarthritis. 91 211255 Linaclotide Capsule Actavis Laboratories FL, Inc. Linzess Capsule 9/24/2026 For the treatment of: irritable bowel syndrome with constipation (IBS-C) in adults and pediatric patients 7 years of age and older, chronic idiopathic constipation (CIC) in adults and functional constipation (FC) in pediatric patients 2 years of age and older. 90 216242 Crisaborole Ointment Macleods Pharmaceuticals Limited Eucrisa Ointment 9/24/2026 For topical treatment of mild to moderate atopic dermatitis in adult and pediatric patients 3 months of age and older. 89 217060 Lutetium Lu-177 Dotate Injection Lantheus Medical Imaging, Inc. Lutathera Injection 9/21/2026 For the treatment of adult and pediatric patients 12 years and older with somatostatin receptor-positive …"
+}

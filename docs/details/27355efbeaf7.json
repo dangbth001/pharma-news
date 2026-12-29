@@ -1,0 +1,48 @@
+{
+ "background_vi": "Sốt rét lây truyền qua truyền máu (TTM) là một biến chứng nguy hiểm dù hiếm gặp, khó chẩn đoán lâm sàng và thường bị báo cáo thiếu. Trước đây, phương pháp sàng lọc dựa trên bảng câu hỏi gây ra sự hoãn hiến máu không cần thiết cho hàng chục ngàn người. FDA ban hành hướng dẫn này sau khi hai xét nghiệm NAT đã được cấp phép vào năm 2024 và 2026, cung cấp công cụ hiệu quả hơn để đảm bảo an toàn máu.",
+ "background_en": "Transfusion-transmitted malaria (TTM) is a rare but potentially fatal complication that is difficult to diagnose and often underreported. Previous questionnaire-based screening resulted in significant unnecessary donor deferrals. This guidance was issued following the FDA licensure of two donor screening NATs in 2024 and 2026, providing more robust tools to ensure blood safety.",
+ "details_vi": [
+  "FDA yêu cầu các cơ sở cung cấp máu phải thực hiện xét nghiệm NAT cho mỗi đơn vị máu (trừ Source Plasma) để phát hiện ký sinh trùng sốt rét.",
+  "Đối với tiểu cầu và huyết tương, cơ sở có thể lựa chọn áp dụng công nghệ giảm tác nhân gây bệnh thay vì thực hiện xét nghiệm NAT.",
+  "Việc loại bỏ các câu hỏi về lịch sử du lịch/cư trú tại vùng dịch giúp tăng nguồn cung máu từ hơn 80.000 người hiến máu tiềm năng mỗi năm.",
+  "Dữ liệu cho thấy xét nghiệm toàn bộ đơn vị máu an toàn và nhất quán hơn so với việc chỉ xét nghiệm dựa trên yếu tố nguy cơ tự khai báo.",
+  "Nguồn huyết tương được loại trừ vì quy trình sản xuất sau đó đã chứng minh khả năng loại bỏ hoặc bất hoạt Plasmodium hiệu quả."
+ ],
+ "details_en": [
+  "Blood establishments are required to test each donation, except Source Plasma, for evidence of malaria using an FDA-licensed NAT.",
+  "For platelets and plasma, establishments may alternatively implement FDA-approved pathogen reduction technology to mitigate TTM risk.",
+  "Eliminating travel-based deferral criteria is expected to make over 80,000 previously deferred donors eligible to donate annually.",
+  "Universal NAT testing provides more consistent protection across the blood supply than relying on self-reported risk factors.",
+  "Source Plasma is excluded as subsequent manufacturing steps effectively remove or inactivate Plasmodium species."
+ ],
+ "affected_vi": "Các cơ sở tiếp nhận và sản xuất máu, tiểu cầu, huyết tương tại Hoa Kỳ; người hiến máu bị hoãn trước đây và bệnh nhân cần truyền máu.",
+ "affected_en": "U.S. blood establishments, platelet and plasma manufacturers, previously deferred blood donors, and transfusion patients.",
+ "timeline": [
+  {
+   "date": "2024-03",
+   "event_vi": "FDA cấp phép xét nghiệm NAT sàng lọc người hiến máu đầu tiên.",
+   "event_en": "FDA licensed the first NAT donor screening test."
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "FDA cấp phép xét nghiệm NAT sàng lọc người hiến máu thứ hai.",
+   "event_en": "FDA licensed the second NAT donor screening test."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "FDA ban hành hướng dẫn chính thức.",
+   "event_en": "FDA issued the final guidance."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị sản xuất huyết tương tại Việt Nam cần lưu ý về xu hướng quản lý rủi ro của FDA dựa trên công nghệ NAT và công nghệ giảm tác nhân (pathogen reduction).",
+  "Theo dõi các thay đổi về tiêu chuẩn xét nghiệm NAT mà FDA áp dụng để cập nhật nếu có các hướng dẫn tương tự tại Việt Nam hoặc các thị trường xuất khẩu.",
+  "Các nhà nhập khẩu chế phẩm máu/huyết tương cần cập nhật hồ sơ chất lượng liên quan đến kiểm soát sốt rét theo hướng dẫn mới."
+ ],
+ "implications_en": [
+  "Plasma manufacturers in Vietnam should monitor FDA's risk management approach utilizing NAT and pathogen reduction technologies.",
+  "Keep track of evolving FDA NAT standards to align with international regulatory expectations for blood product quality.",
+  "Importers of blood-derived products should review quality dossiers to ensure compliance with updated malaria risk management criteria."
+ ],
+ "source_excerpt": "The U.S. Food and Drug Administration has issued a final guidance to protect blood transfusion recipients from transfusion-transmitted malaria (TTM), updating recommendations for blood establishments. The guidance represents a significant policy update, transitioning from a questionnaire-based screening strategy to testing each donation using FDA-licensed donor screening nucleic acid tests (NAT) capable of detecting the malaria parasite directly in blood donations. FDA’s revised recommendations are made possible by the recent FDA licensure of two NAT donor screening tests for malaria, the first in March 2024 and the second in March 2026. Although TTM is rare, it is a potentially fatal complication of transfusion that is difficult to recognize clinically and is often underreported. Malaria is a relevant transfusion-transmitted infection (RTTI) under FDA regulations, which require blood establishments to test for such infections when a licensed donor screening test is available and testing is necessary to reduce the risk of transmission by blood and blood components. The prior questionnaire-based screening approach, while providing protection, was complex and error-prone, and resulted in the deferral of large numbers of otherwise eligible donors, limiting both the availability and the heterogeneity of the blood supply. Almost all cases of malaria in the United States are acquired during travel to a malaria-endemic country or during a period of residence in malaria-endemic countries. However, local mosquito-borne malaria outbreaks occur in the United States and are a public health concern and a risk to transfusion safety. Locally acquired, mosquito-borne malaria cases have been reported in Florida, Texas, Maryland, and Arkansas in recent years, underscoring the need for proactive blood safety measures that do not rely solely on donor-reported risk factors. After carefully considering the advice of the FDA Blood Products Advisory Committee, public comments on the January 2025 draft guidance, and the available evidence on the risk of TTM, FDA concluded that testing each donation is necessary to adequately and appropriately reduce that risk. FDA considered but did not adopt a selective testing approach limited to donors with self-reported malaria risk factors. Because malaria risk often cannot be reliably identified through donor questioning, and because locally acquired infections may occur in areas of the United States, testing each donation ensures …"
+}

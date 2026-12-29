@@ -1,0 +1,40 @@
+{
+ "background_vi": "FDA ban hành dự thảo hướng dẫn này nhằm giải quyết nhu cầu cung cấp các tiêu chuẩn minh bạch về thông tin Hóa học, Sản xuất và Kiểm soát (CMC). Văn bản nhắm đến việc hỗ trợ các nhà tài trợ thử nghiệm lâm sàng trong việc chuẩn bị hồ sơ IND đầy đủ và chính xác cho các sản phẩm dị ứng thực phẩm.",
+ "background_en": "The FDA issued this draft guidance to address the need for transparent standards regarding Chemistry, Manufacturing, and Controls (CMC) information. The document aims to assist clinical trial sponsors in preparing complete and accurate IND submissions for food allergenic products.",
+ "details_vi": [
+  "Văn bản cung cấp các khuyến nghị chi tiết về thông tin CMC cần thiết phải đưa vào trong hồ sơ Đăng ký thuốc thử nghiệm mới (IND).",
+  "Phạm vi sản phẩm bao gồm các sản phẩm dị ứng thực phẩm dùng cho mục đích điều trị miễn dịch hoặc chẩn đoán in vivo trên cả đối tượng người lớn và trẻ em.",
+  "Đối tượng áp dụng là tất cả các hồ sơ IND cho sản phẩm dị ứng thực phẩm được quản lý dưới dạng sản phẩm sinh học theo phần 351 của Đạo luật PHS.",
+  "Cơ quan chịu trách nhiệm ban hành và quản lý là Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER).",
+  "Hồ sơ lấy ý kiến được định danh dưới số hiệu Docket Number: FDA-2026-D-15184.",
+  "Các bên liên quan có thể đóng góp ý kiến trực tuyến hoặc gửi văn bản về Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ trước thời hạn yêu cầu."
+ ],
+ "details_en": [
+  "The document provides detailed recommendations regarding CMC information that should be included in Investigational New Drug application (IND) submissions.",
+  "The product scope includes food allergenic products used for immunotherapy or in vivo diagnosis in both adults and children.",
+  "It applies to all INDs of food allergenic products regulated as biological products under section 351 of the PHS Act.",
+  "The guidance is issued by the Center for Biologics Evaluation and Research (CBER).",
+  "The draft is identified under Docket Number FDA-2026-D-15184.",
+  "Stakeholders can submit comments either online or via written mail to the FDA Dockets Management before the designated deadline."
+ ],
+ "affected_vi": "Các nhà phát triển dược phẩm, công ty công nghệ sinh học và nhà tài trợ thử nghiệm lâm sàng thực hiện các nghiên cứu IND liên quan đến sản phẩm sinh học dị ứng thực phẩm.",
+ "affected_en": "Pharmaceutical developers, biotechnology companies, and clinical trial sponsors conducting IND investigations related to biological food allergenic products.",
+ "timeline": [
+  {
+   "date": "2027-03-01",
+   "event_vi": "Hạn chót nộp góp ý trực tuyến hoặc bằng văn bản cho dự thảo hướng dẫn.",
+   "event_en": "Deadline to submit online or written comments on the draft guidance."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm dị ứng thực phẩm cần theo dõi sát sao nội dung CMC của dự thảo này khi chuẩn bị hồ sơ IND tại Mỹ.",
+  "Cần rà soát các yêu cầu về đặc tính sinh học và quy trình sản xuất nếu có kế hoạch nộp hồ sơ sinh học tương tự.",
+  "Tham khảo các tiêu chuẩn của CBER để tối ưu hóa quy trình kiểm soát chất lượng sản phẩm sinh học."
+ ],
+ "implications_en": [
+  "Developers of food allergenic products should closely monitor the CMC requirements in this draft when preparing US IND submissions.",
+  "Review biological characterization and manufacturing process requirements if planning similar biological regulatory filings.",
+  "Reference CBER standards to optimize quality control procedures for biological products."
+ ],
+ "source_excerpt": "Submit Comments by 03/01/2027 Submit Comments Online Although you can comment on any guidance at any time (see 21 CFR 10.115(g)(5)), to ensure that the FDA considers your comment on a draft guidance before it begins work on the final version of the guidance, submit either online or written comments on the draft guidance before the close date. If unable to submit comments online, please mail written comments to: Dockets Management Food and Drug Administration 5630 Fishers Lane, Rm 1061 Rockville, MD 20852 All written comments should be identified with this document's docket number: FDA-2026-D-15184 Docket Number: FDA-2026-D-15184 Issued by: Guidance Issuing Office Center for Biologics Evaluation and Research The purpose of this guidance is to provide recommendations regarding chemistry, manufacturing, and controls (CMC) information that should be included in Investigational New Drug application (IND) submissions for clinical investigations of allergenic products used for immunotherapy of food allergy or for in vivo diagnosis in adults and children. Food allergenic products are defined for purposes of this guidance as allergenic products used in vivo for the diagnosis or treatment of food allergies in adults and children. This guidance is applicable to all INDs of food allergenic products regulated as biological products under section 351 of the Public Health Service (PHS) Act (42 U.S.C. 262). Recently Issued Biologics Guidance Documents Questions? Contact Point Center for Biologics Evaluation and Research (CBER) Food and Drug Administration 10903 New Hampshire Ave Bldg. 71, Rm. 3103 Silver Spring, MD 20993-0002 industry.biologics@fda.hhs.gov (800) 835-4709 (240) 402-8010"
+}

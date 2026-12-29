@@ -1,0 +1,104 @@
+{
+ "background_vi": "FDA công bố danh sách thông tin an toàn mới và các tín hiệu rủi ro nghiêm trọng được xác định từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS) trong quý 3 năm 2022 (từ tháng 7 đến tháng 9 năm 2022). Báo cáo này tổng hợp các rủi ro tiềm ẩn được phát hiện và các hành động quản lý tiếp theo như cập nhật nhãn thuốc, thu hồi sản phẩm hoặc đánh giá không cần can thiệp tại thời điểm đó.",
+ "background_en": "The FDA published a list of new safety information and potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS) for the third quarter of 2022 (July - September 2022). This report compiles potential risks identified along with subsequent regulatory actions such as product label updates, product recalls, or determinations that no further action was necessary at the time.",
+ "details_vi": [
+  "Đối với chiết xuất dị nguyên đậu phộng (Allergenic Extract – Peanut) dùng cho chẩn đoán do ALK-Abelló sản xuất, các lô sản phẩm bị thu hồi tự nguyện do liên quan đến báo cáo kết quả xét nghiệm da âm tính giả tăng cao, gây nguy cơ sốc phản vệ khi tiếp xúc với đậu phộng sau đó.",
+  "Các sản phẩm chứa casimersen (Amondys 45) đã được cập nhật thông tin về quá mẫn (hypersensitivity) vào tháng 3 năm 2023 tại các mục Liều lượng và Cách dùng, Chống chỉ định, Cảnh báo và Thận trọng, Tác dụng phụ và Thông tin Tư vấn Bệnh nhân.",
+  "Nhóm sản phẩm chứa tacrolimus (Astagraf XL, Envarsus XR, Prograf, Prograf Granules) được cập nhật thông tin về tương tác thuốc (drug interaction) trong phần Cảnh báo và Thận trọng, Tương tác thuốc và Hướng dẫn sử dụng thuốc vào tháng 3 năm 2023.",
+  "Các sản phẩm chứa methadone hydrochloride (Diskets, Methadose, Methadone Hydrochloride Injection) đã cập nhật thông tin cảnh báo về hạ đường huyết (hypoglycemia) vào tháng 12 năm 2023.",
+  "Nhóm thuốc ung thư gồm afatinib, gefitinib, erlotinib, osimertinib và dacomitinib được ghi nhận tín hiệu về hiện tượng hồi ứng bức xạ (radiation recall phenomenon), tuy nhiên FDA kết luận chưa cần hành động quản lý tại thời điểm đó.",
+  "Các thuốc ức chế miễn dịch chứa azathioprine và mercaptopurine được ghi nhận thông tin về tình trạng ứ mật khi mang thai (cholestasis of pregnancy) với nhãn được cập nhật vào tháng 7 năm 2024.",
+  "Nhóm thuốc ofatumumab và ocrevus cập nhật thông tin về nguy cơ nhiễm trùng (infection) vào tháng 1 năm 2024, và riêng ocrevus cập nhật thêm thông tin về viêm da hoại thư (pyoderma gangrenosum) vào tháng 8 năm 2023.",
+  "Các sản phẩm somatostatin analog gồm lanreotide, octreotide và pasireotide cập nhật thông tin về bất thường xét nghiệm chức năng tuyến tụy ngoại tiết hoặc suy tụy ngoại tiết vào tháng 7 năm 2024.",
+  "Các thuốc phóng xạ lutetium Lu 177 dotatate (Lutathera) và lutetium Lu 177 vipivotide tetraxetan (Pluvicto) được đánh giá về hội chứng ly giải khối u (tumor lysis syndrome) và FDA xác định chưa cần hành động bổ sung; ngoài ra nhãn Lutathera được cập nhật về nguy cơ thoát mạch (extravasation) vào tháng 4 năm 2024.",
+  "Các sản phẩm naloxone hydrochloride generic được sửa đổi nhãn hộp và tờ hướng dẫn sử dụng vào tháng 5 và tháng 6 năm 2023 để giảm thiểu lỗi bỏ quên liều do nhầm lẫn bao bì.",
+  "Các sản phẩm generic của neostigmine methylsulfate và phenylephrine hydrochloride được điều chỉnh nhãn container và nhãn hộp vào tháng 11 năm 2022 để phân biệt rõ ràng, tránh lỗi nhầm lẫn thuốc do bao bì trông giống nhau (look-alike).",
+  "Sản phẩm kali clorua đậm đặc dạng tiêm generic đã thay đổi bao bì từ chai thủy tinh sang túi nhựa và cập nhật nhãn vào tháng 12 năm 2022 nhằm giảm thiểu lỗi dùng thuốc.",
+  "Thuốc midostaurin (Rydapt) được cập nhật thông tin về bệnh da liễu cấp tính do trung bạch cầu có sốt (acute febrile neutrophilic dermatosis) vào tháng 5 năm 2023."
+ ],
+ "details_en": [
+  "For Allergenic Extract – Peanut for Diagnostic Use Only manufactured by ALK-Abelló, certain product lots were voluntarily withdrawn due to increased reports of false negative skin test results, leading to risks of anaphylaxis from subsequent peanut exposure.",
+  "Products containing casimersen (Amondys 45) were updated in March 2023 to include information regarding hypersensitivity under the 'Dosage and Administration', 'Contraindications', 'Warnings and Precautions', 'Adverse Reactions', and 'Patient Counseling Information' sections.",
+  "Tacrolimus-containing products (Astagraf XL, Envarsus XR, Prograf, Prograf Granules) had their labeling and Medication Guide updated in September 2023 to include drug interaction information under 'Warnings and Precautions' and 'Drug Interactions'.",
+  "Methadone hydrochloride products (Diskets, Methadose, Methadone Hydrochloride Injection) were updated in December 2023 to include hypoglycemia information in the 'Warnings and Precautions', 'Adverse Reactions', 'Overdosage', and 'Patient Counseling Information' sections.",
+  "Oncology products including afatinib, gefitinib, erlotinib, osimertinib, and dacomitinib were evaluated for radiation recall phenomenon, with the FDA determining no action was necessary at the time.",
+  "Immunosuppressants containing azathioprine and mercaptopurine were updated in July 2024 to include information regarding cholestasis of pregnancy.",
+  "Ofatumumab and ocrevus products were updated in January 2024 regarding infections, while ocrevus was additionally updated in August 2023 for pyoderma gangrenosum.",
+  "Somatostatin analogs (lanreotide, octreotide, and pasireotide) were updated in July 2024 to include information regarding abnormal exocrine pancreatic function tests or pancreatic exocrine insufficiency.",
+  "Radiopharmaceuticals Lutathera and Pluvicto were evaluated for tumor lysis syndrome with no regulatory action deemed necessary; additionally, Lutathera labeling was updated in April 2024 for extravasation.",
+  "Certain generic naloxone hydrochloride products had their carton and insert labeling revised in May and June 2023 to minimize the risk of dose omission errors caused by packaging confusion.",
+  "Certain generic neostigmine methylsulfate and phenylephrine hydrochloride products had their container and carton labels revised in November 2022 to differentiate the products and mitigate look-alike medication errors.",
+  "Certain generic potassium chloride for injection concentrate products underwent packaging changes from glass bottles to plastic bags, with container and package insert labels revised in December 2022 to mitigate medication errors.",
+  "Midostaurin (Rydapt) labeling was updated in May 2023 to include information about acute febrile neutrophilic dermatosis."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm, công ty đăng ký thuốc, cơ sở y tế và bệnh nhân sử dụng các hoạt chất/sản phẩm nằm trong danh mục giám sát an toàn của FDA (bao gồm cả thuốc biệt dược gốc và thuốcgeneric tương ứng).",
+ "affected_en": "Pharmaceutical manufacturers, drug registration holders, healthcare facilities, and patients using active ingredients or products included in the FDA safety monitoring list (including both brand-name and generic versions).",
+ "timeline": [
+  {
+   "date": "2022-11",
+   "event_vi": "Sửa đổi nhãn container và nhãn hộp cho sản phẩm neostigmine methylsulfate generic để phân biệt với phenylephrine.",
+   "event_en": "Revised container and carton labeling for generic neostigmine methylsulfate products to differentiate from phenylephrine."
+  },
+  {
+   "date": "2022-12",
+   "event_vi": "Sửa đổi nhãn container và tờ hướng dẫn sử dụng cho sản phẩm kali clorua đậm đặc dạng tiêm generic sau khi đổi bao bì từ chai thủy tinh sang túi nhựa.",
+   "event_en": "Revised container and package insert labeling for generic potassium chloride injection concentrate products following packaging change from glass bottle to plastic bag."
+  },
+  {
+   "date": "2023-03",
+   "event_vi": "Cập nhật nhãn thuốc Amondys 45 (casimersen) bổ sung thông tin về quá mẫn.",
+   "event_en": "Updated Amondys 45 (casimersen) labeling to include information about hypersensitivity."
+  },
+  {
+   "date": "2023-04",
+   "event_vi": "Cập nhật nhãn thuốc Lutathera bổ sung thông tin về thoát mạch.",
+   "event_en": "Updated Lutathera labeling to include information about extravasation."
+  },
+  {
+   "date": "2023-05",
+   "event_vi": "Cập nhật nhãn thuốc Rydapt bổ sung thông tin về bệnh da liễu cấp tính do trung bạch cầu có sốt; sửa đổi nhãn naloxone hydrochloride.",
+   "event_en": "Updated Rydapt labeling for acute febrile neutrophilic dermatosis; revised naloxone hydrochloride labeling."
+  },
+  {
+   "date": "2023-06",
+   "event_vi": "Hoàn thành việc sửa đổi nhãn hộp và tờ hướng dẫn cho sản phẩm naloxone hydrochloride nhằm giảm thiểu lỗi bỏ quên liều.",
+   "event_en": "Completed revision of carton and insert labeling for naloxone hydrochloride products to minimize dose omission errors."
+  },
+  {
+   "date": "2023-08",
+   "event_vi": "Cập nhật nhãn thuốc Ocrevus bổ sung thông tin về viêm da hoại thư.",
+   "event_en": "Updated Ocrevus labeling to include information about pyoderma gangrenosum."
+  },
+  {
+   "date": "2023-09",
+   "event_vi": "Cập nhật nhãn và Hướng dẫn sử dụng thuốc cho nhóm tacrolimus về tương tác thuốc.",
+   "event_en": "Updated labeling and Medication Guide for tacrolimus products regarding drug interactions."
+  },
+  {
+   "date": "2023-12",
+   "event_vi": "Cập nhật nhãn các sản phẩm methadone hydrochloride bổ sung thông tin về hạ đường huyết.",
+   "event_en": "Updated labeling for methadone hydrochloride products to include information about hypoglycemia."
+  },
+  {
+   "date": "2024-01",
+   "event_vi": "Cập nhật nhãn và Hướng dẫn sử dụng cho ofatumumab và ocrevus về nguy cơ nhiễm trùng.",
+   "event_en": "Updated labeling and Medication Guide for ofatumumab and ocrevus regarding infections."
+  },
+  {
+   "date": "2024-07",
+   "event_vi": "Cập nhật nhãn azathioprine/mercaptopurine về ứ mật khi mang thai và các thuốc somatostatin analog về suy tụy ngoại tiết.",
+   "event_en": "Updated labeling for azathioprine/mercaptopurine regarding cholestasis of pregnancy and somatostatin analogs regarding pancreatic exocrine insufficiency."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát các sản phẩm đang đăng ký hoặc lưu hành tại Việt Nam có chứa các hoạt chất trong danh mục để kiểm tra nội dung tờ hướng dẫn sử dụng hiện tại về các cảnh báo an toàn mới (quá mẫn, hạ đường huyết, tương tác thuốc, nhiễm trùng, ứ mật, suy tụy ngoại tiết...).",
+  "Theo dõi sát các cập nhật nhãn từ cơ quan quản lý tham chiếu (như FDA, EMA) để chủ động nộp hồ sơ thay đổi, bổ sung (variation) phần Cảnh báo và Thận trọng hoặc Tác dụng không mong muốn tại Cục Quản lý Dược (DAV).",
+  "Lưu ý các lỗi nhầm lẫn bao bì (look-alike, nhầm lẫn liều dùng) đối với các thuốc tiêm hoặc thuốc có bao bì tương tự khi đánh giá hồ sơ chất lượng và nhãn mác."
+ ],
+ "implications_en": [
+  "Review products currently registered or marketed in Vietnam containing active ingredients listed in the safety report to verify current package inserts against new safety warnings (hypersensitivity, hypoglycemia, drug interactions, infections, cholestasis, pancreatic exocrine insufficiency, etc.).",
+  "Closely monitor label updates from reference regulatory agencies (such as the FDA, EMA) to proactively submit variation applications for Warnings and Precautions or Adverse Reactions sections to the Drug Administration of Vietnam (DAV).",
+  "Pay close attention to packaging-related medication errors (look-alike, dose omission risks) for injectable drugs or products with similar packaging during quality and labeling dossier evaluations."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of June 29, 2026) Allergenic Extract – Peanut (Arachis hypogaea) - For Diagnostic Use Only, manufactured by ALK-Abelló, Inc. Certain product lots were associated with increased reports of false negative skin test results, with some cases of anaphylaxis from subsequent peanut exposure. Updated Voluntary Lot Withdrawals of Allergenic Extract – Peanut (Arachis hypogaea)- For Diagnostic Use Only, Manufactured by ALK-Abelló, Inc. for Increased Reports of False Negative Test Results All Allergenic Extracts for Diagnosis of Food Allergy: FDA Safety Communication - FDA Requires Warning about Anaphylaxis Following False Negative Food Allergen Skin Test Results in the Prescribing Information | FDA Amondys 45 (casimersen) Hypersensitivity Updated The “Dosage and Administration”, “Contraindications”, “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling Information” sections of the labeling were updated in March 2023 to include information about hypersensitivity. Amondys 45 labeling Astagraf XL (tacrolimus) Envarsus XR (tacrolimus) Prograf (tacrolimus) Prograf Granules (tacrolimus) Drug interaction Updated The “Warnings and Precautions” and “Drug Interactions” sections of the labeling and Medication Guide were updated in September 2023 to include information about drug interactions. Example: Prograf labeling Diskets (methadone hydrochloride) Methadose (methadone hydrochloride) Methadone Hydrochloride Injection Hypoglycemia Updated The “Warnings and Precautions”, “Adverse Reactions”, “Overdosage”, and “Patient Counseling Information” sections of the labeling were updated in December 2023 to include information about hypoglycemia. Example: Diskets labeling Gilotrif (afatinib) Iressa (gefitinib) Tarceva (erlotinib) Tagrisso (osimertinib) Vizimpro (dacomitinib) Radiation recall phenomenon Updated FDA determined that no action was necessary at the time based on available information. Imuran (azathioprine) Purinethol (mercaptopurine) Purixan (mercaptopurine) Updated Tabloid (Thioguanine)* Cholestasis of pregnancy Updated The “Warnings and Precautions” …"
+}

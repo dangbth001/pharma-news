@@ -1,0 +1,94 @@
+{
+ "background_vi": "FDA công bố danh sách thông tin an toàn mới hoặc các tín hiệu tiềm năng về rủi ro nghiêm trọng được xác định từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS) cho giai đoạn từ tháng 4 đến tháng 6 năm 2024. Báo cáo này điểm lại các loại thuốc và nhóm sản phẩm bị giám sát cùng với các hành động quản lý hoặc cập nhật nhãn đã được thực hiện.",
+ "background_en": "The FDA published a list of new safety information or potential signals of serious risks identified from the FDA Adverse Event Monitoring System (AEMS) for the period of April through June 2024. This report outlines monitored drug products and classes along with corresponding regulatory actions or labeling updates implemented.",
+ "details_vi": [
+  "Đối với các thuốc trị mất ngủ gồm Belsomra (suvorexant), Dayvigo (lemborexant) và Quviviq (daridorexant), FDA đang đánh giá nhu cầu hành động quản lý liên quan đến phản ứng thuốc nghịch lý (paradoxical drug reaction).",
+  "Breyna (budesonide và formoterol fumarate) ghi nhận tín hiệu thuốc kém hiệu quả, tuy nhiên FDA đã quyết định không cần hành động tại thời điểm đó dựa trên thông tin sẵn có.",
+  "Carbaglu (carglumic acid) gặp vấn đề vật lý sản phẩm có thể góp phần làm tắc ống nuôi ăn, với việc FDA đang đánh giá nhu cầu hành động quản lý.",
+  "Các sản phẩm generic chứa flecainide acetate và prasugrel hydrochloride gặp vấn đề nhãn hộp giống nhau dẫn đến nhầm lẫn thuốc; nhãn của prasugrel đã được sửa đổi vào tháng 8 năm 2024 để phân biệt các sản phẩm.",
+  "Bột hít tiotropium dạng generic gặp vấn đề thiết bị khó sử dụng, dẫn đến việc nhà nộp đơn đã sửa đổi thiết bị vào tháng 1 năm 2024 và không cần hành động thêm.",
+  "Copaxone (glatiramer acetate) liên quan đến phản ứng phản vệ (anaphylactic reaction), dẫn đến việc nhãn sản phẩm được cập nhật cảnh báo dạng đóng hộp (Boxed Warning) và thông tin cảnh báo vào tháng 1 năm 2025, kèm theo Thông báo An toàn Thuốc của FDA.",
+  "Epinephrine injection (dạng generic được ủy quyền của Adrenaclick) gặp tình trạng nhầm lẫn khi sử dụng thiết bị (sự không khớp giữa bút tiêm và Hướng dẫn Sử dụng), yêu cầu nhãn sản phẩm và vỏ hộp được cập nhật vào tháng 11 năm 2024.",
+  "Fetroja (cefiderocol) ghi nhận hiện tượng đổi màu nước tiểu (chromaturia), và mục 'Phản ứng có hại' trên nhãn đã được cập nhật vào tháng 6 năm 2025.",
+  "Gemtesa (vibegron) được cập nhật nhãn vào tháng 10 năm 2024 để bổ sung thông tin về phản ứng quá mẫn (hypersensitivity) vào các mục chống chỉ định, cảnh báo và phản ứng có hại.",
+  "Các thuốc ức chế Janus kinase (JAK inhibitors) được cập nhật nhãn và Hướng dẫn Sử dụng từ tháng 6 đến tháng 7 năm 2026 để bổ sung thông tin về nguy cơ hạ đường huyết (hypoglycemia).",
+  "Các thuốc Kalydeco, Orkambi, Symdeko, Trikafta và Alyftrek được cập nhật nhãn vào tháng 9 năm 2025 để bổ sung thông tin về rối loạn tăng áp lực nội sọ (increased intracranial pressure disorders).",
+  "Singulair (montelukast sodium) bị FDA yêu cầu thực hiện các nghiên cứu nghĩa vụ sau khi lưu hành (PMR) vào tháng 9 năm 2025 nhằm làm rõ cơ chế tiềm năng của các phản ứng bất lợi thần kinh tâm thần.",
+  "Thrombin-JMI (thrombin, dùng ngoài gốc bò) bị ghi nhận nguy cơ vô tình tiêm tĩnh mạch gây huyết khối, với việc FDA đang đánh giá nhu cầu hành động quản lý."
+ ],
+ "details_en": [
+  "For insomnia medications including Belsomra (suvorexant), Dayvigo (lemborexant), and Quviviq (daridorexant), the FDA is evaluating the need for regulatory action regarding paradoxical drug reactions.",
+  "Breyna (budesonide and formoterol fumarate) inhalation aerosol had a signal for drug ineffectiveness, with the FDA determining no action was necessary based on available information.",
+  "Carbaglu (carglumic acid) noted a physical product issue contributing to clogged feeding tubes, with the FDA evaluating the need for regulatory action.",
+  "Certain generic flecainide acetate and prasugrel hydrochloride products exhibited look-alike container labels that could contribute to wrong drug errors; prasugrel labels were revised in August 2024 to differentiate products.",
+  "Certain generic tiotropium inhalation powder devices were difficult to use, prompting the applicant to modify the device in January 2024 with no further action necessary.",
+  "Copaxone (glatiramer acetate) was linked to anaphylactic reactions, leading to a Boxed Warning and labeling updates in January 2025, alongside an FDA Drug Safety Communication.",
+  "Epinephrine injection (authorized generic for Adrenaclick) experienced device use confusion between the pen and Instructions for Use, resulting in updated carton labeling and instructions in November 2024.",
+  "Fetroja (cefiderocol) showed chromaturia, leading to a labeling update in June 2025 under the 'Adverse Reactions' section.",
+  "Gemtesa (vibegron) labeling was updated in October 2024 to include information regarding hypersensitivity across contraindications, warnings, and adverse reactions sections.",
+  "Janus kinase (JAK) inhibitors had their labeling and Medication Guides updated between June and July 2026 to include information on hypoglycemia.",
+  "Kalydeco, Orkambi, Symdeko, Trikafta, and Alyftrek saw labeling updates in September 2025 to include increased intracranial pressure disorders.",
+  "Singulair (montelukast sodium) had postmarketing requirement (PMR) studies required by the FDA in September 2025 to characterize potential mechanisms for neuropsychiatric adverse reactions.",
+  "Thrombin-JMI (topical bovine thrombin) presented a risk of inadvertent intravenous administration causing thrombosis, and the FDA is evaluating the need for regulatory action."
+ ],
+ "affected_vi": "Các doanh nghiệp sản xuất và đăng ký lưu hành các thuốc biệt dược gốc, thuốc sinh học, thuốc generic liên quan trong danh sách; các cơ quan y tế và bệnh nhân sử dụng các sản phẩm này tại thị trường Mỹ.",
+ "affected_en": "Manufacturers and applicants holding marketing authorizations for the listed brand-name drugs, biologics, and generic equivalents; healthcare providers and patients utilizing these products in the US market.",
+ "timeline": [
+  {
+   "date": "2024-01",
+   "event_vi": "Nhà nộp đơn sửa đổi thiết bị hít tiotropium dạng generic để khắc phục khó khăn khi sử dụng.",
+   "event_en": "The applicant modified the generic tiotropium inhalation powder device to address usage difficulties."
+  },
+  {
+   "date": "2024-08",
+   "event_vi": "Nhãn hộp sản phẩm prasugrel hydrochloride được sửa đổi để phân biệt các sản phẩm do nhãn trông giống nhau.",
+   "event_en": "Prasugrel hydrochloride container labels were revised to differentiate products due to look-alike labels."
+  },
+  {
+   "date": "2024-10",
+   "event_vi": "Cập nhật mục chống chỉ định, cảnh báo và phản ứng có hại trên nhãn của Gemtesa để bổ sung thông tin quá mẫn.",
+   "event_en": "Gemtesa labeling updated to include hypersensitivity information in contraindications, warnings, and adverse reactions."
+  },
+  {
+   "date": "2024-11",
+   "event_vi": "Cập nhật nhãn hộp và hướng dẫn sử dụng cho sản phẩm Epinephrine injection (generic của Adrenaclick) để làm rõ cách tháo vỏ bảo vệ.",
+   "event_en": "Epinephrine injection labeling and carton updated to clarify instructions and removal from protective carrying case."
+  },
+  {
+   "date": "2025-01",
+   "event_vi": "Cập nhật nhãn Copaxone bổ sung cảnh báo dạng hộp (Boxed Warning) về nguy cơ phản vệ và phát hành Thông báo An toàn Thuốc.",
+   "event_en": "Copaxone labeling updated with a Boxed Warning for anaphylaxis risk and an FDA Drug Safety Communication issued."
+  },
+  {
+   "date": "2025-04",
+   "event_vi": "Thay đổi màu nắp bao bì Potassium Phosphates Injection từ xanh lá nhạt sang xám đậm và bổ sung tên thuốc để tránh nhầm lẫn.",
+   "event_en": "Potassium Phosphates Injection packaging cap color changed from light green to dark grey and drug name added to serialization."
+  },
+  {
+   "date": "2025-06",
+   "event_vi": "Cập nhật mục 'Phản ứng có hại' của Fetroja để bổ sung thông tin đổi màu nước tiểu (chromaturia).",
+   "event_en": "Fetroja labeling updated in the 'Adverse Reactions' section to include chromaturia information."
+  },
+  {
+   "date": "2025-09",
+   "event_vi": "Cập nhật nhãn cho nhóm thuốc Kalydeco, Orkambi, Symdeko, Trikafta và Alyftrek về tăng áp lực nội sọ; yêu cầu PMR cho Singulair.",
+   "event_en": "Labeling updated for Kalydeco, Orkambi, Symdeko, Trikafta, and Alyftrek regarding intracranial hypertension; PMR required for Singulair."
+  },
+  {
+   "date": "2026-06",
+   "event_vi": "Bắt đầu cập nhật nhãn các thuốc ức chế JAK để bổ sung thông tin về hạ đường huyết kéo dài đến tháng 7 năm 2026.",
+   "event_en": "JAK inhibitors labeling updates initiated to include information on hypoglycemia, continuing through July 2026."
+  }
+ ],
+ "implications_vi": [
+  "Đội ngũ đăng ký thuốc tại Việt Nam cần theo dõi sát các cập nhật nhãn (Boxed Warning, Warnings & Precautions) từ FDA đối với các sản phẩm tương tự đang lưu hành hoặc chuẩn bị nộp hồ sơ tại Việt Nam.",
+  "Cần rà soát các vấn đề về thiết bị y tế đi kèm thuốc (như bút tiêm, ống hít) và nhãn sản phẩm (look-alike container labels) để phòng ngừa lỗi sử dụng và nhầm lẫn tương tự tại thị trường nội địa.",
+  "Chủ động cập nhật tờ hướng dẫn sử dụng (SmPC/PIL) cho các thuốc chứa hoạt chất có cảnh báo tín hiệu mới (như JAK inhibitors, montelukast, các thuốc xơ nang) khi có hướng dẫn từ cơ quan quản lý dược phẩm Việt Nam (DAV)."
+ ],
+ "implications_en": [
+  "Regulatory affairs teams in Vietnam should closely monitor FDA labeling updates (Boxed Warning, Warnings & Precautions) for equivalent products currently marketed or under submission in Vietnam.",
+  "Review device-appended drug delivery systems (e.g., auto-injectors, inhalers) and look-alike container labels to proactively prevent administration errors and medication mix-ups locally.",
+  "Proactively update Summary of Product Characteristics (SmPC) and Patient Information Leaflets (PIL) for active substances associated with new safety signals (e.g., JAK inhibitors, montelukast, cystic fibrosis drugs) upon guidance from the Drug Administration of Vietnam (DAV)."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of August 20, 2026) Belsomra (suvorexant) Dayvigo (lemborexant) Quviviq (daridorexant) Paradoxical drug reaction FDA is evaluating the need for regulatory action. Breyna (budesonide and formoterol fumarate) inhalation aerosol Drug ineffective Updated FDA determined that no action was necessary at the time based on available information. Carbaglu (carglumic acid) Product physical issue that may contribute to clogged feeding tubes FDA is evaluating the need for regulatory action. Certain flecainide acetate (generic product) Certain prasugrel hydrochloride (generic product) Look alike container labels that may contribute to wrong drug errors The prasugrel container labels were revised in August 2024 to differentiate the products. Certain tiotropium inhalation powder (generic product) Device difficult to use Updated The applicant modified their device in January 2024 to address difficulties with usage. No further action is necessary at this time. Copaxone (glatiramer acetate) Anaphylactic reaction Updated The “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling Information” sections of the labeling were updated in January 2025 to include information about the risk of anaphylaxis. A Boxed Warning was also added to reflect this risk. An FDA Drug Safety Communication was issued on January 22, 2025. Copaxone labeling Epinephrine injection (authorized generic for Adrenaclick) Device use confusion (mismatch between the pen device and Instructions for Use) Updated The product labeling was updated in November 2024 to provide clarification of instructions in the Instructions for Use and carton labeling, by adding the first step of removing the epinephrine autoinjector from its protective carrying case. Epinephrine injection labeling Fetroja (cefiderocol) Chromaturia Updated The “Adverse Reactions” section of the labeling was updated in June 2025 to include information about chromaturia. Fetroja labeling Gemtesa (vibegron) Hypersensitivity Updated The “Contraindications”, “Warnings and Precautions”, “Adverse Reactions”, and “Patient Counseling …"
+}

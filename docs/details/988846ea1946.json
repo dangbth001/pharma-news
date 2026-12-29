@@ -1,0 +1,41 @@
+{
+ "background_vi": "FDA cung cấp trang tổng hợp các tài liệu hướng dẫn nhằm hỗ trợ doanh nghiệp tuân thủ quy định quản lý các sản phẩm dị nguyên và sinh phẩm. Điều này giúp đảm bảo chất lượng, an toàn và hiệu quả cho các sản phẩm chẩn đoán và điều trị dị ứng trong suốt quá trình phát triển và lưu hành.",
+ "background_en": "The FDA provides a compilation page of guidance documents to assist companies in complying with regulations for allergenics and biological products. This ensures the quality, safety, and efficacy of allergy diagnostic and therapeutic products throughout their development and marketing phases.",
+ "details_vi": [
+  "Trang web liệt kê danh mục các tài liệu hướng dẫn chính thức và dự thảo liên quan đến sản phẩm dị nguyên.",
+  "Bản dự thảo hướng dẫn ngày 28/12/2026 quy định các yêu cầu về Hóa học, Sản xuất và Kiểm soát (CMC) đối với sản phẩm dị nguyên thử nghiệm dùng để chẩn đoán hoặc điều trị dị ứng thực phẩm.",
+  "Hướng dẫn ngày 23/04/1999 quy định về nội dung và định dạng thông tin CMC cũng như mô tả cơ sở sản xuất cho chiết xuất dị nguyên hoặc thử nghiệm đắp miếng dán (allergen patch test).",
+  "Trang web cũng cung cấp hướng dẫn xử lý sự cố khi liên kết tài liệu không hoạt động và thông tin liên hệ với FDA."
+ ],
+ "details_en": [
+  "The webpage lists a catalog of official and draft guidance documents related to allergenics products.",
+  "The draft guidance dated December 28, 2026, outlines Chemistry, Manufacturing, and Controls (CMC) requirements for investigational allergenic products used to diagnose or treat food allergies.",
+  "The guidance dated April 23, 1999, covers the content and format of CMC information and establishment description information for an allergenic extract or allergen patch test.",
+  "The page also provides troubleshooting instructions for broken document links and FDA contact information."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm sinh học, nhà phát triển sản phẩm dị nguyên, và các tổ chức tiến hành thử nghiệm lâm sàng hoặc đăng ký lưu hành sản phẩm chẩn đoán và điều trị dị ứng.",
+ "affected_en": "Biopharmaceutical manufacturers, developers of allergenic products, and organizations conducting clinical trials or registering allergy diagnostic and therapeutic products.",
+ "timeline": [
+  {
+   "date": "1999-04-23",
+   "event_vi": "Ban hành hướng dẫn về nội dung và định dạng thông tin CMC cho chiết xuất dị nguyên hoặc thử nghiệm đắp miếng dán.",
+   "event_en": "Issued guidance on the content and format of CMC information for allergenic extracts or allergen patch tests."
+  },
+  {
+   "date": "2026-12-28",
+   "event_vi": "Cập nhật bản dự thảo hướng dẫn về yêu cầu CMC đối với sản phẩm dị nguyên thử nghiệm dùng trong dị ứng thực phẩm.",
+   "event_en": "Updated draft guidance on CMC requirements for investigational allergenic products used in food allergies."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm dị nguyên cần theo dõi sát sao các dự thảo hướng dẫn CMC của FDA để áp dụng kịp thời vào hồ sơ.",
+  "Cần rà soát các yêu cầu về mô tả cơ sở sản xuất và thông tin kiểm soát chất lượng khi nộp hồ sơ sinh phẩm dị nguyên.",
+  "Tham chiếu tiêu chuẩn FDA khi xây dựng chiến lược phát triển sản phẩm dị nguyên hướng tới thị trường quốc tế."
+ ],
+ "implications_en": [
+  "Companies developing allergenic products should closely monitor FDA draft CMC guidances for timely dossier implementation.",
+  "Establishment description and quality control requirements should be reviewed when submitting allergenic biologic dossiers.",
+  "Reference FDA standards when designing product development strategies for allergenics targeting international markets."
+ ],
+ "source_excerpt": "Image Should you find a link that does not work within any Guidance document, Rule or other document posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy: Draft Guidance for Industry 12/28/2026 On the Content and Format of Chemistry, Manufacturing and Controls Information and Establishment Description Information for an Allergenic Extract or Allergen Patch Test: Guidance for Industry 4/23/1999"
+}

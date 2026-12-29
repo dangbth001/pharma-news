@@ -1,0 +1,40 @@
+{
+ "background_vi": "FDA đã công bố danh sách các cặp đơn vị tài trợ (Sponsor) và Viện nghiên cứu đủ điều kiện (QRI) tham gia Chương trình Thí điểm IND rút gọn thuộc sáng kiến HHS Operation TrialBlazer. Sáng kiến này nhằm đánh giá các phương pháp mới nhằm đẩy nhanh tiến độ thử nghiệm lâm sàng pha 1 lần đầu trên người (FIH) tại Hoa Kỳ, đồng thời duy trì các tiêu chuẩn nghiêm ngặt của FDA về an toàn cho người tham gia và giám sát khoa học. Chương trình xuất phát từ thực tế rằng quy trình tiền IND hiện tại đang gặp áp lực lớn khi phải giải quyết đồng thời nhiều vấn đề phức tạp.",
+ "background_en": "The FDA has announced the selection of Sponsor and Qualified Research Institution (QRI) pairs to participate in the Expedited IND Pilot Program under the HHS Operation TrialBlazer initiative. This program is designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and scientific oversight. The initiative arises because the current pre-IND framework faces immense pressure to simultaneously address multiple complex development questions.",
+ "details_vi": [
+  "Chương trình thí điểm ưu tiên các thử nghiệm lâm sàng pha 1 lần đầu trên người (FIH) cho các thực thể phân tử mới (NME) chưa có dữ liệu lâm sàng, thuộc thẩm quyền quản lý của CDER, CBER và Trung tâm Ung thư xuất sắc (OCE).",
+  "Các cặp Sponsor và QRI được lựa chọn dựa trên thế mạnh và tính bổ trợ của mối quan hệ đối tác, sự phù hợp của chương trình nghiên cứu và chuyên môn được chứng minh của QRI trên các lĩnh vực tiền lâm sàng, CMC và lâm sàng.",
+  "Nhờ sự tham gia đóng góp chuyên môn từ QRI, FDA sẽ áp dụng quy trình nộp và thẩm định hồ sơ cuốn chiếu (rolling review) từng phần của hồ sơ IND khi chúng được hoàn thành thay vì chờ đợi toàn bộ gói hồ sơ.",
+  "Các sản phẩm không thuộc tiêu chí ưu tiên chính bao gồm công thức mới, hệ thống phân phối, công nghệ kết hợp thuốc-thiết bị, đường dùng mới, dạng bào chế mới hoặc phát triển theo con đường 505(b)(2).",
+  "Các tổ chức QRI phải là pháp nhân được thành lập tại Hoa Kỳ, có trụ sở chính và nhân sự cố vấn cốt lõi tại Hoa Kỳ, đồng thời cam kết hỗ trợ phát triển IND hoặc tư vấn trên cả ba lĩnh vực tiền lâm sàng, CMC và lâm sàng.",
+  "Các tổ chức tham gia phải duy trì quy trình xử lý xung đột lợi ích (COI) bằng văn bản, đặc biệt trường hợp QRI sở hữu hoặc vận hành Hội đồng đánh giá thể chế (IRB) phải đảm bảo nhân sự không kiêm nhiệm vai trò trong hội đồng cố vấn thí điểm."
+ ],
+ "details_en": [
+  "The pilot program prioritizes Phase 1 first-in-human (FIH) clinical trials for new molecular entities (NMEs) without established clinical experience, falling under the review jurisdiction of CDER, CBER, and the Oncology Center of Excellence (OCE).",
+  "Sponsor and QRI pairs were selected based on the strength and complementarity of their partnership, program fit, and demonstrated expertise of the QRI across nonclinical, CMC, and clinical disciplines.",
+  "Leveraging the specialized scientific expertise of QRIs, the FDA will accept and review individual components of an IND submission on a rolling basis as they are completed rather than waiting for a complete package.",
+  "Products that are not the primary focus include new formulations, delivery systems, drug-device combinations, new routes of administration, dosage forms, or developments under the 505(b)(2) pathway.",
+  "Prospective QRIs must be legal entities organized in the U.S. with a principal place of business and core advisory personnel located in the U.S., committing to provide IND development or advisory support across nonclinical, CMC, and clinical disciplines.",
+  "Participating organizations must implement written conflict of interest (COI) procedures; specifically, if a QRI operates an Institutional Review Board (IRB), it must ensure personnel do not hold dual roles within the QRI's pilot advisory process."
+ ],
+ "affected_vi": "Các công ty công nghệ sinh học quy mô nhỏ và mới nổi cũng như các nhà tài trợ lớn có kinh nghiệm IND thương mại tại Hoa Kỳ mong muốn đẩy nhanh tiến độ thử nghiệm lâm sàng pha 1 cho các phân tử mới.",
+ "affected_en": "Small and emerging biotechnology companies, as well as larger sponsors with established commercial IND experience in the U.S. seeking to accelerate Phase 1 clinical trial initiation for novel molecules.",
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "event_vi": "FDA công bố danh sách các cặp đơn vị tài trợ và viện nghiên cứu tham gia Chương trình Thí điểm IND rút gọn.",
+   "event_en": "The FDA announced the selected Sponsor and QRI pairs to participate in the Expedited IND Pilot Program."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi mô hình thẩm định cuốn chiếu (rolling review) của FDA để áp dụng cách tiếp cận chuẩn bị hồ sơ từng phần khi có cơ hội.",
+  "Lưu ý các tiêu chí ưu tiên của FDA đối với các phân tử mới (NME) chưa có kinh nghiệm lâm sàng khi xây dựng chiến lược phát triển sản phẩm.",
+  "Chuẩn bị sẵn sàng các tài liệu tiền lâm sàng và CMC đạt chất lượng cao nếu muốn tận dụng các cơ chế tương tác và tư vấn sớm trước khi nộp IND."
+ ],
+ "implications_en": [
+  "Monitor the FDA's rolling review model to adopt component-based dossier preparation approaches where applicable.",
+  "Take note of FDA's prioritization criteria for new molecular entities (NMEs) without prior clinical experience when shaping product development strategies.",
+  "Ensure high-quality nonclinical and CMC data packages are ready when utilizing early pre-IND interaction and consultation pathways."
+ ],
+ "source_excerpt": "The FDA Selects Participants for Expedited IND Pilot Program The FDA has announced the selection of Sponsor and Qualified Research Institution (QRI) pairs to participate in the Expedited IND Pilot Program. The selected participants span a diverse range of therapeutic areas and institution types and prioritized Phase 1 first-in-human programs involving new molecular entities without established clinical experience. Sponsor and QRI pairs were selected based on the strength and complementarity of their partnership, the fit of the investigational program with the goals of the pilot, and the demonstrated expertise of the QRI across nonclinical, CMC, and clinical disciplines. Together, these pairs represent an opportunity for FDA to test whether this model of integrated scientific partnership can meaningfully accelerate the path to first-in-human trials in the United States. The following drug sponsors and QRIs have been selected to participate in the pilot: CDER Avacta Therapeutics and Medpace, Inc. HoneyBear Biosciences, Inc. and Parexel International Corporation Edward Via College of Osteopathic Medicine and PPD Development, L.P. Myra EB Systems, Inc. and Allucent, LLC. Slate Bio, Inc. and University of Pittsburgh Medical Center (UPMC) / PharmaDirections Partnership CBER InterAct Therapeutics and University of Texas (UT) Southwestern Medical Center Vyriad, Inc. and Dana-Farber Cancer Institute StrongHolt Therapeutics, LLC. and Franklin Biolabs APstem Therapeutics, Inc. and Kinexum Services LLC. The FDA greatly appreciates the overwhelming interest from all applicants and their focus on initiating first-in-human clinical trials for new investigational products in the U.S. Sponsors not selected for the pilot will not be negatively impacted when pursuing existing regulatory interactions with the FDA, nor does non-selection imply the development programs are of lesser quality. Sponsors who are not selected in the pilot program cohort are encouraged to utilize existing regulatory interactions, such as INTERACT and/or Pre-IND meetings , to ask questions of the FDA as they prepare for IND submission. Thank you to all sponsors and prospective QRIs for your commitment to advancing drug development. The FDA Expedited IND Pilot Program is an initiative under HHS Operation TrialBlazer designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and …"
+}

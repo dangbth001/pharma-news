@@ -1,0 +1,52 @@
+{
+ "background_vi": "FDA đang triển khai Hệ thống Giám sát Biến cố Bất lợi (AEMS) nhằm hợp nhất các hệ thống báo cáo phân tán trước đây trên tất cả các loại sản phẩm được quản lý. Nền tảng thống nhất này nhằm nâng cao chất lượng dữ liệu, tiêu chuẩn hóa quy trình và tăng cường năng lực giám sát an toàn sau khi thuốc được cấp phép.",
+ "background_en": "The FDA is implementing the Adverse Event Monitoring System (AEMS) to consolidate multiple disparate reporting systems currently used across all FDA-regulated product categories. This unified platform aims to enhance data quality, standardize reporting protocols, and strengthen post-market safety surveillance capabilities.",
+ "details_vi": [
+  "Hệ thống AEMS chính thức ra mắt vào ngày 11/03/2026, tiếp quản dữ liệu từ cơ sở dữ liệu FAERS trước đây và mở rộng quy mô quản lý sang cả sản phẩm y tế, vaccine, thiết bị, thuốc lá, thực phẩm, mỹ phẩm và thuốc thú y.",
+  "AEMS tích hợp các quy trình xử lý ca bệnh nâng cao, công cụ AI dùng để biên tập và số hóa, phân tích nâng cao và giám sát toàn diện chéo sản phẩm, đồng thời đóng vai trò là nền tảng tập trung quản lý khiếu nại của người tiêu dùng và báo cáo sai phạm quy định.",
+  "Theo yêu cầu từ Title IX, Section 921 của Luật Sửa đổi FDA năm 2007 (FDAAA) và tuân thủ sửa đổi năm 2016 tại Luật 21st Century Cures Act, FDA định kỳ sàng lọc cơ sở dữ liệu và công bố báo cáo hàng quý về thông tin an toàn mới hoặc tín hiệu rủi ro nghiêm trọng tiềm ẩn.",
+  "Báo cáo hàng quý áp dụng cho các sản phẩm thuốc kê đơn, không kê đơn và sản phẩm sinh học dùng cho người, trong đó liệt kê tên thuốc gốc, thuốc biệt dược, thuốc generic, thuốc biosimilar hoặc interchangeable sinh học kèm theo tín hiệu rủi ro đang được đánh giá.",
+  "Việc một sản phẩm xuất hiện trong báo cáo hàng quý không đồng nghĩa với việc FDA đã kết luận sản phẩm có rủi ro đó hoặc xác định mối quan hệ nhân quả, mà chỉ ghi nhận FDA đã phát hiện tín hiệu an toàn tiềm ẩn và đang tiến hành đánh giá.",
+  "Nếu quá trình đánh giá xác định thuốc có liên quan đến rủi ro, FDA có thể thực hiện các hành động quản lý như yêu cầu thay đổi nhãn sản phẩm, phát triển hoặc sửa đổi Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS), đình chỉ hoặc thu hồi lưu hành, hoặc yêu cầu thu thập thêm dữ liệu.",
+  "Các báo cáo quý trước sẽ tiếp tục hiển thị trên trang web cho đến khi việc đánh giá tín hiệu được hoàn tất và FDA hoặc nhà nộp đơn có hành động xử lý, sau đó báo cáo sẽ được lưu trữ (archived)."
+ ],
+ "details_en": [
+  "The AEMS platform officially launched on March 11, 2026, taking over data from the former FAERS database and expanding scope to manage medical products, vaccines, devices, tobacco, food, cosmetics, and veterinary medicines.",
+  "AEMS integrates advanced case processing workflows, AI-based redaction and digitization tools, enhanced analytics, and comprehensive cross-product surveillance, while serving as a centralized platform for consumer complaints and regulatory misconduct reports.",
+  "In accordance with Title IX, Section 921 of the Food and Drug Administration Amendments Act of 2007 (FDAAA) and subsequent amendments under the 21st Century Cures Act in 2016, the FDA regularly screens the database and publishes quarterly reports on new safety information or potential serious risk signals.",
+  "The quarterly reports apply to human prescription and nonprescription drug and biological products, listing brand names, generic drugs, and biosimilar or interchangeable biological products alongside potential safety signals currently under evaluation.",
+  "The appearance of a product on a quarterly report does not mean the FDA has concluded a causal relationship, but rather indicates that a potential safety signal has been identified and is undergoing evaluation.",
+  "If further evaluation links the drug to the risk, the FDA may require labeling changes, establish or modify a Risk Evaluation and Mitigation Strategy (REMS), suspend or withdraw marketing, or require additional data collection.",
+  "Past quarterly reports remain available on the webpage until signal evaluations are completed and regulatory actions are taken by the FDA or applicant, after which they are archived."
+ ],
+ "affected_vi": "Các công ty dược phẩm có sản phẩm thuốc tân dược, thuốc sinh học, thuốc generic và biosimilar đang lưu hành hoặc đang xin cấp phép tại thị trường Mỹ, cùng với các chuyên gia y tế và bệnh nhân quan tâm đến an toàn thuốc.",
+ "affected_en": "Pharmaceutical companies with chemical drugs, biological products, generics, and biosimilars marketed or under review in the U.S. market, alongside healthcare professionals and patients interested in drug safety.",
+ "timeline": [
+  {
+   "date": "2012-09-10",
+   "event_vi": "Dữ liệu từ AERS được chuyển sang hệ thống FAERS khi FAERS chính thức ra mắt.",
+   "event_en": "Data from AERS was moved to FAERS for the launch of FAERS."
+  },
+  {
+   "date": "2016",
+   "event_vi": "Luật 21st Century Cures Act sửa đổi mục 505(k)(5) của Luật FD&C, điều chỉnh quy định sàng lọc và yêu cầu công bố hướng dẫn, tiêu chí công khai tín hiệu.",
+   "event_en": "The 21st Century Cures Act amended section 505(k)(5) of the FD&C Act regarding screening requirements and public posting criteria."
+  },
+  {
+   "date": "2026-03-11",
+   "event_vi": "Hệ thống AEMS chính thức ra mắt, dữ liệu từ FAERS được chuyển sang nền tảng AEMS mới.",
+   "event_en": "AEMS officially launched, moving data from FAERS to the new AEMS platform."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc cần theo dõi sát các báo cáo tín hiệu an toàn hàng quý mới nhất của FDA trên nền tảng AEMS để kịp thời nắm bắt các vấn đề phát sinh liên quan đến hoạt chất của mình.",
+  "Các nhóm phụ trách Cảnh giác dược (Pharmacovigilance - PV) cần cập nhật quy trình giám sát sau lưu hành để phù hợp với các công cụ thu thập và phân tích dữ liệu tiên tiến mới của FDA.",
+  "Khi có tín hiệu an toàn xuất hiện đối với sản phẩm tương tự trên thị trường Mỹ, đội ngũ đăng ký và PV tại Việt Nam nên chủ động rà soát dữ liệu an toàn nội bộ để chuẩn bị cho các kịch bản cập nhật nhãn (SmPC/PIL) tương ứng theo tham chiếu."
+ ],
+ "implications_en": [
+  "Regulatory affairs and pharmacovigilance teams should closely monitor the FDA's quarterly AEMS safety signal reports to proactively track emerging issues regarding their active ingredients.",
+  "Pharmacovigilance personnel need to update post-market surveillance procedures to align with the FDA's advanced data collection and analytics tools under the new system.",
+  "When a safety signal emerges for a similar product in the U.S. market, local regulatory and PV teams in Vietnam should proactively review internal safety data in preparation for potential reference-based labeling updates."
+ ],
+ "source_excerpt": "FDA Adverse Event Monitoring System (AEMS) FDA is implementing the Adverse Event Monitoring System (AEMS) to consolidate multiple disparate reporting systems currently used across all FDA-regulated product categories, including medical products, vaccines, devices, tobacco, food, cosmetics, and veterinary medicines. This unified platform is designed to enhance data quality and consistency through standardized reporting protocols, streamline reporting processes to reduce administrative burden on both internal FDA staff and external stakeholders, and strengthen safety surveillance capabilities through advanced case processing workflows, AI-based redaction and digitization tools, enhanced analytics, and comprehensive cross-product surveillance. Beyond adverse event reporting, AEMS will serve as a centralized platform for managing consumer complaints, regulatory misconduct reports, and whistleblower submissions across all FDA centers. This comprehensive approach will enable more effective safety monitoring, facilitate trend identification across diverse product categories, and support timely regulatory decision-making to protect public health through improved data integration and analysis capabilities. What information is FDA posting? Why is FDA posting this information? How was the report generated? What information is provided? Quarterly Reports Why is FDA posting a quarterly report outside of the usual timeframe? Archived Quarterly Reports What information is FDA posting? FDA is posting a report of new safety information or potential signals of serious risks that are based wholly or in part on AEMS data in the respective quarter and are being evaluated by the FDA. This report applies to human prescription and nonprescription drug and biological products. The appearance of a drug or biological product on a quarterly report does not mean that FDA has concluded that the drug or biological product has the listed risk or that FDA has identified a causal relationship between the drug or biological product and the listed risk at the time the report is posted. The appearance of drug or biological product on a quarterly report means that FDA has identified a potential safety signal and is evaluating the signal. If after further evaluation the FDA determines that the drug or biological product is associated with the risk, FDA may take a variety of actions, including requiring changes to the product labeling, requiring development or modification of a risk evaluation …"
+}

@@ -1,15 +1,255 @@
 {
- "updated_at": "2026-12-28T01:10:24+00:00",
+ "updated_at": "2026-12-29T01:30:59+00:00",
  "items": [
   {
-   "id": "d82478511925",
+   "id": "74be9feadd51",
    "agency": "DAV",
    "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-27",
-   "title": "Thu hồi 152 số công bố của nhiều thương hiệu mỹ…",
-   "brief": "Thu hồi 152 số công bố mỹ phẩm",
-   "summary": "Cơ quan chức năng tiến hành thu hồi 152 số công bố sản phẩm mỹ phẩm thuộc về nhiều thương hiệu quen thuộc trên thị trường.",
+   "date": "2026-12-28",
+   "title": "Lý do Cục Quản lý Dược thu hồi 152 số tiếp nhận…",
+   "brief": "Thu hồi 152 số công bố mỹ phẩm.",
+   "summary": "Cục Quản lý Dược đã thực hiện thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm của 9 doanh nghiệp, bao gồm các sản phẩm như dầu gội và sữa rửa mặt, do các vi phạm quy định.",
    "importance": 2
+  },
+  {
+   "id": "82b8d96a72ea",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-28",
+   "title": "Triển vọng ngành dược Việt Nam năm 2027",
+   "brief": "Dự báo nhiều thay đổi về quy định trong năm 2027.",
+   "summary": "Ngành dược phẩm Việt Nam dự kiến sẽ trải qua nhiều thay đổi về quy định trong năm 2027, tạo ra cơ hội phát triển mạnh mẽ cho các sản phẩm thuốc sản xuất trong nước.",
+   "importance": 1
+  },
+  {
+   "id": "a3eaa7ca6c77",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-28",
+   "title": "Đảm bảo cung ứng thuốc dịp Tết Nguyên đán 2027",
+   "brief": "Đảm bảo cung ứng thuốc đầy đủ.",
+   "summary": "Cục Quản lý Dược triển khai các biện pháp bảo đảm nguồn cung thuốc, ngăn chặn đầu cơ và tăng giá bất hợp lý trong dịp Tết Nguyên đán 2027.",
+   "importance": 2
+  },
+  {
+   "id": "e7c0345f48ca",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Cảnh báo thu hồi thiết bị y tế: Galt Medical VTI…",
+   "brief": "Lỗi sản xuất do khuôn đúc bị hỏng hoặc không khớp.",
+   "summary": "FDA thông báo thu hồi các sản phẩm VTI Valved Tearaway Introducer của Galt Medical do lỗi sản xuất khiến thiết bị không thể tách rời theo dự kiến, tiềm ẩn rủi ro sức khỏe nghiêm trọng.",
+   "importance": 3
+  },
+  {
+   "id": "f43b04e87f8f",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Cảnh báo cập nhật hướng dẫn sử dụng máy bơm tiêm…",
+   "brief": "Lỗi quy trình phần mềm ảnh hưởng đến thông số truyền dịch.",
+   "summary": "FDA thông báo ICU Medical cập nhật hướng dẫn sử dụng cho máy bơm tiêm truyền Plum Duo và Solo do phát hiện các lỗi phần mềm về sai lệch thông số bệnh nhân và nguy cơ truyền thuốc sớm.",
+   "importance": 3
+  },
+  {
+   "id": "67274703b923",
+   "agency": "FDA",
+   "category": "GMP/Thanh tra",
+   "date": "2026-12-28",
+   "title": "Cập nhật Thư cảnh báo FDA: Jiangsu Hengrui…",
+   "brief": "Đánh giá hành động khắc phục cho Thư cảnh báo ngày 11/07/2024.",
+   "summary": "FDA đã hoàn tất đánh giá các hành động khắc phục của Công ty TNHH Dược phẩm Giang Tisu Hằng Thụy đối với Thư cảnh báo trước đó và ghi nhận các vi phạm đã được giải quyết.",
+   "importance": 2
+  },
+  {
+   "id": "965868c37f5e",
+   "agency": "FDA",
+   "category": "GMP/Thanh tra",
+   "date": "2026-12-28",
+   "title": "Thư cảnh báo CGMP đối với nhà máy Jiangsu Hengrui…",
+   "brief": "Phát hiện vi phạm CGMP tại cơ sở sản xuất tại Lianyungang, Trung Quốc.",
+   "summary": "FDA ban hành Thư cảnh báo đối với nhà máy sản xuất dược phẩm của Jiangsu Hengrui Pharmaceuticals do vi phạm quy định Thực hành sản xuất tốt (CGMP) đối với thuốc thành phẩm.",
+   "importance": 3
+  },
+  {
+   "id": "b00ad1c61d79",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Cảnh báo về các sản phẩm giảm đau và viêm khớp…",
+   "brief": "Nhiều sản phẩm giảm đau và viêm khớp trôi nổi chứa dược chất ẩn độc hại.",
+   "summary": "FDA đưa ra cảnh báo về các sản phẩm hỗ trợ giảm đau và viêm khớp có chứa các dược chất ẩn hoặc hoạt chất chưa được công bố.",
+   "importance": 3
+  },
+  {
+   "id": "c460bcec5b24",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Thông tin an toàn mới và tín hiệu rủi ro từ Hệ…",
+   "brief": "Hợp nhất hệ thống báo cáo biến cố bất lợi thông qua nền tảng AEMS.",
+   "summary": "FDA triển khai Hệ thống Giám sát Biến cố Bất lợi (AEMS) nhằm hợp nhất các hệ thống báo cáo, nâng cao chất lượng dữ liệu và giám sát an toàn đối với các sản phẩm y tế.",
+   "importance": 3
+  },
+  {
+   "id": "0d391f685d0a",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2023)",
+   "brief": "Đánh giá nguy cơ tương tác thuốc và các phản ứng bất lợi mới.",
+   "summary": "Báo cáo tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được xác định từ dữ liệu AEMS trong giai đoạn từ tháng 4 đến tháng 6 năm 2023.",
+   "importance": 2
+  },
+  {
+   "id": "b7c648be16ed",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 1/2024)",
+   "brief": "Xem xét các lỗi nhãn mác giống nhau gây nhầm lẫn thuốc tiêm.",
+   "summary": "FDA công bố danh sách các tín hiệu rủi ro nghiêm trọng mới phát hiện từ hệ thống giám sát AEMS trong quý 1 năm 2024. Thông tin kê đơn và hướng dẫn sử dụng của nhiều thuốc đã được yêu cầu cập nhật.",
+   "importance": 2
+  },
+  {
+   "id": "761d079483af",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2024)",
+   "brief": "Cập nhật cảnh báo quá mẫn và phản ứng phản vệ cho Copaxone.",
+   "summary": "Báo cáo tổng hợp các tín hiệu an toàn mới từ AEMS cho giai đoạn từ tháng 4 đến tháng 6 năm 2024, bao gồm các hành động quản lý đối với phản ứng quá mẫn và vấn đề về thiết bị dùng thuốc.",
+   "importance": 2
+  },
+  {
+   "id": "415b23c2d3af",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 3/2024)",
+   "brief": "Cập nhật cảnh báo tổn thương gan do thuốc đối với Trikafta.",
+   "summary": "FDA công bố các tín hiệu rủi ro mới được phát hiện trong quý 3 năm 2024, dẫn đến việc sửa đổi nhãn mác đối với các thuốc điều trị ung thư, bệnh tự miễn và thuốc tiêm truyền.",
+   "importance": 2
+  },
+  {
+   "id": "213993873ceb",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 4/2024)",
+   "brief": "Cập nhật thông tin về hội chứng Stevens-Johnson đối với Briviact.",
+   "summary": "Báo cáo quý 4 năm 2024 của FDA về các tín hiệu rủi ro mới từ hệ thống AEMS, bao gồm các cập nhật về hội chứng Stevens-Johnson, suy tim và phản ứng quá mẫn đối với một số sản phẩm sinh học.",
+   "importance": 2
+  },
+  {
+   "id": "a926ff16befc",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2022)",
+   "brief": "Cập nhật tương tác thuốc đối với các thuốc ức chế miễn dịch.",
+   "summary": "Tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được FDA xác định từ hệ thống AEMS trong quý 2 năm 2022, bao gồm các tương tác thuốc và tắc nghẽn đường ruột liên quan đến nhóm…",
+   "importance": 2
+  },
+  {
+   "id": "acefcc509c3c",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Thông tin an toàn mới hoặc tín hiệu tiềm năng về…",
+   "brief": "Liệt kê các tín hiệu rủi ro an toàn mới cho nhiều sản phẩm thuốc và sinh phẩm.",
+   "summary": "Báo cáo định kỳ của FDA liệt kê các thông tin an toàn mới hoặc tín hiệu rủi ro nghiêm trọng được xác định từ AEMS trong quý 3 năm 2022.",
+   "importance": 2
+  },
+  {
+   "id": "0b7b7ea52103",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-28",
+   "title": "Thông tin an toàn mới hoặc tín hiệu tiềm năng về…",
+   "brief": "",
+   "summary": "Báo cáo của FDA tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được phát hiện từ AEMS trong quý 4 năm 2020.",
+   "importance": 2
+  },
+  {
+   "id": "b7ccac5a714b",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-28",
+   "title": "Chương trình Phí Người dùng Thuốc theo Chuyên khảo…",
+   "brief": "",
+   "summary": "Văn bản này trình bày chi tiết về Chương trình Phí Người dùng Thuốc theo Chuyên khảo Không kê đơn (OMUFA) được thiết lập theo Đạo luật CARES (Public Law 116-136).",
+   "importance": 2
+  },
+  {
+   "id": "c9a42bf34694",
+   "agency": "FDA",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-28",
+   "title": "Câu hỏi thường gặp: Chuyện gì xảy ra với Giấy phép…",
+   "brief": "Thông báo chấm dứt toàn bộ EUA thiết bị COVID-19 trước đó kể từ ngày 26/12/2026.",
+   "summary": "Tài liệu giải đáp các thắc mắc về việc Giấy phép sử dụng khẩn cấp (EUA) và các sản phẩm y tế đi kèm sẽ ra sao khi tình trạng y tế khẩn cấp chấm dứt.",
+   "importance": 3
+  },
+  {
+   "id": "2c0118b47293",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-28",
+   "title": "Danh mục các tài liệu hướng dẫn về sinh phẩm mới…",
+   "brief": "",
+   "summary": "Trang này liệt kê các tài liệu hướng dẫn gần đây do CBER và các trung tâm phối hợp của FDA ban hành trong năm 2026.",
+   "importance": 2
+  },
+  {
+   "id": "27355efbeaf7",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-28",
+   "title": "FDA ban hành Hướng dẫn chính thức về tăng cường an…",
+   "brief": "",
+   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm bảo vệ người nhận máu khỏi nguy cơ sốt rét lây truyền qua truyền máu (TTM).",
+   "importance": 3
+  },
+  {
+   "id": "988846ea1946",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-28",
+   "title": "Các tài liệu hướng dẫn về sản phẩm dị nguyên",
+   "brief": "Cung cấp danh mục các tài liệu hướng dẫn của FDA đối với các sản phẩm dị nguyên.",
+   "summary": "Trang thông tin của FDA cung cấp danh mục các tài liệu hướng dẫn liên quan đến sản phẩm dị nguyên (Allergenics).",
+   "importance": 2
+  },
+  {
+   "id": "e0d57e84abe9",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-28",
+   "title": "Yêu cầu về Hóa học, Sản xuất và Kiểm soát (CMC)…",
+   "brief": "",
+   "summary": "Văn bản này là dự thảo hướng dẫn từ FDA nhằm cung cấp các khuyến nghị về thông tin hóa học, sản xuất và kiểm soát (CMC) cần được bao gồm trong các hồ sơ Đăng ký thuốc thử nghiệm mới (IND).",
+   "importance": 2
+  },
+  {
+   "id": "acb02173789f",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-27",
+   "title": "Đào tạo về các cuộc họp chính thức theo PDUFA VII…",
+   "brief": "",
+   "summary": "FDA tổ chức chương trình đào tạo trực tuyến nhằm thực hiện cam kết PDUFA VII về việc truyền đạt các phương pháp hay nhất được nêu trong hướng dẫn chính thức đến ngành công nghiệp dược phẩm.",
+   "importance": 2
+  },
+  {
+   "id": "a59b7bb5efa0",
+   "agency": "FDA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-27",
+   "title": "Khuyến nghị giảm thiểu nguy cơ lây truyền sốt rét…",
+   "brief": "Hướng dẫn áp dụng cho việc thu thập máu toàn phần và các thành phần máu.",
+   "summary": "Tài liệu hướng dẫn này cung cấp các khuyến nghị sửa đổi của FDA cho các cơ sở tiếp nhận máu nhằm giảm thiểu nguy cơ lây truyền sốt rét qua đường truyền máu (TTM).",
+   "importance": 3
   },
   {
    "id": "c61f2b54955e",
@@ -360,246 +600,6 @@
    "brief": "Làm rõ trách nhiệm giám sát khi áp dụng các thiết kế thử nghiệm lâm sàng mới.",
    "summary": "FDA đề xuất quy tắc mới nhằm hiện đại hóa và cải tổ khung pháp lý về thử nghiệm lâm sàng sau gần 40 năm, thuộc khuôn khổ sáng kiến Operation TrialBlazer.",
    "importance": 3
-  },
-  {
-   "id": "03c409d796b6",
-   "agency": "Tổng hợp",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "FDA ban hành dự thảo hướng dẫn toàn diện về thử…",
-   "brief": "Phạm vi áp dụng rộng hơn so với phiên bản trước",
-   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành một dự thảo hướng dẫn về thử nghiệm độ ổn định cho dược phẩm và dược chất.",
-   "importance": 3
-  },
-  {
-   "id": "2df9bb5c77f3",
-   "agency": "Tổng hợp",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "ICH ban hành dự thảo hướng dẫn về an toàn phi lâm…",
-   "brief": "",
-   "summary": "Bản tin ghi nhận thông tin tổng hợp về việc ICH phát hành các dự thảo hướng dẫn mới liên quan đến an toàn phi lâm sàng và dung môi tồn dư.",
-   "importance": 3
-  },
-  {
-   "id": "01825bd39c4c",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-17",
-   "title": "Mỹ thu hồi hơn 40.000 lọ thuốc huyết áp do chứa…",
-   "brief": "Hơn 40.000 lọ thuốc huyết áp bị thu hồi",
-   "summary": "Thông tin báo chí về việc hơn 40.000 lọ thuốc huyết áp tại Mỹ bị thu hồi do phát hiện chứa tạp chất có nguy cơ gây ung thư.",
-   "importance": 3
-  },
-  {
-   "id": "73b760311506",
-   "agency": "MHRA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-17",
-   "title": "MHRA thông báo thu hồi/khiếm khuyết thuốc Cấp độ 4…",
-   "brief": "Sản phẩm: Bortezomib STADA 2.5 mg/ml Solution for Injection, số lô: 262068K",
-   "summary": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) thông báo lỗi khiếm khuyết thuốc Cấp độ 4 đối với lô số 262068K của dung dịch tiêm Bortezomib STADA 2.5 mg/ml do có nguy cơ xuất…",
-   "importance": 3
-  },
-  {
-   "id": "76dfc5fbf30b",
-   "agency": "MHRA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "MHRA cập nhật danh sách các cơ quan được Anh Quốc…",
-   "brief": "Cập nhật danh sách các tổ chức đánh giá sự phù hợp được công nhận tại Anh Quốc",
-   "summary": "MHRA cập nhật danh sách các tổ chức hiện được phê duyệt để thực hiện đánh giá sự phù hợp đối với trang thiết bị y tế tại Anh Quốc.",
-   "importance": 2
-  },
-  {
-   "id": "7ef91a4193ab",
-   "agency": "EMA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "Mô tả quy trình nghiệp vụ về hướng dẫn và tư vấn…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành tài liệu quy trình nghiệp vụ BPD/TDA/022 mô tả quy trình tổng thể từ đầu đến cuối đối với việc xây dựng hướng dẫn và tư vấn thuộc phạm vi của Ban…",
-   "importance": 1
-  },
-  {
-   "id": "fe82dac2c05e",
-   "agency": "EMA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-17",
-   "title": "Hướng dẫn Hỏi - Đáp về Thực hành tốt Sản xuất…",
-   "brief": "",
-   "summary": "Tài liệu tập hợp các câu hỏi - đáp do Nhóm công tác Thanh tra GMP/GDP của EMA thống nhất, giải thích chi tiết các yêu cầu của EU GMP Part I liên quan đến Pharmaceutical Quality System, thiết bị và…",
-   "importance": 2
-  },
-  {
-   "id": "9daa5ddaf9d7",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "Hướng dẫn dành cho các cơ sở bán buôn trong việc…",
-   "brief": "",
-   "summary": "Văn bản hướng dẫn này của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) nhằm hỗ trợ các cơ sở bán buôn nhận diện các thuốc dùng cho người và thuốc thú y có nguy cơ bị làm giả khi nhận được chào hàng hoặc…",
-   "importance": 2
-  },
-  {
-   "id": "2ecd823cd90c",
-   "agency": "FDA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-17",
-   "title": "FDA phê duyệt thuốc phối hợp liều cố định mới để…",
-   "brief": "Chỉ định cho người lớn béo phì hoặc thừa cân kèm bệnh lý đi kèm.",
-   "summary": "FDA đã phê duyệt tiêm dưới da Glemway (semaglutide và cagrilintide) để giảm cân và duy trì cân nặng lâu dài ở người lớn bị béo phì hoặc thừa cân kèm theo ít nhất một bệnh lý đồng mắc.",
-   "importance": 3
-  },
-  {
-   "id": "9733e93ad625",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hội thảo kết hợp FDA/Duke-Margolis về lấy mẫu tập…",
-   "brief": "Thời gian diễn ra hội thảo: 09/02/2027.",
-   "summary": "FDA phối hợp với Viện Chính sách Y tế Duke-Margolis tổ chức hội thảo kết hợp vào ngày 09/02/2027 để thảo luận về các cách tiếp cận lấy mẫu tập trung vào bệnh nhân (PCS) trong thử nghiệm lâm sàng.",
-   "importance": 1
-  },
-  {
-   "id": "71d44ed4c573",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "Các ngoại lệ và quy trình thay thế được phê duyệt…",
-   "brief": "Áp dụng cho các cơ sở máu được cấp phép và chưa cấp phép theo 21 CFR 640.120(a).",
-   "summary": "Thông tin về quyền của Giám đốc Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) trong việc cấp ngoại lệ hoặc quy trình thay thế đối với các yêu cầu quy định về máu, thành phần máu hoặc sản phẩm máu…",
-   "importance": 1
-  },
-  {
-   "id": "bec1489928ad",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hướng dẫn nhanh về tài nguyên web của CBER",
-   "brief": "Tổng hợp tài liệu đào tạo trực tuyến về quy định sinh phẩm của CBER.",
-   "summary": "Cung cấp danh mục tổng hợp các tài nguyên trực tuyến của Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA.",
-   "importance": 1
-  },
-  {
-   "id": "395553dab1b2",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hợp tác quốc tế thúc đẩy các ưu tiên của cơ quan…",
-   "brief": "Đẩy mạnh sử dụng AI/ML trong dược cảnh giác phối hợp cùng EMA.",
-   "summary": "CBER tham gia các sáng kiến toàn cầu nhằm hiện đại hóa cơ quan, tăng cường sự linh hoạt trước các phát triển công nghệ đổi mới và nâng cao hiệu quả quản lý.",
-   "importance": 2
-  },
-  {
-   "id": "d9802620d30f",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hợp tác kỹ thuật thông qua các cam kết song phương…",
-   "brief": "Tăng cường sự tin cậy và hợp tác quy định song phương.",
-   "summary": "Chương trình quốc tế của CBER bao gồm hợp tác song phương chiến lược với các cơ quan quản lý khác nhằm tăng cường giám sát toàn cầu, giảm thiểu rủi ro chuỗi cung ứng, thúc đẩy hội tụ quy định và tận…",
-   "importance": 1
-  },
-  {
-   "id": "1e700656a305",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hòa hợp và hội tụ quy định thông qua các cam kết…",
-   "brief": "Hợp tác trong khuôn khổ IPRP giữa các cơ quan quản lý dược phẩm.",
-   "summary": "CBER tham gia các sáng kiến hòa hợp và hội tụ quy định quốc tế nhằm căn chỉnh các yêu cầu kỹ thuật cho việc phát triển và lưu hành dược phẩm.",
-   "importance": 2
-  },
-  {
-   "id": "c7dbe45aa734",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Tổng quan hoạt động quốc tế của Trung tâm Đánh giá…",
-   "brief": "Quản lý hoạt động quốc tế thông qua Văn phòng Giám đốc và Nhóm Quốc tế của CBER.",
-   "summary": "CBER duy trì các hoạt động quốc tế tập trung vào 4 lĩnh vực chức năng cốt lõi: trao đổi thông tin quản lý với đối tác quốc tế, thúc đẩy hòa hợp và hội tụ quy định đa phương, hợp tác kỹ thuật song…",
-   "importance": 1
-  },
-  {
-   "id": "2e21c1b7de68",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "FDA cập nhật trang thông tin các xét nghiệm bệnh…",
-   "brief": "",
-   "summary": "Trang thông tin của CBER thuộc FDA liệt kê các xét nghiệm bệnh truyền nhiễm đang được quản lý, bao gồm các xét nghiệm sàng lọc người hiến tặng đối với HIV, viêm gan B, viêm gan C, Chagas, West Nile…",
-   "importance": 1
-  },
-  {
-   "id": "bb8806d013f5",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Danh mục đầy đủ các xét nghiệm sàng lọc người hiến…",
-   "brief": "",
-   "summary": "FDA cung cấp danh mục chi tiết các xét nghiệm sàng lọc người hiến tặng đối với các tác nhân truyền nhiễm và xét nghiệm chẩn đoán HIV.",
-   "importance": 1
-  },
-  {
-   "id": "8b82a20706be",
-   "agency": "DAV",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-16",
-   "title": "Dự thảo Thông tư hướng dẫn việc quản lý chất lượng…",
-   "brief": "",
-   "summary": "Văn bản là Dự thảo Thông tư hướng dẫn việc quản lý chất lượng thuốc và nguyên liệu làm thuốc tại Việt Nam.",
-   "importance": 2
-  },
-  {
-   "id": "808772b81368",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Hỏi và đáp về thuốc sinh học tương tự (Biosimilar…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã phát hành tài liệu Hỏi và Đáp (Q&A) thể hiện lập trường quản lý đối với các vấn đề cụ thể về thuốc sinh học tương tự.",
-   "importance": 2
-  },
-  {
-   "id": "f593c3a938ca",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-16",
-   "title": "Hội thảo, Cuộc họp và Hội nghị về Sinh phẩm của…",
-   "brief": "Cung cấp tài liệu, phút ghi nhớ, và bài thuyết trình của các hội thảo trước đây.",
-   "summary": "Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA tổng hợp thông tin về các cuộc họp, hội nghị và hội thảo do cơ quan này tài trợ hoặc đồng tài trợ liên quan đến các sản phẩm sinh học nhằm…",
-   "importance": 1
-  },
-  {
-   "id": "4ebe25d7d08e",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Danh mục hướng dẫn về Liệu pháp Tế bào và Gen của…",
-   "brief": "",
-   "summary": "Trang thông tin của FDA cung cấp danh sách tổng hợp các tài liệu hướng dẫn dành cho ngành công nghiệp liên quan đến liệu pháp tế bào và gen.",
-   "importance": 3
-  },
-  {
-   "id": "090555f89a57",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-16",
-   "title": "Đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào…",
-   "brief": "",
-   "summary": "Văn bản này là hướng dẫn chính thức được ban hành bởi Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông qua Trung tâm Đánh giá và Nghiên cứu Sinh phẩm (CBER).",
-   "importance": 3
-  },
-  {
-   "id": "71394119aae3",
-   "agency": "FDA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-16",
-   "title": "FDA tổng hợp các thông báo an toàn và nguồn cung…",
-   "brief": "",
-   "summary": "FDA cập nhật cổng thông tin tổng hợp các thông báo an toàn và tính sẵn có của chế phẩm sinh học trong năm 2026.",
-   "importance": 2
   }
  ]
 }

@@ -1,0 +1,69 @@
+{
+ "background_vi": "FDA định kỳ công bố các báo cáo từ hệ thống giám sát phản ứng có hại (AEMS) nhằm cập nhật các tín hiệu rủi ro nghiêm trọng hoặc thông tin an toàn mới liên quan đến thuốc đã được cấp phép. Báo cáo này tổng hợp kết quả đánh giá cho các tín hiệu được xác định trong giai đoạn từ tháng 1 đến tháng 3 năm 2024. Mục tiêu là đảm bảo thông tin sản phẩm luôn phản ánh dữ liệu an toàn mới nhất để bảo vệ sức khỏe cộng đồng.",
+ "background_en": "The FDA periodically publishes reports from the Adverse Event Monitoring System (AEMS) to update serious risk signals or new safety information concerning approved drug products. This report compiles assessment results for signals identified between January and March 2024. The objective is to ensure product labeling reflects the latest safety data to protect public health.",
+ "details_vi": [
+  "FDA đã tiến hành đánh giá nhiều tín hiệu rủi ro đối với nhiều nhóm thuốc khác nhau trong quý 1 năm 2024, dẫn đến việc cập nhật nhãn thuốc cho hàng loạt sản phẩm.",
+  "Các nhóm thuốc bị ảnh hưởng bao gồm thuốc ức chế CGRP (tăng huyết áp), thuốc chứa doxycycline (rối loạn tâm thần), thuốc nhóm gabapentinoid (hội chứng cai thuốc), và các thuốc đối vận thụ thể GLP-1 (cảm giác bất thường - dysesthesia).",
+  "Đối với các sản phẩm như thuốc tiêm ertapenem và meropenem, FDA đã yêu cầu thay đổi màu sắc bao bì để ngăn chặn lỗi dùng nhầm thuốc do nhãn mác giống nhau.",
+  "Đối với thuốc Humatrope (somatropin), FDA yêu cầu cập nhật hướng dẫn sử dụng và bao bì vào tháng 11 năm 2025 để giảm thiểu lỗi liều dùng liên quan đến sự không tương thích giữa bút tiêm và ống thuốc.",
+  "Nhiều sản phẩm khác như thuốc điều trị xơ nang (nhóm ivacaftor), chất cản quang gốc gadolinium, và thuốc điều trị nội tiết (GnRH agonists) đã bổ sung các cảnh báo về các biến cố nghiêm trọng như rối loạn tâm thần, suy hô hấp cấp và phản ứng da nghiêm trọng.",
+  "Đối với một số tín hiệu như 'xuất huyết' ở thuốc Akeega/Zejula hoặc 'viêm đại tràng' ở thuốc Cotellic, FDA xác định chưa cần hành động quản lý bổ sung tại thời điểm đánh giá.",
+  "FDA đang tiếp tục đánh giá nhu cầu can thiệp đối với các rủi ro như tương tác thuốc của Lybalvi và hội chứng cai thuốc đối với nhóm thuốc ức chế tái hấp thu norepinephrine (NRI)."
+ ],
+ "details_en": [
+  "The FDA conducted assessments of numerous safety signals across various drug classes during Q1 2024, resulting in label updates for a wide range of products.",
+  "Affected classes include CGRP inhibitors (hypertension), doxycycline-containing products (psychiatric disorders), gabapentinoids (withdrawal syndrome), and GLP-1 receptor agonists (dysesthesia).",
+  "For products like ertapenem and meropenem injections, the FDA required color scheme changes to container and carton labels to prevent wrong-drug errors caused by look-alike labeling.",
+  "Regarding Humatrope (somatropin), the FDA required updates to the dosage, administration instructions, and packaging in November 2025 to mitigate dosing errors related to pen and cartridge mismatches.",
+  "Other products, including cystic fibrosis therapies (ivacaftor-based), gadolinium-based contrast agents, and GnRH agonists, added warnings for serious events such as neuropsychiatric events, acute respiratory distress syndrome, and severe cutaneous adverse reactions.",
+  "For signals such as 'hemorrhage' with Akeega/Zejula or 'colitis' with Cotellic, the FDA determined that no regulatory action was necessary based on information available at the time of review.",
+  "The FDA is currently evaluating the need for regulatory action regarding risks such as drug-drug interactions for Lybalvi and withdrawal syndrome associated with norepinephrine reuptake inhibitors (NRIs)."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, các nhà sản xuất thuốc generic liên quan đến các hoạt chất nêu trong danh mục, cơ quan quản lý và các chuyên gia y tế cần rà soát lại tờ hướng dẫn sử dụng sản phẩm của mình.",
+ "affected_en": "Pharmaceutical companies, generic manufacturers of the mentioned active ingredients, regulatory agencies, and healthcare professionals are advised to review their product labeling.",
+ "timeline": [
+  {
+   "date": "2024-03",
+   "event_vi": "Điều chỉnh mã imprint trên thuốc prasugrel để phân biệt dạng bào chế.",
+   "event_en": "Revision of the code imprint on prasugrel to help differentiate dosage forms."
+  },
+  {
+   "date": "2024-05",
+   "event_vi": "Cập nhật nhãn thuốc Mavenclad về rủi ro tổn thương gan.",
+   "event_en": "Mavenclad labeling updated to include information about the risk of liver injury."
+  },
+  {
+   "date": "2024-06",
+   "event_vi": "Cập nhật nhãn thuốc Leqvio về nguy cơ quá mẫn và thuốc S1P modulators về phù hoàng điểm/ung thư da.",
+   "event_en": "Leqvio labeling updated for hypersensitivity; S1P receptor modulators labeling updated for macular edema and skin cancer."
+  },
+  {
+   "date": "2025-03",
+   "event_vi": "Cập nhật nhãn hàng loạt cho các thuốc nhóm CGRP inhibitors, contrast agents và tetracyclines.",
+   "event_en": "Labeling updates for CGRP inhibitors, contrast agents, and tetracyclines regarding various safety risks."
+  },
+  {
+   "date": "2025-11",
+   "event_vi": "Cập nhật hướng dẫn sử dụng và bao bì Humatrope để giảm lỗi liều dùng.",
+   "event_en": "Humatrope labeling and instructions for use updated to minimize wrong dose errors."
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "Cập nhật nhãn thuốc nhóm Kalydeco về các biến cố tâm thần kinh.",
+   "event_en": "Labeling for Kalydeco products updated to include information on neuropsychiatric events."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị đăng ký thuốc tại Việt Nam cần chủ động cập nhật tờ hướng dẫn sử dụng (tờ hướng dẫn sử dụng) cho các thuốc tương ứng theo các cảnh báo an toàn của FDA.",
+  "Cần theo dõi các hướng dẫn mới nhất từ Cục Quản lý Dược về việc cập nhật cảnh báo an toàn cho các sản phẩm đã được cấp số đăng ký tại Việt Nam.",
+  "Đặc biệt chú trọng các thay đổi về bao bì (như màu sắc, mã in) đối với các thuốc generic có nguy cơ gây nhầm lẫn để đảm bảo an toàn người bệnh.",
+  "Rà soát lại danh mục sản phẩm đang lưu hành tại Việt Nam đối với các nhóm thuốc có tín hiệu an toàn mới để chuẩn bị tài liệu phản hồi khi cần thiết."
+ ],
+ "implications_en": [
+  "Marketing Authorization Holders in Vietnam should proactively update their package inserts for the corresponding products in accordance with FDA safety warnings.",
+  "Monitor official guidance from the Drug Administration of Vietnam (DAV) regarding safety labeling updates for products registered in Vietnam.",
+  "Pay special attention to packaging changes (such as color schemes or imprint codes) for generic products at risk of look-alike errors to ensure patient safety.",
+  "Review the existing product portfolio in Vietnam against these new safety signals to prepare necessary documentation for future regulatory inquiries."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the potential signals of serious risks/new safety information listed below may also include the generic version of the drug product(s), if there are generic versions approved for use by the FDA at the time of this publication. Product Name: Trade (Active Ingredient) or Product Class Potential Signal of a Serious Risk / New Safety Information Additional Information (as of June 29, 2026) Akeega (niraparib and abiraterone acetate) Zejula (niraparib) Hemorrhage Updated FDA determined that no action was necessary at the time based on available information. Certain amphetamine aspartate, amphetamine sulfate, dextroamphetamine saccharate and dextroamphetamine sulfate (generic product) Lack of efficacy/effect Updated FDA determined that no action was necessary at the time based on available information. Calcitonin gene-related peptide (CGRP) inhibitors Ajovy (fremanezumab-vfrm) Emgality (galcanezumab-gnlm) Nurtec ODT (rimegepant) Qulipta (atogepant) Ubrelvy (ubrogepant) Vyepti (eptinezumab-jjmr) Updated Zavzpret (zavegepant)* Hypertension Updated The “Warnings and Precautions”, “Adverse Reactions”, “Patient Counseling Information”, and “Patient Information” sections of the labeling were updated in March 2025 to include information about the risk of hypertension. Example: Ajovy labeling *An administrative error resulted in the omission of Zavzpret from the list of product names and was added after the initial quarterly report was posted. Certain ertapenem injection (generic product) Certain meropenem injection (generic product) Wrong drug errors related to look alike labeling The color scheme for ertapenem container labels and carton labeling was revised in June 2024 to help differentiate the products. Cotellic (cobimetinib) Colitis Updated FDA determined that no action was necessary at the time based on available information. Doxycycline containing products Acticlate (doxycycline hyclate) Acticlate Cap (doxycycline hyclate) Atridox (doxycycline hyclate) Doryx (doxycycline hyclate) Lymepak (doxycycline hyclate) Monodox (doxycycline) Oracea (doxycycline) Periostat (doxycycline hyclate) Vibramycin (doxycycline hyclate) Vibramycin (doxycycline calcium) Vibra-tabs (doxycycline hyclate) Psychiatric disorders Updated The “Adverse Reactions” section of the labeling was updated in March 2025 to include information about psychiatric disorders. Example: Acticlate labeling ELEVIDYS (delandistrogene moxeparvovec-rokl) Hypersensitivity …"
+}

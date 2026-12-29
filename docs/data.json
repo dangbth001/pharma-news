@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T01:10:24+00:00",
-  "new_this_run": 15,
-  "total": 545,
+  "updated_at": "2026-12-29T01:30:59+00:00",
+  "new_this_run": 31,
+  "total": 575,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,1168 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "at": "2026-12-29T01:18:29+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "at": "2026-12-29T01:18:29+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "new": 16,
+    "at": "2026-12-29T01:18:29+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "new": 4,
+    "at": "2026-12-29T01:18:29+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "at": "2026-12-29T01:18:29+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "new": 2,
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "federal-register": {
     "ok": true,
     "found": 17,
     "new": 0,
-    "at": "2026-12-28T00:50:00+00:00"
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-28T00:50:01+00:00"
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
-    "found": 11,
+    "found": 9,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "ema-news": {
     "ok": true,
-    "found": 16,
+    "found": 13,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:30+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:31+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:31+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-28T00:50:02+00:00"
+    "at": "2026-12-29T01:18:31+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-28T00:50:05+00:00"
+    "at": "2026-12-29T01:18:34+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-28T00:50:07+00:00"
+    "at": "2026-12-29T01:18:36+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-28T00:50:08+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-28T00:50:08+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-28T00:50:09+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 8,
-    "at": "2026-12-28T00:50:11+00:00"
+    "new": 2,
+    "at": "2026-12-29T01:18:39+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-28T00:50:12+00:00"
+    "at": "2026-12-29T01:18:40+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 3,
-    "at": "2026-12-28T00:50:13+00:00"
+    "new": 0,
+    "at": "2026-12-29T01:18:41+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 15,
-    "detailed": 0,
-    "deep": 9,
+    "done": 27,
+    "detailed": 7,
+    "deep": 20,
     "errors": [],
-    "pending_after": 0,
-    "at": "2026-12-28T01:10:24+00:00"
+    "pending_after": 4,
+    "at": "2026-12-29T01:30:59+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-28T00:50:03+00:00"
+    "at": "2026-12-29T01:18:32+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-28T00:50:03+00:00"
+    "at": "2026-12-29T01:18:32+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-28T00:50:04+00:00"
+    "at": "2026-12-29T01:18:32+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-28T00:50:04+00:00"
+    "at": "2026-12-29T01:18:33+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 15,
-    "at": "2026-12-28T00:50:12+00:00"
+    "new": 9,
+    "at": "2026-12-29T01:18:39+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-28T00:50:09+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-28T00:50:09+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-28T00:50:09+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-28T00:50:10+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-28T00:50:10+00:00"
+    "at": "2026-12-29T01:18:37+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 68,
     "new": 0,
-    "at": "2026-12-28T00:50:11+00:00"
+    "at": "2026-12-29T01:18:38+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "fa0df6cb2bd5",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclpEYVg1dzAzTld4VnZVRkl3NkJCUVRzcWRESnVpR0JrV2xaZUFqQXVUbktOdXM1XzNtSGpNWVAtbUNGWXZoMlVIR3ZSQTZnN2Z6cVZuMl9BYlRNNzI3V19KV0JxRG11cnB4aXJXQ0QyZzU4OHZMbUdmTG55VjVKcGl5cnN3M0xRRDdRc1BaU1JTSG9CYU1QZC13TjgyUDZJVUc0bmFXS0t0VXlh?oc=5",
+   "title": "Siết quản lý thị trường dược, mỹ phẩm, thu hồi gần 9.500 phiếu công bố vi phạm",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://baodautu.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cục Quản lý Dược thu hồi gần 9.500 phiếu công bố mỹ phẩm vi phạm",
+   "title_en": "DAV revokes nearly 9,500 cosmetic product notification certificates due to violations",
+   "summary_vi": "Cục Quản lý Dược (DAV) đã siết chặt quản lý thị trường dược và mỹ phẩm trong năm 2026, dẫn đến việc thu hồi gần 9.500 phiếu công bố mỹ phẩm do các vi phạm quy định.",
+   "summary_en": "The Drug Administration of Vietnam (DAV) tightened oversight of the pharmaceutical and cosmetic market in 2026, resulting in the revocation of nearly 9,500 cosmetic product notification certificates due to regulatory violations.",
+   "key_points_vi": [
+    "Thu hồi gần 9.500 phiếu công bố mỹ phẩm vi phạm.",
+    "Nằm trong nỗ lực tăng cường quản lý thị trường dược phẩm và mỹ phẩm của DAV."
+   ],
+   "key_points_en": [
+    "Nearly 9,500 cosmetic notification certificates revoked.",
+    "Part of DAV's efforts to strengthen pharmaceutical and cosmetic market oversight."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
+  },
+  {
+   "id": "74be9feadd51",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnptNmlZUmV6aC03RFpKNm9TRlJpbmZOOTBRMTNIVktNdm44VnZQYlBHRWFvME93WWNOdll5ZXpQYkgzNklJUkttUG91ZG9YaTJ5LUYwT0xPYmxYS0o0RGQzNnB5aXBkTFUwVmppcGtNVXdILVNkN2JTN2Q3WEpVcWJtR3VFNm9UcTNYd3QyajR0c0RjU25r?oc=5",
+   "title": "Lý do Cục Quản lý Dược thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://www.vietnam.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Lý do Cục Quản lý Dược thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm",
+   "title_en": "Reasons for DAV's revocation of 152 cosmetic product notification numbers",
+   "summary_vi": "Cục Quản lý Dược đã thực hiện thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm của 9 doanh nghiệp, bao gồm các sản phẩm như dầu gội và sữa rửa mặt, do các vi phạm quy định.",
+   "summary_en": "The Drug Administration of Vietnam has revoked 152 cosmetic product notification numbers from 9 companies, affecting products such as shampoos and facial cleansers, due to regulatory non-compliance.",
+   "key_points_vi": [
+    "Thu hồi 152 số công bố mỹ phẩm.",
+    "Liên quan đến 9 doanh nghiệp.",
+    "Danh mục thu hồi gồm nhiều loại dầu gội, sữa rửa mặt."
+   ],
+   "key_points_en": [
+    "152 cosmetic notification numbers revoked.",
+    "Involves 9 companies.",
+    "Affected products include various shampoos and facial cleansers."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "74be9feadd51",
+   "is_primary": true
+  },
+  {
+   "id": "247f27396ebe",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmZ5Y3pQY0NpTHVkYm8tZTVqYjlCWTMzRTJocXNFR2Zjbnd1ek1sLTZ3ZWtFVjVyb01XRy1landSVmQ1dW5BZHdOZmVnR2puR2FPVnNKOWxoOXQyVF9SMnFMeEFKVjRnU3RJdm1pM181RFk3ek0tMllPV0V0RmtRbkQxZ2swTFo0bWlDM282RG9YeTc0NWwxM3VoTE9wMS0tUVIwODNR?oc=5",
+   "title": "Thu hồi hơn 9.400 phiếu công bố mỹ phẩm vi phạm trong năm 2026",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://tuoitre.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
+  },
+  {
+   "id": "adfc0b75065e",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVZIOVpVQ1N6a2lRN0IyZDZqcnFPWlY3RGFGYnFIX2FzSXFNNTdvUnRUZWhhX2wzS3V6YnRFYi1TV0J4Y2dibWVzeWJrcnpma3NhS01Gd2FDT052M050a3gxWnl5LUcwa240dVh4Slp0bzZqU0lfazBqTXJJV3o0Rkxqa2dJYWlHWGJqLUQ3NERvamFibU40Vno2dnUzazVxV3F6N2YzZ2ROWkRZUDFnaQ?oc=5",
+   "title": "152 mỹ phẩm bị thu hồi số công bố: Vì sao doanh nghiệp tự xin rút?",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://thethaovanhoa.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
+  },
+  {
+   "id": "82b8d96a72ea",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2JiMkd1bkoxc2R0ckM2MHJJOHZnc1NJNThDaEFTRGtSaVRRdkRzLURPN255SVhtZ3Etb1ptQTk2dEhBY29oMzRzZWtTSmJSdXkyWktYUGxNelZYb1M3MUNtRUNHLWJLTUtvX1dMMUo3YXFZYVc0SzQ0SnJpRDFPOGREX2hkQ0Y1cVdHX0dOejh4NEpjWEQybHMxX01qOVBSSU9xYVdRTjNqcTY4a3h6Qg?oc=5",
+   "title": "Ngành dược năm 2027: Hàng loạt thay đổi, thuốc nội đứng trước cơ hội bứt phá",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://viettimes.vn",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Triển vọng ngành dược Việt Nam năm 2027",
+   "title_en": "Outlook for the Vietnamese pharmaceutical industry in 2027",
+   "summary_vi": "Ngành dược phẩm Việt Nam dự kiến sẽ trải qua nhiều thay đổi về quy định trong năm 2027, tạo ra cơ hội phát triển mạnh mẽ cho các sản phẩm thuốc sản xuất trong nước.",
+   "summary_en": "The Vietnamese pharmaceutical industry is expected to undergo numerous regulatory changes in 2027, creating significant growth opportunities for domestically produced pharmaceuticals.",
+   "key_points_vi": [
+    "Dự báo nhiều thay đổi về quy định trong năm 2027.",
+    "Cơ hội bứt phá cho thuốc nội địa."
+   ],
+   "key_points_en": [
+    "Anticipated regulatory changes in 2027.",
+    "Growth opportunities for domestic pharmaceuticals."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "82b8d96a72ea",
+   "is_primary": true
+  },
+  {
+   "id": "a3eaa7ca6c77",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQelRQREtpRWROd3o5TTlXNnFlVVJQNjlQcDVNbG5ZSUVVVW5EbGpNdzFfWjFEXzFqTWtkOTRvb01BUXlqS3NqZE1LRENHc1h6X2ZyUHdYb3FGY3NTZDNaaDh3elFkSXVxb1Z3N1VOcTJ0T0QwdmxzVE0zZExzWnF1YlJ5RjdaNEpoVzg3UmtnQjg3aUFGVm5UbnIwTEVjNGJvcnlYSEEtSEVubEpCVElvMXN2aGZzTkl0VFlhRUt3c1N5UkdrajBWajRUMWY?oc=5",
+   "title": "Bảo đảm nguồn cung thuốc, ngăn chặn đầu cơ, tăng giá bất hợp lý dịp Tết Nguyên đán 2027",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://thuonghieucongluan.com.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đảm bảo cung ứng thuốc dịp Tết Nguyên đán 2027",
+   "title_en": "Ensuring drug supply for the 2027 Lunar New Year",
+   "summary_vi": "Cục Quản lý Dược triển khai các biện pháp bảo đảm nguồn cung thuốc, ngăn chặn đầu cơ và tăng giá bất hợp lý trong dịp Tết Nguyên đán 2027.",
+   "summary_en": "The Drug Administration of Vietnam is implementing measures to ensure pharmaceutical supply, prevent hoarding, and control unreasonable price hikes during the 2027 Lunar New Year period.",
+   "key_points_vi": [
+    "Đảm bảo cung ứng thuốc đầy đủ.",
+    "Ngăn chặn đầu cơ và bình ổn giá thuốc dịp Tết."
+   ],
+   "key_points_en": [
+    "Ensure adequate drug supply.",
+    "Prevent hoarding and stabilize drug prices during the holiday."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a3eaa7ca6c77",
+   "is_primary": true
+  },
+  {
+   "id": "e396df5de63a",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWFhTlV1LTNFNzk4Y1RodGlNZ0dGNHJ4UGdTWDZUYXNnX2V6VnhzTHBMRzdqWV84dDQ3cWFLVDFfUmtpNDZRTjZ4d1VRMVdyV3VTSURHYUMtTWd4TnFsRU40c1dBaC1rUDU0Snp1ZWZoOGtmLXRWQVl0T0paZU9UTE91Mi1hNTMxaFhiUDV4VHl3YzZIT0UtbXRTMDNGeFc1N0taQUl0M1dxNXc5X3NlSDlsOEp4UnJ4aU5z?oc=5",
+   "title": "Thu hồi số công bố 152 mỹ phẩm, nhiều loại dầu gội, sữa rửa mặt trong danh sách",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://cafebiz.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
+  },
+  {
+   "id": "29ca5c7b768a",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-29T01:18:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjdnWlhyOFI4LUtYY3l5dU1rdlVIVmVRM0tJVDRnQkZLbmI1TmpJU29NZjhDdm5uM2RfVUdkRXFYbm1ZYUxTQTR4RHdxV1JBTFpLUXV3dnlzYlZGcG0yNmhXYTdkVVNPZXFXdEFnTkREV1Z3MjI4XzJCOXFmMmt5bnA5LU5lb0hpTXJjTnBUSXZwclM5c1pwX0VEUlVFX283YTZWZDV4NmRobzQ?oc=5",
+   "title": "Cục Quản lý Dược thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+   "published": "2026-12-28",
+   "excerpt": "Nguồn: https://kienthuc.net.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": false,
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
+  },
+  {
+   "id": "e7c0345f48ca",
+   "source_id": "fda-medwatch",
+   "agency": "FDA",
+   "source_name": "FDA MedWatch Safety Alerts",
+   "first_seen": "2026-12-29T01:18:30+00:00",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+   "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+   "published": "2026-12-28",
+   "excerpt": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo thu hồi thiết bị y tế: Galt Medical VTI Valved Tearaway Introducer",
+   "title_en": "Medical device recall: Galt Medical VTI Valved Tearaway Introducer",
+   "summary_vi": "FDA thông báo thu hồi các sản phẩm VTI Valved Tearaway Introducer của Galt Medical do lỗi sản xuất khiến thiết bị không thể tách rời theo dự kiến, tiềm ẩn rủi ro sức khỏe nghiêm trọng.",
+   "summary_en": "The FDA has announced a recall of Galt Medical's VTI Valved Tearaway Introducers due to a manufacturing defect that prevents the device from splitting as intended, posing serious potential health risks.",
+   "key_points_vi": [
+    "Lỗi sản xuất do khuôn đúc bị hỏng hoặc không khớp.",
+    "Thiết bị không tách được khi sử dụng, nguy cơ gây xuất huyết, tắc mạch.",
+    "Yêu cầu cách ly và trả lại sản phẩm bị ảnh hưởng."
+   ],
+   "key_points_en": [
+    "Manufacturing defect due to mismatched or damaged tooling.",
+    "Device fails to split, posing risks of hemorrhage and embolism.",
+    "Quarantine and return affected products."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "e7c0345f48ca",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "f43b04e87f8f",
+   "source_id": "fda-medwatch",
+   "agency": "FDA",
+   "source_name": "FDA MedWatch Safety Alerts",
+   "first_seen": "2026-12-29T01:18:30+00:00",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+   "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+   "published": "2026-12-28",
+   "excerpt": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo cập nhật hướng dẫn sử dụng máy bơm tiêm truyền Plum Duo và Solo",
+   "title_en": "Safety update: Instructions for Plum Duo and Solo Precision IV Pumps",
+   "summary_vi": "FDA thông báo ICU Medical cập nhật hướng dẫn sử dụng cho máy bơm tiêm truyền Plum Duo và Solo do phát hiện các lỗi phần mềm về sai lệch thông số bệnh nhân và nguy cơ truyền thuốc sớm.",
+   "summary_en": "The FDA reports that ICU Medical is updating use instructions for Plum Duo and Solo Precision IV Pumps due to identified software workflow issues regarding patient parameter discrepancies and potential premature medication delivery.",
+   "key_points_vi": [
+    "Lỗi quy trình phần mềm ảnh hưởng đến thông số truyền dịch.",
+    "Nguy cơ truyền sai liều lượng dựa trên cân nặng hoặc BSA.",
+    "Cần cập nhật hướng dẫn cho người vận hành ngay lập tức."
+   ],
+   "key_points_en": [
+    "Software workflow issues affecting infusion parameters.",
+    "Risk of over/under delivery based on weight or BSA.",
+    "Immediate update to user instructions required."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "f43b04e87f8f",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "67274703b923",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+   "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
+   "published": "2026-12-28",
+   "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cập nhật Thư cảnh báo FDA: Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+   "title_en": "FDA Warning Letter Update: Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+   "summary_vi": "FDA đã hoàn tất đánh giá các hành động khắc phục của Công ty TNHH Dược phẩm Giang Tisu Hằng Thụy đối với Thư cảnh báo trước đó và ghi nhận các vi phạm đã được giải quyết. Cơ quan sẽ tiếp tục theo dõi tình trạng tuân thủ thông qua các đợt thanh tra trong tương lai.",
+   "summary_en": "The FDA completed an evaluation of corrective actions by Jiangsu Hengrui Pharmaceuticals Co., Ltd. in response to a previous Warning Letter and noted that violations appear to be addressed. Future inspections will continue to monitor compliance.",
+   "key_points_vi": [
+    "Đánh giá hành động khắc phục cho Thư cảnh báo ngày 11/07/2024.",
+    "Các vi phạm đã được giải quyết theo đánh giá của FDA."
+   ],
+   "key_points_en": [
+    "Evaluation of corrective actions for the July 11, 2024 Warning Letter.",
+    "Violations appear to be addressed based on FDA evaluation."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "67274703b923",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "965868c37f5e",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+   "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
+   "published": "2026-12-28",
+   "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thư cảnh báo CGMP đối với nhà máy Jiangsu Hengrui Pharmaceuticals",
+   "title_en": "CGMP Warning Letter for Jiangsu Hengrui Pharmaceuticals Facility",
+   "summary_vi": "FDA ban hành Thư cảnh báo đối với nhà máy sản xuất dược phẩm của Jiangsu Hengrui Pharmaceuticals do vi phạm quy định Thực hành sản xuất tốt (CGMP) đối với thuốc thành phẩm. Cơ quan phát hiện các khiếm khuyết nghiêm trọng trong hệ thống đảm bảo chất lượng và tính toàn vẹn dữ liệu.",
+   "summary_en": "The FDA issued a Warning Letter to Jiangsu Hengrui Pharmaceuticals' manufacturing facility for significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals. Serious quality assurance and data integrity deficiencies were identified.",
+   "key_points_vi": [
+    "Phát hiện vi phạm CGMP tại cơ sở sản xuất tại Lianyungang, Trung Quốc.",
+    "Đơn vị kiểm soát chất lượng không thực hiện đầy đủ trách nhiệm giám sát và đảm bảo tính toàn vẹn dữ liệu.",
+    "Hồ sơ sản xuất bị vứt bỏ không đúng quy định và nhân sự quản lý tự ý truy cập hồ sơ trắng."
+   ],
+   "key_points_en": [
+    "CGMP violations observed at the manufacturing facility in Lianyungang, China.",
+    "Quality control unit failed to exercise oversight and ensure data integrity.",
+    "Discarded production records and unrestricted access to blank records by management."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "965868c37f5e",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "b00ad1c61d79",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients",
+   "title": "Pain and Arthritis Products Containing Hidden Ingredients",
+   "published": "2026-12-28",
+   "excerpt": "Learn about the warnings for pain and arthritis products that contain hidden drugs and other hidden ingredients.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo về các sản phẩm giảm đau và viêm khớp chứa thành phần ẩn",
+   "title_en": "Warning on Pain and Arthritis Products Containing Hidden Ingredients",
+   "summary_vi": "FDA đưa ra cảnh báo về các sản phẩm hỗ trợ giảm đau và viêm khớp có chứa các dược chất ẩn hoặc hoạt chất chưa được công bố. Các sản phẩm này thường được quảng cáo sai sự thật là thực phẩm bổ sung hoặc thảo dược tự nhiên, gây rủi ro sức khỏe nghiêm trọng cho người tiêu dùng.",
+   "summary_en": "The FDA warns consumers about pain and arthritis products contaminated with dangerous hidden drug ingredients. These products are often falsely advertised as dietary supplements or natural treatments, posing serious health risks.",
+   "key_points_vi": [
+    "Nhiều sản phẩm giảm đau và viêm khớp trôi nổi chứa dược chất ẩn độc hại.",
+    "Được quảng cáo dưới dạng thực phẩm bổ sung hoặc thảo dược tự nhiên.",
+    "Cảnh báo liên tục được cập nhật cho các sản phẩm vi phạm trên thị trường."
+   ],
+   "key_points_en": [
+    "Multiple pain and arthritis products found to contain hidden toxic drug ingredients.",
+    "Falsely marketed as dietary supplements or natural herbs.",
+    "Ongoing updates issued for contaminated products in the market."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "b00ad1c61d79",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "c460bcec5b24",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+   "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "Discover potential signals of serious risks and new safety information identified by the FDA's Adverse Event Monitoring System (AEMS). Learn how the FDA monitors and evaluates drugs for safety concerns, providing important updates on adverse events to protect public health.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông tin an toàn mới và tín hiệu rủi ro từ Hệ thống Giám sát Biến cố Bất lợi của FDA (AEMS)",
+   "title_en": "New Safety Information and Risk Signals Identified from FDA Adverse Event Monitoring System (AEMS)",
+   "summary_vi": "FDA triển khai Hệ thống Giám sát Biến cố Bất lợi (AEMS) nhằm hợp nhất các hệ thống báo cáo, nâng cao chất lượng dữ liệu và giám sát an toàn đối với các sản phẩm y tế. Cơ quan công bố báo cáo hàng quý về thông tin an toàn mới hoặc tín hiệu rủi ro nghiêm trọng đang được đánh giá.",
+   "summary_en": "The FDA is implementing the Adverse Event Monitoring System (AEMS) as a unified platform to enhance safety surveillance across regulated products. Quarterly reports are published detailing new safety information and potential serious risk signals under evaluation.",
+   "key_points_vi": [
+    "Hợp nhất hệ thống báo cáo biến cố bất lợi thông qua nền tảng AEMS.",
+    "Đánh giá và công bố định kỳ hàng quý các tín hiệu rủi ro an toàn mới đối với thuốc.",
+    "Việc xuất hiện tín hiệu không đồng nghĩa với việc xác định quan hệ nhân quả ngay lập tức."
+   ],
+   "key_points_en": [
+    "Consolidation of adverse event reporting through the AEMS unified platform.",
+    "Periodic quarterly publication of new drug safety signals and potential risks.",
+    "Listing of a signal does not immediately establish a definitive causal relationship."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "c460bcec5b24",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "0d391f685d0a",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2023)",
+   "title_en": "AEMS Drug Safety Signal Report (April - June 2023)",
+   "summary_vi": "Báo cáo tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được xác định từ dữ liệu AEMS trong giai đoạn từ tháng 4 đến tháng 6 năm 2023. Nhiều nhãn thuốc kê đơn đã được cập nhật nội dung cảnh báo và thận trọng.",
+   "summary_en": "This report summarizes potential signals of serious risks and new safety information identified from AEMS data between April and June 2023. Labeling updates for various prescription drugs were implemented as a result.",
+   "key_points_vi": [
+    "Cập nhật thông tin an toàn cho các hoạt chất như acetylcysteine, aromatase inhibitors, và bisphosphonates.",
+    "Đánh giá nguy cơ tương tác thuốc và các phản ứng bất lợi mới."
+   ],
+   "key_points_en": [
+    "Safety information updated for active ingredients such as acetylcysteine, aromatase inhibitors, and bisphosphonates.",
+    "Evaluation of drug-drug interactions and new adverse reactions."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "0d391f685d0a",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "b7c648be16ed",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 1/2024)",
+   "title_en": "AEMS Drug Safety Signal Report (January - March 2024)",
+   "summary_vi": "FDA công bố danh sách các tín hiệu rủi ro nghiêm trọng mới phát hiện từ hệ thống giám sát AEMS trong quý 1 năm 2024. Thông tin kê đơn và hướng dẫn sử dụng của nhiều thuốc đã được yêu cầu cập nhật.",
+   "summary_en": "The FDA published a list of new serious risk signals identified from the AEMS monitoring system during the first quarter of 2024, leading to labeling updates for multiple products.",
+   "key_points_vi": [
+    "Cập nhật nhãn đối với các nhóm thuốc như CGRP inhibitors, doxycycline, và gabapentinoids.",
+    "Xem xét các lỗi nhãn mác giống nhau gây nhầm lẫn thuốc tiêm."
+   ],
+   "key_points_en": [
+    "Labeling updates for drug classes including CGRP inhibitors, doxycycline, and gabapentinoids.",
+    "Review of look-alike container labels causing medication errors."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "b7c648be16ed",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "761d079483af",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2024)",
+   "title_en": "AEMS Drug Safety Signal Report (April - June 2024)",
+   "summary_vi": "Báo cáo tổng hợp các tín hiệu an toàn mới từ AEMS cho giai đoạn từ tháng 4 đến tháng 6 năm 2024, bao gồm các hành động quản lý đối với phản ứng quá mẫn và vấn đề về thiết bị dùng thuốc.",
+   "summary_en": "The report compiles new safety signals from AEMS for the second quarter of 2024, detailing regulatory actions and labeling revisions regarding hypersensitivity and device-related issues.",
+   "key_points_vi": [
+    "Cập nhật cảnh báo quá mẫn và phản ứng phản vệ cho Copaxone.",
+    "Đánh giá các vấn đề vật lý hoặc nhãn mác gây nhầm lẫn trên thiết bị tiêm và đường truyền."
+   ],
+   "key_points_en": [
+    "Updated hypersensitivity and anaphylaxis warnings for Copaxone.",
+    "Evaluation of device-related issues and look-alike container labels."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "761d079483af",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "415b23c2d3af",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 3/2024)",
+   "title_en": "AEMS Drug Safety Signal Report (July - September 2024)",
+   "summary_vi": "FDA công bố các tín hiệu rủi ro mới được phát hiện trong quý 3 năm 2024, dẫn đến việc sửa đổi nhãn mác đối với các thuốc điều trị ung thư, bệnh tự miễn và thuốc tiêm truyền.",
+   "summary_en": "The FDA released new safety signals identified in the third quarter of 2024, resulting in labeling modifications for oncology drugs, autoimmune treatments, and injectable products.",
+   "key_points_vi": [
+    "Cập nhật cảnh báo tổn thương gan do thuốc đối với Trikafta.",
+    "Sửa đổi nhãn mác cho các dung dịch tiêm truyền nhằm tránh nhầm lẫn."
+   ],
+   "key_points_en": [
+    "Updated drug-induced liver injury warnings for Trikafta.",
+    "Labeling revisions for injectable solutions to prevent medication errors."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "415b23c2d3af",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "213993873ceb",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+   "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 4/2024)",
+   "title_en": "AEMS Drug Safety Signal Report (October - December 2024)",
+   "summary_vi": "Báo cáo quý 4 năm 2024 của FDA về các tín hiệu rủi ro mới từ hệ thống AEMS, bao gồm các cập nhật về hội chứng Stevens-Johnson, suy tim và phản ứng quá mẫn đối với một số sản phẩm sinh học.",
+   "summary_en": "FDA's Q4 2024 report on new risk signals from AEMS, covering updates on Stevens-Johnson syndrome, cardiac failure, and hypersensitivity reactions for specific biological products.",
+   "key_points_vi": [
+    "Cập nhật thông tin về hội chứng Stevens-Johnson đối với Briviact.",
+    "Đánh giá rủi ro suy tim liên quan đến thuốc kháng ung thư đích."
+   ],
+   "key_points_en": [
+    "Updated information regarding Stevens-Johnson syndrome for Briviact.",
+    "Evaluation of cardiac failure risks associated with targeted oncology therapies."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "213993873ceb",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "a926ff16befc",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Báo cáo tín hiệu an toàn thuốc từ AEMS (Quý 2/2022)",
+   "title_en": "AEMS Drug Safety Signal Report (April - June 2022)",
+   "summary_vi": "Tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được FDA xác định từ hệ thống AEMS trong quý 2 năm 2022, bao gồm các tương tác thuốc và tắc nghẽn đường ruột liên quan đến nhóm thuốc GLP-1 receptor agonists.",
+   "summary_en": "Compilation of serious risk signals and new safety information identified by the FDA from AEMS during the second quarter of 2022, including drug interactions and intestinal obstruction risks for GLP-1 receptor agonists.",
+   "key_points_vi": [
+    "Cập nhật thông tin tắc nghẽn đường ruột (ileus) cho nhóm thuốc GLP-1 receptor agonists.",
+    "Cập nhật tương tác thuốc đối với các thuốc ức chế miễn dịch."
+   ],
+   "key_points_en": [
+    "Updated intestinal obstruction (ileus) risks for GLP-1 receptor agonists.",
+    "Updated drug interaction warnings for immunosuppressants."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a926ff16befc",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "acefcc509c3c",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông tin an toàn mới hoặc tín hiệu tiềm năng về rủi ro nghiêm trọng từ Hệ thống giám sát sự cố bất lợi của FDA (Tháng 7 - Tháng 9/2022)",
+   "title_en": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "summary_vi": "Báo cáo định kỳ của FDA liệt kê các thông tin an toàn mới hoặc tín hiệu rủi ro nghiêm trọng được xác định từ AEMS trong quý 3 năm 2022. Tài liệu ghi nhận các cập nhật nhãn thuốc, thông báo rút lại lô sản phẩm hoặc hành động quản lý đối với nhiều hoạt chất và sản phẩm khác nhau.",
+   "summary_en": "FDA's quarterly report lists new safety information or potential serious risk signals identified from AEMS in Q3 2022. The document records labeling updates, voluntary lot withdrawals, or regulatory actions for various active ingredients and products.",
+   "key_points_vi": [
+    "Liệt kê các tín hiệu rủi ro an toàn mới cho nhiều sản phẩm thuốc và sinh phẩm.",
+    "Bao gồm các cập nhật về nhãn thuốc, hướng dẫn sử dụng hoặc cảnh báo liên quan đến phản ứng quá mẫn, tương tác thuốc, hạ đường huyết và các vấn đề khác.",
+    "Cung cấp thông tin chi tiết về các hành động tự nguyện thu hồi lô sản phẩm đối với chiết xuất gây dị ứng."
+   ],
+   "key_points_en": [
+    "Lists new safety risk signals for various drug and biological products.",
+    "Includes updates to labeling, medication guides, or warnings regarding hypersensitivity, drug interactions, hypoglycemia, and other issues.",
+    "Provides details on voluntary lot withdrawal actions for allergenic extracts."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "acefcc509c3c",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "0b7b7ea52103",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+   "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-28",
+   "excerpt": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông tin an toàn mới hoặc tín hiệu tiềm năng về rủi ro nghiêm trọng từ Hệ thống giám sát sự cố bất lợi của FDA (Tháng 10 - Tháng 12/2020)",
+   "title_en": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+   "summary_vi": "Báo cáo của FDA tổng hợp các tín hiệu rủi ro nghiêm trọng và thông tin an toàn mới được phát hiện từ AEMS trong quý 4 năm 2020. Nhiều sản phẩm được cập nhật phần nhãn liên quan đến các phản ứng dị ứng, tổn thương gan, phản ứng mẫn cảm ánh sáng và lỗi bảo quản.",
+   "summary_en": "FDA's report compiles potential serious risk signals and new safety information identified from AEMS in Q4 2020. Numerous products received label updates regarding allergic reactions, hepatic failure, photosensitivity reactions, and storage errors.",
+   "key_points_vi": [
+    "Cập nhật thông tin an toàn cho nhiều hoạt chất như acetaminophen, metronidazole, fluorouracil.",
+    "Bổ sung cảnh báo về hội chứng Stevens-Johnson, suy gan cấp ở bệnh nhân mắc hội chứng Cockayne, và các phản ứng quá mẫn.",
+    "Cung cấp thông tin về các lỗi bảo quản sản phẩm và biện pháp giảm thiểu phơi nhiễm ngoài ý muốn."
+   ],
+   "key_points_en": [
+    "Updates safety information for various active ingredients such as acetaminophen, metronidazole, fluorouracil.",
+    "Adds warnings regarding Stevens-Johnson syndrome, acute liver failure in patients with Cockayne syndrome, and hypersensitivity reactions.",
+    "Provides information on product storage errors and mitigation measures for unintended exposures."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "0b7b7ea52103",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "b7ccac5a714b",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
+   "title": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
+   "published": "2026-12-28",
+   "excerpt": "A user fee program for nonprescription (over-the-counter or OTC) monograph drugs would be a potential funding mechanism to supplement congressional non user-fee appropriations.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Chương trình Phí Người dùng Thuốc theo Chuyên khảo Không kê đơn (OMUFA)",
+   "title_en": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
+   "summary_vi": "Văn bản này trình bày chi tiết về Chương trình Phí Người dùng Thuốc theo Chuyên khảo Không kê đơn (OMUFA) được thiết lập theo Đạo luật CARES (Public Law 116-136). Mục đích của OMUFA là cung cấp cơ chế tài trợ bổ sung cho các hoạt động quản lý nhà nước của FDA đối với các loại thuốc không kê đơn (OTC) theo chuyên khảo. Chương trình quy định các mức phí cơ sở vật chất (facility fees) và phí yêu cầu đặt hàng chuyên khảo (OMOR fees) cho năm tài chính 2026 và 2027. Văn bản cũng cập nhật các phương thức thanh toán điện tử bắt buộc và cung cấp danh sách cơ sở đã nộp phí hoặc còn nợ phí. OMUFA được mô hình hóa theo PDUFA và yêu cầu tái ủy quyền định kỳ mỗi 5 năm.",
+   "summary_en": "This document details the Over-The-Counter Monograph Drug User Fee Program (OMUFA) established under the CARES Act (Public Law 116-136). The purpose of OMUFA is to provide a supplementary funding mechanism for FDA's regulatory activities regarding over-the-counter (OTC) monograph drugs. It outlines the facility fee rates and OTC monograph order request (OMOR) fee rates for fiscal years 2026 and 2027. The document also updates mandatory electronic payment methods and provides lists of paid and arrears facilities. OMUFA is modeled after PDUFA and requires reauthorization every 5 years.",
+   "key_points_vi": [
+    "Đạo luật CARES (Public Law 116-136) bổ sung mục 505G và 744M vào Đạo luật FD&C, chính thức thiết lập chương trình OMUFA.",
+    "Chương trình thu phí người dùng từ ngành công nghiệp để hỗ trợ các hoạt động quản lý thuốc OTC theo chuyên khảo của FDA.",
+    "Mức phí cơ sở sản xuất thuốc theo chuyên khảo (MDF) là $19,188 cho FY 2026 và tăng lên $47,891 cho FY 2027.",
+    "Mức phí Tổ chức Sản xuất Theo Hợp đồng (CMO) là $12,792 cho FY 2026 và $31,927 cho FY 2027.",
+    "Phí yêu cầu đặt hàng chuyên khảo (OMOR) đối với Tier 1 là $587,529 (FY 2026) và $614,608 (FY 2027); đối với Tier 2 là $117,505 (FY 2026) và $122,921 (FY 2027).",
+    "Từ ngày 1 tháng 10 năm 2025, FDA chính thức không nhận thanh toán bằng giấy theo Sắc lệnh Tổng thống 14247, yêu cầu thanh toán điện tử qua ACH hoặc thẻ tín dụng.",
+    "FDA đã xuất bản danh sách các cơ sở đã thanh toán và cơ sở còn nợ phí OMUFA cập nhật đến tháng 12 năm 2026.",
+    "Hộp thư điện tử tập trung mới cho các thông tin về phí người dùng của FDA là FDAUserFees@fda.hhs.gov."
+   ],
+   "key_points_en": [
+    "The CARES Act (Public Law 116-136) added sections 505G and 744M to the FD&C Act, formally establishing the OMUFA program.",
+    "The program collects user fees from industry to support FDA's regulatory activities related to OTC monograph drugs.",
+    "Monograph Drug Facility (MDF) fee rates are set at $19,188 for FY 2026 and $47,891 for FY 2027.",
+    "Contract Manufacturing Organization (CMO) fee rates are set at $12,792 for FY 2026 and $31,927 for FY 2027.",
+    "OMOR fee rates for Tier 1 are $587,529 (FY 2026) and $614,608 (FY 2027); for Tier 2 are $117,505 (FY 2026) and $122,921 (FY 2027).",
+    "Effective October 1, 2025, paper-based payments are no longer accepted pursuant to Executive Order 14247, requiring electronic payments via ACH or credit card.",
+    "FDA published updated OMUFA paid and arrears facilities lists as of December 2026.",
+    "A new centralized email inbox for FDA user fee communications was established as FDAUserFees@fda.hhs.gov."
+   ],
+   "deadline": "2025-10-01",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://www.congress.gov/116/bills/hr748/BILLS-116hr748enr.pdf",
+   "cluster_id": "b7ccac5a714b",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "c9a42bf34694",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+   "title": "FAQs: What happens to EUAs when a public health emergency ends?",
+   "published": "2026-12-28",
+   "excerpt": "Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Câu hỏi thường gặp: Chuyện gì xảy ra với Giấy phép sử dụng khẩn cấp (EUA) khi tình trạng y tế khẩn cấp kết thúc?",
+   "title_en": "FAQs: What happens to EUAs when a public health emergency ends?",
+   "summary_vi": "Tài liệu giải đáp các thắc mắc về việc Giấy phép sử dụng khẩn cấp (EUA) và các sản phẩm y tế đi kèm sẽ ra sao khi tình trạng y tế khẩn cấp chấm dứt. Bộ trưởng HHS đã xác định chấm dứt hiệu lực ủy quyền sử dụng khẩn cấp đối với một số thiết bị y tế chẩn đoán in vitro SARS-CoV-2, thiết bị bảo vệ hô hấp và thiết bị y tế khác kể từ ngày 26/12/2026.",
+   "summary_en": "The document answers frequently asked questions about what happens to Emergency Use Authorizations (EUAs) and medical products when a public health emergency ends. The HHS Secretary determined the termination of emergency use authorizations for certain SARS-CoV-2 in vitro diagnostics, respiratory protective devices, and other medical devices effective December 26, 2026.",
+   "key_points_vi": [
+    "Làm rõ sự khác biệt giữa tuyên bố tình trạng y tế khẩn cấp (PHE) theo mục 319 và tuyên bố EUA theo mục 564 Luật FD&C.",
+    "Thông báo chấm dứt toàn bộ EUA thiết bị COVID-19 trước đó kể từ ngày 26/12/2026.",
+    "Khuyến nghị nhà sản xuất tham khảo hướng dẫn chuyển đổi sang hoạt động bình thường."
+   ],
+   "key_points_en": [
+    "Clarifies the difference between a section 319 PHE declaration and a section 564 FD&C Act EUA declaration.",
+    "Announces the termination of all previous COVID-19 device EUAs effective December 26, 2026.",
+    "Encourages manufacturers to review guidance for transitioning to normal operations."
+   ],
+   "deadline": "2026-12-26",
+   "relevant": true,
+   "cluster_id": "c9a42bf34694",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "2c0118b47293",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+   "title": "Recently Issued Biologics Guidance Documents",
+   "published": "2026-12-28",
+   "excerpt": "This page lists Recently Issued CBER and Cross-Center Guidance Documents.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Danh mục các tài liệu hướng dẫn về sinh phẩm mới ban hành gần đây của FDA",
+   "title_en": "Recently Issued Biologics Guidance Documents by FDA",
+   "summary_vi": "Trang này liệt kê các tài liệu hướng dẫn gần đây do CBER và các trung tâm phối hợp của FDA ban hành trong năm 2026. Danh mục bao gồm nhiều hướng dẫn chính thức và dự thảo liên quan đến sản phẩm sinh phẩm, vaccine, máu và các sản phẩm tế bào, gen. Các chủ đề bao gồm yêu cầu CMC cho sản phẩm dị ứng thực phẩm thử nghiệm, đảm bảo hiệu lực cho sản phẩm liệu pháp tế bào và gen, và các tiêu chí đủ điều kiện hiến máu. Tài liệu này cung cấp thông tin tổng hợp để giúp doanh nghiệp cập nhật các quy định và hướng dẫn mới nhất từ cơ quan quản lý.",
+   "summary_en": "This page lists recently issued CBER and cross-center guidance documents by the FDA in 2026. The list includes various final and draft guidances concerning biologics, vaccines, blood, and cellular and gene therapy products. Topics cover Chemistry, Manufacturing, and Controls (CMC) requirements for investigational allergenic products, potency assurance for cellular and gene therapy products, and blood donor eligibility criteria. This compilation provides a comprehensive overview to help industry stakeholders stay updated with the latest regulatory expectations from the agency.",
+   "key_points_vi": [
+    "Liệt kê các hướng dẫn dự thảo và chính thức của CBER ban hành từ tháng 7 đến tháng 12 năm 2026.",
+    "Bao gồm hướng dẫn dự thảo về yêu cầu CMC cho các sản phẩm dị ứng gây dị ứng thực phẩm dùng trong chẩn đoán hoặc điều trị (tháng 12/2026).",
+    "Cung cấp khuyến nghị nhằm giảm thiểu nguy cơ lây truyền bệnh sốt rét qua đường truyền máu (tháng 12/2026).",
+    "Đưa ra dự thảo hướng dẫn về xét nghiệm hiến máu đối với virus tế bào lympho T ở người loại I và II (tháng 12/2026).",
+    "Ban hành hướng dẫn chính thức về các khuyến nghị giảm thiểu nguy cơ lây truyền virus viêm gan B qua đường truyền máu (tháng 11/2026).",
+    "Bao gồm dự thảo hướng dẫn về đảm bảo hiệu lực cho các sản phẩm liệu pháp tế bào và gen (tháng 11/2026).",
+    "Đưa ra dự thảo hướng dẫn về sản phẩm chỉnh sửa bộ gen người cá thể hóa: các cân nhắc cho việc nộp hồ sinh học BLA và quản lý sau phê duyệt (tháng 10/2026).",
+    "Liệt kê nhiều hướng dẫn khác về chính sách tuân thủ huyết tương, hệ thống đóng gói chứa đựng (Container Closure Systems), và các tiêu chí đủ điều kiện tham gia thử nghiệm lâm sàng ung thư."
+   ],
+   "key_points_en": [
+    "Lists final and draft guidances issued by CBER from July to December 2026.",
+    "Includes a draft guidance on Chemistry, Manufacturing, and Controls (CMC) requirements for investigational allergenic products used to diagnose or treat food allergy (December 2026).",
+    "Provides recommendations to reduce the risk of transfusion-transmitted malaria (December 2026).",
+    "Features a draft guidance on recommendations for testing blood donations for human T-lymphotropic viruses I and II (December 2026).",
+    "Issues a final guidance on recommendations for reducing the risk of transfusion-transmitted hepatitis B virus (November 2026).",
+    "Includes a draft guidance on potency assurance for cellular and gene therapy products (November 2026).",
+    "Presents a draft guidance on individualized human genome editing products: considerations for BLA submission and postapproval management (October 2026).",
+    "Lists other guidances regarding blood plasma compliance policies, container closure systems, and cancer clinical trial eligibility criteria."
+   ],
+   "deadline": "2026-12-28",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "2c0118b47293",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "27355efbeaf7",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
+   "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
+   "published": "2026-12-28",
+   "excerpt": "The U.S. Food and Drug Administration has issued a final guidance[KJ1.1] [ML2.1]to protect blood transfusion recipients from transfusion-transmitted malaria (TTM), updating recommendations for blood establishments.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA ban hành Hướng dẫn chính thức về tăng cường an toàn máu bằng cách giảm nguy cơ sốt rét lây truyền qua truyền máu",
+   "title_en": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
+   "summary_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm bảo vệ người nhận máu khỏi nguy cơ sốt rét lây truyền qua truyền máu (TTM). Thay đổi quan trọng nhất là chuyển từ phương pháp sàng lọc dựa trên bảng câu hỏi sang xét nghiệm axit nucleic (NAT) được FDA cấp phép cho mỗi đơn vị máu. Hướng dẫn này được xây dựng dựa trên sự sẵn có của các xét nghiệm NAT mới và nhằm mục đích cải thiện cả độ an toàn lẫn nguồn cung cấp máu. Việc áp dụng xét nghiệm NAT giúp loại bỏ các tiêu chí hoãn hiến máu dựa trên lịch sử du lịch, dự kiến sẽ phục hồi tư cách hiến máu cho hơn 80.000 người mỗi năm. Hướng dẫn đã có hiệu lực ngay khi ban hành.",
+   "summary_en": "The U.S. Food and Drug Administration (FDA) has issued a final guidance to protect transfusion recipients from transfusion-transmitted malaria (TTM). A key policy update involves shifting from a questionnaire-based screening strategy to mandatory testing of each donation using FDA-licensed nucleic acid tests (NAT). This guidance leverages the availability of new NAT assays to improve both blood safety and supply. By implementing universal NAT testing, the FDA has removed donor deferral criteria based on travel history, potentially restoring eligibility for over 80,000 donors annually. The guidance is effective immediately upon issuance.",
+   "key_points_vi": [
+    "Áp dụng bắt buộc xét nghiệm NAT được FDA cấp phép cho mỗi đơn vị máu để sàng lọc ký sinh trùng sốt rét.",
+    "Thay thế phương pháp sàng lọc bằng bảng câu hỏi truyền thống vốn phức tạp và dễ gây sai sót.",
+    "Các cơ sở sản xuất tiểu cầu và huyết tương có thể chọn sử dụng công nghệ giảm tác nhân gây bệnh đã được FDA phê duyệt thay cho xét nghiệm NAT.",
+    "Nguồn huyết tương (Source Plasma) được miễn trừ khỏi yêu cầu này do quy trình sản xuất hạ nguồn đã bất hoạt mầm bệnh hiệu quả.",
+    "Bãi bỏ quy định hoãn hiến máu đối với người có tiền sử du lịch hoặc cư trú tại các vùng lưu hành bệnh sốt rét.",
+    "Người hiến máu có tiền sử mắc sốt rét trong vòng 12 tháng qua vẫn phải bị hoãn hiến máu trong 12 tháng."
+   ],
+   "key_points_en": [
+    "Mandatory implementation of FDA-licensed NAT for each blood donation to screen for malaria parasites.",
+    "Transition away from the traditional questionnaire-based screening approach which was complex and error-prone.",
+    "Establishments producing platelets and plasma may alternatively implement FDA-approved pathogen reduction technology in lieu of NAT.",
+    "Source Plasma is excluded from these recommendations due to manufacturing steps that effectively inactivate pathogens.",
+    "Removal of donor deferral criteria based on travel to or residence in malaria-endemic countries.",
+    "Donors with a history of malaria within the past 12 months must continue to be deferred for 12 months."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "27355efbeaf7",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "988846ea1946",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
+   "title": "Allergenics Guidances",
+   "published": "2026-12-28",
+   "excerpt": "This page contains a listing of Allergenics Guidance documents.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Các tài liệu hướng dẫn về sản phẩm dị nguyên",
+   "title_en": "Allergenics Guidances",
+   "summary_vi": "Trang thông tin của FDA cung cấp danh mục các tài liệu hướng dẫn liên quan đến sản phẩm dị nguyên (Allergenics). Nội dung bao gồm bản hướng dẫn dự thảo về các yêu cầu Hóa học, Sản xuất và Kiểm soát (CMC) đối với sản phẩm dị nguyên thử nghiệm dùng trong chẩn đoán hoặc điều trị dị ứng thực phẩm, cập nhật ngày 28/12/2026. Ngoài ra, trang cũng liệt kê hướng dẫn về nội dung và định dạng thông tin CMC cũng như mô tả cơ sở sản xuất đối với chiết xuất dị nguyên hoặc thử nghiệm đắp miếng dán (allergen patch test) ban hành ngày 23/04/1999. Đây là tài liệu quan trọng hỗ trợ doanh nghiệp trong việc chuẩn bị hồ sơ đăng ký và tuân thủ tiêu chuẩn chất lượng. Hiện tại không có mốc thời gian hạn góp ý cụ thể nào được đề cập trong dữ liệu.",
+   "summary_en": "The FDA information page provides a list of guidance documents related to allergenics products. The content includes a draft guidance on Chemistry, Manufacturing, and Controls (CMC) requirements for investigational allergenic products used to diagnose or treat food allergy, updated on December 28, 2026. In addition, the page lists a guidance on the content and format of CMC information and establishment description information for an allergenic extract or allergen patch test issued on April 23, 1999. This is an important resource to assist companies in preparing registration dossiers and complying with quality standards. Currently, no specific public comment deadline is mentioned in the data.",
+   "key_points_vi": [
+    "Cung cấp danh mục các tài liệu hướng dẫn của FDA đối với các sản phẩm dị nguyên.",
+    "Bao gồm bản dự thảo hướng dẫn về yêu cầu CMC cho sản phẩm dị nguyên thử nghiệm dùng chẩn đoán hoặc điều trị dị ứng thực phẩm ngày 28/12/2026.",
+    "Bao gồm hướng dẫn về nội dung và định dạng thông tin CMC và mô tả cơ sở sản xuất cho chiết xuất dị nguyên hoặc miếng dán thử nghiệm ngày 23/04/1999.",
+    "Hỗ trợ các nhà sản xuất và nhà phát triển trong việc tuân thủ các quy định quản lý sinh phẩm dị nguyên.",
+    "Cung cấp hướng dẫn liên lạc với FDA và tìm kiếm tài liệu trong trường hợp liên kết bị hỏng."
+   ],
+   "key_points_en": [
+    "Provides a list of FDA guidance documents for allergenic products.",
+    "Includes a draft guidance on CMC requirements for investigational allergenic products used to diagnose or treat food allergies dated December 28, 2026.",
+    "Includes guidance on the content and format of CMC information and establishment descriptions for allergenic extracts or patch tests dated April 23, 1999.",
+    "Assists manufacturers and developers in complying with regulatory requirements for allergenic biologics.",
+    "Provides instructions for contacting the FDA and searching for documents in case of broken links."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": false,
+   "cluster_id": "988846ea1946",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "e0d57e84abe9",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
+   "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
+   "published": "2026-12-28",
+   "excerpt": "The purpose of this guidance is to provide recommendations regarding chemistry, manufacturing, and controls (CMC) information that should be included in Investigational New Drug application (IND) submissions.",
+   "date_checked": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Yêu cầu về Hóa học, Sản xuất và Kiểm soát (CMC) đối với Sản phẩm Dị ứng Thử nghiệm dùng để Chẩn đoán hoặc Điều trị Dị ứng Thực phẩm | Dự thảo Hướng dẫn cho Ngành công nghiệp",
+   "title_en": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
+   "summary_vi": "Văn bản này là dự thảo hướng dẫn từ FDA nhằm cung cấp các khuyến nghị về thông tin hóa học, sản xuất và kiểm soát (CMC) cần được bao gồm trong các hồ sơ Đăng ký thuốc thử nghiệm mới (IND). Phạm vi áp dụng bao gồm các sản phẩm dị ứng thực phẩm dùng trong ống nghiệm hoặc điều trị cho cả người lớn và trẻ em, được quản lý như sản phẩm sinh học theo phần 351 của Đạo luật Dịch vụ Y tế Công cộng (PHS). Đây là văn bản dạng dự thảo do Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) phát hành với số hiệu hồ sơ FDA-2026-D-15184. Thời hạn để gửi ý kiến góp ý trực tuyến hoặc bằng văn bản là trước ngày 01/03/2027 để được FDA xem xét trước khi soạn thảo phiên bản chính thức.",
+   "summary_en": "This document is a draft guidance from the FDA aiming to provide recommendations regarding chemistry, manufacturing, and controls (CMC) information that should be included in Investigational New Drug application (IND) submissions. The scope covers food allergenic products used in vivo for the diagnosis or treatment of food allergies in adults and children, regulated as biological products under section 351 of the Public Health Service (PHS) Act. Issued by the Center for Biologics Evaluation and Research (CBER) under docket number FDA-2026-D-15184, it is currently in draft status. Comments should be submitted online or in writing by March 1, 2027, to ensure consideration before work begins on the final version.",
+   "key_points_vi": [
+    "Cung cấp khuyến nghị về thông tin CMC cần nộp trong hồ sơ IND cho các thử nghiệm lâm sàng sản phẩm dị ứng thực phẩm.",
+    "Áp dụng cho các sản phẩm dị ứng thực phẩm dùng trong điều trị miễn dịch hoặc chẩn đoán in vivo ở người lớn và trẻ em.",
+    "Thuộc phạm vi quản lý như sản phẩm sinh học theo phần 351 của Đạo luật Dịch vụ Y tế Công cộng (PHS Act).",
+    "Do Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) thuộc FDA phát hành dưới số hiệu hồ sơ FDA-2026-D-15184.",
+    "Hạn chót để gửi góp ý kiến về dự thảo trước ngày 01/03/2027 để FDA kịp thời xem xét trước giai đoạn chính thức."
+   ],
+   "key_points_en": [
+    "Provides recommendations on CMC information to be included in IND submissions for clinical investigations of food allergenic products.",
+    "Applies to food allergenic products used for immunotherapy or in vivo diagnosis in both adults and children.",
+    "Covers products regulated as biological products under section 351 of the Public Health Service (PHS) Act.",
+    "Issued by the Center for Biologics Evaluation and Research (CBER) under docket number FDA-2026-D-15184.",
+    "Comments on the draft guidance must be submitted by March 1, 2027, to ensure consideration before the final version."
+   ],
+   "deadline": "2027-03-01",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "e0d57e84abe9",
+   "is_primary": true,
+   "has_deep": true
+  },
   {
    "id": "b238a8081f2c",
    "source_id": "federal-register",
@@ -477,6 +1433,90 @@
    "has_deep": true
   },
   {
+   "id": "acb02173789f",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
+   "title": "Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026",
+   "published": "2026-12-27",
+   "excerpt": "This training is intended to meet the PDUFA VII commitment that FDA will conduct external training to ensure the best practices outlined in the guidances are communicated to Industry.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đào tạo về các cuộc họp chính thức theo PDUFA VII và Thực hành tốt nhất trong truyền thông",
+   "title_en": "Formal Meetings under PDUFA VII and Best Practices for Communication",
+   "summary_vi": "FDA tổ chức chương trình đào tạo trực tuyến nhằm thực hiện cam kết PDUFA VII về việc truyền đạt các phương pháp hay nhất được nêu trong hướng dẫn chính thức đến ngành công nghiệp dược phẩm. Nội dung tập trung vào hướng dẫn cập nhật về các cuộc họp chính thức giữa FDA và nhà tài trợ hoặc người nộp đơn sản phẩm PDUFA, thay thế cho bản dự thảo trước đó công bố ngày 22/09/2023. Sự kiện này diễn ra vào ngày 03/12/2026, do CDER Small Business and Industry Assistance (SBIA) chủ trì. Đối tượng tham gia bao gồm các chuyên gia khoa học và phụ trách đăng ký thuốc, cũng như các nhà nghiên cứu nộp hồ sơ thuốc thử nghiệm (IND).",
+   "summary_en": "The FDA is hosting a webinar to fulfill the PDUFA VII commitment to communicate best practices outlined in the guidance to the industry. The training focuses on the updated guidance regarding formal meetings between the FDA and sponsors or applicants of PDUFA products, finalizing and replacing the previous draft guidance issued on September 22, 2023. The event takes place on December 3, 2026, hosted by CDER Small Business and Industry Assistance (SBIA). The intended audience includes regulatory science and regulatory affairs professionals, as well as researchers submitting Investigational New Drug applications.",
+   "key_points_vi": [
+    "FDA tổ chức buổi đào tạo vào ngày 03/12/2026 về các cuộc họp chính thức theo PDUFA VII và thực hành truyền thông tốt nhất.",
+    "Chương trình nhằm thực hiện cam kết PDUFA VII của FDA trong việc truyền đạt các phương pháp hay nhất đến ngành công nghiệp.",
+    "Hướng dẫn cập nhật chính thức hóa và thay thế bản dự thảo cùng tên ban hành ngày 22/09/2023 dựa trên ý kiến từ hội thảo công khai ngày 22/07/2024.",
+    "Đối tượng mục tiêu gồm các chuyên gia khoa học quy định, phụ trách đăng ký thuốc và các nhà nghiên cứu nộp hồ sơ IND cần yêu cầu họp.",
+    "Nội dung bao gồm tổng quan mục đích của PDUFA, mô tả các loại cuộc họp chính thức có sẵn dưới PDUFA VII và giải thích các thực hành tốt nhất."
+   ],
+   "key_points_en": [
+    "The FDA is conducting a training on December 3, 2026, regarding formal meetings under PDUFA VII and best communication practices.",
+    "The training is intended to meet the PDUFA VII commitment to communicate best practices outlined in guidances to the industry.",
+    "The updated guidance finalizes and replaces the draft guidance of the same title issued on September 22, 2023, following public workshop feedback on July 22, 2024.",
+    "The intended audience includes regulatory science and affairs professionals and researchers submitting IND applications who may need to request meetings.",
+    "Topics covered include reviewing the purpose of PDUFA, describing available formal meetings under PDUFA VII, and explaining best practices."
+   ],
+   "deadline": "2026-12-03",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "acb02173789f",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "a59b7bb5efa0",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-29T01:18:29+00:00",
+   "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
+   "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
+   "published": "2026-12-27",
+   "excerpt": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM).",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Khuyến nghị giảm thiểu nguy cơ lây truyền sốt rét qua truyền máu | Hướng dẫn cho ngành",
+   "title_en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
+   "summary_vi": "Tài liệu hướng dẫn này cung cấp các khuyến nghị sửa đổi của FDA cho các cơ sở tiếp nhận máu nhằm giảm thiểu nguy cơ lây truyền sốt rét qua đường truyền máu (TTM). Hướng dẫn tập trung vào việc sàng lọc người hiến máu, xét nghiệm đơn vị máu, trì hoãn hiến máu và quản lý sản phẩm. FDA khuyến cáo sử dụng xét nghiệm khuếch đại acid nucleic (NAT) đã được cấp phép để sàng lọc Plasmodium spp. trên các mẫu máu. Phạm vi áp dụng bao gồm toàn bộ máu và các thành phần máu, ngoại trừ Source Plasma do đã có quy trình loại bỏ hoặc bất hoạt tác nhân gây bệnh. Hướng dẫn này chính thức thay thế cho bản dự thảo tháng 01/2025 và bản hướng dẫn tháng 12/2022.",
+   "summary_en": "This guidance document provides revised FDA recommendations for blood establishments to minimize the risk of transfusion-transmitted malaria (TTM). The guidance focuses on donor screening, donation testing, donor deferral, and product management protocols. FDA recommends utilizing FDA-licensed nucleic acid tests (NAT) to screen for Plasmodium spp. in blood donations. The scope applies to Whole Blood and blood components, excluding Source Plasma due to established manufacturing steps for pathogen inactivation. This guidance finalizes the draft issued in January 2025 and supersedes the previous guidance dated December 2022.",
+   "key_points_vi": [
+    "Khuyến nghị thực hiện sàng lọc người hiến máu, xét nghiệm đơn vị máu và quản lý sản phẩm để ngăn ngừa lây truyền sốt rét.",
+    "Yêu cầu sử dụng xét nghiệm NAT đã được FDA cấp phép để phát hiện Plasmodium spp. trong các đơn vị máu.",
+    "Hướng dẫn áp dụng cho việc thu thập máu toàn phần và các thành phần máu.",
+    "Miễn trừ áp dụng đối với Source Plasma do các quy trình sản xuất hạ nguồn có khả năng loại bỏ hoặc bất hoạt Plasmodium spp.",
+    "Văn bản chính thức thay thế hướng dẫn năm 2022 và dự thảo tháng 01/2025.",
+    "Cơ sở thu gom máu cần tuân thủ các tiêu chí trì hoãn người hiến máu mới nhất được cập nhật trong hướng dẫn."
+   ],
+   "key_points_en": [
+    "Recommends implementing donor screening, donation testing, and product management to mitigate malaria transmission risks.",
+    "Requires the use of FDA-licensed NAT to screen for Plasmodium spp. in all blood donations.",
+    "Applies to the collection of Whole Blood and various blood components.",
+    "Exempts Source Plasma from malaria screening and testing requirements due to effective downstream manufacturing pathogen inactivation steps.",
+    "Finalizes and supersedes the 2022 guidance and the January 2025 draft guidance.",
+    "Blood establishments must adhere to updated donor deferral criteria as specified in the document."
+   ],
+   "deadline": "2026-12-27",
+   "relevant": true,
+   "detailed": true,
+   "cluster_id": "a59b7bb5efa0",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
    "id": "d37adf380d72",
    "source_id": "dav-press",
    "agency": "DAV",
@@ -506,7 +1546,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -539,7 +1579,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -572,8 +1612,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
-   "is_primary": true
+   "cluster_id": "74be9feadd51",
+   "is_primary": false
   },
   {
    "id": "c61f2b54955e",
@@ -638,7 +1678,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -739,7 +1779,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -838,7 +1878,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -970,7 +2010,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -1001,7 +2041,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -1034,7 +2074,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -1067,7 +2107,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "d82478511925",
+   "cluster_id": "74be9feadd51",
    "is_primary": false
   },
   {
@@ -1133,8 +2173,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "bc86c390dfd7",
-   "is_primary": true
+   "cluster_id": "a3eaa7ca6c77",
+   "is_primary": false
   },
   {
    "id": "0359e24e04bb",
@@ -1556,7 +2596,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "bc86c390dfd7",
+   "cluster_id": "a3eaa7ca6c77",
    "is_primary": false
   },
   {
@@ -1688,7 +2728,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "bc86c390dfd7",
+   "cluster_id": "a3eaa7ca6c77",
    "is_primary": false
   },
   {
@@ -5002,7 +6042,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "9c7efce6ed33",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "ad4cbbfb629c",
@@ -5084,7 +6125,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "3b8e81a8aa86",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "7d6a4884bf4b",
@@ -6250,7 +7292,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "a75446535ce6",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "7528fd3477a1",
@@ -6318,7 +7361,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "fa0c05e81af8",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "92a2172589e4",
@@ -6353,7 +7397,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "92a2172589e4",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "8ed1a4e1d6cc",

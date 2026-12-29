@@ -1,0 +1,53 @@
+{
+ "background_vi": "FDA đưa ra cảnh báo toàn diện về các nguy cơ an toàn, chất lượng và pháp lý liên quan đến các phiên bản chưa được phê duyệt, thuốc pha chế (compounded) hoặc hàng giả của các thuốc chủ vận thụ thể GLP-1 (như semaglutide và tirzepatide) dùng cho mục đích giảm cân. Cơ quan nhấn mạnh việc sử dụng các hoạt chất chưa được phê duyệt như retatrutide, việc sử dụng các dạng muối (salt forms) chưa được kiểm chứng của semaglutide, cũng như các sai sót về liều lượng và bảo quản đang gây ra nhiều hệ lụy nghiêm trọng cho người bệnh.",
+ "background_en": "The FDA issued a comprehensive warning regarding safety, quality, and regulatory risks associated with unapproved versions, compounded drugs, or counterfeit products of GLP-1 receptor agonists (such as semaglutide and tirzepatide) used for weight loss. The agency emphasized that using unapproved active ingredients like retatrutide, unverified salt forms of semaglutide, as well as dosing and storage errors, are causing severe adverse events for patients.",
+ "details_vi": [
+  "FDA nhấn mạnh hoạt chất retatrutide bị cấm sử dụng trong pha chế thuốc (compounding) theo luật liên bang do chưa có dữ liệu phê duyệt về an toàn và hiệu quả cho bất kỳ chỉ định nào.",
+  "Đối với các lọ thuốc tiêm đa liều (multiple-dose vials), FDA khuyến cáo người tiêu dùng nên loại bỏ lọ thuốc trong vòng 28 ngày kể từ lần mở nắp đầu tiên, ngay cả khi thuốc vẫn còn thừa, để tránh nguy cơ nhiễm khuẩn.",
+  "Các thuốc tiêm GLP-1 đòi hỏi phải được bảo quản lạnh; FDA đã nhận được khiếu nại về các sản phẩm pha chế đến nơi bị ấm hoặc không đủ túi đá lạnh, ảnh hưởng đến chất lượng thuốc.",
+  "FDA thiết lập cảnh báo nhập khẩu danh sách xanh (import alert 66-80) nhằm ngăn chặn các nguyên liệu hoạt chất (API) GLP-1 có nguy cơ về chất lượng xâm nhập vào chuỗi cung ứng tại Mỹ, ngoại trừ các nhà sản xuất tuân thủ tiêu chuẩn.",
+  "Cơ quan ghi nhận các sản phẩm semaglutide và tirzepatide pha chế giả mạo hoặc chứa thông tin nhãn mác sai lệch, bao gồm việc ghi tên các nhà thuốc không tồn tại hoặc không thực hiện pha chế sản phẩm đó.",
+  "Nhiều báo cáo biến cố bất lợi liên quan đến sai sót liều lượng do bệnh nhân tự đo lường/tiêm hoặc do nhân viên y tế tính toán sai liều, hoặc kê đơn vượt quá nhãn đã được FDA phê duyệt.",
+  "Việc sử dụng các dạng muối của semaglutide (như semaglutide sodium và semaglutide acetate) trong pha chế bị cảnh báo vì không rõ tính chất hóa học và dược lý so với thuốc gốc được phê duyệt.",
+  "Tính đến ngày 31/10/2026, FDA đã nhận được hơn 1.150 báo cáo biến cố bất lợi đối với semaglutide pha chế và hơn 900 báo cáo đối với tirzepatide pha chế, bao gồm một số trường hợp mắc bệnh lý thần kinh thị giác thiếu máu cục bộ trước không do động mạch (NAION).",
+  "FDA cũng cảnh báo các sản phẩm bán trái phép dưới mác 'dùng cho mục đích nghiên cứu' hoặc 'không dùng cho con người' (bao gồm retatrutide, survodutide, mazdutide), đã ghi nhận các báo cáo biến cố bất lợi bao gồm cả tử vong do sử dụng các sản phẩm này."
+ ],
+ "details_en": [
+  "The FDA emphasized that retatrutide cannot be used in compounding under federal law, as it is not a component of FDA-approved drugs and lacks safety and efficacy data for any condition.",
+  "For multiple-dose vials, the FDA recommends that consumers discard the vial within 28 days after the first use, even if medication remains, to prevent the increased risk of contamination.",
+  "Injectable GLP-1 drugs require refrigeration; the FDA received complaints that certain compounded products arrived warm or with inadequate ice packs, affecting product quality.",
+  "The FDA established a green list import alert (66-80) to help stop GLP-1 active pharmaceutical ingredients (APIs) with potential quality concerns from entering the U.S. supply chain, exempting compliant manufacturers.",
+  "The agency identified fraudulent compounded semaglutide and tirzepatide products bearing false label information, including non-existent pharmacies or licensed pharmacies that did not actually compound them.",
+  "Multiple adverse event reports involved dosing errors due to patients self-administering incorrect doses, healthcare professionals miscalculating doses, or prescriptions exceeding FDA-approved labeling limits.",
+  "The use of salt forms of semaglutide (such as semaglutide sodium and semaglutide acetate) in compounding is discouraged as their chemical and pharmacologic properties compared to approved drugs remain unverified.",
+  "As of October 31, 2026, the FDA received over 1,150 adverse event reports for compounded semaglutide and over 900 reports for compounded tirzepatide, including cases of non-arteritic anterior ischemic optic neuropathy (NAION).",
+  "The agency warned against illegally marketed products labeled 'for research purposes' or 'not for human consumption' containing retatrutide, survodutide, or mazdutide, noting adverse events including death associated with their human use."
+ ],
+ "affected_vi": "Người bệnh sử dụng thuốc giảm cân, nhân viên y tế kê đơn, các nhà thuốc pha chế (compounding pharmacies), cơ sở gia công (outsourcing facilities), và các nhà phân phối nguyên liệu hoạt chất (API).",
+ "affected_en": "Patients using weight loss medications, prescribing healthcare professionals, compounding pharmacies, outsourcing facilities, and active pharmaceutical ingredient (API) distributors.",
+ "timeline": [
+  {
+   "date": "2026-10-31",
+   "event_vi": "Cột mốc FDA ghi nhận hơn 1.150 báo cáo biến cố bất lợi cho semaglutide pha chế và hơn 900 báo cáo cho tirzepatide pha chế.",
+   "event_en": "Milestone where the FDA received over 1,150 adverse event reports for compounded semaglutide and over 900 reports for compounded tirzepatide."
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "FDA phát hành cảnh báo toàn diện về các thuốc GLP-1 chưa được phê duyệt dùng cho giảm cân.",
+   "event_en": "The FDA issued a comprehensive safety alert regarding unapproved GLP-1 drugs used for weight loss."
+  }
+ ],
+ "implications_vi": [
+  "Cần rà soát kỹ nguồn gốc nguyên liệu API khi nhập khẩu hoặc sử dụng nguyên liệu cho các chế phẩm peptide, đặc biệt lưu ý các quy định kiểm soát nhập khẩu và danh mục chất bị cấm.",
+  "Lưu ý các yêu cầu về nhãn mác, hạn dùng sau khi mở nắp (28 ngày đối với lọ đa liều) và điều kiện bảo quản lạnh chuỗi cung ứng cho các thuốc tiêm peptide.",
+  "Theo dõi chặt chẽ dữ liệu an toàn, các biến cố bất lợi liên quan đến sai sót liều lượng hoặc các dạng muối chưa được phê duyệt của hoạt chất tương tự tại thị trường Việt Nam.",
+  "Nâng cao cảnh giác đối với các sản phẩm trôi nổi trên mạng hoặc gắn mác 'dùng cho nghiên cứu' nhưng thực tế được sử dụng cho người."
+ ],
+ "implications_en": [
+  "Carefully review the origin of API raw materials when importing or utilizing components for peptide preparations, paying special attention to import control regulations and prohibited substances.",
+  "Note requirements regarding labeling, post-puncture expiry limits (28 days for multi-dose vials), and cold-chain storage conditions for injectable peptide products.",
+  "Closely monitor safety data and adverse events related to dosing errors or unapproved salt forms of similar active substances in the local market.",
+  "Enhance vigilance against unverified online products or those labeled 'for research purposes' but marketed for human use."
+ ],
+ "source_excerpt": "Report issues to FDA Compounding and the FDA: Questions and Answers Adverse events related to compounded GLP-1 drugs Understanding unapproved versions of these drugs FDA is aware that some patients and health care professionals may look to unapproved versions of GLP-1 (glucagon-like peptide-1 (GLP-1) receptor agonists) drugs, including semaglutide and tirzepatide, as an option for weight loss. This can be risky for patients, as unapproved versions do not undergo FDA’s review for safety, effectiveness and quality before they are marketed. FDA recommendations for health care professionals and patients Compounded drugs should only be used in patients whose medical needs cannot be met by an FDA-approved drug. Patients should obtain a prescription from their doctor and fill the prescription at a state-licensed pharmacy. Visit FDA’s BeSafeRx campaign for resources to safely buy prescription medicines online. Talk to your doctor if you have questions about your medicines. Contact the compounder who made the drug or the telehealth platform where you purchased the drug if you have any questions about instruction for use or information on the label. Telehealth red flags for consumers Look for these warning signs, including if a company: makes claims such as the compounded drug is the same as an FDA-approved drug offers medicine at deep discounts or prices that seem too good to be true sends medicine that looks different than what you’ve previously received at your local pharmacy or was pictured on their website, or arrives in packaging that is broken or damaged or lacks instructions for use does not require a screening and prescription by a licensed doctor before providing medicine does not have a licensed doctor available to answer questions after you receive your medication makes spelling errors on the label or provides incorrect addresses of the pharmacy includes a pharmacy name on the label that you think might be fraudulent Concerns with compounded versions of these drugs A compounded drug might be appropriate if a patient’s medical need cannot be met by an FDA-approved drug, or the FDA-approved drug is not commercially available. However, compounded drugs are not FDA approved. This means the agency does not review compounded drugs for safety, effectiveness or quality before they are marketed. The agency has identified some areas of concern for compounded GLP-1 drugs. FDA is working with its state regulatory partners and will continue to communicate with …"
+}

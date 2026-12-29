@@ -1,0 +1,60 @@
+{
+ "background_vi": "Trang web này được FDA cập nhật để cung cấp danh mục tổng hợp các tài liệu hướng dẫn và dự thảo hướng dẫn mới nhất do Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) cùng các trung tâm phối hợp ban hành. Mục đích nhằm hỗ trợ các nhà tài trợ, nhà sản xuất và cơ quan quản lý tiếp cận nhanh chóng các tiêu chuẩn quy định mới nhất đối với sản phẩm sinh phẩm, máu và vaccine trong năm 2026.",
+ "background_en": "This FDA web page is updated to provide a comprehensive list of recently issued guidance documents and draft guidances from the Center for Biologics Evaluation and Research (CBER) and cross-centers. The purpose is to help sponsors, manufacturers, and regulatory professionals quickly access the latest regulatory standards for biologics, blood, and vaccine products in 2026.",
+ "details_vi": [
+  "Danh mục bao gồm các tài liệu ban hành vào tháng 12 năm 2026 như dự thảo hướng dẫn về yêu cầu CMC đối với sản phẩm dị ứng thực phẩm thử nghiệm dùng trong chẩn đoán hoặc điều trị, hướng dẫn về giảm thiểu nguy cơ lây truyền bệnh sốt rét qua đường truyền máu, và dự thảo hướng dẫn xét nghiệm virus tế bào lympho T ở người loại I và II.",
+  "Trong tháng 11 năm 2026, FDA ban hành hướng dẫn chính thức về giảm thiểu nguy cơ lây truyền virus viêm gan B qua đường truyền máu cùng với dự thảo hướng dẫn về đảm bảo hiệu lực đối với các sản phẩm liệu pháp tế bào và gen.",
+  "Tháng 10 năm 2026 ghi nhận các dự thảo hướng dẫn quan trọng về sản phẩm chỉnh sửa bộ gen người cá thể hóa (cân nhắc nộp hồ sơ BLA và quản lý sau phê duyệt), cùng các chính sách tuân thủ về huyết áp, mạch và điều kiện hiến máu.",
+  "Các tài liệu phát hành vào tháng 9 năm 2026 bao gồm hướng dẫn về phát triển hệ thống thu gom, xử lý và bảo quản máu sử dụng phương pháp lớp đệm bạch cầu (buffy coat method) và mẫu điện tử nộp hồ sơ PMA.",
+  "Trong giai đoạn từ tháng 7 đến tháng 8 năm 2026, các hướng dẫn tập trung vào sản phẩm liệu pháp tế bào và gen, đánh giá hiệu lực sản phẩm miễn dịch chủ động, hệ thống đóng gói chứa đựng cho thuốc người và sinh phẩm, các cuộc họp chính thức giữa FDA và nhà tài trợ PDUFA, cùng các tiêu chí đủ điều kiện tham gia thử nghiệm lâm sàng ung thư về giá trị xét nghiệm, thời gian thải trừ (washout periods), thuốc dùng kèm và thể trạng người bệnh."
+ ],
+ "details_en": [
+  "The list features documents issued in December 2026 such as the draft guidance on Chemistry, Manufacturing, and Controls (CMC) requirements for investigational allergenic products used to diagnose or treat food allergy, recommendations to reduce transfusion-transmitted malaria, and a draft guidance on testing blood donations for human T-lymphotropic viruses I and II.",
+  "In November 2026, the FDA issued a final guidance on reducing the risk of transfusion-transmitted hepatitis B virus, alongside a draft guidance on potency assurance for cellular and gene therapy products.",
+  "October 2026 saw important draft guidances regarding individualized human genome editing products (considerations for BLA submission and postapproval management), as well as compliance policies for blood pressure, pulse, and donor suitability.",
+  "Documents released in September 2026 include guidance for the development of blood collection, processing, and storage systems using the buffy coat method and an electronic submission template for PMA applications.",
+  "During July and August 2026, guidances focused on cellular and gene therapy products, potency assessment of active immunotherapy products, container closure systems for human drugs and biologics, formal meetings between the FDA and PDUFA sponsors, and cancer clinical trial eligibility criteria covering laboratory values, washout periods, concomitant medications, and performance status."
+ ],
+ "affected_vi": "Các nhà sản xuất, nhà tài trợ dự án, đơn vị phát triển dược phẩm sinh học, vaccine, sản phẩm máu, liệu pháp tế bào và gen, cũng như các nhà nghiên cứu thực hiện thử nghiệm lâm sàng ung thư chịu tác động trực tiếp từ các tài liệu hướng dẫn này.",
+ "affected_en": "Manufacturers, sponsors, developers of biologics, vaccines, blood products, cellular and gene therapies, as well as investigators conducting cancer clinical trials, are directly impacted by these guidance documents.",
+ "timeline": [
+  {
+   "date": "2026-12",
+   "event_vi": "CBER ban hành các hướng dẫn về dị ứng thực phẩm, sốt rét qua đường truyền máu và virus tế bào lympho T.",
+   "event_en": "CBER issued guidances on food allergies, transfusion-transmitted malaria, and human T-lymphotropic viruses."
+  },
+  {
+   "date": "2026-11",
+   "event_vi": "CBER ban hành hướng dẫn chính thức về viêm gan B và dự thảo đảm bảo hiệu lực liệu pháp tế bào và gen.",
+   "event_en": "CBER issued final guidance on hepatitis B and draft guidance on potency assurance for cellular and gene therapies."
+  },
+  {
+   "date": "2026-10",
+   "event_vi": "CBER ban hành dự thảo hướng dẫn chỉnh sửa bộ gen người cá thể hóa và các chính sách tuân thủ liên quan đến máu.",
+   "event_en": "CBER issued draft guidance on individualized human genome editing and blood-related compliance policies."
+  },
+  {
+   "date": "2026-09",
+   "event_vi": "CBER/CDRH ban hành hướng dẫn về hệ thống thu gom máu phương pháp buffy coat và mẫu điện tử PMA.",
+   "event_en": "CBER/CDRH issued guidance on buffy coat blood systems and PMA electronic submission template."
+  },
+  {
+   "date": "2026-07",
+   "event_vi": "CBER/CDER ban hành các hướng dẫn về hệ thống đóng gói chứa đựng sinh phẩm tương tự và tiêu chí thử nghiệm lâm sàng ung thư.",
+   "event_en": "CBER/CDER issued guidances on biosimilar container closure systems and cancer clinical trial eligibility criteria."
+  }
+ ],
+ "implications_vi": [
+  "Đội ngũ đăng ký thuốc và phát triển sản phẩm sinh học cần theo dõi sát sao các tài liệu hướng dẫn cụ thể liên quan đến loại sản phẩm của mình để áp dụng kịp thời các tiêu chuẩn của FDA.",
+  "Đối với sản phẩm liệu pháp tế bào, gen và chỉnh sửa gen, các doanh nghiệp cần cập nhật các dự thảo về kiểm tra hiệu lực và hồ sơ BLA để chuẩn bị dữ liệu CMC phù hợp.",
+  "Các đơn vị tiến hành thử nghiệm lâm sàng cần rà soát lại các tiêu chí về giá trị xét nghiệm, thời gian thải trừ và thể trạng theo các hướng dẫn mới của phân ban ung thư.",
+  "Cần lưu ý phân biệt rõ các tài liệu ở trạng thái dự thảo (Draft) dùng để góp ý và tài liệu ở trạng thái chính thức (Final) áp dụng cho việc nộp hồ sơ."
+ ],
+ "implications_en": [
+  "Regulatory affairs and biologics development teams should closely monitor specific guidance documents relevant to their product types to timely adopt FDA standards.",
+  "For cell therapy, gene therapy, and gene editing products, companies need to update themselves on draft potency assurance and BLA submission guidances to prepare appropriate CMC data.",
+  "Clinical trial units should review criteria regarding laboratory values, washout periods, and performance status according to the new oncology division guidances.",
+  "Distinction should be made between draft documents intended for public comment and final documents applicable to regulatory submissions."
+ ],
+ "source_excerpt": "Should you find a Web link (URL) embedded within guidance documents that does not work or other documents posted on the FDA Web site, please try searching for the document using the document title. If you need further assistance, please go to Contact FDA . Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy; Draft Guidance for Industry CBER, December 2026 Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry CBER, December 2026 Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry CBER, December 2026 Final Guidance: Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus CBER, November 2026 Potency Assurance for Cellular and Gene Therapy Products; Draft Guidance for Industry CBER, November 2026 Individualized Human Genome Editing Products: Considerations for BLA Submission and Postapproval Management; Draft Guidance for Industry CBER, October 2026 Blood Pressure and Pulse Donor Eligibility Requirements – Compliance Policy CBER, October 2026 Compliance Policy Regarding Blood and Blood Component Donation Suitability, Donor Eligibility and Source Plasma Quarantine Hold Requirements CBER, October 2026 Recommendations for the Development of Blood Collection, Processing, and Storage Systems for the Manufacture of Blood Components Using the Buffy Coat Method; Guidance for Industry CBER, September 2026 Electronic Submission Template for Premarket Approval Applications (PMA); Draft Guidance for Industry and Food and Drug Administration Staff CDRH/CBER, September 2026 Frequently Asked Questions — Developing Potential Cellular and Gene Therapy Products; Guidance for Industry CBER, August 2026 Potency Assessment of Active Immunotherapy Products; Draft Guidance for Industry CBER, August 2026 Container Closure Systems for Human Drugs and Biological Products; Draft Guidance for Industry CDER/CBER/OCP, August 2026 Formal Meetings Between the FDA and Sponsors or Applicants of PDUFA Products; Guidance for Industry CDER/CBER, August 2026 Biosimilar and Interchangeable Biosimilar Products: Considerations for Container Closure Systems and Device Constituent Parts; Draft Guidance for Industry CDER/CBER, July 2026 Cancer Clinical Trial Eligibility Criteria: Laboratory Values; Guidance for Industry, IRBs, and Clinical Investigators OCE/CDER/CBER, July 2026 Cancer Clinical …"
+}
