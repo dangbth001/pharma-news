@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-29T01:30:59+00:00",
-  "new_this_run": 31,
-  "total": 575,
+  "updated_at": "2026-12-30T00:52:57+00:00",
+  "new_this_run": 18,
+  "total": 560,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,511 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-29T01:18:29+00:00"
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-29T01:18:29+00:00"
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 16,
-    "at": "2026-12-29T01:18:29+00:00"
+    "new": 0,
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 4,
-    "at": "2026-12-29T01:18:29+00:00"
+    "new": 3,
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-29T01:18:29+00:00"
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 2,
-    "at": "2026-12-29T01:18:30+00:00"
+    "new": 0,
+    "at": "2026-12-30T00:47:36+00:00"
    },
    "federal-register": {
     "ok": true,
     "found": 17,
     "new": 0,
-    "at": "2026-12-29T01:18:30+00:00"
+    "at": "2026-12-30T00:47:37+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-29T01:18:30+00:00"
+    "at": "2026-12-30T00:47:37+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-29T01:18:30+00:00"
+    "at": "2026-12-30T00:47:37+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-29T01:18:30+00:00"
+    "at": "2026-12-30T00:47:37+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 13,
     "new": 0,
-    "at": "2026-12-29T01:18:30+00:00"
+    "at": "2026-12-30T00:47:37+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-29T01:18:31+00:00"
+    "at": "2026-12-30T00:47:38+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-29T01:18:31+00:00"
+    "at": "2026-12-30T00:47:38+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-29T01:18:31+00:00"
+    "at": "2026-12-30T00:47:38+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-29T01:18:34+00:00"
+    "at": "2026-12-30T00:47:41+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-29T01:18:36+00:00"
+    "at": "2026-12-30T00:47:42+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 2,
-    "at": "2026-12-29T01:18:39+00:00"
+    "new": 11,
+    "at": "2026-12-30T00:47:45+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-29T01:18:40+00:00"
+    "at": "2026-12-30T00:47:46+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 0,
-    "at": "2026-12-29T01:18:41+00:00"
+    "new": 1,
+    "at": "2026-12-30T00:47:47+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 27,
-    "detailed": 7,
-    "deep": 20,
+    "done": 22,
+    "detailed": 0,
+    "deep": 9,
     "errors": [],
-    "pending_after": 4,
-    "at": "2026-12-29T01:30:59+00:00"
+    "pending_after": 0,
+    "at": "2026-12-30T00:52:56+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-29T01:18:32+00:00"
+    "at": "2026-12-30T00:47:39+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-29T01:18:32+00:00"
+    "at": "2026-12-30T00:47:39+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-29T01:18:32+00:00"
+    "at": "2026-12-30T00:47:39+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-29T01:18:33+00:00"
+    "at": "2026-12-30T00:47:39+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 9,
-    "at": "2026-12-29T01:18:39+00:00"
+    "new": 13,
+    "at": "2026-12-30T00:47:45+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "new": 1,
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-29T01:18:37+00:00"
+    "at": "2026-12-30T00:47:43+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 68,
     "new": 0,
-    "at": "2026-12-29T01:18:38+00:00"
+    "at": "2026-12-30T00:47:44+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "f0b97cafce5f",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1doU2dEYm5XRS14aGtZVUtPZXBfMHhyb21CVDEyQTF5eF9yYkpnYVl1OEpjZzVtcXhEY1k3Vmx1VWxzcU9ZM3l4c0d4U0t1elE0bUpYZHFlR0pKSmJkX2dqWGJQbmtzT2wyRTQtYnBjQnlwblVWRmtseXVUdWw1SFltRzRvc3NZTXBkTHJRbXdpanBQWXgyVXJDM2dhVmxH?oc=5",
+   "title": "Thu hồi toàn quốc 2 lô mặt nạ đất sét do MON đưa ra thị trường",
+   "published": "2026-12-30",
+   "excerpt": "Nguồn: https://viettimes.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi 2 lô mặt nạ đất sét của MON",
+   "title_en": "Recall of 2 batches of MON clay masks",
+   "summary_vi": "Cục Quản lý Dược thông báo thu hồi toàn quốc 2 lô mặt nạ đất sét do MON phân phối. Thông tin dựa trên báo cáo từ nguồn tin báo chí.",
+   "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 2 batches of clay masks distributed by MON. Information is based on press reports.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "7303a647c5b3",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWJTR2lUYkx5WWdfRlVzMkVMQjBBVlR6V043c2VxbDA2NkVZY2VOb21QT2J1anJxSll6MGM0TGlTX2hTRU42b0tqMUplb0dNVW94WlZ4WEZWVDQzVlZXNFh6Mjh0cU0yRlRmaXVlTXVPYjV1Zy1zZ3J3WThuenRxQnFxMGVqd2dtT1VPdG43NTVxX0c1cmRycUJVU1Z3U3g1cGZJ?oc=5",
+   "title": "Đình chỉ lưu hành, thu hồi 2 lô mặt nạ đất sét nha đam và ôliu",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://laodong.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đình chỉ và thu hồi 2 lô mặt nạ đất sét nha đam và ôliu",
+   "title_en": "Suspension and recall of 2 batches of aloe vera and olive clay masks",
+   "summary_vi": "Cục Quản lý Dược ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc 2 lô sản phẩm mặt nạ đất sét nha đam và ôliu.",
+   "summary_en": "The Drug Administration of Vietnam issued a decision to suspend and recall nationwide 2 batches of aloe vera and olive clay mask products.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "ec96116c45d4",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWI5NVZQcmx1VjQtc09iYThGOGhhSVE1eFdMMlJFSGN4dXpPQ1Q4TU1hcGNZMml3U1BoMDh4WV9OeHgxZkNhbWk1TElEQ1lkem5pYmx5RkdsSXJkVjd1SDl3U0hoUXBVcUNTaWpNcHR1RGFBVkZ6dGxSU1ctZUtNQmxNYTlENXlSTjdKalJVazhDeGpQY0l2VUotVThySTVKeUhja3BuTmFYNVJEX1AyOEw2cVk?oc=5",
+   "title": "Thu hồi trên toàn quốc lô Meyer Vita BP không đạt chất lượng mức độ 2",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://thuongtruong.com.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi toàn quốc thuốc Meyer Vita BP",
+   "title_en": "Nationwide recall of Meyer Vita BP",
+   "summary_vi": "Cục Quản lý Dược đã thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt chất lượng mức độ 2.",
+   "summary_en": "The Drug Administration of Vietnam has announced a nationwide recall of the Meyer Vita BP batch due to failure to meet level 2 quality standards.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ec96116c45d4",
+   "is_primary": true
+  },
+  {
+   "id": "13c53ed7e77e",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNXlvVnVJd3hEM0twSEJQay1INjI4ODd2YzB3c01yV1RrS2xJVVpKbWNmdHRTeUc2R3dnUHE3ZmwySTU5SGhzS291eG5jRnE4aENNSEpBRHJQQlBWTVdIZTJESUZqRVFMT2ZLYl9OQzJSeFZqN040TThwNVozLU1PeFhHb0VvRmVlQV90c283RVc4NHFUMWdwM3BPMlVhWWVPYTJ3RTFWRDNzYnJsd2NPaDRQQVlWMXRB?oc=5",
+   "title": "Cục Quản lý Dược yêu cầu bảo đảm đủ thuốc dịp Tết Đinh Mùi 2027",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://thanhtra.com.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đảm bảo cung ứng thuốc dịp Tết Đinh Mùi 2027",
+   "title_en": "Ensuring drug supply for the 2027 Lunar New Year",
+   "summary_vi": "Cục Quản lý Dược yêu cầu các đơn vị triển khai kế hoạch bảo đảm cung ứng đầy đủ thuốc phục vụ nhu cầu khám chữa bệnh trong dịp Tết Đinh Mùi 2027.",
+   "summary_en": "The Drug Administration of Vietnam requires units to implement plans to ensure adequate drug supply for medical treatment needs during the 2027 Lunar New Year.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "13c53ed7e77e",
+   "is_primary": true
+  },
+  {
+   "id": "39c7897c0a31",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHJUdV9NTV9CRVpWS1J0ZUZBYnkyNVZFMXl2emVhR2hma1BKN1ZFQUlzc0dBS2ZUamxqb29WQ1lJU0xpVzVTZ0d5Q1VtWVZiNm9SWTBXaTczdnJNU2hFdUFZT0pHSkU5OGdmT19rc3JfaDdTdUdkRVRpU3d6QzJNS2NCSUFleUpnWm5oWl80TXRUOVBCUWw0NGs0U1F6cWhtTWFQS3EwdDlya3l6?oc=5",
+   "title": "Siết quản lý giá thuốc, ngăn tăng giá bất hợp lý dịp Tết",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://dantri.com.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Tăng cường quản lý giá thuốc dịp Tết",
+   "title_en": "Strengthening drug price management during the holiday season",
+   "summary_vi": "Cục Quản lý Dược siết chặt quản lý giá thuốc nhằm ngăn chặn tình trạng tăng giá bất hợp lý trong dịp Tết sắp tới.",
+   "summary_en": "The Drug Administration of Vietnam is tightening drug price management to prevent unreasonable price hikes during the upcoming holiday.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "39c7897c0a31",
+   "is_primary": true
+  },
+  {
+   "id": "10e7c49464c5",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWQ0UjNHQzFUNWttQk5JODdodWdRMjA4alBLZV92dXlSOWM1QVludnctUV9kU2xuRVRjSGRYWG9WaHNtalpvc0lEeDVjTlY5Sk5VeFZ5UWhjNzM1WWJvR085SHRwcU93WUtseUNfS0oyV251RWYyeDJESnNjaWdrRnFiSFFKY19JNVRCRUgtVmtGT2RhZDQ5NDU3T1RMYldVdW1UeWRFcEk4LTh4N2xr?oc=5",
+   "title": "Thêm loạt kem dưỡng trắng da, kem nám bị thu hồi trên toàn quốc",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://thegioitiepthi.danviet.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi loạt kem dưỡng trắng và trị nám",
+   "title_en": "Recall of various skin whitening and anti-melasma creams",
+   "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc nhiều sản phẩm kem dưỡng trắng da và kem trị nám không đảm bảo chất lượng.",
+   "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of various skin whitening and anti-melasma cream products that do not meet quality standards.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "0b3edb086be6",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1hDTmZDNUZseVNvYzA0ZmVpY2dJX0tWR0M0d1d1QTFFamxkSnhUWTNDRHp3Y0g5UjNaQlVSUDg2a0tkQjVkRU9hN3hkT2xmSXBNdUZaUFBiRWhyRTJLLUcxS1B5SXRTZGd1NU02YVBnRHczelFWX3piUnZJMkZKX2o3TFlZM3JQT19OQUIycmFhSC0zVzZ0V0NoWVVGanQ4amF1OUlPd2JsZTNXdDFzQmxCM1VyS3lKRWFJOFhmZlRndw?oc=5",
+   "title": "Hai mỹ phẩm EVERYGREEN bị thu hồi toàn quốc, doanh nghiệp bị phạt 140 triệu đồng",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://thuongtruong.com.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi mỹ phẩm EVERYGREEN và xử phạt doanh nghiệp",
+   "title_en": "Recall of EVERYGREEN cosmetics and enterprise penalty",
+   "summary_vi": "Cục Quản lý Dược thu hồi toàn quốc 2 sản phẩm mỹ phẩm EVERYGREEN và xử phạt doanh nghiệp vi phạm 140 triệu đồng.",
+   "summary_en": "The Drug Administration of Vietnam recalled 2 EVERYGREEN cosmetic products nationwide and fined the violating enterprise 140 million VND.",
+   "key_points_vi": [],
+   "key_points_en": [],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "a2cf9e5a7196",
+   "source_id": "mhra-news",
+   "agency": "MHRA",
+   "source_name": "MHRA News & communications",
+   "first_seen": "2026-12-30T00:47:43+00:00",
+   "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+   "title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
+   "published": "2026-12-29",
+   "excerpt": "MHRA warns of the dangers of purchasing weight-loss products from unregulated online sellers.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo về rủi ro khi mua thuốc giảm cân qua mạng",
+   "title_en": "Warning on risks of buying weight-loss products online",
+   "summary_vi": "MHRA cảnh báo người tiêu dùng về nguy cơ sức khỏe nghiêm trọng khi mua các sản phẩm giảm cân, đặc biệt là GLP-1, từ các nguồn không được quản lý trên internet.",
+   "summary_en": "The MHRA warns consumers about serious health risks when purchasing weight-loss products, especially GLP-1 medicines, from unregulated sources online.",
+   "key_points_vi": [
+    "Chỉ mua thuốc kê đơn từ nhà thuốc uy tín",
+    "Tránh các sản phẩm giảm cân quảng cáo quá mức trên mạng",
+    "Rủi ro thuốc giả, không đảm bảo vô trùng, sai liều lượng",
+    "Báo cáo nghi vấn cho cơ quan quản lý qua Yellow Card scheme"
+   ],
+   "key_points_en": [
+    "Only buy prescription medicines from registered pharmacies",
+    "Avoid weight-loss products with 'quick fix' online claims",
+    "Risks of counterfeit, non-sterile, or incorrectly dosed drugs",
+    "Report suspicious products via the Yellow Card scheme"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a2cf9e5a7196",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "142116cc1c12",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-30T00:47:36+00:00",
+   "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
+   "title": "Cellebration LLC - 723952 - 12/17/2026",
+   "published": "2026-12-29",
+   "excerpt": "Deviations/CFR/Regulations for Human Cells, Tissues & Cellular Products (HCT/Ps)",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thư cảnh báo FDA gửi Cellebration LLC về sản phẩm tế bào gốc",
+   "title_en": "FDA Warning Letter to Cellebration LLC regarding stem cell products",
+   "summary_vi": "FDA đã gửi thư cảnh báo đến Cellebration LLC liên quan đến việc quảng cáo trái phép các sản phẩm tế bào gốc từ máu cuống rốn mà chưa được phê duyệt.",
+   "summary_en": "The FDA issued a warning letter to Cellebration LLC regarding the unauthorized marketing of umbilical cord blood-derived stem cell products that have not been approved.",
+   "key_points_vi": [
+    "Vi phạm quy định quảng cáo sản phẩm sinh học",
+    "Sản phẩm được quảng cáo sai lệch về mục đích điều trị bệnh",
+    "Cần tuân thủ quy định FD&C Act"
+   ],
+   "key_points_en": [
+    "Violation of regulations on biological product advertising",
+    "Misleading claims regarding disease treatment purposes",
+    "Compliance with the FD&C Act is required"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "142116cc1c12",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "37390f339a45",
+   "source_id": "fda-rss-biologics",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Biologics",
+   "first_seen": "2026-12-30T00:47:36+00:00",
+   "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
+   "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
+   "published": "2026-12-29",
+   "excerpt": "On October 1, 2026, the Committee will convene in open session to discuss strain selection for influenza virus vaccines for the 2027 Southern Hemisphere influenza season and provide recommendations.",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thông báo họp Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học Liên quan (VRBPAC) ngày 01/10/2026",
+   "title_en": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement",
+   "summary_vi": "FDA thông báo cuộc họp công khai của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học vào ngày 01/10/2026 để thảo luận và đưa ra khuyến nghị về việc lựa chọn chủng vắc-xin cúm cho mùa cúm Nam bán cầu năm 2027. Cuộc họp diễn ra theo hình thức trực tuyến và mở cổng tiếp nhận ý kiến đóng góp của công chúng đến hết ngày 29/09/2026.",
+   "summary_en": "The FDA announced an open meeting of the Vaccines and Related Biological Products Advisory Committee on October 1, 2026, to discuss and provide recommendations on strain selection for influenza virus vaccines for the 2027 Southern Hemisphere season. The meeting will be held online, and public comments are accepted until September 29, 2026.",
+   "key_points_vi": [
+    "Thời gian họp: Ngày 01/10/2026, từ 9:00 a.m. đến 1:00 p.m. theo giờ ET.",
+    "Nội dung chính: Thảo luận lựa chọn chủng vắc-xin cúm cho mùa cúm Nam bán cầu năm 2027.",
+    "Hạn chót gửi ý kiến đóng góp công khai qua cổng thông tin điện tử: Ngày 29/09/2026 (Mã số docket: FDA-2026-N-10232)."
+   ],
+   "key_points_en": [
+    "Meeting date: October 1, 2026, from 9:00 a.m. to 1:00 p.m. ET.",
+    "Main topic: Discussion on strain selection for influenza virus vaccines for the 2027 Southern Hemisphere season.",
+    "Deadline for public comment submissions: September 29, 2026 (Docket number: FDA-2026-N-10232)."
+   ],
+   "deadline": "2026-09-29",
+   "relevant": true,
+   "cluster_id": "37390f339a45",
+   "is_primary": true,
+   "has_deep": true
+  },
   {
    "id": "fa0df6cb2bd5",
    "source_id": "dav-press",
@@ -412,7 +711,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -447,8 +746,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
-   "is_primary": true
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
   },
   {
    "id": "247f27396ebe",
@@ -462,12 +761,24 @@
    "excerpt": "Nguồn: https://tuoitre.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "74be9feadd51",
-   "is_primary": false
+   "ai": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false,
+   "title_vi": "Thu hồi hơn 9.400 phiếu công bố mỹ phẩm vi phạm trong năm 2026",
+   "title_en": "Revocation of over 9,400 non-compliant cosmetic product notification receipts in 2026",
+   "summary_vi": "Cục Quản lý Dược đã tiến hành thu hồi hơn 9.400 phiếu công bố mỹ phẩm vi phạm trong năm 2026 nhằm siết chặt quản lý thị trường mỹ phẩm.",
+   "summary_en": "The Drug Administration of Vietnam revoked over 9,400 non-compliant cosmetic product notification receipts in 2026 to tighten market management.",
+   "key_points_vi": [
+    "Hơn 9.400 phiếu công bố mỹ phẩm bị thu hồi trong năm 2026 do vi phạm."
+   ],
+   "key_points_en": [
+    "Over 9,400 cosmetic notification receipts were revoked in 2026 due to violations."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "adfc0b75065e",
@@ -481,12 +792,26 @@
    "excerpt": "Nguồn: https://thethaovanhoa.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "74be9feadd51",
-   "is_primary": false
+   "ai": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false,
+   "title_vi": "Thu hồi số công bố 152 sản phẩm mỹ phẩm do doanh nghiệp tự xin rút",
+   "title_en": "Revocation of notification numbers for 152 cosmetic products upon voluntary withdrawal by enterprises",
+   "summary_vi": "Cục Quản lý Dược thông báo thu hồi số tiếp nhận phiếu công bố của 152 sản phẩm mỹ phẩm xuất phát từ việc doanh nghiệp tự xin rút.",
+   "summary_en": "The Drug Administration of Vietnam announced the revocation of notification receipts for 152 cosmetic products following voluntary withdrawal requests from enterprises.",
+   "key_points_vi": [
+    "152 sản phẩm mỹ phẩm bị thu hồi số công bố.",
+    "Lý do thu hồi xuất phát từ việc doanh nghiệp tự xin rút."
+   ],
+   "key_points_en": [
+    "Notification numbers for 152 cosmetic products were revoked.",
+    "The revocation stems from voluntary withdrawal requests by companies."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "82b8d96a72ea",
@@ -551,8 +876,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "a3eaa7ca6c77",
-   "is_primary": true
+   "cluster_id": "b2800ff0f6d6",
+   "is_primary": false
   },
   {
    "id": "e396df5de63a",
@@ -566,12 +891,26 @@
    "excerpt": "Nguồn: https://cafebiz.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "74be9feadd51",
-   "is_primary": false
+   "ai": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false,
+   "title_vi": "Thu hồi số công bố 152 sản phẩm mỹ phẩm bao gồm nhiều dầu gội, sữa rửa mặt",
+   "title_en": "Revocation of notification numbers for 152 cosmetics including various shampoos and facial cleansers",
+   "summary_vi": "Danh sách 152 sản phẩm mỹ phẩm bị Cục Quản lý Dược thu hồi số tiếp nhận phiếu công bố bao gồm nhiều mặt hàng thông dụng như dầu gội và sữa rửa mặt.",
+   "summary_en": "The list of 152 cosmetic products with revoked notification receipts by the Drug Administration of Vietnam includes common items such as shampoos and facial cleansers.",
+   "key_points_vi": [
+    "Thu hồi số công bố của 152 mỹ phẩm.",
+    "Nhiều sản phẩm thuộc nhóm dầu gội và sữa rửa mặt nằm trong danh sách."
+   ],
+   "key_points_en": [
+    "Revocation of notification numbers for 152 cosmetics.",
+    "Many items in the list include shampoos and facial cleansers."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "29ca5c7b768a",
@@ -585,12 +924,26 @@
    "excerpt": "Nguồn: https://kienthuc.net.vn",
    "date_checked": true,
    "category": "Cảnh báo an toàn/Thu hồi",
-   "status": "Không áp dụng",
-   "importance": 3,
+   "status": "Final",
+   "importance": 2,
    "guideline_codes": [],
-   "ai": false,
-   "cluster_id": "74be9feadd51",
-   "is_primary": false
+   "ai": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false,
+   "title_vi": "Cục Quản lý Dược thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+   "title_en": "DAV revokes 152 cosmetic notification numbers belonging to 9 enterprises",
+   "summary_vi": "Cục Quản lý Dược ban hành quyết định thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm thuộc sở hữu của 9 doanh nghiệp khác nhau.",
+   "summary_en": "The Drug Administration of Vietnam issued decisions to revoke 152 cosmetic notification receipt numbers belonging to 9 different enterprises.",
+   "key_points_vi": [
+    "Thu hồi 152 số công bố mỹ phẩm.",
+    "Liên quan đến 9 doanh nghiệp chịu trách nhiệm đưa sản phẩm ra thị trường."
+   ],
+   "key_points_en": [
+    "Revocation of 152 cosmetic notification numbers.",
+    "Involves 9 enterprises responsible for marketing the products."
+   ],
+   "deadline": "",
+   "relevant": true
   },
   {
    "id": "e7c0345f48ca",
@@ -1546,7 +1899,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1579,7 +1932,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1612,7 +1965,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1678,7 +2031,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1711,8 +2064,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
-   "is_primary": true
+   "cluster_id": "ec96116c45d4",
+   "is_primary": false
   },
   {
    "id": "e188c5d2e170",
@@ -1744,7 +2097,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -1779,7 +2132,40 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "a92fcd1c512f",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEZhZm9FVUR2TFRoUUtaWmxFNWVlQmxMTGtheW9BNWg5eFM4SVNFNnlrOHlaOG11UnVUR21XQWp6SE5PREtoSEh1S2c0SkRGTzZRbFhSdHdTRnBXMUZEdXpyQ0twMjBPckpOcklwbFNHVzhXUl9kelpOTkhDWUlla1ZOejhoekFzYlc2VzV3OTdVYzdKVjFHdTJERDFCUzJETkwtaS1UalROOXBK?oc=5",
+   "title": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+   "published": "2026-12-26",
+   "excerpt": "Nguồn: https://sohuutritue.net.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+   "title_en": "Nationwide recall of 2 batches of Herba Luxe hair conditioner lacking marketing authorization",
+   "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi trên toàn quốc đối với 2 lô sản phẩm dầu xả Herba Luxe do chưa được cấp phép lưu hành theo quy định.",
+   "summary_en": "The Drug Administration of Vietnam issued a nationwide recall for 2 batches of Herba Luxe hair conditioner because they had not been licensed for circulation.",
+   "key_points_vi": [
+    "Sản phẩm bị thu hồi: Dầu xả Herba Luxe (2 lô).",
+    "Lý do: Sản phẩm chưa được cấp phép lưu hành."
+   ],
+   "key_points_en": [
+    "Recalled product: Herba Luxe hair conditioner (2 batches).",
+    "Reason: Products were not licensed for distribution."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1845,7 +2231,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -1878,7 +2264,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -1911,7 +2297,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -1975,7 +2361,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2010,7 +2396,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -2041,7 +2427,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -2074,7 +2460,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -2107,7 +2493,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "74be9feadd51",
+   "cluster_id": "5bda3112eb51",
    "is_primary": false
   },
   {
@@ -2140,7 +2526,73 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
+   "is_primary": false
+  },
+  {
+   "id": "5bda3112eb51",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWxCemlWVHI5T1o4aXZUcFRhR0d3cUdvNkZxSEEzV0hjRVNLU2FTOU1RdWFuTjc2QWxza0tEa3E2Mm9wVGVNZjV5NzE5b04xY2Y2cUFRbGdBOENqb2FUS3h3NEpvY2NxQ3NMWkd2cklYaC1OOTRqeE9Md2hWR09sVDJLQ1hSWUlZVUVkQWc0LVdrblQ0aGJadHBWTW1OOUNuNGt3Z2tnaHRrUlN2MFc5VkQ3X2ZEQkdtSE1JdVdYOWo2dw?oc=5",
+   "title": "Thu hồi 2 số tiếp nhận Phiếu công bố mỹ phẩm của Công ty TNHH TMDV Hoàng Giang",
+   "published": "2026-12-25",
+   "excerpt": "Nguồn: https://khoahocdoisong.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi 2 số tiếp nhận Phiếu công bố mỹ phẩm của Công ty TNHH TMDV Hoàng Giang",
+   "title_en": "Revocation of 2 cosmetic notification receipt numbers of Hoang Giang Trading and Service Co., Ltd.",
+   "summary_vi": "Cục Quản lý Dược quyết định thu hồi 2 số tiếp nhận phiếu công bố mỹ phẩm đã cấp cho Công ty TNHH TMDV Hoàng Giang.",
+   "summary_en": "The Drug Administration of Vietnam decided to revoke 2 cosmetic notification receipt numbers previously issued to Hoang Giang Trading and Service Co., Ltd.",
+   "key_points_vi": [
+    "Đơn vị bị thu hồi: Công ty TNHH TMDV Hoàng Giang.",
+    "Số lượng: 2 số tiếp nhận phiếu công bố mỹ phẩm."
+   ],
+   "key_points_en": [
+    "Affected entity: Hoang Giang Trading and Service Co., Ltd.",
+    "Quantity: 2 cosmetic notification receipt numbers."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": true
+  },
+  {
+   "id": "d962a3c717bb",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUnZ5bndFZkxWWkdSODl3eDAtWlVHM25yanZMbnZrM3o0UXZXZXpHSTczN3l4Mk9ZNVFZWTYtcDV3eFpYLUotUXE2bGVKUWlHSEVkdFZEYUJZalZsZ0tmNWxiVmlmTnBndldaRjNjcmlDaklFR3cxSF9ZU084dnVkRTMyZ2hQSHdWSXBMdW9sS1lGWHNiVEJHRDNyTzBpZjNObExRTzVkdE1GOHJZcFVvT1Q5Wlc3MzZ5Nm5QS1ZiUmRjWml4OVUxMw?oc=5",
+   "title": "Bộ Y tế thu hồi 1 lô thuốc bổ sung vitamin B trên toàn quốc: Người dân cần kiểm tra ngay",
+   "published": "2026-12-25",
+   "excerpt": "Nguồn: https://cafebiz.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi toàn quốc một lô thuốc bổ sung vitamin B",
+   "title_en": "Nationwide recall of one batch of vitamin B supplement medication",
+   "summary_vi": "Bộ Y tế/Cục Quản lý Dược ban hành quyết định thu hồi trên toàn quốc đối với một lô thuốc bổ sung vitamin B do không đạt tiêu chuẩn chất lượng.",
+   "summary_en": "The Ministry of Health/Drug Administration of Vietnam issued a nationwide recall for a batch of vitamin B supplement medication due to failure to meet quality standards.",
+   "key_points_vi": [
+    "Mặt hàng bị thu hồi: Thuốc bổ sung vitamin B (1 lô).",
+    "Phạm vi thu hồi: Toàn quốc."
+   ],
+   "key_points_en": [
+    "Recalled product: Vitamin B supplement medication (1 batch).",
+    "Scope: Nationwide."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2173,7 +2625,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "a3eaa7ca6c77",
+   "cluster_id": "b2800ff0f6d6",
    "is_primary": false
   },
   {
@@ -2206,7 +2658,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2237,7 +2689,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2268,7 +2720,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2299,7 +2751,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2332,8 +2784,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3b77edd29888",
-   "is_primary": true
+   "cluster_id": "39c7897c0a31",
+   "is_primary": false
   },
   {
    "id": "f5541aa4d7fe",
@@ -2398,7 +2850,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2431,7 +2883,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2497,7 +2949,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2530,7 +2982,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2563,7 +3015,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2596,8 +3048,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "a3eaa7ca6c77",
-   "is_primary": false
+   "cluster_id": "b2800ff0f6d6",
+   "is_primary": true
   },
   {
    "id": "4b8bc093ca28",
@@ -2629,7 +3081,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2662,8 +3114,41 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
+  },
+  {
+   "id": "d1ea67ccd502",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjlHSWduVm1hc1VPZTBJazVoTEw2WW84ejlGYWl0a2FvTkdlUWJyQ1ZVY0Jfa0FJVmpFSGt5aEFHOFBnOHE1RW4xWnFnY0RKdGtNUFRXTDZ6ZGpmUV9nbktvOXI2MU1TdUlOaU5kQU5DUFYyYkpUbzhETWEwNnVkM2h5ZGZpYmhPTU5Vbw?oc=5",
+   "title": "Siết quản lý thị trường dược phẩm, ngăn chặn hàng giả",
+   "published": "2026-12-24",
+   "excerpt": "Nguồn: https://cand.vn",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Siết chặt quản lý thị trường dược phẩm và phòng chống hàng giả",
+   "title_en": "Tightening pharmaceutical market management and preventing counterfeit drugs",
+   "summary_vi": "Các cơ quan quản lý đẩy mạnh công tác kiểm tra, siết chặt quản lý thị trường dược phẩm nhằm ngăn chặn hiệu quả tình trạng thuốc giả, bảo vệ quyền lợi người tiêu dùng.",
+   "summary_en": "Regulatory authorities are intensifying inspections and tightening pharmaceutical market management to effectively prevent counterfeit medicines and protect consumer rights.",
+   "key_points_vi": [
+    "Tăng cường siết chặt quản lý thị trường dược phẩm.",
+    "Mục tiêu ngăn chặn và đẩy lùi hàng giả."
+   ],
+   "key_points_en": [
+    "Enhancing strict management of the pharmaceutical market.",
+    "Aiming to prevent and push back counterfeit goods."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "d1ea67ccd502",
+   "is_primary": true
   },
   {
    "id": "573587b177ce",
@@ -2695,7 +3180,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2728,7 +3213,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "a3eaa7ca6c77",
+   "cluster_id": "b2800ff0f6d6",
    "is_primary": false
   },
   {
@@ -2790,7 +3275,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2823,7 +3308,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -2858,7 +3343,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -2893,7 +3378,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -2928,7 +3413,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -2963,7 +3448,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -2996,7 +3481,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3031,7 +3516,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3066,7 +3551,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -3101,7 +3586,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3134,7 +3619,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3167,7 +3652,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3202,7 +3687,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "7c1f2e36e4c5",
+   "cluster_id": "ec96116c45d4",
    "is_primary": false
   },
   {
@@ -3235,8 +3720,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "da0089010f74",
-   "is_primary": true
+   "cluster_id": "d1ea67ccd502",
+   "is_primary": false
   },
   {
    "id": "d5351742a645",
@@ -3268,7 +3753,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3303,8 +3788,41 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
+  },
+  {
+   "id": "326daf1c26a3",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTktaVlGWnU0ajM2SFVsNUp4TVdNVjRJaXRpb2FmVk5xNzBzT1pHLUs0Q01oY1FjOTZsUW1mOEVOUE9sSUo0c1prN1NFWXJSTmNlRmRIUVpaZ08yQnd1QXMwcVFoUjRLeVZkLXlsZDk4M0pFb1F6SmdiOVdFVUMxMjE4X0c4SC1IVXJ3dTdueUl2akw2dlo3Q0k3NV9KLU1GYVdYUWZOclFaSDM4UkJFMndOVQ?oc=5",
+   "title": "Cục Quản lý Dược yêu cầu thu hồi lô kem nám Lena – IQ không đạt chuẩn",
+   "published": "2026-12-23",
+   "excerpt": "Nguồn: https://khoahocdoisong.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cục Quản lý Dược yêu cầu thu hồi lô kem nám Lena – IQ không đạt chuẩn",
+   "title_en": "DAV mandates recall of non-standard Lena – IQ melasma cream batch",
+   "summary_vi": "Cục Quản lý Dược ra thông báo yêu cầu thu hồi trên thị trường lô sản phẩm kem nám Lena – IQ do không đạt tiêu chuẩn chất lượng quy định.",
+   "summary_en": "The Drug Administration of Vietnam issued a notice requiring the market recall of a batch of Lena – IQ melasma cream due to failure to meet established quality standards.",
+   "key_points_vi": [
+    "Sản phẩm thu hồi: Kem nám Lena – IQ.",
+    "Lý do: Không đạt chuẩn chất lượng."
+   ],
+   "key_points_en": [
+    "Recalled product: Lena – IQ melasma cream.",
+    "Reason: Failure to meet quality standards."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "326daf1c26a3",
+   "is_primary": true
   },
   {
    "id": "747495245ec3",
@@ -3336,7 +3854,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3369,7 +3887,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3402,7 +3920,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3435,7 +3953,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3470,7 +3988,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3503,7 +4021,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3536,7 +4054,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3569,7 +4087,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3602,7 +4120,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3637,7 +4155,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3670,7 +4188,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3703,7 +4221,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3736,7 +4254,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3769,7 +4287,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3800,7 +4318,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3864,7 +4382,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3895,7 +4413,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3928,7 +4446,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3959,7 +4477,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -3992,7 +4510,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4025,7 +4543,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4058,7 +4576,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3b77edd29888",
+   "cluster_id": "39c7897c0a31",
    "is_primary": false
   },
   {
@@ -4217,7 +4735,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4250,7 +4768,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4283,7 +4801,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4685,7 +5203,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4704,7 +5222,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng",
    "title_en": "Ministry of Health Recalls Nationwide Defective Cosmetic Batches",
@@ -4735,7 +5253,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi toàn quốc 122 sản phẩm mỹ phẩm",
    "title_en": "DAV Suspends Circulation and Recalls 122 Cosmetic Products Nationwide",
@@ -4784,7 +5302,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4803,7 +5321,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Bộ Y tế thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm",
    "title_en": "Ministry of Health Recalls Series of Violating Cosmetic Products",
@@ -4834,7 +5352,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm không đạt chuẩn CGMP-ASEAN",
    "title_en": "122 Cosmetic Lines Mandated for Recall and Destruction Due to CGMP-ASEAN Non-Compliance",
@@ -4867,7 +5385,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
    "title_en": "Nationwide Recall and Destruction of 41 Cosmetic Products from Trang Ly Company",
@@ -4914,7 +5432,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -4933,7 +5451,7 @@
    "importance": 2,
    "guideline_codes": [],
    "ai": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false,
    "title_vi": "Đình chỉ lưu hành và thu hồi 165 mỹ phẩm cùng 2 lô dầu xả chưa đủ điều kiện",
    "title_en": "Suspension and Recall of 165 Cosmetics and 2 Conditioner Batches Lacking Conditions",
@@ -5015,7 +5533,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5050,7 +5568,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5085,7 +5603,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5120,7 +5638,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5155,7 +5673,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5190,7 +5708,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5225,7 +5743,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5260,7 +5778,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5295,7 +5813,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5330,7 +5848,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5363,7 +5881,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5396,8 +5914,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
-   "is_primary": true
+   "cluster_id": "326daf1c26a3",
+   "is_primary": false
   },
   {
    "id": "fc6c91220843",
@@ -5429,7 +5947,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -5756,7 +6274,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6583,7 +7101,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6651,7 +7169,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6686,7 +7204,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6721,7 +7239,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6754,7 +7272,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -6918,7 +7436,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -7001,7 +7519,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -7034,7 +7552,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -7061,7 +7579,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -7088,7 +7606,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "3f377ac425a1",
+   "cluster_id": "326daf1c26a3",
    "is_primary": false
   },
   {
@@ -8866,7 +9384,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "e6d65ef7038a",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "0567356a627e",
@@ -8901,7 +9420,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "0567356a627e",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "808772b81368",
@@ -8977,7 +9497,8 @@
    "deadline": "2027-02-01",
    "relevant": true,
    "cluster_id": "0e5ac8513ff3",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "155258518777",
@@ -9012,7 +9533,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "155258518777",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "cb942d48316e",
@@ -9355,7 +9877,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "c868aba009fe",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "46a8fbe40ec0",
@@ -12541,6 +13064,39 @@
    "deadline": "2027-01-13",
    "relevant": true,
    "date_checked": true
+  },
+  {
+   "id": "724e7b33eee2",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-30T00:47:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamFvNi1VeDVGRXJxQ00tLWNvZXdhal9DdkNmTmtSelF3LVJ2TmNBREFlNnlQcW94bThNNFhmcHhsZE51cWw0b3ZZMmFJaXBhQTdYZW00dXFqUlBTbFFDU2xiUjRsYUpKbmJhLTBwQ2hOZl9PRk5DZVFIWHAwZXY5OFJORE5RUld0aW5KM1pid1N4NUdReC1qeVpNRm9vNVN3TE82dkZLMENIaDVKRHZOdWFmajBHamFjWlhtZHhR?oc=5",
+   "title": "Công ty Traphaco bị chỉ ra loạt sai phạm, Cục Quản lý Dược nói gì về chất lượng thuốc?",
+   "published": "2026-12-13",
+   "excerpt": "Nguồn: https://tienphong.vn",
+   "date_checked": true,
+   "category": "GMP/Thanh tra",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cục Quản lý Dược phản hồi về sai phạm tại Công ty Traphaco",
+   "title_en": "Drug Administration of Vietnam (DAV) responds to violations at Traphaco",
+   "summary_vi": "Bài viết đề cập đến các sai phạm tại Công ty Traphaco và phản hồi của Cục Quản lý Dược (DAV) về vấn đề kiểm soát chất lượng thuốc sau các vi phạm này.",
+   "summary_en": "The article reports on violations found at Traphaco and the response from the Drug Administration of Vietnam (DAV) regarding drug quality control measures following these findings.",
+   "key_points_vi": [
+    "Công ty Traphaco bị chỉ ra loạt sai phạm",
+    "DAV đưa ra quan điểm về chất lượng thuốc và quản lý"
+   ],
+   "key_points_en": [
+    "Traphaco identified with a series of violations",
+    "DAV provides a statement on drug quality and regulation"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "d79fa2ea860c",
+   "is_primary": false
   },
   {
    "id": "5ca3cc221355",
@@ -18481,6 +19037,39 @@
    "deadline": "",
    "relevant": true,
    "has_deep": true
+  },
+  {
+   "id": "748f6bc71057",
+   "source_id": "eca-gmp-news",
+   "agency": "Tổng hợp",
+   "source_name": "ECA GMP News",
+   "first_seen": "2026-12-30T00:47:47+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00MmlMcVBIZXhrX3VPbDVXR3h1dmpVaWdkbmhpbXBzVWx6MmJlZzNNMmF3NEh5bkozb2RmM1pNTG9WaWgzbHpVaWFwNmxRMW1paW5wU3dOM0JzbktBVVZ5YjN1RlpwcEFCbGZIcnl6RFFkdDJuOFc3MEF0ZHc?oc=5",
+   "title": "EU Pharma Package: Final Approval - GMP-Compliance.org",
+   "published": "2026-12-02",
+   "excerpt": "Nguồn: https://www.gmp-compliance.org",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Phê duyệt gói quy định dược phẩm mới của EU (EU Pharma Package)",
+   "title_en": "Final approval of the new EU Pharma Package",
+   "summary_vi": "Gói quy định dược phẩm mới của Liên minh Châu Âu (EU Pharma Package) đã nhận được phê duyệt cuối cùng. Văn bản này mang lại những thay đổi quan trọng trong khuôn khổ pháp lý dược phẩm tại EU.",
+   "summary_en": "The new EU Pharma Package has received final approval. This legislative package introduces significant changes to the pharmaceutical regulatory framework within the EU.",
+   "key_points_vi": [
+    "EU Pharma Package đã được phê duyệt chính thức",
+    "Ảnh hưởng đến khung pháp lý dược phẩm EU"
+   ],
+   "key_points_en": [
+    "EU Pharma Package has been officially approved",
+    "Impacts the EU pharmaceutical regulatory framework"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "748f6bc71057",
+   "is_primary": true
   },
   {
    "id": "524d5d9d273b",

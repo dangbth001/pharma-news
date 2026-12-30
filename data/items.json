@@ -1,5 +1,452 @@
 [
  {
+  "id": "f0b97cafce5f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1doU2dEYm5XRS14aGtZVUtPZXBfMHhyb21CVDEyQTF5eF9yYkpnYVl1OEpjZzVtcXhEY1k3Vmx1VWxzcU9ZM3l4c0d4U0t1elE0bUpYZHFlR0pKSmJkX2dqWGJQbmtzT2wyRTQtYnBjQnlwblVWRmtseXVUdWw1SFltRzRvc3NZTXBkTHJRbXdpanBQWXgyVXJDM2dhVmxH?oc=5",
+  "title": "Thu hồi toàn quốc 2 lô mặt nạ đất sét do MON đưa ra thị trường",
+  "published": "2026-12-30",
+  "excerpt": "Nguồn: https://viettimes.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 2 lô mặt nạ đất sét của MON",
+  "title_en": "Recall of 2 batches of MON clay masks",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi toàn quốc 2 lô mặt nạ đất sét do MON phân phối. Thông tin dựa trên báo cáo từ nguồn tin báo chí.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of 2 batches of clay masks distributed by MON. Information is based on press reports.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
+ },
+ {
+  "id": "7303a647c5b3",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWJTR2lUYkx5WWdfRlVzMkVMQjBBVlR6V043c2VxbDA2NkVZY2VOb21QT2J1anJxSll6MGM0TGlTX2hTRU42b0tqMUplb0dNVW94WlZ4WEZWVDQzVlZXNFh6Mjh0cU0yRlRmaXVlTXVPYjV1Zy1zZ3J3WThuenRxQnFxMGVqd2dtT1VPdG43NTVxX0c1cmRycUJVU1Z3U3g1cGZJ?oc=5",
+  "title": "Đình chỉ lưu hành, thu hồi 2 lô mặt nạ đất sét nha đam và ôliu",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://laodong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đình chỉ và thu hồi 2 lô mặt nạ đất sét nha đam và ôliu",
+  "title_en": "Suspension and recall of 2 batches of aloe vera and olive clay masks",
+  "summary_vi": "Cục Quản lý Dược ra quyết định đình chỉ lưu hành và thu hồi trên toàn quốc 2 lô sản phẩm mặt nạ đất sét nha đam và ôliu.",
+  "summary_en": "The Drug Administration of Vietnam issued a decision to suspend and recall nationwide 2 batches of aloe vera and olive clay mask products.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
+ },
+ {
+  "id": "ec96116c45d4",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWI5NVZQcmx1VjQtc09iYThGOGhhSVE1eFdMMlJFSGN4dXpPQ1Q4TU1hcGNZMml3U1BoMDh4WV9OeHgxZkNhbWk1TElEQ1lkem5pYmx5RkdsSXJkVjd1SDl3U0hoUXBVcUNTaWpNcHR1RGFBVkZ6dGxSU1ctZUtNQmxNYTlENXlSTjdKalJVazhDeGpQY0l2VUotVThySTVKeUhja3BuTmFYNVJEX1AyOEw2cVk?oc=5",
+  "title": "Thu hồi trên toàn quốc lô Meyer Vita BP không đạt chất lượng mức độ 2",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc thuốc Meyer Vita BP",
+  "title_en": "Nationwide recall of Meyer Vita BP",
+  "summary_vi": "Cục Quản lý Dược đã thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt chất lượng mức độ 2.",
+  "summary_en": "The Drug Administration of Vietnam has announced a nationwide recall of the Meyer Vita BP batch due to failure to meet level 2 quality standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "ec96116c45d4",
+  "is_primary": true
+ },
+ {
+  "id": "13c53ed7e77e",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNXlvVnVJd3hEM0twSEJQay1INjI4ODd2YzB3c01yV1RrS2xJVVpKbWNmdHRTeUc2R3dnUHE3ZmwySTU5SGhzS291eG5jRnE4aENNSEpBRHJQQlBWTVdIZTJESUZqRVFMT2ZLYl9OQzJSeFZqN040TThwNVozLU1PeFhHb0VvRmVlQV90c283RVc4NHFUMWdwM3BPMlVhWWVPYTJ3RTFWRDNzYnJsd2NPaDRQQVlWMXRB?oc=5",
+  "title": "Cục Quản lý Dược yêu cầu bảo đảm đủ thuốc dịp Tết Đinh Mùi 2027",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://thanhtra.com.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Đảm bảo cung ứng thuốc dịp Tết Đinh Mùi 2027",
+  "title_en": "Ensuring drug supply for the 2027 Lunar New Year",
+  "summary_vi": "Cục Quản lý Dược yêu cầu các đơn vị triển khai kế hoạch bảo đảm cung ứng đầy đủ thuốc phục vụ nhu cầu khám chữa bệnh trong dịp Tết Đinh Mùi 2027.",
+  "summary_en": "The Drug Administration of Vietnam requires units to implement plans to ensure adequate drug supply for medical treatment needs during the 2027 Lunar New Year.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "13c53ed7e77e",
+  "is_primary": true
+ },
+ {
+  "id": "39c7897c0a31",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHJUdV9NTV9CRVpWS1J0ZUZBYnkyNVZFMXl2emVhR2hma1BKN1ZFQUlzc0dBS2ZUamxqb29WQ1lJU0xpVzVTZ0d5Q1VtWVZiNm9SWTBXaTczdnJNU2hFdUFZT0pHSkU5OGdmT19rc3JfaDdTdUdkRVRpU3d6QzJNS2NCSUFleUpnWm5oWl80TXRUOVBCUWw0NGs0U1F6cWhtTWFQS3EwdDlya3l6?oc=5",
+  "title": "Siết quản lý giá thuốc, ngăn tăng giá bất hợp lý dịp Tết",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://dantri.com.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Tăng cường quản lý giá thuốc dịp Tết",
+  "title_en": "Strengthening drug price management during the holiday season",
+  "summary_vi": "Cục Quản lý Dược siết chặt quản lý giá thuốc nhằm ngăn chặn tình trạng tăng giá bất hợp lý trong dịp Tết sắp tới.",
+  "summary_en": "The Drug Administration of Vietnam is tightening drug price management to prevent unreasonable price hikes during the upcoming holiday.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "39c7897c0a31",
+  "is_primary": true
+ },
+ {
+  "id": "10e7c49464c5",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWQ0UjNHQzFUNWttQk5JODdodWdRMjA4alBLZV92dXlSOWM1QVludnctUV9kU2xuRVRjSGRYWG9WaHNtalpvc0lEeDVjTlY5Sk5VeFZ5UWhjNzM1WWJvR085SHRwcU93WUtseUNfS0oyV251RWYyeDJESnNjaWdrRnFiSFFKY19JNVRCRUgtVmtGT2RhZDQ5NDU3T1RMYldVdW1UeWRFcEk4LTh4N2xr?oc=5",
+  "title": "Thêm loạt kem dưỡng trắng da, kem nám bị thu hồi trên toàn quốc",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://thegioitiepthi.danviet.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi loạt kem dưỡng trắng và trị nám",
+  "title_en": "Recall of various skin whitening and anti-melasma creams",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi trên toàn quốc nhiều sản phẩm kem dưỡng trắng da và kem trị nám không đảm bảo chất lượng.",
+  "summary_en": "The Drug Administration of Vietnam announced a nationwide recall of various skin whitening and anti-melasma cream products that do not meet quality standards.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
+ },
+ {
+  "id": "0b3edb086be6",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1hDTmZDNUZseVNvYzA0ZmVpY2dJX0tWR0M0d1d1QTFFamxkSnhUWTNDRHp3Y0g5UjNaQlVSUDg2a0tkQjVkRU9hN3hkT2xmSXBNdUZaUFBiRWhyRTJLLUcxS1B5SXRTZGd1NU02YVBnRHczelFWX3piUnZJMkZKX2o3TFlZM3JQT19OQUIycmFhSC0zVzZ0V0NoWVVGanQ4amF1OUlPd2JsZTNXdDFzQmxCM1VyS3lKRWFJOFhmZlRndw?oc=5",
+  "title": "Hai mỹ phẩm EVERYGREEN bị thu hồi toàn quốc, doanh nghiệp bị phạt 140 triệu đồng",
+  "published": "2026-12-29",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi mỹ phẩm EVERYGREEN và xử phạt doanh nghiệp",
+  "title_en": "Recall of EVERYGREEN cosmetics and enterprise penalty",
+  "summary_vi": "Cục Quản lý Dược thu hồi toàn quốc 2 sản phẩm mỹ phẩm EVERYGREEN và xử phạt doanh nghiệp vi phạm 140 triệu đồng.",
+  "summary_en": "The Drug Administration of Vietnam recalled 2 EVERYGREEN cosmetic products nationwide and fined the violating enterprise 140 million VND.",
+  "key_points_vi": [],
+  "key_points_en": [],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
+ },
+ {
+  "id": "a2cf9e5a7196",
+  "source_id": "mhra-news",
+  "agency": "MHRA",
+  "source_name": "MHRA News & communications",
+  "first_seen": "2026-12-30T00:47:43+00:00",
+  "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+  "title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
+  "published": "2026-12-29",
+  "excerpt": "MHRA warns of the dangers of purchasing weight-loss products from unregulated online sellers.",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cảnh báo về rủi ro khi mua thuốc giảm cân qua mạng",
+  "title_en": "Warning on risks of buying weight-loss products online",
+  "summary_vi": "MHRA cảnh báo người tiêu dùng về nguy cơ sức khỏe nghiêm trọng khi mua các sản phẩm giảm cân, đặc biệt là GLP-1, từ các nguồn không được quản lý trên internet.",
+  "summary_en": "The MHRA warns consumers about serious health risks when purchasing weight-loss products, especially GLP-1 medicines, from unregulated sources online.",
+  "key_points_vi": [
+   "Chỉ mua thuốc kê đơn từ nhà thuốc uy tín",
+   "Tránh các sản phẩm giảm cân quảng cáo quá mức trên mạng",
+   "Rủi ro thuốc giả, không đảm bảo vô trùng, sai liều lượng",
+   "Báo cáo nghi vấn cho cơ quan quản lý qua Yellow Card scheme"
+  ],
+  "key_points_en": [
+   "Only buy prescription medicines from registered pharmacies",
+   "Avoid weight-loss products with 'quick fix' online claims",
+   "Risks of counterfeit, non-sterile, or incorrectly dosed drugs",
+   "Report suspicious products via the Yellow Card scheme"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý thuốc và sản phẩm y tế Anh Quốc (MHRA) đưa ra cảnh báo vào thời điểm đầu năm mới, khi nhu cầu giảm cân và cải thiện vóc dáng tăng cao. Thông cáo nhằm ngăn chặn tình trạng người dân mua các sản phẩm giảm cân, đặc biệt là thuốc nhóm GLP-1, từ các nguồn trực tuyến không được quản lý.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a warning amidst the New Year period when resolutions to lose weight and improve health peak. The release aims to deter the public from purchasing weight-loss products, particularly GLP-1 medications, from unregulated online sources.",
+   "details_vi": [
+    "MHRA đưa ra cảnh báo chính thức về các mối nguy hại khi mua sản phẩm giảm cân từ các nhà cung cấp trực tuyến không được quản lý.",
+    "Tất cả các loại thuốc quản lý cân nặng, bao gồm toàn bộ các thuốc nhóm GLP-1, là thuốc kê đơn (POM) và chỉ được cung cấp bởi nhà thuốc đăng ký hoặc chuyên gia y tế sau khi đánh giá cá nhân.",
+    "Việc mua thuốc từ các nguồn trôi nổi trên internet hoặc mạng xã hội tiềm ẩn nguy cơ hàng giả, bị ô nhiễm do không sản xuất trong điều kiện vô trùng, sai hàm lượng hoặc chứa hoạt chất mạnh không ghi trên nhãn.",
+    "Các rủi ro sức khỏe nghiêm trọng có thể xảy ra bao gồm vấn đề về tim mạch, tác dụng tâm lý và hạ đường huyết nguy hiểm.",
+    "Trường hợp thực tế của người nổi tiếng Aisleyne Horgan-Wallace được dẫn chứng, khi cô tiêm nhầm hàm lượng semaglutide gấp 8 lần liều an toàn mua trực tuyến, dẫn đến nôn mửa, mờ mắt và ngất xỉu.",
+    "MHRA khuyến cáo không mua thuốc kê đơn mà không có đơn, chỉ mua từ các nhà thuốc đã đăng ký tại Anh (GPhC) hoặc Bắc Ireland (PSNI).",
+    "Người tiêu dùng cần tránh xa các sản phẩm quảng cáo trên mạng xã hội cam kết 'giảm cân nhanh', 'kết quả kỳ diệu' hoặc giá rẻ bất thường.",
+    "Cơ quan quản lý kêu gọi báo cáo các website hoặc sản phẩm khả nghi qua hệ thống Yellow Card của MHRA."
+   ],
+   "details_en": [
+    "The MHRA issued an official warning regarding the dangers of purchasing weight-loss products from unregulated online suppliers.",
+    "All weight management medicines, including all GLP-1 medications, are prescription-only medicines (POM) and should only be supplied by registered pharmacies or healthcare professionals following individual assessments.",
+    "Purchasing medicines from unregulated online sources or social media carries risks of counterfeiting, contamination due to non-sterile manufacturing, incorrect dosages, or unlisted potent ingredients.",
+    "Severe health risks include heart problems, psychological effects, and dangerously low blood sugar levels.",
+    "A real-world case involving media personality Aisleyne Horgan-Wallace is cited, who injected eight times the safe dose of semaglutide bought online, leading to severe vomiting, blurred vision, and unconsciousness.",
+    "The MHRA advises against buying prescription-only medicines without a prescription and mandates purchasing only from registered UK pharmacies via the General Pharmaceutical Council (GPhC) or Pharmaceutical Society of Northern Ireland (PSNI).",
+    "Consumers must avoid weight-loss products promoted on social media promising 'quick fixes', 'miracle results', or unusually low prices.",
+    "The agency urges the public to report suspicious websites or products through the MHRA's Yellow Card scheme."
+   ],
+   "affected_vi": "Người tiêu dùng có nhu cầu giảm cân tại Vương quốc Anh, các nhà cung cấp thuốc trực tuyến bất hợp pháp và các nền tảng mạng xã hội quảng cáo sản phẩm giảm cân.",
+   "affected_en": "Consumers seeking weight loss in the UK, illegal online medicine suppliers, and social media platforms advertising weight-loss products.",
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "event_vi": "MHRA phát hành thông cáo báo chí cảnh báo về rủi ro khi mua thuốc giảm cân trực tuyến không rõ nguồn gốc.",
+     "event_en": "The MHRA published a press release warning against the risks of buying unregulated online weight-loss medicines."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp dược và cơ quan quản lý cần tăng cường kiểm soát kênh phân phối trực tuyến đối với các thuốc kê đơn, đặc biệt là nhóm GLP-1.",
+    "Cần nâng cao nhận thức cộng đồng về rủi ro mua thuốc trôi nổi qua mạng xã hội và các trang thương mại điện tử không chính thống.",
+    "Lưu ý các tiêu chuẩn phân phối thuốc hợp pháp qua nhà thuốc được cấp phép theo quy định tại thị trường sở tại."
+   ],
+   "implications_en": [
+    "Pharmaceutical companies and regulatory bodies should strengthen oversight of online distribution channels for prescription drugs, especially GLP-1 receptor agonists.",
+    "Public awareness campaigns should be enhanced regarding the risks of acquiring unverified medicines via social media and unofficial e-commerce sites.",
+    "Attention should be paid to compliant distribution standards through licensed pharmacies as mandated by local regulations."
+   ],
+   "source_excerpt": "Press release Don't let weight-loss quick fixes be a fast track to dangerous side-effects MHRA warns of the dangers of purchasing weight-loss products from unregulated online sellers. From: Medicines and Healthcare products Regulatory Agency Published: 29 December 2026 With the season’s celebrations over, many of us are considering our New Year resolutions which could include thinking about our health. However, while positive lifestyle changes can benefit us, we all need to be aware of the dangers of purchasing weight-loss products from unregulated online sellers, said the Medicines and Healthcare products Regulatory Agency (MHRA) today (29 December 2026). Advertisements for medicines used for weight management – including all GLP-1 medicines - might promise a quick weight-loss fix, but because these are powerful drugs, they are prescription only. This means they should only ever be supplied by a registered pharmacy or healthcare professional following an individual assessment to ensure they are safe and appropriate for the patient. If we buy any medicine from an unregulated source – such as on a website or through social media – there is a risk that they could be fake, contaminated because they haven’t been made in sterile conditions, contain an incorrect dose, or include powerful ingredients not listed on the packaging. Any of these can lead to dangerous side effects such as heart problems, psychological effects and dangerously low blood sugar. Jenn Matthissen, from the MHRA’s Safety and Surveillance team, said: “Many of us will be thinking about our health in the New Year, but products sold online promising ‘miracle weight-loss results’ or ‘weight-loss quick fixes’ could be dangerous and seriously compromise your health or worse. It’s not worth the risk. You should only take medicines prescribed by a medical professional. “If you are considering weight-loss treatment, talk to your GP, pharmacist or another qualified healthcare professional. More information on what you need to know about weight-loss medicines is available on the MHRA’s dedicated page .” Reality TV star and influencer Aisleyne Horgan-Wallace has spoken publicly about how she was a victim of criminal suppliers after taking what she believed was “an easy fix” she’d bought online. Aisleyne experienced vomiting, blurred vision and lost consciousness after injecting what turned out to be eight times the safe dose of semaglutide and believed she was going to die. Aisleyne says: “We all want …"
+  },
+  "cluster_id": "a2cf9e5a7196",
+  "is_primary": true
+ },
+ {
+  "id": "142116cc1c12",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-30T00:47:36+00:00",
+  "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
+  "title": "Cellebration LLC - 723952 - 12/17/2026",
+  "published": "2026-12-29",
+  "excerpt": "Deviations/CFR/Regulations for Human Cells, Tissues & Cellular Products (HCT/Ps)",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thư cảnh báo FDA gửi Cellebration LLC về sản phẩm tế bào gốc",
+  "title_en": "FDA Warning Letter to Cellebration LLC regarding stem cell products",
+  "summary_vi": "FDA đã gửi thư cảnh báo đến Cellebration LLC liên quan đến việc quảng cáo trái phép các sản phẩm tế bào gốc từ máu cuống rốn mà chưa được phê duyệt.",
+  "summary_en": "The FDA issued a warning letter to Cellebration LLC regarding the unauthorized marketing of umbilical cord blood-derived stem cell products that have not been approved.",
+  "key_points_vi": [
+   "Vi phạm quy định quảng cáo sản phẩm sinh học",
+   "Sản phẩm được quảng cáo sai lệch về mục đích điều trị bệnh",
+   "Cần tuân thủ quy định FD&C Act"
+  ],
+  "key_points_en": [
+   "Violation of regulations on biological product advertising",
+   "Misleading claims regarding disease treatment purposes",
+   "Compliance with the FD&C Act is required"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành thư cảnh báo (Warning Letter) đối với công ty Cellebration LLC. Văn bản này được ban hành do công ty quảng cáo và phân phối các sản phẩm tế bào gốc từ máu cuống rốn trái phép trên kênh YouTube và các nền tảng khác.",
+   "background_en": "The United States Food and Drug Administration (FDA) issued a warning letter to Cellebration LLC. This action was taken because the company unlawfully marketed and distributed umbilical cord blood-derived stem cell products on its YouTube channel and other platforms.",
+   "details_vi": [
+    "FDA đã xem xét kênh YouTube của công ty Cellebration LLC (www.youtube.com/@CellebrationClinic) và phát hiện các tuyên bố cùng lời chứng thực của bệnh nhân quảng cáo sản phẩm tế bào gốc cho các mục đích điều trị.",
+    "Các chỉ định được quảng cáo bao gồm điều trị đau mãn tính, đau vai, các bệnh lý chỉnh hình, và chấn thương thể thao, vốn vượt quá chức năng sinh học cơ bản của máu cuống rốn.",
+    "Do sản phẩm được sử dụng cho mục đích không tương đồng (non-homologous use) và có nguồn gốc đồng chủng (allogeneic) phụ thuộc vào hoạt tính sống của tế bào, sản phẩm không đủ điều kiện quản lý chỉ theo mục 361 của Đạo luật PHS và phần 21 CFR 1271.",
+    "Sản phẩm của công ty được xếp loại là thuốc và sản phẩm sinh học theo Đạo luật FD&C và Đạo luật PHS, đòi hỏi phải có Giấy phép sinh học (BLA) hoặc đơn xin thử nghiệm thuốc mới (IND) hợp lệ.",
+    "Các sản phẩm này bị coi là thuốc bị dán nhãn sai (misbranded drugs) theo mục 502(f)(1) của Đạo luật FD&C do thiếu các hướng dẫn sử dụng đầy đủ mà người bình thường có thể tự dùng một cách an toàn.",
+    "FDA yêu cầu Cellebration LLC nộp văn bản phản hồi trong vòng mười lăm (15) ngày làm việc kể từ khi nhận được thư, nêu rõ các bước đã thực hiện để khắc phục vi phạm."
+   ],
+   "details_en": [
+    "The FDA reviewed Cellebration LLC's YouTube channel (www.youtube.com/@CellebrationClinic) and identified statements and patient testimonials promoting stem cell products for therapeutic purposes.",
+    "Advertised indications included treatment of chronic pain, shoulder pain, orthopedic conditions, and sports injuries, which exceed the basic biological functions of umbilical cord blood.",
+    "Because the products are intended for non-homologous use and are allogeneic products dependent on the metabolic activity of living cells, they do not qualify for regulation solely under section 361 of the PHS Act and 21 CFR part 1271.",
+    "The company's products are classified as drugs and biological products under the FD&C Act and PHS Act, requiring a valid Biologics License Application (BLA) or an active Investigational New Drug application (IND).",
+    "The products are misbranded drugs under section 502(f)(1) of the FD&C Act because they fail to bear adequate directions for safe use by a layperson.",
+    "The FDA requested Cellebration LLC to submit a written response within fifteen (15) working days of receiving the letter detailing specific steps taken to address the violations."
+   ],
+   "affected_vi": "Đối tượng chịu tác động trực tiếp là công ty Cellebration LLC, các cơ sở cung cấp nguyên liệu, cùng các sản phẩm tế bào, mô và sản phẩm dựa trên tế bào hoặc mô (HCT/Ps) dạng đồng chủng nguồn gốc từ máu cuống rốn.",
+   "affected_en": "The parties directly affected are Cellebration LLC, its suppliers, and human cells, tissues, and cellular or tissue-based products (HCT/Ps) of allogeneic umbilical cord blood origin.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "event_vi": "FDA phát hành thư cảnh báo (Warning Letter) gửi Cellebration LLC.",
+     "event_en": "The FDA issued a Warning Letter to Cellebration LLC."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp phát triển sản phẩm tế bào và liệu pháp gen cần đảm bảo tuân thủ nghiêm ngặt tiêu chí sử dụng tương đồng (homologous use) nếu muốn phân phối theo diện quản lý HCT/P cấu phần 361.",
+    "Cần rà soát kỹ các hoạt động tiếp thị, quảng cáo, và lời chứng thực trên mạng xã hội để tránh vi phạm các quy định về tuyên bố công dụng sản phẩm chưa được phê duyệt.",
+    "Các sản phẩm tế bào gốc đồng chủng không đáp ứng tiêu chuẩn miễn trừ phải tuân thủ lộ trình đăng ký BLA hoặc IND đầy đủ trước khi thương mại hóa."
+   ],
+   "implications_en": [
+    "Companies developing cellular products and gene therapies must strictly ensure compliance with homologous use criteria if distributing under section 361 HCT/P regulations.",
+    "Marketing activities, advertisements, and social media testimonials must be thoroughly reviewed to avoid violating regulations regarding unapproved product claims.",
+    "Allogeneic stem cell products that do not meet exemption standards must follow the full BLA or IND submission pathway prior to commercialization."
+   ],
+   "source_excerpt": "Delivery Method: VIA UPS and Electronic Mail Reference #: CBER 27-723952 Product: Biologics Recipient: Recipient Name George Kaltner Recipient Title Chief Executive Officer and President Cellebration LLC 15 Avenue Munoz Rivera, Unit 1046 San Juan 00901 Puerto Rico george@cellebration.com Issuing Office: Center for Biologics Evaluation and Research (CBER) United States WARNING LETTER December 17, 2026 CBER 27-723952 Dear Mr. Kaltner: The United States Food and Drug Administration (FDA) reviewed your company’s YouTube channel at www.youtube.com/@CellebrationClinic (last visited December 2026), as well as other information available to the FDA. Your company markets an umbilical cord blood derived product(s), which you also describe as “stem cells”, “stem cells umbilical cord”, and “cord blood [stem cells]”, for allogeneic use (collectively, “your product(s)”). This letter is to advise you that your misbranding of your product(s) while held for sale after shipment in interstate commerce violates section 301(k) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. § 331(k). 1 Based on information and records reviewed by FDA, including your YouTube channel, www.youtube.com/@CellebrationClinic, (last visited December 2026), your product(s) is intended for use in the diagnosis, cure, mitigation, treatment, or prevention of disease or conditions in humans and/or is intended to affect the structure or function of the body. For example, your YouTube channel, www.youtube.com/@CellebrationClinic/videos, contains various patient testimonials that, in conjunction with your own statements in such testimonials, establish that your product(s) is intended for the following indications: Treatment of chronic pain, as stated by patient “Adrienne” in the video titled “Stem Cell Testimonial - Adrienne”: “Today just finishing my first dose of stem cell therapy through Cellebration…Antonio came to my home to do the IV…I was beginning to lose hope that I was going to have to always live in chronic pain…I had this very searing electric pain in my left thigh…It’s been about six weeks for me…the pain was gone…I still have rheumatoid arthritis…and I have osteoarthritis and I’m hoping it will help in those other areas too.” [Stem Cell Testimonial - Adrienne - YouTube] Treatment of shoulder pain, as stated by patient “Humberto” in the video titled “Stem Cell Testimonial - Humberto”: “He’s [his son] doing exercise he doesn’t feel the pain…he’s in love with the treatment. …"
+  },
+  "cluster_id": "142116cc1c12",
+  "is_primary": true
+ },
+ {
+  "id": "37390f339a45",
+  "source_id": "fda-rss-biologics",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Biologics",
+  "first_seen": "2026-12-30T00:47:36+00:00",
+  "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
+  "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
+  "published": "2026-12-29",
+  "excerpt": "On October 1, 2026, the Committee will convene in open session to discuss strain selection for influenza virus vaccines for the 2027 Southern Hemisphere influenza season and provide recommendations.",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thông báo họp Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học Liên quan (VRBPAC) ngày 01/10/2026",
+  "title_en": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement",
+  "summary_vi": "FDA thông báo cuộc họp công khai của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học vào ngày 01/10/2026 để thảo luận và đưa ra khuyến nghị về việc lựa chọn chủng vắc-xin cúm cho mùa cúm Nam bán cầu năm 2027. Cuộc họp diễn ra theo hình thức trực tuyến và mở cổng tiếp nhận ý kiến đóng góp của công chúng đến hết ngày 29/09/2026.",
+  "summary_en": "The FDA announced an open meeting of the Vaccines and Related Biological Products Advisory Committee on October 1, 2026, to discuss and provide recommendations on strain selection for influenza virus vaccines for the 2027 Southern Hemisphere season. The meeting will be held online, and public comments are accepted until September 29, 2026.",
+  "key_points_vi": [
+   "Thời gian họp: Ngày 01/10/2026, từ 9:00 a.m. đến 1:00 p.m. theo giờ ET.",
+   "Nội dung chính: Thảo luận lựa chọn chủng vắc-xin cúm cho mùa cúm Nam bán cầu năm 2027.",
+   "Hạn chót gửi ý kiến đóng góp công khai qua cổng thông tin điện tử: Ngày 29/09/2026 (Mã số docket: FDA-2026-N-10232)."
+  ],
+  "key_points_en": [
+   "Meeting date: October 1, 2026, from 9:00 a.m. to 1:00 p.m. ET.",
+   "Main topic: Discussion on strain selection for influenza virus vaccines for the 2027 Southern Hemisphere season.",
+   "Deadline for public comment submissions: September 29, 2026 (Docket number: FDA-2026-N-10232)."
+  ],
+  "deadline": "2026-09-29",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA thông báo tổ chức cuộc họp công khai của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học (VRBPAC) nhằm thảo luận về việc lựa chọn chủng vắc-xin cúm. Cuộc họp tập trung xem xét các dữ liệu khoa học để đưa ra khuyến nghị cho mùa cúm Nam bán cầu năm 2027.",
+   "background_en": "The FDA announced a public meeting of the Vaccines and Related Biological Products Advisory Committee (VRBPAC) to discuss influenza vaccine strain selection. The meeting focuses on reviewing scientific data to provide recommendations for the 2027 Southern Hemisphere influenza season.",
+   "details_vi": [
+    "Cuộc họp trực tuyến của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học (VRBPAC) diễn ra vào ngày 01/10/2026 từ 9:00 sáng đến 1:00 chiều theo giờ miền Đông (ET).",
+    "Nội dung chính của cuộc họp là thảo luận về việc lựa chọn chủng vắc-xin virus cúm cho mùa cúm Nam bán cầu năm 2027 và đưa ra các khuyến nghị không mang tính ràng buộc pháp lý cho FDA.",
+    "CBER tổ chức phát sóng trực tuyến miễn phí cuộc họp qua nền tảng YouTube và cung cấp tài liệu nền tảng trên trang web của FDA chậm nhất là 2 ngày làm việc trước khi họp.",
+    "Cơ quan thiết lập một bản án thư công khai (public docket) mang số hiệu FDA-2026-N-10232 để tiếp nhận các ý kiến đóng góp bằng văn bản hoặc điện tử.",
+    "Các ý kiến đóng góp gửi qua cổng thông tin điện tử regulations.gov hoặc đường bưu điện phải được nhận trước hoặc vào ngày 29/09/2026.",
+    "Các ý kiến gửi đến trước ngày 24/09/2026 sẽ được chuyển trực tiếp cho ủy ban xem xét, trong khi các ý kiến gửi từ ngày 25/09 đến 29/09/2026 sẽ do FDA cân nhắc.",
+    "Phiên điều trần công khai cho phép các cá nhân trình bày ý kiến trực tiếp diễn ra từ khoảng 11:05 sáng đến 12:05 trưa ET ngày 01/10/2026, với hạn chót đăng ký phát biểu là ngày 22/09/2026."
+   ],
+   "details_en": [
+    "The online meeting of the Vaccines and Related Biological Products Advisory Committee (VRBPAC) is scheduled for October 1, 2026, from 9:00 a.m. to 1:00 p.m. Eastern Time (ET).",
+    "The primary agenda is to discuss strain selection for influenza virus vaccines for the 2027 Southern Hemisphere influenza season and provide non-binding recommendations to the FDA.",
+    "CBER provides a free live webcast of the meeting via YouTube and makes background materials available on the FDA website no later than 2 business days prior to the meeting.",
+    "The FDA established a public docket under docket number FDA-2026-N-10232 to receive electronic and written public comments.",
+    "Electronic or written submissions through regulations.gov or mail must be received on or before September 29, 2026.",
+    "Comments received on or before September 24, 2026, will be provided to the committee, while those received after that date up to September 29, 2026, will be considered by the FDA.",
+    "An open public hearing session for oral presentations is scheduled from approximately 11:05 a.m. to 12:05 p.m. ET on October 1, 2026, with a registration deadline of September 22, 2026."
+   ],
+   "affected_vi": "Các nhà sản xuất vắc-xin cúm, các nhà nghiên cứu sinh học, chuyên gia y tế công cộng và các bên liên quan tham gia phát triển hoặc cung ứng vắc-xin cho thị trường Nam bán cầu.",
+   "affected_en": "Influenza vaccine manufacturers, biological researchers, public health experts, and stakeholders involved in the development or supply of vaccines for the Southern Hemisphere market.",
+   "timeline": [
+    {
+     "date": "2026-09-22",
+     "event_vi": "Hạn chót đăng ký phát biểu ý kiến trực tiếp tại cuộc họp",
+     "event_en": "Deadline to register for oral presentations at the meeting"
+    },
+    {
+     "date": "2026-09-24",
+     "event_vi": "Hạn chót nộp ý kiến để được chuyển trực tiếp cho ủy ban cố vấn",
+     "event_en": "Deadline for comments to be provided directly to the advisory committee"
+    },
+    {
+     "date": "2026-09-29",
+     "event_vi": "Hạn chót đóng cổng tiếp nhận ý kiến đóng góp công khai (docket FDA-2026-N-10232)",
+     "event_en": "Public docket closing date for comment submissions (Docket FDA-2026-N-10232)"
+    },
+    {
+     "date": "2026-10-01",
+     "event_vi": "Cuộc họp công khai của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học (VRBPAC)",
+     "event_en": "Public meeting of the Vaccines and Related Biological Products Advisory Committee (VRBPAC)"
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát kết quả lựa chọn chủng vắc-xin cúm mùa Nam bán cầu 2027 để cập nhật chiến lược phát triển và kiểm nghiệm chủng vắc-xin tương ứng.",
+    "Tham khảo các tài liệu briefing document và bản ghi nhớ cuộc họp (summary minutes) được công bố trên trang web FDA để năm bắt xu hướng đánh giá chủng virus cúm.",
+    "Lưu ý các mốc thời gian lấy ý kiến công cộng nếu đơn vị có nhu cầu đóng góp dữ liệu khoa học cho các quyết định quản lý vắc-xin cúm toàn cầu."
+   ],
+   "implications_en": [
+    "Monitor the outcome of the 2027 Southern Hemisphere influenza vaccine strain selection to update corresponding strain development and testing strategies.",
+    "Refer to briefing documents and summary minutes published on the FDA website to understand global influenza virus strain evaluation trends.",
+    "Take note of public comment timelines if the organization intends to submit scientific data for global influenza vaccine regulatory decisions."
+   ],
+   "source_excerpt": "Date: October 1, 2026 Time: 9:00 a.m. - 1:00 p.m. ET What is an advisory committee? Advisory committees provide independent expert advice to the FDA on broad scientific topics or on certain products to help the agency make sound decisions based on the available science. Advisory committees make non-binding recommendations to the FDA, which generally follows the recommendations but is not legally bound to do so. Please see, \" Advisory Committees Give FDA Critical Advice and the Public a Voice ,\" for more information. Please note that all meeting participants will be joining this advisory committee meeting through an online teleconferencing and/or video conferencing platform. How to Attend 10/01/2026 https://youtube.com/live/K881o0O6Vrg CBER plans to provide a free of charge live webcast of the Vaccines and Related Biological Products Advisory Committee Meeting. If there are instances where the webcast transmission is not successful, staff will work to re-establish the transmission as soon as possible. Agenda The meeting presentations will be heard, viewed, captioned, and recorded through an online teleconferencing and/or video conferencing platform. On October 1, 2026, the Committee will convene in open session to discuss strain selection for influenza virus vaccines for the 2027 Southern Hemisphere influenza season and provide recommendations. Meeting Materials FDA intends to make background material available to the public no later than 2 business days before the meeting. If FDA is unable to post the background material on its website prior to the meeting, the background material will be made publicly available at the time of the advisory committee meeting, and the background material will be posted on FDA’s website after the meeting. Background material is available at the Advisory Committee calendar . Scroll down to the appropriate advisory committee meeting link. The meeting will include slide presentations with audio components to allow the presentation of materials in a manner that most closely resembles an in-person advisory committee meeting. Public Participation Information Interested persons may present data, information, or views, orally or in writing, on issues pending before the committee. Oral presentations from the public will be scheduled between approximately 11:05 a.m. and 12:05 p.m. Eastern Time on October 1, 2026. FDA is establishing a docket for public comment on this meeting. The docket number is FDA-2026-N-10232. The docket will …"
+  },
+  "cluster_id": "37390f339a45",
+  "is_primary": true
+ },
+ {
   "id": "fa0df6cb2bd5",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -30,7 +477,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -65,9 +512,9 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
-  "is_primary": true
+  "deep_tried": 2,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
  },
  {
   "id": "247f27396ebe",
@@ -81,12 +528,25 @@
   "excerpt": "Nguồn: https://tuoitre.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "74be9feadd51",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false,
+  "title_vi": "Thu hồi hơn 9.400 phiếu công bố mỹ phẩm vi phạm trong năm 2026",
+  "title_en": "Revocation of over 9,400 non-compliant cosmetic product notification receipts in 2026",
+  "summary_vi": "Cục Quản lý Dược đã tiến hành thu hồi hơn 9.400 phiếu công bố mỹ phẩm vi phạm trong năm 2026 nhằm siết chặt quản lý thị trường mỹ phẩm.",
+  "summary_en": "The Drug Administration of Vietnam revoked over 9,400 non-compliant cosmetic product notification receipts in 2026 to tighten market management.",
+  "key_points_vi": [
+   "Hơn 9.400 phiếu công bố mỹ phẩm bị thu hồi trong năm 2026 do vi phạm."
+  ],
+  "key_points_en": [
+   "Over 9,400 cosmetic notification receipts were revoked in 2026 due to violations."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "adfc0b75065e",
@@ -100,12 +560,27 @@
   "excerpt": "Nguồn: https://thethaovanhoa.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "74be9feadd51",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false,
+  "title_vi": "Thu hồi số công bố 152 sản phẩm mỹ phẩm do doanh nghiệp tự xin rút",
+  "title_en": "Revocation of notification numbers for 152 cosmetic products upon voluntary withdrawal by enterprises",
+  "summary_vi": "Cục Quản lý Dược thông báo thu hồi số tiếp nhận phiếu công bố của 152 sản phẩm mỹ phẩm xuất phát từ việc doanh nghiệp tự xin rút.",
+  "summary_en": "The Drug Administration of Vietnam announced the revocation of notification receipts for 152 cosmetic products following voluntary withdrawal requests from enterprises.",
+  "key_points_vi": [
+   "152 sản phẩm mỹ phẩm bị thu hồi số công bố.",
+   "Lý do thu hồi xuất phát từ việc doanh nghiệp tự xin rút."
+  ],
+  "key_points_en": [
+   "Notification numbers for 152 cosmetic products were revoked.",
+   "The revocation stems from voluntary withdrawal requests by companies."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "82b8d96a72ea",
@@ -171,9 +646,9 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
-  "cluster_id": "a3eaa7ca6c77",
-  "is_primary": true
+  "deep_tried": 2,
+  "cluster_id": "b2800ff0f6d6",
+  "is_primary": false
  },
  {
   "id": "e396df5de63a",
@@ -187,12 +662,27 @@
   "excerpt": "Nguồn: https://cafebiz.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "74be9feadd51",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false,
+  "title_vi": "Thu hồi số công bố 152 sản phẩm mỹ phẩm bao gồm nhiều dầu gội, sữa rửa mặt",
+  "title_en": "Revocation of notification numbers for 152 cosmetics including various shampoos and facial cleansers",
+  "summary_vi": "Danh sách 152 sản phẩm mỹ phẩm bị Cục Quản lý Dược thu hồi số tiếp nhận phiếu công bố bao gồm nhiều mặt hàng thông dụng như dầu gội và sữa rửa mặt.",
+  "summary_en": "The list of 152 cosmetic products with revoked notification receipts by the Drug Administration of Vietnam includes common items such as shampoos and facial cleansers.",
+  "key_points_vi": [
+   "Thu hồi số công bố của 152 mỹ phẩm.",
+   "Nhiều sản phẩm thuộc nhóm dầu gội và sữa rửa mặt nằm trong danh sách."
+  ],
+  "key_points_en": [
+   "Revocation of notification numbers for 152 cosmetics.",
+   "Many items in the list include shampoos and facial cleansers."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "29ca5c7b768a",
@@ -206,12 +696,27 @@
   "excerpt": "Nguồn: https://kienthuc.net.vn",
   "date_checked": true,
   "category": "Cảnh báo an toàn/Thu hồi",
-  "status": "Không áp dụng",
-  "importance": 3,
+  "status": "Final",
+  "importance": 2,
   "guideline_codes": [],
-  "ai": false,
-  "cluster_id": "74be9feadd51",
-  "is_primary": false
+  "ai": true,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false,
+  "title_vi": "Cục Quản lý Dược thu hồi 152 số công bố mỹ phẩm của 9 doanh nghiệp",
+  "title_en": "DAV revokes 152 cosmetic notification numbers belonging to 9 enterprises",
+  "summary_vi": "Cục Quản lý Dược ban hành quyết định thu hồi 152 số tiếp nhận phiếu công bố mỹ phẩm thuộc sở hữu của 9 doanh nghiệp khác nhau.",
+  "summary_en": "The Drug Administration of Vietnam issued decisions to revoke 152 cosmetic notification receipt numbers belonging to 9 different enterprises.",
+  "key_points_vi": [
+   "Thu hồi 152 số công bố mỹ phẩm.",
+   "Liên quan đến 9 doanh nghiệp chịu trách nhiệm đưa sản phẩm ra thị trường."
+  ],
+  "key_points_en": [
+   "Revocation of 152 cosmetic notification numbers.",
+   "Involves 9 enterprises responsible for marketing the products."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "e7c0345f48ca",
@@ -2677,7 +3182,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -2711,7 +3216,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -2745,7 +3250,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -2813,7 +3318,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -2847,8 +3352,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "7c1f2e36e4c5",
-  "is_primary": true
+  "cluster_id": "ec96116c45d4",
+  "is_primary": false
  },
  {
   "id": "e188c5d2e170",
@@ -2881,7 +3386,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -2917,7 +3422,41 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
+  "is_primary": false
+ },
+ {
+  "id": "a92fcd1c512f",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEZhZm9FVUR2TFRoUUtaWmxFNWVlQmxMTGtheW9BNWg5eFM4SVNFNnlrOHlaOG11UnVUR21XQWp6SE5PREtoSEh1S2c0SkRGTzZRbFhSdHdTRnBXMUZEdXpyQ0twMjBPckpOcklwbFNHVzhXUl9kelpOTkhDWUlla1ZOejhoekFzYlc2VzV3OTdVYzdKVjFHdTJERDFCUzJETkwtaS1UalROOXBK?oc=5",
+  "title": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://sohuutritue.net.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc 2 lô dầu xả Herba Luxe chưa được cấp phép lưu hành",
+  "title_en": "Nationwide recall of 2 batches of Herba Luxe hair conditioner lacking marketing authorization",
+  "summary_vi": "Cục Quản lý Dược ra thông báo thu hồi trên toàn quốc đối với 2 lô sản phẩm dầu xả Herba Luxe do chưa được cấp phép lưu hành theo quy định.",
+  "summary_en": "The Drug Administration of Vietnam issued a nationwide recall for 2 batches of Herba Luxe hair conditioner because they had not been licensed for circulation.",
+  "key_points_vi": [
+   "Sản phẩm bị thu hồi: Dầu xả Herba Luxe (2 lô).",
+   "Lý do: Sản phẩm chưa được cấp phép lưu hành."
+  ],
+  "key_points_en": [
+   "Recalled product: Herba Luxe hair conditioner (2 batches).",
+   "Reason: Products were not licensed for distribution."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -2985,7 +3524,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3019,7 +3558,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -3053,7 +3592,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3119,7 +3658,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3155,7 +3694,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -3187,7 +3726,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -3221,7 +3760,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -3255,7 +3794,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "74be9feadd51",
+  "cluster_id": "5bda3112eb51",
   "is_primary": false
  },
  {
@@ -3289,7 +3828,75 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
+  "is_primary": false
+ },
+ {
+  "id": "5bda3112eb51",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWxCemlWVHI5T1o4aXZUcFRhR0d3cUdvNkZxSEEzV0hjRVNLU2FTOU1RdWFuTjc2QWxza0tEa3E2Mm9wVGVNZjV5NzE5b04xY2Y2cUFRbGdBOENqb2FUS3h3NEpvY2NxQ3NMWkd2cklYaC1OOTRqeE9Md2hWR09sVDJLQ1hSWUlZVUVkQWc0LVdrblQ0aGJadHBWTW1OOUNuNGt3Z2tnaHRrUlN2MFc5VkQ3X2ZEQkdtSE1JdVdYOWo2dw?oc=5",
+  "title": "Thu hồi 2 số tiếp nhận Phiếu công bố mỹ phẩm của Công ty TNHH TMDV Hoàng Giang",
+  "published": "2026-12-25",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi 2 số tiếp nhận Phiếu công bố mỹ phẩm của Công ty TNHH TMDV Hoàng Giang",
+  "title_en": "Revocation of 2 cosmetic notification receipt numbers of Hoang Giang Trading and Service Co., Ltd.",
+  "summary_vi": "Cục Quản lý Dược quyết định thu hồi 2 số tiếp nhận phiếu công bố mỹ phẩm đã cấp cho Công ty TNHH TMDV Hoàng Giang.",
+  "summary_en": "The Drug Administration of Vietnam decided to revoke 2 cosmetic notification receipt numbers previously issued to Hoang Giang Trading and Service Co., Ltd.",
+  "key_points_vi": [
+   "Đơn vị bị thu hồi: Công ty TNHH TMDV Hoàng Giang.",
+   "Số lượng: 2 số tiếp nhận phiếu công bố mỹ phẩm."
+  ],
+  "key_points_en": [
+   "Affected entity: Hoang Giang Trading and Service Co., Ltd.",
+   "Quantity: 2 cosmetic notification receipt numbers."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "5bda3112eb51",
+  "is_primary": true
+ },
+ {
+  "id": "d962a3c717bb",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUnZ5bndFZkxWWkdSODl3eDAtWlVHM25yanZMbnZrM3o0UXZXZXpHSTczN3l4Mk9ZNVFZWTYtcDV3eFpYLUotUXE2bGVKUWlHSEVkdFZEYUJZalZsZ0tmNWxiVmlmTnBndldaRjNjcmlDaklFR3cxSF9ZU084dnVkRTMyZ2hQSHdWSXBMdW9sS1lGWHNiVEJHRDNyTzBpZjNObExRTzVkdE1GOHJZcFVvT1Q5Wlc3MzZ5Nm5QS1ZiUmRjWml4OVUxMw?oc=5",
+  "title": "Bộ Y tế thu hồi 1 lô thuốc bổ sung vitamin B trên toàn quốc: Người dân cần kiểm tra ngay",
+  "published": "2026-12-25",
+  "excerpt": "Nguồn: https://cafebiz.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc một lô thuốc bổ sung vitamin B",
+  "title_en": "Nationwide recall of one batch of vitamin B supplement medication",
+  "summary_vi": "Bộ Y tế/Cục Quản lý Dược ban hành quyết định thu hồi trên toàn quốc đối với một lô thuốc bổ sung vitamin B do không đạt tiêu chuẩn chất lượng.",
+  "summary_en": "The Ministry of Health/Drug Administration of Vietnam issued a nationwide recall for a batch of vitamin B supplement medication due to failure to meet quality standards.",
+  "key_points_vi": [
+   "Mặt hàng bị thu hồi: Thuốc bổ sung vitamin B (1 lô).",
+   "Phạm vi thu hồi: Toàn quốc."
+  ],
+  "key_points_en": [
+   "Recalled product: Vitamin B supplement medication (1 batch).",
+   "Scope: Nationwide."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3323,7 +3930,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "a3eaa7ca6c77",
+  "cluster_id": "b2800ff0f6d6",
   "is_primary": false
  },
  {
@@ -3357,7 +3964,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3389,7 +3996,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3421,7 +4028,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3453,7 +4060,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3487,8 +4094,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3b77edd29888",
-  "is_primary": true
+  "cluster_id": "39c7897c0a31",
+  "is_primary": false
  },
  {
   "id": "f5541aa4d7fe",
@@ -3555,7 +4162,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3589,7 +4196,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3657,7 +4264,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3691,7 +4298,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3725,7 +4332,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3759,8 +4366,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "a3eaa7ca6c77",
-  "is_primary": false
+  "cluster_id": "b2800ff0f6d6",
+  "is_primary": true
  },
  {
   "id": "4b8bc093ca28",
@@ -3793,7 +4400,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3827,8 +4434,42 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
+ },
+ {
+  "id": "d1ea67ccd502",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjlHSWduVm1hc1VPZTBJazVoTEw2WW84ejlGYWl0a2FvTkdlUWJyQ1ZVY0Jfa0FJVmpFSGt5aEFHOFBnOHE1RW4xWnFnY0RKdGtNUFRXTDZ6ZGpmUV9nbktvOXI2MU1TdUlOaU5kQU5DUFYyYkpUbzhETWEwNnVkM2h5ZGZpYmhPTU5Vbw?oc=5",
+  "title": "Siết quản lý thị trường dược phẩm, ngăn chặn hàng giả",
+  "published": "2026-12-24",
+  "excerpt": "Nguồn: https://cand.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Siết chặt quản lý thị trường dược phẩm và phòng chống hàng giả",
+  "title_en": "Tightening pharmaceutical market management and preventing counterfeit drugs",
+  "summary_vi": "Các cơ quan quản lý đẩy mạnh công tác kiểm tra, siết chặt quản lý thị trường dược phẩm nhằm ngăn chặn hiệu quả tình trạng thuốc giả, bảo vệ quyền lợi người tiêu dùng.",
+  "summary_en": "Regulatory authorities are intensifying inspections and tightening pharmaceutical market management to effectively prevent counterfeit medicines and protect consumer rights.",
+  "key_points_vi": [
+   "Tăng cường siết chặt quản lý thị trường dược phẩm.",
+   "Mục tiêu ngăn chặn và đẩy lùi hàng giả."
+  ],
+  "key_points_en": [
+   "Enhancing strict management of the pharmaceutical market.",
+   "Aiming to prevent and push back counterfeit goods."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d1ea67ccd502",
+  "is_primary": true
  },
  {
   "id": "573587b177ce",
@@ -3861,7 +4502,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3895,7 +4536,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "a3eaa7ca6c77",
+  "cluster_id": "b2800ff0f6d6",
   "is_primary": false
  },
  {
@@ -3959,7 +4600,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -3993,7 +4634,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4029,7 +4670,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4065,7 +4706,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4101,7 +4742,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -4137,7 +4778,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4171,7 +4812,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4207,7 +4848,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4243,7 +4884,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -4279,7 +4920,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4313,7 +4954,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4347,7 +4988,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4383,7 +5024,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "7c1f2e36e4c5",
+  "cluster_id": "ec96116c45d4",
   "is_primary": false
  },
  {
@@ -4417,8 +5058,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "da0089010f74",
-  "is_primary": true
+  "cluster_id": "d1ea67ccd502",
+  "is_primary": false
  },
  {
   "id": "d5351742a645",
@@ -4451,7 +5092,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4487,8 +5128,42 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
+ },
+ {
+  "id": "326daf1c26a3",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTktaVlGWnU0ajM2SFVsNUp4TVdNVjRJaXRpb2FmVk5xNzBzT1pHLUs0Q01oY1FjOTZsUW1mOEVOUE9sSUo0c1prN1NFWXJSTmNlRmRIUVpaZ08yQnd1QXMwcVFoUjRLeVZkLXlsZDk4M0pFb1F6SmdiOVdFVUMxMjE4X0c4SC1IVXJ3dTdueUl2akw2dlo3Q0k3NV9KLU1GYVdYUWZOclFaSDM4UkJFMndOVQ?oc=5",
+  "title": "Cục Quản lý Dược yêu cầu thu hồi lô kem nám Lena – IQ không đạt chuẩn",
+  "published": "2026-12-23",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Final",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược yêu cầu thu hồi lô kem nám Lena – IQ không đạt chuẩn",
+  "title_en": "DAV mandates recall of non-standard Lena – IQ melasma cream batch",
+  "summary_vi": "Cục Quản lý Dược ra thông báo yêu cầu thu hồi trên thị trường lô sản phẩm kem nám Lena – IQ do không đạt tiêu chuẩn chất lượng quy định.",
+  "summary_en": "The Drug Administration of Vietnam issued a notice requiring the market recall of a batch of Lena – IQ melasma cream due to failure to meet established quality standards.",
+  "key_points_vi": [
+   "Sản phẩm thu hồi: Kem nám Lena – IQ.",
+   "Lý do: Không đạt chuẩn chất lượng."
+  ],
+  "key_points_en": [
+   "Recalled product: Lena – IQ melasma cream.",
+   "Reason: Failure to meet quality standards."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "326daf1c26a3",
+  "is_primary": true
  },
  {
   "id": "747495245ec3",
@@ -4521,7 +5196,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4555,7 +5230,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4589,7 +5264,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4623,7 +5298,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4659,7 +5334,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4693,7 +5368,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4727,7 +5402,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4761,7 +5436,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4795,7 +5470,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4831,7 +5506,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4865,7 +5540,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4899,7 +5574,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4933,7 +5608,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4967,7 +5642,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -4999,7 +5674,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5065,7 +5740,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5097,7 +5772,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5131,7 +5806,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5163,7 +5838,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5197,7 +5872,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5231,7 +5906,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5265,7 +5940,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3b77edd29888",
+  "cluster_id": "39c7897c0a31",
   "is_primary": false
  },
  {
@@ -5579,7 +6254,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5613,7 +6288,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -5647,7 +6322,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6548,7 +7223,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6567,7 +7242,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Bộ Y tế thu hồi toàn quốc các lô mỹ phẩm không đạt chất lượng",
   "title_en": "Ministry of Health Recalls Nationwide Defective Cosmetic Batches",
@@ -6599,7 +7274,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi toàn quốc 122 sản phẩm mỹ phẩm",
   "title_en": "DAV Suspends Circulation and Recalls 122 Cosmetic Products Nationwide",
@@ -6650,7 +7325,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6669,7 +7344,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Bộ Y tế thu hồi hàng loạt sản phẩm mỹ phẩm vi phạm",
   "title_en": "Ministry of Health Recalls Series of Violating Cosmetic Products",
@@ -6701,7 +7376,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Buộc thu hồi và tiêu hủy 122 dòng mỹ phẩm không đạt chuẩn CGMP-ASEAN",
   "title_en": "122 Cosmetic Lines Mandated for Recall and Destruction Due to CGMP-ASEAN Non-Compliance",
@@ -6735,7 +7410,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Thu hồi và tiêu hủy toàn quốc 41 sản phẩm mỹ phẩm của Công ty Trang Ly",
   "title_en": "Nationwide Recall and Destruction of 41 Cosmetic Products from Trang Ly Company",
@@ -6784,7 +7459,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6803,7 +7478,7 @@
   "importance": 2,
   "guideline_codes": [],
   "ai": true,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false,
   "title_vi": "Đình chỉ lưu hành và thu hồi 165 mỹ phẩm cùng 2 lô dầu xả chưa đủ điều kiện",
   "title_en": "Suspension and Recall of 165 Cosmetics and 2 Conditioner Batches Lacking Conditions",
@@ -6888,7 +7563,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6924,7 +7599,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6960,7 +7635,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -6996,7 +7671,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7032,7 +7707,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7068,7 +7743,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7104,7 +7779,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7140,7 +7815,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7176,7 +7851,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7212,7 +7887,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7246,7 +7921,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7280,8 +7955,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "3f377ac425a1",
-  "is_primary": true
+  "cluster_id": "326daf1c26a3",
+  "is_primary": false
  },
  {
   "id": "fc6c91220843",
@@ -7314,7 +7989,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -7987,7 +8662,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -9799,7 +10474,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -9869,7 +10544,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -9905,7 +10580,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -9941,7 +10616,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -9975,7 +10650,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -10262,7 +10937,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -10408,7 +11083,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -10442,7 +11117,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -10470,7 +11145,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -10498,7 +11173,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "3f377ac425a1",
+  "cluster_id": "326daf1c26a3",
   "is_primary": false
  },
  {
@@ -12294,7 +12969,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "5b7c64db4013",
   "is_primary": true
  },
@@ -13783,7 +14458,55 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "e6d65ef7038a",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã ban hành thông báo lỗi thuốc Nhóm 4 (Class 4 Medicines Defect Notification) sau khi nhận được báo cáo từ Xeal Pharmaceuticals về lỗi công thức sản xuất đối với các sản phẩm dung dịch uống ketamine chưa được cấp phép (unlicensed medicine). Sản phẩm trên nhãn ghi nồng độ theo hàm lượng ketamine base, tuy nhiên nhà sản xuất lại tính toán công thức dựa trên khối lượng muối ketamine hydrochloride tương đương, dẫn đến việc lượng ketamine thực tế đưa vào cơ thể thấp hơn so với liều lượng ghi trên nhãn và đơn thuốc.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a Class 4 Medicines Defect Notification following notification from Xeal Pharmaceuticals regarding a manufacturing formulation error affecting its unlicensed ketamine oral solutions. Although product labeling indicates strength in terms of ketamine base, the formulations were prepared using the equivalent stated amount of ketamine hydrochloride, meaning products contained less active ketamine than stated on the label and prescription.",
+   "details_vi": [
+    "Thông báo lỗi thuốc Nhóm 4 mang mã tham chiếu EL(26)A/56 (mã DMRC-41238898) áp dụng cho nhiều dòng sản phẩm dung dịch uống ketamine không có giấy phép lưu hành của Xeal Pharmaceuticals, bao gồm các nồng độ 5 mg/5 mL, 25 mg/5 mL và 50 mg/5 mL (kèm các biến thể không đường, không hương liệu, không cồn).",
+    "Sai lệch hàm lượng cụ thể được xác định: đối với sản phẩm 25 mg/5 mL, mỗi 5 mL dung dịch thực tế chứa 25 mg ketamine hydrochloride (tương đương 21,7 mg ketamine base); đối với sản phẩm 50 mg/5 mL, mỗi 5 mL dung dịch chỉ chứa 50 mg ketamine hydrochloride (tương đương 43,4 mg ketamine base).",
+    "Sự cố ảnh hưởng đến khoảng 250 đơn vị đóng gói đã phân phối. Do đặc tính của thuốc chưa cấp phép có hạn dùng ngắn, phần lớn các đơn vị này dự kiến đã được bệnh nhân sử dụng hết.",
+    "MHRA đánh giá tác động lâm sàng tổng thể ở mức hạn chế và không dự kiến ảnh hưởng nghiêm trọng đến hiệu quả điều trị. Đến thời điểm phát hành thông báo, cơ quan quản lý chưa ghi nhận báo cáo nào về tổn hại sức khỏe hay giảm hiệu quả điều trị liên quan đến sự cố này.",
+    "Xeal Pharmaceuticals sẽ điều chỉnh lại công thức trong các lô sản xuất tiếp theo để đảm bảo hàm lượng ketamine chuẩn xác theo đúng danh pháp BNF và nhãn công bố. Khi đó, sản phẩm mới sẽ có hàm lượng ketamine thực tế cao hơn so với các lô bị lỗi trước đây ở cùng mức nồng độ ghi nhãn.",
+    "Bác sĩ kê đơn và đội ngũ chuyên khoa cần rà soát lại phác đồ và liều dùng hiện tại của người bệnh trước khi chuyển sang lô thuốc có công thức mới, nhằm tránh nguy cơ xảy ra biến cố bất lợi do nồng độ hoạt chất thực tế tăng lên.",
+    "Dược sĩ có trách nhiệm thông báo cho bác sĩ điều trị nếu phát hiện người bệnh đã được cấp phát thuốc của Xeal Pharmaceuticals. Người bệnh được khuyến cáo không tự ý điều chỉnh liều hoặc ngưng thuốc, đồng thời cần liên hệ nhân viên y tế nếu hiệu quả giảm đau không đạt yêu cầu hoặc khi chuẩn bị tiếp nhận nguồn thuốc mới."
+   ],
+   "details_en": [
+    "The Class 4 Medicines Defect Notification, reference EL(26)A/56 (DMRC reference DMRC-41238898), covers multiple unlicensed ketamine oral solution products from Xeal Pharmaceuticals, including strengths of 5 mg/5 mL, 25 mg/5 mL, and 50 mg/5 mL across various formulations (such as sugar-free, flavour-free, and alcohol-free options).",
+    "The specific quantitative discrepancies identified indicate that the 25 mg/5 mL product contained 25 mg of ketamine hydrochloride per 5 mL (equivalent to 21.7 mg ketamine base), while the 50 mg/5 mL product contained 50 mg of ketamine hydrochloride per 5 mL (equivalent to 43.4 mg ketamine base).",
+    "The issue affects approximately 250 distributed units, most of which are expected to have already been consumed due to the product's unlicensed nature and short shelf life.",
+    "The overall clinical impact is considered limited, with no significant impairment of therapeutic efficacy anticipated. To date, no reports of patient harm or treatment failure related to this defect have been received.",
+    "Future batches manufactured by Xeal Pharmaceuticals will feature a corrected formulation matching the ketamine base strength stated on the label and prescription, aligned with BNF nomenclature. Consequently, reformulated batches will deliver a higher active ketamine content than previously supplied at the same labelled strength.",
+    "Prescribers and clinical teams must review current regimens and dosages before patients transition to reformulated batches to mitigate the risk of adverse effects arising from the increased actual ketamine concentration.",
+    "Pharmacists are instructed to alert relevant prescribers when identifying patients dispensed Xeal Pharma products. Patients are advised to continue taking their medicine as prescribed without unauthorized dose adjustments, seeking medical guidance if analgesia is inadequate or upon receiving new supplies."
+   ],
+   "affected_vi": "Các bác sĩ kê đơn, dược sĩ bệnh viện, nhà thuốc cộng đồng phân phối sản phẩm, cùng bệnh nhân đang sử dụng dung dịch uống ketamine chưa cấp phép do Xeal Pharmaceuticals sản xuất.",
+   "affected_en": "Prescribers, clinical specialists, community and hospital dispensing pharmacists, and patients receiving unlicensed ketamine oral solutions manufactured by Xeal Pharmaceuticals.",
+   "timeline": [
+    {
+     "date": "2026-06-19",
+     "event_vi": "Lô sản phẩm đầu tiên trong danh mục bị ảnh hưởng (số lô A419074) được đưa ra phân phối.",
+     "event_en": "First distributed batch among affected lots (Batch A419074) was released to the market."
+    },
+    {
+     "date": "2026-12-16",
+     "event_vi": "MHRA chính thức phát hành thông báo lỗi thuốc Nhóm 4 mã EL(26)A/56 và cập nhật danh sách các lô bị ảnh hưởng.",
+     "event_en": "MHRA officially published Class 4 Medicines Defect Notification EL(26)A/56 and updated the list of affected batches."
+    }
+   ],
+   "implications_vi": [
+    "Cần rà soát chặt chẽ hồ sơ đăng ký (Module 3 - CMC) và công thức sản xuất để phân biệt rõ ràng giữa hàm lượng tính theo dạng muối (salt) và dạng base tự do (free base), tránh lỗi sai số quy đổi hoạt lực.",
+    "Đối với các sản phẩm dạng lỏng hoặc thuốc pha chế đặc biệt (unlicensed/specials), cần kiểm soát quy cách ghi nhãn để đảm bảo tuân thủ thống nhất với dược thư (như BNF) và đơn kính của bác sĩ.",
+    "Khi thực hiện điều chỉnh công thức (tăng hàm lượng về đúng chuẩn), bộ phận bảo đảm chất lượng và đăng ký cần có hướng dẫn chuyển đổi liều rõ ràng cho cán bộ y tế nhằm phòng tránh nguy cơ quá liều trên lâm sàng."
+   ],
+   "implications_en": [
+    "Review Module 3 (CMC) documents and manufacturing batch records to strictly distinguish between active ingredient strength calculated as salt versus free base, preventing conversion discrepancies.",
+    "Ensure labelling and specification compliance for oral liquid preparations and unlicensed/special medicines align strictly with official compendia (e.g., BNF) and clinical prescribing conventions.",
+    "When reformulating batches to restore full labelled potency, regulatory and QA teams should issue clear transition guidance to clinicians to mitigate the clinical risk of accidental relative overdose."
+   ],
+   "source_excerpt": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56 Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution. From: Medicines and Healthcare products Regulatory Agency Published: 16 December 2026 Last updated: 16 December 2026 — See all updates Message type: Medicines recall/notification Medical specialty: Dispensing GP practices and Pharmacy Issued: 16 December 2026 DMRC reference number DMRC- 41238898 Marketing Authorisation Holder Xeal Pharma Medicine Details Ketamine 50mg/5ml Oral Solution, Ketamine 50mg/5ml Oral Solution Sugar Free, Ketamine 50mg/5ml Oral Solution SF AF LF, Ketamine 50mg/5ml Oral Solution SF FF, Ketamine 50mg/5ml Oral Solution Sugar Free Flavour Free, Ketamine 25mg/5ml Oral Solution, Ketamine 5mg/5ml Oral Solution Unlicensed medicine Active Ingredient: ketamine hydrochloride Background Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution. Although the label states the strength in terms of ketamine, the product was made using an equivalent stated amount of ketamine hydrochloride, meaning it contains less ketamine than indicated on the label. It should be noted that this product is prescribed using ketamine content in most cases. The issue affects approximately 250 individual units, most of which are expected to have already been consumed due to the product’s short shelf life and unlicensed nature. The overall clinical impact is therefore expected to be limited, with no significant effect on treatment effectiveness anticipated. For the 25 mg/5 mL product: the product incorrectly contained 25 mg of ketamine hydrochloride per 5 mL, this is equivalent to 21.7 mg of ketamine per 5 mL For the 50 mg/5 mL product: the product incorrectly contained 50 mg of ketamine hydrochloride per 5 mL, this is equivalent to 43.4 mg of ketamine per 5 mL No reports of harm or lack of efficacy have been received to date. Future batches of the Xeal Pharma products will have corrected formulation and contain the correct amount of ketamine per 5 mL of oral solution. Advice for Healthcare Professionals Prescribers and specialist clinical teams responsible for patients receiving unlicensed ketamine oral solution should review their patients’ current treatment and prescribed doses in light of this notification. Xeal Pharmaceuticals will …"
+  }
  },
  {
   "id": "0567356a627e",
@@ -13818,7 +14541,90 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "0567356a627e",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) đã phát thông báo thu hồi thuốc Cấp độ 3 (Class 3 Medicines Recall) đối với các sản phẩm viên nén bao phim Varenicline do Ascend Laboratories (UK) Limited sở hữu số đăng ký lưu hành. Việc thu hồi được thực hiện như một biện pháp phòng ngừa sau khi phát hiện kết quả độ hòa tan thấp (low dissolution) trong quá trình thử nghiệm độ ổn định. Đánh giá nguy cơ sức khỏe (Health Hazard Evaluation) kết luận sự cố độ hòa tan này không dẫn đến hậu quả bất lợi cho sức khỏe, và hiện chưa ghi nhận báo cáo biến cố bất lợi nào liên quan đến các lô thuốc này.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a Class 3 Medicines Recall for Varenicline film-coated tablet products held by Marketing Authorisation Holder Ascend Laboratories (UK) Limited. The recall is being undertaken as a precautionary measure following low dissolution results identified during stability testing. A Health Hazard Evaluation concluded that the observed dissolution failures are not expected to result in adverse health consequences, and no adverse events associated with the affected batches have been reported to date.",
+   "details_vi": [
+    "Ascend Laboratories UK Ltd quyết định thu hồi tự nguyện toàn bộ các lô đã phân phối có thể bị ảnh hưởng trên thị trường Vương quốc Anh, mặc dù chưa có lô nào trên thị trường cho kết quả ngoài tiêu chuẩn (OOS) khi kiểm nghiệm.",
+    "Thu hồi áp dụng đối với Varenicline 0.5mg (hộp 56 viên, PL 43805/0140) gồm các số lô 25123177 (hạn dùng 31/08/2027) và 26120621 (hạn dùng 31/12/2027).",
+    "Đối với Varenicline 1mg hộp 28 viên (PL 43805/0141), các lô bị thu hồi gồm 25123170 (hạn dùng 31/08/2027), 26120631 (hạn dùng 31/12/2027) và 26120632 (hạn dùng 31/12/2027).",
+    "Đối với Varenicline 1mg hộp 56 viên (PL 43805/0141), các lô bị thu hồi gồm 25123179 (hạn dùng 31/08/2027) và 26120629 (hạn dùng 31/12/2027).",
+    "Đối với dạng đóng gói khởi đầu Varenicline Ascend 0.5mg + 1mg (initiation pack, PL 43805/0150), thu hồi hộp 25 viên gồm lô 25123173 (hạn dùng 31/08/2027), lô 26120628 (hạn dùng 31/12/2027) và hộp 53 viên gồm lô 25123176 (hạn dùng 31/08/2027).",
+    "MHRA yêu cầu các cơ sở y tế và nhà thuốc ngừng cấp phát ngay lập tức các lô thuốc nêu trên, biệt trữ toàn bộ lượng hàng tồn kho còn lại và hoàn trả cho nhà cung cấp theo quy trình đã phê duyệt.",
+    "Đây là đợt thu hồi ở cấp độ nhà thuốc và bán buôn (Pharmacy and Wholesaler level), bệnh nhân không cần thực hiện thêm hành động nào và nên tham khảo ý kiến y tế nếu gặp phản ứng có hại hoặc có thắc mắc."
+   ],
+   "details_en": [
+    "Ascend Laboratories UK Ltd took the precautionary decision to recall all currently distributed batches that could be impacted, even though none of the batches currently on the market have shown out-of-specification results when tested.",
+    "The recall affects Varenicline 0.5mg film-coated tablets in 56-tablet packs (PL 43805/0140), covering batch numbers 25123177 (expiry 31/08/2027) and 26120621 (expiry 31/12/2027).",
+    "For Varenicline 1mg film-coated tablets in 28-tablet packs (PL 43805/0141), affected batches include 25123170 (expiry 31/08/2027), 26120631 (expiry 31/12/2027), and 26120632 (expiry 31/12/2027).",
+    "For Varenicline 1mg film-coated tablets in 56-tablet packs (PL 43805/0141), affected batches comprise 25123179 (expiry 31/08/2027) and 26120629 (expiry 31/12/2027).",
+    "For Varenicline Ascend 0.5mg + 1mg initiation packs (PL 43805/0150), recalled batches include the 25-tablet pack batches 25123173 (expiry 31/08/2027) and 26120628 (expiry 31/12/2027), as well as the 53-tablet pack batch 25123176 (expiry 31/08/2027).",
+    "Healthcare professionals are instructed to stop supplying the affected batches immediately, quarantine all remaining stock, and return it to suppliers through approved procedures.",
+    "Because this is a pharmacy and wholesaler level recall, no further action is required from patients, though patients experiencing adverse reactions should seek medical attention and report via the Yellow Card scheme."
+   ],
+   "affected_vi": "Các nhà bán buôn dược phẩm, nhà thuốc cộng đồng, phòng khám có cấp phát thuốc tại Vương quốc Anh, cùng công ty sở hữu giấy phép lưu hành Ascend Laboratories (UK) Limited và người bệnh đang sử dụng các lô thuốc Varenicline bị ảnh hưởng.",
+   "affected_en": "Wholesalers, community pharmacies, dispensing GP practices in the UK, the Marketing Authorisation Holder Ascend Laboratories (UK) Limited, and patients prescribed the affected batches of Varenicline.",
+   "timeline": [
+    {
+     "date": "2026-01-19",
+     "event_vi": "Phân phối lần đầu lô thuốc Varenicline 1mg hộp 28 viên (lô 25123170).",
+     "event_en": "First distribution of Varenicline 1mg 28-tablet pack batch 25123170."
+    },
+    {
+     "date": "2026-01-30",
+     "event_vi": "Phân phối lần đầu lô Varenicline initiation pack 25 viên (lô 25123173).",
+     "event_en": "First distribution of Varenicline initiation pack 25-tablet batch 25123173."
+    },
+    {
+     "date": "2026-02-13",
+     "event_vi": "Phân phối lần đầu lô Varenicline 0.5mg hộp 56 viên (lô 25123177).",
+     "event_en": "First distribution of Varenicline 0.5mg 56-tablet pack batch 25123177."
+    },
+    {
+     "date": "2026-03-18",
+     "event_vi": "Phân phối lần đầu các lô Varenicline 1mg hộp 56 viên (25123179) và initiation pack 53 viên (25123176).",
+     "event_en": "First distribution of Varenicline 1mg 56-tablet pack (25123179) and initiation pack 53-tablet (25123176)."
+    },
+    {
+     "date": "2026-05-29",
+     "event_vi": "Phân phối lần đầu lô 26120631 (1mg hộp 28 viên) và lô 26120628 (initiation pack 25 viên).",
+     "event_en": "First distribution of batch 26120631 (1mg 28s) and batch 26120628 (initiation pack 25s)."
+    },
+    {
+     "date": "2026-06-22",
+     "event_vi": "Phân phối lần đầu lô 26120632 (1mg hộp 28 viên).",
+     "event_en": "First distribution of batch 26120632 (1mg 28s)."
+    },
+    {
+     "date": "2026-08-07",
+     "event_vi": "Phân phối lần đầu lô 26120621 (0.5mg hộp 56 viên).",
+     "event_en": "First distribution of batch 26120621 (0.5mg 56s)."
+    },
+    {
+     "date": "2026-08-21",
+     "event_vi": "Phân phối lần đầu lô 26120629 (1mg hộp 56 viên).",
+     "event_en": "First distribution of batch 26120629 (1mg 56s)."
+    },
+    {
+     "date": "2026-12-16",
+     "event_vi": "MHRA chính thức phát hành thông báo thu hồi thuốc Cấp độ 3 (EL(26)A/55).",
+     "event_en": "MHRA officially published the Class 3 Medicines Recall notification (EL(26)A/55)."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận Đảm bảo chất lượng (QA/QC) và R&D cần theo dõi chặt chẽ chỉ tiêu độ hòa tan trong suốt chương trình thử nghiệm độ ổn định dài hạn (on-going stability) của các thuốc viên nén chứa Varenicline hoặc dạng bào chế giải phóng quy ước.",
+    "Doanh nghiệp đăng ký hoặc phân phối thuốc chứa Varenicline tại Việt Nam cần rà soát nguồn sản xuất và hồ sơ chất lượng CMC liên quan đến khả năng suy giảm độ hòa tan theo thời gian bảo quản.",
+    "Lưu ý quy trình xử lý kết quả OOS/OOT trong thử độ ổn định và cách tiếp cận đánh giá nguy cơ sức khỏe (Health Hazard Evaluation) khi xem xét quyết định thu hồi phòng ngừa ở cấp độ bán buôn/nhà thuốc."
+   ],
+   "implications_en": [
+    "QA/QC and R&D departments should closely monitor dissolution profiles throughout ongoing stability programs for varenicline tablets or similar solid oral dosage forms.",
+    "Regulatory and quality teams in Vietnam should review manufacturing sources and CMC stability data of registered varenicline products regarding potential dissolution slowdown during shelf life.",
+    "Take note of OOS/OOT handling in stability testing and the application of Health Hazard Evaluations when justifying precautionary recall scopes limited to wholesaler/pharmacy level."
+   ],
+   "source_excerpt": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55 Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing. From: Medicines and Healthcare products Regulatory Agency Published: 16 December 2026 Message type: Medicines recall/notification Medical specialty: Dispensing GP practices and Pharmacy Issued: 16 December 2026 DMRC reference number DMRC-40180313 Marketing Authorisation Holder Ascend Laboratories (UK) Limited Medicine Details Varenicline 0.5mg film-coated tablets 56 tablet pack PL: 43805/0140 Active ingredient: Varenicline tartrate SNOMED code: 46406911000001109 GTIN: 8902269277846 Affected Lot Batch Numbers Skip past table 1 Batch No. Expiry Date Pack Size First Distributed 25123177 31/08/2027 56 tablets (4x14) blister pack 13/02/2026 26120621 31/12/2027 56 tablets (4x14) blister pack 07/08/2026 Medicine Details Varenicline 1mg film-coated tablets 28 tablet pack PL: 43805/0141 Active ingredient: Varenicline tartrate SNOMED code: 46407111000001109 GTIN: 8902269277853 Affected Lot Batch Numbers Skip past table 2 Batch No. Expiry Date Pack Size First Distributed 25123170 31/08/2027 28 tablets (2x14) blister pack 19/01/2026 26120631 31/12/2027 28 tablets (2x14) blister pack 29/05/2026 26120632 31/12/2027 28 tablets (2x14) blister pack 22/06/2026 Medicine Details Varenicline 1mg film-coated tablets 56 tablet pack PL: 43805/0141 Active ingredient: Varenicline tartrate SNOMED code: 46407211000001103 GTIN: 8902269277860 Affected Lot Batch Numbers Skip past table 3 Batch No. Expiry Date Pack Size First Distributed 25123179 31/08/2027 56 tablets (4x14) blister pack 18/03/2026 26120629 31/12/2027 56 tablets (4x14) blister pack 21/08/2026 Medicine Details Varenicline Ascend 0.5mg + 1mg film-coated tablets (initiation pack) 25 tablets PL: 43805/0150 Active ingredient: Varenicline tartrate SNOMED code: 46409611000001106 GTIN: 8902269277877 Affected Lot Batch Numbers Skip past table 4 Batch No. Expiry Date Pack Size First Distributed 25123173 31/08/2027 25 tablets (1x11 0.5mg & 1x14 1mg) blister pack 30/01/2026 26120628 31/12/2027 25 tablets (1x11 0.5mg & 1x14 1mg) blister pack 29/05/2026 Medicine Details Varenicline Ascend 0.5mg + 1mg film-coated tablets (initiation pack) 53 tablets PL: 43805/0150 Active ingredient: Varenicline tartrate SNOMED code: 46409711000001102 GTIN: …"
+  }
  },
  {
   "id": "808772b81368",
@@ -13933,7 +14739,66 @@
   "deadline": "2027-02-01",
   "relevant": true,
   "cluster_id": "0e5ac8513ff3",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát đi thông báo tổ chức cuộc họp của Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi. Cuộc họp này được triệu tập nhằm lấy ý kiến tư vấn khoa học chuyên môn độc lập liên quan đến một hồ sơ đăng ký thuốc mới. Các ủy ban cố vấn đưa ra các khuyến nghị không ràng buộc về mặt pháp lý, hỗ trợ FDA đưa ra các quyết định phê duyệt dựa trên bằng chứng khoa học sẵn có.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) has announced a meeting of the Peripheral and Central Nervous System Drugs Advisory Committee. This meeting is convened to obtain independent scientific expert advice regarding a pending drug application. Advisory committees make non-binding recommendations that assist the FDA in making sound regulatory decisions based on the available science.",
+   "details_vi": [
+    "Cuộc họp của Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi dự kiến diễn ra vào ngày 08/02/2027, từ 8:30 sáng đến 4:00 chiều theo giờ miền Đông (ET).",
+    "Địa điểm tổ chức trực tiếp tại The Great Room, Tòa nhà 31, Phòng 1503, FDA White Oak Campus, Silver Spring, MD, Hoa Kỳ, kết hợp phát sóng trực tuyến trên nền tảng YouTube.",
+    "Nội dung trọng tâm của chương trình nghị sự là thảo luận về đơn đăng ký thuốc mới (NDA) số 210862 đối với dạng viên nang uống troriluzole của công ty Biohaven, Ltd., chỉ định điều trị chứng thất điều tiểu não (spinocerebellar ataxia).",
+    "Các bài thuyết trình tại cuộc họp sẽ được truyền tải, ghi hình và phụ đề qua nền tảng hội thảo từ xa hoặc hội nghị truyền hình trực tuyến.",
+    "Tài liệu nền (background materials) cho cuộc họp dự kiến được FDA công bố công khai trên trang lịch ủy ban cố vấn chậm nhất là 2 ngày làm việc trước khi cuộc họp bắt đầu; trường hợp không kịp đăng tải trước, tài liệu sẽ được công khai tại thời điểm họp và đăng tải lên website sau cuộc họp.",
+    "Phần trình bày ý kiến trực tiếp từ công chúng (oral presentations) được sắp xếp trong khoảng từ 10:45 sáng đến 11:45 sáng (giờ ET) vào ngày 08/02/2027.",
+    "FDA đã mở cổng tiếp nhận ý kiến đóng góp của công chúng tại hồ sơ (docket) mang số hiệu FDA-2026-N-15118.",
+    "Thời hạn đóng cổng nhận ý kiến đóng góp là ngày 01/02/2027; các ý kiến nộp trễ sau thời điểm này sẽ không được xem xét.",
+    "Ý kiến nộp điện tử qua cổng https://www.regulations.gov sẽ được chấp nhận đến 11:59 tối (giờ ET) ngày 01/02/2027, trong khi các bản nộp qua đường bưu điện hoặc chuyển phát trực tiếp phải được tiếp nhận trước hoặc đúng ngày này.",
+    "Ủy ban sẽ tiếp cận toàn bộ các ý kiến đóng góp hợp lệ, và FDA sẽ xem xét kỹ lưỡng các ý kiến này trước khi đưa ra quyết định cuối cùng; nếu cuộc họp bị hủy, FDA vẫn tiếp tục thẩm định hồ sơ và đánh giá các ý kiến đã gửi."
+   ],
+   "details_en": [
+    "The meeting of the Peripheral and Central Nervous System Drugs Advisory Committee is scheduled for February 8, 2027, from 8:30 a.m. to 4:00 p.m. Eastern Time.",
+    "The in-person session will be held at The Great Room, Building 31, Room 1503, FDA White Oak Campus in Silver Spring, MD, and will also be broadcast live via YouTube.",
+    "The primary agenda item is the discussion of new drug application (NDA) 210862 for troriluzole oral capsules, submitted by Biohaven, Ltd., indicated for the treatment of spinocerebellar ataxia.",
+    "Presentations during the meeting will be heard, viewed, captioned, and recorded through an online teleconferencing and/or videoconferencing platform.",
+    "FDA intends to make background materials available to the public on its Advisory Committee Calendar no later than two business days prior to the meeting, or at the time of the meeting if prior posting is not feasible.",
+    "Oral public presentations are scheduled to take place between approximately 10:45 a.m. and 11:45 a.m. Eastern Time on February 8, 2027.",
+    "FDA has established a public docket for comments under docket number FDA-2026-N-15118.",
+    "The docket will officially close on February 1, 2027, and late, untimely filed comments will not be considered by the Agency.",
+    "Electronic submissions via https://www.regulations.gov will be accepted until 11:59 p.m. Eastern Time on February 1, 2027, while paper submissions sent by mail or courier must be received on or before that date.",
+    "The Committee will have access to all timely comments, and FDA will consider them in reaching any final decision; in the event of cancellation, FDA will still evaluate the application and relevant docket submissions."
+   ],
+   "affected_vi": "Hồ sơ đăng ký thuốc mới NDA 210862 của Biohaven, Ltd., sản phẩm viên nang uống troriluzole, bệnh nhân mắc chứng thất điều tiểu não, và các chuyên gia, tổ chức quan tâm muốn tham gia đóng góp ý kiến thẩm định chuyên môn.",
+   "affected_en": "Biohaven, Ltd. and its NDA 210862 submission, the investigational product troriluzole oral capsules, patients suffering from spinocerebellar ataxia, and public stakeholders submitting comments or oral presentations.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "event_vi": "FDA phát hành thông báo về cuộc họp Ủy ban Cố vấn Thuốc Thần kinh Trung ương và Ngoại vi.",
+     "event_en": "FDA announces the meeting of the Peripheral and Central Nervous System Drugs Advisory Committee."
+    },
+    {
+     "date": "2027-02-01",
+     "event_vi": "Hạn chót tiếp nhận ý kiến đóng góp từ công chúng vào docket FDA-2026-N-15118 (11:59 p.m. ET).",
+     "event_en": "Deadline to submit public comments to docket FDA-2026-N-15118 (11:59 p.m. ET)."
+    },
+    {
+     "date": "2027-02-08",
+     "event_vi": "Cuộc họp Ủy ban Cố vấn diễn ra để thảo luận về NDA 210862 (troriluzole).",
+     "event_en": "Advisory Committee meeting takes place to discuss NDA 210862 (troriluzole)."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi phiên họp ủy ban cố vấn và các tài liệu nền (background materials) để nắm bắt quan điểm của chuyên gia FDA về tính an toàn và hiệu quả của troriluzole trong điều trị bệnh hiếm (spinocerebellar ataxia).",
+    "Ghi nhận tiền lệ đánh giá dữ liệu lâm sàng đối với các nhóm thuốc thần kinh chưa có nhiều lựa chọn điều trị, hỗ trợ tham khảo chiến lược hồ sơ lâm sàng sau này.",
+    "Theo dõi kết quả bỏ phiếu khuyến nghị của Ủy ban Cố vấn để dự đoán khả năng phê duyệt chính thức NDA 210862 của FDA Hoa Kỳ, làm cơ sở dữ liệu tham chiếu nếu có dự định nộp hồ sơ tại Việt Nam trong tương lai."
+   ],
+   "implications_en": [
+    "Monitor the advisory committee meeting and briefing documents to understand FDA and expert perspectives on the efficacy and safety profile of troriluzole in spinocerebellar ataxia.",
+    "Observe clinical data evaluation standards and review precedents for neurological orphan conditions where treatment options are limited.",
+    "Track the voting outcome and advisory recommendations to anticipate FDA's regulatory decision on NDA 210862, which can serve as a reference for regulatory strategies in other markets."
+   ],
+   "source_excerpt": "56469 Federal Register / Vol. 80, No. 181 / Friday, September 18, 2015 / Notices 1 60 FR 66981, at 66982 (December 27, 1995). 3506(c)(2)(A)) requires federal agencies to publish a 30-day notice in the Federal Register concerning each proposed collection of information, including each proposed extension or reinstatement of an existing collection of information, before submitting the collection to OMB for approval. To comply with this requirement, CMS is publishing this notice that summarizes the following proposed collection(s) of information for public comment: 1. Type of Information Collection Request: Revision of a currently approved collection; Title of Information Collection: Part C Medicare Advantage Reporting Requirements and Supporting Regulations; Use: There are a number of information users of Part C reporting data, including our central and regional office staff that use this information to monitor health plans and to hold them accountable for their performance, researchers, and other government agencies such as the Government Accounting Office. Health plans can use this information to measure and benchmark their performance. Based on internal review, this notice withdraws a portion of a prior notice (August 24, 2015) concerning the same subject matter and corrects that notice by adding a new requirement which was inadvertently omitted from that notice. Specifically, we propose to add a new Payments to Providers reporting section to capture data related to MA organizations’ value-based payments. Upon OMB approval, the Payments to Providers section would add 10 data elements. HHS has developed four categories of value based payment: (1) Fee-for-service with no link to quality; (2) fee-for- service with a link to quality; (30 alternative payment models built on fee- for-service architecture; and (4) population-based payment. To compliment HHS’ action, CMS is seeking to collect data from MA organizations about the proportion of their payments to providers made based on these four categories. The collected information would help us understand the extent and use of alternate payment models in the MA industry. Form Number: CMS–10261 (OMB Control Number 0938–1054); Frequency: Yearly and semi-annually; Affected Public: Private sector (business or other for-profits); Number of Respondents: 561; Total Annual Responses: 3,508; Total Annual Hours: 182,023. (For policy questions regarding this collection contact Terry Lied at 410– 786–8973). Partial …"
+  }
  },
  {
   "id": "155258518777",
@@ -13968,7 +14833,53 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "155258518777",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA duy trì danh sách các sản phẩm thuốc theo đơn (Rx) và không kê đơn (OTC) được phê duyệt theo NDA nhưng không còn bảo hộ bằng sáng chế hoặc độc quyền và chưa có đơn đăng ký thuốc generic (ANDA) nào được phê duyệt. Hoạt động này nhằm nâng cao tính minh bạch, thúc đẩy sự cạnh tranh trên thị trường và khuyến khích doanh nghiệp phát triển, nộp hồ sơ ANDA cho các sản phẩm chưa có nhiều cạnh tranh.",
+   "background_en": "The FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an abbreviated new drug application (ANDA) referencing that NDA product. This initiative aims to improve transparency, promote market competition, and encourage the development and submission of ANDAs for products with little market competition.",
+   "details_vi": [
+    "FDA cập nhật danh sách này định kỳ sáu tháng một lần, cụ thể vào tháng Sáu và tháng Mười Hai hàng năm.",
+    "Bắt đầu từ tháng 12 năm 2021, danh sách được chia thành hai phiên bản riêng biệt: một phiên bản dành cho sản phẩm thuốc theo đơn (Rx) và một phiên bản dành cho sản phẩm thuốc không kê đơn (OTC) được phê duyệt và lưu hành dưới dạng NDA.",
+    "Cả danh sách thuốc theo đơn và không kê đơn đều được phân thành ba phần chính để định hướng cho nhà phát triển thuốc generic.",
+    "Phần I (Part I) xác định các sản phẩm thuốc mà FDA có thể chấp nhận ngay lập tức đơn đăng ký ANDA mà không cần thảo luận trước với cơ quan quản lý.",
+    "Phần II (Part II) xác định các sản phẩm thuốc mà việc phát triển hoặc phê duyệt ANDA có thể làm phát sinh các vấn đề tiềm ẩn về pháp lý, quy định hoặc khoa học, đòi hỏi nhà nộp đơn phải trao đổi với Cơ quan trước khi tiến hành nộp hồ sơ.",
+    "Phần Phụ lục (Appendix) liệt kê các sản phẩm thuốc NDA đã được loại bỏ khỏi Phần I hoặc Phần II do đã có một hoặc nhiều đơn ANDA dẫn chiếu đến sản phẩm NDA đó được phê duyệt kể từ lần công bố danh sách trước."
+   ],
+   "details_en": [
+    "The FDA updates this list every six months, specifically in June and December of each year.",
+    "Starting in December 2021, the agency publishes two separate versions of the list: one for prescription (Rx) drug products and one for over-the-counter (OTC) drug products approved and marketed under an NDA.",
+    "Both the prescription and over-the-counter lists are separated into three distinct sections to guide generic drug developers.",
+    "Part I identifies those drug products for which the FDA could immediately accept an ANDA without prior discussion with the Agency.",
+    "Part II identifies drug products for which ANDA development or approval may raise potential legal, regulatory, or scientific issues that should be addressed with the Agency prior to considering the submission of an ANDA.",
+    "The Appendix identifies NDA drug products that were removed from Part I or Part II because one or more ANDAs referencing such NDA drug products have been approved since the previous list publication."
+   ],
+   "affected_vi": "Các công ty dược phẩm phát triển thuốc generic, nhà sản xuất thuốc đang tìm kiếm cơ hội thị trường ít cạnh tranh và các doanh nghiệp chuẩn bị nộp hồ sơ ANDA tham chiếu các sản phẩm NDA không còn độc quyền tại thị trường Mỹ.",
+   "affected_en": "Generic pharmaceutical companies, drug manufacturers seeking low-competition market opportunities, and entities preparing ANDA submissions referencing non-exclusive NDA products in the U.S. market.",
+   "timeline": [
+    {
+     "date": "2021-12",
+     "event_vi": "FDA bắt đầu xuất bản hai phiên bản riêng biệt cho thuốc theo đơn và thuốc không kê đơn.",
+     "event_en": "The FDA began publishing two separate versions of the list for prescription and over-the-counter drug products."
+    },
+    {
+     "date": "2026-12-16",
+     "event_vi": "FDA cập nhật định kỳ danh sách các sản phẩm thuốc không còn bằng sáng chế/độc quyền chưa có generic tháng 12 năm 2026.",
+     "event_en": "The FDA published the updated list of off-patent, off-exclusivity drugs without an approved generic for December 2026."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất thuốc generic có thể tham khảo danh sách Phần I để tìm kiếm cơ hội phát triển sản phẩm tiềm năng có thể nộp hồ sơ ANDA ngay mà không cần thảo luận trước với FDA.",
+    "Cần lưu ý kiểm tra các sản phẩm thuộc Phần II để chủ động làm việc và giải quyết các vấn đề pháp lý hoặc khoa học với FDA trước khi nộp hồ sơ.",
+    "Theo dõi các bản cập nhật định kỳ vào tháng 6 và tháng 12 hàng năm để nắm bắt các biến động thị trường và các sản phẩm vừa bị loại bỏ khỏi danh sách do đã có generic phê duyệt."
+   ],
+   "implications_en": [
+    "Generic drug manufacturers can utilize Part I of the list to identify potential product development opportunities that allow for immediate ANDA submission without prior discussion with the FDA.",
+    "Companies should carefully review products listed in Part II to proactively address legal, regulatory, or scientific issues with the Agency prior to filing an application.",
+    "Monitor the semi-annual updates released in June and December each year to track market shifts and products removed due to newly approved generics."
+   ],
+   "source_excerpt": "The FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an abbreviated new drug application (ANDA) referencing that NDA product. The FDA updates this list every six months (in June and December) to improve transparency and encourage the development and submission of ANDAs in markets with little competition. Starting in December 2021, FDA publishes two versions of the list, one for prescription drug products and one for over-the-counter drug products that are approved and marketed under an NDA. The prescription and over-the-counter lists are both separated into three sections: Part I identifies those drug products for which FDA could immediately accept an ANDA without prior discussion. Part II identifies drug products for which ANDA development or approval may raise potential legal, regulatory, or scientific issues that should be addressed with the Agency prior to considering submission of an ANDA. The Appendix identifies NDA drug products that were removed from Part I or Part II of the list because one or more ANDAs referencing such NDA drug products have been approved since the previous list publication. Please refer to the PDF versions of the lists for full details and methodology. Current List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic December 2026 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel Previous Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic June 2026 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel December 2025 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel June 2025 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel December 2024 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel June 2024 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel …"
+  }
  },
  {
   "id": "cb942d48316e",
@@ -14639,7 +15550,46 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "c868aba009fe",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA công bố bản hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị lọc không khí và mặt nạ phòng độc được NIOSH phê duyệt. Tài liệu nhằm hỗ trợ việc sử dụng nguồn lực hiệu quả hơn và áp dụng chính sách ít gây gánh nặng nhất cho các thiết bị y tế liên quan.",
+   "background_en": "The FDA is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This document aims to facilitate more efficient and effective use of resources, consistent with least burdensome policies for devices.",
+   "details_vi": [
+    "FDA ban hành hướng dẫn cuối cùng mang tiêu đề 'Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators'.",
+    "Tài liệu đưa ra chính sách tuân thủ và thông tin về các thiết bị quản lý theo Đạo luật FD&C, bao gồm khẩu trang phẫu thuật N95 và mặt nạ lọc bụi N95 (mã sản phẩm MSH của FDA).",
+    "Phạm vi áp dụng cũng bao gồm các mặt nạ không phẫu thuật được NIOSH phê duyệt khác như mặt nạ lọc không khí có động cơ (PAPRs), mặt nạ lọc hạt không có động cơ (FFRs) và mặt nạ tái sử dụng (như mặt nạ nửa mặt và nguyên mặt đàn hồi).",
+    "Bên cạnh đó, hướng dẫn áp dụng cho mặt nạ FFRs sử dụng bởi công chúng trong các trường hợp khẩn cấp về y tế công cộng (mã sản phẩm NZJ của FDA) đã được Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC) - Viện Quốc gia về An toàn và Sức khỏe Nghề nghiệp (NIOSH) phê duyệt.",
+    "Các thiết bị này được gọi chung trong tài liệu là 'certain FFRs and reusable respirators' nhằm thực hiện các chính sách ít gây gánh nặng và tối ưu hóa việc sử dụng tài nguyên."
+   ],
+   "details_en": [
+    "The FDA is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\"",
+    "The guidance provides a compliance policy and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act), specifically surgical N95 respirators and N95 filtering facepiece respirators (FFRs) under FDA product code MSH.",
+    "Other NIOSH-approved, non-surgical respirators are included, such as powered air-purifying respirators (PAPRs), non-powered air-purifying particulate FFRs, and reusable respirators like elastomeric half and full facepiece respirators.",
+    "The scope also covers FFRs for use by the general public in public health medical emergencies under FDA product code NZJ, provided they are approved by the CDC NIOSH.",
+    "These devices are collectively referred to as 'certain FFRs and reusable respirators' to facilitate efficient resource utilization and least burdensome policies."
+   ],
+   "affected_vi": "Các nhà sản xuất, nhà phân phối và cơ quan quản lý liên quan đến khẩu trang phẫu thuật N95, mặt nạ lọc bụi N95, mặt nạ PAPR, mặt nạ tái sử dụng và thiết bị phòng độc được NIOSH/CDC phê duyệt.",
+   "affected_en": "Manufacturers, distributors, and regulatory entities associated with surgical N95 respirators, N95 FFRs, PAPRs, reusable respirators, and public emergency FFRs approved by NIOSH/CDC.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "event_vi": "FDA công bố thông báo về bản hướng dẫn cuối cùng trên Federal Register.",
+     "event_en": "The FDA announced the availability of the final guidance on the Federal Register."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất và phân phối các thiết bị lọc không khí, mặt nạ N95, PAPR cần rà soát lại các yêu cầu tiền thị trường và chính sách tuân thủ mới được quy định trong hướng dẫn cuối cùng của FDA.",
+    "Theo dõi sát sao các mã sản phẩm (như MSH, NZJ) và các yêu cầu phê duyệt từ NIOSH/CDC để đảm bảo tính hợp lệ của sản phẩm khi xuất khẩu hoặc lưu hành tại thị trường Mỹ.",
+    "Tham khảo cách tiếp cận 'least burdensome' của FDA trong việc tối ưu hóa thủ tục hành chính và tài nguyên quản lý thiết bị y tế."
+   ],
+   "implications_en": [
+    "Manufacturers and distributors of air-purifying respirators, N95 masks, and PAPRs should review the premarket requirements and compliance policies outlined in the FDA's final guidance.",
+    "Monitor specific product codes (such as MSH and NZJ) and NIOSH/CDC approval requirements to ensure product compliance for distribution or export to the US market.",
+    "Note the FDA's 'least burdensome' approach to optimize regulatory procedures and resource utilization for medical devices."
+   ],
+   "source_excerpt": "Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures. An official website of the United States government. If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request. × IP Access Help This contact form is only for IP Access help. Please do not provide confidential information or personal data. Site Help"
+  }
  },
  {
   "id": "46a8fbe40ec0",
@@ -20499,6 +21449,40 @@
   "deadline": "2027-01-13",
   "relevant": true,
   "date_checked": true
+ },
+ {
+  "id": "724e7b33eee2",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2026-12-30T00:47:45+00:00",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamFvNi1VeDVGRXJxQ00tLWNvZXdhal9DdkNmTmtSelF3LVJ2TmNBREFlNnlQcW94bThNNFhmcHhsZE51cWw0b3ZZMmFJaXBhQTdYZW00dXFqUlBTbFFDU2xiUjRsYUpKbmJhLTBwQ2hOZl9PRk5DZVFIWHAwZXY5OFJORE5RUld0aW5KM1pid1N4NUdReC1qeVpNRm9vNVN3TE82dkZLMENIaDVKRHZOdWFmajBHamFjWlhtZHhR?oc=5",
+  "title": "Công ty Traphaco bị chỉ ra loạt sai phạm, Cục Quản lý Dược nói gì về chất lượng thuốc?",
+  "published": "2026-12-13",
+  "excerpt": "Nguồn: https://tienphong.vn",
+  "date_checked": true,
+  "category": "GMP/Thanh tra",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Cục Quản lý Dược phản hồi về sai phạm tại Công ty Traphaco",
+  "title_en": "Drug Administration of Vietnam (DAV) responds to violations at Traphaco",
+  "summary_vi": "Bài viết đề cập đến các sai phạm tại Công ty Traphaco và phản hồi của Cục Quản lý Dược (DAV) về vấn đề kiểm soát chất lượng thuốc sau các vi phạm này.",
+  "summary_en": "The article reports on violations found at Traphaco and the response from the Drug Administration of Vietnam (DAV) regarding drug quality control measures following these findings.",
+  "key_points_vi": [
+   "Công ty Traphaco bị chỉ ra loạt sai phạm",
+   "DAV đưa ra quan điểm về chất lượng thuốc và quản lý"
+  ],
+  "key_points_en": [
+   "Traphaco identified with a series of violations",
+   "DAV provides a statement on drug quality and regulation"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "d79fa2ea860c",
+  "is_primary": false
  },
  {
   "id": "5ca3cc221355",
@@ -28515,6 +29499,40 @@
    ],
    "source_excerpt": "For Immediate Release: December 03, 2026 The U.S. Food and Drug Administration today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer. Velexbru is an oral therapy for adults who have already received at least one prior treatment regimen, including a high-dose methotrexate-based regimen. Its approval reflects the agency’s commitment to addressing unmet medical needs and fostering innovation for people with rare cancers. In 2025, more than half of the novel cancer therapies approved by the FDA were for rare cancer indications, and today’s approval is part of that ongoing effort. “Primary CNS lymphoma is one of the most challenging problems in oncology — a disease that is rare, aggressive, and historically underserved by drug development,” said Angelo de Claro, M.D., director of the FDA’s Oncology Center of Excellence . “Patients facing this disease deserve the same commitment to progress as those with more common cancers. That is why we will continue working with researchers and drug developers to turn scientific advances into meaningful treatment options.” Primary central nervous system lymphoma is a form of non-Hodgkin lymphoma, a group of cancers that occur when white blood cells called lymphocytes multiply uncontrollably. Primary central nervous system lymphoma usually originates in B cells, a type of lymphocyte that normally helps fight infection. The disease develops in the brain, spinal cord, eyes, or membranes surrounding the brain and spinal cord, and at diagnosis, there is no evidence of lymphoma elsewhere in the body. Only about 1,500 new cases are diagnosed each year in the United States. This cancer can grow quickly and can be difficult to treat, particularly when it returns or does not respond to initial therapy. Velexbru blocks Bruton tyrosine kinase, or BTK, a protein involved in signals that help B cells grow and survive. Blocking these signals may help limit the growth of cancerous cells. The FDA’s accelerated approval pathway allows earlier approval of treatments for serious conditions with unmet medical needs, based on findings reasonably likely to predict a benefit. Velexbru received accelerated approval based on the proportion of patients whose cancer responded to treatment and the duration of those responses. The approval was supported by Part A of the PROSPECT study ( NCT04947319 ), a …"
   }
+ },
+ {
+  "id": "748f6bc71057",
+  "source_id": "eca-gmp-news",
+  "agency": "Tổng hợp",
+  "source_name": "ECA GMP News",
+  "first_seen": "2026-12-30T00:47:47+00:00",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00MmlMcVBIZXhrX3VPbDVXR3h1dmpVaWdkbmhpbXBzVWx6MmJlZzNNMmF3NEh5bkozb2RmM1pNTG9WaWgzbHpVaWFwNmxRMW1paW5wU3dOM0JzbktBVVZ5YjN1RlpwcEFCbGZIcnl6RFFkdDJuOFc3MEF0ZHc?oc=5",
+  "title": "EU Pharma Package: Final Approval - GMP-Compliance.org",
+  "published": "2026-12-02",
+  "excerpt": "Nguồn: https://www.gmp-compliance.org",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Final",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Phê duyệt gói quy định dược phẩm mới của EU (EU Pharma Package)",
+  "title_en": "Final approval of the new EU Pharma Package",
+  "summary_vi": "Gói quy định dược phẩm mới của Liên minh Châu Âu (EU Pharma Package) đã nhận được phê duyệt cuối cùng. Văn bản này mang lại những thay đổi quan trọng trong khuôn khổ pháp lý dược phẩm tại EU.",
+  "summary_en": "The new EU Pharma Package has received final approval. This legislative package introduces significant changes to the pharmaceutical regulatory framework within the EU.",
+  "key_points_vi": [
+   "EU Pharma Package đã được phê duyệt chính thức",
+   "Ảnh hưởng đến khung pháp lý dược phẩm EU"
+  ],
+  "key_points_en": [
+   "EU Pharma Package has been officially approved",
+   "Impacts the EU pharmaceutical regulatory framework"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "748f6bc71057",
+  "is_primary": true
  },
  {
   "id": "524d5d9d273b",

@@ -1,0 +1,40 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành thư cảnh báo (Warning Letter) đối với công ty Cellebration LLC. Văn bản này được ban hành do công ty quảng cáo và phân phối các sản phẩm tế bào gốc từ máu cuống rốn trái phép trên kênh YouTube và các nền tảng khác.",
+ "background_en": "The United States Food and Drug Administration (FDA) issued a warning letter to Cellebration LLC. This action was taken because the company unlawfully marketed and distributed umbilical cord blood-derived stem cell products on its YouTube channel and other platforms.",
+ "details_vi": [
+  "FDA đã xem xét kênh YouTube của công ty Cellebration LLC (www.youtube.com/@CellebrationClinic) và phát hiện các tuyên bố cùng lời chứng thực của bệnh nhân quảng cáo sản phẩm tế bào gốc cho các mục đích điều trị.",
+  "Các chỉ định được quảng cáo bao gồm điều trị đau mãn tính, đau vai, các bệnh lý chỉnh hình, và chấn thương thể thao, vốn vượt quá chức năng sinh học cơ bản của máu cuống rốn.",
+  "Do sản phẩm được sử dụng cho mục đích không tương đồng (non-homologous use) và có nguồn gốc đồng chủng (allogeneic) phụ thuộc vào hoạt tính sống của tế bào, sản phẩm không đủ điều kiện quản lý chỉ theo mục 361 của Đạo luật PHS và phần 21 CFR 1271.",
+  "Sản phẩm của công ty được xếp loại là thuốc và sản phẩm sinh học theo Đạo luật FD&C và Đạo luật PHS, đòi hỏi phải có Giấy phép sinh học (BLA) hoặc đơn xin thử nghiệm thuốc mới (IND) hợp lệ.",
+  "Các sản phẩm này bị coi là thuốc bị dán nhãn sai (misbranded drugs) theo mục 502(f)(1) của Đạo luật FD&C do thiếu các hướng dẫn sử dụng đầy đủ mà người bình thường có thể tự dùng một cách an toàn.",
+  "FDA yêu cầu Cellebration LLC nộp văn bản phản hồi trong vòng mười lăm (15) ngày làm việc kể từ khi nhận được thư, nêu rõ các bước đã thực hiện để khắc phục vi phạm."
+ ],
+ "details_en": [
+  "The FDA reviewed Cellebration LLC's YouTube channel (www.youtube.com/@CellebrationClinic) and identified statements and patient testimonials promoting stem cell products for therapeutic purposes.",
+  "Advertised indications included treatment of chronic pain, shoulder pain, orthopedic conditions, and sports injuries, which exceed the basic biological functions of umbilical cord blood.",
+  "Because the products are intended for non-homologous use and are allogeneic products dependent on the metabolic activity of living cells, they do not qualify for regulation solely under section 361 of the PHS Act and 21 CFR part 1271.",
+  "The company's products are classified as drugs and biological products under the FD&C Act and PHS Act, requiring a valid Biologics License Application (BLA) or an active Investigational New Drug application (IND).",
+  "The products are misbranded drugs under section 502(f)(1) of the FD&C Act because they fail to bear adequate directions for safe use by a layperson.",
+  "The FDA requested Cellebration LLC to submit a written response within fifteen (15) working days of receiving the letter detailing specific steps taken to address the violations."
+ ],
+ "affected_vi": "Đối tượng chịu tác động trực tiếp là công ty Cellebration LLC, các cơ sở cung cấp nguyên liệu, cùng các sản phẩm tế bào, mô và sản phẩm dựa trên tế bào hoặc mô (HCT/Ps) dạng đồng chủng nguồn gốc từ máu cuống rốn.",
+ "affected_en": "The parties directly affected are Cellebration LLC, its suppliers, and human cells, tissues, and cellular or tissue-based products (HCT/Ps) of allogeneic umbilical cord blood origin.",
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "event_vi": "FDA phát hành thư cảnh báo (Warning Letter) gửi Cellebration LLC.",
+   "event_en": "The FDA issued a Warning Letter to Cellebration LLC."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp phát triển sản phẩm tế bào và liệu pháp gen cần đảm bảo tuân thủ nghiêm ngặt tiêu chí sử dụng tương đồng (homologous use) nếu muốn phân phối theo diện quản lý HCT/P cấu phần 361.",
+  "Cần rà soát kỹ các hoạt động tiếp thị, quảng cáo, và lời chứng thực trên mạng xã hội để tránh vi phạm các quy định về tuyên bố công dụng sản phẩm chưa được phê duyệt.",
+  "Các sản phẩm tế bào gốc đồng chủng không đáp ứng tiêu chuẩn miễn trừ phải tuân thủ lộ trình đăng ký BLA hoặc IND đầy đủ trước khi thương mại hóa."
+ ],
+ "implications_en": [
+  "Companies developing cellular products and gene therapies must strictly ensure compliance with homologous use criteria if distributing under section 361 HCT/P regulations.",
+  "Marketing activities, advertisements, and social media testimonials must be thoroughly reviewed to avoid violating regulations regarding unapproved product claims.",
+  "Allogeneic stem cell products that do not meet exemption standards must follow the full BLA or IND submission pathway prior to commercialization."
+ ],
+ "source_excerpt": "Delivery Method: VIA UPS and Electronic Mail Reference #: CBER 27-723952 Product: Biologics Recipient: Recipient Name George Kaltner Recipient Title Chief Executive Officer and President Cellebration LLC 15 Avenue Munoz Rivera, Unit 1046 San Juan 00901 Puerto Rico george@cellebration.com Issuing Office: Center for Biologics Evaluation and Research (CBER) United States WARNING LETTER December 17, 2026 CBER 27-723952 Dear Mr. Kaltner: The United States Food and Drug Administration (FDA) reviewed your company’s YouTube channel at www.youtube.com/@CellebrationClinic (last visited December 2026), as well as other information available to the FDA. Your company markets an umbilical cord blood derived product(s), which you also describe as “stem cells”, “stem cells umbilical cord”, and “cord blood [stem cells]”, for allogeneic use (collectively, “your product(s)”). This letter is to advise you that your misbranding of your product(s) while held for sale after shipment in interstate commerce violates section 301(k) of the Federal Food, Drug, and Cosmetic Act (FD&C Act), 21 U.S.C. § 331(k). 1 Based on information and records reviewed by FDA, including your YouTube channel, www.youtube.com/@CellebrationClinic, (last visited December 2026), your product(s) is intended for use in the diagnosis, cure, mitigation, treatment, or prevention of disease or conditions in humans and/or is intended to affect the structure or function of the body. For example, your YouTube channel, www.youtube.com/@CellebrationClinic/videos, contains various patient testimonials that, in conjunction with your own statements in such testimonials, establish that your product(s) is intended for the following indications: Treatment of chronic pain, as stated by patient “Adrienne” in the video titled “Stem Cell Testimonial - Adrienne”: “Today just finishing my first dose of stem cell therapy through Cellebration…Antonio came to my home to do the IV…I was beginning to lose hope that I was going to have to always live in chronic pain…I had this very searing electric pain in my left thigh…It’s been about six weeks for me…the pain was gone…I still have rheumatoid arthritis…and I have osteoarthritis and I’m hoping it will help in those other areas too.” [Stem Cell Testimonial - Adrienne - YouTube] Treatment of shoulder pain, as stated by patient “Humberto” in the video titled “Stem Cell Testimonial - Humberto”: “He’s [his son] doing exercise he doesn’t feel the pain…he’s in love with the treatment. …"
+}

@@ -1,0 +1,38 @@
+{
+ "background_vi": "FDA công bố bản hướng dẫn cuối cùng về chính sách tuân thủ đối với một số thiết bị lọc không khí và mặt nạ phòng độc được NIOSH phê duyệt. Tài liệu nhằm hỗ trợ việc sử dụng nguồn lực hiệu quả hơn và áp dụng chính sách ít gây gánh nặng nhất cho các thiết bị y tế liên quan.",
+ "background_en": "The FDA is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This document aims to facilitate more efficient and effective use of resources, consistent with least burdensome policies for devices.",
+ "details_vi": [
+  "FDA ban hành hướng dẫn cuối cùng mang tiêu đề 'Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators'.",
+  "Tài liệu đưa ra chính sách tuân thủ và thông tin về các thiết bị quản lý theo Đạo luật FD&C, bao gồm khẩu trang phẫu thuật N95 và mặt nạ lọc bụi N95 (mã sản phẩm MSH của FDA).",
+  "Phạm vi áp dụng cũng bao gồm các mặt nạ không phẫu thuật được NIOSH phê duyệt khác như mặt nạ lọc không khí có động cơ (PAPRs), mặt nạ lọc hạt không có động cơ (FFRs) và mặt nạ tái sử dụng (như mặt nạ nửa mặt và nguyên mặt đàn hồi).",
+  "Bên cạnh đó, hướng dẫn áp dụng cho mặt nạ FFRs sử dụng bởi công chúng trong các trường hợp khẩn cấp về y tế công cộng (mã sản phẩm NZJ của FDA) đã được Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC) - Viện Quốc gia về An toàn và Sức khỏe Nghề nghiệp (NIOSH) phê duyệt.",
+  "Các thiết bị này được gọi chung trong tài liệu là 'certain FFRs and reusable respirators' nhằm thực hiện các chính sách ít gây gánh nặng và tối ưu hóa việc sử dụng tài nguyên."
+ ],
+ "details_en": [
+  "The FDA is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\"",
+  "The guidance provides a compliance policy and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act), specifically surgical N95 respirators and N95 filtering facepiece respirators (FFRs) under FDA product code MSH.",
+  "Other NIOSH-approved, non-surgical respirators are included, such as powered air-purifying respirators (PAPRs), non-powered air-purifying particulate FFRs, and reusable respirators like elastomeric half and full facepiece respirators.",
+  "The scope also covers FFRs for use by the general public in public health medical emergencies under FDA product code NZJ, provided they are approved by the CDC NIOSH.",
+  "These devices are collectively referred to as 'certain FFRs and reusable respirators' to facilitate efficient resource utilization and least burdensome policies."
+ ],
+ "affected_vi": "Các nhà sản xuất, nhà phân phối và cơ quan quản lý liên quan đến khẩu trang phẫu thuật N95, mặt nạ lọc bụi N95, mặt nạ PAPR, mặt nạ tái sử dụng và thiết bị phòng độc được NIOSH/CDC phê duyệt.",
+ "affected_en": "Manufacturers, distributors, and regulatory entities associated with surgical N95 respirators, N95 FFRs, PAPRs, reusable respirators, and public emergency FFRs approved by NIOSH/CDC.",
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "event_vi": "FDA công bố thông báo về bản hướng dẫn cuối cùng trên Federal Register.",
+   "event_en": "The FDA announced the availability of the final guidance on the Federal Register."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất và phân phối các thiết bị lọc không khí, mặt nạ N95, PAPR cần rà soát lại các yêu cầu tiền thị trường và chính sách tuân thủ mới được quy định trong hướng dẫn cuối cùng của FDA.",
+  "Theo dõi sát sao các mã sản phẩm (như MSH, NZJ) và các yêu cầu phê duyệt từ NIOSH/CDC để đảm bảo tính hợp lệ của sản phẩm khi xuất khẩu hoặc lưu hành tại thị trường Mỹ.",
+  "Tham khảo cách tiếp cận 'least burdensome' của FDA trong việc tối ưu hóa thủ tục hành chính và tài nguyên quản lý thiết bị y tế."
+ ],
+ "implications_en": [
+  "Manufacturers and distributors of air-purifying respirators, N95 masks, and PAPRs should review the premarket requirements and compliance policies outlined in the FDA's final guidance.",
+  "Monitor specific product codes (such as MSH and NZJ) and NIOSH/CDC approval requirements to ensure product compliance for distribution or export to the US market.",
+  "Note the FDA's 'least burdensome' approach to optimize regulatory procedures and resource utilization for medical devices."
+ ],
+ "source_excerpt": "Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures. An official website of the United States government. If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request. × IP Access Help This contact form is only for IP Access help. Please do not provide confidential information or personal data. Site Help"
+}

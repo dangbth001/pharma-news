@@ -1,0 +1,45 @@
+{
+ "background_vi": "FDA duy trì danh sách các sản phẩm thuốc theo đơn (Rx) và không kê đơn (OTC) được phê duyệt theo NDA nhưng không còn bảo hộ bằng sáng chế hoặc độc quyền và chưa có đơn đăng ký thuốc generic (ANDA) nào được phê duyệt. Hoạt động này nhằm nâng cao tính minh bạch, thúc đẩy sự cạnh tranh trên thị trường và khuyến khích doanh nghiệp phát triển, nộp hồ sơ ANDA cho các sản phẩm chưa có nhiều cạnh tranh.",
+ "background_en": "The FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an abbreviated new drug application (ANDA) referencing that NDA product. This initiative aims to improve transparency, promote market competition, and encourage the development and submission of ANDAs for products with little market competition.",
+ "details_vi": [
+  "FDA cập nhật danh sách này định kỳ sáu tháng một lần, cụ thể vào tháng Sáu và tháng Mười Hai hàng năm.",
+  "Bắt đầu từ tháng 12 năm 2021, danh sách được chia thành hai phiên bản riêng biệt: một phiên bản dành cho sản phẩm thuốc theo đơn (Rx) và một phiên bản dành cho sản phẩm thuốc không kê đơn (OTC) được phê duyệt và lưu hành dưới dạng NDA.",
+  "Cả danh sách thuốc theo đơn và không kê đơn đều được phân thành ba phần chính để định hướng cho nhà phát triển thuốc generic.",
+  "Phần I (Part I) xác định các sản phẩm thuốc mà FDA có thể chấp nhận ngay lập tức đơn đăng ký ANDA mà không cần thảo luận trước với cơ quan quản lý.",
+  "Phần II (Part II) xác định các sản phẩm thuốc mà việc phát triển hoặc phê duyệt ANDA có thể làm phát sinh các vấn đề tiềm ẩn về pháp lý, quy định hoặc khoa học, đòi hỏi nhà nộp đơn phải trao đổi với Cơ quan trước khi tiến hành nộp hồ sơ.",
+  "Phần Phụ lục (Appendix) liệt kê các sản phẩm thuốc NDA đã được loại bỏ khỏi Phần I hoặc Phần II do đã có một hoặc nhiều đơn ANDA dẫn chiếu đến sản phẩm NDA đó được phê duyệt kể từ lần công bố danh sách trước."
+ ],
+ "details_en": [
+  "The FDA updates this list every six months, specifically in June and December of each year.",
+  "Starting in December 2021, the agency publishes two separate versions of the list: one for prescription (Rx) drug products and one for over-the-counter (OTC) drug products approved and marketed under an NDA.",
+  "Both the prescription and over-the-counter lists are separated into three distinct sections to guide generic drug developers.",
+  "Part I identifies those drug products for which the FDA could immediately accept an ANDA without prior discussion with the Agency.",
+  "Part II identifies drug products for which ANDA development or approval may raise potential legal, regulatory, or scientific issues that should be addressed with the Agency prior to considering the submission of an ANDA.",
+  "The Appendix identifies NDA drug products that were removed from Part I or Part II because one or more ANDAs referencing such NDA drug products have been approved since the previous list publication."
+ ],
+ "affected_vi": "Các công ty dược phẩm phát triển thuốc generic, nhà sản xuất thuốc đang tìm kiếm cơ hội thị trường ít cạnh tranh và các doanh nghiệp chuẩn bị nộp hồ sơ ANDA tham chiếu các sản phẩm NDA không còn độc quyền tại thị trường Mỹ.",
+ "affected_en": "Generic pharmaceutical companies, drug manufacturers seeking low-competition market opportunities, and entities preparing ANDA submissions referencing non-exclusive NDA products in the U.S. market.",
+ "timeline": [
+  {
+   "date": "2021-12",
+   "event_vi": "FDA bắt đầu xuất bản hai phiên bản riêng biệt cho thuốc theo đơn và thuốc không kê đơn.",
+   "event_en": "The FDA began publishing two separate versions of the list for prescription and over-the-counter drug products."
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "FDA cập nhật định kỳ danh sách các sản phẩm thuốc không còn bằng sáng chế/độc quyền chưa có generic tháng 12 năm 2026.",
+   "event_en": "The FDA published the updated list of off-patent, off-exclusivity drugs without an approved generic for December 2026."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất thuốc generic có thể tham khảo danh sách Phần I để tìm kiếm cơ hội phát triển sản phẩm tiềm năng có thể nộp hồ sơ ANDA ngay mà không cần thảo luận trước với FDA.",
+  "Cần lưu ý kiểm tra các sản phẩm thuộc Phần II để chủ động làm việc và giải quyết các vấn đề pháp lý hoặc khoa học với FDA trước khi nộp hồ sơ.",
+  "Theo dõi các bản cập nhật định kỳ vào tháng 6 và tháng 12 hàng năm để nắm bắt các biến động thị trường và các sản phẩm vừa bị loại bỏ khỏi danh sách do đã có generic phê duyệt."
+ ],
+ "implications_en": [
+  "Generic drug manufacturers can utilize Part I of the list to identify potential product development opportunities that allow for immediate ANDA submission without prior discussion with the FDA.",
+  "Companies should carefully review products listed in Part II to proactively address legal, regulatory, or scientific issues with the Agency prior to filing an application.",
+  "Monitor the semi-annual updates released in June and December each year to track market shifts and products removed due to newly approved generics."
+ ],
+ "source_excerpt": "The FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an abbreviated new drug application (ANDA) referencing that NDA product. The FDA updates this list every six months (in June and December) to improve transparency and encourage the development and submission of ANDAs in markets with little competition. Starting in December 2021, FDA publishes two versions of the list, one for prescription drug products and one for over-the-counter drug products that are approved and marketed under an NDA. The prescription and over-the-counter lists are both separated into three sections: Part I identifies those drug products for which FDA could immediately accept an ANDA without prior discussion. Part II identifies drug products for which ANDA development or approval may raise potential legal, regulatory, or scientific issues that should be addressed with the Agency prior to considering submission of an ANDA. The Appendix identifies NDA drug products that were removed from Part I or Part II of the list because one or more ANDAs referencing such NDA drug products have been approved since the previous list publication. Please refer to the PDF versions of the lists for full details and methodology. Current List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic December 2026 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel Previous Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic June 2026 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel December 2025 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel June 2025 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel December 2024 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel Over-the-Counter (OTC) Drug Products PDF | Excel June 2024 Lists of Off-Patent, Off-Exclusivity Drugs without an Approved Generic Prescription (Rx) Drug Products PDF | Excel …"
+}

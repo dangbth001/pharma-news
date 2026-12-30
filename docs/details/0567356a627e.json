@@ -1,0 +1,82 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh (MHRA) đã phát thông báo thu hồi thuốc Cấp độ 3 (Class 3 Medicines Recall) đối với các sản phẩm viên nén bao phim Varenicline do Ascend Laboratories (UK) Limited sở hữu số đăng ký lưu hành. Việc thu hồi được thực hiện như một biện pháp phòng ngừa sau khi phát hiện kết quả độ hòa tan thấp (low dissolution) trong quá trình thử nghiệm độ ổn định. Đánh giá nguy cơ sức khỏe (Health Hazard Evaluation) kết luận sự cố độ hòa tan này không dẫn đến hậu quả bất lợi cho sức khỏe, và hiện chưa ghi nhận báo cáo biến cố bất lợi nào liên quan đến các lô thuốc này.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) issued a Class 3 Medicines Recall for Varenicline film-coated tablet products held by Marketing Authorisation Holder Ascend Laboratories (UK) Limited. The recall is being undertaken as a precautionary measure following low dissolution results identified during stability testing. A Health Hazard Evaluation concluded that the observed dissolution failures are not expected to result in adverse health consequences, and no adverse events associated with the affected batches have been reported to date.",
+ "details_vi": [
+  "Ascend Laboratories UK Ltd quyết định thu hồi tự nguyện toàn bộ các lô đã phân phối có thể bị ảnh hưởng trên thị trường Vương quốc Anh, mặc dù chưa có lô nào trên thị trường cho kết quả ngoài tiêu chuẩn (OOS) khi kiểm nghiệm.",
+  "Thu hồi áp dụng đối với Varenicline 0.5mg (hộp 56 viên, PL 43805/0140) gồm các số lô 25123177 (hạn dùng 31/08/2027) và 26120621 (hạn dùng 31/12/2027).",
+  "Đối với Varenicline 1mg hộp 28 viên (PL 43805/0141), các lô bị thu hồi gồm 25123170 (hạn dùng 31/08/2027), 26120631 (hạn dùng 31/12/2027) và 26120632 (hạn dùng 31/12/2027).",
+  "Đối với Varenicline 1mg hộp 56 viên (PL 43805/0141), các lô bị thu hồi gồm 25123179 (hạn dùng 31/08/2027) và 26120629 (hạn dùng 31/12/2027).",
+  "Đối với dạng đóng gói khởi đầu Varenicline Ascend 0.5mg + 1mg (initiation pack, PL 43805/0150), thu hồi hộp 25 viên gồm lô 25123173 (hạn dùng 31/08/2027), lô 26120628 (hạn dùng 31/12/2027) và hộp 53 viên gồm lô 25123176 (hạn dùng 31/08/2027).",
+  "MHRA yêu cầu các cơ sở y tế và nhà thuốc ngừng cấp phát ngay lập tức các lô thuốc nêu trên, biệt trữ toàn bộ lượng hàng tồn kho còn lại và hoàn trả cho nhà cung cấp theo quy trình đã phê duyệt.",
+  "Đây là đợt thu hồi ở cấp độ nhà thuốc và bán buôn (Pharmacy and Wholesaler level), bệnh nhân không cần thực hiện thêm hành động nào và nên tham khảo ý kiến y tế nếu gặp phản ứng có hại hoặc có thắc mắc."
+ ],
+ "details_en": [
+  "Ascend Laboratories UK Ltd took the precautionary decision to recall all currently distributed batches that could be impacted, even though none of the batches currently on the market have shown out-of-specification results when tested.",
+  "The recall affects Varenicline 0.5mg film-coated tablets in 56-tablet packs (PL 43805/0140), covering batch numbers 25123177 (expiry 31/08/2027) and 26120621 (expiry 31/12/2027).",
+  "For Varenicline 1mg film-coated tablets in 28-tablet packs (PL 43805/0141), affected batches include 25123170 (expiry 31/08/2027), 26120631 (expiry 31/12/2027), and 26120632 (expiry 31/12/2027).",
+  "For Varenicline 1mg film-coated tablets in 56-tablet packs (PL 43805/0141), affected batches comprise 25123179 (expiry 31/08/2027) and 26120629 (expiry 31/12/2027).",
+  "For Varenicline Ascend 0.5mg + 1mg initiation packs (PL 43805/0150), recalled batches include the 25-tablet pack batches 25123173 (expiry 31/08/2027) and 26120628 (expiry 31/12/2027), as well as the 53-tablet pack batch 25123176 (expiry 31/08/2027).",
+  "Healthcare professionals are instructed to stop supplying the affected batches immediately, quarantine all remaining stock, and return it to suppliers through approved procedures.",
+  "Because this is a pharmacy and wholesaler level recall, no further action is required from patients, though patients experiencing adverse reactions should seek medical attention and report via the Yellow Card scheme."
+ ],
+ "affected_vi": "Các nhà bán buôn dược phẩm, nhà thuốc cộng đồng, phòng khám có cấp phát thuốc tại Vương quốc Anh, cùng công ty sở hữu giấy phép lưu hành Ascend Laboratories (UK) Limited và người bệnh đang sử dụng các lô thuốc Varenicline bị ảnh hưởng.",
+ "affected_en": "Wholesalers, community pharmacies, dispensing GP practices in the UK, the Marketing Authorisation Holder Ascend Laboratories (UK) Limited, and patients prescribed the affected batches of Varenicline.",
+ "timeline": [
+  {
+   "date": "2026-01-19",
+   "event_vi": "Phân phối lần đầu lô thuốc Varenicline 1mg hộp 28 viên (lô 25123170).",
+   "event_en": "First distribution of Varenicline 1mg 28-tablet pack batch 25123170."
+  },
+  {
+   "date": "2026-01-30",
+   "event_vi": "Phân phối lần đầu lô Varenicline initiation pack 25 viên (lô 25123173).",
+   "event_en": "First distribution of Varenicline initiation pack 25-tablet batch 25123173."
+  },
+  {
+   "date": "2026-02-13",
+   "event_vi": "Phân phối lần đầu lô Varenicline 0.5mg hộp 56 viên (lô 25123177).",
+   "event_en": "First distribution of Varenicline 0.5mg 56-tablet pack batch 25123177."
+  },
+  {
+   "date": "2026-03-18",
+   "event_vi": "Phân phối lần đầu các lô Varenicline 1mg hộp 56 viên (25123179) và initiation pack 53 viên (25123176).",
+   "event_en": "First distribution of Varenicline 1mg 56-tablet pack (25123179) and initiation pack 53-tablet (25123176)."
+  },
+  {
+   "date": "2026-05-29",
+   "event_vi": "Phân phối lần đầu lô 26120631 (1mg hộp 28 viên) và lô 26120628 (initiation pack 25 viên).",
+   "event_en": "First distribution of batch 26120631 (1mg 28s) and batch 26120628 (initiation pack 25s)."
+  },
+  {
+   "date": "2026-06-22",
+   "event_vi": "Phân phối lần đầu lô 26120632 (1mg hộp 28 viên).",
+   "event_en": "First distribution of batch 26120632 (1mg 28s)."
+  },
+  {
+   "date": "2026-08-07",
+   "event_vi": "Phân phối lần đầu lô 26120621 (0.5mg hộp 56 viên).",
+   "event_en": "First distribution of batch 26120621 (0.5mg 56s)."
+  },
+  {
+   "date": "2026-08-21",
+   "event_vi": "Phân phối lần đầu lô 26120629 (1mg hộp 56 viên).",
+   "event_en": "First distribution of batch 26120629 (1mg 56s)."
+  },
+  {
+   "date": "2026-12-16",
+   "event_vi": "MHRA chính thức phát hành thông báo thu hồi thuốc Cấp độ 3 (EL(26)A/55).",
+   "event_en": "MHRA officially published the Class 3 Medicines Recall notification (EL(26)A/55)."
+  }
+ ],
+ "implications_vi": [
+  "Bộ phận Đảm bảo chất lượng (QA/QC) và R&D cần theo dõi chặt chẽ chỉ tiêu độ hòa tan trong suốt chương trình thử nghiệm độ ổn định dài hạn (on-going stability) của các thuốc viên nén chứa Varenicline hoặc dạng bào chế giải phóng quy ước.",
+  "Doanh nghiệp đăng ký hoặc phân phối thuốc chứa Varenicline tại Việt Nam cần rà soát nguồn sản xuất và hồ sơ chất lượng CMC liên quan đến khả năng suy giảm độ hòa tan theo thời gian bảo quản.",
+  "Lưu ý quy trình xử lý kết quả OOS/OOT trong thử độ ổn định và cách tiếp cận đánh giá nguy cơ sức khỏe (Health Hazard Evaluation) khi xem xét quyết định thu hồi phòng ngừa ở cấp độ bán buôn/nhà thuốc."
+ ],
+ "implications_en": [
+  "QA/QC and R&D departments should closely monitor dissolution profiles throughout ongoing stability programs for varenicline tablets or similar solid oral dosage forms.",
+  "Regulatory and quality teams in Vietnam should review manufacturing sources and CMC stability data of registered varenicline products regarding potential dissolution slowdown during shelf life.",
+  "Take note of OOS/OOT handling in stability testing and the application of Health Hazard Evaluations when justifying precautionary recall scopes limited to wholesaler/pharmacy level."
+ ],
+ "source_excerpt": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55 Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing. From: Medicines and Healthcare products Regulatory Agency Published: 16 December 2026 Message type: Medicines recall/notification Medical specialty: Dispensing GP practices and Pharmacy Issued: 16 December 2026 DMRC reference number DMRC-40180313 Marketing Authorisation Holder Ascend Laboratories (UK) Limited Medicine Details Varenicline 0.5mg film-coated tablets 56 tablet pack PL: 43805/0140 Active ingredient: Varenicline tartrate SNOMED code: 46406911000001109 GTIN: 8902269277846 Affected Lot Batch Numbers Skip past table 1 Batch No. Expiry Date Pack Size First Distributed 25123177 31/08/2027 56 tablets (4x14) blister pack 13/02/2026 26120621 31/12/2027 56 tablets (4x14) blister pack 07/08/2026 Medicine Details Varenicline 1mg film-coated tablets 28 tablet pack PL: 43805/0141 Active ingredient: Varenicline tartrate SNOMED code: 46407111000001109 GTIN: 8902269277853 Affected Lot Batch Numbers Skip past table 2 Batch No. Expiry Date Pack Size First Distributed 25123170 31/08/2027 28 tablets (2x14) blister pack 19/01/2026 26120631 31/12/2027 28 tablets (2x14) blister pack 29/05/2026 26120632 31/12/2027 28 tablets (2x14) blister pack 22/06/2026 Medicine Details Varenicline 1mg film-coated tablets 56 tablet pack PL: 43805/0141 Active ingredient: Varenicline tartrate SNOMED code: 46407211000001103 GTIN: 8902269277860 Affected Lot Batch Numbers Skip past table 3 Batch No. Expiry Date Pack Size First Distributed 25123179 31/08/2027 56 tablets (4x14) blister pack 18/03/2026 26120629 31/12/2027 56 tablets (4x14) blister pack 21/08/2026 Medicine Details Varenicline Ascend 0.5mg + 1mg film-coated tablets (initiation pack) 25 tablets PL: 43805/0150 Active ingredient: Varenicline tartrate SNOMED code: 46409611000001106 GTIN: 8902269277877 Affected Lot Batch Numbers Skip past table 4 Batch No. Expiry Date Pack Size First Distributed 25123173 31/08/2027 25 tablets (1x11 0.5mg & 1x14 1mg) blister pack 30/01/2026 26120628 31/12/2027 25 tablets (1x11 0.5mg & 1x14 1mg) blister pack 29/05/2026 Medicine Details Varenicline Ascend 0.5mg + 1mg film-coated tablets (initiation pack) 53 tablets PL: 43805/0150 Active ingredient: Varenicline tartrate SNOMED code: 46409711000001102 GTIN: …"
+}
