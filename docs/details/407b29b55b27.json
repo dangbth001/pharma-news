@@ -1,0 +1,49 @@
+{
+ "background_vi": "Dị ứng thực phẩm ở người lớn và trẻ em đòi hỏi các phương pháp chẩn đoán in vivo chính xác cũng như các liệu pháp miễn dịch hiệu quả. Việc phát triển các sản phẩm dị nguyên nghiên cứu (chẩn đoán hoặc điều trị) gặp nhiều thách thức về mặt CMC do tính đa dạng và phức tạp của nguồn nguyên liệu (từ thực phẩm tự nhiên đến sinh học tái tổ hợp). Do đó, FDA (CBER) ban hành dự thảo hướng dẫn này nhằm thiết lập kỳ vọng pháp lý rõ ràng về dữ liệu chất lượng, sản xuất và kiểm soát cần thiết trong hồ sơ IND.",
+ "background_en": "Food allergies in both adults and children necessitate accurate in vivo diagnostic methods and effective immunotherapeutic treatments. The development of investigational allergenic products faces unique CMC challenges due to the complexity and variability of sources, ranging from crude whole foods to recombinant biologicals. FDA's Center for Biologics Evaluation and Research (CBER) issued this draft guidance to provide clear regulatory expectations on the quality, manufacturing, and control information required within IND submissions.",
+ "details_vi": [
+  "FDA thông báo ban hành dự thảo hướng dẫn 'Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy' thông qua thông báo đăng tải trên Federal Register.",
+  "Văn bản đưa ra khuyến nghị chi tiết về dữ liệu CMC cần thiết phải có trong hồ sơ đăng ký thử nghiệm lâm sàng (IND) đối với các sản phẩm dị ứng thực phẩm dùng in vivo.",
+  "Phạm vi của hướng dẫn bao gồm các sản phẩm nghiên cứu được phát triển qua các giai đoạn lâm sàng 1, 2 và 3, áp dụng cho cả liệu pháp miễn dịch điều trị dị ứng và công cụ chẩn đoán in vivo (ví dụ: thử thách dị nguyên đường uống - oral food challenge hoặc thử nghiệm lẩy da).",
+  "Các sản phẩm dị nguyên thực phẩm này được xếp loại và quản lý như sinh phẩm (biological products) theo Mục 351 của Đạo luật PHS (42 U.S.C. 262).",
+  "Dự thảo bao quát nhiều dạng thực thể sản phẩm khác nhau: thực phẩm hoặc sản phẩm từ thực phẩm thô; protein dị nguyên được chiết xuất, tinh chế, tái tổ hợp hoặc gây đột biến; các đoạn peptid và acid nucleic; mảnh protein; hạt giống virus (virus-like particles); cũng như các sản phẩm kết hợp có chứa thiết bị y tế.",
+  "Cơ quan quản lý khuyến nghị các đơn vị tài trợ (sponsors) sử dụng tài liệu này đồng hành với các hướng dẫn CMC hiện hành khác của FDA để hoàn thiện hồ sơ thử nghiệm lâm sàng.",
+  "Dự thảo được ban hành theo quy chế Thực hành Hướng dẫn Tốt (21 CFR 10.115), không tạo ra nghĩa vụ pháp lý bắt buộc và doanh nghiệp có thể sử dụng các cách tiếp cận thay thế nếu đáp ứng đủ yêu cầu luật định.",
+  "Thời hạn nộp ý kiến góp ý bằng văn bản hoặc điện tử thông qua cổng Regulations.gov (Mã Docket: FDA-2026-D-15184) kéo dài 61 ngày, kết thúc vào ngày 01/03/2027."
+ ],
+ "details_en": [
+  "FDA published a notice of availability in the Federal Register for the draft guidance titled 'Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy.'",
+  "The document outlines detailed recommendations regarding the CMC information that should be submitted in an IND for food allergenic products used in vivo.",
+  "The guidance covers investigational new products during clinical Phases 1 through 3 for allergen immunotherapy of food allergies or in vivo diagnosis, such as oral food challenge and skin testing, in adult and pediatric populations.",
+  "Food allergenic products under this guidance are regulated as biological products under section 351 of the Public Health Service (PHS) Act (42 U.S.C. 262).",
+  "The scope includes a broad range of product modalities: whole foods or food products, extracted, purified, recombinant, and mutated allergen proteins, peptides, nucleic acids, protein fragments, virus-like particles, and drug-device combination products.",
+  "FDA advises sponsors to use this document as a companion to other relevant FDA guidance documents when compiling CMC sections for INDs.",
+  "Issued under Good Guidance Practices (21 CFR 10.115), the guidance reflects FDA's current thinking, does not establish legally enforceable responsibilities, and allows alternative approaches that satisfy applicable regulations.",
+  "Comments on the draft guidance may be submitted electronically or in writing under Docket No. FDA-2026-D-15184 within a 61-day window, closing on March 1, 2027."
+ ],
+ "affected_vi": "Các đơn vị tài trợ nghiên cứu, viện nghiên cứu và công ty dược/công nghệ sinh học đang phát triển sản phẩm dị nguyên chẩn đoán hoặc điều trị dị ứng thực phẩm (bao gồm cả dạng truyền thống, tái tổ hợp hoặc sản phẩm kết hợp thiết bị).",
+ "affected_en": "Clinical trial sponsors, academic institutions, and pharmaceutical/biotechnology companies developing investigational allergenic products for food allergy diagnosis or immunotherapy, including recombinant biologicals and combination products.",
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "event_vi": "FDA công bố thông báo phát hành dự thảo hướng dẫn trên Federal Register.",
+   "event_en": "FDA announces availability of the draft guidance in the Federal Register."
+  },
+  {
+   "date": "2027-03-01",
+   "event_vi": "Hết hạn tiếp nhận ý kiến đóng góp từ công chúng đối với dự thảo hướng dẫn.",
+   "event_en": "End of public comment period for the draft guidance."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị nghiên cứu phát triển sinh phẩm điều trị hoặc chẩn đoán dị ứng thực phẩm cần tải toàn văn hướng dẫn từ CBER để rà soát các yêu cầu chi tiết về kiểm soát nguyên liệu đầu vào, quy trình sản xuất và chỉ tiêu chất lượng (đặc biệt đối với nguồn gốc protein/thực phẩm phức tạp).",
+  "Cần lưu ý phân loại quản lý theo hướng dẫn: các sản phẩm dị nguyên dùng in vivo này được phân loại là sinh phẩm (biological products) nên hồ sơ IND/chất lượng phải tuân thủ các quy định tương ứng của sinh phẩm.",
+  "Các cơ sở trong nước nếu có kế hoạch nộp hồ sơ thử nghiệm lâm sàng hoặc đăng ký sản phẩm dị nguyên có thể tham khảo cấu trúc và tiêu chuẩn CMC này làm cơ sở xây dựng hồ sơ chất lượng chuẩn mực quốc tế."
+ ],
+ "implications_en": [
+  "Developers of food allergy immunotherapies or in vivo diagnostics should review the full CBER guidance to align CMC development plans, especially regarding characterization, source material controls, and batch testing of complex allergen mixtures.",
+  "Note the regulatory categorization: since these in vivo products are regulated as biologics under PHS Act 351, IND and quality data must meet biologics regulatory standards.",
+  "Sponsors preparing IND submissions targeting the US market or referencing FDA standards for local regulatory dossiers should monitor this guidance as it progresses to finalization."
+ ],
+ "source_excerpt": "87001 Federal Register / Vol. 91, No. 247 / Tuesday, December 29, 2026 / Notices generic drug product: (1) has the same active ingredient(s), dosage form, route of administration, strength, conditions of use, and (with certain exceptions) labeling as the listed drug, which is a version of the drug that was previously approved, and (2) is bioequivalent to the listed drug. ANDA applicants do not have to repeat the extensive clinical testing otherwise necessary to gain approval of a new drug application (NDA). Section 505(j)(7) of the FD&C Act requires FDA to publish a list of all approved drugs. FDA publishes this list as part of the ‘‘Approved Drug Products With Therapeutic Equivalence Evaluations,’’ which is known generally as the ‘‘Orange Book.’’ Under FDA regulations, drugs are removed from the list if the Agency withdraws or suspends approval of the drug’s NDA or ANDA for reasons of safety or effectiveness or if FDA determines that the listed drug was withdrawn from sale for reasons of safety or effectiveness (21 CFR 314.162). A person may petition the Agency to determine, or the Agency may determine on its own initiative, whether a listed drug was withdrawn from sale for reasons of safety or effectiveness. This determination may be made at any time after the drug has been withdrawn from sale, but must be made prior to approving an ANDA that refers to the listed drug (§ 314.161 (21 CFR 314.161)). FDA may not approve an ANDA that does not refer to a listed drug. URSO 250 (ursodiol) tablet, 250 mg, and URSO FORTE (ursodiol) tablet, 500 mg, are the subjects of NDA 020675, held by AbbVie, Inc., and initially approved on December 10, 1997. URSO 250 (ursodiol) tablet, 250 mg, and URSO FORTE (ursodiol) tablet, 500 mg, are indicated for the treatment of patients with primary biliary cholangitis. URSO 250 (ursodiol) tablet, 250 mg, and URSO FORTE (ursodiol) tablet, 500 mg, are currently listed in the ‘‘Discontinued Drug Product List’’ section of the Orange Book. Strides Pharma, Inc., submitted a citizen petition dated October 7, 2026 (Docket No. FDA–2026–P–12386), under 21 CFR 10.30, requesting that the Agency determine whether URSO 250 (ursodiol) tablet, 250 mg, and URSO FORTE (ursodiol) tablet, 500 mg, have been voluntarily withdrawn for reasons of safety or effectiveness. After considering the citizen petition and reviewing Agency records and based on the information we have at this time, FDA has determined under § 314.161 that URSO 250 (ursodiol) tablet, …"
+}

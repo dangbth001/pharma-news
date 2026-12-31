@@ -1,0 +1,42 @@
+{
+ "background_vi": "FDA đã phê duyệt Redemplo (plozasiran) làm liệu pháp hỗ trợ chế độ ăn uống nhằm giảm triglyceride ở người trưởng thành mắc hội chứng chylomicronemia gia đình (FCS). FCS là một rối loạn di truyền hiếm gặp ảnh hưởng đến khả năng phân giải chất béo trong máu, dẫn đến mức triglyceride cực cao và nguy cơ viêm tụy cấp đe dọa tính mạng. Thuốc đã nhận được các chỉ định Fast Track, Breakthrough Therapy và Orphan Drug trong quá trình phát triển.",
+ "background_en": "The FDA approved Redemplo (plozasiran) as an adjunct to diet to reduce triglycerides in adults with familial chylomicronemia syndrome (FCS). FCS is a rare genetic disorder affecting the body's ability to break down fats in the bloodstream, leading to extremely high triglyceride levels and life-threatening acute pancreatitis. The drug received Fast Track, Breakthrough Therapy, and Orphan Drug designations during its development.",
+ "details_vi": [
+  "FDA đã chính thức phê duyệt thuốc Redemplo (plozasiran) để sử dụng như một biện pháp hỗ trợ chế độ ăn uống nhằm giảm lượng triglyceride ở người lớn mắc hội chứng chylomicronemia gia đình (FCS).",
+  "FCS là một rối loạn di truyền hiếm gặp với tỷ lệ mắc ước tính từ 1 đến 10 trên 1.000.000 người, gây ra mức triglyceride tăng cao bất thường (có thể lên tới hàng nghìn mg/dL so với mức bình thường dưới 150 mg/dL).",
+  "Mức triglyceride cực cao do FCS có thể gây đau bụng dữ dội, viêm tụy cấp đe dọa tính mạng và sự hình thành các cặn mỡ dưới da (xanthomas).",
+  "Hiệu quả của Redemplo đã được chứng minh trong một thử nghiệm lâm sàng ngẫu nhiên, có đối chứng với giả dược, mù đôi (NCT05089084) trên bệnh nhân người lớn được chẩn đoán FCS duy trì chế độ ăn ít chất béo (tối đa 20 gram chất béo mỗi ngày).",
+  "Trong thử nghiệm, bệnh nhân được ngẫu nhiên nhận tổng cộng bốn liều Redemplo 25 mg hoặc giả dược tương ứng, tiêm dưới da một lần mỗi ba tháng trong thời gian điều trị 12 tháng.",
+  "Tiêu chí chính của nghiên cứu là tỷ lệ phần trăm thay đổi về lượng triglyceride lúc đói từ đường nền đến tháng thứ 10. Kết quả cho thấy nhóm dùng Redemplo đạt mức giảm trung vị là -59% so với nhóm dùng giả dược.",
+  "Redemplo được chỉ định tiêm dưới da với liều 25 mg một lần mỗi 3 tháng vào phía trước đùi hoặc vùng bụng. Vị trí bắp tay ngoài có thể được sử dụng nếu do nhân viên y tế hoặc người chăm sóc thực hiện.",
+  "Các tác dụng phụ phổ biến nhất được ghi nhận bao gồm tăng đường huyết (hyperglycemia), đau đầu, buồn nôn và phản ứng tại vị trí tiêm."
+ ],
+ "details_en": [
+  "The FDA officially approved Redemplo (plozasiran) as an adjunct to diet to reduce triglycerides in adults with familial chylomicronemia syndrome (FCS).",
+  "FCS is a rare genetic disorder with an estimated prevalence of 1 to 10 per 1,000,000 people, causing abnormally high triglyceride levels (often in the thousands of mg/dL compared to normal levels below 150 mg/dL).",
+  "Extremely high triglyceride levels caused by FCS can lead to severe abdominal pain, life-threatening acute pancreatitis, and fatty deposits in the skin (xanthomas).",
+  "The efficacy of Redemplo was demonstrated in a randomized, placebo-controlled, double-blind clinical trial (NCT05089084) involving adult patients with FCS maintained on a low-fat diet (maximum 20 grams of fat per day).",
+  "Patients in the trial were randomly assigned to receive a total of four doses of Redemplo 25 mg or matching placebo, injected subcutaneously once every three months over a 12-month treatment period.",
+  "The primary endpoint was the percent change in fasting triglycerides from baseline to month 10. The trial showed a median percent change in triglycerides of -59% in the Redemplo treatment group compared to the placebo group.",
+  "Redemplo is administered as a 25 mg subcutaneous injection once every three months into the front of the thigh or abdomen, while the outer area of the upper arm can be used if administered by a health care provider or caregiver.",
+  "The most common side effects reported include hyperglycemia (high blood sugar), headache, nausea, and injection site reaction."
+ ],
+ "affected_vi": "Người lớn mắc hội chứng chylomicronemia gia đình (FCS) và các y bác sĩ điều trị rối loạn mỡ máu di truyền hiếm gặp.",
+ "affected_en": "Adults with familial chylomicronemia syndrome (FCS) and healthcare professionals treating rare genetic lipid disorders.",
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "event_vi": "FDA phê duyệt thuốc Redemplo (plozasiran) cho chỉ định giảm triglyceride ở người lớn mắc hội chứng chylomicronemia gia đình.",
+   "event_en": "FDA approved Redemplo (plozasiran) to reduce triglycerides in adults with familial chylomicronemia syndrome."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi thông tin phê duyệt mới từ FDA đối với các thuốc điều trị rối loạn chuyển hóa hiếm gặp có cơ chế tác động tương tự.",
+  "Lưu ý các tiêu chí thử nghiệm lâm sàng và dữ liệu hiệu quả (-59% giảm triglyceride) khi đánh giá các sản phẩm sinh học mới trong tương lai."
+ ],
+ "implications_en": [
+  "Monitor new FDA approvals for therapies targeting rare metabolic disorders with similar mechanisms.",
+  "Note clinical trial criteria and efficacy data (-59% triglyceride reduction) when evaluating future novel biological products."
+ ],
+ "source_excerpt": "Action Today, the U.S. Food and Drug Administration (FDA) approved Redemplo (plozasiran) as an adjunct to diet to reduce triglycerides in adults with familial chylomicronemia syndrome (FCS). Disease or Condition FCS is a rare genetic disorder that affects the body's ability to break down fats (triglycerides (TGs)) in the bloodstream. This leads to abnormally high levels of chylomicrons, which are particles that carry triglycerides. Normal TG levels are less than 150 mg/dL; levels above 500 mg/dL are considered severely high (severe hypertriglyceridemia). People with FCS can have TG levels in the thousands. These high TG levels can cause severe abdominal pain, inflammation of the pancreas (acute pancreatitis), and fatty deposits in the skin (xanthomas). Some of these symptoms, specifically acute pancreatitis, can be life-threatening. For those with FCS, symptoms can develop in infancy, but some patients may not experience symptoms until they are adults. FCS has an estimated prevalence of 1 to 10 per 1,000,000 people. Effectiveness The efficacy of Redemplo was demonstrated in a randomized, placebo-controlled, double-blind trial (NCT05089084) in adults with genetically confirmed or clinically diagnosed FCS maintained on a low-fat diet (≤20 grams fat per day). Patients were randomly assigned to receive four total doses of Redemplo 25 mg or matching placebo, injected subcutaneously (under the skin) once every three months over a 12-month treatment period. The primary endpoint was percent change in fasting TGs from baseline to month 10. The median percent change in TG from baseline to month 10 in the Redemplo treatment group was -59% compared to the placebo group. Redemplo is administered as a 25 mg injection once every three months into the front of the thigh or abdomen. The outer area of the upper arm can be used as an injection site if a health care provider or caregiver administers the injection. Safety Information The most common side effects are hyperglycemia (high blood sugar), headache, nausea, and injection site reaction. Designations Redemplo received Fast Track, Breakthrough Therapy, and Orphan Drug designations for this indication."
+}

@@ -1,0 +1,69 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Vương quốc Anh (MHRA) đã tổng hợp và đăng tải chuỗi video ghi hình các buổi hội thảo trực tuyến nhằm hỗ trợ triển khai Quy định Thử nghiệm Lâm sàng mới (new Clinical Trials Regulations). Trang tài liệu này được thiết lập để cung cấp thông tin, lộ trình và hướng dẫn chi tiết cho các bên liên quan trong quá trình chuẩn bị tuân thủ khung pháp lý mới của Vương quốc Anh.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has published a collection of webinar recordings supporting the implementation of the new UK Clinical Trials Regulations. This resource page provides stakeholders with key information, timelines, and technical insights regarding compliance with the UK's updated regulatory framework for clinical research.",
+ "details_vi": [
+  "MHRA cập nhật trang hướng dẫn lưu trữ các bản ghi hình hội thảo trực tuyến về kế hoạch thực thi các Quy định Thử nghiệm Lâm sàng mới.",
+  "Bản cập nhật ngày 30/12/2026 đã bổ sung liên kết video của buổi hội thảo diễn ra vào ngày 01/12/2026 với chủ đề: Sử dụng dữ liệu MAD phi-OECD trong hồ sơ xin cấp phép thử nghiệm lâm sàng tại Vương quốc Anh (Using non-OECD MAD data in UK clinical trial applications).",
+  "Trước đó, trang đã tổng hợp các bản ghi hình của chuỗi hội thảo chuyên đề về việc triển khai quy định mới, bao gồm các phiên tổ chức vào ngày 12/03/2026 (bổ sung ngày 25/03/2026), ngày 25/02/2025 (bổ sung ngày 28/03/2025), và phiên đầu tiên diễn ra ngày 15/10/2024.",
+  "Trang thông tin được công bố lần đầu vào ngày 13/11/2024 và được duy trì cập nhật định kỳ để cung cấp nguồn tham khảo chính thức về các thay đổi quy định thử nghiệm lâm sàng của MHRA."
+ ],
+ "details_en": [
+  "The MHRA has updated its guidance repository hosting webinar recordings that provide detailed information on plans for implementing the new UK Clinical Trials Regulations.",
+  "The latest update on 30 December 2026 adds a link to the webinar held on 1 December 2026, which focused on using non-OECD Mutual Acceptance of Data (MAD) in UK clinical trial applications.",
+  "The repository also features earlier recordings from the webinar series on implementing the new regulations, specifically sessions conducted on 12 March 2026 (added 25 March 2026), 25 February 2025 (added 28 March 2025), and 15 October 2024.",
+  "Originally published on 13 November 2024, the guidance page continues to serve as the centralized platform for MHRA's implementation support materials."
+ ],
+ "affected_vi": "Các nhà tài trợ thử nghiệm lâm sàng, tổ chức nghiên cứu lâm sàng (CRO), và các đơn vị chuẩn bị hoặc nộp hồ sơ xin phép thử nghiệm lâm sàng tại Vương quốc Anh, đặc biệt là các đơn vị sử dụng dữ liệu phi-OECD MAD.",
+ "affected_en": "Clinical trial sponsors, contract research organizations (CROs), and applicants submitting clinical trial applications in the UK, particularly those relying on non-OECD MAD data.",
+ "timeline": [
+  {
+   "date": "2024-10-15",
+   "event_vi": "Tổ chức hội thảo về triển khai Quy định Thử nghiệm Lâm sàng mới của Vương quốc Anh.",
+   "event_en": "Webinar on Implementing the new UK Clinical Trials regulations held."
+  },
+  {
+   "date": "2024-11-13",
+   "event_vi": "MHRA xuất bản trang tài liệu hướng dẫn lần đầu.",
+   "event_en": "MHRA guidance page first published."
+  },
+  {
+   "date": "2025-02-25",
+   "event_vi": "Tổ chức hội thảo về triển khai Quy định Thử nghiệm Lâm sàng mới.",
+   "event_en": "Webinar on Implementing the new UK Clinical Trials regulations held."
+  },
+  {
+   "date": "2025-03-28",
+   "event_vi": "Cập nhật video ghi hình hội thảo ngày 25/02/2025.",
+   "event_en": "Added UK Clinical Trials webinar recording from 25 February 2025."
+  },
+  {
+   "date": "2026-03-12",
+   "event_vi": "Tổ chức hội thảo về triển khai Quy định Thử nghiệm Lâm sàng mới.",
+   "event_en": "Webinar on Implementing the new UK Clinical Trials regulations held."
+  },
+  {
+   "date": "2026-03-25",
+   "event_vi": "Cập nhật video ghi hình hội thảo ngày 12/03/2026.",
+   "event_en": "Updated to add webinar recording from 12 March 2026."
+  },
+  {
+   "date": "2026-12-01",
+   "event_vi": "Tổ chức hội thảo về sử dụng dữ liệu MAD phi-OECD trong hồ sơ thử nghiệm lâm sàng tại Anh.",
+   "event_en": "Webinar on using non-OECD MAD data in UK clinical trial applications held."
+  },
+  {
+   "date": "2026-12-30",
+   "event_vi": "Cập nhật liên kết video của hội thảo diễn ra ngày 01/12/2026.",
+   "event_en": "Added video link to the webinar on using non-OECD MAD data held on 1 December 2026."
+  }
+ ],
+ "implications_vi": [
+  "Các chuyên viên regulatory và nhóm nghiên cứu lâm sàng tại Việt Nam tham gia thử nghiệm đa trung tâm có nhánh tại Anh nên tham khảo các video này để hiểu rõ định hướng chuyển dịch quy định của MHRA.",
+  "Lưu ý các tiêu chí liên quan đến dữ liệu tiền lâm sàng/an toàn phi-OECD MAD khi xây dựng hồ sơ có dữ liệu phát sinh ngoài khu vực OECD gửi cơ quan quản lý Anh."
+ ],
+ "implications_en": [
+  "Regulatory affairs professionals and clinical trial teams involved in multi-regional clinical trials including UK sites should review these webinars to understand MHRA's transitioning expectations.",
+  "Particular attention should be paid to technical considerations regarding non-OECD MAD non-clinical/safety data when submitting dossiers to the MHRA."
+ ],
+ "source_excerpt": "Guidance Clinical Trials Regulations webinar recordings Webinar recordings providing information about plans for implementing the new Clinical Trial Regulations. From: Medicines and Healthcare products Regulatory Agency Published: 13 November 2024 Last updated: 30 December 2026 — See all updates Print this page Webinars supporting implementation of the new Clinical Trials Regulations will be published on this page. Webinars Watch the MHRA webinar on using non-OECD MAD data in UK clinical trial applications, which took place on Tuesday 1 December 2026. Using non-OECD MAD data in UK Clinical trial applications Watch the MHRA webinar on Implementing the new UK Clinical Trials regulations, which took place on Thursday, 12 March 2026. Implementing the new UK Clinical Trials Regulations Watch the MHRA webinar on Implementing the new UK Clinical Trials regulations, which took place on Tuesday 25 February 2025. Implementing the new UK Clinical Trials Regulations Watch the MHRA webinar on Implementing the new UK Clinical Trials regulations, which took place on Tuesday 15 October 2024. Implementing the new UK Clinical Trials regulations Updates to this page Last updated: 30 December 2026 Show all updates 30 December 2026 Added a video link to the MHRA webinar on using non-OECD MAD data in UK clinical trial applications, which took place on Tuesday 1 December 2026. 25 March 2026 Updated to add new webinar - UK Clinical Trials regulations, which took place on Thursday, 12 March 2026. 28 March 2025 Added UK Clinical Trials webinar from 25 February 2025 13 November 2024 First published. Sign up for emails or print this page Print this page Contents Related content"
+}

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-30T00:52:57+00:00",
-  "new_this_run": 18,
-  "total": 560,
+  "updated_at": "2026-12-31T01:08:13+00:00",
+  "new_this_run": 39,
+  "total": 576,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,442 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-30T00:47:36+00:00"
+    "at": "2026-12-31T00:45:44+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-30T00:47:36+00:00"
+    "at": "2026-12-31T00:45:44+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-30T00:47:36+00:00"
+    "new": 17,
+    "at": "2026-12-31T00:45:44+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 3,
-    "at": "2026-12-30T00:47:36+00:00"
+    "new": 1,
+    "at": "2026-12-31T00:45:44+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-30T00:47:36+00:00"
+    "at": "2026-12-31T00:45:45+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-30T00:47:36+00:00"
+    "new": 1,
+    "at": "2026-12-31T00:45:45+00:00"
    },
    "federal-register": {
     "ok": true,
-    "found": 17,
-    "new": 0,
-    "at": "2026-12-30T00:47:37+00:00"
+    "found": 19,
+    "new": 2,
+    "at": "2026-12-31T00:45:45+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-30T00:47:37+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-30T00:47:37+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-30T00:47:37+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 13,
     "new": 0,
-    "at": "2026-12-30T00:47:37+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-30T00:47:38+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-30T00:47:38+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-30T00:47:38+00:00"
+    "at": "2026-12-31T00:45:46+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-30T00:47:41+00:00"
+    "at": "2026-12-31T00:45:49+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-30T00:47:42+00:00"
+    "at": "2026-12-31T00:45:50+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:51+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:51+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:51+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 11,
-    "at": "2026-12-30T00:47:45+00:00"
+    "new": 4,
+    "at": "2026-12-31T00:45:55+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-30T00:47:46+00:00"
+    "at": "2026-12-31T00:45:57+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 1,
-    "at": "2026-12-30T00:47:47+00:00"
+    "new": 2,
+    "at": "2026-12-31T00:45:57+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 22,
-    "detailed": 0,
-    "deep": 9,
+    "done": 39,
+    "detailed": 2,
+    "deep": 14,
     "errors": [],
     "pending_after": 0,
-    "at": "2026-12-30T00:52:56+00:00"
+    "at": "2026-12-31T01:08:13+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-30T00:47:39+00:00"
+    "at": "2026-12-31T00:45:47+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-30T00:47:39+00:00"
+    "at": "2026-12-31T00:45:47+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-30T00:47:39+00:00"
+    "at": "2026-12-31T00:45:47+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-30T00:47:39+00:00"
+    "at": "2026-12-31T00:45:47+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 13,
-    "at": "2026-12-30T00:47:45+00:00"
+    "new": 16,
+    "at": "2026-12-31T00:45:56+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 1,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:51+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
-    "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "new": 1,
+    "at": "2026-12-31T00:45:52+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:52+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:53+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-30T00:47:43+00:00"
+    "at": "2026-12-31T00:45:53+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 68,
     "new": 0,
-    "at": "2026-12-30T00:47:44+00:00"
+    "at": "2026-12-31T00:45:55+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "d44dc6dd1a1a",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WcFZyNzZjUGplQkIxVWxoNUZwc0lCQnRSUzVoX25qVzM1M3JRRTZuLXdyT0tfUEVPTGh4UDVIQTM4dHJOS2t3ZDdiRE1SbW5WRjZkeG5GLXQtVEoybmNuWmNNSm5Qb2trWmhscWZ3MnZaZXRiMUpodDRZb3UtUQ?oc=5",
+   "title": "Nâng cao hiệu quả quản lý lĩnh vực dược và mỹ phẩm",
+   "published": "2026-12-30",
+   "excerpt": "Nguồn: https://www.vietnam.vn",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Nâng cao hiệu quả quản lý lĩnh vực dược và mỹ phẩm",
+   "title_en": "Enhancing Regulatory Efficiency in the Pharmaceutical and Cosmetic Sectors",
+   "summary_vi": "Bài viết trên báo chí bàn luận về công tác nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược và mỹ phẩm. Đây là thông tin tổng quan định hướng ngành quản lý dược.",
+   "summary_en": "The press article discusses improving state management efficiency in the pharmaceutical and cosmetic sectors. It provides a general sectoral overview.",
+   "key_points_vi": [
+    "Nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược phẩm và mỹ phẩm"
+   ],
+   "key_points_en": [
+    "Enhancement of regulatory oversight in pharmaceutical and cosmetic sectors"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "d44dc6dd1a1a",
+   "is_primary": true
+  },
+  {
+   "id": "6ac15da0c6dd",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWNla1ktZzVDNC0za2xfTWJzempfN3ZoNjZtck5GTkZSek56QVdVeElzS0kxR0UtLTZ6TFhXQ0ZuTEtNdmJfdXJ4SDR4TkdpQl9abmZkaGtiWDFOREJIemc0RXhrdUpjSGU4bGhmdG5uVDZvTkZabTE4aGlIZ09mZnp4R1hSM0pWLUxiN29leWVTOEUxNHRIcXJJYkR4NHVjTE1fRnhlaWpOaWc1SVgzTHE1OXBsQWdtanpLcFZ1US1zd9IBxwFBVV95cUxOeVpOOFQ2Z1VZejYzWTR3eEQ3OTVmcmNqSWQ1YXNGcy00TnVtaGY4c1pHR2ZodUlMZVJCRmJTZjk0Y1o1X2lxN1h5MGM0QjR4dXpZaDNHNUxRdlZZblJoa01XdldSeTc2OGdidkRSTFJHM09IbGkyQ0ZrRzg1OWo3SWdwdzNQQ2wwN0U1bVJwYUdJWHllUTZzbkJPekJIU3VWSUUtNmVxaU5aa2VDZ29fSkFWT0ZQZzRrdlBxWW5uY1hXeDZNbzA4?oc=5",
+   "title": "Lý do một doanh nghiệp dược nước ngoài bị Cục Quản lý Dược xử phạt 80 triệu đồng",
+   "published": "2026-12-30",
+   "excerpt": "Nguồn: https://doisongphapluat.com.vn",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Doanh nghiệp dược nước ngoài bị Cục Quản lý Dược xử phạt 80 triệu đồng",
+   "title_en": "Foreign Pharmaceutical Firm Fined 80 Million VND by DAV",
+   "summary_vi": "Cục Quản lý Dược xử phạt vi phạm hành chính một doanh nghiệp dược phẩm nước ngoài với mức tiền phạt 80 triệu đồng. Thông tin liên quan đến hoạt động thực thi quy định dược phẩm tại Việt Nam.",
+   "summary_en": "The Drug Administration of Vietnam issued an administrative fine of 80 million VND against a foreign pharmaceutical company. The report pertains to pharmaceutical regulatory enforcement in Vietnam.",
+   "key_points_vi": [
+    "Cục Quản lý Dược ra quyết định xử phạt doanh nghiệp dược nước ngoài 80 triệu đồng"
+   ],
+   "key_points_en": [
+    "DAV imposed an 80 million VND administrative penalty on a foreign pharma company"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6ac15da0c6dd",
+   "is_primary": true
+  },
+  {
+   "id": "2c50fa4ebe98",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmxqRzZCcWIzWFhHdkthTFpwUGpwUm9aamtzRnhyQVhYamp0OWJUUW9Hc2tfS0FOa3NrbG4ySEJRUEs3VmdQdzJvQXJLSzlDT2pRQm5YQkhldUpiSlhUc3JQYnhnT2xyelFDNzJ0cEg0QUwyYlZGUE9qVm13cHVfQTZQT3RzcU03YktCQlJ3QUpWSy1qQWwzUXkzY0t2SFBQejJyZDJoQlhwQ2J5Tm43ZC1kVXhfcS02aVBUOGFjc1RwbWZiaHM3d3hn?oc=5",
+   "title": "Hai lô mặt nạ đất sét nha đam và ôliu bị thu hồi vì phiếu công bố hết hạn",
+   "published": "2026-12-30",
+   "excerpt": "Nguồn: https://vietnamdaily.kienthuc.net.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi hai lô mặt nạ đất sét nha đam và ôliu do phiếu công bố hết hạn",
+   "title_en": "Recall of two lots of aloe vera and olive clay masks due to expired product notification",
+   "summary_vi": "Cục Quản lý Dược thông báo thu hồi hai lô sản phẩm mặt nạ đất sét chứa nha đam và ôliu do số phiếu công bố đã hết hiệu lực.",
+   "summary_en": "The Drug Administration of Vietnam announced the recall of two lots of aloe vera and olive clay mask products due to expired product notification numbers.",
+   "key_points_vi": [
+    "Sản phẩm bị thu hồi gồm hai lô mặt nạ nha đam và ôliu.",
+    "Nguyên nhân thu hồi do phiếu công bố sản phẩm mỹ phẩm đã hết hạn."
+   ],
+   "key_points_en": [
+    "Recalled products include two lots of aloe vera and olive masks.",
+    "The recall is due to expired cosmetic product notification numbers."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "3fd6cbec9294",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHlFc09EZDBjM0lqXzlEU0t5MV9OdmdHcVdTUHlpZE15eEN1RGpjYXp6ZDV2MmZudVJkZmRjc2pVWFJzNUotd0ZnZUxvT3p5NEZ4M0U1SGdFdVpzdnBTRHlRUGlLWW9ZMEh1dlFfdUw2Y1RZRU16b09rLWZWTU9oQTd4ak9xUDNTVTUzR0VXeE5rbHN1UE80ZE5CMA?oc=5",
+   "title": "Hai lô mặt nạ nha đam, ôliu bị yêu cầu thu hồi, tiêu hủy",
+   "published": "2026-12-30",
+   "excerpt": "Nguồn: https://kienthuc.net.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Yêu cầu thu hồi và tiêu hủy hai lô mặt nạ nha đam, ôliu",
+   "title_en": "Recall and destruction ordered for two lots of aloe vera and olive masks",
+   "summary_vi": "Cơ quan chức năng yêu cầu tiến hành thu hồi và tiêu hủy hai lô sản phẩm mặt nạ nha đam và ôliu vi phạm quy định lưu hành.",
+   "summary_en": "Authorities have ordered the recall and destruction of two lots of aloe vera and olive mask products violating distribution regulations.",
+   "key_points_vi": [
+    "Áp dụng hình thức thu hồi và tiêu hủy.",
+    "Liên quan đến hai lô mặt nạ nha đam và ôliu."
+   ],
+   "key_points_en": [
+    "Recall and destruction measures applied.",
+    "Involves two lots of aloe vera and olive masks."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "dc0bed445887",
+   "source_id": "mhra-guidance",
+   "agency": "MHRA",
+   "source_name": "MHRA Guidance & regulation",
+   "first_seen": "2026-12-31T00:45:52+00:00",
+   "url": "https://www.gov.uk/guidance/clinical-trials-regulations-webinar-recordings",
+   "title": "Clinical Trials Regulations webinar recordings",
+   "published": "2026-12-30",
+   "excerpt": "Webinar recordings providing information about plans for implementing the new Clinical Trial Regulations.",
+   "date_checked": true,
+   "category": "Guideline/Guidance mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cập nhật bản ghi hình hội thảo trực tuyến về Quy định Thử nghiệm Lâm sàng",
+   "title_en": "Updated webinar recordings on Clinical Trials Regulations",
+   "summary_vi": "MHRA cập nhật trang ghi hình hội thảo trực tuyến cung cấp thông tin về việc thực thi các quy định thử nghiệm lâm sàng mới, bao gồm video mới bổ sung về dữ liệu MAD phi-OECD.",
+   "summary_en": "The MHRA updated its webinar recording page providing information on implementing new clinical trial regulations, including a newly added video on non-OECD MAD data.",
+   "key_points_vi": [
+    "Bổ sung liên kết video hội thảo ngày 01/12/2026 về sử dụng dữ liệu MAD phi-OECD.",
+    "Cung cấp hướng dẫn hỗ trợ thực thi Quy định Thử nghiệm Lâm sàng mới tại Vương quốc Anh."
+   ],
+   "key_points_en": [
+    "Added webinar video link from 1 December 2026 regarding non-OECD MAD data usage.",
+    "Provides guidance supporting the implementation of new UK Clinical Trials Regulations."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "dc0bed445887",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "f33904041678",
+   "source_id": "mhra-news",
+   "agency": "MHRA",
+   "source_name": "MHRA News & communications",
+   "first_seen": "2026-12-31T00:45:51+00:00",
+   "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+   "title": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
+   "published": "2026-12-30",
+   "excerpt": "Dr Caroline Addey has been recognised with an MBE for her exceptional dedication to public health, supporting colleagues, inspiring future scientists and making a difference in the wider community",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Nhân viên MHRA được vinh danh trong danh hiệu Năm mới 2027 vì cống hiến cho y tế công cộng",
+   "title_en": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
+   "summary_vi": "Tiến sĩ Caroline Addey, Quản lý Kinh doanh tại MHRA, đã nhận huân chương MBE trong Danh hiệu Năm mới 2027 nhờ những đóng góp xuất sắc cho y tế công cộng và khoa học quản lý dược.",
+   "summary_en": "Dr. Caroline Addey, Business Manager at the MHRA, has been awarded an MBE in the 2027 New Year Honours for exceptional contributions to public health and regulatory science.",
+   "key_points_vi": [
+    "Được trao tước hiệu MBE cho dịch vụ y tế công cộng.",
+    "Ghi nhận quá trình làm việc hơn một thập kỷ trong lĩnh vực khoa học quản lý và tiêu chuẩn thuốc sinh học."
+   ],
+   "key_points_en": [
+    "Awarded an MBE for public health services.",
+    "Recognizes over a decade of work in regulatory science and biological medicine standards."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "f33904041678",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "ce1bfbc4c7d7",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+   "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+   "published": "2026-12-30",
+   "excerpt": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cập nhật lịch họp của Ủy ban Cố vấn Pha chế Nhà thuốc tháng 7 năm 2026",
+   "title_en": "Updated schedule for the July 2026 Pharmacy Compounding Advisory Committee meeting",
+   "summary_vi": "FDA thông báo điều chỉnh thời gian họp và lịch thuyết trình công khai của Ủy ban Cố vấn Pha chế Nhà thuốc diễn ra vào tháng 7 năm 2026 để thảo luận về các chất ma túy/dược chất gộp nhóm 503A.",
+   "summary_en": "The FDA announced schedule and public presentation time adjustments for the Pharmacy Compounding Advisory Committee meeting in July 2026 to discuss 503A bulk drug substances.",
+   "key_points_vi": [
+    "Thời gian kết thúc cuộc họp ngày 23 và 24 tháng 7 năm 2026 được điều chỉnh.",
+    "Thảo luận về các chất như BPC-157, KPV, TB-500, MOTs-C, Emideltide, Semax và Epitalon."
+   ],
+   "key_points_en": [
+    "Meeting end times for July 23 and 24, 2026 were adjusted.",
+    "Discussed substances including BPC-157, KPV, TB-500, MOTs-C, Emideltide, Semax, and Epitalon."
+   ],
+   "deadline": "2026-07-24",
+   "relevant": true,
+   "cluster_id": "ce1bfbc4c7d7",
+   "is_primary": true,
+   "has_deep": true
+  },
   {
    "id": "f0b97cafce5f",
    "source_id": "dav-press",
@@ -408,6 +638,808 @@
    "relevant": true,
    "cluster_id": "5bda3112eb51",
    "is_primary": false
+  },
+  {
+   "id": "31f3c2b60c7f",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjZ2QU0tWTdqenBqWlVySVQ1ZmstYTBldmN4eUttcmxtMlBkN2VDMUJEODlURTdWNjI5c3ZBR2MyQ0xzNEhTVEJ5WDdtQ19BLVZjb0xISlN2dUx4N3FXZ3BYVjVjY0RRWDJYV09ud0RDVlhrbno5WmVhNzhhaVNjNkw3OU5hd2FHcHZjcS1vZGJIVFRjbndLOFY2TGk?oc=5",
+   "title": "Phạt 75 triệu đồng, buộc thu hồi 37 mỹ phẩm do vi phạm hồ sơ",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://bacninhtv.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Xử phạt và thu hồi 37 sản phẩm mỹ phẩm vi phạm hồ sơ",
+   "title_en": "Fine and recall of 37 cosmetic products due to dossier violations",
+   "summary_vi": "Cơ quan chức năng xử phạt 75 triệu đồng và buộc thu hồi 37 sản phẩm mỹ phẩm do vi phạm quy định về hồ sơ công bố.",
+   "summary_en": "Authorities imposed a 75 million VND fine and ordered the recall of 37 cosmetic products due to violations regarding product dossier regulations.",
+   "key_points_vi": [
+    "Mức phạt hành chính là 75 triệu đồng.",
+    "Buộc thu hồi 37 sản phẩm mỹ phẩm vi phạm."
+   ],
+   "key_points_en": [
+    "Administrative fine of 75 million VND.",
+    "Mandatory recall of 37 violating cosmetic products."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "ecc3eb502b5e",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUJtRndWQnhDYzFXUGFWLUx5SEkwYncxT01jRFQ4NUV5WXVCRzZWc3BSbGt4RUJZM3o2Q3BGdVlrX3k5czdxckNrSEZOZ280SnplQWZUbTlyT3VXQUtSbWxOT3Q5Y3IzUklXc0J1TGpKejlJVUNUdlNSY0xJWTNoTmVldE81X1YxT25oUUxLLWhEX2VtOGUwNzJiYmwtSHhiSkNESGhLcnl5SzRJS1ZDS1VjNHFHMVZiVDZtcXlEMHVadWlpcTIweE9GQVdrV0h4Q1VySw?oc=5",
+   "title": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Công ty TNHH thương mại MON; Công ty cổ phần TVR",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://suckhoecongdongonline.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đình chỉ lưu hành, thu hồi và tiêu hủy mỹ phẩm vi phạm của Công ty MON và Công ty TVR",
+   "title_en": "Suspension, recall, and destruction of non-compliant cosmetics from MON and TVR companies",
+   "summary_vi": "Cục Quản lý Dược ra thông báo đình chỉ lưu hành, thu hồi và tiêu hủy các sản phẩm mỹ phẩm vi phạm do Công ty TNHH thương mại MON và Công ty cổ phần TVR đứng tên công bố/phân phối.",
+   "summary_en": "The Drug Administration of Vietnam issued a suspension, recall, and destruction notice for non-compliant cosmetic products distributed by MON Trading Co., Ltd. and TVR Joint Stock Company.",
+   "key_points_vi": [
+    "Đình chỉ lưu hành và thu hồi toàn quốc.",
+    "Áp dụng tiêu hủy đối với sản phẩm vi phạm của Công ty MON và TVR."
+   ],
+   "key_points_en": [
+    "Nationwide distribution suspension and recall.",
+    "Destruction applied to violating products from MON and TVR companies."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5bda3112eb51",
+   "is_primary": false
+  },
+  {
+   "id": "dd3c172ae799",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2ZEYUdEbTBzU3p0cFJJMV9nUEZsdkZadzV0Q21MLV9pNVZWOERKeEI4VjNtTVVyZ2xIbWx5bGU5VzJRVWd2Y0g4bDBDTl81MzFDemxKdXpIbDBhSFE3ejh6NXc0YWYtUFRoRFk2UkhMQ2p6aFlxY2hER3NlNXZZaXdJNVpqbjlEaExNWUxqSHlCbzhwZzBuRWRFaWJOUUJCZmtvRE1ENVdFdHBV?oc=5",
+   "title": "Không để thiếu thuốc, tăng giá thuốc bất hợp lý dịp Tết Nguyên đán 2027",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://vov.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Đảm bảo cung ứng đủ thuốc và không tăng giá bất hợp lý dịp Tết Nguyên đán 2027",
+   "title_en": "Ensuring adequate medicine supply and preventing unreasonable price hikes for the 2027 Lunar New Year",
+   "summary_vi": "Cục Quản lý Dược yêu cầu các đơn vị triển khai biện pháp bảo đảm cung ứng đủ thuốc, phòng chống tình trạng thiếu thuốc và tăng giá bất hợp lý trong đợt Tết Nguyên đán 2027.",
+   "summary_en": "The Drug Administration of Vietnam requested units to implement measures ensuring sufficient drug supplies, preventing shortages and unjustified price increases during the 2027 Lunar New Year holiday.",
+   "key_points_vi": [
+    "Không để xảy ra tình trạng thiếu thuốc phục vụ điều trị.",
+    "Kiểm soát chặt chẽ để tránh tăng giá thuốc bất hợp lý dịp Tết."
+   ],
+   "key_points_en": [
+    "Prevent any shortage of medicines for treatment.",
+    "Strictly control to avoid unreasonable drug price increases during the holiday."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "dd3c172ae799",
+   "is_primary": true
+  },
+  {
+   "id": "e8a48b318746",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2026-12-31T00:45:56+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUthZVBQbk5VcmJDZm03dTRiT2RvVlFMTWRxSDZia2M1MmdIUHh0U09sR0lqTjk4ZGcxa0Q5ZmV4aG5WQXE2S1lsQm95cFZEX0xYYzE3RFJ5ZmVYMVVtMVZUTC1RNmo3WlFHd2k4eTVVd3hZLWxOSGdCV3NtT3NqT2VsSDBvR3A0a2xOczJiMA?oc=5",
+   "title": "Cục Quản lý Dược yêu cầu bảo đảm đủ thuốc dịp Tết Đinh Mùi 2027",
+   "published": "2026-12-29",
+   "excerpt": "Nguồn: https://www.vietnam.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cục Quản lý Dược yêu cầu bảo đảm đủ thuốc dịp Tết Đinh Mùi 2027",
+   "title_en": "DAV requests sufficient medicine assurance for the 2027 Lunar New Year (Year of the Cat/Goat)",
+   "summary_vi": "Chỉ đạo từ Cục Quản lý Dược nhằm đảm bảo sẵn sàng nguồn cung thuốc điều trị chất lượng, đáp ứng nhu cầu khám chữa bệnh của nhân dân trong kỳ nghỉ Tết 2027.",
+   "summary_en": "Directives from the Drug Administration of Vietnam to ensure a ready supply of quality therapeutics, meeting public medical examination and treatment needs during the 2027 holiday.",
+   "key_points_vi": [
+    "Đảm bảo dự trữ và cung ứng đủ thuốc.",
+    "Đáp ứng kịp thời nhu cầu điều trị y tế dịp Tết 2027."
+   ],
+   "key_points_en": [
+    "Ensure stockpiling and sufficient medicine supply.",
+    "Promptly meet medical treatment demands during the 2027 holiday."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "e8a48b318746",
+   "is_primary": true
+  },
+  {
+   "id": "dcc7a26a2697",
+   "source_id": "fda-medwatch",
+   "agency": "FDA",
+   "source_name": "FDA MedWatch Safety Alerts",
+   "first_seen": "2026-12-31T00:45:45+00:00",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+   "title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+   "published": "2026-12-29",
+   "excerpt": "Certain WATCHMAN FLX delivery sheaths may shed material fragments during use due to manufacturing issue.",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Cảnh báo sớm: Boston Scientific thu hồi Thiết bị đóng phần phụ tâm nhĩ trái WATCHMAN FLX kèm hệ thống dụng cụ đưa",
+   "title_en": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+   "summary_vi": "FDA phát cảnh báo sớm về việc Boston Scientific tiến hành thu hồi tự nguyện một số lô thiết bị WATCHMAN FLX do nguy cơ bong tróc mảnh vật liệu từ vỏ bọc dụng cụ đưa, có thể gây tắc mạch máu.",
+   "summary_en": "The FDA issued an early alert regarding Boston Scientific's voluntary removal of specific WATCHMAN FLX device lots due to a risk of material shedding from the delivery sheath inner liner, potentially causing vascular obstruction.",
+   "key_points_vi": [
+    "Nguyên nhân thu hồi do vỏ bọc dụng cụ đưa có thể bong tróc mảnh vật liệu nhỏ trong quá trình sử dụng.",
+    "Rủi ro tiềm ẩn bao gồm tai biến mạch máu não đe dọa tính mạng hoặc tắc mạch.",
+    "Khuyến cáo dừng ngay việc sử dụng và phân phối các sản phẩm thuộc diện thu hồi."
+   ],
+   "key_points_en": [
+    "Recall due to potential material shedding from the delivery sheath during use.",
+    "Potential clinical risks include life-threatening stroke or vessel occlusion.",
+    "Recommendation to immediately stop using and distributing affected products."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "dcc7a26a2697",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "407b29b55b27",
+   "source_id": "federal-register",
+   "agency": "FDA",
+   "source_name": "Federal Register (FDA)",
+   "first_seen": "2026-12-31T00:45:45+00:00",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+   "title": "[Notice] Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy; Draft Guidance for Industry; Availability",
+   "published": "2026-12-29",
+   "excerpt": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance document titled \"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy.\" The draft guidance document provides recommendations regarding chemistry, manufacturing, and controls (CMC) information that should be included in Investigational New Drug application (IND) submissions for clinical investigations of allergenic products used for immunotherapy of food allergy or for in vivo diagnosis in adults and children. Food allergenic products are defined as those products used in vivo for the diagnosis or treatment of food allergy in adults and children.",
+   "date_checked": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA ban hành dự thảo hướng dẫn về yêu cầu CMC đối với sản phẩm dị ứng nghiên cứu dùng trong chẩn đoán hoặc điều trị dị ứng thực phẩm",
+   "title_en": "FDA Issues Draft Guidance on CMC Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy",
+   "summary_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo ban hành dự thảo tài liệu hướng dẫn dành cho doanh nghiệp có tiêu đề \"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy\". Văn bản đưa ra các khuyến nghị về thông tin hóa học, sản xuất và kiểm soát chất lượng (CMC) cần nộp trong hồ sơ đăng ký thuốc nghiên cứu mới (IND). Phạm vi áp dụng bao gồm các sản phẩm dị nguyên dùng trong thử nghiệm lâm sàng giai đoạn 1 đến 3 cho liệu pháp miễn dịch điều trị dị ứng thực phẩm hoặc chẩn đoán in vivo (như thử thách thực phẩm đường uống, test lẩy da) ở cả người lớn và trẻ em. Các sản phẩm này được quản lý dưới dạng sinh phẩm theo Mục 351 của Đạo luật Dịch vụ Y tế Công cộng (PHS Act). Văn bản hiện ở dạng dự thảo lấy ý kiến công chúng và thời hạn tiếp nhận đóng góp ý kiến là trước ngày 01/03/2027.",
+   "summary_en": "The US Food and Drug Administration (FDA) has announced the availability of a draft guidance for industry titled \"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy.\" The draft guidance outlines recommendations regarding chemistry, manufacturing, and controls (CMC) information to be included in Investigational New Drug application (IND) submissions. It applies to products evaluated during Phases 1 through 3 of clinical development for allergen immunotherapy of food allergy or for in vivo diagnosis (e.g., oral food challenges, skin testing) in adults and children. These food allergenic products are regulated as biological products under section 351 of the Public Health Service (PHS) Act. The document is currently a draft open for public consultation, with comments due by March 1, 2027.",
+   "key_points_vi": [
+    "Khuyến nghị thông tin CMC cần nộp trong hồ sơ IND cho các sản phẩm dị ứng dùng chẩn đoán hoặc điều trị dị ứng thực phẩm.",
+    "Áp dụng cho các sản phẩm nghiên cứu trong các thử nghiệm lâm sàng từ Giai đoạn 1 đến Giai đoạn 3 ở cả đối tượng người lớn và trẻ em.",
+    "Bao quát cả mục đích điều trị bằng liệu pháp miễn dịch dị ứng (allergen immunotherapy) và mục đích chẩn đoán in vivo (như test lẩy da, thử thách thức ăn đường uống).",
+    "Sản phẩm dị ứng thực phẩm được quản lý dưới dạng chế phẩm sinh học (biological products) theo Mục 351 của Đạo luật Dịch vụ Y tế Công cộng (PHS Act).",
+    "Phạm vi sản phẩm bao gồm thực phẩm/chế phẩm thực phẩm, protein dị nguyên chiết xuất, tinh chế, tái tổ hợp hoặc đột biến, peptid, acid nucleic, mảnh protein, hạt giống virus (VLP) và sản phẩm kết hợp thuốc - thiết bị.",
+    "Khuyến cáo nhà tài trợ sử dụng tài liệu này kèm theo các hướng dẫn liên quan khác của FDA khi chuẩn bị phần CMC trong hồ sơ IND.",
+    "Hạn chót tiếp nhận ý kiến đóng góp từ các bên liên quan là ngày 01/03/2027 trước khi FDA tiến hành xây dựng văn bản hướng dẫn chính thức."
+   ],
+   "key_points_en": [
+    "Provides recommendations on CMC information required in IND submissions for allergenic products targeting food allergies.",
+    "Applies to investigational products evaluated during Phase 1 through Phase 3 clinical trials in adult and pediatric populations.",
+    "Covers products intended for allergen immunotherapy as well as in vivo diagnostic uses such as oral food challenge and skin testing.",
+    "Food allergenic products under this guidance are regulated as biological products under section 351 of the Public Health Service (PHS) Act.",
+    "Product scope includes foods/food products, extracted, purified, recombinant, or mutated allergen proteins, peptides, nucleic acids, protein fragments, virus-like particles, and combination products with devices.",
+    "Sponsors are advised to utilize this guidance in conjunction with other referenced FDA guidance documents when assembling IND CMC sections.",
+    "Public comments on the draft guidance are due by March 1, 2027, prior to FDA finalizing the document."
+   ],
+   "deadline": "2027-03-01",
+   "relevant": true,
+   "detailed": true,
+   "doc_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26383.pdf",
+   "cluster_id": "407b29b55b27",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "4bdb81c61571",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+   "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+   "published": "2026-12-29",
+   "excerpt": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc giảm triglyceride cho người lớn mắc hội chứng chylomicron huyết gia đình",
+   "title_en": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+   "summary_vi": "FDA đã phê duyệt Redemplo (plozasiran) như một liệu pháp hỗ trợ chế độ ăn uống nhằm giảm triglyceride ở người lớn mắc hội chứng chylomicronemia gia đình (FCS). FCS là một rối loạn di truyền hiếm gặp ảnh hưởng đến khả năng phân giải chất béo trong máu, dẫn đến mức triglyceride cực cao và nguy cơ viêm tụy cấp đe dọa tính mạng. Thuốc được tiêm dưới da với liều 25 mg một lần mỗi 3 tháng.",
+   "summary_en": "The FDA approved Redemplo (plozasiran) as an adjunct to diet to reduce triglycerides in adults with familial chylomicronemia syndrome (FCS). FCS is a rare genetic disorder affecting the body's ability to break down blood fats, leading to severely high triglyceride levels and life-threatening acute pancreatitis. The drug is administered subcutaneously at a dose of 25 mg once every three months.",
+   "key_points_vi": [
+    "Chỉ định: Hỗ trợ chế độ ăn uống để giảm triglyceride ở người lớn mắc FCS.",
+    "Liều dùng: Tiêm dưới da 25 mg một lần mỗi 3 tháng.",
+    "Hiệu quả: Giảm trung bình 59% mức triglyceride lúc đói so với nhóm giả dược ở tháng thứ 10.",
+    "Tác dụng phụ thường gặp: Tăng đường huyết, đau đầu, buồn nôn và phản ứng tại chỗ tiêm."
+   ],
+   "key_points_en": [
+    "Indication: Adjunct to diet to reduce triglycerides in adults with FCS.",
+    "Dosage: Subcutaneous injection of 25 mg once every three months.",
+    "Efficacy: Median percent change in fasting triglycerides was -59% compared to placebo at month 10.",
+    "Common side effects: Hyperglycemia, headache, nausea, and injection site reaction."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "4bdb81c61571",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "3c548073b9e5",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+   "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+   "published": "2026-12-29",
+   "excerpt": "FDA has approved Leqvio (inclisiran) injection as a treatment to be used along with diet and maximally tolerated statin therapy for adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD)",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt liệu pháp bổ sung làm giảm cholesterol cho người lớn có nguy cơ cao",
+   "title_en": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+   "summary_vi": "FDA đã phê duyệt dung dịch tiêm Leqvio (inclisiran) dùng kèm chế độ ăn và liệu pháp statin dung nạp tối đa cho người lớn mắc chứng tăng cholesterol máu gia đình dị hợp tử (HeFH) hoặc bệnh tim mạch xơ vữa động mạch lâm sàng (ASCVD). Thuốc giúp giảm mức cholesterol LDL ('cholesterol xấu') thông qua tiêm dưới da khởi đầu, liều thứ hai sau 3 tháng và tiếp tục mỗi 6 tháng một lần.",
+   "summary_en": "The FDA approved Leqvio (inclisiran) injection as add-on therapy to diet and maximally tolerated statin therapy for adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD). The drug reduces LDL-C levels and is administered via initial subcutaneous injection, a second dose at 3 months, and every 6 months thereafter.",
+   "key_points_vi": [
+    "Chỉ định: Hỗ trợ chế độ ăn và statin để hạ LDL-C ở bệnh nhân HeFH hoặc ASCVD.",
+    "Liều dùng: Tiêm dưới da 284 mg ban đầu, mũi tiếp theo sau 3 tháng, sau đó duy trì mỗi 6 tháng.",
+    "Hiệu quả: Giảm LDL-C trung bình từ 40% đến 51% tại ngày 510 tùy theo nhóm nghiên cứu so với nhóm giả dược.",
+    "Tác dụng phụ: Phản ứng tại chỗ tiêm, cứng khớp, nhiễm trùng đường tiết niệu, tiêu chảy, viêm phế quản."
+   ],
+   "key_points_en": [
+    "Indication: Used along with diet and maximally tolerated statins for LDL-C lowering in HeFH or ASCVD adults.",
+    "Dosage: 284 mg subcutaneous injection at day 1, month 3, and every 6 months thereafter.",
+    "Efficacy: Average LDL-C reductions ranged from 40% to 51% at day 510 across clinical studies compared to placebo.",
+    "Common side effects: Injection site reaction, joint stiffness, urinary tract deficiency, diarrhea, bronchitis."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "3c548073b9e5",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "e7eb048d797d",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+   "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
+   "published": "2026-12-29",
+   "excerpt": "notable drug approvals",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc điều trị thiếu máu ở người lớn mắc rối loạn di truyền hiếm gặp",
+   "title_en": "FDA approves treatment for anemia in adults with rare inherited disorder",
+   "summary_vi": "FDA đã phê duyệt viên nén Pyrukynd (mitapivat) để điều trị thiếu máu huyết tán ở người lớn mắc thiếu hụt pyruvate kinase (PK). Bệnh lý này gây phá hủy tế bào hồng cầu sớm dẫn đến thiếu máu và mệt mỏi. Thuốc được dùng đường uống với liều tối đa 50 mg hai lần mỗi ngày sau thời gian chuẩn độ liều.",
+   "summary_en": "The FDA approved Pyrukynd (mitapivat) tablets to treat hemolytic anemia in adults with pyruvate kinase (PK) deficiency. This inherited disorder causes premature red blood cell destruction leading to anemia and fatigue. The drug is administered orally up to 50 mg twice daily following a dose titration period.",
+   "key_points_vi": [
+    "Chỉ định: Điều trị thiếu máu huyết tán ở người lớn mắc thiếu hụt PK.",
+    "Liều dùng: Uống tối đa 50 mg hai lần mỗi ngày.",
+    "Hiệu quả: 40% bệnh nhân đạt đáp ứng huyết sắc tố (tăng từ 1,5 g/dL trở lên) trong nghiên cứu ngẫu nhiên.",
+    "Lưu ý an toàn: Tránh dừng thuốc đột ngột vì có thể làm trầm trọng thêm tình trạng phá hủy hồng cầu."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of hemolytic anemia in adults with PK deficiency.",
+    "Dosage: Oral administration up to 50 mg twice daily.",
+    "Efficacy: 40% of participants achieved a hemoglobin response in the randomized study compared to none in the placebo group.",
+    "Safety warning: Avoid abruptly stopping the drug to prevent worsening of red blood cell destruction."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "e7eb048d797d",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "691b402ef557",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+   "title": "FDA approves drug for adults with rare form of bone marrow disorder",
+   "published": "2026-12-29",
+   "excerpt": "FDA has granted accelerated approval for Vonjo (pacritinib) capsules to treat adults who have a rare form of a bone marrow disorder known as intermediate or high-risk primary or secondary myelofibrosis and who have platelet (blood clotting cells) levels below 50,000/µL.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc cho người lớn mắc dạng rối loạn tủy xương hiếm gặp",
+   "title_en": "FDA approves drug for adults with rare form of bone marrow disorder",
+   "summary_vi": "FDA đã cấp phép phê duyệt tăng tốc cho viên nang Vonjo (pacritinib) để điều trị cho người lớn mắc chứng xơ tủy nguyên phát hoặc thứ phát nguy cơ trung bình hoặc cao có mức tiểu cầu dưới 50.000/µL. Căn bệnh hiếm gặp này gây sẹo tủy xương nghiêm trọng và giảm sản xuất tế bào máu. Thuốc được dùng với liều 200 mg hai lần mỗi ngày.",
+   "summary_en": "The FDA granted accelerated approval for Vonjo (pacritinib) capsules to treat adults with intermediate or high-risk primary or secondary myelofibrosis and platelet counts below 50,000/µL. This rare bone marrow disorder causes extensive scarring and disrupts blood cell production. The drug is administered at 200 mg twice daily.",
+   "key_points_vi": [
+    "Chỉ định: Điều trị xơ tủy nguyên phát hoặc thứ phát nguy cơ trung bình hoặc cao kèm tiểu cầu thấp.",
+    "Liều dùng: 200 mg uống hai lần mỗi ngày.",
+    "Hiệu quả: 29% bệnh nhân giảm thể tích lách từ 35% trở lên ở tuần 24 so với 3% ở nhóm điều trị chuẩn.",
+    "Cảnh báo an toàn: Nguy cơ xuất huyết nặng, tương tác mạnh với chất ức chế hoặc cảm ứng CYP3A4."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of intermediate or high-risk primary or secondary myelofibrosis with low platelets.",
+    "Dosage: 200 mg orally twice daily.",
+    "Efficacy: 29% of patients in the Vonjo group achieved a 35% or greater spleen volume reduction at week 24.",
+    "Safety warning: Risk of major bleeding; contraindicated with strong CYP3A4 inhibitors or inducers."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "691b402ef557",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "66198099537e",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+   "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+   "published": "2026-12-29",
+   "excerpt": "FDA has granted approval to Ztalmy (ganaxolone) for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older. This is the first treatment for seizures associated with CDD and the first treatment specifically for C",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc điều trị động kinh liên quan đến hội chứng thiếu hụt CDKL5 từ 2 tuổi trở lên",
+   "title_en": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+   "summary_vi": "FDA đã phê duyệt Ztalmy (ganaxolone) để điều trị các cơn động kinh liên quan đến hội chứng thiếu hụt protein CDKL5 (CDD) ở bệnh nhân từ 2 tuổi trở lên. Đây là liệu pháp đầu tiên được chấp thuận đặc hiệu cho CDD. Thuốc giúp giảm tần suất các cơn co giật lớn ở bệnh nhân.",
+   "summary_en": "The FDA approved Ztalmy (ganaxolone) for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older, marking the first specific treatment for CDD. The drug reduces the frequency of major motor seizures.",
+   "key_points_vi": [
+    "Chỉ định: Trị động kinh liên quan đến hội chứng thiếu hụt CDKL5 (CDD) từ 2 tuổi trở lên.",
+    "Hiệu quả: Giảm 31% tần suất cơn co giật lớn trong 28 ngày so với mức giảm 7% ở nhóm giả dược.",
+    "Cảnh báo an toàn: Gây buồn ngủ và có nguy cơ tăng hành vi tự sát; tránh dùng chung với chất cảm ứng CYP3A4 mạnh.",
+    "Lưu ý: Cần giảm liều từ từ khi ngừng thuốc để tránh gia tăng tần suất cơn động kinh."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of seizures associated with CDD in patients aged 2 years and older.",
+    "Efficacy: Demonstrated a 31% median reduction in 28-day major motor seizure frequency compared to 7% for placebo.",
+    "Safety warnings: Causes somnolence, potential for suicidal behavior; avoid moderate/strong CYP3A4 inducers.",
+    "Discontinuation: Gradually reduce dosage when stopping to minimize seizure frequency risks."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "66198099537e",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "ca78485627c8",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+   "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+   "published": "2026-12-29",
+   "excerpt": "FDA has approved Radicava ORS (edaravone) oral suspension for the treatment of adults with amyotrophic lateral sclerosis (ALS). Radicava ORS is an orally administered version of Radicava, which was originally approved in 2017 as an intravenous (IV) infusion to treat ALS, commonly referred to as Lou",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt dạng dùng đường uống điều trị bệnh xơ cứng teo cơ một bên (ALS) ở người lớn",
+   "title_en": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+   "summary_vi": "FDA đã phê duyệt dung dịch uống Radicava ORS (edaravone) để điều trị bệnh xơ cứng teo cơ một bên (ALS) ở người lớn. Đây là phiên bản dùng đường uống của thuốc Radicava vốn trước đó chỉ có dạng truyền tĩnh mạch (IV) từ năm 2017. Thuốc giúp người bệnh tự dùng tại nhà vào buổi sáng theo chu kỳ điều trị xác định.",
+   "summary_en": "The FDA approved Radicava ORS (edaravone) oral suspension for treating adults with amyotrophic lateral sclerosis (ALS). This is an oral version of Radicava previously approved only as an IV infusion in 2017, allowing self-administration at home in the morning according to specific treatment cycles.",
+   "key_points_vi": [
+    "Chỉ định: Điều trị bệnh xơ cứng teo cơ một bên (ALS) ở người lớn.",
+    "Cách dùng: Uống buổi sáng sau khi nhịn đói qua đêm, hoặc qua ống xông ăn; cùng chế độ chu kỳ như dạng tiêm truyền.",
+    "Hiệu quả: Chứng minh nồng độ thuốc trong máu tương đương với dạng truyền tĩnh mạch.",
+    "Cảnh báo an toàn: Chứa natri bisulfite có thể gây phản ứng dị ứng đe dọa tính mạng ở bệnh nhân nhạy cảm với sulfite."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of adults with amyotrophic lateral sclerosis (ALS).",
+    "Administration: Taken in the morning orally or via feeding tube after overnight fasting; shares the IV dosing regimen.",
+    "Efficacy: Based on studies showing comparable bloodstream levels to the intravenous formulation.",
+    "Safety warning: Contains sodium bisulfite, which can cause life-threatening allergic reactions in sulfite-sensitive patients."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ca78485627c8",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "caf8ce95a7bc",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+   "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+   "published": "2026-12-29",
+   "excerpt": "The U.S. Food and Drug Administration has approved a supplemental indication for Imcivree (setmelanotide) injection for chronic weight management in adult and pediatric patients 6 years of age and older with obesity due to Bardet-Biedl Syndrome (BBS). Imcivree is the first drug approved specifically",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt bổ sung chỉ định quản lý cân nặng cho thuốc Imcivree từ 6 tuổi trở lên mắc hội chứng Bardet-Biedl",
+   "title_en": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+   "summary_vi": "FDA đã phê duyệt chỉ định bổ sung cho dung dịch tiêm Imcivree (setmelanotide) nhằm quản lý cân nặng mãn tính cho bệnh nhân từ 6 tuổi trở lên bị béo phì do hội chứng Bardet-Biedl (BBS). Đây là loại thuốc đầu tiên được phê duyệt chuyên biệt cho tình trạng béo phì liên quan đến BBS. Trong thử nghiệm 52 tuần, bệnh nhân giảm trung bình 7,9% chỉ số khối cơ thể (BMI).",
+   "summary_en": "The FDA approved a supplemental indication for Imcivree (setmelanotide) injection for chronic weight management in adult and pediatric patients aged 6 years and older with obesity due to Bardet-Biedl Syndrome (BBS). It is the first drug approved specifically for chronic weight management in BBS patients, with clinical trial participants losing an average of 7.9% of their BMI.",
+   "key_points_vi": [
+    "Chỉ định bổ sung: Quản lý cân nặng mãn tính ở bệnh nhân từ 6 tuổi trở lên béo phì do BBS.",
+    "Hiệu quả: Bệnh nhân giảm trung bình 7,9% BMI sau 52 tuần điều trị, với 61% bệnh nhân giảm từ 5% trở lên.",
+    "Cảnh báo an toàn: Rối loạn kích thích tình dục, ý tưởng tự tử và trầm cảm, cùng tình trạng tăng sắc tố da."
+   ],
+   "key_points_en": [
+    "Supplemental indication: Chronic weight management in patients aged 6 and older with BBS obesity.",
+    "Efficacy: Patients lost an average of 7.9% of their BMI after 52 weeks, with 61% losing 5% or more.",
+    "Safety warnings: Risks of sexual arousal disturbances, suicidal ideation/depression, and increased skin pigmentation."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "caf8ce95a7bc",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "06aaddb8ec50",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+   "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+   "published": "2026-12-29",
+   "excerpt": "The U.S. Food and Drug Administration has approved a supplemental indication for Qsymia (phentermine and topiramate extended-release capsules) for chronic weight management in pediatric patients aged 12 years and older who are obese, defined as a body mass index (BMI) of 95th percentile or greater w",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt mở rộng chỉ định kiểm soát cân nặng mạn tính cho bệnh nhi từ 12 tuổi trở lên",
+   "title_en": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+   "summary_vi": "FDA đã phê duyệt chỉ định bổ sung cho viên nang giải phóng kéo dài Qsymia (phentermine và topiramate) để quản lý cân nặng mạn tính ở bệnh nhi từ 12 tuổi trở lên bị béo phì (BMI từ phân vị thứ 95 trở lên). Thuốc được dùng kết hợp với chế độ ăn hạn chế calo và tăng cường hoạt động thể lực. Trong nghiên cứu, bệnh nhân giảm trung bình từ 4,8% đến 7,1% BMI tùy theo liều lượng.",
+   "summary_en": "The FDA approved a supplemental indication for Qsymia (phentermine and topiramate extended-release capsules) for chronic weight management in pediatric patients aged 12 years and older who are obese (BMI at or above the 95th percentile). It acts as an adjunct to reduced-calorie diet and increased physical activity, with trial participants showing average BMI reductions of 4.8% to 7.1%.",
+   "key_points_vi": [
+    "Chỉ định: Quản lý cân nặng mạn tính cho bệnh nhi béo phì từ 12 tuổi trở lên.",
+    "Hiệu quả: Giảm trung bình 4,8% (liều 7.5mg/46mg) và 7.1% (liều 15mg/92mg) BMI sau 56 tuần.",
+    "Cảnh báo an toàn: Nguy cơ gây dị tật bẩm sinh ở thai nhi, tăng nhịp tim, trầm cảm/ý tưởng tự tử và chậm phát triển chiều cao.",
+    "Yêu cầu đặc biệt: Chỉ được phân phối thông qua chương trình Đánh giá và Giảm thiểu Rủi ro (REMS) do nguy cơ quái thai."
+   ],
+   "key_points_en": [
+    "Indication: Chronic weight management in obese pediatric patients aged 12 and older.",
+    "Efficacy: Average BMI reductions of 4.8% and 7.1% observed for the 7.5mg/46mg and 15mg/92mg doses respectively.",
+    "Safety warnings: Risks of fetal harm, increased heart rate, depression/suicidal ideation, and slowed linear growth.",
+    "Special program: Available only through a restricted Risk Evaluation and Mitigation Strategy (REMS) program."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "06aaddb8ec50",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "a387b4adb1df",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+   "title": "FDA approves weekly therapy for adult growth hormone deficiency",
+   "published": "2026-12-29",
+   "excerpt": "FDA approved Sogroya (somapacitan) on August 28 for adults with growth hormone deficiency. Sogroya is the first human growth hormone (hGH) therapy that adult patients only take once a week; other FDA-approved hGH formulations for adults with growth hormone deficiency must be administered daily.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt liệu pháp tiêm hàng tuần điều trị thiếu hụt hormone tăng trưởng ở người lớn",
+   "title_en": "FDA approves weekly therapy for adult growth hormone deficiency",
+   "summary_vi": "FDA đã phê duyệt Sogroya (somapacitan) cho người lớn bị thiếu hụt hormone tăng trưởng. Đây là liệu pháp hormone tăng trưởng người (hGH) đầu tiên cho phép bệnh nhân người lớn chỉ cần tiêm dưới da một lần mỗi tuần, thay vì phải tiêm hàng ngày như các công thức khác. Hiệu quả của thuốc được đánh giá qua tỷ lệ giảm mỡ vùng thân thể.",
+   "summary_en": "The FDA approved Sogroya (somapacitan) for adults with growth hormone deficiency, marking the first human growth hormone (hGH) therapy requiring only a once-weekly subcutaneous injection. Effectiveness was measured by the percentage change in truncal fat over a 34-week treatment period.",
+   "key_points_vi": [
+    "Chỉ định: Liệu pháp thay thế cho người lớn mắc chứng thiếu hụt hormone tăng trưởng.",
+    "Cách dùng: Tiêm dưới da mỗi tuần một lần.",
+    "Hiệu quả: Giảm mỡ vùng thân trung bình 1,06% sau 34 tuần ở nhóm dùng Sogroya so với mức tăng ở nhóm giả dược.",
+    "Chống chỉ định: Bệnh nhân có tiền sử dị ứng, khối u ác tính đang hoạt động, bệnh lý võng mạc đái tháo đường hoặc suy hô hấp cấp."
+   ],
+   "key_points_en": [
+    "Indication: Replacement therapy for adult patients with growth hormone deficiency.",
+    "Dosage: Subcutaneous injection administered once a week.",
+    "Efficacy: Truncal fat decreased by an average of 1.06% after 34 weeks in the Sogroya group.",
+    "Contraindications: History of hypersensitivity, active malignancy, diabetic eye disease, or acute critical illness."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "a387b4adb1df",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "d6986424c0b6",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+   "title": "FDA approves first treatment for prurigo nodularis",
+   "published": "2026-12-29",
+   "excerpt": "FDA has approved Dupixent (dupilumab) injection for the treatment of adults with prurigo nodularis (PN). This is the first FDA-approved treatment for PN.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc đầu tiên điều trị bệnh sẩn cục ngứa (prurigo nodularis)",
+   "title_en": "FDA approves first treatment for prurigo nodularis",
+   "summary_vi": "FDA đã phê duyệt dung dịch tiêm Dupixent (dupilumab) để điều trị bệnh sẩn cục ngứa (PN) ở người lớn, đánh dấu liệu pháp đầu tiên được phê duyệt chính thức cho căn bệnh này. PN là một bệnh da liễu hiếm gặp gây ra các nốt sẩn cứng, ngứa dữ dội khiến người bệnh gãi chảy máu. Thuốc được tiêm dưới da mỗi 2 tuần sau liều khởi đầu.",
+   "summary_en": "The FDA approved Dupixent (dupilumab) injection for treating adults with prurigo nodularis (PN), making it the first FDA-approved treatment for the condition. PN is a rare skin disease characterized by hard, severely itchy nodules. The drug is administered subcutaneously every two weeks following an initial loading dose.",
+   "key_points_vi": [
+    "Chỉ định: Điều trị bệnh sẩn cục ngứa (PN) ở người lớn.",
+    "Liều dùng: Tiêm dưới da 300 mg mỗi 2 tuần sau liều khởi đầu 600 mg.",
+    "Hiệu quả: Chứng minh cải thiện đáng kể triệu chứng ngứa và giảm số lượng tổn thương da so với giả dược trong hai thử nghiệm lâm sàng.",
+    "Tác dụng phụ thường gặp: Phản ứng tại chỗ tiêm, nhiễm virus herpes simplex, cảm lạnh thông thường và đau cơ."
+   ],
+   "key_points_en": [
+    "Indication: Treatment of adults with prurigo nodularis (PN).",
+    "Dosage: Subcutaneous injection of 300 mg every 2 weeks following an initial 600 mg loading dose.",
+    "Efficacy: Significant improvements in itch severity and skin lesion reduction compared to placebo in two clinical trials.",
+    "Common side effects: Injection site reactions, herpes simplex virus infections, common cold, and muscle pain."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "d6986424c0b6",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "d72c6c9c5fe1",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+   "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
+   "published": "2026-12-29",
+   "excerpt": "FDA recognizes that patients affected by coronavirus 2019 (COVID-19) are in great need of medicines to treat this disease. To help meet this need, the agency is helping to speed the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP).",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt Veklury (remdesivir) điều trị COVID-19",
+   "title_en": "FDA Approves Veklury (remdesivir) for the Treatment of COVID-19",
+   "summary_vi": "FDA đã phê duyệt Veklury (remdesivir) là loại thuốc đầu tiên điều trị COVID-19 cho bệnh nhân từ 12 tuổi trở lên và nặng ít nhất 40 kg cần nhập viện. Cơ quan cũng sửa đổi giấy phép sử dụng khẩn cấp (EUA) để cho phép sử dụng cho bệnh nhân nhi nặng từ 3.5 kg đến dưới 40 kg hoặc dưới 12 tuổi nặng ít nhất 3.5 kg.",
+   "summary_en": "The FDA approved Veklury (remdesivir) as the first treatment for COVID-19 in hospitalized patients aged 12 years and older weighing at least 40 kg. The agency also revised the Emergency Use Authorization (EUA) to permit use in hospitalized pediatric patients weighing 3.5 kg to less than 40 kg or under 12 years weighing at least 3.5 kg.",
+   "key_points_vi": [
+    "Phê duyệt cho người lớn và trẻ em từ 12 tuổi trở lên (nặng từ 40 kg trở lên) phải nhập viện.",
+    "Sửa đổi EUA cho bệnh nhân nhi từ 3.5 kg đến dưới 40 kg hoặc dưới 12 tuổi.",
+    "Thuốc giúp rút ngắn thời gian hồi phục đáng kể so với nhóm giả dược trong thử nghiệm lâm sàng."
+   ],
+   "key_points_en": [
+    "Approved for hospitalized adults and pediatric patients aged 12 and older weighing at least 40 kg.",
+    "Revised EUA for pediatric patients weighing 3.5 kg to less than 40 kg or under 12 years of age.",
+    "Clinical trials showed a significantly faster time to recovery compared to placebo."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "d72c6c9c5fe1",
+   "is_primary": true
+  },
+  {
+   "id": "46fa4bf66403",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+   "title": "FDA approves imaging drug to help identify lung lesions during surgery",
+   "published": "2026-12-29",
+   "excerpt": "FDA approves imaging drug to help identify lung lesions during surgery",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt chỉ định mới cho thuốc hình ảnh học Cytalux hỗ trợ phẫu thuật tổn thương phổi",
+   "title_en": "FDA Approves New Indication for Imaging Drug Cytalux to Assist Lung Lesion Surgery",
+   "summary_vi": "FDA đã phê duyệt chỉ định mới cho Cytalux (pafolacianine) dạng tiêm tĩnh mạch nhằm hỗ trợ phẫu thuật viên nhận diện các tổn thương phổi ở bệnh nhân người lớn được chẩn đoán hoặc nghi ngờ ung thư phổi. Thuốc hoạt động như một chất huỳnh quang giúp định vị các tổn thương có thể khó phát hiện bằng mắt thường hoặc xúc giác trong quá trình phẫu thuật.",
+   "summary_en": "The FDA approved a new indication for intravenous Cytalux (pafolacianine) to assist surgeons in identifying lung lesions in adult patients with known or suspected lung cancer. The drug acts as a fluorescent imaging agent to help locate lesions that may be difficult to detect during surgery.",
+   "key_points_vi": [
+    "Cytalux là chất hình ảnh huỳnh quang dạng tiêm tĩnh mạch trước phẫu thuật.",
+    "Giúp phát hiện thêm các tổn thương ung thư mà kiểm tra thông thường không quan sát thấy.",
+    "Tránh sử dụng folate hoặc axit folic trong vòng 48 giờ trước khi dùng thuốc."
+   ],
+   "key_points_en": [
+    "Cytalux is a fluorescent imaging agent administered via intravenous injection prior to surgery.",
+    "Helps detect cancerous lesions not observed by standard visual or tactile inspection.",
+    "Use of folate or folic acid supplements should be avoided within 48 hours before administration."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "46fa4bf66403",
+   "is_primary": true
+  },
+  {
+   "id": "6e000587619c",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
+   "title": "FDA approves drug combination treatment for adults with asthma",
+   "published": "2026-12-29",
+   "excerpt": "FDA approves drug combination treatment for adults with asthma",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc phối hợp Airsupra điều trị hen suyễn ở người lớn",
+   "title_en": "FDA Approves Airsupra Combination Treatment for Adults with Asthma",
+   "summary_vi": "FDA đã phê duyệt bình xịt hít Airsupra (albuterol và budesonide) dùng theo nhu cầu để điều trị hoặc phòng ngừa co thắt phế quản và giảm nguy cơ lên cơn hen suyễn ở bệnh nhân từ 18 tuổi trở lên. Đây là sản phẩm đầu tiên tại Mỹ kết hợp giữa corticosteroid dạng hít và chất chủ vận beta tác dụng ngắn được phê duyệt làm thuốc cắt cơn hen.",
+   "summary_en": "The FDA approved Airsupra (albuterol and budesonide) inhalation aerosol for as-needed treatment or prevention of bronchoconstriction and to reduce asthma attack risks in patients aged 18 and older. It is the first U.S.-approved combination of an inhaled corticosteroid and a short-acting beta-agonist as a reliever treatment.",
+   "key_points_vi": [
+    "Chỉ định cho bệnh nhân từ 18 tuổi trở lên để cắt cơn hen và giảm nguy cơ lên cơn nghiêm trọng.",
+    "Giảm 28% nguy cơ lên cơn hen suyễn nghiêm trọng so với albuterol đơn thuần.",
+    "Liều tối đa không quá sáu liều (12 nhát xịt) trong vòng 24 giờ."
+   ],
+   "key_points_en": [
+    "Indicated for patients aged 18 and older for as-needed relief and reducing severe asthma attacks.",
+    "Demonstrated a 28% reduction in the risk of severe asthma attacks compared with albuterol.",
+    "Patients should take no more than six doses (12 inhalations) in a 24-hour period."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6e000587619c",
+   "is_primary": true
+  },
+  {
+   "id": "5f2dd041d43c",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
+   "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
+   "published": "2026-12-29",
+   "excerpt": "FDA has approved Airsupra (albuterol and budesonide) inhalation aerosol for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of asthma attacks in patients with asthma 18 years of age and older.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt liệu pháp thay thế enzyme đầu tiên cho bệnh alpha-mannosidosis hiếm gặp",
+   "title_en": "FDA Approves First Enzyme Replacement Therapy for Rare Alpha-Mannosidosis",
+   "summary_vi": "FDA đã phê duyệt Lamzede (velmanase alfa) là liệu pháp thay thế enzyme đầu tiên tại Mỹ để điều trị các biểu hiện ngoài hệ thần kinh trung ương của bệnh alpha-mannosidosis, một rối loạn di truyền hiếm gặp. Thuốc được tiêm truyền tĩnh mạch với liều 1 mg/kg một lần mỗi tuần.",
+   "summary_en": "The FDA approved Lamzede (velmanase alfa) as the first enzyme replacement therapy in the U.S. for treating non-central nervous system manifestations of alpha-mannosidosis, a rare genetic disorder. The drug is administered via intravenous infusion at a dose of 1 mg/kg once weekly.",
+   "key_points_vi": [
+    "Điều trị biểu hiện ngoài hệ thần kinh trung ương của bệnh alpha-mannosidosis hiếm gặp.",
+    "Bổ sung enzyme alpha-D-mannosidase để khôi phục hoạt động tế bào bình thường.",
+    "Nguy cơ phản ứng quá mẫn nghiêm trọng/anaphylaxis, đòi hỏi thiết bị hồi sức sẵn sàng."
+   ],
+   "key_points_en": [
+    "Treats non-central nervous system manifestations of rare alpha-mannosidosis.",
+    "Replaces missing alpha-D-mannosidase enzyme to restore normal cellular activity.",
+    "Carries risks of severe hypersensitivity reactions including anaphylaxis."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "5f2dd041d43c",
+   "is_primary": true
+  },
+  {
+   "id": "84005da7c871",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
+   "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
+   "published": "2026-12-29",
+   "excerpt": "Alert",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt thuốc đầu tiên điều trị bệnh viêm màng ngoài tim tái phát",
+   "title_en": "FDA Approves First Treatment for Recurrent Pericarditis",
+   "summary_vi": "FDA đã phê duyệt thuốc tiêm Arcalyst (rilonacept) để điều trị viêm màng ngoài tim tái phát và giảm nguy cơ tái phát ở người lớn và trẻ em từ 12 tuổi trở lên. Thử nghiệm lâm sàng cho thấy tỷ lệ tái phát giảm đáng kể ở nhóm dùng Arcalyst so với nhóm dùng giả dược.",
+   "summary_en": "The FDA approved Arcalyst (rilonacept) injection to treat recurrent pericarditis and reduce the risk of recurrence in adults and children 12 years and older. Clinical trials demonstrated a significantly lower recurrence rate in patients treated with Arcalyst compared to placebo.",
+   "key_points_vi": [
+    "Chỉ định cho bệnh nhân từ 12 tuổi trở lên bị viêm màng ngoài tim tái phát.",
+    "Giảm mạnh tỷ lệ tái phát xuống còn 7% so với 74% ở nhóm giả dược trong nghiên cứu.",
+    "Chống chỉ định ở bệnh nhân đang có nhiễm trùng hoạt tính hoặc mạn tính; tránh dùng vaccine sống."
+   ],
+   "key_points_en": [
+    "Indicated for adults and children 12 years and older with recurrent pericarditis.",
+    "Demonstrated a marked reduction in recurrence (7% vs. 74% in placebo group).",
+    "Contraindicated in active or chronic infections; live vaccines should be avoided."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "84005da7c871",
+   "is_primary": true
+  },
+  {
+   "id": "46caced1dbba",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2026-12-31T00:45:44+00:00",
+   "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+   "title": "FDA approves weight management drug for patients aged 12 and older",
+   "published": "2026-12-29",
+   "excerpt": "The U.S. Food and Drug Administration has approved Saxenda (liraglutide) for chronic weight management among patients aged 12 and older who are obese.",
+   "date_checked": true,
+   "category": "Phê duyệt thuốc mới",
+   "status": "Final",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA phê duyệt mở rộng chỉ định thuốc quản lý cân nặng Saxenda cho trẻ em từ 12 tuổi trở lên",
+   "title_en": "FDA Approves Expanded Weight Management Indication for Saxenda in Patients Aged 12 and Older",
+   "summary_vi": "FDA đã phê duyệt chỉ định bổ sung cho Saxenda (liraglutide) để kiểm soát cân nặng mạn tính ở bệnh nhân nhi từ 12 tuổi trở lên bị béo phì và nặng trên 60 kg. Thuốc được dùng kết hợp với chế độ ăn ít calo và tăng cường thể lực.",
+   "summary_en": "The FDA approved a supplemental indication for Saxenda (liraglutide) for chronic weight management in pediatric patients aged 12 and older who are obese and weigh more than 60 kg. The drug serves as an adjunct to a reduced-calorie diet and increased physical activity.",
+   "key_points_vi": [
+    "Áp dụng cho bệnh nhân từ 12 đến 17 tuổi béo phì và nặng trên 60 kg.",
+    "Giúp cải thiện điểm độ lệch chuẩn chỉ số khối cơ thể (BMI SDS) và giảm trọng lượng cơ thể.",
+    "Có cảnh báo hộp đen về nguy cơ u tuyến giáp tế bào C."
+   ],
+   "key_points_en": [
+    "Applicable for pediatric patients aged 12 to 17 who are obese and weigh over 60 kg.",
+    "Demonstrated reduction in BMI standard deviation score and body weight percentage.",
+    "Includes a boxed warning regarding the risk of thyroid C-cell tumors."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "46caced1dbba",
+   "is_primary": true
   },
   {
    "id": "7303a647c5b3",
@@ -460,8 +1492,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
-   "is_primary": true
+   "cluster_id": "f5a76aee061a",
+   "is_primary": false
   },
   {
    "id": "13c53ed7e77e",
@@ -487,8 +1519,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "13c53ed7e77e",
-   "is_primary": true
+   "cluster_id": "e8a48b318746",
+   "is_primary": false
   },
   {
    "id": "39c7897c0a31",
@@ -514,8 +1546,8 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "39c7897c0a31",
-   "is_primary": true
+   "cluster_id": "87dc099cae17",
+   "is_primary": false
   },
   {
    "id": "10e7c49464c5",
@@ -876,7 +1908,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b2800ff0f6d6",
+   "cluster_id": "dd3c172ae799",
    "is_primary": false
   },
   {
@@ -2064,7 +3096,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2097,7 +3129,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2231,7 +3263,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2297,8 +3329,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
-   "is_primary": false
+   "cluster_id": "f5a76aee061a",
+   "is_primary": true
   },
   {
    "id": "ae606d62ed05",
@@ -2361,7 +3393,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2526,7 +3558,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2592,7 +3624,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2625,7 +3657,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b2800ff0f6d6",
+   "cluster_id": "dd3c172ae799",
    "is_primary": false
   },
   {
@@ -2658,7 +3690,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2689,7 +3721,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2720,7 +3752,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2751,7 +3783,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2784,7 +3816,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "39c7897c0a31",
+   "cluster_id": "87dc099cae17",
    "is_primary": false
   },
   {
@@ -2850,7 +3882,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2883,7 +3915,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2949,7 +3981,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -2982,7 +4014,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3015,7 +4047,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3048,8 +4080,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b2800ff0f6d6",
-   "is_primary": true
+   "cluster_id": "dd3c172ae799",
+   "is_primary": false
   },
   {
    "id": "4b8bc093ca28",
@@ -3081,7 +4113,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3114,7 +4146,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3180,7 +4212,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3213,7 +4245,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "b2800ff0f6d6",
+   "cluster_id": "dd3c172ae799",
    "is_primary": false
   },
   {
@@ -3275,7 +4307,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3413,7 +4445,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3551,7 +4583,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -3687,7 +4719,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "ec96116c45d4",
+   "cluster_id": "f5a76aee061a",
    "is_primary": false
   },
   {
@@ -4576,8 +5608,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "39c7897c0a31",
-   "is_primary": false
+   "cluster_id": "87dc099cae17",
+   "is_primary": true
   },
   {
    "id": "933db91476e5",

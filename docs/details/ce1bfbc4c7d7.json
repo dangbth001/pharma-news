@@ -1,0 +1,60 @@
+{
+ "background_vi": "FDA thông báo điều chỉnh thời gian họp và lịch thuyết trình công khai của Ủy ban Cố vấn Pha chế Nhà thuốc (Pharmacy Compounding Advisory Committee - PCAC) diễn ra vào ngày 23-24 tháng 7 năm 2026. Cuộc họp này tập trung thảo luận và đánh giá các chất dược phẩm dạng nguyên liệu thô (bulk drug substances) đang được xem xét đưa vào Danh mục chất pha chế 503A (503A Bulks List).",
+ "background_en": "The FDA announced schedule adjustments for the meeting times and public presentation slots of the Pharmacy Compounding Advisory Committee (PCAC) meeting held on July 23-24, 2026. This meeting focuses on discussing and evaluating bulk drug substances under consideration for inclusion on the 503A Bulks List.",
+ "details_vi": [
+  "Thời gian kết thúc cuộc họp ngày 23 tháng 7 năm 2026 được dời từ 4:30 chiều sang 6:20 tối theo giờ miền Đông (Eastern Time). Thời gian kết thúc ngày 24 tháng 7 năm 2026 đổi từ 3:50 chiều sang 4:15 chiều.",
+  "Khung giờ bắt đầu cho các bài thuyết trình công khai trực tiếp từ công chúng vào ngày 23 tháng 7 đã được thay đổi thành các mốc 8:55 sáng, 12:15 trưa, 2:55 chiều và 4:40 chiều theo giờ miền Đông.",
+  "Khung giờ bắt đầu thuyết trình công khai ngày 24 tháng 7 được điều chỉnh thành 8:55 sáng, 11:15 sáng và 2:10 chiều theo giờ miền Đông.",
+  "Trong ngày 23 tháng 7 năm 2026, Ủy ban thảo luận các chất bao gồm: nhóm BPC-157 (chỉ định viêm loét đại tràng), nhóm KPV (chỉ định lành vết thương và tình trạng viêm), nhóm TB-500 (chỉ định lành vết thương), và nhóm MOTs-C (chỉ định béo phì và loãng xương).",
+  "Trong ngày 24 tháng 7 năm 2026, Ủy ban thảo luận các chất bao gồm: nhóm Emideltide hay DSIP (chỉ định cai nghiện opioid, mất ngủ mãn tính và chứng ngủ rũ), nhóm Semax (chỉ định thiếu máu cục bộ não, đau nửa đầu và đau dây thần kinh sinh ba), và nhóm Epitalon (chỉ định mất ngủ).",
+  "Cuộc họp diễn ra theo hình thức kết hợp trực tiếp tại Tòa nhà White Oak Campus của FDA ở Silver Spring, Maryland và truyền hình trực tuyến qua nền tảng hội nghị trực tuyến."
+ ],
+ "details_en": [
+  "The meeting end time on July 23, 2026, was adjusted from 4:30 p.m. to 6:20 p.m. Eastern Time. The meeting end time on July 24, 2026, was changed from 3:50 p.m. to 4:15 p.m. Eastern Time.",
+  "The start times for public oral presentations on July 23 were rescheduled to approximately 8:55 a.m., 12:15 p.m., 2:55 p.m., and 4:40 p.m. Eastern Time.",
+  "The start times for public oral presentations on July 24 were adjusted to approximately 8:55 a.m., 11:15 a.m., and 2:10 p.m. Eastern Time.",
+  "On July 23, 2026, the Committee discussed substances including: BPC-157-related substances (evaluated for ulcerative colitis), KPV-related substances (wound healing and inflammatory conditions), TB-500-related substances (wound healing), and MOTs-C-related substances (obesity and osteoporosis).",
+  "On July 24, 2026, the Committee discussed substances including: Emideltide/DSIP-related substances (opioid withdrawal, chronic insomnia, narcolepsy), Semax-related substances (cerebral ischemia, migraine, trigeminal neuralgia), and Epitalon-related substances (insomnia).",
+  "The meeting was held in a hybrid format, both in-person at the FDA White Oak Campus in Silver Spring, Maryland, and broadcasted live via an online teleconferencing platform."
+ ],
+ "affected_vi": "Các cơ sở pha chế thuốc theo đơn (compounding pharmacies), nhà sản xuất cung cấp nguyên liệu dược chất thô, và các bên liên quan tham gia đề xuất đưa dược chất vào Danh mục 503A của FDA.",
+ "affected_en": "Compounding pharmacies, bulk drug substance suppliers, and stakeholders involved in nominating substances for inclusion on the FDA's 503A Bulks List.",
+ "timeline": [
+  {
+   "date": "2026-07-09",
+   "event_vi": "Hạn chót nhận ý kiến đóng góp bằng văn bản để chuyển trực tiếp cho Ủy ban Cố vấn.",
+   "event_en": "Deadline to submit written comments to be provided directly to the Advisory Committee."
+  },
+  {
+   "date": "2026-07-14",
+   "event_vi": "FDA cập nhật thông tin về việc thay đổi thời gian họp và giờ thuyết trình công khai.",
+   "event_en": "FDA updated information regarding the meeting time and public presentation schedule changes."
+  },
+  {
+   "date": "2026-07-22",
+   "event_vi": "Hạn chót đóng cổng thông tin điện tử Regulations.gov để nhận ý kiến công khai vào docket FDA-2025-N-6895.",
+   "event_en": "Deadline for electronic submissions of public comments to docket FDA-2025-N-6895 via Regulations.gov."
+  },
+  {
+   "date": "2026-07-23",
+   "event_vi": "Ngày họp đầu tiên của Ủy ban Cố vấn Pha chế Nhà thuốc (PCAC), thảo luận về BPC-157, KPV, TB-500 và MOTs-C.",
+   "event_en": "First day of the Pharmacy Compounding Advisory Committee (PCAC) meeting, discussing BPC-157, KPV, TB-500, and MOTs-C."
+  },
+  {
+   "date": "2026-07-24",
+   "event_vi": "Ngày họp thứ hai của Ủy ban Cố vấn Pha chế Nhà thuốc (PCAC), thảo luận về Emideltide, Semax và Epitalon.",
+   "event_en": "Second day of the Pharmacy Compounding Advisory Committee (PCAC) meeting, discussing Emideltide, Semax, and Epitalon."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát quyết định của FDA về việc có hay không đưa các hoạt chất như BPC-157, KPV, TB-500, MOTs-C, Emideltide, Semax, Epitalon vào danh mục 503A Bulks List.",
+  "Tham khảo cách thức quản lý và đánh giá nguyên liệu dược chất dùng trong pha chế theo đơn của cơ quan quản lý dược phẩm Hoa Kỳ.",
+  "Lưu ý các tiêu chí đánh giá lâm sàng và chỉ định của các peptide/dược chất thô được xem xét tại các kỳ họp ủy ban cố vấn."
+ ],
+ "implications_en": [
+  "Monitor FDA's final determinations regarding whether to include bulk substances such as BPC-157, KPV, TB-500, MOTs-C, Emideltide, Semax, and Epitalon on the 503A Bulks List.",
+  "Review regulatory approaches and evaluation criteria implemented by US regulatory authorities regarding bulk substances for compounding.",
+  "Take note of clinical evaluation criteria and indications for peptides and bulk substances reviewed during advisory committee meetings."
+ ],
+ "source_excerpt": "Date: July 23 - 24, 2026 Time: 8:00 a.m. - 3:50 p.m. ET Location: Event Location FDA, White Oak Campus, The Great Room Building 31 Room 1503 10903 New Hampshire Avenue Silver Spring , MD 20903 United States What is an advisory committee? Advisory committees provide independent expert advice to the FDA on broad scientific topics or on certain products to help the agency make sound decisions based on the available science. Advisory committees make non-binding recommendations to the FDA, which generally follows the recommendations but is not legally bound to do so. Please see, \" Advisory Committees Give FDA Critical Advice and the Public a Voice ,\" for more information. YouTube Broadcast of the Pharmacy Compounding Advisory Committee (PCAC) Meeting Live Video July 23, 2026 | Watch July 24, 2026 | Watch Updated Information (as of 7/14/2026): The meeting times have been changed for the July 23-24, 2026 meeting of the Pharmacy Compounding Advisory Committee. The meeting end time on July 23, 2026 has changed from 4:30 p.m. to 6:20 p.m. Eastern Time . The meeting end time on July 24, 2026 has changed from 3:50 p.m. to 4:15 p.m. Eastern Time. Additionally, the public participation information has changed as follows: On July 23, 2026, the start times for oral presentations from the public have changed from approximately 10:15 a.m., 11:50 a.m., 2:15 p.m., and 4:00 p.m. to 8:55 a.m., 12:15 p.m., 2:55 p.m., and 4:40 p.m. Eastern Time. On July 24, 2026, the start times for oral presentations from the public have changed from approximately 10:20 a.m., 12:30 p.m., and 3:20 p.m. to 8:55 a.m., 11:15 a.m., and 2:10 p.m. Eastern Time. All other information remains the same. Center: Center for Drug Evaluation and Research Location: The meeting will be held at the FDA White Oak Campus, 10903 New Hampshire Ave., Bldg. 31 Conference Center, the Great Room (Rm. 1503), Silver Spring, MD 20993-0002. The public will also have the option to participate via an online teleconferencing and/or video conferencing platform, and the advisory committee meeting will be heard, viewed, captioned, and recorded through an online teleconferencing and/or video conferencing platform. Agenda On July 23, 2026, the Committee will discuss the following bulk drug substances being considered for inclusion on the 503A Bulks List: BPC-157-related bulk drug substances (BPC-157 (free base)/ BPC-157 acetate), KPV-related bulk drug substances (KPV (free base)/ KPV acetate), TB-500-related bulk drug substances …"
+}

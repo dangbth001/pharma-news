@@ -1,125 +1,255 @@
 {
- "updated_at": "2026-12-30T00:52:57+00:00",
+ "updated_at": "2026-12-31T01:08:13+00:00",
  "items": [
   {
-   "id": "ec96116c45d4",
+   "id": "d44dc6dd1a1a",
    "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-29",
-   "title": "Thu hồi toàn quốc thuốc Meyer Vita BP",
-   "brief": "",
-   "summary": "Cục Quản lý Dược đã thông báo thu hồi trên toàn quốc lô thuốc Meyer Vita BP do không đạt chất lượng mức độ 2.",
-   "importance": 3
-  },
-  {
-   "id": "13c53ed7e77e",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-29",
-   "title": "Đảm bảo cung ứng thuốc dịp Tết Đinh Mùi 2027",
-   "brief": "",
-   "summary": "Cục Quản lý Dược yêu cầu các đơn vị triển khai kế hoạch bảo đảm cung ứng đầy đủ thuốc phục vụ nhu cầu khám chữa bệnh trong dịp Tết Đinh Mùi 2027.",
-   "importance": 2
-  },
-  {
-   "id": "39c7897c0a31",
-   "agency": "DAV",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-29",
-   "title": "Tăng cường quản lý giá thuốc dịp Tết",
-   "brief": "",
-   "summary": "Cục Quản lý Dược siết chặt quản lý giá thuốc nhằm ngăn chặn tình trạng tăng giá bất hợp lý trong dịp Tết sắp tới.",
-   "importance": 2
-  },
-  {
-   "id": "a2cf9e5a7196",
-   "agency": "MHRA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-29",
-   "title": "Cảnh báo về rủi ro khi mua thuốc giảm cân qua mạng",
-   "brief": "Chỉ mua thuốc kê đơn từ nhà thuốc uy tín",
-   "summary": "MHRA cảnh báo người tiêu dùng về nguy cơ sức khỏe nghiêm trọng khi mua các sản phẩm giảm cân, đặc biệt là GLP-1, từ các nguồn không được quản lý trên internet.",
-   "importance": 3
-  },
-  {
-   "id": "142116cc1c12",
-   "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-29",
-   "title": "Thư cảnh báo FDA gửi Cellebration LLC về sản phẩm…",
-   "brief": "Vi phạm quy định quảng cáo sản phẩm sinh học",
-   "summary": "FDA đã gửi thư cảnh báo đến Cellebration LLC liên quan đến việc quảng cáo trái phép các sản phẩm tế bào gốc từ máu cuống rốn mà chưa được phê duyệt.",
-   "importance": 3
-  },
-  {
-   "id": "37390f339a45",
-   "agency": "FDA",
    "category": "Tin khác",
-   "date": "2026-12-29",
-   "title": "Thông báo họp Ủy ban Cố vấn Vắc-xin và Sản phẩm…",
-   "brief": "Thời gian họp: Ngày 01/10/2026, từ 9:00 a.m. đến 1:00 p.m. theo giờ ET.",
-   "summary": "FDA thông báo cuộc họp công khai của Ủy ban Cố vấn Vắc-xin và Sản phẩm Sinh học vào ngày 01/10/2026 để thảo luận và đưa ra khuyến nghị về việc lựa chọn chủng vắc-xin cúm cho mùa cúm Nam bán cầu năm…",
+   "date": "2026-12-30",
+   "title": "Nâng cao hiệu quả quản lý lĩnh vực dược và mỹ phẩm",
+   "brief": "Nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược phẩm và mỹ phẩm",
+   "summary": "Bài viết trên báo chí bàn luận về công tác nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược và mỹ phẩm. Đây là thông tin tổng quan định hướng ngành quản lý dược.",
    "importance": 1
   },
   {
-   "id": "67274703b923",
-   "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-28",
-   "title": "Cập nhật Thư cảnh báo FDA: Jiangsu Hengrui…",
-   "brief": "Đánh giá hành động khắc phục cho Thư cảnh báo ngày 11/07/2024.",
-   "summary": "FDA đã hoàn tất đánh giá các hành động khắc phục của Công ty TNHH Dược phẩm Giang Tisu Hằng Thụy đối với Thư cảnh báo trước đó và ghi nhận các vi phạm đã được giải quyết.",
+   "id": "6ac15da0c6dd",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2026-12-30",
+   "title": "Doanh nghiệp dược nước ngoài bị Cục Quản lý Dược…",
+   "brief": "",
+   "summary": "Cục Quản lý Dược xử phạt vi phạm hành chính một doanh nghiệp dược phẩm nước ngoài với mức tiền phạt 80 triệu đồng. Thông tin liên quan đến hoạt động thực thi quy định dược phẩm tại Việt Nam.",
+   "importance": 1
+  },
+  {
+   "id": "dc0bed445887",
+   "agency": "MHRA",
+   "category": "Guideline/Guidance mới",
+   "date": "2026-12-30",
+   "title": "Cập nhật bản ghi hình hội thảo trực tuyến về Quy…",
+   "brief": "Bổ sung liên kết video hội thảo ngày 01/12/2026 về sử dụng dữ liệu MAD phi-OECD.",
+   "summary": "MHRA cập nhật trang ghi hình hội thảo trực tuyến cung cấp thông tin về việc thực thi các quy định thử nghiệm lâm sàng mới, bao gồm video mới bổ sung về dữ liệu MAD phi-OECD.",
    "importance": 2
   },
   {
-   "id": "965868c37f5e",
+   "id": "f33904041678",
+   "agency": "MHRA",
+   "category": "Tin khác",
+   "date": "2026-12-30",
+   "title": "Nhân viên MHRA được vinh danh trong danh hiệu Năm…",
+   "brief": "Được trao tước hiệu MBE cho dịch vụ y tế công cộng.",
+   "summary": "Tiến sĩ Caroline Addey, Quản lý Kinh doanh tại MHRA, đã nhận huân chương MBE trong Danh hiệu Năm mới 2027 nhờ những đóng góp xuất sắc cho y tế công cộng và khoa học quản lý dược.",
+   "importance": 1
+  },
+  {
+   "id": "ce1bfbc4c7d7",
    "agency": "FDA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-28",
-   "title": "Thư cảnh báo CGMP đối với nhà máy Jiangsu Hengrui…",
-   "brief": "Phát hiện vi phạm CGMP tại cơ sở sản xuất tại Lianyungang, Trung Quốc.",
-   "summary": "FDA ban hành Thư cảnh báo đối với nhà máy sản xuất dược phẩm của Jiangsu Hengrui Pharmaceuticals do vi phạm quy định Thực hành sản xuất tốt (CGMP) đối với thuốc thành phẩm.",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-30",
+   "title": "Cập nhật lịch họp của Ủy ban Cố vấn Pha chế Nhà…",
+   "brief": "Thời gian kết thúc cuộc họp ngày 23 và 24 tháng 7 năm 2026 được điều chỉnh.",
+   "summary": "FDA thông báo điều chỉnh thời gian họp và lịch thuyết trình công khai của Ủy ban Cố vấn Pha chế Nhà thuốc diễn ra vào tháng 7 năm 2026 để thảo luận về các chất ma túy/dược chất gộp nhóm 503A.",
+   "importance": 2
+  },
+  {
+   "id": "dd3c172ae799",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-29",
+   "title": "Đảm bảo cung ứng đủ thuốc và không tăng giá bất…",
+   "brief": "Không để xảy ra tình trạng thiếu thuốc phục vụ điều trị.",
+   "summary": "Cục Quản lý Dược yêu cầu các đơn vị triển khai biện pháp bảo đảm cung ứng đủ thuốc, phòng chống tình trạng thiếu thuốc và tăng giá bất hợp lý trong đợt Tết Nguyên đán 2027.",
+   "importance": 2
+  },
+  {
+   "id": "e8a48b318746",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-29",
+   "title": "Cục Quản lý Dược yêu cầu bảo đảm đủ thuốc dịp Tết…",
+   "brief": "Đảm bảo dự trữ và cung ứng đủ thuốc.",
+   "summary": "Chỉ đạo từ Cục Quản lý Dược nhằm đảm bảo sẵn sàng nguồn cung thuốc điều trị chất lượng, đáp ứng nhu cầu khám chữa bệnh của nhân dân trong kỳ nghỉ Tết 2027.",
+   "importance": 2
+  },
+  {
+   "id": "dcc7a26a2697",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-29",
+   "title": "Cảnh báo sớm: Boston Scientific thu hồi Thiết bị…",
+   "brief": "Rủi ro tiềm ẩn bao gồm tai biến mạch máu não đe dọa tính mạng hoặc tắc mạch.",
+   "summary": "FDA phát cảnh báo sớm về việc Boston Scientific tiến hành thu hồi tự nguyện một số lô thiết bị WATCHMAN FLX do nguy cơ bong tróc mảnh vật liệu từ vỏ bọc dụng cụ đưa, có thể gây tắc mạch máu.",
    "importance": 3
   },
   {
-   "id": "2c0118b47293",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-28",
-   "title": "Danh mục các tài liệu hướng dẫn về sinh phẩm mới…",
-   "brief": "",
-   "summary": "Trang này liệt kê các tài liệu hướng dẫn gần đây do CBER và các trung tâm phối hợp của FDA ban hành trong năm 2026.",
-   "importance": 2
-  },
-  {
-   "id": "27355efbeaf7",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-28",
-   "title": "FDA ban hành Hướng dẫn chính thức về tăng cường an…",
-   "brief": "",
-   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm bảo vệ người nhận máu khỏi nguy cơ sốt rét lây truyền qua truyền máu (TTM).",
-   "importance": 3
-  },
-  {
-   "id": "988846ea1946",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-28",
-   "title": "Các tài liệu hướng dẫn về sản phẩm dị nguyên",
-   "brief": "Cung cấp danh mục các tài liệu hướng dẫn của FDA đối với các sản phẩm dị nguyên.",
-   "summary": "Trang thông tin của FDA cung cấp danh mục các tài liệu hướng dẫn liên quan đến sản phẩm dị nguyên (Allergenics).",
-   "importance": 2
-  },
-  {
-   "id": "e0d57e84abe9",
+   "id": "407b29b55b27",
    "agency": "FDA",
    "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-28",
-   "title": "Yêu cầu về Hóa học, Sản xuất và Kiểm soát (CMC)…",
+   "date": "2026-12-29",
+   "title": "FDA ban hành dự thảo hướng dẫn về yêu cầu CMC đối…",
    "brief": "",
-   "summary": "Văn bản này là dự thảo hướng dẫn từ FDA nhằm cung cấp các khuyến nghị về thông tin hóa học, sản xuất và kiểm soát (CMC) cần được bao gồm trong các hồ sơ Đăng ký thuốc thử nghiệm mới (IND).",
+   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) thông báo ban hành dự thảo tài liệu hướng dẫn dành cho doanh nghiệp có tiêu đề \"Chemistry, Manufacturing, and Controls Requirements for…",
    "importance": 2
+  },
+  {
+   "id": "4bdb81c61571",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc giảm triglyceride cho người…",
+   "brief": "Chỉ định: Hỗ trợ chế độ ăn uống để giảm triglyceride ở người lớn mắc FCS.",
+   "summary": "FDA đã phê duyệt Redemplo (plozasiran) như một liệu pháp hỗ trợ chế độ ăn uống nhằm giảm triglyceride ở người lớn mắc hội chứng chylomicronemia gia đình (FCS).",
+   "importance": 2
+  },
+  {
+   "id": "3c548073b9e5",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt liệu pháp bổ sung làm giảm…",
+   "brief": "Chỉ định: Hỗ trợ chế độ ăn và statin để hạ LDL-C ở bệnh nhân HeFH hoặc ASCVD.",
+   "summary": "FDA đã phê duyệt dung dịch tiêm Leqvio (inclisiran) dùng kèm chế độ ăn và liệu pháp statin dung nạp tối đa cho người lớn mắc chứng tăng cholesterol máu gia đình dị hợp tử (HeFH) hoặc bệnh tim mạch…",
+   "importance": 2
+  },
+  {
+   "id": "e7eb048d797d",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc điều trị thiếu máu ở người lớn…",
+   "brief": "Chỉ định: Điều trị thiếu máu huyết tán ở người lớn mắc thiếu hụt PK.",
+   "summary": "FDA đã phê duyệt viên nén Pyrukynd (mitapivat) để điều trị thiếu máu huyết tán ở người lớn mắc thiếu hụt pyruvate kinase (PK). Bệnh lý này gây phá hủy tế bào hồng cầu sớm dẫn đến thiếu máu và mệt mỏi.",
+   "importance": 2
+  },
+  {
+   "id": "691b402ef557",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc cho người lớn mắc dạng rối…",
+   "brief": "Liều dùng: 200 mg uống hai lần mỗi ngày.",
+   "summary": "FDA đã cấp phép phê duyệt tăng tốc cho viên nang Vonjo (pacritinib) để điều trị cho người lớn mắc chứng xơ tủy nguyên phát hoặc thứ phát nguy cơ trung bình hoặc cao có mức tiểu cầu dưới 50.000/µL.",
+   "importance": 2
+  },
+  {
+   "id": "66198099537e",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc điều trị động kinh liên quan…",
+   "brief": "",
+   "summary": "FDA đã phê duyệt Ztalmy (ganaxolone) để điều trị các cơn động kinh liên quan đến hội chứng thiếu hụt protein CDKL5 (CDD) ở bệnh nhân từ 2 tuổi trở lên.",
+   "importance": 2
+  },
+  {
+   "id": "ca78485627c8",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt dạng dùng đường uống điều trị bệnh…",
+   "brief": "Chỉ định: Điều trị bệnh xơ cứng teo cơ một bên (ALS) ở người lớn.",
+   "summary": "FDA đã phê duyệt dung dịch uống Radicava ORS (edaravone) để điều trị bệnh xơ cứng teo cơ một bên (ALS) ở người lớn.",
+   "importance": 2
+  },
+  {
+   "id": "caf8ce95a7bc",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt bổ sung chỉ định quản lý cân nặng…",
+   "brief": "",
+   "summary": "FDA đã phê duyệt chỉ định bổ sung cho dung dịch tiêm Imcivree (setmelanotide) nhằm quản lý cân nặng mãn tính cho bệnh nhân từ 6 tuổi trở lên bị béo phì do hội chứng Bardet-Biedl (BBS).",
+   "importance": 2
+  },
+  {
+   "id": "06aaddb8ec50",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt mở rộng chỉ định kiểm soát cân nặng…",
+   "brief": "Chỉ định: Quản lý cân nặng mạn tính cho bệnh nhi béo phì từ 12 tuổi trở lên.",
+   "summary": "FDA đã phê duyệt chỉ định bổ sung cho viên nang giải phóng kéo dài Qsymia (phentermine và topiramate) để quản lý cân nặng mạn tính ở bệnh nhi từ 12 tuổi trở lên bị béo phì (BMI từ phân vị thứ 95 trở…",
+   "importance": 2
+  },
+  {
+   "id": "a387b4adb1df",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt liệu pháp tiêm hàng tuần điều trị…",
+   "brief": "Cách dùng: Tiêm dưới da mỗi tuần một lần.",
+   "summary": "FDA đã phê duyệt Sogroya (somapacitan) cho người lớn bị thiếu hụt hormone tăng trưởng.",
+   "importance": 2
+  },
+  {
+   "id": "d6986424c0b6",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc đầu tiên điều trị bệnh sẩn cục…",
+   "brief": "Chỉ định: Điều trị bệnh sẩn cục ngứa (PN) ở người lớn.",
+   "summary": "FDA đã phê duyệt dung dịch tiêm Dupixent (dupilumab) để điều trị bệnh sẩn cục ngứa (PN) ở người lớn, đánh dấu liệu pháp đầu tiên được phê duyệt chính thức cho căn bệnh này.",
+   "importance": 2
+  },
+  {
+   "id": "d72c6c9c5fe1",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt Veklury (remdesivir) điều trị COVID-19",
+   "brief": "Sửa đổi EUA cho bệnh nhân nhi từ 3.5 kg đến dưới 40 kg hoặc dưới 12 tuổi.",
+   "summary": "FDA đã phê duyệt Veklury (remdesivir) là loại thuốc đầu tiên điều trị COVID-19 cho bệnh nhân từ 12 tuổi trở lên và nặng ít nhất 40 kg cần nhập viện.",
+   "importance": 3
+  },
+  {
+   "id": "46fa4bf66403",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt chỉ định mới cho thuốc hình ảnh học…",
+   "brief": "Cytalux là chất hình ảnh huỳnh quang dạng tiêm tĩnh mạch trước phẫu thuật.",
+   "summary": "FDA đã phê duyệt chỉ định mới cho Cytalux (pafolacianine) dạng tiêm tĩnh mạch nhằm hỗ trợ phẫu thuật viên nhận diện các tổn thương phổi ở bệnh nhân người lớn được chẩn đoán hoặc nghi ngờ ung thư phổi.",
+   "importance": 2
+  },
+  {
+   "id": "6e000587619c",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc phối hợp Airsupra điều trị hen…",
+   "brief": "Giảm 28% nguy cơ lên cơn hen suyễn nghiêm trọng so với albuterol đơn thuần.",
+   "summary": "FDA đã phê duyệt bình xịt hít Airsupra (albuterol và budesonide) dùng theo nhu cầu để điều trị hoặc phòng ngừa co thắt phế quản và giảm nguy cơ lên cơn hen suyễn ở bệnh nhân từ 18 tuổi trở lên.",
+   "importance": 3
+  },
+  {
+   "id": "5f2dd041d43c",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt liệu pháp thay thế enzyme đầu tiên…",
+   "brief": "Bổ sung enzyme alpha-D-mannosidase để khôi phục hoạt động tế bào bình thường.",
+   "summary": "FDA đã phê duyệt Lamzede (velmanase alfa) là liệu pháp thay thế enzyme đầu tiên tại Mỹ để điều trị các biểu hiện ngoài hệ thần kinh trung ương của bệnh alpha-mannosidosis, một rối loạn di truyền…",
+   "importance": 3
+  },
+  {
+   "id": "84005da7c871",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt thuốc đầu tiên điều trị bệnh viêm…",
+   "brief": "Chỉ định cho bệnh nhân từ 12 tuổi trở lên bị viêm màng ngoài tim tái phát.",
+   "summary": "FDA đã phê duyệt thuốc tiêm Arcalyst (rilonacept) để điều trị viêm màng ngoài tim tái phát và giảm nguy cơ tái phát ở người lớn và trẻ em từ 12 tuổi trở lên.",
+   "importance": 3
+  },
+  {
+   "id": "46caced1dbba",
+   "agency": "FDA",
+   "category": "Phê duyệt thuốc mới",
+   "date": "2026-12-29",
+   "title": "FDA phê duyệt mở rộng chỉ định thuốc quản lý cân…",
+   "brief": "Áp dụng cho bệnh nhân từ 12 đến 17 tuổi béo phì và nặng trên 60 kg.",
+   "summary": "FDA đã phê duyệt chỉ định bổ sung cho Saxenda (liraglutide) để kiểm soát cân nặng mạn tính ở bệnh nhân nhi từ 12 tuổi trở lên bị béo phì và nặng trên 60 kg.",
+   "importance": 3
   },
   {
    "id": "acb02173789f",
@@ -470,136 +600,6 @@
    "brief": "",
    "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), thông qua Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), đã ban hành hướng dẫn nhằm hỗ trợ các cơ sở thực hiện đánh giá tính đủ điều kiện của…",
    "importance": 2
-  },
-  {
-   "id": "4cd89152b80c",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-18",
-   "title": "Khuyến nghị nhằm giảm thiểu nguy cơ lây truyền…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành hướng dẫn chính thức nhằm hỗ trợ các cơ sở thực hiện đánh giá tính phù hợp của người hiến (donor eligibility - DE).",
-   "importance": 2
-  },
-  {
-   "id": "3aba32cb3f1c",
-   "agency": "FDA",
-   "category": "Dự thảo lấy ý kiến",
-   "date": "2026-12-18",
-   "title": "FDA đề xuất cải tổ toàn diện quy chế thử nghiệm…",
-   "brief": "Làm rõ trách nhiệm giám sát khi áp dụng các thiết kế thử nghiệm lâm sàng mới.",
-   "summary": "FDA đề xuất quy tắc mới nhằm hiện đại hóa và cải tổ khung pháp lý về thử nghiệm lâm sàng sau gần 40 năm, thuộc khuôn khổ sáng kiến Operation TrialBlazer.",
-   "importance": 3
-  },
-  {
-   "id": "03c409d796b6",
-   "agency": "Tổng hợp",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "FDA ban hành dự thảo hướng dẫn toàn diện về thử…",
-   "brief": "Phạm vi áp dụng rộng hơn so với phiên bản trước",
-   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phát hành một dự thảo hướng dẫn về thử nghiệm độ ổn định cho dược phẩm và dược chất.",
-   "importance": 3
-  },
-  {
-   "id": "2df9bb5c77f3",
-   "agency": "Tổng hợp",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "ICH ban hành dự thảo hướng dẫn về an toàn phi lâm…",
-   "brief": "",
-   "summary": "Bản tin ghi nhận thông tin tổng hợp về việc ICH phát hành các dự thảo hướng dẫn mới liên quan đến an toàn phi lâm sàng và dung môi tồn dư.",
-   "importance": 3
-  },
-  {
-   "id": "01825bd39c4c",
-   "agency": "DAV",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-17",
-   "title": "Mỹ thu hồi hơn 40.000 lọ thuốc huyết áp do chứa…",
-   "brief": "Hơn 40.000 lọ thuốc huyết áp bị thu hồi",
-   "summary": "Thông tin báo chí về việc hơn 40.000 lọ thuốc huyết áp tại Mỹ bị thu hồi do phát hiện chứa tạp chất có nguy cơ gây ung thư.",
-   "importance": 3
-  },
-  {
-   "id": "73b760311506",
-   "agency": "MHRA",
-   "category": "Cảnh báo an toàn/Thu hồi",
-   "date": "2026-12-17",
-   "title": "MHRA thông báo thu hồi/khiếm khuyết thuốc Cấp độ 4…",
-   "brief": "Sản phẩm: Bortezomib STADA 2.5 mg/ml Solution for Injection, số lô: 262068K",
-   "summary": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) thông báo lỗi khiếm khuyết thuốc Cấp độ 4 đối với lô số 262068K của dung dịch tiêm Bortezomib STADA 2.5 mg/ml do có nguy cơ xuất…",
-   "importance": 3
-  },
-  {
-   "id": "76dfc5fbf30b",
-   "agency": "MHRA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "MHRA cập nhật danh sách các cơ quan được Anh Quốc…",
-   "brief": "Cập nhật danh sách các tổ chức đánh giá sự phù hợp được công nhận tại Anh Quốc",
-   "summary": "MHRA cập nhật danh sách các tổ chức hiện được phê duyệt để thực hiện đánh giá sự phù hợp đối với trang thiết bị y tế tại Anh Quốc.",
-   "importance": 2
-  },
-  {
-   "id": "7ef91a4193ab",
-   "agency": "EMA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "Mô tả quy trình nghiệp vụ về hướng dẫn và tư vấn…",
-   "brief": "",
-   "summary": "Cơ quan Quản lý Dược phẩm Châu Âu (EMA) đã ban hành tài liệu quy trình nghiệp vụ BPD/TDA/022 mô tả quy trình tổng thể từ đầu đến cuối đối với việc xây dựng hướng dẫn và tư vấn thuộc phạm vi của Ban…",
-   "importance": 1
-  },
-  {
-   "id": "fe82dac2c05e",
-   "agency": "EMA",
-   "category": "GMP/Thanh tra",
-   "date": "2026-12-17",
-   "title": "Hướng dẫn Hỏi - Đáp về Thực hành tốt Sản xuất…",
-   "brief": "",
-   "summary": "Tài liệu tập hợp các câu hỏi - đáp do Nhóm công tác Thanh tra GMP/GDP của EMA thống nhất, giải thích chi tiết các yêu cầu của EU GMP Part I liên quan đến Pharmaceutical Quality System, thiết bị và…",
-   "importance": 2
-  },
-  {
-   "id": "9daa5ddaf9d7",
-   "agency": "EMA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-17",
-   "title": "Hướng dẫn dành cho các cơ sở bán buôn trong việc…",
-   "brief": "",
-   "summary": "Văn bản hướng dẫn này của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) nhằm hỗ trợ các cơ sở bán buôn nhận diện các thuốc dùng cho người và thuốc thú y có nguy cơ bị làm giả khi nhận được chào hàng hoặc…",
-   "importance": 2
-  },
-  {
-   "id": "2ecd823cd90c",
-   "agency": "FDA",
-   "category": "Phê duyệt thuốc mới",
-   "date": "2026-12-17",
-   "title": "FDA phê duyệt thuốc phối hợp liều cố định mới để…",
-   "brief": "Chỉ định cho người lớn béo phì hoặc thừa cân kèm bệnh lý đi kèm.",
-   "summary": "FDA đã phê duyệt tiêm dưới da Glemway (semaglutide và cagrilintide) để giảm cân và duy trì cân nặng lâu dài ở người lớn bị béo phì hoặc thừa cân kèm theo ít nhất một bệnh lý đồng mắc.",
-   "importance": 3
-  },
-  {
-   "id": "9733e93ad625",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-17",
-   "title": "Hội thảo kết hợp FDA/Duke-Margolis về lấy mẫu tập…",
-   "brief": "Thời gian diễn ra hội thảo: 09/02/2027.",
-   "summary": "FDA phối hợp với Viện Chính sách Y tế Duke-Margolis tổ chức hội thảo kết hợp vào ngày 09/02/2027 để thảo luận về các cách tiếp cận lấy mẫu tập trung vào bệnh nhân (PCS) trong thử nghiệm lâm sàng.",
-   "importance": 1
-  },
-  {
-   "id": "71d44ed4c573",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-17",
-   "title": "Các ngoại lệ và quy trình thay thế được phê duyệt…",
-   "brief": "Áp dụng cho các cơ sở máu được cấp phép và chưa cấp phép theo 21 CFR 640.120(a).",
-   "summary": "Thông tin về quyền của Giám đốc Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER) trong việc cấp ngoại lệ hoặc quy trình thay thế đối với các yêu cầu quy định về máu, thành phần máu hoặc sản phẩm máu…",
-   "importance": 1
   }
  ]
 }
