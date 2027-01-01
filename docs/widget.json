@@ -1,6 +1,56 @@
 {
- "updated_at": "2026-12-31T01:08:13+00:00",
+ "updated_at": "2027-01-01T01:01:56+00:00",
  "items": [
+  {
+   "id": "9dba081d2e0b",
+   "agency": "DAV",
+   "category": "Văn bản pháp quy/Thủ tục",
+   "date": "2026-12-31",
+   "title": "Xử phạt Lupin Limited 80 triệu đồng do vi phạm…",
+   "brief": "Cảnh báo các cơ sở đăng ký thuốc cần tuân thủ đúng quy định hồ sơ lưu hành.",
+   "summary": "Doanh nghiệp dược phẩm Lupin Limited bị cơ quan quản lý dược xử phạt 80 triệu đồng do các sai phạm liên quan đến hồ sơ đăng ký thuốc Esotrax 40.",
+   "importance": 2
+  },
+  {
+   "id": "066651cd4ef5",
+   "agency": "FDA",
+   "category": "Dự thảo lấy ý kiến",
+   "date": "2026-12-31",
+   "title": "[Thông báo] Dữ liệu cấp độ bệnh nhân trong hồ sơ…",
+   "brief": "",
+   "summary": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thông báo gia hạn thời gian lấy ý kiến cho yêu cầu cung cấp thông tin (RFI) về dữ liệu cấp độ bệnh nhân trong hồ sơ đăng ký thuốc và…",
+   "importance": 2
+  },
+  {
+   "id": "ca1f30ecf2ab",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-31",
+   "title": "FDA công bố danh mục tín hiệu an toàn và nguy cơ…",
+   "brief": "",
+   "summary": "FDA công bố danh sách tín hiệu nguy cơ tiềm ẩn mới được xác định qua Hệ thống giám sát biến cố bất lợi (AEMS) từ tháng 7 đến tháng 9 năm 2026, áp dụng cho cả thuốc gốc và sinh phẩm tương tự.",
+   "importance": 3
+  },
+  {
+   "id": "ffcfc5cddaab",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-31",
+   "title": "Gascó Industrial tự nguyện thu hồi 5 lô cồn 70% do…",
+   "brief": "Gascó Industrial Corp.",
+   "summary": "Gascó Industrial Corp.",
+   "importance": 2
+  },
+  {
+   "id": "dd20f7b2a91b",
+   "agency": "FDA",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-31",
+   "title": "Gascó Industrial tự nguyện thu hồi 5 lô cồn sát…",
+   "brief": "Thông cáo bằng tiếng Tây Ban Nha của công ty Gascó Industrial Corp.",
+   "summary": "Thông cáo bằng tiếng Tây Ban Nha của công ty Gascó Industrial Corp.",
+   "importance": 2
+  },
   {
    "id": "d44dc6dd1a1a",
    "agency": "DAV",
@@ -9,16 +59,6 @@
    "title": "Nâng cao hiệu quả quản lý lĩnh vực dược và mỹ phẩm",
    "brief": "Nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược phẩm và mỹ phẩm",
    "summary": "Bài viết trên báo chí bàn luận về công tác nâng cao hiệu quả quản lý nhà nước trong lĩnh vực dược và mỹ phẩm. Đây là thông tin tổng quan định hướng ngành quản lý dược.",
-   "importance": 1
-  },
-  {
-   "id": "6ac15da0c6dd",
-   "agency": "DAV",
-   "category": "Tin khác",
-   "date": "2026-12-30",
-   "title": "Doanh nghiệp dược nước ngoài bị Cục Quản lý Dược…",
-   "brief": "",
-   "summary": "Cục Quản lý Dược xử phạt vi phạm hành chính một doanh nghiệp dược phẩm nước ngoài với mức tiền phạt 80 triệu đồng. Thông tin liên quan đến hoạt động thực thi quy định dược phẩm tại Việt Nam.",
    "importance": 1
   },
   {
@@ -270,6 +310,16 @@
    "brief": "Hướng dẫn áp dụng cho việc thu thập máu toàn phần và các thành phần máu.",
    "summary": "Tài liệu hướng dẫn này cung cấp các khuyến nghị sửa đổi của FDA cho các cơ sở tiếp nhận máu nhằm giảm thiểu nguy cơ lây truyền sốt rét qua đường truyền máu (TTM).",
    "importance": 3
+  },
+  {
+   "id": "6cd0d52e91fe",
+   "agency": "DAV",
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "date": "2026-12-26",
+   "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer…",
+   "brief": "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP",
+   "summary": "Thông báo thu hồi trên phạm vi toàn quốc đối với lô thuốc Meyer Vita BP do công ty Meyer - BPC sản xuất. Quyết định áp dụng cho các cơ sở kinh doanh, sử dụng thuốc và đơn vị sản xuất liên quan.",
+   "importance": 2
   },
   {
    "id": "5bda3112eb51",
@@ -550,56 +600,6 @@
    "brief": "",
    "summary": "FDA đăng tải tài liệu hội thảo quốc tế giới thiệu tổng quan về khuôn khổ pháp lý của CBER, bao gồm lịch sử các đạo luật, quy trình ban hành quy chế và hướng dẫn (Good Guidance Practices).",
    "importance": 1
-  },
-  {
-   "id": "9dd49ce6d140",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-18",
-   "title": "FDA ban hành hai hướng dẫn chính thức nhằm giảm…",
-   "brief": "",
-   "summary": "Ngày 18/12/2026, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã chính thức ban hành hai hướng dẫn nhằm tăng cường sàng lọc người hiến và bảo vệ bệnh nhân trước các bệnh nhiễm trùng nghiêm trọng.",
-   "importance": 3
-  },
-  {
-   "id": "6ed59488fee3",
-   "agency": "FDA",
-   "category": "Tin khác",
-   "date": "2026-12-18",
-   "title": "FDA OTP cập nhật lịch sự kiện và hội thảo về phát…",
-   "brief": "",
-   "summary": "Văn phòng Sản phẩm Điều trị (OTP) thuộc CBER cập nhật danh mục các sự kiện, hội thảo khoa học và chuỗi Town Hall trao đổi chuyên môn.",
-   "importance": 1
-  },
-  {
-   "id": "1c148e477c41",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-18",
-   "title": "Hội thảo trực tuyến về hướng dẫn của OTP: Các tài…",
-   "brief": "",
-   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), Văn phòng Sản phẩm Trị liệu (OTP) tổ chức một buổi hội thảo trực tuyến công khai vào ngày 17 tháng…",
-   "importance": 2
-  },
-  {
-   "id": "b8429e53cf2a",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-18",
-   "title": "FDA cập nhật danh mục tài liệu hướng dẫn quản lý…",
-   "brief": "",
-   "summary": "Trang thông tin của Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) tổng hợp toàn bộ các văn bản hướng dẫn liên quan đến tế bào, mô và sản phẩm dựa trên tế bào, mô người (HCT/P) từ năm 2002 đến…",
-   "importance": 2
-  },
-  {
-   "id": "6cea0b05afb4",
-   "agency": "FDA",
-   "category": "Guideline/Guidance mới",
-   "date": "2026-12-18",
-   "title": "Khuyến nghị nhằm giảm thiểu nguy cơ lây truyền các…",
-   "brief": "",
-   "summary": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA), thông qua Trung tâm Đánh giá và Nghiên cứu Sinh học (CBER), đã ban hành hướng dẫn nhằm hỗ trợ các cơ sở thực hiện đánh giá tính đủ điều kiện của…",
-   "importance": 2
   }
  ]
 }

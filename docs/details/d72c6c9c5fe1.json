@@ -1,0 +1,45 @@
+{
+ "background_vi": "Trong bối cảnh đại dịch COVID-19 và nhu cầu cấp thiết về thuốc điều trị, FDA đã thúc đẩy quá trình phát triển thông qua Chương trình Tăng tốc Điều trị Coronavirus (CTAP). FDA đã tiến hành đánh giá khắt khe về độ an toàn, chất lượng và hiệu quả để phê duyệt chính thức thuốc Veklury (remdesivir) cho một số đối tượng bệnh nhân cụ thể.",
+ "background_en": "In the context of the COVID-19 pandemic and the urgent need for treatments, the FDA facilitated the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP). The agency conducted rigorous evaluations of safety, quality, and effectiveness to officially approve Veklury (remdesivir) for specific patient populations.",
+ "details_vi": [
+  "FDA đã chính thức phê duyệt Veklury (remdesivir) - loại thuốc đầu tiên điều trị COVID-19 - cho người lớn và bệnh nhi từ 12 tuổi trở lên, có trọng lượng ít nhất 40 kg và phải nhập viện.",
+  "Việc phê duyệt dựa trên đánh giá cấu trúc bao gồm phân tích tình trạng bệnh, đánh giá lợi ích-nguy cơ từ dữ liệu lâm sàng (đặc biệt là thử nghiệm lâm sàng ngẫu nhiên, có đối chứng ACTT-1), và chiến lược quản lý rủi ro.",
+  "Kết quả thử nghiệm ACTT-1 do Viện Dị ứng và Bệnh truyền nhiễm Quốc gia tài trợ cho thấy thời gian hồi phục nhanh hơn đáng kể ở nhóm dùng Veklury (khoảng 10 ngày) so với nhóm dùng giả dược (khoảng 15 ngày).",
+  "FDA cũng sửa đổi Giấy phép Sử dụng Khẩn cấp (EUA) ban đầu cấp ngày 01/05/2020 để cho phép sử dụng Veklury cho bệnh nhi nội trú nghi ngờ hoặc xác định mắc COVID-19 có trọng lượng từ 3.5 kg đến dưới 40 kg, hoặc dưới 12 tuổi nhưng nặng ít nhất 3.5 kg.",
+  "Thuốc chỉ được phép dùng trong bệnh viện hoặc cơ sở y tế có khả năng cung cấp chăm sóc cấp tính tương đương với chăm sóc nội trú tại bệnh viện.",
+  "Thông tin kê đơn nêu rõ các tác dụng phụ có thể gặp bao gồm tăng men gan (dấu hiệu tổn thương gan) và các phản ứng dị ứng như thay đổi huyết áp, nhịp tim, giảm oxy máu, sốt, khó thở, thở khò khè, phát ban hoặc sưng phù."
+ ],
+ "details_en": [
+  "The FDA officially approved Veklury (remdesivir), the first drug approved to treat COVID-19, for use in adults and pediatric patients 12 years of age and older weighing at least 40 kg who require hospitalization.",
+  "The approval was based on a structured framework including analysis of the target condition, benefit-risk assessment from clinical data (focusing on randomized, controlled clinical trials like ACTT-1), and risk management strategies.",
+  "Results from the ACTT-1 clinical trial, sponsored by the National Institute of Allergy and Infectious Diseases, showed a significantly faster recovery time for patients taking Veklury (about 10 days) compared to the placebo group (about 15 days).",
+  "The FDA also revised the Emergency Use Authorization (EUA) originally issued on May 1, 2020, to permit Veklury's use in hospitalized pediatric patients with suspected or laboratory-confirmed COVID-19 weighing from 3.5 kg to less than 40 kg, or those less than 12 years of age weighing at least 3.5 kg.",
+  "The drug must only be administered in a hospital or healthcare setting capable of providing acute care comparable to inpatient hospital care.",
+  "Prescribing information highlights potential side effects, including increased liver enzyme levels (a sign of liver injury) and allergic reactions such as changes in blood pressure and heart rate, low blood oxygen, fever, shortness of breath, rash, or swelling."
+ ],
+ "affected_vi": "Bệnh nhân trưởng thành và bệnh nhi nhập viện vì COVID-19 từ 12 tuổi trở lên (nặng từ 40 kg trở lên đối với thuốc được phê duyệt, và trẻ từ 3.5 kg đến dưới 40 kg hoặc dưới 12 tuổi theo diện EUA); các cơ sở khám chữa bệnh và nhà sản xuất thuốc Gilead Sciences.",
+ "affected_en": "Hospitalized adult and pediatric COVID-19 patients aged 12 and older (weighing at least 40 kg for approval, and pediatric patients weighing 3.5 kg to less than 40 kg or under 12 under EUA); healthcare settings; and the manufacturer Gilead Sciences.",
+ "timeline": [
+  {
+   "date": "2020-05-01",
+   "event_vi": "FDA cấp Giấy phép Sử dụng Khẩn cấp (EUA) ban đầu cho Veklury (remdesivir).",
+   "event_en": "FDA originally issued the Emergency Use Authorization (EUA) for Veklury (remdesivir)."
+  },
+  {
+   "date": "2020-10-22",
+   "event_vi": "FDA phê duyệt chính thức Veklury cho bệnh nhân từ 12 tuổi trở lên nặng từ 40 kg và sửa đổi EUA cho bệnh nhi từ 3.5 kg.",
+   "event_en": "FDA approved Veklury for patients 12 years and older weighing at least 40 kg and revised the EUA for certain pediatric patients starting from 3.5 kg."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi dữ liệu thử nghiệm lâm sàng ngẫu nhiên có đối chứng (RCT) như ACTT-1 khi cơ quan quản lý đánh giá hiệu quả thuốc điều trị bệnh truyền nhiễm.",
+  "Lưu ý các yêu cầu khắt khe về điều kiện cơ sở y tế (chăm sóc cấp tính nội trú) khi phê duyệt hoặc cấp phép sử dụng khẩn cấp cho thuốc kháng virus điều trị bệnh mới nổi.",
+  "Cập nhật thông tin an toàn liên quan đến độc tính trên gan và phản ứng quá mẫn khi giám sát hậu mãi các sản phẩm chứa remdesivir."
+ ],
+ "implications_en": [
+  "Monitor randomized, controlled clinical trial (RCT) data, such as the ACTT-1 trial, when regulatory agencies evaluate the efficacy of treatments for infectious diseases.",
+  "Take note of strict healthcare facility requirements (inpatient acute care settings) mandated during the approval or emergency authorization of antiviral drugs for emerging diseases.",
+  "Update safety information regarding hepatotoxicity and hypersensitivity reactions during the post-market surveillance of remdesivir-containing products."
+ ],
+ "source_excerpt": "[10/22/2020] FDA recognizes that patients affected by coronavirus 2019 (COVID-19) are in great need of medicines to treat this disease. To help meet this need, the agency is helping to speed the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP). Today, FDA approved Veklury (remdesivir), the first drug approved to treat COVID-19, for use in adults and pediatric patients 12 years of age and older and weighing at least 40 kg (about 88 pounds) requiring hospitalization. This approval does not include the entire population that had been authorized to use Veklury under a mechanism called emergency use authorization (EUA), which is not the same as approval. FDA also revised the EUA for Veklury, originally issued on May 1, 2020, to permit the drug’s use for treatment of suspected or laboratory confirmed COVID-19 in hospitalized pediatric patients weighing 3.5 kg to less than 40 kg or hospitalized pediatric patients less than 12 years of age weighing at least 3.5 kg. As a public health agency, FDA uses the best scientific information available to make decisions through a deliberative process. Drugs must undergo a rigorous evaluation of safety, quality, and effectiveness before they can be approved for use in the United States. FDA approval of a drug regulated by the Center for Drug Evaluation and Research (CDER) means that CDER has reviewed data on the drug’s effects, and the agency has determined the drug’s benefits outweigh its risks for the approved population when used according to the drug’s approved labeling. The drug approval process takes place within a structured framework that includes: Analysis of the target condition and available treatments Assessment of benefits and risks from clinical data Strategies for managing risks CDER carefully considered these factors throughout the regulatory process for evaluating Veklury. Regardless of what laboratory, clinical, or other evidence may exist about a drug, CDER particularly focuses on the results of randomized, controlled clinical trials, which we consider to be the gold standard. CDER’s detailed review of Veklury clinical trials that supported FDA approval this week reflects our independent clinical evaluation of the safety and effectiveness of this drug in certain patients requiring hospitalization for COVID-19. Additional Information Among other trials supporting FDA’s approval of Veklury, the ACTT-1 clinical trial sponsored by the National Institute of …"
+}

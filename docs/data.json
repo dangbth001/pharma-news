@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-31T01:08:13+00:00",
-  "new_this_run": 39,
-  "total": 576,
+  "updated_at": "2027-01-01T01:01:56+00:00",
+  "new_this_run": 15,
+  "total": 583,
   "keep_days": 100,
   "sources": {
    "fda-newly-added-guidance": {
@@ -176,212 +176,429 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2026-12-31T00:45:44+00:00"
+    "at": "2027-01-01T00:50:34+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-31T00:45:44+00:00"
+    "at": "2027-01-01T00:50:35+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 17,
-    "at": "2026-12-31T00:45:44+00:00"
+    "new": 3,
+    "at": "2027-01-01T00:50:35+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-31T00:45:44+00:00"
+    "new": 0,
+    "at": "2027-01-01T00:50:35+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-31T00:45:45+00:00"
+    "at": "2027-01-01T00:50:35+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-31T00:45:45+00:00"
+    "new": 0,
+    "at": "2027-01-01T00:50:35+00:00"
    },
    "federal-register": {
     "ok": true,
-    "found": 19,
-    "new": 2,
-    "at": "2026-12-31T00:45:45+00:00"
+    "found": 12,
+    "new": 1,
+    "at": "2027-01-01T00:50:36+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:36+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:36+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:36+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 13,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:36+00:00"
    },
    "ema-whats-new": {
     "ok": true,
     "found": 51,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:37+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:37+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2026-12-31T00:45:46+00:00"
+    "at": "2027-01-01T00:50:37+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-31T00:45:49+00:00"
+    "at": "2027-01-01T00:50:40+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2026-12-31T00:45:50+00:00"
+    "at": "2027-01-01T00:50:41+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2026-12-31T00:45:51+00:00"
+    "at": "2027-01-01T00:50:42+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2026-12-31T00:45:51+00:00"
+    "at": "2027-01-01T00:50:43+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2026-12-31T00:45:51+00:00"
+    "at": "2027-01-01T00:50:43+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
-    "new": 4,
-    "at": "2026-12-31T00:45:55+00:00"
+    "new": 2,
+    "at": "2027-01-01T00:50:45+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2026-12-31T00:45:57+00:00"
+    "at": "2027-01-01T00:50:46+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 2,
-    "at": "2026-12-31T00:45:57+00:00"
+    "new": 4,
+    "at": "2027-01-01T00:50:47+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 39,
-    "detailed": 2,
-    "deep": 14,
+    "done": 15,
+    "detailed": 1,
+    "deep": 12,
     "errors": [],
     "pending_after": 0,
-    "at": "2026-12-31T01:08:13+00:00"
+    "at": "2027-01-01T01:01:55+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2026-12-31T00:45:47+00:00"
+    "at": "2027-01-01T00:50:37+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2026-12-31T00:45:47+00:00"
+    "at": "2027-01-01T00:50:38+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-31T00:45:47+00:00"
+    "at": "2027-01-01T00:50:38+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2026-12-31T00:45:47+00:00"
+    "at": "2027-01-01T00:50:38+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 16,
-    "at": "2026-12-31T00:45:56+00:00"
+    "new": 9,
+    "at": "2027-01-01T00:50:46+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-31T00:45:51+00:00"
+    "new": 0,
+    "at": "2027-01-01T00:50:43+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
-    "new": 1,
-    "at": "2026-12-31T00:45:52+00:00"
+    "new": 0,
+    "at": "2027-01-01T00:50:43+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2026-12-31T00:45:52+00:00"
+    "at": "2027-01-01T00:50:44+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2026-12-31T00:45:53+00:00"
+    "at": "2027-01-01T00:50:44+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2026-12-31T00:45:53+00:00"
+    "at": "2027-01-01T00:50:44+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 68,
     "new": 0,
-    "at": "2026-12-31T00:45:55+00:00"
+    "at": "2027-01-01T00:50:45+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "5918451b49b6",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2027-01-01T00:50:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXhaY0p5czhOS0pVekk2WnlZYUN3Uzd0YzBPeElfamF4bXIyUEw5Q1JuN1hBMlR4WW5OR09mcnBSUmlEVWtGWm1EcDY5ZUZTVDNoU2lEQ2JaWG5uRXEzek5IdFp5cHBLWFpTSFdrY3pqT1E0Y2p5S3lTWEVJMUYzWC1KN2Y4Vkxma1RSX3JhdlR1M0ZMR0hrSWRjb2FqcDY0cDdRZFhPSVlrdlhibXVZeEtsemNIemZrUHpUeXZmYnVJbHlzaXdz?oc=5",
+   "title": "Lupin Limited bị phạt 80 triệu đồng liên quan đến đăng ký lưu hành thuốc Esotrax 40",
+   "published": "2026-12-31",
+   "excerpt": "Nguồn: https://thuongtruong.com.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Lupin Limited bị xử phạt 80 triệu đồng liên quan đến đăng ký lưu hành thuốc Esotrax 40",
+   "title_en": "Lupin Limited Fined VND 80 Million Over Drug Registration Violations for Esotrax 40",
+   "summary_vi": "Cục Quản lý Dược đã ban hành quyết định xử phạt vi phạm hành chính đối với công ty Lupin Limited với số tiền 80 triệu đồng. Hành vi vi phạm liên quan đến hồ sơ và thủ tục đăng ký lưu hành thuốc đối với sản phẩm thuốc Esotrax 40.",
+   "summary_en": "The Drug Administration of Vietnam has issued an administrative penalty of VND 80 million against Lupin Limited. The violation pertains to regulatory non-compliance in the marketing authorization dossier and procedures for the drug product Esotrax 40.",
+   "key_points_vi": [
+    "Xử phạt hành chính công ty Lupin Limited số tiền 80 triệu đồng.",
+    "Vi phạm liên quan đến hoạt động đăng ký lưu hành sản phẩm thuốc Esotrax 40."
+   ],
+   "key_points_en": [
+    "Administrative fine of VND 80 million imposed on Lupin Limited.",
+    "Non-compliance concerning marketing authorization procedures for Esotrax 40."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "9dba081d2e0b",
+   "is_primary": false
+  },
+  {
+   "id": "9dba081d2e0b",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2027-01-01T00:50:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3hhdDJzUjFzd3BEZU4wTFNWUEwzSVpsLWZZLTJpblhxWUJUNy03YWs3bGpfZ2V1RmZCOFhWRGt2OW5oeV9RY0FZdVdDRkxZdjJPT1daUXVnbWNzYm1nUjQwcHlocGU4bXJKUGV5bURaNzIwdG9ERkdIdl9KMllxbnM3ZHFUZzI1alhXMXFUN3pXSWJjOXhmaVlmaEhQSzZoY2Y0?oc=5",
+   "title": "Lupin Limited bị phạt 80 triệu vì vi phạm đăng ký thuốc Esotrax 40",
+   "published": "2026-12-31",
+   "excerpt": "Nguồn: https://khoahocdoisong.vn",
+   "date_checked": true,
+   "category": "Văn bản pháp quy/Thủ tục",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Xử phạt Lupin Limited 80 triệu đồng do vi phạm đăng ký thuốc Esotrax 40",
+   "title_en": "Lupin Limited Penalized VND 80 Million for Drug Registration Infraction Involving Esotrax 40",
+   "summary_vi": "Doanh nghiệp dược phẩm Lupin Limited bị cơ quan quản lý dược xử phạt 80 triệu đồng do các sai phạm liên quan đến hồ sơ đăng ký thuốc Esotrax 40. Quyết định nhấn mạnh tính tuân thủ pháp lý nghiêm ngặt trong công tác nộp hồ sơ và duy trì số đăng ký thuốc tại Việt Nam.",
+   "summary_en": "Pharmaceutical manufacturer Lupin Limited received an administrative fine of VND 80 million due to non-compliance within the drug registration dossier of Esotrax 40. The penalty underscores strict regulatory adherence requirements for marketing authorizations in Vietnam.",
+   "key_points_vi": [
+    "Phạt 80 triệu đồng đối với Lupin Limited liên quan hồ sơ đăng ký thuốc Esotrax 40.",
+    "Cảnh báo các cơ sở đăng ký thuốc cần tuân thủ đúng quy định hồ sơ lưu hành."
+   ],
+   "key_points_en": [
+    "Lupin Limited fined VND 80 million regarding Esotrax 40 registration dossier violations.",
+    "Emphasizes rigorous regulatory compliance for pharmaceutical marketing authorizations."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "9dba081d2e0b",
+   "is_primary": true
+  },
+  {
+   "id": "066651cd4ef5",
+   "source_id": "federal-register",
+   "agency": "FDA",
+   "source_name": "Federal Register (FDA)",
+   "first_seen": "2027-01-01T00:50:36+00:00",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+   "title": "[Notice] Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+   "published": "2026-12-31",
+   "excerpt": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the request for information (RFI) that appeared in the Federal Register of November 12, 2026. In the notice, FDA requested comments on patient-level data for drugs and biological products submissions containing real-world data and real-world evidence. The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
+   "date_checked": true,
+   "category": "Dự thảo lấy ý kiến",
+   "status": "Draft",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "[Thông báo] Dữ liệu cấp độ bệnh nhân trong hồ sơ nộp cho thuốc và sinh phẩm có chứa dữ liệu đời thực và bằng chứng đời thực; Yêu cầu cung cấp thông tin; Gia hạn thời gian góp ý",
+   "title_en": "[Notice] Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+   "summary_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thông báo gia hạn thời gian lấy ý kiến cho yêu cầu cung cấp thông tin (RFI) về dữ liệu cấp độ bệnh nhân trong hồ sơ đăng ký thuốc và sinh phẩm. Trước đó, yêu cầu cung cấp thông tin này đã được đăng tải trên Federal Register vào ngày 12 tháng 11 năm 2026. Phạm vi thông báo tập trung vào việc thu thập ý kiến về dữ liệu cấp độ bệnh nhân (patient-level data) đối với các hồ sơ nộp có chứa dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE). Động thái gia hạn này được thực hiện nhằm đáp ứng các yêu cầu từ các bên liên quan nhằm có thêm thời gian chuẩn bị và gửi ý kiến đóng góp. Văn bản đóng vai trò là thông báo thủ tục mở rộng thời gian tham vấn công chúng trước khi cơ quan quản lý đưa ra các hướng dẫn hoặc chính sách tiếp theo.",
+   "summary_en": "The US Food and Drug Administration (FDA) is extending the comment period for the Request for Information (RFI) concerning patient-level data for drug and biological product submissions. This RFI was originally published in the Federal Register on November 12, 2026. The notice solicits stakeholder comments on patient-level data within regulatory submissions that incorporate real-world data (RWD) and real-world evidence (RWE). The Agency decided to extend the comment period in response to public requests seeking additional time to prepare and submit feedback. This document serves as a procedural notice extending the public consultation timeframe before further guidance or policy actions are developed.",
+   "key_points_vi": [
+    "FDA chính thức gia hạn thời gian góp ý cho yêu cầu cung cấp thông tin (RFI) liên quan đến dữ liệu cấp độ bệnh nhân.",
+    "Phạm vi áp dụng bao gồm các hồ sơ nộp cho thuốc và sản phẩm sinh học có sử dụng dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE).",
+    "Yêu cầu cung cấp thông tin gốc ban đầu đã được công bố trên Federal Register vào ngày 12 tháng 11 năm 2026.",
+    "Lý do gia hạn xuất phát từ đề nghị của các bên quan tâm nhằm có thêm thời gian rà soát và đóng góp ý kiến.",
+    "Nội dung tập trung thu thập phản hồi của các bên liên quan về cách thức xử lý và yêu cầu đối với dữ liệu cấp độ bệnh nhân trong các nghiên cứu RWD/RWE."
+   ],
+   "key_points_en": [
+    "FDA is officially extending the comment period for the Request for Information (RFI) regarding patient-level data.",
+    "The scope covers submissions for drugs and biological products containing real-world data (RWD) and real-world evidence (RWE).",
+    "The original RFI notice was published in the Federal Register on November 12, 2026.",
+    "The extension is granted in response to stakeholder requests for additional time to review and submit comments.",
+    "The focus is on gathering stakeholder input on requirements and practices for patient-level data in RWD/RWE submissions."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "detailed": false,
+   "cluster_id": "066651cd4ef5",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "ca1f30ecf2ab",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2027-01-01T00:50:35+00:00",
+   "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+   "title": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+   "published": "2026-12-31",
+   "excerpt": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 3,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "FDA công bố danh mục tín hiệu an toàn và nguy cơ nghiêm trọng mới (Quý 3/2026)",
+   "title_en": "FDA Reports New Safety Information and Potential Signals of Serious Risks via AEMS (July - Sept 2026)",
+   "summary_vi": "FDA công bố danh sách tín hiệu nguy cơ tiềm ẩn mới được xác định qua Hệ thống giám sát biến cố bất lợi (AEMS) từ tháng 7 đến tháng 9 năm 2026, áp dụng cho cả thuốc gốc và sinh phẩm tương tự. Các tín hiệu đáng chú ý bao gồm viêm phổi mô kẽ (ILD) với nhóm kháng thể lưỡng đặc hiệu/liên kết tế bào T, tổn thương gan do thuốc (DILI) với canakinumab/anakinra/rilonacept, nguy cơ ung thư với Zolgensma, và gãy xương/nhiễm trùng với các thuốc ức chế CGRP. FDA hiện đang đánh giá để đưa ra các biện pháp quản lý phù hợp.",
+   "summary_en": "FDA released the Q3 2026 list of new safety information and potential serious risk signals identified via the FDA Adverse Event Monitoring System (AEMS), covering brand-name, generic, and biosimilar products. Significant signals under regulatory evaluation include interstitial lung disease (ILD) with T-cell engagers/bispecific antibodies, DILI with IL-1 inhibitors (canakinumab, anakinra, rilonacept), secondary malignancy with onasemnogene abeparvovec (Zolgensma), and fractures/infections with CGRP receptor antagonists. Other updates include labeling revisions for Evrysdi (cutaneous vasculitis) and container differentiation for generic calcitonin salmon.",
+   "key_points_vi": [
+    "Tổn thương phổi kẽ (ILD) được ghi nhận với hàng loạt kháng thể đơn dòng/lưỡng đặc hiệu (Blincyto, Columvi, Elrexfio, Epkinly, Lunsumio, Talvey, Tecvayli...).",
+    "Tổn thương gan do thuốc (DILI) theo dõi với nhóm ức chế IL-1 (Arcalyst, Kineret, Ilaris); Bệnh não chất trắng đa ổ tiến triển (PML) với nhóm ức chế CDK4/6.",
+    "Zolgensma (onasemnogene abeparvovec) bị điều tra về nguy cơ ác tính, bao gồm đột biến chèn gen liên quan đến sản phẩm.",
+    "Các thuốc kháng thụ thể CGRP ghi nhận tín hiệu về nguy cơ nhiễm trùng và gãy xương."
+   ],
+   "key_points_en": [
+    "Interstitial lung disease (ILD) identified as a signal across multiple bispecific antibodies and immunotherapies (e.g., Blincyto, Columvi, Elrexfio, Tecvayli).",
+    "Drug-induced liver injury (DILI) under evaluation for IL-1 inhibitors (Arcalyst, Kineret, Ilaris); PML evaluated for CDK4/6 inhibitors.",
+    "Safety investigation into malignancies including insertional oncogenesis linked to gene therapy onasemnogene abeparvovec (Zolgensma/Itvisma).",
+    "CGRP receptor antagonists evaluated for signals of infection and fracture."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ca1f30ecf2ab",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "ffcfc5cddaab",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2027-01-01T00:50:35+00:00",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+   "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+   "published": "2026-12-31",
+   "excerpt": "FOR IMMEDIATE RELEASE - December 30, 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. is voluntarily recalling all lots within expiry of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray to the consumer level. The products contain, or may contain, methanol. Alcohol denature",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Gascó Industrial tự nguyện thu hồi 5 lô cồn 70% do có nguy cơ nhiễm Methanol",
+   "title_en": "Gascó Industrial Voluntarily Recalls Five Lots of 70% Ethyl Alcohol Due to Potential Methanol Contamination",
+   "summary_vi": "Gascó Industrial Corp. tự nguyện thu hồi 5 lô cồn sát trùng GASCÓ Ethyl Alcohol 70% và Great Value 70% Ethyl Alcohol Sanitizing Spray đến cấp người tiêu dùng do phát hiện sản phẩm có chứa hoặc có nguy cơ chứa methanol. Phơi nhiễm lượng lớn methanol có thể dẫn đến mù lòa vĩnh viễn, suy giảm hệ thần kinh trung ương hoặc tử vong, đặc biệt nguy hiểm nếu vô tình uống phải.",
+   "summary_en": "Gascó Industrial Corp. has initiated a voluntary consumer-level recall of five lots of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray due to the confirmed or potential presence of methanol. Significant methanol exposure poses severe health risks including permanent blindness, CNS damage, coma, and death, especially if accidentally ingested.",
+   "key_points_vi": [
+    "Thu hồi 5 lô thuộc 2 sản phẩm: GASCÓ Ethyl Alcohol 70% (can 1 gal) và Great Value 70% Sanitizing Spray (chai 32 fl oz).",
+    "Nguyên nhân: Sử dụng hoặc nghi ngờ sử dụng cồn biến tính chứa methanol trong sản xuất.",
+    "Hạn dùng các lô bị thu hồi kéo dài từ 07/2027 đến 10/2027; người tiêu dùng được khuyến cáo ngừng sử dụng ngay."
+   ],
+   "key_points_en": [
+    "Recalling 5 lots across GASCÓ Ethyl Alcohol 70% (1 gal) and Great Value Sanitizing Spray (32 fl oz).",
+    "Root cause: Alcohol denatured with methanol was used or potentially used in production.",
+    "Affected batches have expiration dates between 07/2027 and 10/2027; immediate cessation of use advised."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "ffcfc5cddaab",
+   "is_primary": true,
+   "has_deep": true
+  },
+  {
+   "id": "dd20f7b2a91b",
+   "source_id": "fda-rss-drugs",
+   "agency": "FDA",
+   "source_name": "FDA What's New: Drugs",
+   "first_seen": "2027-01-01T00:50:35+00:00",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+   "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+   "published": "2026-12-31",
+   "excerpt": "PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray. Los productos contienen, o pueden contener, metanol. Se usó",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Gascó Industrial tự nguyện thu hồi 5 lô cồn sát trùng 70% do lẫn Methanol (Bản tiếng Tây Ban Nha)",
+   "title_en": "Gascó Industrial Voluntarily Recalls Five Lots of 70% Ethyl Alcohol Over Methanol Risks (Spanish Release)",
+   "summary_vi": "Thông cáo bằng tiếng Tây Ban Nha của công ty Gascó Industrial Corp. thông báo tự nguyện thu hồi 5 lô cồn sát trùng GASCÓ Ethyl Alcohol 70% và Great Value 70% do chứa hoặc có nguy cơ chứa tạp chất độc hại methanol. Việc tiếp xúc hoặc nuốt phải methanol có thể gây ngộ độc nghiêm trọng, tổn thương thần kinh hoặc đe dọa tính mạng.",
+   "summary_en": "Spanish language notice regarding Gascó Industrial Corp.'s voluntary consumer-level recall of five lots of GASCÓ Ethyl Alcohol 70% and Great Value 70% Sanitizing Spray due to potential methanol contamination. Ingestion or substantial exposure can cause severe poisoning, irreversible neurological impairment, or death.",
+   "key_points_vi": [
+    "Thu hồi 5 lô cồn 70% do phát hiện hoặc nghi ngờ chứa cồn biến tính bằng methanol.",
+    "Áp dụng cho các sản phẩm can 1 gallon và chai xịt 32 fl oz có hạn dùng đến năm 2027.",
+    "Thông báo cảnh báo người tiêu dùng ngừng sử dụng và liên hệ đơn vị sản xuất để hoàn trả."
+   ],
+   "key_points_en": [
+    "Recall of 5 lots of 70% alcohol due to use of alcohol denatured with methanol.",
+    "Applies to 1-gallon bottles and 32 fl oz sprays expiring in 2027.",
+    "Consumers advised to stop use immediately and contact the manufacturer for returns."
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "dd20f7b2a91b",
+   "is_primary": true,
+   "has_deep": true
+  },
   {
    "id": "d44dc6dd1a1a",
    "source_id": "dav-press",
@@ -441,8 +658,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "6ac15da0c6dd",
-   "is_primary": true
+   "cluster_id": "9dba081d2e0b",
+   "is_primary": false
   },
   {
    "id": "2c50fa4ebe98",
@@ -1264,7 +1481,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "d72c6c9c5fe1",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "46fa4bf66403",
@@ -1299,7 +1517,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "46fa4bf66403",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "6e000587619c",
@@ -1334,7 +1553,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "6e000587619c",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "5f2dd041d43c",
@@ -1369,7 +1589,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "5f2dd041d43c",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "84005da7c871",
@@ -1404,7 +1625,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "84005da7c871",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "46caced1dbba",
@@ -1439,7 +1661,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "46caced1dbba",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "7303a647c5b3",
@@ -1492,7 +1715,7 @@
    "key_points_en": [],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3096,7 +3319,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3129,7 +3352,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3166,6 +3389,39 @@
    "relevant": true,
    "cluster_id": "5bda3112eb51",
    "is_primary": false
+  },
+  {
+   "id": "6cd0d52e91fe",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2027-01-01T00:50:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFBYVHVDWXZvbUdLNTF6bTR6T1ppUGFUMHFoVTBYUldwZEFQZ0lxVTd6VjJ0TUprVU9DZW9RVDVPek92ZzBLY1p5Sy15QzdJZ3RpSG9uNlJ2VS13ZWtRS0Y5TXpqUlQ5TXhYZENYU1laeUFNai1NUXNQblhRek83WTFvS3hVWW1YdGtOSEh4RGpGeGxhLWd4bWFPZmNGaWVMYWhmak1B?oc=5",
+   "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+   "published": "2026-12-26",
+   "excerpt": "Nguồn: https://suckhoedoisong.vn",
+   "date_checked": true,
+   "category": "Cảnh báo an toàn/Thu hồi",
+   "status": "Không áp dụng",
+   "importance": 2,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+   "title_en": "Nationwide Recall of Meyer Vita BP Batch by Meyer - BPC",
+   "summary_vi": "Thông báo thu hồi trên phạm vi toàn quốc đối với lô thuốc Meyer Vita BP do công ty Meyer - BPC sản xuất. Quyết định áp dụng cho các cơ sở kinh doanh, sử dụng thuốc và đơn vị sản xuất liên quan.",
+   "summary_en": "Announcement of a nationwide recall for a batch of Meyer Vita BP manufactured by Meyer - BPC. The recall applies to relevant pharmaceutical distributors, healthcare facilities, and the manufacturer.",
+   "key_points_vi": [
+    "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP",
+    "Cơ sở sản xuất: Meyer - BPC"
+   ],
+   "key_points_en": [
+    "Nationwide recall of a batch of Meyer Vita BP",
+    "Manufacturer: Meyer - BPC"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "6cd0d52e91fe",
+   "is_primary": true
   },
   {
    "id": "a92fcd1c512f",
@@ -3263,7 +3519,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3329,8 +3585,8 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
-   "is_primary": true
+   "cluster_id": "6cd0d52e91fe",
+   "is_primary": false
   },
   {
    "id": "ae606d62ed05",
@@ -3393,7 +3649,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3558,7 +3814,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3624,7 +3880,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3690,7 +3946,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3721,7 +3977,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3752,7 +4008,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3783,7 +4039,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3882,7 +4138,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3915,7 +4171,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -3981,7 +4237,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4014,7 +4270,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4047,7 +4303,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4113,7 +4369,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4146,7 +4402,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4212,7 +4468,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4307,7 +4563,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4445,7 +4701,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4583,7 +4839,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -4719,7 +4975,7 @@
    ],
    "deadline": "",
    "relevant": true,
-   "cluster_id": "f5a76aee061a",
+   "cluster_id": "6cd0d52e91fe",
    "is_primary": false
   },
   {
@@ -10989,7 +11245,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "5f9a2d667d9e",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "8486be96c019",
@@ -11151,7 +11408,8 @@
     "FDA issued wide-ranging draft guidance on stability testing and product labeling statements."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "ab18c7bd6bad",
@@ -11351,7 +11609,8 @@
     "Focuses on three areas: streamlining complex generic standards, closing loopholes preventing delays by brand-name companies, and improving the generic approval process."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "2056734755ce",

@@ -1,0 +1,56 @@
+{
+ "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) định kỳ công bố các thông tin an toàn mới và tín hiệu nguy cơ nghiêm trọng tiềm ẩn được phát hiện thông qua Hệ thống Giám sát Biến cố Bất lợi (AEMS). Danh mục cập nhật cho giai đoạn từ tháng 7 đến tháng 9 năm 2026 tổng hợp các báo cáo an toàn hậu mãi đối với nhiều nhóm thuốc và sinh phẩm, bao gồm cả các thuốc generic và biosimilar tương ứng. Việc công bố danh sách này không đồng nghĩa với việc FDA đã kết luận có mối liên hệ nhân quả giữa thuốc và nguy cơ, mà nhằm cảnh báo và thông báo rằng cơ quan này đang tiến hành đánh giá nhu cầu can thiệp quy chế.",
+ "background_en": "The US Food and Drug Administration (FDA) regularly publishes new safety information and potential signals of serious risks identified through the FDA Adverse Event Monitoring System (AEMS). The updated list for July through September 2026 compiles post-marketing safety reports for various drug and biological classes, including applicable generic and biosimilar products. Inclusion in this list does not establish a causal relationship between the drug and the risk, but indicates that the agency is actively evaluating the need for regulatory action.",
+ "details_vi": [
+  "Nhóm kháng thể liên kết tế bào T/lưỡng đặc hiệu gồm blinatumomab (Blincyto), glofitamab-gxbm (Columvi), elranatamab-bcmm (Elrexfio), epcoritamab-bysp (Epkinly), tarlatamab-dlle (Imdelltra), tebentafusp-tebn (Kimmtrak), mosunetuzumab-axgb (Lunsumio), linvoseltamab-gcpt (Lynozyfic), talquetamab-tgvs (Talvey) và teclistamab-cqyv (Tecvayli) được gắn tín hiệu viêm phổi mô kẽ (Interstitial lung disease); FDA hiện đang đánh giá biện pháp quản lý.",
+  "Nhóm thuốc ức chế thụ thể CGRP (gồm erenumab-aooe, fremanezumab-vfrm, galcanezumab-gnlm, rimegepant, atogepant, ubrogepant, eptinezumab-jjmr, zavegepant) được ghi nhận hai tín hiệu an toàn độc lập là nhiễm trùng (Infection) và gãy xương (Fracture), hiện đang được FDA xem xét.",
+  "Đối với các sản phẩm liệu pháp gen onasemnogene abeparvovec (Zolgensma và Itvisma), FDA đang đánh giá tín hiệu về bệnh lý ác tính, bao gồm ung thư do chèn ghép liên quan đến sản phẩm (product-related insertional oncogenesis).",
+  "Nhóm ức chế CDK 4/6 bao gồm palbociclib (Ibrance), ribociclib (Kisqali, Kisqali Femara Co-pack) và abemaciclib (Verzenio) đang bị điều tra về tín hiệu bệnh lý chất trắng não đa ổ tiến triển (PML).",
+  "Tín hiệu tổn thương gan do thuốc (DILI) được xác định đối với các thuốc ức chế interleukin gồm rilonacept (Arcalyst), anakinra (Kineret) và canakinumab (Ilaris); trong khi tolvaptan (Jynarque, Samsca) bị đánh giá về nguy cơ tiêu cơ vân (Rhabdomyolysis).",
+  "Các chế phẩm globulin miễn dịch cũng ghi nhận tín hiệu an toàn: XEMBIFY gặp nguy cơ hoại tử vị trí tiêm truyền (bao gồm trường hợp cần phẫu thuật) và YIMMUGO liên quan đến gia tăng phản ứng quá mẫn ở một số lô cụ thể.",
+  "Về sai sót dùng thuốc và bao bì: một sản phẩm calcitonin salmon dạng tiêm đã phải đổi phối màu nhãn và hộp để tránh nhầm lẫn với carboprost tromethamine; alteplase (Activase) bị đánh giá lỗi pha chế; và một sản phẩm teriparatide generic gặp lỗi thiết bị phân liều.",
+  "Risdiplam (Evrysdi) đã hoàn tất cập nhật mục Phản ứng có hại trong tờ thông tin sản phẩm vào tháng 9 năm 2026 với thông tin viêm mạch da; bên cạnh đó FDA cũng theo dõi nguy cơ trẻ ngủ lơ mơ sau khi bú mẹ dùng zuranolone (Zurzuvae), hiện tượng thuốc không hiệu quả với các sản phẩm chứa heparin, và bất tương xứng thông khí - tưới máu với luspatercept-aamt (Reblozyl)."
+ ],
+ "details_en": [
+  "A class signal for interstitial lung disease (ILD) was identified across bispecific and T-cell directed therapies, including blinatumomab (Blincyto), glofitamab-gxbm (Columvi), elranatamab-bcmm (Elrexfio), epcoritamab-bysp (Epkinly), tarlatamab-dlle (Imdelltra), tebentafusp-tebn (Kimmtrak), mosunetuzumab-axgb (Lunsumio), linvoseltamab-gcpt (Lynozyfic), talquetamab-tgvs (Talvey), and teclistamab-cqyv (Tecvayli); FDA is evaluating the need for regulatory action.",
+  "Calcitonin gene-related peptide (CGRP) receptor antagonists (Aimovig, Ajovy, Emgality, Nurtec ODT, Qulipta, Ubrelvy, Vyepti, Zavzpret) face two independent safety signals: infection and fracture, both currently under evaluation.",
+  "For onasemnogene abeparvovec gene therapy products (Zolgensma and Itvisma), the FDA is assessing risks of malignancy, specifically product-related insertional oncogenesis.",
+  "CDK 4 and 6 inhibitors, including palbociclib (Ibrance), ribociclib (Kisqali, Kisqali Femara Co-pack), and abemaciclib (Verzenio), are being evaluated for signals of progressive multifocal leukoencephalopathy (PML).",
+  "Drug-induced liver injury (DILI) signals were recorded for rilonacept (Arcalyst), anakinra (Kineret), and canakinumab (Ilaris), while tolvaptan (Jynarque, Samsca) is being evaluated for rhabdomyolysis.",
+  "Immune globulin products presented critical safety concerns: XEMBIFY for infusion site necrosis (including cases requiring surgical intervention), and YIMMUGO for increased hypersensitivity reactions associated with specific product lots.",
+  "Medication errors and device issues were highlighted: a specific generic calcitonin salmon injection updated carton and container color schemes to prevent look-alike errors with carboprost tromethamine, alteplase (Activase) showed product preparation errors, and a generic teriparatide injection experienced device malfunctions.",
+  "Risdiplam (Evrysdi) labeling was revised in September 2026 to incorporate cutaneous vasculitis; FDA is also evaluating infant somnolence following breastmilk exposure for zuranolone (Zurzuvae), lack of drug effect for heparin-containing products, and ventilation perfusion mismatch for luspatercept-aamt (Reblozyl)."
+ ],
+ "affected_vi": "Các cơ sở đăng ký thuốc và nhà sản xuất sở hữu các hoạt chất nằm trong danh sách (kể cả thuốc gốc, thuốc generic và biosimilar), nhân viên y tế điều trị ung thư, đau nửa đầu, miễn dịch, và bệnh nhi sử dụng các liệu pháp gen hoặc liệu pháp sinh học liên quan.",
+ "affected_en": "Marketing authorization holders and manufacturers of the listed active substances (including brand-name, generic, and biosimilar products), healthcare professionals in oncology, neurology, and immunology, as well as patients receiving targeted therapies or gene therapies.",
+ "timeline": [
+  {
+   "date": "2026-09",
+   "event_vi": "Nhãn thuốc Evrysdi (risdiplam) được cập nhật mục Phản ứng có hại để bổ sung thông tin viêm mạch da.",
+   "event_en": "Evrysdi (risdiplam) labeling updated in the Adverse Reactions section to include cutaneous vasculitis."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "Mốc thời gian chốt thông tin bổ sung và tình trạng đánh giá của FDA cho các tín hiệu an toàn quý 3/2026.",
+   "event_en": "Cut-off date for additional information and FDA regulatory evaluation status on Q3 2026 safety signals."
+  },
+  {
+   "date": "2026-12-31",
+   "event_vi": "FDA công bố báo cáo tổng kết tín hiệu an toàn từ hệ thống AEMS cho giai đoạn tháng 7 - tháng 9 năm 2026.",
+   "event_en": "FDA published the summary report of AEMS-identified safety signals for the period July - September 2026."
+  }
+ ],
+ "implications_vi": [
+  "Cơ sở đăng ký tại Việt Nam đang lưu hành hoặc nộp hồ sơ các thuốc ức chế CDK 4/6, kháng thể lưỡng đặc hiệu, hoặc ức chế CGRP cần chủ động rà soát cơ sở dữ liệu cảnh giác dược nội bộ về các tín hiệu tương tự (PML, ILD, gãy xương, nhiễm trùng).",
+  "Theo dõi chặt chẽ kết luận đánh giá tiếp theo của US FDA để kịp thời cập nhật tờ Hướng dẫn sử dụng thuốc (SmPC/PIL) và nộp hồ sơ thay đổi bổ sung an toàn tại Cục Quản lý Dược khi có yêu cầu bắt buộc.",
+  "Kiểm tra nhãn và thiết kế bao bì đối với các sản phẩm dạng tiêm có nguy cơ nhầm lẫn tên/hình thức nhìn giống nhau (look-alike), học tập tiền lệ thay đổi phân biệt màu sắc của calcitonin salmon.",
+  "Đối với các đơn vị phân phối risdiplam (Evrysdi), cần đối chiếu nhãn lưu hành tại Việt Nam với nhãn cập nhật tháng 9/2026 của FDA để chuẩn bị hồ sơ bổ sung biến cố viêm mạch da."
+ ],
+ "implications_en": [
+  "Regulatory affairs teams in Vietnam managing CDK 4/6 inhibitors, bispecific antibodies, or CGRP antagonists should proactively review internal pharmacovigilance databases for similar safety signals (PML, ILD, fractures, infections).",
+  "Closely track forthcoming FDA regulatory outcomes to prepare necessary label/SmPC safety updates and submit variation dossiers to DAV when mandated.",
+  "Audit container and carton artwork for injectable formulations presenting potential look-alike packaging hazards, referencing the color differentiation implemented for calcitonin salmon.",
+  "Marketing authorization holders for risdiplam (Evrysdi) should align local package inserts with the September 2026 FDA revision regarding cutaneous vasculitis."
+ ],
+ "source_excerpt": "The drug product(s) included in any of the new safety information or potential signals of serious risks listed below may also include generic drug product(s) and biosimilar or interchangeable biosimilar biological product(s), as appropriate. Product Name: Trade (Active Ingredient) or Product Class New Safety Information or Potential Signal of a Serious Risk Additional Information (as of December 14, 2026) Activase (alteplase) for injection Product preparation error FDA is evaluating the need for regulatory action. Arcalyst (rilonacept) for injection Kineret (anakinra) injection Ilaris (canakinumab) injection Drug-induced liver injury FDA is evaluating the need for regulatory action. Blincyto (blinatumomab) for injection Columvi (glofitamab-gxbm) injection Elrexfio (elranatamab-bcmm) injection Epkinly (epcoritamab-bysp) injection Imdelltra (tarlatamab-dlle) for injection Kimmtrak (tebentafusp-tebn) injection Lunsumio (mosunetuzumab-axgb) injection Lynozyfic (linvoseltamab-gcpt) injection Talvey (talquetamab-tgvs) injection Tecvayli (teclistamab-cqyv) injection Interstitial lung disease FDA is evaluating the need for regulatory action. Calcitonin gene-related peptide (CGRP) receptor antagonists Aimovig (erenumab-aooe) injection Ajovy (fremanezumab-vfrm) injection Emgality (galcanezumab-gnlm) injection Nurtec ODT (rimegepant) orally disintegrating tablets Qulipta (atogepant) tablets Ubrelvy (ubrogepant) tablets Vyepti (eptinezumab-jjmr) injection Zavzpret (zavegepant) nasal spray Infection FDA is evaluating the need for regulatory action. Calcitonin gene-related peptide (CGRP) receptor antagonists Aimovig (erenumab-aooe) injection Ajovy (fremanezumab-vfrm) injection Emgality (galcanezumab-gnlm) injection Nurtec ODT (rimegepant) orally disintegrating tablets Qulipta (atogepant) tablets Ubrelvy (ubrogepant) tablets Vyepti (eptinezumab-jjmr) injection Zavzpret (zavegepant) nasal spray Fracture FDA is evaluating the need for regulatory action. Calcitonin salmon injection (a particular generic product) Carboprost tromethamine injection (a particular generic product) Wrong drug medication errors related to look alike labeling The color scheme for the container labels and carton labeling for the particular calcitonin salmon injection was revised to help differentiate the product from a particular carboprost tromethamine injection. Cyclin dependent kinase (CDK) 4 and 6 inhibitors Ibrance (palbociclib) tablets; capsules Kisqali (ribociclib) tablets Kisqali Femara …"
+}

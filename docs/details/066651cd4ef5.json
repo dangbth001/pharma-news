@@ -1,0 +1,41 @@
+{
+ "background_vi": "Vào ngày 12 tháng 11 năm 2026, FDA đã công bố trên Federal Register một yêu cầu cung cấp thông tin (RFI) về việc thu thập và sử dụng dữ liệu cấp độ cá thể bệnh nhân (patient-level data) trong các hồ sơ nộp đăng ký thuốc và sinh phẩm có chứa dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE). Việc sử dụng RWD/RWE trong đánh giá quy định ngày càng gia tăng, đòi hỏi cơ quan quản lý phải làm rõ các tiêu chuẩn và kỳ vọng về dữ liệu thô hoặc dữ liệu cấp bệnh nhân. Sau khi công bố RFI, FDA đã nhận được các đề nghị từ các bên liên quan xin gia hạn thêm thời gian góp ý.",
+ "background_en": "On November 12, 2026, the US FDA published a Request for Information (RFI) in the Federal Register regarding the submission of patient-level data for drugs and biological products incorporating real-world data (RWD) and real-world evidence (RWE). The growing adoption of RWD/RWE in regulatory decision-making necessitates clear regulatory expectations for individual-level patient data. Following the initial publication, FDA received stakeholder requests requesting an extension to provide thorough feedback.",
+ "details_vi": [
+  "FDA quyết định gia hạn thời hạn nhận ý kiến đối với RFI đã đăng tải trước đó về dữ liệu cấp độ bệnh nhân.",
+  "Đối tượng xem xét chính là dữ liệu cấp bệnh nhân trong các hồ sơ nộp cho thuốc và sinh phẩm có tích hợp RWD và RWE.",
+  "Hành động này nhằm tạo điều kiện cho các cá nhân, doanh nghiệp và tổ chức có thêm thời gian để nghiên cứu, tổng hợp và nộp ý kiến đóng góp chất lượng.",
+  "Thông báo được công bố chính thức trên Federal Register vào ngày 31 tháng 12 năm 2026."
+ ],
+ "details_en": [
+  "FDA is extending the public comment period for the previously published RFI regarding patient-level data.",
+  "The primary focus is patient-level data submitted in applications for drug and biological products containing RWD and RWE.",
+  "This action accommodates requests from interested parties, granting additional time to evaluate questions and submit substantive feedback.",
+  "The extension notice was published in the Federal Register on December 31, 2026."
+ ],
+ "affected_vi": "Các đơn vị đăng ký thuốc và sinh phẩm, các tổ chức nghiên cứu lâm sàng, và các đơn vị cung cấp hoặc phân tích dữ liệu đời thực (RWD/RWE) nộp hồ sơ tới FDA.",
+ "affected_en": "Sponsors of drugs and biological products, clinical research organizations, and real-world data/evidence providers submitting data to the FDA.",
+ "timeline": [
+  {
+   "date": "2026-11-12",
+   "event_vi": "FDA công bố thông báo RFI ban đầu trên Federal Register về dữ liệu cấp bệnh nhân trong hồ sơ RWD/RWE.",
+   "event_en": "FDA published the original RFI notice in the Federal Register regarding patient-level data in RWD/RWE submissions."
+  },
+  {
+   "date": "2026-12-31",
+   "event_vi": "FDA ban hành thông báo gia hạn thời gian góp ý cho RFI.",
+   "event_en": "FDA published the notice extending the comment period for the RFI."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi định hướng của US FDA về việc chuẩn hóa và yêu cầu đối với dữ liệu cấp bệnh nhân khi xây dựng hồ sơ sử dụng RWD/RWE.",
+  "Các doanh nghiệp dự định nộp hồ sơ vào thị trường Hoa Kỳ có sử dụng dữ liệu đời thực nên chuẩn bị cấu trúc dữ liệu bệnh nhân tuân thủ các kỳ vọng thẩm định của FDA.",
+  "Tại Việt Nam, dù quy định về RWE chưa có hướng dẫn chi tiết riêng biệt, các yêu cầu của FDA thường là nguồn tham khảo quan trọng khi cơ quan quản lý tiếp cận xu hướng đánh giá dữ liệu đời thực."
+ ],
+ "implications_en": [
+  "Monitor US FDA policy direction regarding standards and expectations for patient-level data in RWD/RWE packages.",
+  "Sponsors intending to include real-world data in US submissions should anticipate requirements around raw patient-level data governance and formatting.",
+  "While Vietnam DAV does not yet have extensive standalone guidelines on RWE, FDA positions frequently serve as an international reference for emerging regulatory approaches."
+ ],
+ "source_excerpt": "Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures. An official website of the United States government. If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request. × IP Access Help This contact form is only for IP Access help. Please do not provide confidential information or personal data. Site Help"
+}

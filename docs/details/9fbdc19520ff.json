@@ -1,0 +1,75 @@
+{
+ "background_vi": "Kế hoạch Hành động Cạnh tranh Thuốc (DCAP) được FDA công bố từ năm 2017 nhằm thúc đẩy sự cạnh tranh mạnh mẽ và kịp thời trên thị trường đối với thuốc generic, đồng thời nâng cao hiệu quả và tính minh bạch trong quy trình đánh giá. Chương trình này gắn kết chặt chẽ với các cam kết tái cấp phép của đạo luật GDUFA III nhằm tối ưu hóa từng chu kỳ đánh giá và giảm thiểu rào cản phát triển thuốc. Gần đây, FDA đã liên tục cập nhật hàng loạt hướng dẫn kỹ thuật, sửa đổi quy trình và chính sách ưu tiên nhằm hỗ trợ các nhà phát triển thuốc generic.",
+ "background_en": "FDA announced the Drug Competition Action Plan (DCAP) in 2017 to encourage robust, timely market competition for generic drugs and bring greater efficiency and transparency to the review process. This initiative aligns with the most recent reauthorization of the Generic Drug User Fee Amendments (GDUFA III) to optimize assessment cycles and reduce development barriers. Recently, FDA has continuously updated technical guidances, process revisions, and prioritization policies to support generic drug developers.",
+ "details_vi": [
+  "Vào ngày 15/12/2026, FDA đã ban hành dự thảo hướng dẫn dành cho ngành công nghiệp mang tên 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements' bàn về các yếu tố độ ổn định đối với dược chất, thành phẩm và nhãn liên quan.",
+  "Vào ngày 08/12/2026, FDA đã sửa đổi Sổ tay Chính sách và Thủ tục (MAPP) mang tiêu đề 'Prioritization of the Review of Original ANDAs, Amendments, and Supplements', bổ sung yếu tố ưu tiên thẩm định cho các sản phẩm sản xuất nội địa tại Mỹ sử dụng dược chất và thử nghiệm tương đương sinh học thực hiện trong nước.",
+  "Vào tháng 08/2026, FDA công bố dự thảo hướng dẫn 'Determining Whether to Submit an ANDA or 505(b)(2) Application' giúp phân định rõ ràng các tiêu chí lựa chọn đường nộp hồ sơ theo mục 505(j) hoặc 505(b)(2).",
+  "Trong giai đoạn giữa năm 2026, FDA ban hành nhiều tài liệu quan trọng bao gồm hướng dẫn về hệ thống truyền qua da và tại chỗ (TDS), corticosteroid da liễu dùng ngoài về tương đương sinh học in vivo, và các câu hỏi thường gặp về biểu mẫu 3542a/3542 đối với thông tin bằng sáng chế.",
+  "Các chính sách và hướng dẫn khác được ban hành từ năm 2024 đến 2025 cũng tập trung vào việc thiết lập tiêu chuẩn thử nghiệm tương đương sinh học, đặc tính hóa lý và cấu trúc (Q3) của thuốc bôi ngoài da, yêu cầu miễn trừ pH cho thuốc tiêm/nhỏ mắt/nhỏ tai, và các cải tiến chương trình GDUFA III liên quan đến Hồ sơ Tổng quan Thuốc (DMF)."
+ ],
+ "details_en": [
+  "On December 15, 2026, FDA published the draft guidance for industry titled 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements' discussing stability considerations for drug substances and products.",
+  "On December 8, 2026, FDA published a revised Manual of Policies and Procedures (MAPP) titled 'Prioritization of the Review of Original ANDAs, Amendments, and Supplements', adding a prioritization factor for products manufactured in the U.S. using domestic APIs and U.S.-based bioequivalence testing.",
+  "In August 2026, FDA published the draft guidance 'Determining Whether to Submit an ANDA or 505(b)(2) Application' to help applicants determine the appropriate abbreviated approval pathway under section 505(j) or 505(b)(2).",
+  "In mid-2026, FDA issued multiple key documents including guidances on transdermal and topical delivery systems (TDS), in vivo bioequivalence for topical dermatologic corticosteroids, and Q&A on Forms 3542a and 3542 for patent information.",
+  "Additional guidances and policies published between 2024 and 2025 focused on establishing bioequivalence standards, physicochemical and structural (Q3) characterization of topical drugs, waiver considerations for pH adjusters in parenteral/ophthalmic/otic drugs, and GDUFA III enhancements related to Drug Master Files (DMFs)."
+ ],
+ "affected_vi": "Đối tượng chịu tác động trực tiếp là các nhà phát triển và nộp hồ sơ thuốc generic (ANDA), các nhà nắm giữ hồ sơ thuốc mới (NDA), cùng các doanh nghiệp tham gia nghiên cứu phát triển và sản xuất dược phẩm hướng tới thị trường Mỹ.",
+ "affected_en": "The updates directly affect generic drug applicants (ANDAs), new drug application (NDA) holders, and pharmaceutical companies engaging in research, development, and manufacturing targeting the U.S. market.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "Ban hành dự thảo hướng dẫn về cân nhắc độ ổn định cho dược chất, thành phẩm và nhãn.",
+   "event_en": "Published draft guidance on stability considerations for drug substances, drug products, and associated labeling statements."
+  },
+  {
+   "date": "2026-12-08",
+   "event_vi": "Sửa đổi MAPP về ưu tiên thẩm định ANDA gốc, sửa đổi và bổ sung.",
+   "event_en": "Published revised MAPP on the prioritization of the review of original ANDAs, amendments, and supplements."
+  },
+  {
+   "date": "2026-08",
+   "event_vi": "Công bố dự thảo hướng dẫn lựa chọn giữa nộp ANDA hay đơn 505(b)(2), cùng hướng dẫn về hệ thống TDS.",
+   "event_en": "Published draft guidance on determining whether to submit an ANDA or 505(b)(2) application, and TDS guidances."
+  },
+  {
+   "date": "2026-07",
+   "event_vi": "Ban hành hướng dẫn về tương đương sinh học in vivo cho thuốc corticosteroid da liễu dùng ngoài.",
+   "event_en": "Published guidance on topical dermatologic corticosteroids in vivo bioequivalence."
+  },
+  {
+   "date": "2026-05",
+   "event_vi": "Ban hành các hướng dẫn chính thức về nghiên cứu tương đương sinh học với tiêu chí dược động học và cách tiếp cận thống kê.",
+   "event_en": "Published final guidances on bioequivalence studies with pharmacokinetic endpoints and statistical approaches."
+  },
+  {
+   "date": "2026-03",
+   "event_vi": "Ban hành hướng dẫn hoàn thiện về đặc tính hóa lý và cấu trúc (Q3) cho thuốc bôi ngoài da, và dự thảo hướng dẫn về độc quyền điều tra lâm sàng mới (3 năm).",
+   "event_en": "Published final guidance on physicochemical and structural (Q3) characterization of topical drugs, and draft guidance on 3-year new clinical investigation exclusivity."
+  },
+  {
+   "date": "2025-11",
+   "event_vi": "Ban hành hướng dẫn về yêu cầu miễn trừ pH cho thuốc dùng đường tiêm, nhỏ mắt hoặc nhỏ tai.",
+   "event_en": "Published guidance on waiver requests for pH adjusters in generic drug products intended for parenteral, ophthalmic, or otic use."
+  },
+  {
+   "date": "2024-10",
+   "event_vi": "Sửa đổi hàng loạt PSG cho thuốc uống giải phóng tức thời và ban hành hướng dẫn về đánh giá sớm DMF theo GDUFA.",
+   "event_en": "Revised numerous PSGs for immediate-release oral drugs and published guidance on the early assessment of DMFs under GDUFA."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát các dự thảo hướng dẫn mới của FDA về độ ổn định và cách lựa chọn đường nộp hồ sơ (ANDA hoặc 505(b)(2)) để áp dụng khi chuẩn bị hồ sơ kỹ thuật.",
+  "Lưu ý các thay đổi về tiêu chí ưu tiên thẩm định của FDA (MAPP) nếu doanh nghiệp có kế hoạch triển khai sản xuất dược chất hoặc thử nghiệm tương đương sinh học tại Mỹ.",
+  "Cập nhật các yêu cầu chi tiết về đặc tính Q3 và nghiên cứu tương đương sinh học đối với các dòng sản phẩm phức tạp như thuốc bôi ngoài da, thuốc nhỏ mắt hoặc thuốc tiêm.",
+  "Tận dụng các cơ chế hướng dẫn của GDUFA III như họp Product-Specific Guidance (PSG) hoặc đánh giá sớm DMF để tối ưu hóa thời gian phát triển sản phẩm."
+ ],
+ "implications_en": [
+  "Closely monitor FDA's new draft guidances on stability and application pathways (ANDA vs. 505(b)(2)) when preparing technical documentation.",
+  "Take note of FDA's updated review prioritization criteria (MAPP) if the company plans to establish API manufacturing or bioequivalence testing in the U.S.",
+  "Update detailed requirements on Q3 characterization and bioequivalence studies for complex dosage forms such as topical, ophthalmic, or parenteral products.",
+  "Leverage GDUFA III mechanisms such as Product-Specific Guidance (PSG) meetings and early DMF assessments to optimize product development timelines."
+ ],
+ "source_excerpt": "What is DCAP? In 2017, FDA announced the Drug Competition Action Plan (DCAP) to further encourage robust, timely market competition for generic drugs and help bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program. Through DCAP, FDA is helping remove barriers to generic drug development and market entry, and spur competition that improves consumers’ access to the medicines they need. DCAP also aligns with most recent reauthorization of the Generic Drug User Fee Amendments (GDUFA III), which includes new enhancements designed to maximize the efficiency and utility of each assessment cycle, with the intent of reducing the number of review cycles for generic drug applications and facilitating timely access to quality, affordable, safe and effective generic medicines. Bringing more drug competition to the market is a top priority of the Administration, Department of Health and Human Services (HHS), and FDA. DCAP Priorities The Agency has focused its efforts under DCAP in three key areas: Streamlining standards for complex generic drugs Complex generic products are typically harder to develop, which means that many complex products face less competition than other products, and therefore, can be more expensive and less accessible to the patients who need them. The initiatives below aim to ensure that FDA’s regulatory requirements for complex generic drugs are streamlined, predictable, and science-based, to help reduce the time, uncertainty, and cost of drug development. Closing loopholes to prevent delays by brand-name companies FDA aims to reduce the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984. Such practices upset the careful balance that Congress sought between product innovation and access, and can make the development and approval process unpredictable and potentially more costly for generic manufacturers. By preventing these delays, FDA can improve access to generic drugs. Improving the generic drug approval process By clarifying FDA’s regulatory expectations for new entrants and experienced drug developers alike, FDA is supporting prospective generic drug developers and improving the overall quality of ANDAs submitted to the Agency for approval. At the same time, FDA continues to implement new initiatives to enhance its own review …"
+}

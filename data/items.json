@@ -1,5 +1,425 @@
 [
  {
+  "id": "5918451b49b6",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2027-01-01T00:50:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXhaY0p5czhOS0pVekk2WnlZYUN3Uzd0YzBPeElfamF4bXIyUEw5Q1JuN1hBMlR4WW5OR09mcnBSUmlEVWtGWm1EcDY5ZUZTVDNoU2lEQ2JaWG5uRXEzek5IdFp5cHBLWFpTSFdrY3pqT1E0Y2p5S3lTWEVJMUYzWC1KN2Y4Vkxma1RSX3JhdlR1M0ZMR0hrSWRjb2FqcDY0cDdRZFhPSVlrdlhibXVZeEtsemNIemZrUHpUeXZmYnVJbHlzaXdz?oc=5",
+  "title": "Lupin Limited bị phạt 80 triệu đồng liên quan đến đăng ký lưu hành thuốc Esotrax 40",
+  "published": "2026-12-31",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Lupin Limited bị xử phạt 80 triệu đồng liên quan đến đăng ký lưu hành thuốc Esotrax 40",
+  "title_en": "Lupin Limited Fined VND 80 Million Over Drug Registration Violations for Esotrax 40",
+  "summary_vi": "Cục Quản lý Dược đã ban hành quyết định xử phạt vi phạm hành chính đối với công ty Lupin Limited với số tiền 80 triệu đồng. Hành vi vi phạm liên quan đến hồ sơ và thủ tục đăng ký lưu hành thuốc đối với sản phẩm thuốc Esotrax 40.",
+  "summary_en": "The Drug Administration of Vietnam has issued an administrative penalty of VND 80 million against Lupin Limited. The violation pertains to regulatory non-compliance in the marketing authorization dossier and procedures for the drug product Esotrax 40.",
+  "key_points_vi": [
+   "Xử phạt hành chính công ty Lupin Limited số tiền 80 triệu đồng.",
+   "Vi phạm liên quan đến hoạt động đăng ký lưu hành sản phẩm thuốc Esotrax 40."
+  ],
+  "key_points_en": [
+   "Administrative fine of VND 80 million imposed on Lupin Limited.",
+   "Non-compliance concerning marketing authorization procedures for Esotrax 40."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9dba081d2e0b",
+  "is_primary": false
+ },
+ {
+  "id": "9dba081d2e0b",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2027-01-01T00:50:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3hhdDJzUjFzd3BEZU4wTFNWUEwzSVpsLWZZLTJpblhxWUJUNy03YWs3bGpfZ2V1RmZCOFhWRGt2OW5oeV9RY0FZdVdDRkxZdjJPT1daUXVnbWNzYm1nUjQwcHlocGU4bXJKUGV5bURaNzIwdG9ERkdIdl9KMllxbnM3ZHFUZzI1alhXMXFUN3pXSWJjOXhmaVlmaEhQSzZoY2Y0?oc=5",
+  "title": "Lupin Limited bị phạt 80 triệu vì vi phạm đăng ký thuốc Esotrax 40",
+  "published": "2026-12-31",
+  "excerpt": "Nguồn: https://khoahocdoisong.vn",
+  "date_checked": true,
+  "category": "Văn bản pháp quy/Thủ tục",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Xử phạt Lupin Limited 80 triệu đồng do vi phạm đăng ký thuốc Esotrax 40",
+  "title_en": "Lupin Limited Penalized VND 80 Million for Drug Registration Infraction Involving Esotrax 40",
+  "summary_vi": "Doanh nghiệp dược phẩm Lupin Limited bị cơ quan quản lý dược xử phạt 80 triệu đồng do các sai phạm liên quan đến hồ sơ đăng ký thuốc Esotrax 40. Quyết định nhấn mạnh tính tuân thủ pháp lý nghiêm ngặt trong công tác nộp hồ sơ và duy trì số đăng ký thuốc tại Việt Nam.",
+  "summary_en": "Pharmaceutical manufacturer Lupin Limited received an administrative fine of VND 80 million due to non-compliance within the drug registration dossier of Esotrax 40. The penalty underscores strict regulatory adherence requirements for marketing authorizations in Vietnam.",
+  "key_points_vi": [
+   "Phạt 80 triệu đồng đối với Lupin Limited liên quan hồ sơ đăng ký thuốc Esotrax 40.",
+   "Cảnh báo các cơ sở đăng ký thuốc cần tuân thủ đúng quy định hồ sơ lưu hành."
+  ],
+  "key_points_en": [
+   "Lupin Limited fined VND 80 million regarding Esotrax 40 registration dossier violations.",
+   "Emphasizes rigorous regulatory compliance for pharmaceutical marketing authorizations."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "9dba081d2e0b",
+  "is_primary": true
+ },
+ {
+  "id": "066651cd4ef5",
+  "source_id": "federal-register",
+  "agency": "FDA",
+  "source_name": "Federal Register (FDA)",
+  "first_seen": "2027-01-01T00:50:36+00:00",
+  "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+  "title": "[Notice] Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+  "published": "2026-12-31",
+  "excerpt": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the request for information (RFI) that appeared in the Federal Register of November 12, 2026. In the notice, FDA requested comments on patient-level data for drugs and biological products submissions containing real-world data and real-world evidence. The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
+  "date_checked": true,
+  "category": "Dự thảo lấy ý kiến",
+  "status": "Draft",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "deep": {
+   "background_vi": "Vào ngày 12 tháng 11 năm 2026, FDA đã công bố trên Federal Register một yêu cầu cung cấp thông tin (RFI) về việc thu thập và sử dụng dữ liệu cấp độ cá thể bệnh nhân (patient-level data) trong các hồ sơ nộp đăng ký thuốc và sinh phẩm có chứa dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE). Việc sử dụng RWD/RWE trong đánh giá quy định ngày càng gia tăng, đòi hỏi cơ quan quản lý phải làm rõ các tiêu chuẩn và kỳ vọng về dữ liệu thô hoặc dữ liệu cấp bệnh nhân. Sau khi công bố RFI, FDA đã nhận được các đề nghị từ các bên liên quan xin gia hạn thêm thời gian góp ý.",
+   "background_en": "On November 12, 2026, the US FDA published a Request for Information (RFI) in the Federal Register regarding the submission of patient-level data for drugs and biological products incorporating real-world data (RWD) and real-world evidence (RWE). The growing adoption of RWD/RWE in regulatory decision-making necessitates clear regulatory expectations for individual-level patient data. Following the initial publication, FDA received stakeholder requests requesting an extension to provide thorough feedback.",
+   "details_vi": [
+    "FDA quyết định gia hạn thời hạn nhận ý kiến đối với RFI đã đăng tải trước đó về dữ liệu cấp độ bệnh nhân.",
+    "Đối tượng xem xét chính là dữ liệu cấp bệnh nhân trong các hồ sơ nộp cho thuốc và sinh phẩm có tích hợp RWD và RWE.",
+    "Hành động này nhằm tạo điều kiện cho các cá nhân, doanh nghiệp và tổ chức có thêm thời gian để nghiên cứu, tổng hợp và nộp ý kiến đóng góp chất lượng.",
+    "Thông báo được công bố chính thức trên Federal Register vào ngày 31 tháng 12 năm 2026."
+   ],
+   "details_en": [
+    "FDA is extending the public comment period for the previously published RFI regarding patient-level data.",
+    "The primary focus is patient-level data submitted in applications for drug and biological products containing RWD and RWE.",
+    "This action accommodates requests from interested parties, granting additional time to evaluate questions and submit substantive feedback.",
+    "The extension notice was published in the Federal Register on December 31, 2026."
+   ],
+   "affected_vi": "Các đơn vị đăng ký thuốc và sinh phẩm, các tổ chức nghiên cứu lâm sàng, và các đơn vị cung cấp hoặc phân tích dữ liệu đời thực (RWD/RWE) nộp hồ sơ tới FDA.",
+   "affected_en": "Sponsors of drugs and biological products, clinical research organizations, and real-world data/evidence providers submitting data to the FDA.",
+   "timeline": [
+    {
+     "date": "2026-11-12",
+     "event_vi": "FDA công bố thông báo RFI ban đầu trên Federal Register về dữ liệu cấp bệnh nhân trong hồ sơ RWD/RWE.",
+     "event_en": "FDA published the original RFI notice in the Federal Register regarding patient-level data in RWD/RWE submissions."
+    },
+    {
+     "date": "2026-12-31",
+     "event_vi": "FDA ban hành thông báo gia hạn thời gian góp ý cho RFI.",
+     "event_en": "FDA published the notice extending the comment period for the RFI."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi định hướng của US FDA về việc chuẩn hóa và yêu cầu đối với dữ liệu cấp bệnh nhân khi xây dựng hồ sơ sử dụng RWD/RWE.",
+    "Các doanh nghiệp dự định nộp hồ sơ vào thị trường Hoa Kỳ có sử dụng dữ liệu đời thực nên chuẩn bị cấu trúc dữ liệu bệnh nhân tuân thủ các kỳ vọng thẩm định của FDA.",
+    "Tại Việt Nam, dù quy định về RWE chưa có hướng dẫn chi tiết riêng biệt, các yêu cầu của FDA thường là nguồn tham khảo quan trọng khi cơ quan quản lý tiếp cận xu hướng đánh giá dữ liệu đời thực."
+   ],
+   "implications_en": [
+    "Monitor US FDA policy direction regarding standards and expectations for patient-level data in RWD/RWE packages.",
+    "Sponsors intending to include real-world data in US submissions should anticipate requirements around raw patient-level data governance and formatting.",
+    "While Vietnam DAV does not yet have extensive standalone guidelines on RWE, FDA positions frequently serve as an international reference for emerging regulatory approaches."
+   ],
+   "source_excerpt": "Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures. An official website of the United States government. If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request. × IP Access Help This contact form is only for IP Access help. Please do not provide confidential information or personal data. Site Help"
+  },
+  "title_vi": "[Thông báo] Dữ liệu cấp độ bệnh nhân trong hồ sơ nộp cho thuốc và sinh phẩm có chứa dữ liệu đời thực và bằng chứng đời thực; Yêu cầu cung cấp thông tin; Gia hạn thời gian góp ý",
+  "title_en": "[Notice] Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+  "summary_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành thông báo gia hạn thời gian lấy ý kiến cho yêu cầu cung cấp thông tin (RFI) về dữ liệu cấp độ bệnh nhân trong hồ sơ đăng ký thuốc và sinh phẩm. Trước đó, yêu cầu cung cấp thông tin này đã được đăng tải trên Federal Register vào ngày 12 tháng 11 năm 2026. Phạm vi thông báo tập trung vào việc thu thập ý kiến về dữ liệu cấp độ bệnh nhân (patient-level data) đối với các hồ sơ nộp có chứa dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE). Động thái gia hạn này được thực hiện nhằm đáp ứng các yêu cầu từ các bên liên quan nhằm có thêm thời gian chuẩn bị và gửi ý kiến đóng góp. Văn bản đóng vai trò là thông báo thủ tục mở rộng thời gian tham vấn công chúng trước khi cơ quan quản lý đưa ra các hướng dẫn hoặc chính sách tiếp theo.",
+  "summary_en": "The US Food and Drug Administration (FDA) is extending the comment period for the Request for Information (RFI) concerning patient-level data for drug and biological product submissions. This RFI was originally published in the Federal Register on November 12, 2026. The notice solicits stakeholder comments on patient-level data within regulatory submissions that incorporate real-world data (RWD) and real-world evidence (RWE). The Agency decided to extend the comment period in response to public requests seeking additional time to prepare and submit feedback. This document serves as a procedural notice extending the public consultation timeframe before further guidance or policy actions are developed.",
+  "key_points_vi": [
+   "FDA chính thức gia hạn thời gian góp ý cho yêu cầu cung cấp thông tin (RFI) liên quan đến dữ liệu cấp độ bệnh nhân.",
+   "Phạm vi áp dụng bao gồm các hồ sơ nộp cho thuốc và sản phẩm sinh học có sử dụng dữ liệu đời thực (RWD) và bằng chứng đời thực (RWE).",
+   "Yêu cầu cung cấp thông tin gốc ban đầu đã được công bố trên Federal Register vào ngày 12 tháng 11 năm 2026.",
+   "Lý do gia hạn xuất phát từ đề nghị của các bên quan tâm nhằm có thêm thời gian rà soát và đóng góp ý kiến.",
+   "Nội dung tập trung thu thập phản hồi của các bên liên quan về cách thức xử lý và yêu cầu đối với dữ liệu cấp độ bệnh nhân trong các nghiên cứu RWD/RWE."
+  ],
+  "key_points_en": [
+   "FDA is officially extending the comment period for the Request for Information (RFI) regarding patient-level data.",
+   "The scope covers submissions for drugs and biological products containing real-world data (RWD) and real-world evidence (RWE).",
+   "The original RFI notice was published in the Federal Register on November 12, 2026.",
+   "The extension is granted in response to stakeholder requests for additional time to review and submit comments.",
+   "The focus is on gathering stakeholder input on requirements and practices for patient-level data in RWD/RWE submissions."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "detailed": false,
+  "cluster_id": "066651cd4ef5",
+  "is_primary": true
+ },
+ {
+  "id": "ca1f30ecf2ab",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2027-01-01T00:50:35+00:00",
+  "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+  "title": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+  "published": "2026-12-31",
+  "excerpt": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 3,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "FDA công bố danh mục tín hiệu an toàn và nguy cơ nghiêm trọng mới (Quý 3/2026)",
+  "title_en": "FDA Reports New Safety Information and Potential Signals of Serious Risks via AEMS (July - Sept 2026)",
+  "summary_vi": "FDA công bố danh sách tín hiệu nguy cơ tiềm ẩn mới được xác định qua Hệ thống giám sát biến cố bất lợi (AEMS) từ tháng 7 đến tháng 9 năm 2026, áp dụng cho cả thuốc gốc và sinh phẩm tương tự. Các tín hiệu đáng chú ý bao gồm viêm phổi mô kẽ (ILD) với nhóm kháng thể lưỡng đặc hiệu/liên kết tế bào T, tổn thương gan do thuốc (DILI) với canakinumab/anakinra/rilonacept, nguy cơ ung thư với Zolgensma, và gãy xương/nhiễm trùng với các thuốc ức chế CGRP. FDA hiện đang đánh giá để đưa ra các biện pháp quản lý phù hợp.",
+  "summary_en": "FDA released the Q3 2026 list of new safety information and potential serious risk signals identified via the FDA Adverse Event Monitoring System (AEMS), covering brand-name, generic, and biosimilar products. Significant signals under regulatory evaluation include interstitial lung disease (ILD) with T-cell engagers/bispecific antibodies, DILI with IL-1 inhibitors (canakinumab, anakinra, rilonacept), secondary malignancy with onasemnogene abeparvovec (Zolgensma), and fractures/infections with CGRP receptor antagonists. Other updates include labeling revisions for Evrysdi (cutaneous vasculitis) and container differentiation for generic calcitonin salmon.",
+  "key_points_vi": [
+   "Tổn thương phổi kẽ (ILD) được ghi nhận với hàng loạt kháng thể đơn dòng/lưỡng đặc hiệu (Blincyto, Columvi, Elrexfio, Epkinly, Lunsumio, Talvey, Tecvayli...).",
+   "Tổn thương gan do thuốc (DILI) theo dõi với nhóm ức chế IL-1 (Arcalyst, Kineret, Ilaris); Bệnh não chất trắng đa ổ tiến triển (PML) với nhóm ức chế CDK4/6.",
+   "Zolgensma (onasemnogene abeparvovec) bị điều tra về nguy cơ ác tính, bao gồm đột biến chèn gen liên quan đến sản phẩm.",
+   "Các thuốc kháng thụ thể CGRP ghi nhận tín hiệu về nguy cơ nhiễm trùng và gãy xương."
+  ],
+  "key_points_en": [
+   "Interstitial lung disease (ILD) identified as a signal across multiple bispecific antibodies and immunotherapies (e.g., Blincyto, Columvi, Elrexfio, Tecvayli).",
+   "Drug-induced liver injury (DILI) under evaluation for IL-1 inhibitors (Arcalyst, Kineret, Ilaris); PML evaluated for CDK4/6 inhibitors.",
+   "Safety investigation into malignancies including insertional oncogenesis linked to gene therapy onasemnogene abeparvovec (Zolgensma/Itvisma).",
+   "CGRP receptor antagonists evaluated for signals of infection and fracture."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) định kỳ công bố các thông tin an toàn mới và tín hiệu nguy cơ nghiêm trọng tiềm ẩn được phát hiện thông qua Hệ thống Giám sát Biến cố Bất lợi (AEMS). Danh mục cập nhật cho giai đoạn từ tháng 7 đến tháng 9 năm 2026 tổng hợp các báo cáo an toàn hậu mãi đối với nhiều nhóm thuốc và sinh phẩm, bao gồm cả các thuốc generic và biosimilar tương ứng. Việc công bố danh sách này không đồng nghĩa với việc FDA đã kết luận có mối liên hệ nhân quả giữa thuốc và nguy cơ, mà nhằm cảnh báo và thông báo rằng cơ quan này đang tiến hành đánh giá nhu cầu can thiệp quy chế.",
+   "background_en": "The US Food and Drug Administration (FDA) regularly publishes new safety information and potential signals of serious risks identified through the FDA Adverse Event Monitoring System (AEMS). The updated list for July through September 2026 compiles post-marketing safety reports for various drug and biological classes, including applicable generic and biosimilar products. Inclusion in this list does not establish a causal relationship between the drug and the risk, but indicates that the agency is actively evaluating the need for regulatory action.",
+   "details_vi": [
+    "Nhóm kháng thể liên kết tế bào T/lưỡng đặc hiệu gồm blinatumomab (Blincyto), glofitamab-gxbm (Columvi), elranatamab-bcmm (Elrexfio), epcoritamab-bysp (Epkinly), tarlatamab-dlle (Imdelltra), tebentafusp-tebn (Kimmtrak), mosunetuzumab-axgb (Lunsumio), linvoseltamab-gcpt (Lynozyfic), talquetamab-tgvs (Talvey) và teclistamab-cqyv (Tecvayli) được gắn tín hiệu viêm phổi mô kẽ (Interstitial lung disease); FDA hiện đang đánh giá biện pháp quản lý.",
+    "Nhóm thuốc ức chế thụ thể CGRP (gồm erenumab-aooe, fremanezumab-vfrm, galcanezumab-gnlm, rimegepant, atogepant, ubrogepant, eptinezumab-jjmr, zavegepant) được ghi nhận hai tín hiệu an toàn độc lập là nhiễm trùng (Infection) và gãy xương (Fracture), hiện đang được FDA xem xét.",
+    "Đối với các sản phẩm liệu pháp gen onasemnogene abeparvovec (Zolgensma và Itvisma), FDA đang đánh giá tín hiệu về bệnh lý ác tính, bao gồm ung thư do chèn ghép liên quan đến sản phẩm (product-related insertional oncogenesis).",
+    "Nhóm ức chế CDK 4/6 bao gồm palbociclib (Ibrance), ribociclib (Kisqali, Kisqali Femara Co-pack) và abemaciclib (Verzenio) đang bị điều tra về tín hiệu bệnh lý chất trắng não đa ổ tiến triển (PML).",
+    "Tín hiệu tổn thương gan do thuốc (DILI) được xác định đối với các thuốc ức chế interleukin gồm rilonacept (Arcalyst), anakinra (Kineret) và canakinumab (Ilaris); trong khi tolvaptan (Jynarque, Samsca) bị đánh giá về nguy cơ tiêu cơ vân (Rhabdomyolysis).",
+    "Các chế phẩm globulin miễn dịch cũng ghi nhận tín hiệu an toàn: XEMBIFY gặp nguy cơ hoại tử vị trí tiêm truyền (bao gồm trường hợp cần phẫu thuật) và YIMMUGO liên quan đến gia tăng phản ứng quá mẫn ở một số lô cụ thể.",
+    "Về sai sót dùng thuốc và bao bì: một sản phẩm calcitonin salmon dạng tiêm đã phải đổi phối màu nhãn và hộp để tránh nhầm lẫn với carboprost tromethamine; alteplase (Activase) bị đánh giá lỗi pha chế; và một sản phẩm teriparatide generic gặp lỗi thiết bị phân liều.",
+    "Risdiplam (Evrysdi) đã hoàn tất cập nhật mục Phản ứng có hại trong tờ thông tin sản phẩm vào tháng 9 năm 2026 với thông tin viêm mạch da; bên cạnh đó FDA cũng theo dõi nguy cơ trẻ ngủ lơ mơ sau khi bú mẹ dùng zuranolone (Zurzuvae), hiện tượng thuốc không hiệu quả với các sản phẩm chứa heparin, và bất tương xứng thông khí - tưới máu với luspatercept-aamt (Reblozyl)."
+   ],
+   "details_en": [
+    "A class signal for interstitial lung disease (ILD) was identified across bispecific and T-cell directed therapies, including blinatumomab (Blincyto), glofitamab-gxbm (Columvi), elranatamab-bcmm (Elrexfio), epcoritamab-bysp (Epkinly), tarlatamab-dlle (Imdelltra), tebentafusp-tebn (Kimmtrak), mosunetuzumab-axgb (Lunsumio), linvoseltamab-gcpt (Lynozyfic), talquetamab-tgvs (Talvey), and teclistamab-cqyv (Tecvayli); FDA is evaluating the need for regulatory action.",
+    "Calcitonin gene-related peptide (CGRP) receptor antagonists (Aimovig, Ajovy, Emgality, Nurtec ODT, Qulipta, Ubrelvy, Vyepti, Zavzpret) face two independent safety signals: infection and fracture, both currently under evaluation.",
+    "For onasemnogene abeparvovec gene therapy products (Zolgensma and Itvisma), the FDA is assessing risks of malignancy, specifically product-related insertional oncogenesis.",
+    "CDK 4 and 6 inhibitors, including palbociclib (Ibrance), ribociclib (Kisqali, Kisqali Femara Co-pack), and abemaciclib (Verzenio), are being evaluated for signals of progressive multifocal leukoencephalopathy (PML).",
+    "Drug-induced liver injury (DILI) signals were recorded for rilonacept (Arcalyst), anakinra (Kineret), and canakinumab (Ilaris), while tolvaptan (Jynarque, Samsca) is being evaluated for rhabdomyolysis.",
+    "Immune globulin products presented critical safety concerns: XEMBIFY for infusion site necrosis (including cases requiring surgical intervention), and YIMMUGO for increased hypersensitivity reactions associated with specific product lots.",
+    "Medication errors and device issues were highlighted: a specific generic calcitonin salmon injection updated carton and container color schemes to prevent look-alike errors with carboprost tromethamine, alteplase (Activase) showed product preparation errors, and a generic teriparatide injection experienced device malfunctions.",
+    "Risdiplam (Evrysdi) labeling was revised in September 2026 to incorporate cutaneous vasculitis; FDA is also evaluating infant somnolence following breastmilk exposure for zuranolone (Zurzuvae), lack of drug effect for heparin-containing products, and ventilation perfusion mismatch for luspatercept-aamt (Reblozyl)."
+   ],
+   "affected_vi": "Các cơ sở đăng ký thuốc và nhà sản xuất sở hữu các hoạt chất nằm trong danh sách (kể cả thuốc gốc, thuốc generic và biosimilar), nhân viên y tế điều trị ung thư, đau nửa đầu, miễn dịch, và bệnh nhi sử dụng các liệu pháp gen hoặc liệu pháp sinh học liên quan.",
+   "affected_en": "Marketing authorization holders and manufacturers of the listed active substances (including brand-name, generic, and biosimilar products), healthcare professionals in oncology, neurology, and immunology, as well as patients receiving targeted therapies or gene therapies.",
+   "timeline": [
+    {
+     "date": "2026-09",
+     "event_vi": "Nhãn thuốc Evrysdi (risdiplam) được cập nhật mục Phản ứng có hại để bổ sung thông tin viêm mạch da.",
+     "event_en": "Evrysdi (risdiplam) labeling updated in the Adverse Reactions section to include cutaneous vasculitis."
+    },
+    {
+     "date": "2026-12-14",
+     "event_vi": "Mốc thời gian chốt thông tin bổ sung và tình trạng đánh giá của FDA cho các tín hiệu an toàn quý 3/2026.",
+     "event_en": "Cut-off date for additional information and FDA regulatory evaluation status on Q3 2026 safety signals."
+    },
+    {
+     "date": "2026-12-31",
+     "event_vi": "FDA công bố báo cáo tổng kết tín hiệu an toàn từ hệ thống AEMS cho giai đoạn tháng 7 - tháng 9 năm 2026.",
+     "event_en": "FDA published the summary report of AEMS-identified safety signals for the period July - September 2026."
+    }
+   ],
+   "implications_vi": [
+    "Cơ sở đăng ký tại Việt Nam đang lưu hành hoặc nộp hồ sơ các thuốc ức chế CDK 4/6, kháng thể lưỡng đặc hiệu, hoặc ức chế CGRP cần chủ động rà soát cơ sở dữ liệu cảnh giác dược nội bộ về các tín hiệu tương tự (PML, ILD, gãy xương, nhiễm trùng).",
+    "Theo dõi chặt chẽ kết luận đánh giá tiếp theo của US FDA để kịp thời cập nhật tờ Hướng dẫn sử dụng thuốc (SmPC/PIL) và nộp hồ sơ thay đổi bổ sung an toàn tại Cục Quản lý Dược khi có yêu cầu bắt buộc.",
+    "Kiểm tra nhãn và thiết kế bao bì đối với các sản phẩm dạng tiêm có nguy cơ nhầm lẫn tên/hình thức nhìn giống nhau (look-alike), học tập tiền lệ thay đổi phân biệt màu sắc của calcitonin salmon.",
+    "Đối với các đơn vị phân phối risdiplam (Evrysdi), cần đối chiếu nhãn lưu hành tại Việt Nam với nhãn cập nhật tháng 9/2026 của FDA để chuẩn bị hồ sơ bổ sung biến cố viêm mạch da."
+   ],
+   "implications_en": [
+    "Regulatory affairs teams in Vietnam managing CDK 4/6 inhibitors, bispecific antibodies, or CGRP antagonists should proactively review internal pharmacovigilance databases for similar safety signals (PML, ILD, fractures, infections).",
+    "Closely track forthcoming FDA regulatory outcomes to prepare necessary label/SmPC safety updates and submit variation dossiers to DAV when mandated.",
+    "Audit container and carton artwork for injectable formulations presenting potential look-alike packaging hazards, referencing the color differentiation implemented for calcitonin salmon.",
+    "Marketing authorization holders for risdiplam (Evrysdi) should align local package inserts with the September 2026 FDA revision regarding cutaneous vasculitis."
+   ],
+   "source_excerpt": "The drug product(s) included in any of the new safety information or potential signals of serious risks listed below may also include generic drug product(s) and biosimilar or interchangeable biosimilar biological product(s), as appropriate. Product Name: Trade (Active Ingredient) or Product Class New Safety Information or Potential Signal of a Serious Risk Additional Information (as of December 14, 2026) Activase (alteplase) for injection Product preparation error FDA is evaluating the need for regulatory action. Arcalyst (rilonacept) for injection Kineret (anakinra) injection Ilaris (canakinumab) injection Drug-induced liver injury FDA is evaluating the need for regulatory action. Blincyto (blinatumomab) for injection Columvi (glofitamab-gxbm) injection Elrexfio (elranatamab-bcmm) injection Epkinly (epcoritamab-bysp) injection Imdelltra (tarlatamab-dlle) for injection Kimmtrak (tebentafusp-tebn) injection Lunsumio (mosunetuzumab-axgb) injection Lynozyfic (linvoseltamab-gcpt) injection Talvey (talquetamab-tgvs) injection Tecvayli (teclistamab-cqyv) injection Interstitial lung disease FDA is evaluating the need for regulatory action. Calcitonin gene-related peptide (CGRP) receptor antagonists Aimovig (erenumab-aooe) injection Ajovy (fremanezumab-vfrm) injection Emgality (galcanezumab-gnlm) injection Nurtec ODT (rimegepant) orally disintegrating tablets Qulipta (atogepant) tablets Ubrelvy (ubrogepant) tablets Vyepti (eptinezumab-jjmr) injection Zavzpret (zavegepant) nasal spray Infection FDA is evaluating the need for regulatory action. Calcitonin gene-related peptide (CGRP) receptor antagonists Aimovig (erenumab-aooe) injection Ajovy (fremanezumab-vfrm) injection Emgality (galcanezumab-gnlm) injection Nurtec ODT (rimegepant) orally disintegrating tablets Qulipta (atogepant) tablets Ubrelvy (ubrogepant) tablets Vyepti (eptinezumab-jjmr) injection Zavzpret (zavegepant) nasal spray Fracture FDA is evaluating the need for regulatory action. Calcitonin salmon injection (a particular generic product) Carboprost tromethamine injection (a particular generic product) Wrong drug medication errors related to look alike labeling The color scheme for the container labels and carton labeling for the particular calcitonin salmon injection was revised to help differentiate the product from a particular carboprost tromethamine injection. Cyclin dependent kinase (CDK) 4 and 6 inhibitors Ibrance (palbociclib) tablets; capsules Kisqali (ribociclib) tablets Kisqali Femara …"
+  },
+  "cluster_id": "ca1f30ecf2ab",
+  "is_primary": true
+ },
+ {
+  "id": "ffcfc5cddaab",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2027-01-01T00:50:35+00:00",
+  "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+  "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+  "published": "2026-12-31",
+  "excerpt": "FOR IMMEDIATE RELEASE - December 30, 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. is voluntarily recalling all lots within expiry of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray to the consumer level. The products contain, or may contain, methanol. Alcohol denature",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Gascó Industrial tự nguyện thu hồi 5 lô cồn 70% do có nguy cơ nhiễm Methanol",
+  "title_en": "Gascó Industrial Voluntarily Recalls Five Lots of 70% Ethyl Alcohol Due to Potential Methanol Contamination",
+  "summary_vi": "Gascó Industrial Corp. tự nguyện thu hồi 5 lô cồn sát trùng GASCÓ Ethyl Alcohol 70% và Great Value 70% Ethyl Alcohol Sanitizing Spray đến cấp người tiêu dùng do phát hiện sản phẩm có chứa hoặc có nguy cơ chứa methanol. Phơi nhiễm lượng lớn methanol có thể dẫn đến mù lòa vĩnh viễn, suy giảm hệ thần kinh trung ương hoặc tử vong, đặc biệt nguy hiểm nếu vô tình uống phải.",
+  "summary_en": "Gascó Industrial Corp. has initiated a voluntary consumer-level recall of five lots of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray due to the confirmed or potential presence of methanol. Significant methanol exposure poses severe health risks including permanent blindness, CNS damage, coma, and death, especially if accidentally ingested.",
+  "key_points_vi": [
+   "Thu hồi 5 lô thuộc 2 sản phẩm: GASCÓ Ethyl Alcohol 70% (can 1 gal) và Great Value 70% Sanitizing Spray (chai 32 fl oz).",
+   "Nguyên nhân: Sử dụng hoặc nghi ngờ sử dụng cồn biến tính chứa methanol trong sản xuất.",
+   "Hạn dùng các lô bị thu hồi kéo dài từ 07/2027 đến 10/2027; người tiêu dùng được khuyến cáo ngừng sử dụng ngay."
+  ],
+  "key_points_en": [
+   "Recalling 5 lots across GASCÓ Ethyl Alcohol 70% (1 gal) and Great Value Sanitizing Spray (32 fl oz).",
+   "Root cause: Alcohol denatured with methanol was used or potentially used in production.",
+   "Affected batches have expiration dates between 07/2027 and 10/2027; immediate cessation of use advised."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Gascó Industrial Corp. (Puerto Rico) đã phát lệnh tự nguyện thu hồi trên diện rộng đối với các sản phẩm cồn sát trùng 70% do nghi ngờ nhiễm tạp chất độc hại methanol. Nguyên nhân xuất phát từ việc cồn biến tính bằng methanol đã được sử dụng hoặc có khả năng đã được đưa vào quá trình sản xuất các sản phẩm này. Hoạt động thu hồi được thực hiện đến cấp người tiêu dùng với sự ghi nhận của Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA).",
+   "background_en": "Gascó Industrial Corp. (Puerto Rico) has initiated a voluntary consumer-level recall of 70% ethyl alcohol antiseptic products due to potential contamination with toxic methanol. The issue arose because alcohol denatured with methanol was, or may have been, used in the manufacturing process. This recall is being conducted with the knowledge of the U.S. Food and Drug Administration (FDA).",
+   "details_vi": [
+    "Sản phẩm bị thu hồi gồm toàn bộ các lô còn hạn sử dụng của hai mặt hàng: GASCÓ Ethyl Alcohol 70% (dung tích 1 gallon, UPC 787302123575, gồm các lô 250717A2, 250717Z1 hạn dùng 16/07/2027 và lô 251007C1 hạn dùng 07/10/2027) và Great Value 70% Ethyl Alcohol Sanitizing Spray (dung tích 32 fl oz, UPC 078742367491, gồm lô 250724Z2 hạn dùng 24/07/2027 và lô 250730Z3 hạn dùng 16/07/2027).",
+    "Các sản phẩm được đóng trong chai nhựa và số lô được in trực tiếp trên bao bì. GASCÓ Ethyl Alcohol 70% được dán nhãn là thuốc sát trùng sơ cứu (first aid antiseptic), trong khi Great Value 70% Ethyl Alcohol Sanitizing Spray được dán nhãn dùng cho tay và các bề mặt.",
+    "Theo cảnh báo an toàn từ FDA và nhà sản xuất, việc phơi nhiễm lượng lớn methanol có thể dẫn đến buồn nôn, nôn mửa, đau đầu, nhìn mờ, mù lòa vĩnh viễn, co giật, hôn mê, tổn thương vĩnh viễn hệ thần kinh trung ương hoặc thậm chí tử vong. Mặc dù mọi đối tượng dùng trên da tay đều có nguy cơ, nhóm trẻ nhỏ vô tình nuốt phải hoặc người lớn uống nhầm thay thế rượu ethanol đối mặt với nguy cơ ngộ độc methanol cao nhất.",
+    "Các lô sản phẩm nêu trên đã được xuất xưởng từ ngày 24/07/2025 đến ngày 31/10/2025 tới các nhà phân phối, doanh nghiệp và nhà bán lẻ tại Puerto Rico. Gascó đã gửi thư thông báo tới khách hàng trực tiếp từ ngày 25/12/2026 để thu hồi sản phẩm.",
+    "Các nhà phân phối và bán lẻ được yêu cầu ngừng kinh doanh, cách ly các lô hàng liên quan và thông báo cho khách hàng của mình. Người tiêu dùng được khuyến cáo ngừng sử dụng ngay lập tức, đậy kín nắp, để xa tầm tay trẻ em và nguồn nhiệt, không đổ xuống cống hoặc vứt vào thùng rác thông thường mà cần liên hệ nhà sản xuất để xử lý trả hàng."
+   ],
+   "details_en": [
+    "The voluntary recall covers all in-date batches of two product lines: GASCÓ Ethyl Alcohol 70% (1 gallon, UPC 787302123575, Lots 250717A2 and 250717Z1 expiring 07/16/2027, and Lot 251007C1 expiring 10/07/2027) and Great Value 70% Ethyl Alcohol Sanitizing Spray (32 fl oz, UPC 078742367491, Lot 250724Z2 expiring 07/24/2027 and Lot 250730Z3 expiring 07/16/2027).",
+    "The products are packaged in plastic containers with lot numbers printed on the bottles. GASCÓ Ethyl Alcohol 70% is labeled as a first aid antiseptic, whereas Great Value 70% Ethyl Alcohol Sanitizing Spray is labeled for use on hands and surfaces.",
+    "According to the safety risk assessment, substantial methanol exposure can result in nausea, vomiting, headache, blurred vision, permanent blindness, seizures, coma, permanent damage to the nervous system, or death. While topical hand application poses risks to all users, young children who accidentally ingest the product and individuals consuming it as an ethanol substitute face the highest risk of acute methanol poisoning.",
+    "The affected lots were distributed between July 24, 2025, and October 31, 2025, to distributors, commercial entities, and a retailer in Puerto Rico. Gascó Industrial Corp. notified direct consignees by letter on December 25, 2026, to coordinate return logistics.",
+    "Distributors and retailers are instructed to immediately stop sales, quarantine inventory, and notify downstream purchasers. Consumers are advised to stop using the product immediately, securely close the container, store it away from children and flames, avoid disposing of it in household trash or down municipal drains, and contact the manufacturer for returns."
+   ],
+   "affected_vi": "Nhà phân phối, nhà bán lẻ và người tiêu dùng tại Puerto Rico đang lưu hành hoặc sử dụng 5 lô cồn sát trùng GASCÓ và Great Value 70% nêu trên; các cơ sở y tế tiếp nhận bệnh nhân có dấu hiệu ngộ độc methanol do sản phẩm sát trùng.",
+   "affected_en": "Distributors, retail outlets, and consumers in Puerto Rico holding or using the five specified lots of GASCÓ and Great Value 70% sanitizing products; healthcare providers treating patients presenting with potential methanol poisoning.",
+   "timeline": [
+    {
+     "date": "2025-07-24",
+     "event_vi": "Bắt đầu giai đoạn phân phối các lô sản phẩm bị ảnh hưởng ra thị trường.",
+     "event_en": "Commencement of distribution period for the affected product lots."
+    },
+    {
+     "date": "2025-10-31",
+     "event_vi": "Kết thúc giai đoạn phân phối các lô sản phẩm ra các kênh bán sỉ và lẻ.",
+     "event_en": "End of commercial distribution period for the affected lots to distributors and retailers."
+    },
+    {
+     "date": "2026-12-25",
+     "event_vi": "Gascó Industrial Corp. phát hành thư thông báo thu hồi gửi trực tiếp tới các khách hàng.",
+     "event_en": "Gascó Industrial Corp. issued recall notification letters to direct customers."
+    },
+    {
+     "date": "2026-12-30",
+     "event_vi": "Thông cáo báo chí thu hồi tự nguyện được công bố chính thức và đăng tải trên cổng thông tin FDA.",
+     "event_en": "Public voluntary recall announcement released and published on the US FDA website."
+    }
+   ],
+   "implications_vi": [
+    "Bộ phận Đảm bảo chất lượng (QA) và Quản lý chuỗi cung ứng tại các cơ sở sản xuất dược phẩm/sát trùng cần siết chặt kiểm tra nguồn nguyên liệu ethanol, đặc biệt là kiểm nghiệm định tính và định lượng tạp chất methanol cho từng lô nguyên liệu trước khi đưa vào pha chế.",
+    "Doanh nghiệp đăng ký các sản phẩm sát khuẩn, thuốc dùng ngoài chứa cồn cần lưu ý yêu cầu kiểm soát methanol theo chuyên luận Dược điển (USP, BP, Dược điển Việt Nam) nhằm ngăn ngừa rủi ro nhiễm bẩn chéo hoặc sử dụng nhầm cồn công nghiệp biến tính.",
+    "Cán bộ đăng ký thuốc và chất lượng cần theo dõi các đợt cảnh báo thu hồi liên quan đến methanol của FDA để kịp thời rà soát hồ sơ tiêu chuẩn chất lượng nguyên liệu cồn sát khuẩn tại đơn vị."
+   ],
+   "implications_en": [
+    "Quality Assurance (QA) and supply chain personnel at pharmaceutical and antiseptic manufacturing sites should enforce strict raw material qualification for ethanol, specifically mandating methanol identity and limit testing for every container/batch before batch release.",
+    "Regulatory affairs professionals overseeing alcohol-based topical antiseptics should ensure product dossiers comply rigorously with pharmacopeial monographs (USP, BP, Ph. Eur.) regarding methanol limits to eliminate accidental incorporation of denatured industrial alcohol.",
+    "Quality and compliance teams should monitor ongoing FDA recalls regarding alcohol contamination to periodically review supplier qualification and analytical testing protocols for solvents."
+   ],
+   "source_excerpt": "Summary Company Announcement Date: December 30, 2026 FDA Publish Date: December 30, 2026 Product Type: Drugs Reason for Announcement: Recall Reason Description Contain or may contain methanol Company Name: Gasco Industrial Corp. Brand Name: Brand Name(s) Gasco, Great Value Product Description: Product Description 70% Ethyl Alcohol Company Announcement FOR IMMEDIATE RELEASE - December 30, 2026, Gurabo, Puerto Rico . Gascó Industrial Corp. is voluntarily recalling all lots within expiry of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray to the consumer level. The products contain, or may contain, methanol. Alcohol denatured with methanol was used, or may have been used, to make them. Risk statement : Substantial methanol exposure can result in nausea, vomiting, headache, blurred vision, permanent blindness, seizures, coma, permanent damage to the nervous system or death. Although all persons using these products on their hands are at risk, young children who accidentally ingest these products and adolescents and adults who drink these products as an alcohol (ethanol) substitute, are most at risk for methanol poisoning. GASCÓ Ethyl Alcohol 70% is labeled as a first aid antiseptic. Great Value 70% Ethyl Alcohol Sanitizing Spray is labeled for use on hands and surfaces. The recalled lots include: Product Size UPC Lot Expiration GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 250717A2 07/16/2027 GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 250717Z1 07/16/2027 GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 251007C1 10/07/2027 Great Value 70% Ethyl Alcohol Sanitizing Spray 32 fl oz 078742367491 250724Z2 07/24/2027 Great Value 70% Ethyl Alcohol Sanitizing Spray 32 fl oz 078742367491 250730Z3 07/16/2027 The products are packaged in plastic bottles. The lot number is printed on the container. The labels are shown at the end of this release. Gascó shipped these lots from July 24 to October 31, 2025, to distributors, businesses and a retailer in Puerto Rico. Gascó Industrial Corp. is notifying its direct customers by letter dated December 25, 2026, and is arranging the return of all recalled products. Distributors and retailers should stop selling and distributing these lots, quarantine them, and notify their own customers. Consumers who have a recalled product should stop using it now . Close the bottle and keep it away from children, heat and flame. Do not pour it down the drain or throw it in the trash. Call Gascó to arrange its return. If the lot …"
+  },
+  "cluster_id": "ffcfc5cddaab",
+  "is_primary": true
+ },
+ {
+  "id": "dd20f7b2a91b",
+  "source_id": "fda-rss-drugs",
+  "agency": "FDA",
+  "source_name": "FDA What's New: Drugs",
+  "first_seen": "2027-01-01T00:50:35+00:00",
+  "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+  "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+  "published": "2026-12-31",
+  "excerpt": "PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray. Los productos contienen, o pueden contener, metanol. Se usó",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Gascó Industrial tự nguyện thu hồi 5 lô cồn sát trùng 70% do lẫn Methanol (Bản tiếng Tây Ban Nha)",
+  "title_en": "Gascó Industrial Voluntarily Recalls Five Lots of 70% Ethyl Alcohol Over Methanol Risks (Spanish Release)",
+  "summary_vi": "Thông cáo bằng tiếng Tây Ban Nha của công ty Gascó Industrial Corp. thông báo tự nguyện thu hồi 5 lô cồn sát trùng GASCÓ Ethyl Alcohol 70% và Great Value 70% do chứa hoặc có nguy cơ chứa tạp chất độc hại methanol. Việc tiếp xúc hoặc nuốt phải methanol có thể gây ngộ độc nghiêm trọng, tổn thương thần kinh hoặc đe dọa tính mạng.",
+  "summary_en": "Spanish language notice regarding Gascó Industrial Corp.'s voluntary consumer-level recall of five lots of GASCÓ Ethyl Alcohol 70% and Great Value 70% Sanitizing Spray due to potential methanol contamination. Ingestion or substantial exposure can cause severe poisoning, irreversible neurological impairment, or death.",
+  "key_points_vi": [
+   "Thu hồi 5 lô cồn 70% do phát hiện hoặc nghi ngờ chứa cồn biến tính bằng methanol.",
+   "Áp dụng cho các sản phẩm can 1 gallon và chai xịt 32 fl oz có hạn dùng đến năm 2027.",
+   "Thông báo cảnh báo người tiêu dùng ngừng sử dụng và liên hệ đơn vị sản xuất để hoàn trả."
+  ],
+  "key_points_en": [
+   "Recall of 5 lots of 70% alcohol due to use of alcohol denatured with methanol.",
+   "Applies to 1-gallon bottles and 32 fl oz sprays expiring in 2027.",
+   "Consumers advised to stop use immediately and contact the manufacturer for returns."
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Công ty Gascó Industrial Corp. tại Gurabo, Puerto Rico đã thực hiện việc tự nguyện thu hồi 5 lô sản phẩm cồn sát trùng do phát hiện chứa hoặc có nguy cơ chứa tạp chất methanol. Sự việc xuất phát từ việc sử dụng cồn biến tính có lẫn methanol trong quá trình sản xuất, gây nguy cơ ngộ độc nghiêm trọng cho người tiêu dùng.",
+   "background_en": "Gascó Industrial Corp. in Gurabo, Puerto Rico, has voluntarily initiated a recall of five lots of rubbing alcohol products due to the potential presence of methanol contamination. The issue stems from the use or potential use of methanol-denatured alcohol during manufacturing, posing severe poisoning risks to consumers.",
+   "details_vi": [
+    "Gascó Industrial Corp. tiến hành thu hồi tự nguyện ở mức độ người tiêu dùng đối với 5 lô sản phẩm bao gồm GASCÓ Ethyl Alcohol 70% và Great Value 70% Ethyl Alcohol Sanitizing Spray.",
+    "Nguyên nhân thu hồi là do sản phẩm có chứa hoặc có thể chứa methanol, do sử dụng cồn biến tính có pha methanol trong quá trình sản xuất.",
+    "Các sản phẩm bị thu hồi gồm có: GASCÓ Ethyl Alcohol 70% loại 1 gal (lô 250717A2, hạn dùng 07/16/2027; lô 250717Z1, hạn dùng 07/16/2027; lô 251007C1, hạn dùng 10/07/2027) và Great Value 70% Ethyl Alcohol Sanitizing Spray loại 32 fl oz (lô 250724Z2, hạn dùng 07/24/2027; lô 250730Z3, hạn dùng 07/16/2027).",
+    "Phạm vi phân phối: Các lô này được phân phối từ ngày 24 tháng 7 đến ngày 31 tháng 10 năm 2025 tới các nhà phân phối, doanh nghiệp và một nhà bán lẻ tại Puerto Rico.",
+    "Rủi ro sức khỏe: Phơi nhiễm methanol đáng kể có thể gây buồn nôn, nôn mửa, đau đầu, mờ mắt, mù vĩnh viễn, co giật, hôn mê, tổn thương hệ thần kinh vĩnh viễn hoặc tử vong; trẻ em nuốt phải nhầm hoặc thanh thiếu niên/người lớn uống thay thế ethanol có nguy cơ cao nhất.",
+    "Công ty đã gửi thư thông báo cho khách hàng trực tiếp vào ngày 25 tháng 12 năm 2026 và yêu cầu các nhà phân phối, nhà bán lẻ ngừng bán, đưa vào ố cách ly (quarantine) và thông báo cho khách hàng của họ.",
+    "Người tiêu dùng được khuyến cáo ngừng sử dụng ngay lập tức, giữ kín chai, không đổ xuống cống hay vứt vào thùng rác, và liên hệ với Gascó để phối hợp trả lại sản phẩm."
+   ],
+   "details_en": [
+    "Gascó Industrial Corp. is voluntarily recalling five lots of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray down to the consumer level.",
+    "The reason for the recall is that the products contain or may contain methanol, as methanol-denatured alcohol was or may have been used to manufacture them.",
+    "Affected products include: GASCÓ Ethyl Alcohol 70% 1 gal (lots 250717A2, exp. 07/16/2027; 250717Z1, exp. 07/16/2027; 251007C1, exp. 10/07/2027) and Great Value 70% Ethyl Alcohol Sanitizing Spray 32 fl oz (lots 250724Z2, exp. 07/24/2027; 250730Z3, exp. 07/16/2027).",
+    "Distribution scope: These lots were distributed between July 24 and October 31, 2025, to distributors, businesses, and one retailer in Puerto Rico.",
+    "Health risks: Considerable exposure to methanol can cause nausea, vomiting, headache, blurred vision, permanent blindness, seizures, coma, permanent nervous system damage, or death; small children who accidentally ingest it and adolescents/adults who drink it as an ethanol substitute are at the highest risk.",
+    "The company notified direct customers via a letter dated December 25, 2026, and is coordinating the return of all recalled products while instructing distributors and retailers to halt distribution, quarantine the items, and notify their customers.",
+    "Consumers are advised to stop using the product immediately, keep the bottle closed and away from children and flames, avoid disposing of it down drains or in trash, and contact Gascó to arrange returns."
+   ],
+   "affected_vi": "Người tiêu dùng, nhà phân phối, doanh nghiệp và nhà bán lẻ tại Puerto Rico đã mua hoặc phân phối các sản phẩm cồn sát trùng thuộc 5 lô hàng của các nhãn hiệu GASCÓ và Great Value do Gascó Industrial Corp. sản xuất.",
+   "affected_en": "Consumers, distributors, businesses, and a retailer in Puerto Rico who purchased or distributed the rubbing alcohol products from the five recalled lots under the GASCÓ and Great Value brands manufactured by Gascó Industrial Corp.",
+   "timeline": [
+    {
+     "date": "2025-07-24",
+     "event_vi": "Thời điểm bắt đầu phân phối các lô sản phẩm ra thị trường (đến ngày 31/10/2025).",
+     "event_en": "Distribution of the affected product lots began (through October 31, 2025)."
+    },
+    {
+     "date": "2026-12-25",
+     "event_vi": "Gascó Industrial Corp. gửi thư thông báo thu hồi cho các khách hàng trực tiếp.",
+     "event_en": "Gascó Industrial Corp. issued notification letters to direct customers regarding the recall."
+    },
+    {
+     "date": "2026-12-30",
+     "event_vi": "Thông cáo báo chí thu hồi tự nguyện được công bố và đăng tải trên trang FDA.",
+     "event_en": "The voluntary recall press release was issued and published on the FDA website."
+    }
+   ],
+   "implications_vi": [
+    "Cần kiểm soát chặt chẽ nguồn nguyên liệu cồn (ethanol) dùng trong sản xuất dược phẩm và sản phẩm sát trùng, đảm bảo không bị lẫn tạp chất methanol độc hại.",
+    "Doanh nghiệp sản xuất và phân phối cần thiết lập quy trình kiểm tra chất lượng đầu vào (testing) nghiêm ngặt đối với dung môi và cồn công nghiệp/dược dụng.",
+    "Theo dõi các cảnh báo thu hồi của FDA đối với các sản phẩm cồn sát trùng chứa methanol để có biện pháp phòng ngừa rủi ro tương tự tại thị trường nội địa."
+   ],
+   "implications_en": [
+    "Strict quality control must be maintained over ethanol raw materials used in the manufacturing of pharmaceutical and antiseptic products to prevent toxic methanol contamination.",
+    "Manufacturers and distributors should establish rigorous incoming quality testing procedures for solvents and pharmaceutical/industrial grade alcohols.",
+    "Monitor FDA recall alerts regarding methanol-tainted alcohol products to proactively mitigate similar risks in domestic markets."
+   ],
+   "source_excerpt": "Summary Company Announcement Date: December 30, 2026 FDA Publish Date: December 30, 2026 Product Type: Drugs Reason for Announcement: Recall Reason Description Contain or may contain methanol Company Name: Gasco Industrial Corp. Brand Name: Brand Name(s) Gasco, Great Value Product Description: Product Description 70% Ethyl Alcohol Company Announcement PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico . Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray. Los productos contienen, o pueden contener, metanol. Se usó, o pudo haberse usado, alcohol desnaturalizado con metanol para hacerlos. Riesgo a la salud : Una exposición considerable al metanol puede causar náuseas, vómitos, dolor de cabeza, visión borrosa, ceguera permanente, convulsiones, coma, daño permanente al sistema nervioso o la muerte. Aunque todas las personas que usan estos productos en las manos corren riesgo, los niños pequeños que los ingieran accidentalmente, y los adolescentes y adultos que los beban como sustituto del alcohol (etanol), corren el mayor riesgo de intoxicación por metanol. La etiqueta de GASCÓ Ethyl Alcohol 70% lo describe como antiséptico de primeros auxilios. La de Great Value 70% Ethyl Alcohol Sanitizing Spray indica su uso en manos y superficies. Los lotes retirados incluyen: Producto Tamaño UPC Lote Expiración GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 250717A2 07/16/2027 GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 250717Z1 07/16/2027 GASCÓ Ethyl Alcohol 70% 1 gal 787302123575 251007C1 10/07/2027 Great Value 70% Ethyl Alcohol Sanitizing Spray 32 fl oz 078742367491 250724Z2 07/24/2027 Great Value 70% Ethyl Alcohol Sanitizing Spray 32 fl oz 078742367491 250730Z3 07/16/2027 Los productos vienen en botellas plásticas. El número de lote está impreso en el envase. Las etiquetas aparecen al final de este comunicado. Gascó envió estos lotes del 24 de julio al 31 de octubre de 2025 a distribuidores, negocios y un detallista en Puerto Rico. Gascó Industrial Corp. está notificando a sus clientes directos por carta con fecha del 25 de diciembre de 2026 y coordina la devolución de todos los productos retirados. Los distribuidores y detallistas deben dejar de vender y distribuir estos lotes, ponerlos en cuarentena y avisar a sus propios clientes. Los consumidores que tengan un producto retirado deben dejar de usarlo ahora . Cierre la botella y …"
+  },
+  "cluster_id": "dd20f7b2a91b",
+  "is_primary": true
+ },
+ {
   "id": "d44dc6dd1a1a",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -60,8 +480,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "6ac15da0c6dd",
-  "is_primary": true
+  "cluster_id": "9dba081d2e0b",
+  "is_primary": false
  },
  {
   "id": "2c50fa4ebe98",
@@ -530,7 +950,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "dd3c172ae799",
   "is_primary": true
  },
@@ -564,7 +984,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "e8a48b318746",
   "is_primary": true
  },
@@ -1593,7 +2013,53 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "d72c6c9c5fe1",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Trong bối cảnh đại dịch COVID-19 và nhu cầu cấp thiết về thuốc điều trị, FDA đã thúc đẩy quá trình phát triển thông qua Chương trình Tăng tốc Điều trị Coronavirus (CTAP). FDA đã tiến hành đánh giá khắt khe về độ an toàn, chất lượng và hiệu quả để phê duyệt chính thức thuốc Veklury (remdesivir) cho một số đối tượng bệnh nhân cụ thể.",
+   "background_en": "In the context of the COVID-19 pandemic and the urgent need for treatments, the FDA facilitated the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP). The agency conducted rigorous evaluations of safety, quality, and effectiveness to officially approve Veklury (remdesivir) for specific patient populations.",
+   "details_vi": [
+    "FDA đã chính thức phê duyệt Veklury (remdesivir) - loại thuốc đầu tiên điều trị COVID-19 - cho người lớn và bệnh nhi từ 12 tuổi trở lên, có trọng lượng ít nhất 40 kg và phải nhập viện.",
+    "Việc phê duyệt dựa trên đánh giá cấu trúc bao gồm phân tích tình trạng bệnh, đánh giá lợi ích-nguy cơ từ dữ liệu lâm sàng (đặc biệt là thử nghiệm lâm sàng ngẫu nhiên, có đối chứng ACTT-1), và chiến lược quản lý rủi ro.",
+    "Kết quả thử nghiệm ACTT-1 do Viện Dị ứng và Bệnh truyền nhiễm Quốc gia tài trợ cho thấy thời gian hồi phục nhanh hơn đáng kể ở nhóm dùng Veklury (khoảng 10 ngày) so với nhóm dùng giả dược (khoảng 15 ngày).",
+    "FDA cũng sửa đổi Giấy phép Sử dụng Khẩn cấp (EUA) ban đầu cấp ngày 01/05/2020 để cho phép sử dụng Veklury cho bệnh nhi nội trú nghi ngờ hoặc xác định mắc COVID-19 có trọng lượng từ 3.5 kg đến dưới 40 kg, hoặc dưới 12 tuổi nhưng nặng ít nhất 3.5 kg.",
+    "Thuốc chỉ được phép dùng trong bệnh viện hoặc cơ sở y tế có khả năng cung cấp chăm sóc cấp tính tương đương với chăm sóc nội trú tại bệnh viện.",
+    "Thông tin kê đơn nêu rõ các tác dụng phụ có thể gặp bao gồm tăng men gan (dấu hiệu tổn thương gan) và các phản ứng dị ứng như thay đổi huyết áp, nhịp tim, giảm oxy máu, sốt, khó thở, thở khò khè, phát ban hoặc sưng phù."
+   ],
+   "details_en": [
+    "The FDA officially approved Veklury (remdesivir), the first drug approved to treat COVID-19, for use in adults and pediatric patients 12 years of age and older weighing at least 40 kg who require hospitalization.",
+    "The approval was based on a structured framework including analysis of the target condition, benefit-risk assessment from clinical data (focusing on randomized, controlled clinical trials like ACTT-1), and risk management strategies.",
+    "Results from the ACTT-1 clinical trial, sponsored by the National Institute of Allergy and Infectious Diseases, showed a significantly faster recovery time for patients taking Veklury (about 10 days) compared to the placebo group (about 15 days).",
+    "The FDA also revised the Emergency Use Authorization (EUA) originally issued on May 1, 2020, to permit Veklury's use in hospitalized pediatric patients with suspected or laboratory-confirmed COVID-19 weighing from 3.5 kg to less than 40 kg, or those less than 12 years of age weighing at least 3.5 kg.",
+    "The drug must only be administered in a hospital or healthcare setting capable of providing acute care comparable to inpatient hospital care.",
+    "Prescribing information highlights potential side effects, including increased liver enzyme levels (a sign of liver injury) and allergic reactions such as changes in blood pressure and heart rate, low blood oxygen, fever, shortness of breath, rash, or swelling."
+   ],
+   "affected_vi": "Bệnh nhân trưởng thành và bệnh nhi nhập viện vì COVID-19 từ 12 tuổi trở lên (nặng từ 40 kg trở lên đối với thuốc được phê duyệt, và trẻ từ 3.5 kg đến dưới 40 kg hoặc dưới 12 tuổi theo diện EUA); các cơ sở khám chữa bệnh và nhà sản xuất thuốc Gilead Sciences.",
+   "affected_en": "Hospitalized adult and pediatric COVID-19 patients aged 12 and older (weighing at least 40 kg for approval, and pediatric patients weighing 3.5 kg to less than 40 kg or under 12 under EUA); healthcare settings; and the manufacturer Gilead Sciences.",
+   "timeline": [
+    {
+     "date": "2020-05-01",
+     "event_vi": "FDA cấp Giấy phép Sử dụng Khẩn cấp (EUA) ban đầu cho Veklury (remdesivir).",
+     "event_en": "FDA originally issued the Emergency Use Authorization (EUA) for Veklury (remdesivir)."
+    },
+    {
+     "date": "2020-10-22",
+     "event_vi": "FDA phê duyệt chính thức Veklury cho bệnh nhân từ 12 tuổi trở lên nặng từ 40 kg và sửa đổi EUA cho bệnh nhi từ 3.5 kg.",
+     "event_en": "FDA approved Veklury for patients 12 years and older weighing at least 40 kg and revised the EUA for certain pediatric patients starting from 3.5 kg."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi dữ liệu thử nghiệm lâm sàng ngẫu nhiên có đối chứng (RCT) như ACTT-1 khi cơ quan quản lý đánh giá hiệu quả thuốc điều trị bệnh truyền nhiễm.",
+    "Lưu ý các yêu cầu khắt khe về điều kiện cơ sở y tế (chăm sóc cấp tính nội trú) khi phê duyệt hoặc cấp phép sử dụng khẩn cấp cho thuốc kháng virus điều trị bệnh mới nổi.",
+    "Cập nhật thông tin an toàn liên quan đến độc tính trên gan và phản ứng quá mẫn khi giám sát hậu mãi các sản phẩm chứa remdesivir."
+   ],
+   "implications_en": [
+    "Monitor randomized, controlled clinical trial (RCT) data, such as the ACTT-1 trial, when regulatory agencies evaluate the efficacy of treatments for infectious diseases.",
+    "Take note of strict healthcare facility requirements (inpatient acute care settings) mandated during the approval or emergency authorization of antiviral drugs for emerging diseases.",
+    "Update safety information regarding hepatotoxicity and hypersensitivity reactions during the post-market surveillance of remdesivir-containing products."
+   ],
+   "source_excerpt": "[10/22/2020] FDA recognizes that patients affected by coronavirus 2019 (COVID-19) are in great need of medicines to treat this disease. To help meet this need, the agency is helping to speed the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP). Today, FDA approved Veklury (remdesivir), the first drug approved to treat COVID-19, for use in adults and pediatric patients 12 years of age and older and weighing at least 40 kg (about 88 pounds) requiring hospitalization. This approval does not include the entire population that had been authorized to use Veklury under a mechanism called emergency use authorization (EUA), which is not the same as approval. FDA also revised the EUA for Veklury, originally issued on May 1, 2020, to permit the drug’s use for treatment of suspected or laboratory confirmed COVID-19 in hospitalized pediatric patients weighing 3.5 kg to less than 40 kg or hospitalized pediatric patients less than 12 years of age weighing at least 3.5 kg. As a public health agency, FDA uses the best scientific information available to make decisions through a deliberative process. Drugs must undergo a rigorous evaluation of safety, quality, and effectiveness before they can be approved for use in the United States. FDA approval of a drug regulated by the Center for Drug Evaluation and Research (CDER) means that CDER has reviewed data on the drug’s effects, and the agency has determined the drug’s benefits outweigh its risks for the approved population when used according to the drug’s approved labeling. The drug approval process takes place within a structured framework that includes: Analysis of the target condition and available treatments Assessment of benefits and risks from clinical data Strategies for managing risks CDER carefully considered these factors throughout the regulatory process for evaluating Veklury. Regardless of what laboratory, clinical, or other evidence may exist about a drug, CDER particularly focuses on the results of randomized, controlled clinical trials, which we consider to be the gold standard. CDER’s detailed review of Veklury clinical trials that supported FDA approval this week reflects our independent clinical evaluation of the safety and effectiveness of this drug in certain patients requiring hospitalization for COVID-19. Additional Information Among other trials supporting FDA’s approval of Veklury, the ACTT-1 clinical trial sponsored by the National Institute of …"
+  }
  },
  {
   "id": "46fa4bf66403",
@@ -1628,7 +2094,51 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "46fa4bf66403",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã phê duyệt chỉ định mới cho thuốc Cytalux (pafolacianine) dạng tiêm tĩnh mạch nhằm hỗ trợ phẫu thuật viên nhận diện các tổn thương phổi ở bệnh nhân người lớn được chẩn đoán hoặc nghi ngờ ung thư phổi. Trước đó, Cytalux đã được FDA phê duyệt vào tháng 11 năm 2021 để nhận diện các tổn thương ung thư buồng trứng. Việc phê duyệt mở rộng này nhằm giải quyết thách thức trong việc định vị các tổn thương phổi khó phát hiện bằng mắt thường hoặc xúc giác trong quá trình phẫu thuật.",
+   "background_en": "The FDA has approved a new indication for intravenous Cytalux (pafolacianine) to assist surgeons in identifying lung lesions in adult patients with known or suspected lung cancer. Cytalux was previously approved by the FDA in November 2021 for identifying ovarian cancer lesions. This expanded approval aims to address the challenge of locating lung lesions that may be difficult to detect during surgery using standard visual or tactile inspection.",
+   "details_vi": [
+    "FDA đã phê duyệt chỉ định bổ sung cho Cytalux (pafolacianine) do công ty On Target Laboratories, LLC sản xuất. Thuốc hoạt động như một chất huỳnh quang dùng qua đường tiêm tĩnh mạch trước khi phẫu thuật để hỗ trợ định vị cả tổn thương phổi ác tính và lành tính.",
+    "Tính an toàn và hiệu quả của thuốc được đánh giá qua nghiên cứu ngẫu nhiên, đa trung tâm, mở mang mã số NCT04241315 trên các bệnh nhân có hoặc nghi ngờ mắc ung thư phổi có lịch phẫu thuật.",
+    "Kết quả từ 100 bệnh nhân được dùng liều Cytalux và đánh giá dưới ánh sáng thường kết hợp ánh sáng huỳnh quang cho thấy, có 24% trường hợp phát hiện được tổn thương chỉ định phẫu thuật và/hoặc các tổn thương ung thư bổ sung mà phương pháp kiểm tra thị giác hoặc xúc giác thông thường không nhìn thấy.",
+    "Các tác dụng phụ phổ biến nhất bao gồm phản ứng liên quan đến truyền dịch như buồn nôn, nôn, đau bụng, đỏ bừng mặt, quá mẫn, tăng huyết áp, khó tiêu và khó chịu ở ngực.",
+    "Thuốc có cảnh báo gây hại cho thai nhi nếu dùng cho phụ nữ có thai. Bệnh nhân cần tránh dùng folate, axit folic hoặc các thực phẩm bổ sung chứa folate trong vòng 48 giờ trước khi dùng Cytalux.",
+    "Sản phẩm cũng có rủi ro về lỗi giải thích hình ảnh (bao gồm cả kết quả âm tính giả và dương tính giả) khi sử dụng để phát hiện tổn thương phổi trong phẫu thuật. Đối với chỉ định này, Cytalux đã nhận được ưu đãi xem xét ưu tiên (priority review)."
+   ],
+   "details_en": [
+    "The FDA has approved a supplemental indication for Cytalux (pafolacianine), manufactured by On Target Laboratories, LLC. The drug functions as a fluorescent imaging agent administered via intravenous injection prior to surgery to help locate both cancerous and non-cancerous lung lesions.",
+    "The safety and effectiveness of the drug were evaluated in a randomized, multicenter, open-label study (NCT04241315) involving patients with known or suspected lung cancer scheduled for surgery.",
+    "Among 100 evaluable patients who received a dose of Cytalux and were assessed under normal and fluorescent light, 24% had index surgical lesions and/or additional cancerous lesions detected that were not observed by standard visual or tactile inspection.",
+    "The most common side effects included infusion-related reactions such as nausea, vomiting, abdominal pain, flushing, hypersensitivity, blood pressure elevation, dyspepsia, and chest discomfort.",
+    "The product carries a warning that it may cause fetal harm when administered to a pregnant woman. The use of folate, folic acid, or folate-containing supplements must be avoided within 48 hours before administering Cytalux.",
+    "There is also a risk of image interpretation errors, including false negatives and false positives, when using Cytalux to detect lung lesions during surgery. Cytalux received priority review designation for this indication."
+   ],
+   "affected_vi": "Doang nghiệp dược On Target Laboratories, LLC, các cơ sở y tế, phẫu thuật viên và bệnh nhân người lớn được chẩn đoán hoặc nghi ngờ mắc ung thư phổi có chỉ định phẫu thuật.",
+   "affected_en": "The pharmaceutical company On Target Laboratories, LLC, medical facilities, surgeons, and adult patients diagnosed with or suspected of having lung cancer scheduled for surgery.",
+   "timeline": [
+    {
+     "date": "2021-11",
+     "event_vi": "FDA phê duyệt Cytalux lần đầu cho chỉ định nhận diện tổn thương ung thư buồng trứng.",
+     "event_en": "FDA initially approved Cytalux for identifying ovarian cancer lesions."
+    },
+    {
+     "date": "2026-12-29",
+     "event_vi": "FDA phê duyệt chỉ định mới cho Cytalux hỗ trợ nhận diện tổn thương phổi trong phẫu thuật.",
+     "event_en": "FDA approved the new indication for Cytalux to help identify lung lesions during surgery."
+    }
+   ],
+   "implications_vi": [
+    "Cần theo dõi các cập nhật phê duyệt tương tự nếu sản phẩm này được nộp hồ sơ đăng ký lưu hành tại thị trường Việt Nam.",
+    "Lưu ý các yêu cầu về an toàn, dữ liệu thử nghiệm lâm sàng (như nghiên cứu NCT04241315) và các chống chỉ định liên quan đến folate khi rà soát hồ sơ thuốc chẩn đoán hình ảnh quang học."
+   ],
+   "implications_en": [
+    "Monitor similar approval updates if this product is submitted for marketing authorization in Vietnam.",
+    "Take note of safety requirements, clinical trial data (such as study NCT04241315), and folate-related contraindications when reviewing optical imaging diagnostic drug dossiers."
+   ],
+   "source_excerpt": "Action The U.S. Food and Drug Administration has approved a new indication for Cytalux (pafolacianine) to assist surgeons in identifying lung lesions in adult patients with known or suspected lung cancer. Cytalux is designed to improve the ability to locate both cancerous and non-cancerous lung lesions that may be difficult to detect during surgery. The drug is a fluorescent imaging agent that is administered in the form of an intravenous injection prior to surgery. FDA approved Cytalux in November 2021 for identifying ovarian cancer lesions. Disease or Condition The American Cancer Society estimates there will be more than 236,000 new cases of lung cancer and more than 130,000 deaths from this disease in 2022, making it the deadliest of all cancers. Conventional treatment for lung cancer includes surgery to remove as many of the tumors as possible, chemotherapy to stop the growth of malignant cells or other targeted therapy to identify and attack specific cancer cells. Effectiveness The safety and effectiveness of Cytalux were evaluated in a randomized, multicenter, open-label study ( NCT04241315 ) of patients with known or suspected lung cancer who were scheduled to undergo surgery. Of the 100 patients who received a dose of Cytalux and were evaluated under both normal and fluorescent light during surgery, 24% had the index surgical lesion and/or additional cancerous lesions detected that were not observed by standard visual or tactile inspection. Safety Information The most common side effects of Cytalux were infusion-related reactions, including nausea, vomiting, abdominal pain, flushing, other infusion-related reactions, hypersensitivity, elevation in blood pressure, dyspepsia, and chest discomfort. Cytalux may cause fetal harm when administered to a pregnant woman. The use of folate, folic acid, or folate-containing supplements should be avoided within 48 hours before administration of Cytalux. There is a risk of image interpretation errors with the use of Cytalux to detect lung lesions during surgery, including false negatives and false positives. Designations Cytalux received priority review designation for this indication. FDA granted this supplement approval to On Target Laboratories, LLC."
+  }
  },
  {
   "id": "6e000587619c",
@@ -1663,7 +2173,52 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "6e000587619c",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Hen suyễn là bệnh lý viêm mạn tính đường thở gây hẹp phế quản và ảnh hưởng đến hơn 24 triệu người tại Mỹ với các biểu hiện như ho, khò khè, tức ngực và khó thở. Trước đây, các thuốc chứa corticosteroid dạng hít (ICS) chủ yếu được phê duyệt để điều trị duy trì kiểm soát bệnh thay vì dùng cắt cơn theo nhu cầu. FDA phê duyệt Airsupra nhằm cung cấp một liệu pháp phối hợp tác động kép, vừa làm giãn cơ phế quản vừa giảm viêm để giảm thiểu nguy cơ xuất hiện các đợt bùng phát hen nặng.",
+   "background_en": "Asthma is a chronic condition causing airway inflammation and narrowing, affecting over 24 million people in the United States with symptoms including coughing, wheezing, chest tightness, and dyspnea. Previously, inhaled corticosteroid (ICS)-containing therapies in the U.S. were indicated primarily as long-term controllers rather than as-needed relievers. The FDA approved Airsupra to provide a dual-action combination regimen that relaxes airway smooth muscle while suppressing inflammation to lower the risk of severe asthma exacerbations.",
+   "details_vi": [
+    "FDA đã phê duyệt bình xịt hít định liều Airsupra (albuterol và budesonide) dùng khi cần để điều trị hoặc phòng ngừa co thắt phế quản và giảm nguy cơ lên cơn hen suyễn ở bệnh nhân từ 18 tuổi trở lên.",
+    "Airsupra là sự phối hợp giữa albuterol (chất chủ vận thụ thể beta-2 adrenergic tác dụng ngắn - SABA) và budesonide (corticosteroid dạng hít - ICS). Đây là thuốc đầu tiên tại Mỹ phối hợp giữa ICS và SABA, đồng thời là chế phẩm chứa ICS đầu tiên được phê duyệt làm thuốc cắt cơn (reliever) thay vì duy trì (controller).",
+    "Liều dùng khuyến cáo là hai nhát xịt đường miệng (mỗi nhát chứa 90 mcg albuterol và 80 mcg budesonide, tương đương tổng liều 180 mcg albuterol / 160 mcg budesonide mỗi lần dùng) khi xuất hiện các triệu chứng hen. Bệnh nhân không được dùng vượt quá sáu liều (tổng cộng 12 nhát xịt) trong vòng 24 giờ.",
+    "Hiệu quả của Airsupra trong việc giảm nguy cơ bùng phát cơn hen nặng được đánh giá qua thử nghiệm lâm sàng ngẫu nhiên, mù đôi, đa trung tâm MANDALA (NCT03769090) trên bệnh nhân hen suyễn mức độ trung bình đến nặng trong thời gian điều trị tối thiểu 24 tuần.",
+    "Tiêu chí đánh giá hiệu quả chính là thời gian đến khi xuất hiện cơn hen nặng đầu tiên (xác định bởi tình trạng nặng lên của triệu chứng cần dùng corticosteroid toàn thân ít nhất 3 ngày, hoặc phải cấp cứu dẫn đến dùng corticosteroid toàn thân ít nhất 3 ngày, hoặc nhập viện tối thiểu 24 giờ do hen).",
+    "Ở nhóm bệnh nhân trưởng thành, việc điều trị bằng Airsupra giúp giảm 28% nguy cơ xảy ra cơn hen nặng so với việc chỉ dùng albuterol đơn thành phần dựa trên thời gian xuất hiện cơn đầu tiên.",
+    "Các phản ứng có hại phổ biến nhất của Airsupra gồm đau đầu, nhiễm nấm candida miệng, ho và khó phát âm (khó nói). Thuốc chống chỉ định ở người có tiền sử quá mẫn với albuterol, budesonide hoặc bất kỳ tá dược nào trong chế phẩm.",
+    "Khuyến cáo thận trọng khi chỉ định Airsupra cho bệnh nhân có bệnh lý tim mạch, rối loạn co giật, cường giáp, đái tháo đường và tình trạng nhiễm toan ceton. Hồ sơ thuốc được giải quyết theo quy trình thẩm định tiêu chuẩn (standard review)."
+   ],
+   "details_en": [
+    "The FDA approved Airsupra (albuterol and budesonide) inhalation aerosol for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of asthma attacks in patients 18 years of age and older.",
+    "Airsupra combines albuterol (a short-acting beta-2 adrenergic agonist - SABA) and budesonide (an inhaled corticosteroid - ICS). It is the first ICS/SABA fixed-dose combination approved in the U.S., as well as the first ICS-containing drug approved as an as-needed reliever rather than a controller.",
+    "The recommended dosage is two oral inhalations of albuterol 90 mcg and budesonide 80 mcg per actuation (total single dose: 180 mcg albuterol and 160 mcg budesonide) taken as needed for acute asthma symptoms. Patients must not exceed six doses (12 inhalations) within a 24-hour window.",
+    "Efficacy in reducing severe asthma exacerbations was evaluated in MANDALA (NCT03769090), a randomized, double-blind, multicenter trial conducted in patients with moderate to severe asthma treated for at least 24 weeks.",
+    "The primary efficacy endpoint was time to first severe asthma attack, defined as asthma worsening requiring systemic corticosteroids for at least three days, an emergency room visit requiring systemic corticosteroids for at least three days, or an inpatient hospitalization of at least 24 hours.",
+    "In adult participants, as-needed Airsupra demonstrated a statistically significant 28% reduction in the risk of a severe asthma attack compared with as-needed albuterol monotherapy.",
+    "The most frequent adverse reactions observed were headache, oral candidiasis, cough, and dysphonia (difficulty speaking). Airsupra is contraindicated in patients with known hypersensitivity to albuterol, budesonide, or any of its excipients.",
+    "Precautions are advised when prescribing to patients with underlying cardiovascular disease, convulsive disorders, hyperthyroidism, diabetes mellitus, or ketoacidosis. The application underwent standard review designation by the agency."
+   ],
+   "affected_vi": "Bệnh nhân hen suyễn từ 18 tuổi trở lên, bác sĩ chuyên khoa hô hấp, các đơn vị sản xuất và nộp hồ sơ đăng ký thuốc điều trị hen dạng xịt hít phối hợp ICS/SABA.",
+   "affected_en": "Adult asthma patients aged 18 and older, pulmonologists, and pharmaceutical sponsors manufacturing or registering fixed-dose combination ICS/SABA inhalers.",
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "event_vi": "FDA phê duyệt bình xịt hít Airsupra (albuterol và budesonide) làm thuốc cắt cơn hen theo nhu cầu ở người lớn.",
+     "event_en": "FDA approves Airsupra (albuterol and budesonide) inhalation aerosol for as-needed use in adults with asthma."
+    }
+   ],
+   "implications_vi": [
+    "Cập nhật chiến lược đăng ký dạng phối hợp: Ghi nhận tiền lệ FDA lần đầu cấp phép chỉ định 'reliever' (cắt cơn) cho một thuốc có chứa thành phần ICS kết hợp SABA thay vì chỉ định 'controller' truyền thống.",
+    "Lưu ý thiết kế nghiên cứu lâm sàng: Các thử nghiệm tương tự cần chú trọng tiêu chí giảm nguy cơ đợt cấp hen nặng và thời gian đến đợt cấp đầu tiên (time to first severe exacerbation) để hỗ trợ chỉ định giảm cơn hen.",
+    "Rà soát thông tin nhãn và tờ HDSD: Cần quy định rõ giới hạn liều tối đa hàng ngày (không quá 6 liều/12 nhát xịt trong 24 giờ) và các cảnh báo nguy cơ trên tim mạch, nội tiết để đảm bảo an toàn khi sử dụng theo nhu cầu."
+   ],
+   "implications_en": [
+    "Monitor regulatory precedent for combination therapies: Note the FDA's shift in permitting an ICS-containing combination to be labeled as an as-needed reliever rather than exclusively as a maintenance controller.",
+    "Clinical trial endpoints for local development: Development dossiers targeting exacerbation reduction should incorporate robust endpoints such as time-to-first severe exacerbation and systemic steroid usage criteria.",
+    "SmPC and labeling harmonisation: Registration teams should mirror explicit 24-hour upper dosing limits (max 6 doses/12 puffs per day) and key cardiovascular/metabolic warnings when updating or preparing local prescribing information."
+   ],
+   "source_excerpt": "Action FDA has approved Airsupra (albuterol and budesonide) inhalation aerosol for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of asthma attacks in patients with asthma 18 years of age and older. Airsupra is a combination of albuterol (a beta-2 adrenergic agonist) and budesonide (a corticosteroid). It is the first combination of an inhaled corticosteroid (ICS) and a short-acting beta-agonist to be approved in the U.S. Additionally, Airsupra is the first product containing an ICS to be approved in the U.S. as a reliever treatment (rather than as a controller) for asthma. The treatment works to relax the muscles and reduce inflammation in the lung airways to reduce the risk of severe asthma attacks. Airsupra is given as two oral inhalations of a combination of albuterol 90 mcg and budesonide 80 mcg per inhalation (total dose albuterol 180 mcg and budesonide 160 mcg) as needed for asthma symptoms. Disease or Condition Asthma is a long-term condition that causes the airways to become inflamed and narrow. Symptoms of an asthma attack include coughing, periods of wheezing, chest tightness, and shortness of breath. More than 24 million people in the U.S. have asthma. Asthma symptoms can vary from person to person and severity of symptoms can change over time. Effectiveness The efficacy of Airsupra to reduce the risk of severe asthma attacks was evaluated in patients with moderate to severe asthma in MANDALA (NCT03769090) , a randomized, double-blind, multicenter study. Patients were randomized to Airsupra 180 mcg/ 160 mcg or albuterol 180 mcg and instructed to take as needed for asthma symptoms. MANDALA was a variable length exacerbation study during which patients received treatment for at least 24 weeks. The primary efficacy endpoint was the time to first severe asthma attack (defined as worsening or onset of asthma symptoms that required systemic corticosteroids for at least three days or an emergency room visit that led to the use of systemic corticosteroids for at least three days or a hospitalization for at least 24 hours due to asthma). In adult patients, treatment with Airsupra, compared with albuterol, demonstrated a 28% reduction in the risk of a severe asthma attack as assessed by the time to first severe asthma attack. Safety Information The most common side effects of Airsupra are headache, oral candidiasis, cough, and difficulty speaking. Patients with hypersensitivity to albuterol, budesonide, or to any of …"
+  }
  },
  {
   "id": "5f2dd041d43c",
@@ -1698,7 +2253,46 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "5f2dd041d43c",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã phê duyệt Lamzede (velmanase alfa) làm liệu pháp thay thế enzyme đầu tiên tại Mỹ để điều trị các biểu hiện ngoài hệ thần kinh trung ương của bệnh alpha-mannosidosis. Bệnh là một rối loạn dự trữ lysosome di truyền hiếm gặp do thiếu hụt enzyme alpha-mannosidase, gây ảnh hưởng đến khoảng 1 trong số 500.000 người trên toàn thế giới. Thuốc đã nhận được chỉ định thuốc mồ côi (orphan drug designation) cho chỉ định này trước khi được phê duyệt chính thức.",
+   "background_en": "The FDA has approved Lamzede (velmanase alfa) as the first enzyme replacement therapy in the U.S. for the treatment of non-central nervous system manifestations of alpha-mannosidosis. The disease is a rare inherited lysosomal storage disorder caused by a deficiency of the alpha-mannosidase enzyme, affecting about 1 in every 500,000 people worldwide. The product previously received orphan drug designation for this indication prior to formal approval.",
+   "details_vi": [
+    "FDA đã phê duyệt Lamzede (velmanase alfa) là liệu pháp thay thế enzyme đầu tiên tại Mỹ cho các biểu hiện ngoài hệ thần kinh trung ương của bệnh alpha-mannosidosis.",
+    "Bệnh alpha-mannosidosis là một rối loạn di truyền hiếm gặp do thay đổi di truyền trong gene MAN2B1, dẫn đến việc thiếu hụt hoặc tạo ra enzyme alpha-D-mannosidase bất hoạt.",
+    "Các triệu chứng của bệnh bao gồm khuyết tật trí tuệ từ nhẹ đến trung bình, mất thính lực, hệ miễn dịch suy yếu, các đặc điểm khuôn mặt đặc trưng, bất thường về xương và yếu cơ.",
+    "Liều khuyến cáo của Lamzede là truyền tĩnh mạch 1 mg/kg một lần mỗi tuần.",
+    "Hiệu quả của thuốc được đánh giá trong một nghiên cứu pha 3 đa trung tâm, ngẫu nhiên, mù đôi, có đối chứng với giả dược trên 25 bệnh nhân (gồm 13 người lớn và 12 trẻ em) trong 52 tuần.",
+    "Các tiêu chí đánh giá lâm sàng ở tháng thứ 12 bao gồm bài kiểm tra leo cầu thang 3 phút, bài kiểm tra đi bộ 6 phút và dung tích sống gắng sức, kết quả đều ưu thế hơn ở nhóm dùng Lamzede và được hỗ trợ bởi sự giảm nồng độ oligosaccharide trong huyết thanh.",
+    "Phản ứng bất lợi phổ biến nhất là các phản ứng quá mẫn, bao gồm cả số phản vệ, một phản ứng dị ứng nghiêm trọng đe dọa tính mạng.",
+    "Nhân viên y tế cần chuẩn bị sẵn các biện pháp hỗ trợ y tế thích hợp, bao gồm thiết bị hồi sức, trong quá trình dùng thuốc và có thể cân nhắc quy trình giải mẫn cảm nếu xảy ra phản ứng quá mẫn nặng."
+   ],
+   "details_en": [
+    "The FDA approved Lamzede (velmanase alfa) as the first enzyme replacement therapy in the U.S. for non-central nervous system manifestations of alpha-mannosidosis.",
+    "Alpha-mannosidosis is a rare genetic disorder caused by genetic changes in the MAN2B1 gene, resulting in a lack of production or an inactive form of the alpha-D-mannosidase enzyme.",
+    "Symptoms of the disorder include mild to moderate intellectual disability, hearing loss, weakened immune system, distinctive facial features, skeletal abnormalities, and muscle weakness.",
+    "The recommended dose of Lamzede is 1 mg/kg given as an intravenous infusion once every week.",
+    "Effectiveness was evaluated in a phase 3 multicenter, randomized, double-blind, placebo-controlled study involving 25 patients (13 adults and 12 pediatric patients) over 52 weeks.",
+    "Clinical endpoints assessed at 12 months, including the 3-minute stair climbing test, 6-minute walking test, and forced vital capacity, all favored the Lamzede group and were supported by a reduction in serum oligosaccharide concentration.",
+    "The most common adverse reactions to Lamzede are hypersensitivity reactions, including anaphylaxis, a severe and potentially life-threatening allergic reaction.",
+    "Appropriate medical support measures, including resuscitation equipment, must be readily available during administration, and healthcare professionals may consider a desensitization procedure for patients with severe hypersensitivity reactions."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển dược phẩm sinh học, các nhà sản xuất liệu pháp enzyme thay thế, cùng với bệnh nhân mắc bệnh di truyền hiếm gặp alpha-mannosidosis ở cả người lớn và trẻ em.",
+   "affected_en": "Biopharmaceutical developers, manufacturers of enzyme replacement therapies, and adult and pediatric patients suffering from the rare genetic disease alpha-mannosidosis.",
+   "timeline": [],
+   "implications_vi": [
+    "Theo dõi tiến trình phê duyệt và dữ liệu lâm sàng của các liệu pháp thay thế enzyme cho bệnh mồ côi (orphan drug) khi tham chiếu hồ sơ tại Việt Nam.",
+    "Lưu ý các yêu cầu về an toàn, đặc biệt là quản lý phản ứng quá mẫn và số phản vệ đối với các sản phẩm sinh học mới.",
+    "Tham khảo cách tiếp cận đánh giá các tiêu chí lâm sàng trên quần thể bệnh nhân nhi và người lớn mắc bệnh di truyền hiếm gặp."
+   ],
+   "implications_en": [
+    "Monitor the approval progress and clinical data of enzyme replacement therapies for orphan diseases when referencing dossiers in Vietnam.",
+    "Take note of safety requirements, particularly the management of hypersensitivity reactions and anaphylaxis for new biological products.",
+    "Reference the approach for evaluating clinical endpoints in pediatric and adult patient populations with rare genetic diseases."
+   ],
+   "source_excerpt": "Action FDA has approved Lamzede (velmanase alfa) , the first enzyme replacement therapy approved in the U.S. for the treatment of the non-central nervous system manifestations of alpha-mannosidosis, a rare genetic condition characterized by the lack of the alpha-mannosidase enzyme in the body. Lamzede acts the same way as the alpha-mannosidase enzyme in the human body thus restoring normal cellular activity in patients. Patients receive Lamzede as a 10mg injection once every week. Disease or Condition Alpha-mannosidosis is a rare genetic lysosomal storage disorder. The symptoms of the disorder vary, but often include mild to moderate intellectual disability, hearing loss, weakened immune system, distinctive facial features (e.g., a large head, prominent forehead, and protruding jaw), skeletal abnormalities, and muscle weakness. Alpha-mannosidosis is caused by genetic changes in the MAN2B1 gene, which codes for the lysosomal alpha-mannosidase enzyme. Mutations of the MAN2B1 gene result in the lack of production of the alpha-D-mannosidase enzyme or the production of a defective, inactive form of the enzyme. Alpha-mannosidosis affects about 1 in every 500,000 people worldwide. Effectiveness Lamzede’s effectiveness was evaluated in adults and pediatric patients with alpha-mannosidosis in a phase 3 multicenter, randomized, double-blind, placebo-controlled, parallel group study. The trial evaluated Lamzede’s efficacy over 52 weeks at a dose of 1 mg/kg given weekly as an intravenous infusion. A total of 25 patients were enrolled (14 males, 11 females), including 13 adult patients (age range: ≥18 to 35 years; mean: 25 years) and 12 pediatric patients (age range: ≥6 to <18 years; mean: 11 years); all patients were White. Fifteen patients (8 adult and 7 pediatric) received Lamzede and 10 patients (5 adult and 5 pediatric) received placebo. The efficacy results for the clinical endpoints assessed at 12 months, 3-minute stair climbing test, 6-minute walking test, and forced vital capacity, all favored the Lamzede group and were supported by a reduction in serum oligosaccharide concentration. Safety Information The most common adverse reactions to Lamzede are hypersensitivity reactions including anaphylaxis, a severe, potentially life-threatening allergic reaction. Appropriate medical support measures, including resuscitation equipment, should be readily available during Lamzede administration. If a severe hypersensitivity reaction occurs, discontinue Lamzede …"
+  }
  },
  {
   "id": "84005da7c871",
@@ -1733,7 +2327,57 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "84005da7c871",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã phê duyệt thuốc tiêm Arcalyst (rilonacept) nhằm cung cấp phương pháp điều trị đầu tiên cho chứng viêm màng ngoài tim tái phát. Bệnh lý này đặc trưng bởi tình trạng viêm màng ngoài tim tái đi tái lại, gây đau ngực nghiêm trọng cho người bệnh.",
+   "background_en": "The FDA has approved Arcalyst (rilonacept) injection to provide the first treatment for recurrent pericarditis. This condition is characterized by remitting-relapsing inflammation of the pericardium, causing severe chest pain in patients.",
+   "details_vi": [
+    "FDA đã phê duyệt Arcalyst (rilonacept) dạng tiêm để điều trị viêm màng ngoài tim tái phát và giảm nguy cơ tái phát ở người lớn và trẻ em từ 12 tuổi trở lên.",
+    "Hiệu quả và độ an toàn của thuốc được đánh giá qua một nghiên cứu mù đôi, ngẫu nhiên trên 86 bệnh nhân có triệu chứng viêm màng ngoài tim tái phát.",
+    "Trong nghiên cứu, tất cả bệnh nhân nhận Arcalyst trong 12 tuần đầu, sau đó một nửa tiếp tục dùng Arcalyst liều 160 mg hàng tuần và nửa còn lại dùng giả dược.",
+    "Tiêu chí đánh giá hiệu quả chính là thời gian tính đến lần tái phát viêm màng ngoài tim đầu tiên.",
+    "Kết quả cho thấy có 23 bệnh nhân (74%) ở nhóm giả dược bị tái phát so với chỉ 2 bệnh nhân (7%) ở nhóm dùng Arcalyst, và cả 2 bệnh nhân này đều đã tạm ngừng điều trị.",
+    "Thuốc chống chỉ định cho bệnh nhân đang bị nhiễm trùng hoạt động hoặc mãn tính do nguy cơ nhiễm trùng nghiêm trọng, đe dọa tính mạng đã được báo cáo.",
+    "Bệnh nhân dùng Arcalyst cũng được khuyến cáo tránh tiêm vaccine sống.",
+    "Arcalyst đã nhận được chỉ định thuốc mồ côi (orphan drug designation) cho chỉ định này và do công ty Kiniksa Pharmaceuticals (UK) Ltd. nắm giữ phê duyệt.",
+    "Trước đó, Arcalyst đã được phê duyệt lần đầu vào năm 2008 cho các hội chứng định kỳ liên quan đến cryopyrin và duy trì thuyên giảm bệnh thiếu thụ thể Interleukin-1."
+   ],
+   "details_en": [
+    "The FDA approved Arcalyst (rilonacept) injection to treat recurrent pericarditis and reduce the risk of recurrence in adults and children 12 years and older.",
+    "The efficacy and safety of the drug were evaluated in a double-blind, randomized study enrolling 86 patients with symptomatic pericarditis recurrence.",
+    "In the study, all patients initially received Arcalyst for 12 weeks, after which one half continued to receive Arcalyst 160 mg weekly and the other half received a placebo.",
+    "The primary effectiveness endpoint was the time to first pericarditis recurrence.",
+    "Results showed that 23 patients (74%) in the placebo arm had a recurrence compared to only 2 patients (7%) on Arcalyst, both of whom had temporarily stopped treatment.",
+    "The drug is contraindicated in patients with active or chronic infections due to reports of serious, life-threatening infections.",
+    "Patients taking Arcalyst should also avoid live vaccines.",
+    "Arcalyst received orphan drug designation for this indication and the approval was granted to Kiniksa Pharmaceuticals (UK) Ltd.",
+    "Arcalyst was first approved in 2008 to treat Cryopyrin-Associated Periodic Syndromes and to maintain remission of Deficiency of Interleukin-1 Receptor Antagonist."
+   ],
+   "affected_vi": "Doanh nghiệp phát triển dược phẩm sinh học, các nhà sản xuất thuốc điều trị bệnh hiếm gặp, cùng với người lớn và trẻ em từ 12 tuổi trở lên mắc chứng viêm màng ngoài tim tái phát.",
+   "affected_en": "Biopharmaceutical developers, manufacturers of rare disease therapeutics, and adults and children 12 years and older suffering from recurrent pericarditis.",
+   "timeline": [
+    {
+     "date": "2008-01-01",
+     "event_vi": "Arcalyst được phê duyệt lần đầu tiên tại Mỹ cho các chỉ định liên quan.",
+     "event_en": "Arcalyst was first approved in the US for related indications."
+    },
+    {
+     "date": "2026-12-29",
+     "event_vi": "FDA phê duyệt Arcalyst cho chỉ định điều trị viêm màng ngoài tim tái phát.",
+     "event_en": "The FDA approved Arcalyst for the treatment of recurrent pericarditis."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi dữ liệu phê duyệt của FDA đối với các thuốc mồ côi và liệu pháp sinh học mới trong điều trị bệnh lý tim mạch hiếm gặp.",
+    "Lưu ý các cảnh báo an toàn nghiêm trọng liên quan đến nguy cơ nhiễm trùng và chống chỉ định vaccine sống khi đánh giá hồ sơ dược lý."
+   ],
+   "implications_en": [
+    "Monitor FDA approval data for orphan drugs and new biological therapies targeting rare cardiovascular conditions.",
+    "Note serious safety warnings regarding infection risks and live vaccine contraindications during pharmacological dossier reviews."
+   ],
+   "source_excerpt": "FDA has approved Arcalyst (rilonacept) injection to treat recurrent pericarditis and reduce the risk of recurrence in adults and children 12 years and older. Recurrent pericarditis is characterized by a remitting-relapsing inflammation (or symptoms that fluctuate in severity) of the pericardium, a thin tissue sac surrounding the heart. Pericarditis often causes chest pain, which can be sharp. This chest pain worsens when patients take a deep breath. The efficacy and safety of Arcalyst were evaluated in a double-blind, randomized study enrolling 86 patients with symptomatic pericarditis recurrence. Everyone first received Arcalyst for 12 weeks. After that point, one half of patients continued to receive Arcalyst 160 mg weekly and the other half received a placebo. The primary effectiveness endpoint was the time to first pericarditis recurrence. Results showed that 23 (74%) patients in the placebo arm had a recurrence compared to two (7%) patients on Arcalyst, both of whom had temporarily stopped treatment. Serious, life-threatening infections have been reported in patients taking Arcalyst. Patients with active or chronic infections should not take the drug. Patients should also avoid live vaccines while taking Arcalyst. Arcalyst received orphan drug designation for the treatment of recurrent pericarditis. FDA granted the approval of Arcalyst to Kiniksa Pharmaceuticals (UK) Ltd. Arcalyst was first approved in 2008 to treat Cryopyrin-Associated Periodic Syndromes, including Familial Cold Auto-inflammatory Syndrome, and Muckle-Wells Syndrome in patients 12 years and older, and to maintain remission of Deficiency of Interleukin-1 Receptor Antagonist in patients weighing 10 kg (22 lbs) or more."
+  }
  },
  {
   "id": "46caced1dbba",
@@ -1768,7 +2412,65 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "46caced1dbba",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phê duyệt chỉ định bổ sung cho thuốc Saxenda (liraglutide) trong việc kiểm soát cân nặng mạn tính. Quyết định này nhằm mở rộng đối tượng sử dụng cho bệnh nhân nhi từ 12 tuổi trở lên mắc bệnh béo phì. Trước đó, thuốc đã được phê duyệt cho người trưởng thành từ tháng 12 năm 2014.",
+   "background_en": "The U.S. Food and Drug Administration (FDA) has approved a supplemental indication for Saxenda (liraglutide) for chronic weight management. This decision expands the target patient population to include pediatric patients aged 12 and older with obesity. The drug was previously approved for adults in December 2014.",
+   "details_vi": [
+    "FDA đã phê duyệt chỉ định bổ sung cho Saxenda (liraglutide) để kiểm soát cân nặng mạn tính ở bệnh nhân nhi từ 12 tuổi trở lên bị béo phì và nặng hơn 60 kg.",
+    "Tiêu chuẩn béo phì được xác định theo các ngưỡng chỉ số khối cơ thể (BMI) cụ thể cho từng độ tuổi và giới tính tương đương với BMI từ 30 kg/m2 trở lên ở người trưởng thành.",
+    "Thuốc được sử dụng như một biện pháp hỗ trợ kết hợp với chế độ ăn ít calo và tăng cường thể lực.",
+    "Quyết định phê duyệt dựa trên nghiên cứu kéo dài 56 tuần, mù đôi, đối chứng với giả dược trên 251 bệnh nhân từ 12 đến 17 tuổi.",
+    "Kết quả chính cho thấy bệnh nhân điều trị bằng Saxenda giảm trung bình 0,23 điểm số độ lệch chuẩn BMI (BMI SDS), trong khi nhóm giả dược không giảm.",
+    "Bệnh nhân dùng Saxenda giảm trung bình 2,65% trọng lượng cơ thể, còn nhóm giả dược tăng trung bình 2,37%.",
+    "Saxenda chứa liraglutide và không được dùng chung với các sản phẩm chứa liraglutide khác hoặc các chất chủ vận thụ thể GLP-1 khác.",
+    "Thông tin kê đơn của Saxenda có cảnh báo đóng hộp (boxed warning) về nguy cơ u tế bào C tuyến giáp.",
+    "Các tác dụng phụ phổ biến nhất trong thử nghiệm lâm sàng nhi khoa bao gồm rối loạn tiêu hóa (buồn nôn, nôn, tiêu chảy), chóng mặt và sốt; ghi nhận 1 trường hợp tự tử trong nhóm điều trị.",
+    "Hạ đường huyết xảy ra ở 15% bệnh nhân dùng Saxenda so với 4% ở nhóm giả dược; phải ngừng điều trị nếu nghi ngờ viêm tụy.",
+    "Bệnh nhân cũng cần được theo dõi về bệnh túi mật cấp tính, tăng nhịp tim, suy thận và các phản ứng quá mẫn.",
+    "Phê duyệt bổ sung này được cấp cho công ty Novo Nordisk Inc."
+   ],
+   "details_en": [
+    "The FDA approved a supplemental indication for Saxenda (liraglutide) for chronic weight management among pediatric patients aged 12 and older who are obese and weigh more than 60 kg.",
+    "Obesity is defined by specific body mass index (BMI) cut-offs for age and sex corresponding to a BMI of 30 kg/m2 or higher for adults.",
+    "The drug is used as an adjunct to a reduced-calorie diet and greater physical activity.",
+    "Approval was based on a 56-week, double-blind, placebo-controlled study involving 251 patients aged 12 to 17.",
+    "The primary endpoint showed patients treated with Saxenda had an average 0.23 reduction in BMI standard deviation score (BMI SDS), whereas the placebo group showed no reduction.",
+    "Patients taking Saxenda lost an average of 2.65% of their body weight, while those receiving placebo gained an average of 2.37%.",
+    "Saxenda contains liraglutide and should not be co-administered with other liraglutide-containing products or any other GLP-1 receptor agonists.",
+    "Saxenda prescribing information includes a boxed warning regarding the risk of thyroid c-cell tumors.",
+    "The most common adverse reactions in the pediatric trial included gastrointestinal side effects, dizziness, and fever, with one reported suicide in the treatment group.",
+    "Hypoglycemia occurred in 15% of Saxenda-treated patients versus 4% for placebo; treatment must be discontinued if pancreatitis is suspected.",
+    "Patients must also be monitored for acute gallbladder disease, increased heart rate, kidney impairment, and hypersensitivity reactions.",
+    "This supplement approval was granted to Novo Nordisk Inc."
+   ],
+   "affected_vi": "Doanh nghiệp sản xuất Novo Nordisk Inc., bệnh nhân nhi từ 12 tuổi trở lên bị béo phì và các bác sĩ lâm sàng chuyên khoa nội tiết, nhi khoa.",
+   "affected_en": "The manufacturer Novo Nordisk Inc., pediatric patients aged 12 and older with obesity, and clinical practitioners in endocrinology and pediatrics.",
+   "timeline": [
+    {
+     "date": "2014-12",
+     "event_vi": "Saxenda được phê duyệt lần đầu cho kiểm soát cân nặng mạn tính ở người trưởng thành.",
+     "event_en": "Saxenda was initially approved for chronic weight management in adults."
+    },
+    {
+     "date": "2020-12-04",
+     "event_vi": "FDA phê duyệt chỉ định bổ sung cho bệnh nhân nhi từ 12 tuổi trở lên.",
+     "event_en": "FDA approved the supplemental indication for pediatric patients aged 12 and older."
+    }
+   ],
+   "implications_vi": [
+    "Cần lưu ý các yêu cầu về dữ liệu thử nghiệm lâm sàng trên đối tượng nhi khoa khi nộp hồ sơ mở rộng chỉ định cho thuốc điều trị béo phì và chuyển hóa.",
+    "Đặc biệt lưu ý các cảnh báo quan trọng về an toàn như cảnh báo đóng hộp (boxed warning) về u tế bào C tuyến giáp và theo dõi các vấn đề tâm thần kinh (trầm cảm, ý nghĩ tự tử).",
+    "Theo dõi sát các hướng dẫn điều trị và tham chiếu quyết định của FDA khi đánh giá hồ sơ tương tự tại Việt Nam."
+   ],
+   "implications_en": [
+    "Pay attention to pediatric clinical trial data requirements when submitting applications for label expansions in obesity and metabolic treatments.",
+    "Take careful note of critical safety warnings such as the boxed warning for thyroid c-cell tumors and the monitoring of neuropsychiatric events (depression, suicidal thoughts).",
+    "Closely monitor regulatory guidelines and reference FDA decisions when evaluating similar drug dossiers in Vietnam."
+   ],
+   "source_excerpt": "[12/4/2020] ​The U.S. Food and Drug Administration has approved a supplemental indication for Saxenda (liraglutide) for chronic weight management among pediatric patients aged 12 and older who are obese, as defined by specific body mass index (BMI) cut-offs for age and sex that correspond to a BMI 30 kg/m2 or higher for adults, and who weigh more than 60 kg (132 pounds). The U.S. Food and Drug Administration has approved Saxenda (liraglutide) for chronic weight management among patients aged 12 and older who are obese, as defined by specific body mass index (BMI) cut-offs for age and sex that correspond to a BMI 30 kg/m2 or higher for adults, and who weigh more than 60 kg (132 pounds). Saxenda is an adjunct (additional therapy) to a reduced-calorie diet and greater physical activity. Saxenda has been approved since December 2014 for chronic weight management in adults with a BMI of 30 kg/m2 or higher or a BMI of 27 kg/m2 or higher who have at least one weight-related condition. It is an adjunct to a reduced calorie diet and greater physical activity for adults as well. Obesity is a health concern among adolescents, with 20 percent of individuals aged 12-19 years considered obese, according to the Centers for Disease Control and Prevention. Obesity may increase the risk of many diseases, such as diabetes, heart disease and certain cancers. Obesity in childhood can also lead to self-esteem problems and depression. Many obese children are likely to become obese adults. Saxenda was evaluated in a 56-week, double-blind, placebo-controlled study among 251 patients aged 12 to 17 with a BMI that corresponded to 30 kg/m2 or greater for adults and at the 95th percentile or greater for their age and sex. After a 12-week period of counseling about a reduced-calorie diet and increased physical activity, patients were randomly assigned to receive Saxenda once a day or a placebo once a day. The primary endpoint was the change in BMI standard deviation score (BMI SDS), a standard measurement of how much the BMI of a growing person compares to the average BMI for his or her age and sex; BMI SDS can be useful in pediatric obesity studies because a growing person’s BMI SDS tends to stay the same over time whereas a person’s weight increases during childhood. After 56 weeks, patients treated with Saxenda had an average 0.23 reduction in their BMI SDS from the beginning of the study whereas patients taking the placebo had, on average, no reduction in their BMI SDS. In …"
+  }
  },
  {
   "id": "7303a647c5b3",
@@ -1823,7 +2525,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5095,7 +5797,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5129,7 +5831,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5167,6 +5869,40 @@
   "deep_tried": 1,
   "cluster_id": "5bda3112eb51",
   "is_primary": false
+ },
+ {
+  "id": "6cd0d52e91fe",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2027-01-01T00:50:46+00:00",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFBYVHVDWXZvbUdLNTF6bTR6T1ppUGFUMHFoVTBYUldwZEFQZ0lxVTd6VjJ0TUprVU9DZW9RVDVPek92ZzBLY1p5Sy15QzdJZ3RpSG9uNlJ2VS13ZWtRS0Y5TXpqUlQ5TXhYZENYU1laeUFNai1NUXNQblhRek83WTFvS3hVWW1YdGtOSEh4RGpGeGxhLWd4bWFPZmNGaWVMYWhmak1B?oc=5",
+  "title": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+  "published": "2026-12-26",
+  "excerpt": "Nguồn: https://suckhoedoisong.vn",
+  "date_checked": true,
+  "category": "Cảnh báo an toàn/Thu hồi",
+  "status": "Không áp dụng",
+  "importance": 2,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Thu hồi toàn quốc lô thuốc Meyer Vita BP của Meyer - BPC",
+  "title_en": "Nationwide Recall of Meyer Vita BP Batch by Meyer - BPC",
+  "summary_vi": "Thông báo thu hồi trên phạm vi toàn quốc đối với lô thuốc Meyer Vita BP do công ty Meyer - BPC sản xuất. Quyết định áp dụng cho các cơ sở kinh doanh, sử dụng thuốc và đơn vị sản xuất liên quan.",
+  "summary_en": "Announcement of a nationwide recall for a batch of Meyer Vita BP manufactured by Meyer - BPC. The recall applies to relevant pharmaceutical distributors, healthcare facilities, and the manufacturer.",
+  "key_points_vi": [
+   "Thu hồi trên toàn quốc lô thuốc Meyer Vita BP",
+   "Cơ sở sản xuất: Meyer - BPC"
+  ],
+  "key_points_en": [
+   "Nationwide recall of a batch of Meyer Vita BP",
+   "Manufacturer: Meyer - BPC"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "6cd0d52e91fe",
+  "is_primary": true
  },
  {
   "id": "a92fcd1c512f",
@@ -5267,7 +6003,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5335,8 +6071,8 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 2,
-  "cluster_id": "f5a76aee061a",
-  "is_primary": true
+  "cluster_id": "6cd0d52e91fe",
+  "is_primary": false
  },
  {
   "id": "ae606d62ed05",
@@ -5401,7 +6137,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5571,7 +6307,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5604,7 +6340,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "5bda3112eb51",
   "is_primary": true
  },
@@ -5639,7 +6375,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5707,7 +6443,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5739,7 +6475,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5771,7 +6507,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5803,7 +6539,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5905,7 +6641,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -5939,7 +6675,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6007,7 +6743,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6041,7 +6777,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6075,7 +6811,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6143,7 +6879,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6177,7 +6913,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6210,7 +6946,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "d1ea67ccd502",
   "is_primary": true
  },
@@ -6245,7 +6981,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6343,7 +7079,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6485,7 +7221,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6627,7 +7363,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6767,7 +7503,7 @@
   "deadline": "",
   "relevant": true,
   "deep_tried": 1,
-  "cluster_id": "f5a76aee061a",
+  "cluster_id": "6cd0d52e91fe",
   "is_primary": false
  },
  {
@@ -6904,7 +7640,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "326daf1c26a3",
   "is_primary": true
  },
@@ -17455,7 +18191,58 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "5f9a2d667d9e",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA cung cấp thông tin cập nhật về việc thực hiện GDUFA III nhằm đảm bảo khả năng tiếp cận thuốc generic an toàn, hiệu quả và chất lượng cao. Chương trình này dựa trên nguồn thu phí người dùng để duy trì các hoạt động quản lý và đánh giá của FDA đối với ngành dược phẩm generic.",
+   "background_en": "The FDA provides updates on the implementation of GDUFA III to ensure public access to safe, effective, and high-quality generic drugs. This program relies on user fees to sustain FDA's regulatory and review activities for the generic drug industry.",
+   "details_vi": [
+    "GDUFA được tái phê duyệt vào ngày 30/9/2022 (GDUFA III) với các điều khoản có hiệu lực từ ngày 1/10/2022 đến ngày 30/9/2027.",
+    "Các trang web liên quan và thư cam kết GDUFA III cung cấp thông tin chi tiết về các hoạt động triển khai, tính minh bạch về tiến độ và hiệu suất của chương trình thuốc generic của FDA.",
+    "Nội dung cung cấp bao gồm các bài thuyết trình được ghi hình, tài liệu chính sách và tài nguyên làm nổi bật những thay đổi, cải tiến của GDUFA III dành cho các nhà nộp hồ sơ ANDA hiện tại và tương lai.",
+    "Chương trình bao gồm nhiều lĩnh vực như Chương trình tiền ANDA (Pre-ANDA Program), Chương trình đánh giá ANDA (ANDA Assessment Program), Thư tín có kiểm soát (Controlled Correspondence), Đánh giá Hồ sơ thuốc gốc (DMF Assessments), Thay đổi đối với cơ sở sản xuất, và Chương trình quản lý nguồn lực phí người dùng.",
+    "Các báo cáo hoạt động hàng tháng, hàng quý và báo cáo hoạt động chương trình thuốc generic cho các năm tài chính từ FY 2023 đến FY 2026 cũng được đăng tải.",
+    "Các nhà nộp hồ sơ ANDA hiện tại và tương lai có thắc mắc có thể liên hệ qua email genericdrugs@fda.hhs.gov, trong khi các bên khác liên hệ qua druginfo@fda.hhs.gov."
+   ],
+   "details_en": [
+    "GDUFA was reauthorized on September 30, 2022 (GDUFA III), with provisions effective from October 1, 2022, through September 30, 2027.",
+    "Related webpages and the GDUFA III commitment letter feature information about implementation activities, transparency on progress, and the performance of FDA's generic drugs program.",
+    "Available resources include recorded presentations, policy documents, and materials highlighting program changes and enhancements under GDUFA III for current and prospective ANDA applicants.",
+    "The program covers multiple areas including the Pre-ANDA Program, ANDA Assessment Program, Controlled Correspondence, Drug Master File (DMF) Assessments, Changes for Facilities, and the User Fee Resource Management Program.",
+    "Monthly and quarterly activities reports, along with Generic Drugs Program activities reports for fiscal years 2023 through 2026, are provided.",
+    "Current and prospective ANDA applicants with questions can contact genericdrugs@fda.hhs.gov, while all other inquiries should be directed to druginfo@fda.hhs.gov."
+   ],
+   "affected_vi": "Các nhà nộp hồ sơ ANDA hiện tại và tương lai, các nhà phát triển và quản lý thuốc generic, cùng các cơ sở sản xuất liên quan.",
+   "affected_en": "Current and prospective ANDA applicants, generic drug developers and regulators, and related manufacturing facilities.",
+   "timeline": [
+    {
+     "date": "2022-09-30",
+     "event_vi": "GDUFA III chính thức được tái phê duyệt.",
+     "event_en": "GDUFA III was officially reauthorized."
+    },
+    {
+     "date": "2022-10-01",
+     "event_vi": "Các điều khoản của GDUFA III bắt đầu có hiệu lực.",
+     "event_en": "Provisions of GDUFA III came into effect."
+    },
+    {
+     "date": "2027-09-30",
+     "event_vi": "Thời hạn hiệu lực của các điều khoản GDUFA III kết thúc.",
+     "event_en": "Effective period for GDUFA III provisions concludes."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp nộp hồ sơ ANDA cần theo dõi sát các tài liệu chính sách, hướng dẫn và báo cáo hoạt động mới nhất dưới GDUFA III để tuân thủ yêu cầu đánh giá.",
+    "Tận dụng các chương trình như Pre-ANDA hoặc Controlled Correspondence để tối ưu hóa quá trình phát triển và nộp hồ sơ thuốc generic sang thị trường Mỹ.",
+    "Theo dõi các mốc thời gian thực hiện đến hết tháng 9/2027 để chuẩn bị cho các bước chuyển tiếp hoặc đàm phán tái phê duyệt tiếp theo của FDA."
+   ],
+   "implications_en": [
+    "ANDA applicants should closely monitor the latest policy documents, guidances, and activity reports under GDUFA III to comply with assessment requirements.",
+    "Utilize programs such as Pre-ANDA or Controlled Correspondence to optimize the development and submission process for generic drugs to the US market.",
+    "Track implementation timelines through September 2027 to prepare for subsequent transition steps or FDA reauthorization negotiations."
+   ],
+   "source_excerpt": "Generic drug user fees make it possible for FDA and industry to continue to ensure that the American public has access to safe, effective and high-quality generic drugs. The implementation of the Generic Drug User Fee Amendments (GDUFA) encompasses a wide range of activities that fall within the scope of regulating the generic drug industry. GDUFA was reauthorized on September 30, 2022 (GDUFA III), with provisions that are in effect from October 1, 2022, through September 30, 2027. The webpages listed below, along with the GDUFA III commitment letter, feature information about GDUFA III implementation activities and provide transparency on the progress and performance of FDA’s generic drugs program. These pages include recorded presentations, policy documents and other resources that highlight program changes, enhancements and new information in GDUFA III for current and prospective abbreviated new drug application (ANDA) applicants and others interested in generic drug development and regulation. These pages will be updated as more information becomes available throughout the implementation of GDUFA III. Pre-ANDA Program ANDA Assessment Program Controlled Correspondence Drug Master File (DMF) Assessments Changes for Facilities User Fee Resource Management Program Monthly and Quarterly Activities Report Generic Drugs Program FY 2026 Activities Report Generic Drugs Program FY 2025 Activities Report Generic Drugs Program FY 2024 Activities Report Generic Drugs Program FY 2023 Activities Report Questions about GDUFA III? Current and prospective ANDA applicants should contact genericdrugs@fda.hhs.gov . All others with inquiries should contact druginfo@fda.hhs.gov . Related Resources Generic Drug User Fee Amendments GDUFA Guidances and MAPPs ANDA Forms and Submission Requirements Pre-ANDA Program for Complex Generic Products GDUFA II Videos and Resources Reauthorization Information GDUFA III Commitment Letter GDUFA III Initial Public Meeting GDUFA III Reauthorization Negotiation Sessions GDUFA III Stakeholder Meeting GDUFA III Reauthorization Public Meeting"
+  }
  },
  {
   "id": "8486be96c019",
@@ -17598,7 +18385,8 @@
   "key_points_vi": [],
   "key_points_en": [],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1
  },
  {
   "id": "488a28d90c93",
@@ -17666,7 +18454,41 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1
+  "deep_tried": 2,
+  "deep": {
+   "background_vi": "Bản tin tổng hợp từ RAPS Regulatory Focus ghi nhận báo cáo mới từ GAO về ngành sản xuất thuốc generic tại Mỹ. Báo cáo nhấn mạnh nhu cầu cải thiện dự báo nhu cầu tương lai và thiết lập quy định rõ ràng hơn từ FDA cho công nghệ sản xuất tiên tiến.",
+   "background_en": "The summary report from RAPS Regulatory Focus highlights a new GAO report on the generic drug manufacturing industry in the US. The report emphasizes the need for improved demand forecasting and clearer FDA regulations for advanced manufacturing technology.",
+   "details_vi": [
+    "Cơ quan Giải trình Chính phủ Mỹ (GAO) đã công bố một báo cáo mới vào ngày thứ Sáu nhằm thúc đẩy sản xuất thuốc generic trong nước tại Mỹ.",
+    "Báo cáo chỉ ra sự cần thiết phải cải thiện dự báo nhu cầu tương lai để hỗ trợ các nhà sản xuất thuốc generic.",
+    "GAO khuyến nghị FDA thiết lập các quy định rõ ràng hơn quản lý công nghệ sản xuất tiên tiến.",
+    "Báo cáo cũng đề xuất cần có các nỗ lực nhằm giảm chi phí liên quan đến việc triển khai các phương pháp sản xuất tiên tiến."
+   ],
+   "details_en": [
+    "The US Government Accountability Office (GAO) released a new report on Friday aimed at boosting domestic generic drug manufacturing in the US.",
+    "The report highlights the need for improved forecasting of future demand to support generic pharmaceutical manufacturers.",
+    "The GAO recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology.",
+    "The report also suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods."
+   ],
+   "affected_vi": "Các nhà sản xuất thuốc generic tại Mỹ và cơ quan quản lý FDA.",
+   "affected_en": "Generic drug manufacturers in the US and the regulatory agency FDA.",
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "event_vi": "GAO công bố báo cáo mới về sản xuất thuốc generic tại Mỹ.",
+     "event_en": "GAO released a new report on generic drug manufacturing in the US."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi các động thái tiếp theo của FDA trong việc xây dựng khung pháp lý cho công nghệ sản xuất tiên tiến.",
+    "Xem xét các xu hướng dự báo nhu cầu thị trường đối với thuốc generic khi xuất khẩu hoặc hợp tác với thị trường Mỹ."
+   ],
+   "implications_en": [
+    "Monitor subsequent FDA actions regarding the establishment of regulatory frameworks for advanced manufacturing technology.",
+    "Review market demand forecasting trends for generic drugs when exporting or cooperating with the US market."
+   ],
+   "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+  }
  },
  {
   "id": "ab18c7bd6bad",
@@ -18037,7 +18859,83 @@
    "Focuses on three areas: streamlining complex generic standards, closing loopholes preventing delays by brand-name companies, and improving the generic approval process."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Kế hoạch Hành động Cạnh tranh Thuốc (DCAP) được FDA công bố từ năm 2017 nhằm thúc đẩy sự cạnh tranh mạnh mẽ và kịp thời trên thị trường đối với thuốc generic, đồng thời nâng cao hiệu quả và tính minh bạch trong quy trình đánh giá. Chương trình này gắn kết chặt chẽ với các cam kết tái cấp phép của đạo luật GDUFA III nhằm tối ưu hóa từng chu kỳ đánh giá và giảm thiểu rào cản phát triển thuốc. Gần đây, FDA đã liên tục cập nhật hàng loạt hướng dẫn kỹ thuật, sửa đổi quy trình và chính sách ưu tiên nhằm hỗ trợ các nhà phát triển thuốc generic.",
+   "background_en": "FDA announced the Drug Competition Action Plan (DCAP) in 2017 to encourage robust, timely market competition for generic drugs and bring greater efficiency and transparency to the review process. This initiative aligns with the most recent reauthorization of the Generic Drug User Fee Amendments (GDUFA III) to optimize assessment cycles and reduce development barriers. Recently, FDA has continuously updated technical guidances, process revisions, and prioritization policies to support generic drug developers.",
+   "details_vi": [
+    "Vào ngày 15/12/2026, FDA đã ban hành dự thảo hướng dẫn dành cho ngành công nghiệp mang tên 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements' bàn về các yếu tố độ ổn định đối với dược chất, thành phẩm và nhãn liên quan.",
+    "Vào ngày 08/12/2026, FDA đã sửa đổi Sổ tay Chính sách và Thủ tục (MAPP) mang tiêu đề 'Prioritization of the Review of Original ANDAs, Amendments, and Supplements', bổ sung yếu tố ưu tiên thẩm định cho các sản phẩm sản xuất nội địa tại Mỹ sử dụng dược chất và thử nghiệm tương đương sinh học thực hiện trong nước.",
+    "Vào tháng 08/2026, FDA công bố dự thảo hướng dẫn 'Determining Whether to Submit an ANDA or 505(b)(2) Application' giúp phân định rõ ràng các tiêu chí lựa chọn đường nộp hồ sơ theo mục 505(j) hoặc 505(b)(2).",
+    "Trong giai đoạn giữa năm 2026, FDA ban hành nhiều tài liệu quan trọng bao gồm hướng dẫn về hệ thống truyền qua da và tại chỗ (TDS), corticosteroid da liễu dùng ngoài về tương đương sinh học in vivo, và các câu hỏi thường gặp về biểu mẫu 3542a/3542 đối với thông tin bằng sáng chế.",
+    "Các chính sách và hướng dẫn khác được ban hành từ năm 2024 đến 2025 cũng tập trung vào việc thiết lập tiêu chuẩn thử nghiệm tương đương sinh học, đặc tính hóa lý và cấu trúc (Q3) của thuốc bôi ngoài da, yêu cầu miễn trừ pH cho thuốc tiêm/nhỏ mắt/nhỏ tai, và các cải tiến chương trình GDUFA III liên quan đến Hồ sơ Tổng quan Thuốc (DMF)."
+   ],
+   "details_en": [
+    "On December 15, 2026, FDA published the draft guidance for industry titled 'Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements' discussing stability considerations for drug substances and products.",
+    "On December 8, 2026, FDA published a revised Manual of Policies and Procedures (MAPP) titled 'Prioritization of the Review of Original ANDAs, Amendments, and Supplements', adding a prioritization factor for products manufactured in the U.S. using domestic APIs and U.S.-based bioequivalence testing.",
+    "In August 2026, FDA published the draft guidance 'Determining Whether to Submit an ANDA or 505(b)(2) Application' to help applicants determine the appropriate abbreviated approval pathway under section 505(j) or 505(b)(2).",
+    "In mid-2026, FDA issued multiple key documents including guidances on transdermal and topical delivery systems (TDS), in vivo bioequivalence for topical dermatologic corticosteroids, and Q&A on Forms 3542a and 3542 for patent information.",
+    "Additional guidances and policies published between 2024 and 2025 focused on establishing bioequivalence standards, physicochemical and structural (Q3) characterization of topical drugs, waiver considerations for pH adjusters in parenteral/ophthalmic/otic drugs, and GDUFA III enhancements related to Drug Master Files (DMFs)."
+   ],
+   "affected_vi": "Đối tượng chịu tác động trực tiếp là các nhà phát triển và nộp hồ sơ thuốc generic (ANDA), các nhà nắm giữ hồ sơ thuốc mới (NDA), cùng các doanh nghiệp tham gia nghiên cứu phát triển và sản xuất dược phẩm hướng tới thị trường Mỹ.",
+   "affected_en": "The updates directly affect generic drug applicants (ANDAs), new drug application (NDA) holders, and pharmaceutical companies engaging in research, development, and manufacturing targeting the U.S. market.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "event_vi": "Ban hành dự thảo hướng dẫn về cân nhắc độ ổn định cho dược chất, thành phẩm và nhãn.",
+     "event_en": "Published draft guidance on stability considerations for drug substances, drug products, and associated labeling statements."
+    },
+    {
+     "date": "2026-12-08",
+     "event_vi": "Sửa đổi MAPP về ưu tiên thẩm định ANDA gốc, sửa đổi và bổ sung.",
+     "event_en": "Published revised MAPP on the prioritization of the review of original ANDAs, amendments, and supplements."
+    },
+    {
+     "date": "2026-08",
+     "event_vi": "Công bố dự thảo hướng dẫn lựa chọn giữa nộp ANDA hay đơn 505(b)(2), cùng hướng dẫn về hệ thống TDS.",
+     "event_en": "Published draft guidance on determining whether to submit an ANDA or 505(b)(2) application, and TDS guidances."
+    },
+    {
+     "date": "2026-07",
+     "event_vi": "Ban hành hướng dẫn về tương đương sinh học in vivo cho thuốc corticosteroid da liễu dùng ngoài.",
+     "event_en": "Published guidance on topical dermatologic corticosteroids in vivo bioequivalence."
+    },
+    {
+     "date": "2026-05",
+     "event_vi": "Ban hành các hướng dẫn chính thức về nghiên cứu tương đương sinh học với tiêu chí dược động học và cách tiếp cận thống kê.",
+     "event_en": "Published final guidances on bioequivalence studies with pharmacokinetic endpoints and statistical approaches."
+    },
+    {
+     "date": "2026-03",
+     "event_vi": "Ban hành hướng dẫn hoàn thiện về đặc tính hóa lý và cấu trúc (Q3) cho thuốc bôi ngoài da, và dự thảo hướng dẫn về độc quyền điều tra lâm sàng mới (3 năm).",
+     "event_en": "Published final guidance on physicochemical and structural (Q3) characterization of topical drugs, and draft guidance on 3-year new clinical investigation exclusivity."
+    },
+    {
+     "date": "2025-11",
+     "event_vi": "Ban hành hướng dẫn về yêu cầu miễn trừ pH cho thuốc dùng đường tiêm, nhỏ mắt hoặc nhỏ tai.",
+     "event_en": "Published guidance on waiver requests for pH adjusters in generic drug products intended for parenteral, ophthalmic, or otic use."
+    },
+    {
+     "date": "2024-10",
+     "event_vi": "Sửa đổi hàng loạt PSG cho thuốc uống giải phóng tức thời và ban hành hướng dẫn về đánh giá sớm DMF theo GDUFA.",
+     "event_en": "Revised numerous PSGs for immediate-release oral drugs and published guidance on the early assessment of DMFs under GDUFA."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát các dự thảo hướng dẫn mới của FDA về độ ổn định và cách lựa chọn đường nộp hồ sơ (ANDA hoặc 505(b)(2)) để áp dụng khi chuẩn bị hồ sơ kỹ thuật.",
+    "Lưu ý các thay đổi về tiêu chí ưu tiên thẩm định của FDA (MAPP) nếu doanh nghiệp có kế hoạch triển khai sản xuất dược chất hoặc thử nghiệm tương đương sinh học tại Mỹ.",
+    "Cập nhật các yêu cầu chi tiết về đặc tính Q3 và nghiên cứu tương đương sinh học đối với các dòng sản phẩm phức tạp như thuốc bôi ngoài da, thuốc nhỏ mắt hoặc thuốc tiêm.",
+    "Tận dụng các cơ chế hướng dẫn của GDUFA III như họp Product-Specific Guidance (PSG) hoặc đánh giá sớm DMF để tối ưu hóa thời gian phát triển sản phẩm."
+   ],
+   "implications_en": [
+    "Closely monitor FDA's new draft guidances on stability and application pathways (ANDA vs. 505(b)(2)) when preparing technical documentation.",
+    "Take note of FDA's updated review prioritization criteria (MAPP) if the company plans to establish API manufacturing or bioequivalence testing in the U.S.",
+    "Update detailed requirements on Q3 characterization and bioequivalence studies for complex dosage forms such as topical, ophthalmic, or parenteral products.",
+    "Leverage GDUFA III mechanisms such as Product-Specific Guidance (PSG) meetings and early DMF assessments to optimize product development timelines."
+   ],
+   "source_excerpt": "What is DCAP? In 2017, FDA announced the Drug Competition Action Plan (DCAP) to further encourage robust, timely market competition for generic drugs and help bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program. Through DCAP, FDA is helping remove barriers to generic drug development and market entry, and spur competition that improves consumers’ access to the medicines they need. DCAP also aligns with most recent reauthorization of the Generic Drug User Fee Amendments (GDUFA III), which includes new enhancements designed to maximize the efficiency and utility of each assessment cycle, with the intent of reducing the number of review cycles for generic drug applications and facilitating timely access to quality, affordable, safe and effective generic medicines. Bringing more drug competition to the market is a top priority of the Administration, Department of Health and Human Services (HHS), and FDA. DCAP Priorities The Agency has focused its efforts under DCAP in three key areas: Streamlining standards for complex generic drugs Complex generic products are typically harder to develop, which means that many complex products face less competition than other products, and therefore, can be more expensive and less accessible to the patients who need them. The initiatives below aim to ensure that FDA’s regulatory requirements for complex generic drugs are streamlined, predictable, and science-based, to help reduce the time, uncertainty, and cost of drug development. Closing loopholes to prevent delays by brand-name companies FDA aims to reduce the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984. Such practices upset the careful balance that Congress sought between product innovation and access, and can make the development and approval process unpredictable and potentially more costly for generic manufacturers. By preventing these delays, FDA can improve access to generic drugs. Improving the generic drug approval process By clarifying FDA’s regulatory expectations for new entrants and experienced drug developers alike, FDA is supporting prospective generic drug developers and improving the overall quality of ANDAs submitted to the Agency for approval. At the same time, FDA continues to implement new initiatives to enhance its own review …"
+  }
  },
  {
   "id": "2056734755ce",
@@ -31273,7 +32171,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "748f6bc71057",
   "is_primary": true
  },
