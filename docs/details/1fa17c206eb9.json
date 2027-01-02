@@ -1,0 +1,44 @@
+{
+ "background_vi": "Văn bản này được Tổ chức Y tế Thế giới (WHO) ban hành nhằm làm rõ định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA) trong bối cảnh cải tổ tại ICH (trước đây là Hội nghị Quốc tế về Hài hòa hóa, nay là Hội đồng Quốc tế về Hài hòa hóa). Sự thay đổi này nhằm áp dụng cho Hướng dẫn của WHO về nộp hồ sơ tiền thẩm định thuốc thành phẩm đã được các SRA phê chuẩn (Technical Report Series, Số 986, 2014, Phụ lục 5).",
+ "background_en": "This document was issued by the World Health Organization (WHO) to clarify the definition of a stringent regulatory authority (SRA) in light of reforms at the ICH (formerly the International Conference on Harmonisation, now the International Council for Harmonisation). This rephrased definition applies to the WHO Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities (Technical Report Series, No. 986, 2014, Annex 5).",
+ "details_vi": [
+  "Định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA) đã được WHO diễn giải và viết lại dựa trên tư cách tham gia ICH trước thời điểm ngày 23/10/2015.",
+  "Nhóm thứ nhất bao gồm cơ quan là thành viên của ICH trước ngày 23/10/2015, cụ thể là: Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA), Ủy ban Châu Âu (European Commission), và Bộ Y tế, Lao động và Phúc lợi Nhật Bản cùng với Cơ quan Dược phẩm và Thiết bị Y tế Nhật Bản (PMDA).",
+  "Nhóm thứ hai bao gồm cơ quan là quan sát viên của ICH trước ngày 23/10/2015, cụ thể là: Hiệp hội Mậu dịch Tự do Châu Âu đại diện bởi Swissmedic và Bộ Y tế Canada (Health Canada).",
+  "Nhóm thứ ba bao gồm cơ quan quản lý liên kết với một thành viên ICH thông qua thỏa thuận công nhận lẫn nhau córàng buộc pháp lý trước ngày 23/10/2015, cụ thể là: Úc, Iceland, Liechtenstein và Na Uy."
+ ],
+ "details_en": [
+  "The definition of an SRA has been rephrased by WHO based on ICH membership status prior to October 23, 2015.",
+  "The first group includes regulatory authorities that were members of ICH prior to October 23, 2015, namely: the US Food and Drug Administration (FDA), the European Commission, and the Ministry of Health, Labour and Welfare of Japan along with the Pharmaceuticals and Medical Devices Agency (PMDA).",
+  "The second group includes regulatory authorities that were ICH observers prior to October 23, 2015, namely: the European Free Trade Association, as represented by Swissmedic, and Health Canada.",
+  "The third group includes regulatory authorities associated with an ICH member through a legally-binding mutual recognition agreement prior to October 23, 2015, namely: Australia, Iceland, Liechtenstein, and Norway."
+ ],
+ "affected_vi": "Các nhà sản xuất dược phẩm tham gia chương trình tiền thẩm định thuốc của WHO (prequalification of finished pharmaceutical products) và các cơ quan quản lý liên quan.",
+ "affected_en": "Pharmaceutical manufacturers participating in the WHO prequalification of finished pharmaceutical products program and relevant regulatory authorities.",
+ "timeline": [
+  {
+   "date": "2015-10-23",
+   "event_vi": "Mốc thời gian giới hạn để xác định tư cách thành viên, quan sát viên hoặc liên kết của các cơ quan quản lý theo định nghĩa SRA mới của WHO.",
+   "event_en": "Cut-off date for determining the membership, observer, or association status of regulatory authorities under WHO's revised SRA definition."
+  },
+  {
+   "date": "2016-09-19",
+   "event_vi": "Ngày phát hành tài liệu hướng dẫn làm rõ về SRA của WHO.",
+   "event_en": "Date of issuance of the WHO guidance document on the clarification of SRA."
+  },
+  {
+   "date": "2017-02-15",
+   "event_vi": "Ngày tài liệu làm rõ SRA được đưa vào hệ thống tài liệu của WHO (theo thông tin tệp).",
+   "event_en": "Date associated with the SRA clarification document in WHO's documentation system (per file info)."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp đăng ký thuốc theo đường tiền thẩm định của WHO cần rà soát xem các cơ quan quản lý phê duyệt thuốc gốc/SRA có nằm trong danh sách định nghĩa cụ thể của WHO hay không.",
+  "Theo dõi sát các cập nhật tiếp theo của WHO liên quan đến danh sách SRA và quy trình nộp hồ sơ dựa trên phê duyệt của SRA."
+ ],
+ "implications_en": [
+  "Pharmaceutical companies applying through WHO prequalification pathways should review whether the reference regulatory authorities/SRAs fall within WHO's explicitly defined list.",
+  "Closely monitor future WHO updates regarding the SRA list and submission procedures based on SRA approvals."
+ ],
+ "source_excerpt": " Medicines Guidance Document 19 September 2016 Clarification with Respect to a Stringent Regulatory Organization as Applicable to the Stringent Regulatory Authority (SRA) Guideline 1 Clarification with Respect to a Stringent Regulatory Organization as Applicable to the Stringent Regulatory Authority (SRA) Guideline Reform at ICH (formerly the International Conference on Harmonisation) and the International Council for Harmonisation prompted WHO prequalification to reconsider the definition of a stringent regulatory authority (SRA) as applicable to WHO’s Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities (“SRA guideline”) (Technical Report Series, No. 986, 2014, Annex 5). The definition of an SRA is rephrased as follows. A regulatory authority that is: a) a member of ICH prior to 23 October 2015, namely: the US Food and Drug Administration, the European Commission and the Ministry of Health, Labour and Welfare of Japan also represented by the Pharmaceuticals and Medical Devices Agency; or b) an ICH observer prior to 23 October 2015, namely: the European Free Trade Association, as represented by Swissmedic and Health Canada; or c) a regulatory authority associated with an ICH member through a legally-binding, mutual recognition agreement prior to 23 October 2015, namely: Australia, Iceland, Liechtenstein and Norway."
+}

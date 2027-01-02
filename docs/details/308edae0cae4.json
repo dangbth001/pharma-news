@@ -1,0 +1,49 @@
+{
+ "background_vi": "Chương trình Tiêu chuẩn Dữ liệu của CDER (CDER Data Standards Program) được thành lập từ năm 2010 nhằm chuẩn hóa dữ liệu và hỗ trợ FDA đạt được các mục tiêu hiệu suất theo cam kết của Đạo luật Phí người dùng thuốc kê đơn (PDUFA). Do số lượng hồ sơ nộp lớn với định dạng đa dạng gây phức tạp cho công tác thẩm định, FDA đã ban hành các yêu cầu bắt buộc về tiêu chuẩn dữ liệu và nộp hồ sơ điện tử.",
+ "background_en": "The CDER Data Standards Program was established in 2010 to standardize data and help FDA meet its performance goals under the Prescription Drug User Fee Act (PDUFA) commitments. Due to the massive volume of submissions in varied formats complicating the review process, FDA has established mandatory requirements for data standards and electronic submissions.",
+ "details_vi": [
+  "CDER và CBER đã phát hành Kế hoạch Hành động Chung về Tiêu chuẩn Dữ liệu phiên bản 2.5 vào tháng 12 năm 2026, tiếp nối Báo cáo Đánh giá Thường niên năm 2025 công bố vào tháng 6 năm 2026.",
+  "Chương trình phối hợp với các tổ chức phát triển tiêu chuẩn (SDOs), ngành công nghiệp và các bên liên quan để xác định nhu cầu, ưu tiên và phát triển các tiêu chuẩn dữ liệu mới khi các thông số kỹ thuật hiện hành chưa đầy đủ.",
+  "Các điểm nổi bật của chương trình bao gồm việc công bố Hướng dẫn dành cho ngành về Cung cấp Hồ sơ Quy định dưới Định dạng Điện tử – Thông số kỹ thuật eCTD.",
+  "Đáng chú ý trong Module 3 của eCTD là việc chuẩn hóa các yếu tố dữ liệu, thuật ngữ và cấu trúc dữ liệu về Chất lượng Dược phẩm, Hóa học, Sản xuất và Kiểm soát (PQ/CMC) nhằm tự động hóa các phân tích chính.",
+  "Chương trình cũng thúc đẩy việc áp dụng các tiêu chuẩn Nhận diện Sản phẩm Dược phẩm (IDMP) của ISO để xác định thông tin sản phẩm phục vụ chia sẻ dữ liệu khu vực và toàn cầu.",
+  "FDA đang thử nghiệm sử dụng tiêu chuẩn HL7 FHIR như một giải pháp thay thế cho Nhãn sản phẩm có cấu trúc (SPL) nhằm đánh giá khả năng hỗ trợ chức năng và các trường hợp sử dụng tương đương.",
+  "Các tiêu chuẩn dữ liệu khác bao gồm tiêu chuẩn dữ liệu nghiên cứu (lâm sàng và phi lâm sàng), tiêu chuẩn nhãn sản phẩm, tiêu chuẩn công nghệ thông tin y tế và tiêu chuẩn báo cáo an toàn sau khi lưu hành."
+ ],
+ "details_en": [
+  "CDER and CBER released the Data Standards Program Joint Action Plan version 2.5 in December 2026, following the release of the CBER-CDER Data Standards Program 2025 Annual Assessment in June 2026.",
+  "The program collaborates with Standards Development Organizations (SDOs), industry, and stakeholders to identify needs, set priorities, and develop new data standards when current specifications are unavailable or inadequate.",
+  "Program highlights include the publication of the final Guidance for Industry on Providing Regulatory Submissions in Electronic Format – eCTD Specifications.",
+  "A major focus within eCTD Module 3 is Pharmaceutical Quality Chemistry Manufacturing and Control (PQ/CMC) data elements, terminologies, and data structures to enable automation of key analyses.",
+  "The program also adopts ISO Identification of Medicinal Product (IDMP) standards to define medicinal product information for regional and global data sharing.",
+  "FDA is examining HL7 FHIR as an alternative to Structured Product Labeling (SPL) to evaluate whether it can support the same functionality and use cases.",
+  "Other core data standards include study data standards (clinical and nonclinical), product labeling submissions, health information technology standards, and postmarketing safety reporting standards."
+ ],
+ "affected_vi": "Các công ty dược phẩm và nhà tài trợ nộp hồ sơ xin cấp phép lưu hành thuốc và sinh phẩm cho CDER và CBER của FDA, cùng các nhà phát triển hệ thống công nghệ thông tin y tế.",
+ "affected_en": "Pharmaceutical companies and sponsors submitting drug and biologic applications to FDA's CDER and CBER, as well as developers of health information technology systems.",
+ "timeline": [
+  {
+   "date": "2026-12",
+   "event_vi": "Phát hành Kế hoạch Hành động Chung về Tiêu chuẩn Dữ liệu CDER-CBER phiên bản 2.5",
+   "event_en": "Published the CDER-CBER Data Standards Program Joint Action Plan v2.5"
+  },
+  {
+   "date": "2026-06",
+   "event_vi": "Công bố Đánh giá Thường niên Chương trình Tiêu chuẩn Dữ liệu CBER-CDER năm 2025",
+   "event_en": "Published the CBER-CDER Data Standards Program 2025 Annual Assessment"
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp nộp hồ sơ vào FDA cần theo dõi sát sao Danh mục Tiêu chuẩn Dữ liệu của FDA (FDA Data Standards Catalog) để cập nhật các yêu cầu định dạng bắt buộc mới nhất.",
+  "Cần chuẩn bị sẵn sàng kỹ thuật eCTD, đặc biệt là các cấu trúc dữ liệu Module 3 PQ/CMC và lộ trình áp dụng chuẩn IDMP.",
+  "Theo dõi các thử nghiệm đối với HL7 FHIR thay thế cho SPL để có sự chuẩn bị chuyển đổi phù hợp trong tương lai.",
+  "Tham gia đóng góp ý kiến đối với các dự thảo hướng dẫn và tiêu chuẩn dữ liệu mới được FDA đăng tải trên Federal Register."
+ ],
+ "implications_en": [
+  "Companies submitting applications to the FDA should closely monitor the FDA Data Standards Catalog for updates on mandatory formatting requirements.",
+  "Prepare technical eCTD capabilities, specifically focusing on Module 3 PQ/CMC data structures and the adoption roadmap for IDMP standards.",
+  "Monitor ongoing evaluations of HL7 FHIR as an alternative to SPL to prepare for potential future transitions.",
+  "Participate in public commenting on proposed data standards and draft guidances published by the FDA in the Federal Register."
+ ],
+ "source_excerpt": "What’s New December 2026 CDER-CBER Data Standards Program Joint Action Plan v2.5 (PDF - 285 KB) June 2026 CBER-CDER Data Standards Program 2025 Annual Assessment (PDF - 410 KB) The Center for Drug Evaluation and Research (CDER) established the Data Standards Program in 2010. The program leads CDER’s efforts to standardize data and help FDA meet its performance goals under the Prescription Drug User Fee Act (PDUFA) commitment. Under the PDUFA commitment, new data standards and electronic submission requirements have been established for submissions to CDER and the Center for Biologics Evaluation and Research (CBER). Program Overview Each year, CDER receives more than 300,000 submissions, amounting to millions of pieces of data. CDER reviews the data to bring lifesaving new drugs to market while protecting public health. The data can arrive in a wide variety of formats and even on paper, complicating the review process. To help simplify the process, more than a decade ago, FDA began requiring that certain submissions meet data standards. The CDER Data Standards Program does the following: Identifies data standards needs Determines priorities for these needs Works with organizations that develop standards, industry, and other stakeholders to find or develop the necessary standards Where current standard specifications are unavailable or inadequate, CDER plans to engage appropriate Standards Development Organizations (SDOs), as well as industry and other stakeholders, to develop new standards through SDO processes. Learn more about the Data Standards Program Strategic Plan and Board . Program Highlights Here are some of the accomplishments to date: Data Standards Program Strategic Plan and Board Published Final Guidance for Industry: Providing Regulatory Submissions in Electronic Format – eCTD Specifications Pharmaceutical Quality Chemistry Manufacturing and Control (PQ/CMC): Identify and standardize data elements, terminologies, and data structures to enable automation of key analyses of eCTD module 3 data. PQCMC ISO Identification of Medicinal Product (IDMP) standards: Adoption of IDMP standards to define medicinal product information for regional and global data sharing. IDMP SPL FHIR: Examining HL7 FHIR as an alternative to Structured Product Labeling (SPL) and determine if an HL7 FHIR implementation can support the same functionality and use cases as the current SPL standard. Conduct ongoing evaluations of where data quality can be further improved …"
+}

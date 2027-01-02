@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2027-01-01T01:01:56+00:00",
-  "new_this_run": 15,
+  "updated_at": "2027-01-02T00:59:26+00:00",
+  "new_this_run": 3,
   "total": 583,
   "keep_days": 100,
   "sources": {
@@ -176,212 +176,243 @@
     "ok": true,
     "found": 58,
     "new": 0,
-    "at": "2027-01-01T00:50:34+00:00"
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "fda-search-guidance": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2027-01-01T00:50:35+00:00"
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "fda-rss-drugs": {
     "ok": true,
     "found": 20,
-    "new": 3,
-    "at": "2027-01-01T00:50:35+00:00"
+    "new": 0,
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "fda-rss-biologics": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:35+00:00"
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "fda-press": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:35+00:00"
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "fda-medwatch": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:35+00:00"
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "federal-register": {
     "ok": true,
-    "found": 12,
-    "new": 1,
-    "at": "2027-01-01T00:50:36+00:00"
+    "found": 7,
+    "new": 0,
+    "at": "2027-01-02T00:46:30+00:00"
    },
    "ema-scientific-guidelines": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2027-01-01T00:50:36+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-regulatory-procedural": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2027-01-01T00:50:36+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-public-consultations": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2027-01-01T00:50:36+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-news": {
     "ok": true,
     "found": 13,
     "new": 0,
-    "at": "2027-01-01T00:50:36+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-whats-new": {
     "ok": true,
-    "found": 51,
+    "found": 0,
     "new": 0,
-    "at": "2027-01-01T00:50:37+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-new-medicines": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2027-01-01T00:50:37+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "ema-inspections": {
     "ok": true,
     "found": 7,
     "new": 0,
-    "at": "2027-01-01T00:50:37+00:00"
+    "at": "2027-01-02T00:46:31+00:00"
    },
    "who-pq-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2027-01-01T00:50:40+00:00"
+    "at": "2027-01-02T00:46:35+00:00"
    },
    "who-norms-standards": {
     "ok": true,
     "found": 3,
     "new": 0,
-    "at": "2027-01-01T00:50:41+00:00"
+    "at": "2027-01-02T00:46:35+00:00"
    },
    "who-trs": {
     "ok": true,
     "found": 55,
     "new": 0,
-    "at": "2027-01-01T00:50:42+00:00"
+    "at": "2027-01-02T00:46:35+00:00"
    },
    "who-drug-information": {
     "ok": true,
     "found": 85,
     "new": 0,
-    "at": "2027-01-01T00:50:43+00:00"
+    "at": "2027-01-02T00:46:37+00:00"
    },
    "who-product-alerts": {
     "ok": true,
     "found": 89,
     "new": 0,
-    "at": "2027-01-01T00:50:43+00:00"
+    "at": "2027-01-02T00:46:37+00:00"
    },
    "dav": {
     "ok": true,
     "found": 100,
     "new": 2,
-    "at": "2027-01-01T00:50:45+00:00"
+    "at": "2027-01-02T00:46:40+00:00"
    },
    "raps": {
     "ok": true,
     "found": 9,
     "new": 0,
-    "at": "2027-01-01T00:50:46+00:00"
+    "at": "2027-01-02T00:46:41+00:00"
    },
    "eca-gmp-news": {
     "ok": true,
     "found": 100,
-    "new": 4,
-    "at": "2027-01-01T00:50:47+00:00"
+    "new": 2,
+    "at": "2027-01-02T00:46:42+00:00"
    },
    "_ai": {
     "provider": "gemini",
-    "done": 15,
-    "detailed": 1,
-    "deep": 12,
+    "done": 3,
+    "detailed": 0,
+    "deep": 20,
     "errors": [],
     "pending_after": 0,
-    "at": "2027-01-01T01:01:55+00:00"
+    "at": "2027-01-02T00:59:26+00:00"
    },
    "ich-news": {
     "ok": true,
     "found": 10,
     "new": 0,
-    "at": "2027-01-01T00:50:37+00:00"
+    "at": "2027-01-02T00:46:32+00:00"
    },
    "ich-public-consultations": {
     "ok": true,
     "found": 6,
     "new": 0,
-    "at": "2027-01-01T00:50:38+00:00"
+    "at": "2027-01-02T00:46:32+00:00"
    },
    "ich-guidelines-in-process": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2027-01-01T00:50:38+00:00"
+    "at": "2027-01-02T00:46:33+00:00"
    },
    "ich-harmonised-guidelines": {
     "ok": true,
     "found": 24,
     "new": 0,
-    "at": "2027-01-01T00:50:38+00:00"
+    "at": "2027-01-02T00:46:33+00:00"
    },
    "dav-press": {
     "ok": true,
     "found": 100,
-    "new": 9,
-    "at": "2027-01-01T00:50:46+00:00"
+    "new": 3,
+    "at": "2027-01-02T00:46:41+00:00"
    },
    "mhra-news": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:43+00:00"
+    "at": "2027-01-02T00:46:37+00:00"
    },
    "mhra-guidance": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:43+00:00"
+    "at": "2027-01-02T00:46:38+00:00"
    },
    "mhra-consultations": {
     "ok": true,
     "found": 20,
     "new": 0,
-    "at": "2027-01-01T00:50:44+00:00"
+    "at": "2027-01-02T00:46:38+00:00"
    },
    "mhra-drug-safety-update": {
     "ok": true,
     "found": 50,
     "new": 0,
-    "at": "2027-01-01T00:50:44+00:00"
+    "at": "2027-01-02T00:46:38+00:00"
    },
    "mhra-alerts": {
     "ok": true,
     "found": 21,
     "new": 0,
-    "at": "2027-01-01T00:50:44+00:00"
+    "at": "2027-01-02T00:46:38+00:00"
    },
    "pmda-whats-new": {
     "ok": true,
     "found": 68,
     "new": 0,
-    "at": "2027-01-01T00:50:45+00:00"
+    "at": "2027-01-02T00:46:40+00:00"
    }
   }
  },
  "items": [
+  {
+   "id": "141e89dd39b0",
+   "source_id": "dav-press",
+   "agency": "DAV",
+   "source_name": "Tin báo chí về Cục Quản lý Dược",
+   "first_seen": "2027-01-02T00:46:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHB4VEZjWDd2R1JTN1l5N3lQX3N5dDZVVHZzbmxVLUxVNlJqMHJaUTcySjY0XzVhYkVENEwxbWRNQkhpRmYxaHF4SnVNdmFfRE5hY1JKU0x5bW9ZQ0pNVEMxYUtQUTdFU0J2YzR3MDJwdV9UNnIyWFpYYmdSdU9FeWRMZFZ6dXQtbS1qZ2YtbDVSWlo2TUFuc2pZb1E0TEE2T0J4UXkzeHkwYVZsT0FHVw?oc=5",
+   "title": "Siết quản lý hoạt động kinh doanh thực phẩm, dược phẩm tại Lâm Đồng",
+   "published": "2027-01-01",
+   "excerpt": "Nguồn: https://thuongtruong.com.vn",
+   "date_checked": true,
+   "category": "Tin khác",
+   "status": "Không áp dụng",
+   "importance": 1,
+   "guideline_codes": [],
+   "ai": true,
+   "title_vi": "Siết quản lý hoạt động kinh doanh thực phẩm, dược phẩm tại Lâm Đồng",
+   "title_en": "Strengthening Management of Food and Pharmaceutical Businesses in Lam Dong",
+   "summary_vi": "Báo chí đưa tin về việc tăng cường công tác quản lý đối với hoạt động kinh doanh thực phẩm và dược phẩm tại tỉnh Lâm Đồng. Dữ liệu gốc chỉ bao gồm tiêu đề bài báo, không có nội dung văn bản chi tiết kèm theo.",
+   "summary_en": "Media reports on the tightening of regulatory oversight for food and pharmaceutical business activities in Lam Dong province. The provided data contains only the headline without additional detailed text.",
+   "key_points_vi": [
+    "Tăng cường quản lý hoạt động kinh doanh dược phẩm và thực phẩm tại địa phương"
+   ],
+   "key_points_en": [
+    "Strengthening local oversight on pharmaceutical and food business activities"
+   ],
+   "deadline": "",
+   "relevant": true,
+   "cluster_id": "141e89dd39b0",
+   "is_primary": true
+  },
   {
    "id": "5918451b49b6",
    "source_id": "dav-press",
@@ -11342,7 +11373,8 @@
    "key_points_vi": [],
    "key_points_en": [],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "488a28d90c93",
@@ -12608,7 +12640,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "ec90e596aa50",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "500f3d68c63e",
@@ -12989,7 +13022,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "b8d41f3935a6",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "51e8bc21aa88",
@@ -14072,7 +14106,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "ed5571f2dcae",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "1fb3d49a773e",
@@ -14142,7 +14177,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "6a0b5f3f3104",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "5f399198a2c3",
@@ -14212,7 +14248,8 @@
    "deadline": "",
    "relevant": true,
    "cluster_id": "308edae0cae4",
-   "is_primary": true
+   "is_primary": true,
+   "has_deep": true
   },
   {
    "id": "d9f3c8bc0d32",
@@ -14288,7 +14325,8 @@
    "relevant": true,
    "cluster_id": "191ba92e9f03",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "2031c257e17a",
@@ -15042,7 +15080,8 @@
     "Features the updated 2026 procedure for prequalification of pharmaceutical products (TRS No. 1067, Annex 4)."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "431606cb3c5a",
@@ -15077,7 +15116,8 @@
     "Divided into an open part and a restricted part."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "cc0888a09356",
@@ -15114,7 +15154,8 @@
     "Provides guidance on technical and general data requirements."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "87686a4a6d3b",
@@ -15149,7 +15190,8 @@
     "Requests copies of marketing authorization and product information."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "1da8e4797e38",
@@ -15227,7 +15269,8 @@
    "deadline": "",
    "relevant": true,
    "detailed": false,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "32781c4952a2",
@@ -15262,7 +15305,8 @@
     "Provides documentation guidance for administrative and quality changes."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "3ec0cf247e60",
@@ -15297,7 +15341,8 @@
     "FPP manufacturers retain ultimate responsibility for API suitability."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "2580fb5f450f",
@@ -15400,7 +15445,8 @@
     "Based on Good Practices for Pharmaceutical Quality Control Laboratories (GPCL) and GMP standards."
    ],
    "deadline": "",
-   "relevant": true
+   "relevant": true,
+   "has_deep": true
   },
   {
    "id": "ce3f6bce0053",
@@ -15446,7 +15492,8 @@
    "deadline": "",
    "relevant": true,
    "detailed": true,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "8939ade04a79",
@@ -15488,7 +15535,8 @@
    "deadline": "",
    "relevant": true,
    "detailed": false,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "e87e428d43d6",
@@ -15528,7 +15576,8 @@
    "deadline": "",
    "relevant": true,
    "detailed": false,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "acf76d7dff43",
@@ -15620,7 +15669,8 @@
    "relevant": true,
    "detailed": true,
    "doc_url": "https://cdn.who.int/media/docs/default-source/medicines/relevant_who_documents_for_sars_cov_2_from_ecspp_indexc0cb422d-e52b-4b23-bf8e-c899028bc81a.pdf?sfvrsn=906e947a_3&download=true",
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "b26fa16ad6c6",
@@ -16128,7 +16178,8 @@
    "relevant": true,
    "cluster_id": "0d61fe6f42b0",
    "is_primary": true,
-   "date_checked": true
+   "date_checked": true,
+   "has_deep": true
   },
   {
    "id": "bb843e8f996c",
@@ -25259,39 +25310,6 @@
    "deadline": "",
    "relevant": true,
    "has_deep": true
-  },
-  {
-   "id": "726c5ea57448",
-   "source_id": "eca-gmp-news",
-   "agency": "Tổng hợp",
-   "source_name": "ECA GMP News",
-   "first_seen": "2026-12-19T00:47:41+00:00",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFdWRUJfTEoxN0c5TldELUVLazM3d0w1N1c2bURETHNTaVNqVnRaaks2UkR4NjRfRFZHQXRLd2ZlM25FZVVBZ3R5UlBXUjJJTm1ad1BYbElWTktidk1tWGhmVVYtcnNkY2luMWJBcXpFTmNUZUF2TEx5VkhMTmpZZko1R01oNmRGci1MWUN4RlVoUTdOcUNTeHZMS2Vmc0xfeE14cFV3?oc=5",
-   "title": "FDA Inspection as GMP Evidence? Swissmedic Opens Up a New Option - ECA Academy - GMP-Compliance.org",
-   "published": "2026-09-23",
-   "excerpt": "Nguồn: https://www.gmp-compliance.org",
-   "date_checked": true,
-   "category": "GMP/Thanh tra",
-   "status": "Không áp dụng",
-   "importance": 2,
-   "guideline_codes": [],
-   "ai": true,
-   "cluster_id": "726c5ea57448",
-   "is_primary": true,
-   "title_vi": "Swissmedic chấp nhận kết quả thanh tra của US FDA làm bằng chứng tuân thủ GMP",
-   "title_en": "Swissmedic opens up new option to accept US FDA inspections as GMP evidence",
-   "summary_vi": "Cơ quan Quản lý Dược phẩm Thụy Sĩ (Swissmedic) triển khai cơ chế mới cho phép sử dụng kết quả thanh tra từ Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA) làm bằng chứng chứng minh tuân thủ GMP. Quy định này tạo thêm lựa chọn thủ tục thuận lợi cho các cơ sở sản xuất dược phẩm trong hồ sơ quản lý chất lượng.",
-   "summary_en": "Swiss therapeutic products agency Swissmedic has opened a new pathway allowing the recognition of US FDA inspection findings as acceptable evidence of GMP compliance. This offers an additional regulatory option for pharmaceutical manufacturers to demonstrate quality compliance.",
-   "key_points_vi": [
-    "Swissmedic công nhận kết quả thanh tra của US FDA làm bằng chứng GMP hợp lệ.",
-    "Tạo điều kiện thuận lợi và linh hoạt hơn cho các doanh nghiệp dược trong thủ tục thẩm định GMP."
-   ],
-   "key_points_en": [
-    "Swissmedic accepts US FDA inspection outcomes as valid GMP evidence.",
-    "Provides additional regulatory flexibility for pharmaceutical companies during GMP assessments."
-   ],
-   "deadline": "",
-   "relevant": true
   },
   {
    "id": "52834b5bdcd9",

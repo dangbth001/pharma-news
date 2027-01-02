@@ -1,0 +1,42 @@
+{
+ "background_vi": "FDA đã cập nhật các nguồn tài nguyên và hướng dẫn dành cho các đơn vị nộp hồ sơ Abbreviated New Drug Application (ANDA). Việc cập nhật này nhằm hỗ trợ nhà sản xuất trong quá trình phát triển thuốc generic, đảm bảo tuân thủ các quy định mới nhất về định dạng hồ sơ và yêu cầu dữ liệu chất lượng.",
+ "background_en": "The FDA has updated resources and guidance for applicants submitting Abbreviated New Drug Applications (ANDAs). This update aims to assist manufacturers in the generic drug development process, ensuring compliance with the latest requirements regarding application formats and quality data.",
+ "details_vi": [
+  "FDA nhấn mạnh rằng tất cả hồ sơ ANDA bắt buộc phải nộp theo định dạng eCTD; hồ sơ giấy không còn được chấp nhận.",
+  "Đối với các hồ sơ có dung lượng dưới 10 GB, cần gửi qua FDA Electronic Submission Gateway (ESG), trong khi các hồ sơ trên 10 GB có thể gửi qua thiết bị vật lý hoặc qua ESG.",
+  "Hồ sơ cần bao gồm các biểu mẫu tiêu chuẩn như FDA-356h, FDA-3674 và thông tin về phí GDUFA.",
+  "FDA đã bổ sung nhiều bảng tóm tắt dữ liệu (Summary Tables) tiêu chuẩn, bao gồm các nghiên cứu về tương đương sinh học (BE), nghiên cứu dược động học (PK) cho các dạng bào chế ngăn chặn lạm dụng (ADF) và các nghiên cứu in vitro (IVRT/IVPT).",
+  "Quy trình đánh giá Question-Based Review (QbR) được áp dụng để tập trung vào CMC và đảm bảo tính vô trùng, cùng với các tiêu chuẩn mới cho việc liệt kê và đặc tính hóa tạp chất.",
+  "Hướng dẫn về việc yêu cầu số ANDA cấp trước (pre-assigned ANDA number) được cập nhật: chỉ thực hiện khi nộp hồ sơ ANDA mới; các hồ sơ chuyển đổi sang eCTD phải sử dụng số hồ sơ cũ."
+ ],
+ "details_en": [
+  "The FDA emphasizes that all ANDA submissions must be in eCTD format; paper submissions are no longer accepted.",
+  "Submissions under 10 GB must be sent via the FDA Electronic Submission Gateway (ESG), while those exceeding 10 GB may be submitted via physical media or the ESG.",
+  "Applications must include standard forms such as Form FDA-356h, Form FDA-3674, and Generic Drug User Fee Cover Sheet information.",
+  "The FDA has added several standard summary tables, including those for bioequivalence (BE) studies, pharmacokinetics (PK) for abuse-deterrent formulations (ADF), and in vitro studies (IVRT/IVPT).",
+  "The Question-Based Review (QbR) process is utilized to focus on CMC and sterility assurance, along with new standards for the characterization and justification of impurities.",
+  "Guidance on requesting a pre-assigned ANDA number has been updated: this should only be done for new ANDA submissions, while existing ANDAs transitioning to eCTD must use their original application number."
+ ],
+ "affected_vi": "Các đơn vị sản xuất, phát triển thuốc generic đang có kế hoạch hoặc đang tiến hành đăng ký thuốc tại thị trường Hoa Kỳ.",
+ "affected_en": "Manufacturers and developers of generic drugs planning or currently conducting regulatory submissions for the U.S. market.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "Cập nhật các bảng tóm tắt mới về nghiên cứu dược động học cho dạng bào chế ngăn chặn lạm dụng (ADF).",
+   "event_en": "Update on new bioequivalence summary tables for in vivo abuse deterrent formulation pharmacokinetics study."
+  }
+ ],
+ "implications_vi": [
+  "Các doanh nghiệp cần rà soát lại danh mục biểu mẫu đang sử dụng để đảm bảo tương thích với các yêu cầu mới nhất trên website của FDA.",
+  "Cần cập nhật quy trình nộp hồ sơ theo định dạng eCTD, đặc biệt là các quy định về dung lượng file và phương thức chuyển giao cho hồ sơ lớn.",
+  "Bộ phận R&D và QA cần tham chiếu các bảng tóm tắt dữ liệu (Summary Tables) mới khi xây dựng hồ sơ BE/CMC để giảm thiểu yêu cầu phản hồi từ FDA (Information Requests).",
+  "Khi thực hiện các dự án đăng ký thuốc generic tại Việt Nam có tham chiếu hồ sơ FDA, cần chú ý kiểm tra định dạng và dữ liệu mới nhất theo hướng dẫn này."
+ ],
+ "implications_en": [
+  "Companies should review their internal document templates to ensure compatibility with the latest forms provided on the FDA website.",
+  "Procedures for eCTD submissions must be updated, particularly regarding file size limits and submission methods for large dossiers.",
+  "R&D and QA departments should adopt the new Summary Tables for BE/CMC modules to minimize potential Information Requests (IRs) from the FDA.",
+  "When preparing registration dossiers in Vietnam that reference FDA filings, verify that the submission format and data structures align with these updated requirements."
+ ],
+ "source_excerpt": "12/15/2026 Update: New Bioequivalence Summary Tables for In Vivo Abuse Deterrent Formulation Pharmacokinetics Study The FDA provides the following resources to assist sponsors in developing abbreviated new drug applications (ANDAs). Please note: FDA provides additional resources on Generic Drug Development , including pre-recorded workshops, presentations, and seminars. ANDA Forms In order to submit a complete ANDA, applicants should review the following forms and prepare all that are required for your specific application. Filing Review of ANDAs MAPP including filing checklist (PDF - 521 KB) Form FDA-356h : Application to Market a New Drug, Biologic, or Antibiotic Drug for Human Use (PDF - 2 MB) Instructions for using Form FDA-356h (PDF - 129 KB) Instructions for Completing Form FDA 3794 (Generic Drug User Fee Cover Sheet) Form FDA-3674: Certification of Compliance (instructions included) Drug Master Files (DMFs) Requesting a Pre-Assigned ANDA Number Applicants may request a pre-assigned ANDA number ONLY when submitting a new ANDA. If you are converting an established ANDA to eCTD, you MUST use the original ANDA application number. For further guidance, please view Requesting a Pre-Assigned ANDA Number or email CDERAPPNUMREQUEST@fda.hhs.gov . Electronic Submissions The FDA no longer accepts paper ANDA submissions. All ANDA submissions MUST be in eCTD format. eCTD submission sizes 10 GB or less must use the FDA Electronic Submission Gateway (ESG). If an eCTD submission is greater than 10 GB, it may be submitted via physical media (DVD/USB Drive) to the CDER Document Room or via ESG. Please see the guidance for industry “ Transmitting Electronic Submissions Using eCTD specifications ” for details. This document and other eCTD related guidance and specifications are available on the FDA eCTD website . For the submission of Form FDA 3500A reports (15-day Alert Reports and Periodic Adverse Drug Experience Reports) to ANDAs, continue to send these to the following address: Central Document Room 5901-B Ammendale Road Beltsville MD 20705-1266 Question-Based Review (QbR) QbR is a science- and risk-based Chemistry, Manufacturing, and Controls (CMC) evaluation that focuses on critical pharmaceutical attributes essential for ensuring generic drug product quality. QbR for CMC evaluation of an abbreviated new drug application (ANDA) QbR for Sterility Assurance Evaluation (Product Quality Microbiology Review) of ANDAs QbR for Sterility Assurance of Aseptically …"
+}

@@ -1,5 +1,37 @@
 [
  {
+  "id": "141e89dd39b0",
+  "source_id": "dav-press",
+  "agency": "DAV",
+  "source_name": "Tin báo chí về Cục Quản lý Dược",
+  "first_seen": "2027-01-02T00:46:41+00:00",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHB4VEZjWDd2R1JTN1l5N3lQX3N5dDZVVHZzbmxVLUxVNlJqMHJaUTcySjY0XzVhYkVENEwxbWRNQkhpRmYxaHF4SnVNdmFfRE5hY1JKU0x5bW9ZQ0pNVEMxYUtQUTdFU0J2YzR3MDJwdV9UNnIyWFpYYmdSdU9FeWRMZFZ6dXQtbS1qZ2YtbDVSWlo2TUFuc2pZb1E0TEE2T0J4UXkzeHkwYVZsT0FHVw?oc=5",
+  "title": "Siết quản lý hoạt động kinh doanh thực phẩm, dược phẩm tại Lâm Đồng",
+  "published": "2027-01-01",
+  "excerpt": "Nguồn: https://thuongtruong.com.vn",
+  "date_checked": true,
+  "category": "Tin khác",
+  "status": "Không áp dụng",
+  "importance": 1,
+  "guideline_codes": [],
+  "ai": true,
+  "title_vi": "Siết quản lý hoạt động kinh doanh thực phẩm, dược phẩm tại Lâm Đồng",
+  "title_en": "Strengthening Management of Food and Pharmaceutical Businesses in Lam Dong",
+  "summary_vi": "Báo chí đưa tin về việc tăng cường công tác quản lý đối với hoạt động kinh doanh thực phẩm và dược phẩm tại tỉnh Lâm Đồng. Dữ liệu gốc chỉ bao gồm tiêu đề bài báo, không có nội dung văn bản chi tiết kèm theo.",
+  "summary_en": "Media reports on the tightening of regulatory oversight for food and pharmaceutical business activities in Lam Dong province. The provided data contains only the headline without additional detailed text.",
+  "key_points_vi": [
+   "Tăng cường quản lý hoạt động kinh doanh dược phẩm và thực phẩm tại địa phương"
+  ],
+  "key_points_en": [
+   "Strengthening local oversight on pharmaceutical and food business activities"
+  ],
+  "deadline": "",
+  "relevant": true,
+  "deep_tried": 1,
+  "cluster_id": "141e89dd39b0",
+  "is_primary": true
+ },
+ {
   "id": "5918451b49b6",
   "source_id": "dav-press",
   "agency": "DAV",
@@ -63,7 +95,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "9dba081d2e0b",
   "is_primary": true
  },
@@ -5900,7 +5932,7 @@
   ],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1,
+  "deep_tried": 2,
   "cluster_id": "6cd0d52e91fe",
   "is_primary": true
  },
@@ -18386,7 +18418,44 @@
   "key_points_en": [],
   "deadline": "",
   "relevant": true,
-  "deep_tried": 1
+  "deep_tried": 2,
+  "deep": {
+   "background_vi": "Theo thông tin ghi nhận, các bên liên quan trong ngành dược đã đề nghị Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA) làm rõ các nội dung trong hướng dẫn sửa đổi về đánh giá suy gan. Đồng thời, dữ liệu kèm theo đề cập đến báo cáo từ Văn phòng Trách nhiệm Chính phủ Hoa Kỳ (GAO) về việc tăng cường sản xuất thuốc generic nội địa và quy định cho công nghệ sản xuất tiên tiến.",
+   "background_en": "According to the provided data, pharmaceutical stakeholders requested that the US FDA provide greater clarity on its revised hepatic impairment guidance. Additionally, accompanying records reflect a US Government Accountability Office (GAO) report focusing on boosting domestic generic pharmaceutical manufacturing and refining regulations for advanced manufacturing technology.",
+   "details_vi": [
+    "Các bên liên quan trong ngành dược yêu cầu US FDA bổ sung chi tiết và làm rõ hướng dẫn sửa đổi liên quan đến việc đánh giá tác động của suy gan (hepatic impairment - HI) đối với dược động học và dược lực học của thuốc.",
+    "Bên cạnh đó, báo cáo từ GAO nhấn mạnh sự cần thiết của việc cải thiện công tác dự báo nhu cầu tương lai nhằm thúc đẩy hoạt động sản xuất dược phẩm generic trong nước tại Hoa Kỳ.",
+    "GAO cũng khuyến nghị US FDA thiết lập các quy định rõ ràng hơn điều chỉnh công nghệ sản xuất tiên tiến (advanced manufacturing technology) và thực hiện các biện pháp giảm thiểu chi phí phát sinh khi áp dụng các phương pháp sản xuất tiên tiến này."
+   ],
+   "details_en": [
+    "Pharmaceutical industry stakeholders requested that the US FDA provide additional details and clarifications on the revised guidance evaluating the impact of hepatic impairment on drug pharmacokinetics and pharmacodynamics.",
+    "Additionally, a report by the US GAO highlighted the critical need for improved future demand forecasting to support and boost domestic generic drug manufacturing in the US.",
+    "The GAO report further recommended that the US FDA establish clearer regulatory pathways for advanced manufacturing technologies and suggested efforts to reduce costs associated with implementing these methods."
+   ],
+   "affected_vi": "Các đơn vị nghiên cứu phát triển thuốc thực hiện đánh giá suy gan theo hướng dẫn của FDA, các nhà sản xuất thuốc generic và các đơn vị áp dụng công nghệ sản xuất tiên tiến tại Hoa Kỳ.",
+   "affected_en": "Drug developers conducting hepatic impairment assessments under FDA guidance, generic pharmaceutical manufacturers, and entities implementing advanced manufacturing technologies in the US.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "event_vi": "Ghi nhận phản hồi của các bên liên quan yêu cầu FDA làm rõ hướng dẫn sửa đổi về suy gan.",
+     "event_en": "Recording of stakeholder requests for FDA to clarify the revised hepatic impairment guidance."
+    },
+    {
+     "date": "2026-12-18",
+     "event_vi": "GAO công bố báo cáo về nhu cầu hoàn thiện quy chế và dự báo sản xuất generic tại Hoa Kỳ.",
+     "event_en": "GAO releases a report highlighting regulatory and forecasting needs for US generic drug manufacturing."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi các văn bản hoàn thiện chính thức từ US FDA về thiết kế nghiên cứu dược động học/dược lực học trên đối tượng suy gan để chuẩn bị hồ sơ lâm sàng phù hợp.",
+    "Quan sát các động thái chính sách của US FDA liên quan đến công nghệ sản xuất tiên tiến và chi phí triển khai nếu doanh nghiệp có định hướng đầu tư nâng cấp dây chuyền phục vụ thị trường quốc tế."
+   ],
+   "implications_en": [
+    "Monitor final FDA guidance updates regarding pharmacokinetic/pharmacodynamic study designs in hepatic impairment populations to ensure alignment in clinical dossiers.",
+    "Track US FDA policy developments regarding advanced manufacturing technologies and implementation costs when considering facility upgrades for international market compliance."
+   ],
+   "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+  }
  },
  {
   "id": "488a28d90c93",
@@ -21073,7 +21142,50 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "ec90e596aa50",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA đã cập nhật các nguồn tài nguyên và hướng dẫn dành cho các đơn vị nộp hồ sơ Abbreviated New Drug Application (ANDA). Việc cập nhật này nhằm hỗ trợ nhà sản xuất trong quá trình phát triển thuốc generic, đảm bảo tuân thủ các quy định mới nhất về định dạng hồ sơ và yêu cầu dữ liệu chất lượng.",
+   "background_en": "The FDA has updated resources and guidance for applicants submitting Abbreviated New Drug Applications (ANDAs). This update aims to assist manufacturers in the generic drug development process, ensuring compliance with the latest requirements regarding application formats and quality data.",
+   "details_vi": [
+    "FDA nhấn mạnh rằng tất cả hồ sơ ANDA bắt buộc phải nộp theo định dạng eCTD; hồ sơ giấy không còn được chấp nhận.",
+    "Đối với các hồ sơ có dung lượng dưới 10 GB, cần gửi qua FDA Electronic Submission Gateway (ESG), trong khi các hồ sơ trên 10 GB có thể gửi qua thiết bị vật lý hoặc qua ESG.",
+    "Hồ sơ cần bao gồm các biểu mẫu tiêu chuẩn như FDA-356h, FDA-3674 và thông tin về phí GDUFA.",
+    "FDA đã bổ sung nhiều bảng tóm tắt dữ liệu (Summary Tables) tiêu chuẩn, bao gồm các nghiên cứu về tương đương sinh học (BE), nghiên cứu dược động học (PK) cho các dạng bào chế ngăn chặn lạm dụng (ADF) và các nghiên cứu in vitro (IVRT/IVPT).",
+    "Quy trình đánh giá Question-Based Review (QbR) được áp dụng để tập trung vào CMC và đảm bảo tính vô trùng, cùng với các tiêu chuẩn mới cho việc liệt kê và đặc tính hóa tạp chất.",
+    "Hướng dẫn về việc yêu cầu số ANDA cấp trước (pre-assigned ANDA number) được cập nhật: chỉ thực hiện khi nộp hồ sơ ANDA mới; các hồ sơ chuyển đổi sang eCTD phải sử dụng số hồ sơ cũ."
+   ],
+   "details_en": [
+    "The FDA emphasizes that all ANDA submissions must be in eCTD format; paper submissions are no longer accepted.",
+    "Submissions under 10 GB must be sent via the FDA Electronic Submission Gateway (ESG), while those exceeding 10 GB may be submitted via physical media or the ESG.",
+    "Applications must include standard forms such as Form FDA-356h, Form FDA-3674, and Generic Drug User Fee Cover Sheet information.",
+    "The FDA has added several standard summary tables, including those for bioequivalence (BE) studies, pharmacokinetics (PK) for abuse-deterrent formulations (ADF), and in vitro studies (IVRT/IVPT).",
+    "The Question-Based Review (QbR) process is utilized to focus on CMC and sterility assurance, along with new standards for the characterization and justification of impurities.",
+    "Guidance on requesting a pre-assigned ANDA number has been updated: this should only be done for new ANDA submissions, while existing ANDAs transitioning to eCTD must use their original application number."
+   ],
+   "affected_vi": "Các đơn vị sản xuất, phát triển thuốc generic đang có kế hoạch hoặc đang tiến hành đăng ký thuốc tại thị trường Hoa Kỳ.",
+   "affected_en": "Manufacturers and developers of generic drugs planning or currently conducting regulatory submissions for the U.S. market.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "event_vi": "Cập nhật các bảng tóm tắt mới về nghiên cứu dược động học cho dạng bào chế ngăn chặn lạm dụng (ADF).",
+     "event_en": "Update on new bioequivalence summary tables for in vivo abuse deterrent formulation pharmacokinetics study."
+    }
+   ],
+   "implications_vi": [
+    "Các doanh nghiệp cần rà soát lại danh mục biểu mẫu đang sử dụng để đảm bảo tương thích với các yêu cầu mới nhất trên website của FDA.",
+    "Cần cập nhật quy trình nộp hồ sơ theo định dạng eCTD, đặc biệt là các quy định về dung lượng file và phương thức chuyển giao cho hồ sơ lớn.",
+    "Bộ phận R&D và QA cần tham chiếu các bảng tóm tắt dữ liệu (Summary Tables) mới khi xây dựng hồ sơ BE/CMC để giảm thiểu yêu cầu phản hồi từ FDA (Information Requests).",
+    "Khi thực hiện các dự án đăng ký thuốc generic tại Việt Nam có tham chiếu hồ sơ FDA, cần chú ý kiểm tra định dạng và dữ liệu mới nhất theo hướng dẫn này."
+   ],
+   "implications_en": [
+    "Companies should review their internal document templates to ensure compatibility with the latest forms provided on the FDA website.",
+    "Procedures for eCTD submissions must be updated, particularly regarding file size limits and submission methods for large dossiers.",
+    "R&D and QA departments should adopt the new Summary Tables for BE/CMC modules to minimize potential Information Requests (IRs) from the FDA.",
+    "When preparing registration dossiers in Vietnam that reference FDA filings, verify that the submission format and data structures align with these updated requirements."
+   ],
+   "source_excerpt": "12/15/2026 Update: New Bioequivalence Summary Tables for In Vivo Abuse Deterrent Formulation Pharmacokinetics Study The FDA provides the following resources to assist sponsors in developing abbreviated new drug applications (ANDAs). Please note: FDA provides additional resources on Generic Drug Development , including pre-recorded workshops, presentations, and seminars. ANDA Forms In order to submit a complete ANDA, applicants should review the following forms and prepare all that are required for your specific application. Filing Review of ANDAs MAPP including filing checklist (PDF - 521 KB) Form FDA-356h : Application to Market a New Drug, Biologic, or Antibiotic Drug for Human Use (PDF - 2 MB) Instructions for using Form FDA-356h (PDF - 129 KB) Instructions for Completing Form FDA 3794 (Generic Drug User Fee Cover Sheet) Form FDA-3674: Certification of Compliance (instructions included) Drug Master Files (DMFs) Requesting a Pre-Assigned ANDA Number Applicants may request a pre-assigned ANDA number ONLY when submitting a new ANDA. If you are converting an established ANDA to eCTD, you MUST use the original ANDA application number. For further guidance, please view Requesting a Pre-Assigned ANDA Number or email CDERAPPNUMREQUEST@fda.hhs.gov . Electronic Submissions The FDA no longer accepts paper ANDA submissions. All ANDA submissions MUST be in eCTD format. eCTD submission sizes 10 GB or less must use the FDA Electronic Submission Gateway (ESG). If an eCTD submission is greater than 10 GB, it may be submitted via physical media (DVD/USB Drive) to the CDER Document Room or via ESG. Please see the guidance for industry “ Transmitting Electronic Submissions Using eCTD specifications ” for details. This document and other eCTD related guidance and specifications are available on the FDA eCTD website . For the submission of Form FDA 3500A reports (15-day Alert Reports and Periodic Adverse Drug Experience Reports) to ANDAs, continue to send these to the following address: Central Document Room 5901-B Ammendale Road Beltsville MD 20705-1266 Question-Based Review (QbR) QbR is a science- and risk-based Chemistry, Manufacturing, and Controls (CMC) evaluation that focuses on critical pharmaceutical attributes essential for ensuring generic drug product quality. QbR for CMC evaluation of an abbreviated new drug application (ANDA) QbR for Sterility Assurance Evaluation (Product Quality Microbiology Review) of ANDAs QbR for Sterility Assurance of Aseptically …"
+  }
  },
  {
   "id": "500f3d68c63e",
@@ -21724,7 +21836,58 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "b8d41f3935a6",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) cập nhật hướng dẫn chi tiết về quy trình xin tư vấn khoa học (Scientific Advice). Việc cập nhật nhằm tối ưu hóa quy trình tiếp nhận hồ sơ, yêu cầu doanh nghiệp nộp tài liệu tóm tắt và danh mục câu hỏi ngay từ thời điểm nộp đơn ban đầu.",
+   "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has updated its guidance on the scientific advice process. The update aims to streamline the application handling process by requiring organizations to submit briefing documents and a list of questions at the exact point of initial request.",
+   "details_vi": [
+    "Từ tháng 9/2026, các tổ chức yêu cầu Tư vấn Khoa học bắt buộc phải cung cấp hồ sơ tóm tắt (briefing book) và danh mục câu hỏi ngay tại thời điểm nộp đơn.",
+    "Các điều chỉnh nhỏ đối với tài liệu tóm tắt được cho phép tối đa trước 30 ngày làm việc tính đến ngày họp, với điều kiện phải có sự chấp thuận của Trưởng nhóm.",
+    "Nếu có thay đổi đáng kể về câu hỏi hoặc phạm vi tư vấn, cuộc họp sẽ bị hoãn và được xử lý như một yêu cầu mới, dẫn đến kéo dài thời gian.",
+    "Phí tư vấn khoa học được xác định dựa trên số lượng lĩnh vực chuyên môn, số lượng câu hỏi, chủ đề và độ phức tạp; doanh nghiệp phải thanh toán ít nhất 15 ngày làm việc trước ngày họp.",
+    "Các doanh nghiệp vừa và nhỏ (SME) có trụ sở tại Vương quốc Anh đã được phê duyệt tư cách SME được miễn phí dịch vụ tư vấn khoa học."
+   ],
+   "details_en": [
+    "Starting from September 2026, organizations requesting Scientific Advice are required to provide their briefing book and list of questions at the point of request.",
+    "Minor adjustments to briefing documents are allowed up to 30 working days before the meeting, subject to approval from the Head of Team.",
+    "If there are significant changes to the questions or scope, the meeting will be rescheduled and treated as a new request, resulting in extended timeframes.",
+    "Scientific advice fees are determined based on the number of disciplines, number of questions, topics, and complexity, and must be paid at least 15 working days before the meeting date.",
+    "UK-based small and medium-sized enterprises (SMEs) with approved SME status are exempt from scientific advice fees."
+   ],
+   "affected_vi": "Các công ty dược phẩm, công ty công nghệ sinh học và các tổ chức tiến hành phát triển sản phẩm thuốc nộp hồ sơ xin tư vấn khoa học tại thị trường Anh Quốc.",
+   "affected_en": "Pharmaceutical companies, biotechnology firms, and organizations conducting product development who apply for scientific advice in the UK market.",
+   "timeline": [
+    {
+     "date": "2026-08-14",
+     "event_vi": "Cập nhật yêu cầu bắt buộc nộp tài liệu tóm tắt và câu hỏi tại thời điểm nộp đơn từ tháng 9/2026.",
+     "event_en": "Updated to inform organizations of the mandatory requirement to submit final briefing documents and questions at the point of requesting advice, effective September 2026."
+    },
+    {
+     "date": "2026-12-14",
+     "event_vi": "Cập nhật lịch tiếp nhận và xử lý yêu cầu tư vấn khoa học trong giai đoạn kỳ nghỉ lễ Giáng sinh và đầu năm mới.",
+     "event_en": "Updated information on scientific advice requests submitted during the Christmas and New Year holiday period."
+    },
+    {
+     "date": "2026-12-17",
+     "event_vi": "Trang hướng dẫn chính thức được cập nhật mốc thời gian mới nhất về kỳ nghỉ lễ.",
+     "event_en": "Guidance page officially updated regarding Christmas period request dates."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp Việt Nam có định hướng phát triển sản phẩm hoặc nộp hồ sơ tại UK cần chuẩn bị sẵn sàng danh mục câu hỏi và hồ sơ briefing book hoàn chỉnh ngay từ bước nộp đơn ban đầu.",
+    "Cần lưu ý các mốc thời gian đóng cửa nghỉ lễ cuối năm của cơ quan quản lý MHRA khi lên kế hoạch nộp hồ sơ tư vấn khoa học.",
+    "Xem xét tận dụng chương trình tư vấn khoa học tích hợp giữa MHRA và NICE nếu sản phẩm hướng tới việc đánh giá công nghệ y tế tại Anh.",
+    "Các doanh nghiệp đạt chuẩn SME tại Anh có thể tra cứu chính sách miễn giảm phí tư vấn khoa học theo quy định."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical companies planning product development or submissions in the UK must prepare a complete list of questions and briefing books right at the initial submission step.",
+    "Due regard must be given to MHRA's year-end holiday closure timelines when planning scientific advice submissions.",
+    "Consider leveraging the Integrated Scientific Advice service between MHRA and NICE if the product targets health technology assessment in the UK.",
+    "UK-based SMEs can check eligibility for scientific advice fee waivers according to applicable regulations."
+   ],
+   "source_excerpt": "Guidance Medicines: get scientific advice from the MHRA A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved. From: Medicines and Healthcare products Regulatory Agency Published: 29 December 2014 Last updated: 17 December 2026 — See all updates Print this page Christmas period Please note that Scientific Advice requests submitted between 24 December 2026 and 4 January 2027 will be formally acknowledged on 5 January 2027. Following this date, you can expect to receive a response within two weeks. Improvements to the Scientific Advice form Improvements have been made to the Scientific Advice request form to help us better understand the type of advice organisations need from the point of request. As part of the changes, organisations requesting Scientific Advice will now be asked to provide their briefing book and questions at the point of request. Minor adjustments may be allowed up to 30 working days before the meeting. By capturing clearer information earlier, we can streamline the request process for organisations, helping ensure requests are directed appropriately and making the overall experience simpler and more efficient. Overview Scientific Advice is an advisory function from the MHRA to aid product development. You can ask the MHRA for scientific advice at any stage of your medicine’s development or regulatory lifecycle. You can ask for specific advice on a single development programme or product lifecycle, or broader advice not limited to a single development program or product lifecycle. Advice is requested through the online form (see the Ask for scientific advice). You can request written advice only, or a meeting followed by a written summary of advice (see the Types of meeting section for more information on written advice provided after meetings). If written advice is requested, the MHRA will decide if it is appropriate to do so or whether a meeting is required. You can ask for a meeting with the MHRA only through the link Request MHRA Scientific Advice , or a joint meeting with the MHRA and the National Institute for Health and Care Excellence (NICE) (see the Integrated Scientific Advice section). The advice provided by the MHRA will be based on the questions and documents you provide (see Supporting Documents Guidance). The advice cannot account for future changes in scientific knowledge or regulatory requirements. Scientific advice from the MHRA is not legally binding for …"
+  }
  },
  {
   "id": "51e8bc21aa88",
@@ -23767,7 +23930,60 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "ed5571f2dcae",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Vào ngày 14 tháng 12 năm 2026, FDA công bố sáng kiến Khung chính sách phát triển thuốc hiếm (Rare Disease Framework), được xây dựng tiếp nối sau một hội nghị công khai tổ chức ngày 28 tháng 10 năm 2026 phối hợp với Quỹ Reagan-Udall và một white paper phát hành ngày 14 tháng 10 năm 2026. Sáng kiến này ra đời nhằm đổi mới cách tiếp cận của cơ quan trong việc phát triển và thẩm định thuốc hiếm, giải quyết các thách thức về dữ liệu hạn chế đối với bệnh ít người mắc.",
+   "background_en": "On December 14, 2026, the FDA announced the Rare Disease Framework Initiative, following a public meeting held on October 28, 2026, in partnership with the Reagan-Udall Foundation and a white paper released on October 14, 2026. This initiative aims to reimagine the agency's approach to rare disease development and review, addressing challenges regarding limited data in small patient populations.",
+   "details_vi": [
+    "Thông qua Sáng kiến Khung phát triển thuốc hiếm, FDA sẽ xây dựng một khuôn khổ định hướng phát triển và thẩm định thuốc hiếm mà ở đó các quyết định và tư vấn được điều chỉnh nhất quán dựa trên bằng chứng có thể thu được một cách hợp lý.",
+    "Cách tiếp cận này xem xét bản chất của bệnh, thời điểm khởi phát và tiến triển, quần thể mục tiêu, nhu cầu của bệnh nhân và đặc tính của sản phẩm nghiên cứu.",
+    "FDA dự định triển khai và truyền đạt các cải tiến này thông qua việc thay đổi các quy định, tài liệu hướng dẫn (guideline), quy trình nội bộ và nguồn lực nhằm tăng tính hiệu quả, nhất quán và dự đoán được.",
+    "Khung này đặt mục tiêu mang lại sự rõ ràng hơn cho nhà phát triển, bệnh nhân và nhà nghiên cứu; lồng ghép tiếng nói của bệnh nhân vào các mốc xác định trong quá trình phát triển.",
+    "Sáng kiến tận dụng chuyên môn bên ngoài để hỗ trợ cách tiếp cận tùy chỉnh trong quá trình thẩm định quản lý, đặc biệt đối với các tình trạng hiếm gặp có số lượng bệnh nhân rất nhỏ và hiểu biết hạn chế về lịch sử tự nhiên của bệnh.",
+    "FDA áp dụng các cách tiếp cận dựa trên rủi ro, đặc biệt là đối với việc thẩm định hóa học, sản xuất và kiểm soát (CMC) cũng như kiểm tra trước phê duyệt (pre-approval inspections), nhằm hỗ trợ bệnh nhân tiếp cận sớm hơn mà không thỏa hiệp các tiêu chuẩn khắt khe về chất lượng, an toàn và hiệu quả.",
+    "Khung chính sách cũng thúc đẩy việc ứng dụng khoa học tiên tiến, phương pháp thiết kế thử nghiệm lâm sàng mới và cách tiếp cận thống kê đổi mới trong phát triển liệu pháp điều trị bệnh hiếm."
+   ],
+   "details_en": [
+    "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable.",
+    "This approach considers the nature of the disease, onset and progression, target population, patient needs, and the characterizations of the product under investigation.",
+    "The FDA intends to implement and communicate these improvements potentially via changes to regulations, guidance documents, and internal processes and resources to increase efficiency, consistency, and predictability.",
+    "The framework aims to provide greater clarity for developers, patients, and researchers, and embeds the patient voice at defined milestones in the development process.",
+    "The initiative leverages external expertise to support a tailored approach in regulatory review, especially for rare conditions with very small patient populations and limited natural history understanding.",
+    "The FDA applies risk-based approaches, particularly to chemistry, manufacturing, and controls (CMC) review and pre-approval inspections, to support earlier patient access without compromising rigorous quality, safety, and effectiveness standards.",
+    "The framework also champions the use of cutting-edge science, novel clinical trial designs, and innovative statistical approaches in the development of rare disease therapies."
+   ],
+   "affected_vi": "Các doanh nghiệp dược phẩm, nhà nghiên cứu phát triển liệu pháp điều trị bệnh hiếm, bệnh nhân và các tổ chức vận động chính sách y tế.",
+   "affected_en": "Pharmaceutical developers, researchers developing rare disease therapies, patients, and disease advocacy organizations.",
+   "timeline": [
+    {
+     "date": "2026-10-14",
+     "event_vi": "FDA phát hành white paper về Khung phát triển thuốc hiếm mới.",
+     "event_en": "FDA released a white paper on A New Framework for Rare Disease Review."
+    },
+    {
+     "date": "2026-10-28",
+     "event_vi": "FDA phối hợp với Quỹ Reagan-Udall tổ chức hội nghị công khai lấy ý kiến về Sáng kiến Khung phát triển thuốc hiếm.",
+     "event_en": "FDA convened a hybrid public meeting in partnership with the Reagan-Udall Foundation related to the Rare Disease Framework Initiative."
+    },
+    {
+     "date": "2026-12-14",
+     "event_vi": "FDA công bố thông tin chi tiết về Khung chính sách phát triển thuốc hiếm.",
+     "event_en": "FDA published details regarding the Rare Disease Framework."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát sao các văn bản hướng dẫn (guideline) và tài liệu pháp quy mới mà FDA sẽ ban hành liên quan đến khung phát triển thuốc hiếm.",
+    "Lưu ý cách tiếp cận dựa trên rủi ro đối với CMC và kiểm tra trước phê duyệt khi thiết kế chiến lược phát triển thuốc hiếm định hướng thị trường Hoa Kỳ.",
+    "Cân nhắc tích hợp dữ liệu và tiếng nói của bệnh nhân vào các mốc quan trọng của hồ sơ phát triển thuốc hiếm."
+   ],
+   "implications_en": [
+    "Closely monitor upcoming FDA guidance documents and regulatory updates related to the rare disease development framework.",
+    "Note the risk-based approach to CMC and pre-approval inspections when designing rare disease development strategies targeting the US market.",
+    "Consider integrating patient data and perspectives into key milestones of rare disease drug development programs."
+   ],
+   "source_excerpt": "On October 28, 2026, the U.S. Food and Drug Administration, in partnership with the Reagan-Udall Foundation for the FDA, convened a hybrid public meeting to seek input related to the FDA’s Rare Disease Framework Initiative to reimagine the agency’s approach to rare disease development. Watch the full meeting video . Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable given the nature of the disease, its onset and progression, target population, patient needs, and the characterizations of the product under investigation, and clearly communicated throughout the development and review process. The FDA intends to implement and communicate these improvements as appropriate, including potentially via changes to regulations, guidance documents, and internal processes and resources, which in turn will increase efficiency and enhance consistency and predictability. The outcome of this Framework Initiative will be a rare disease drug development process that: Provides greater clarity, consistency, and predictability for drug developers, patients, disease advocates, and researchers regarding rare disease regulatory decision-making through tailored guidance and transparent communication based on the latest science. Embeds the patient voice both early and at clearly defined milestones in the development and review process for rare disease therapies such that both sponsors and reviewers can benefit from patient perspectives on disease burden, benefit-risk priorities, and meaningful measures of progress. Further leverages external expertise to support a tailored approach in regulatory review , especially for rare conditions with very small patient populations and limited understanding of natural history, as a structural feature to direct FDA reviewers in customizing their decision-making to each specific development program, product, and disease state. Builds shared resources, robust training, and institutional knowledge on rare disease drug development and review to ensure consistency in drug development and review. Applies risk-based approaches, particularly to chemistry, manufacturing, and controls review and pre-approval inspections , to support earlier patient access without compromising rigorous quality, safety, and effectiveness standards. Champions the use of cutting-edge science, novel methods …"
+  }
  },
  {
   "id": "1fb3d49a773e",
@@ -23837,7 +24053,71 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "6a0b5f3f3104",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "FDA công bố nội dung thuộc Kế hoạch Hành động Cạnh tranh Thuốc nhằm giải quyết tình trạng các công ty biệt dược gốc lợi dụng hoặc “lách” các quy định của FDA để kéo dài thời gian độc quyền. Sáng kiến này nhằm khôi phục sự cân bằng mà Quốc hội Hoa Kỳ hướng tới trong Đạo luật Sửa đổi Hatch-Waxman năm 1984 giữa đổi mới sáng tạo sản phẩm và khả năng tiếp cận thuốc generic.",
+   "background_en": "The FDA published components of its Drug Competition Action Plan aimed at addressing how brand-name drug companies exploit or 'game' FDA rules to prolong brand monopolies. This initiative seeks to restore the balance intended by Congress in the Hatch-Waxman Amendments of 1984 between product innovation and generic access.",
+   "details_vi": [
+    "Thành phần thứ ba của Kế hoạch Hành động Cạnh tranh Thuốc tập trung vào việc giảm thiểu các hành vi làm chậm trễ việc phê duyệt thuốc generic và làm gia tăng chi phí cho các nhà sản xuất generic.",
+    "FDA liệt kê các tài liệu hướng dẫn và Cẩm nang Chính sách và Thủ tục (MAPP) quan trọng liên quan trực tiếp đến kế hoạch này.",
+    "MAPP 5240.3 Rev 7 ban hành tháng 12/2026 quy định về việc Ưu tiên thẩm định hồ sơ ANDA gốc, hồ sơ sửa đổi và bổ sung (Prioritization of the Review of Original ANDAs, Amendments, and Supplements).",
+    "Tài liệu hướng dẫn dành cho ngành công nghiệp về 'Citizen Petitions và Đơn xin Tạm hoãn Hành động theo Mục 505(q) của Luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm' được ban hành tháng 9/2019 (với bản dự thảo sửa đổi công bố tháng 10/2018).",
+    "Cẩm nang MAPP tháng 2/2019 quy định về Trách nhiệm và Thủ tục trong việc 'Phát triển Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS) với Hệ thống Chia sẻ Đơn lẻ (SSS) hoặc REMS riêng biệt có Các yếu tố Đảm bảo Sử dụng An toàn (ETASU)'.",
+    "Các dự thảo hướng dẫn khác bao gồm việc phát triển Hệ thống REMS chia sẻ (tháng 6/2018), miễn trừ yêu cầu hệ thống REMS chia sẻ đơn lẻ (tháng 6/2018), và sử dụng Hồ sơ Dược chất (DMF) cho các hồ sơ nộp hệ thống REMS chia sẻ (tháng 11/2017), cùng với ghi nhận cuộc họp công khai tháng 7/2017."
+   ],
+   "details_en": [
+    "The third component of the Drug Competition Action Plan focuses on reducing practices that frustrate and delay generic drug approvals and make development potentially more costly for generic manufacturers.",
+    "The FDA listed key guidance documents and Manual of Policies and Procedures (MAPP) items related to this action plan.",
+    "MAPP 5240.3 Rev 7 issued in December 2026 outlines the Prioritization of the Review of Original ANDAs, Amendments, and Supplements.",
+    "The guidance for industry titled 'Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q) of the Federal Food, Drug, and Cosmetic Act' was issued in September 2019 (with a revised draft published in October 2018).",
+    "The February 2019 MAPP details responsibilities and procedures for the 'Development of a Single, Shared System (SSS) Risk Evaluation and Mitigation Strategy (REMS) or a Separate REMS with Elements to Assure Safe Use (ETASU)'.",
+    "Other related draft guidances include the Development of a Shared System REMS (June 2018), Waivers of the Single, Shared System REMS Requirement (June 2018), and Use of a Drug Master File for Shared System REMS Submissions (November 2017), alongside a public meeting held in July 2017."
+   ],
+   "affected_vi": "Các nhà sản xuất thuốc generic, các công ty biệt dược gốc nộp Citizen Petitions, và các đơn vị nộp hồ sơ ANDA hoặc liên quan đến hệ thống REMS.",
+   "affected_en": "Generic drug manufacturers, brand-name drug companies filing Citizen Petitions, and applicants submitting ANDAs or dealing with REMS requirements.",
+   "timeline": [
+    {
+     "date": "2026-12",
+     "event_vi": "Phát hành MAPP 5240.3 Rev 7 về ưu tiên thẩm định hồ sơ ANDA gốc và bổ sung",
+     "event_en": "Publication of MAPP 5240.3 Rev 7 on Prioritization of the Review of Original ANDAs, Amendments, and Supplements"
+    },
+    {
+     "date": "2019-09",
+     "event_vi": "Ban hành Hướng dẫn chính thức về Citizen Petitions theo Mục 505(q)",
+     "event_en": "Issuance of Final Guidance on Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q)"
+    },
+    {
+     "date": "2019-02",
+     "event_vi": "Ban hành MAPP về Phát triển Hệ thống REMS chia sẻ đơn lẻ hoặc riêng biệt",
+     "event_en": "Issuance of MAPP on Development of a Single, Shared System REMS or Separate REMS with ETASU"
+    },
+    {
+     "date": "2018-06",
+     "event_vi": "Công bố các dự thảo hướng dẫn về Hệ thống REMS chia sẻ và miễn trừ",
+     "event_en": "Publication of draft guidances on Shared System REMS and waivers"
+    },
+    {
+     "date": "2017-11",
+     "event_vi": "Công bố dự thảo hướng dẫn về sử dụng DMF cho các hồ sơ hệ thống REMS chia sẻ",
+     "event_en": "Publication of draft guidance on the Use of a Drug Master File for Shared System REMS Submissions"
+    },
+    {
+     "date": "2017-07",
+     "event_vi": "Tổ chức cuộc họp công khai về quản lý các sửa đổi Hatch-Waxman",
+     "event_en": "Public Meeting on Administering the Hatch-Waxman Amendments"
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát sao việc áp dụng MAPP 5240.3 Rev 7 trong các tiến trình ưu tiên thẩm định hồ sơ lưu hành thuốc generic tại FDA.",
+    "Lưu ý các quy định liên quan đến chiến lược đánh giá và giảm thiểu rủi ro (REMS) và hệ thống chia sẻ khi phát triển sản phẩm thuốc generic có yêu cầu ETASU tại thị trường Hoa Kỳ."
+   ],
+   "implications_en": [
+    "Monitor closely the application of MAPP 5240.3 Rev 7 regarding the prioritization of generic drug review processes at the FDA.",
+    "Take note of regulations concerning Risk Evaluation and Mitigation Strategies (REMS) and shared systems when developing generic drug products requiring ETASU for the U.S. market."
+   ],
+   "source_excerpt": "The third component of the Drug Competition Action Plan is aimed at reducing the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984. Such practices upset the careful balance that Congress sought between product innovation and access and can make the development and approval process unpredictable, and potentially more costly, for generic manufacturers. To view the guidances listed below, go to Guidances for Drugs and filter by category Drug Competition Action Plan Manual of Policies and Procedures (MAPP): MAPP 5240.3 Rev 7 Prioritization of the Review of Original ANDAs, Amendments, and Supplements (December 2026) Final Guidance for Industry “Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q) of the Federal Food, Drug, and Cosmetic Act” (September 2019; Revised Draft published October 2018) Manual of Policies and Procedures (MAPP): Development of a Single, Shared System (SSS) Risk Evaluation and Mitigation Strategy (REMS) or a Separate REMS with Elements to Assure Safe Use (ETASU): Responsibilities and Procedures (February 2019) Draft Guidance for Industry: Development of a Shared System REMS (June 2018) Draft Guidance for Industry: Waivers of the Single, Shared System REMS Requirement (June 2018) Draft Guidance for Industry: Use of a Drug Master File for Shared System REMS Submissions (November 2017) Public Meeting: Administering the Hatch-Waxman Amendments: Ensuring a Balance Between Innovation and Access (July 2017)"
+  }
  },
  {
   "id": "5f399198a2c3",
@@ -23907,7 +24187,57 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "308edae0cae4",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Chương trình Tiêu chuẩn Dữ liệu của CDER (CDER Data Standards Program) được thành lập từ năm 2010 nhằm chuẩn hóa dữ liệu và hỗ trợ FDA đạt được các mục tiêu hiệu suất theo cam kết của Đạo luật Phí người dùng thuốc kê đơn (PDUFA). Do số lượng hồ sơ nộp lớn với định dạng đa dạng gây phức tạp cho công tác thẩm định, FDA đã ban hành các yêu cầu bắt buộc về tiêu chuẩn dữ liệu và nộp hồ sơ điện tử.",
+   "background_en": "The CDER Data Standards Program was established in 2010 to standardize data and help FDA meet its performance goals under the Prescription Drug User Fee Act (PDUFA) commitments. Due to the massive volume of submissions in varied formats complicating the review process, FDA has established mandatory requirements for data standards and electronic submissions.",
+   "details_vi": [
+    "CDER và CBER đã phát hành Kế hoạch Hành động Chung về Tiêu chuẩn Dữ liệu phiên bản 2.5 vào tháng 12 năm 2026, tiếp nối Báo cáo Đánh giá Thường niên năm 2025 công bố vào tháng 6 năm 2026.",
+    "Chương trình phối hợp với các tổ chức phát triển tiêu chuẩn (SDOs), ngành công nghiệp và các bên liên quan để xác định nhu cầu, ưu tiên và phát triển các tiêu chuẩn dữ liệu mới khi các thông số kỹ thuật hiện hành chưa đầy đủ.",
+    "Các điểm nổi bật của chương trình bao gồm việc công bố Hướng dẫn dành cho ngành về Cung cấp Hồ sơ Quy định dưới Định dạng Điện tử – Thông số kỹ thuật eCTD.",
+    "Đáng chú ý trong Module 3 của eCTD là việc chuẩn hóa các yếu tố dữ liệu, thuật ngữ và cấu trúc dữ liệu về Chất lượng Dược phẩm, Hóa học, Sản xuất và Kiểm soát (PQ/CMC) nhằm tự động hóa các phân tích chính.",
+    "Chương trình cũng thúc đẩy việc áp dụng các tiêu chuẩn Nhận diện Sản phẩm Dược phẩm (IDMP) của ISO để xác định thông tin sản phẩm phục vụ chia sẻ dữ liệu khu vực và toàn cầu.",
+    "FDA đang thử nghiệm sử dụng tiêu chuẩn HL7 FHIR như một giải pháp thay thế cho Nhãn sản phẩm có cấu trúc (SPL) nhằm đánh giá khả năng hỗ trợ chức năng và các trường hợp sử dụng tương đương.",
+    "Các tiêu chuẩn dữ liệu khác bao gồm tiêu chuẩn dữ liệu nghiên cứu (lâm sàng và phi lâm sàng), tiêu chuẩn nhãn sản phẩm, tiêu chuẩn công nghệ thông tin y tế và tiêu chuẩn báo cáo an toàn sau khi lưu hành."
+   ],
+   "details_en": [
+    "CDER and CBER released the Data Standards Program Joint Action Plan version 2.5 in December 2026, following the release of the CBER-CDER Data Standards Program 2025 Annual Assessment in June 2026.",
+    "The program collaborates with Standards Development Organizations (SDOs), industry, and stakeholders to identify needs, set priorities, and develop new data standards when current specifications are unavailable or inadequate.",
+    "Program highlights include the publication of the final Guidance for Industry on Providing Regulatory Submissions in Electronic Format – eCTD Specifications.",
+    "A major focus within eCTD Module 3 is Pharmaceutical Quality Chemistry Manufacturing and Control (PQ/CMC) data elements, terminologies, and data structures to enable automation of key analyses.",
+    "The program also adopts ISO Identification of Medicinal Product (IDMP) standards to define medicinal product information for regional and global data sharing.",
+    "FDA is examining HL7 FHIR as an alternative to Structured Product Labeling (SPL) to evaluate whether it can support the same functionality and use cases.",
+    "Other core data standards include study data standards (clinical and nonclinical), product labeling submissions, health information technology standards, and postmarketing safety reporting standards."
+   ],
+   "affected_vi": "Các công ty dược phẩm và nhà tài trợ nộp hồ sơ xin cấp phép lưu hành thuốc và sinh phẩm cho CDER và CBER của FDA, cùng các nhà phát triển hệ thống công nghệ thông tin y tế.",
+   "affected_en": "Pharmaceutical companies and sponsors submitting drug and biologic applications to FDA's CDER and CBER, as well as developers of health information technology systems.",
+   "timeline": [
+    {
+     "date": "2026-12",
+     "event_vi": "Phát hành Kế hoạch Hành động Chung về Tiêu chuẩn Dữ liệu CDER-CBER phiên bản 2.5",
+     "event_en": "Published the CDER-CBER Data Standards Program Joint Action Plan v2.5"
+    },
+    {
+     "date": "2026-06",
+     "event_vi": "Công bố Đánh giá Thường niên Chương trình Tiêu chuẩn Dữ liệu CBER-CDER năm 2025",
+     "event_en": "Published the CBER-CDER Data Standards Program 2025 Annual Assessment"
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp nộp hồ sơ vào FDA cần theo dõi sát sao Danh mục Tiêu chuẩn Dữ liệu của FDA (FDA Data Standards Catalog) để cập nhật các yêu cầu định dạng bắt buộc mới nhất.",
+    "Cần chuẩn bị sẵn sàng kỹ thuật eCTD, đặc biệt là các cấu trúc dữ liệu Module 3 PQ/CMC và lộ trình áp dụng chuẩn IDMP.",
+    "Theo dõi các thử nghiệm đối với HL7 FHIR thay thế cho SPL để có sự chuẩn bị chuyển đổi phù hợp trong tương lai.",
+    "Tham gia đóng góp ý kiến đối với các dự thảo hướng dẫn và tiêu chuẩn dữ liệu mới được FDA đăng tải trên Federal Register."
+   ],
+   "implications_en": [
+    "Companies submitting applications to the FDA should closely monitor the FDA Data Standards Catalog for updates on mandatory formatting requirements.",
+    "Prepare technical eCTD capabilities, specifically focusing on Module 3 PQ/CMC data structures and the adoption roadmap for IDMP standards.",
+    "Monitor ongoing evaluations of HL7 FHIR as an alternative to SPL to prepare for potential future transitions.",
+    "Participate in public commenting on proposed data standards and draft guidances published by the FDA in the Federal Register."
+   ],
+   "source_excerpt": "What’s New December 2026 CDER-CBER Data Standards Program Joint Action Plan v2.5 (PDF - 285 KB) June 2026 CBER-CDER Data Standards Program 2025 Annual Assessment (PDF - 410 KB) The Center for Drug Evaluation and Research (CDER) established the Data Standards Program in 2010. The program leads CDER’s efforts to standardize data and help FDA meet its performance goals under the Prescription Drug User Fee Act (PDUFA) commitment. Under the PDUFA commitment, new data standards and electronic submission requirements have been established for submissions to CDER and the Center for Biologics Evaluation and Research (CBER). Program Overview Each year, CDER receives more than 300,000 submissions, amounting to millions of pieces of data. CDER reviews the data to bring lifesaving new drugs to market while protecting public health. The data can arrive in a wide variety of formats and even on paper, complicating the review process. To help simplify the process, more than a decade ago, FDA began requiring that certain submissions meet data standards. The CDER Data Standards Program does the following: Identifies data standards needs Determines priorities for these needs Works with organizations that develop standards, industry, and other stakeholders to find or develop the necessary standards Where current standard specifications are unavailable or inadequate, CDER plans to engage appropriate Standards Development Organizations (SDOs), as well as industry and other stakeholders, to develop new standards through SDO processes. Learn more about the Data Standards Program Strategic Plan and Board . Program Highlights Here are some of the accomplishments to date: Data Standards Program Strategic Plan and Board Published Final Guidance for Industry: Providing Regulatory Submissions in Electronic Format – eCTD Specifications Pharmaceutical Quality Chemistry Manufacturing and Control (PQ/CMC): Identify and standardize data elements, terminologies, and data structures to enable automation of key analyses of eCTD module 3 data. PQCMC ISO Identification of Medicinal Product (IDMP) standards: Adoption of IDMP standards to define medicinal product information for regional and global data sharing. IDMP SPL FHIR: Examining HL7 FHIR as an alternative to Structured Product Labeling (SPL) and determine if an HL7 FHIR implementation can support the same functionality and use cases as the current SPL standard. Conduct ongoing evaluations of where data quality can be further improved …"
+  }
  },
  {
   "id": "d9f3c8bc0d32",
@@ -24023,7 +24353,54 @@
   "relevant": true,
   "cluster_id": "191ba92e9f03",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Trang thông tin ấn phẩm và tiêu chuẩn của WHO cung cấp các tài liệu hướng dẫn, báo cáo kỹ thuật và chính sách y tế mới nhất liên quan đến dược phẩm và sinh phẩm. Các ấn phẩm này cập nhật các khuyến nghị khẩn cấp và định hướng chính sách y tế toàn cầu.",
+   "background_en": "The WHO norms and standards publications page provides the latest guidance documents, technical reports, and health policies related to pharmaceuticals and biological products. These publications update emergency recommendations and global health policy directions.",
+   "details_vi": [
+    "WHO công bố hướng dẫn khẩn cấp về việc sử dụng vắc-xin Ebola đã được cấp phép (Ervebo®) trong đợt bùng phát bệnh do vi-rút Bundibugyo (BVD) vào ngày 29 tháng 12 năm 2026.",
+    "Bản hướng dẫn tạm thời này cập nhật các khuyến nghị của WHO về việc sử dụng vắc-xin Ervebo® để ứng phó với dịch bệnh BVD.",
+    "Vào ngày 21 tháng 12 năm 2026, WHO phát hành tóm tắt chính sách nhằm định hướng lại các dịch vụ sức khỏe bà mẹ và trẻ sơ sinh tập trung vào tính liên tục, chất lượng và sự hợp tác.",
+    "Báo cáo cuộc họp lần thứ 19 của Nhóm Cố vấn Chiến lược và Kỹ thuật về các Bệnh Nhiệt đới Bỏ quên (STAG-NTD) được công bố vào ngày 21 tháng 12 năm 2026.",
+    "Vào ngày 18 tháng 12 năm 2026, tài liệu hướng dẫn và thực hành về sức khỏe tâm thần, nhân quyền và pháp luật cũng được phát hành nhằm hỗ trợ các quốc gia cải cách pháp lý."
+   ],
+   "details_en": [
+    "WHO published emergency guidance on the use of the licensed Ebola vaccine (Ervebo®) during a Bundibugyo virus disease (BVD) outbreak on December 29, 2026.",
+    "This interim guidance updates WHO recommendations on deploying the Ervebo® vaccine in response to BVD outbreaks.",
+    "On December 21, 2026, WHO released a policy brief to reorient maternal and newborn health services around continuity, quality, and collaboration.",
+    "The report of the 19th meeting of the Strategic and Technical Advisory Group for Neglected Tropical Diseases (STAG-NTD) was published on December 21, 2026.",
+    "Guidance and practice documents on mental health, human rights, and legislation were also issued on December 18, 2026, to assist countries in legislative reforms."
+   ],
+   "affected_vi": "Các cơ quan quản lý y tế quốc gia, nhà sản xuất vắc-xin và sinh phẩm, cùng các nhà hoạch định chính sách y tế.",
+   "affected_en": "National health regulatory authorities, vaccine and biological manufacturers, and public health policy-makers.",
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "event_vi": "Công bố hướng dẫn khẩn cấp của WHO về việc sử dụng vắc-xin Ebola Ervebo® trong đợt bùng phát vi-rút Bundibugyo.",
+     "event_en": "Publication of WHO emergency guidance on the use of Ervebo® Ebola vaccine during Bundibugyo virus outbreak."
+    },
+    {
+     "date": "2026-12-21",
+     "event_vi": "Công bố tóm tắt chính sách về dịch vụ sức khỏe bà mẹ, trẻ sơ sinh và báo cáo cuộc họp STAG-NTD lần thứ 19.",
+     "event_en": "Publication of policy brief on maternal and newborn health services and the 19th STAG-NTD meeting report."
+    },
+    {
+     "date": "2026-12-18",
+     "event_vi": "Phát hành hướng dẫn về sức khỏe tâm thần, nhân quyền và pháp luật.",
+     "event_en": "Release of guidance on mental health, human rights, and legislation."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi các cập nhật hướng dẫn khẩn cấp của WHO đối với vắc-xin và sinh phẩm khi đánh giá hồ sơ đăng ký trong tình huống y tế công cộng khẩn cấp.",
+    "Tham khảo các tiêu chuẩn và tài liệu kỹ thuật của WHO để cập nhật yêu cầu chất lượng và an toàn cho sản phẩm sinh phẩm tại thị trường Việt Nam."
+   ],
+   "implications_en": [
+    "Monitor WHO emergency guidance updates for vaccines and biologicals when evaluating registration dossiers during public health emergencies.",
+    "Reference WHO technical standards and documents to update quality and safety requirements for biological products in the Vietnamese market."
+   ],
+   "source_excerpt": "Skip to main content Publications If you cannot find a publication on our website, please search WHO’s publications repository directly. Browse selected WHO publications below. HealthTopic publicationtype CountriesAreas Year 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1992 1991 1990 PublishingOffices Unfortunately we don't have any results matching your criteria. Your predefined filter criteria are invalid. 29 December 2026 WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:... This interim guidance updates WHO recommendations on the use of the licensed Ebola vaccine Ervebo® during Bundibugyo virus disease (BVD) outbreaks,... Download Read More 21 December 2026 Reorienting maternal and newborn health services around continuity, quality and collaboration: transitioning... This policy brief provides policy-makers and decision-makers with practical actions to support the transition from fragmented maternal and newborn health... Download Read More 21 December 2026 Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical... The 19th meeting of the Strategic and Technical Advisory Group for Neglected Tropical Diseases (STAG-NTD) was held at the headquarters of the World Health... Download Read More 18 December 2026 Mental health, human rights and legislation: guidance and practice Mental health is growing as a public health priority and human rights imperative, and an increasing number of countries are wishing to adopt or reform... Download Read More"
+  }
  },
  {
   "id": "2031c257e17a",
@@ -24299,7 +24676,8 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "9a31572c5cda",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1
  },
  {
   "id": "b6849126e938",
@@ -24363,7 +24741,8 @@
   "relevant": true,
   "cluster_id": "c9e6bd9f6bbf",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1
  },
  {
   "id": "927cfd25b676",
@@ -24425,7 +24804,8 @@
   "relevant": true,
   "cluster_id": "d79fa2ea860c",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1
  },
  {
   "id": "c085e8085a63",
@@ -24780,7 +25160,50 @@
    "Features the updated 2026 procedure for prequalification of pharmaceutical products (TRS No. 1067, Annex 4)."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu kỹ thuật số TRS 948 Annex 4 của WHO quy định chi tiết về thủ tục Hồ sơ chính hoạt chất (Active Pharmaceutical Ingredient Master File - APIMF) trong khuôn khổ Chương trình Tiền thẩm định thuốc của WHO (WHO Prequalification). Văn bản này được xây dựng dựa trên hướng dẫn của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) và đặt ra các tiêu chuẩn nhằm bảo vệ sở hữu trí tuệ của nhà sản xuất API trong khi vẫn đảm bảo đơn vị nộp hồ sơ thành phẩm thuốc (FPP) chịu trách nhiệm toàn diện về chất lượng thuốc.",
+   "background_en": "WHO Technical Report Series No. 948, Annex 4 details the Active Pharmaceutical Ingredient Master File (APIMF) procedure within the WHO Prequalification of Medicines Programme. This document is based on the European Medicines Agency (EMA) active substance master file guidelines and establishes standards to protect API manufacturers' intellectual property while ensuring finished pharmaceutical product (FPP) applicants assume full responsibility for product quality.",
+   "details_vi": [
+    "Hồ sơ APIMF được chia thành hai phần riêng biệt vật lý: Phần mở (Open Part - OP) chứa thông tin không bảo mật đối với người nộp hồ sơ FPP và Phần hạn chế (Restricted Part - RP) chứa các thông tin bảo mật về quy trình sản xuất chi tiết.",
+    "Cấu trúc số phiên bản của OP và RP phải tuân theo định dạng chuẩn bao gồm tên chủ sở hữu APIMF, tên hoạt chất, loại phần (OP hoặc RP), số phiên bản và ngày tháng theo định dạng yyyy-mm-dd.",
+    "Phần mở (OP) bao gồm thông tin chung, quy trình sản xuất tóm tắt bằng lưu đồ, kiểm soát các bước tới hạn, đặc tính hóa, kiểm tra hoạt chất, chất chuẩn và dữ liệu độ ổn định.",
+    "Phần hạn chế (RP) chứa mô tả chi tiết từng bước của phương pháp sản xuất, điều kiện vận hành phản ứng, dữ liệu thẩm định quy trình, kiểm soát vật liệu và các thông tin liên quan đến bí quyết kỹ thuật.",
+    "Chủ sở hữu APIMF chỉ nộp hồ sơ một lần cho WHO, độc lập với số lượng hồ sơ FPP tham chiếu, và việc nộp này phải được đồng bộ hóa với thời điểm nộp hồ sơ FPP đầu tiên.",
+    "Người nộp hồ sơ tiền thẩm định FPP phải nộp kèm 'Thư cho phép' (Letter of access) và đảm bảo các thông số kỹ thuật của API trong hồ sơ sản phẩm phải thống nhất với APIMF.",
+    "Mọi thay đổi đối với APIMF phải được thông báo trước cho WHO và tất cả các đơn vị nộp hồ sơ FPP liên quan thông qua thủ tục báo cáo thay đổi (variation) phù hợp với đầy đủ tài liệu so sánh cũ - mới."
+   ],
+   "details_en": [
+    "The APIMF is physically divided into two separate parts: the Open Part (OP) containing non-confidential information for the FPP applicant, and the Restricted Part (RP) containing confidential detailed manufacturing process information.",
+    "Version numbers for the OP and RP must follow a standard structure including the APIMF holder's name, active ingredient name, part type (OP or RP), version number, and date in yyyy-mm-dd format.",
+    "The Open Part (OP) covers general information, a brief manufacturing process flowchart, control of critical steps, characterization, API control, reference standards, and stability data.",
+    "The Restricted Part (RP) contains detailed descriptions of individual manufacturing steps, reaction operating conditions, process validation data, control of materials, and know-how information.",
+    "The APIMF holder submits the master file to WHO only once, independently of the number of referencing FPP dossiers, synchronized with the submission of the first referencing FPP dossier.",
+    "FPP prequalification applicants must submit a 'Letter of access' alongside their product dossier and ensure that their API specifications align with the APIMF.",
+    "Any modifications to the APIMF must be notified in advance to WHO and all referencing FPP applicants through appropriate variation procedures, supported by comprehensive old-versus-new comparison documentation."
+   ],
+   "affected_vi": "Các nhà sản xuất hoạt chất (API) muốn bảo vệ thông tin sở hữu trí tuệ và các nhà sản xuất thành phẩm thuốc (generic FPP) tham gia Chương trình Tiền thẩm định thuốc của WHO.",
+   "affected_en": "Active pharmaceutical ingredient (API) manufacturers wishing to protect intellectual property and finished generic pharmaceutical product (FPP) manufacturers participating in the WHO Prequalification Programme.",
+   "timeline": [
+    {
+     "date": "2008",
+     "event_vi": "WHO ban hành hướng dẫn về thủ tục Hồ sơ chính hoạt chất (APIMF) thuộc TRS số 948, Annex 4.",
+     "event_en": "WHO published the guidelines on the active pharmaceutical ingredient master file (APIMF) procedure under TRS No. 948, Annex 4."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất dược phẩm Việt Nam khi xuất khẩu hoặc tham gia đấu thầu qua chương trình WHO PQ cần tuân thủ cấu trúc OP/RP khi sử dụng APIMF.",
+    "Cần thiết lập cơ chế phối hợp chặt chẽ giữa nhà sản xuất FPP tại Việt Nam và nhà sản xuất API nước ngoài để đảm bảo cập nhật kịp thời các thay đổi (variation) của APIMF.",
+    "Đảm bảo các thông số kỹ thuật của API trong hồ sơ đăng ký thuốc tại Cục Quản lý Dược (DAV) hoặc WHO phải đồng bộ và có phương pháp kiểm nghiệm được thẩm định đầy đủ."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical manufacturers exporting or bidding through WHO PQ programmes must strictly follow the OP/RP structure when utilizing APIMFs.",
+    "Establish robust communication channels between FPP manufacturers and foreign API suppliers to ensure timely updates and notifications of any APIMF variations.",
+    "Ensure that API specifications in drug dossiers submitted to DAV or WHO are consistent and supported by fully validated analytical methods."
+   ],
+   "source_excerpt": "103 © World Health Organization WHO Technical Report Series, No. 948, 2008 Annex 4 Guidelines on active pharmaceutical ingredient master ﬁ le procedure1,26,2 1. Introduction 2. Scope 3. Content of the active pharmaceutical ingredient master ﬁ le (APIMF) 3.1 Open part of APIMF 3.2 Restricted part of APIMF 4. Use of the APIMF procedure 5. Steps of the APIMF procedure 6. Content of the product dossier when the APIMF procedure is used 7. Changes and updates to the APIMF Appendix 1 Template letter of access Appendix 2 Part of covering letter to be submitted by the APIMF holder to WHO 1 These guidelines are based on the approach described in the Consultation draft guideline on active substance master ﬁ le procedure. London, European Medicines Agency, 2005 (document CPMP/QWP/227/02 Rev 2). 2 The APIMF procedure guidelines do not apply to biological APIs. 104 1. Introduction The main objective of the Active Pharmaceutical Ingredient Master File (APIMF) procedure is to allow valuable conﬁ dential intellectual property or “know-how” of the manufacturer of the active pharmaceutical ingredient (API) to be protected, while at the same time allowing the applicant for prequaliﬁ cation or prequaliﬁ cation variation (from now on named in the text as the applicant) to take full responsibility for the ﬁ nished pharmaceutical product (FPP) and the quality and quality control of the API. The WHO Prequaliﬁ cation Programme thus has access to all the information necessary for an evaluation of the suitability of the use of the API in the FPP. The APIMF procedure is a possibility offered to applicants for WHO prequaliﬁ cation of medicinal products and the manufacturers of their APIs. Other means of submission of scientiﬁ c data on the API include: — a valid certiﬁ cate of suitability of pharmacopoeial monographs with which the API complies with all appendices, and adding information which is not covered by the certiﬁ cate; — by submitting scientiﬁ c information on the API to the extent available and organized according to the current guidance documents, available on the WHO Prequaliﬁ cation web site (http://www.who.int/prequal/). In this case, the API manufacturer should provide a signed declaration that the synthesis and subsequent puriﬁ cation is conducted in accordance with what is presented in the dossier. In addition, the WHO pharmaceutical starting materials certiﬁ cation scheme (SMACS) can be used to attest the relevant data as covered in the scheme. (WHO Expert Committee …"
+  }
  },
  {
   "id": "431606cb3c5a",
@@ -24815,7 +25238,52 @@
    "Divided into an open part and a restricted part."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này cung cấp hướng dẫn toàn diện về thủ tục Hồ sơ tổng quan dược chất (APIMF) nhằm bảo vệ quyền sở hữu trí tuệ và bí quyết công nghệ của nhà sản xuất dược chất (API), đồng thời đảm bảo đơn vị nộp hồ sơ tiền thẩm định chịu trách nhiệm hoàn toàn về sản phẩm dược phẩm hoàn chỉnh (FPP). Cấu trúc của APIMF tuân theo định dạng Tài liệu Kỹ thuật Chung (CTD) của ICH và được chia thành phần mở (open part) và phần hạn chế (restricted part). Hướng dẫn này được xây dựng dựa trên phương pháp tiếp cận của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) và áp dụng trong Chương trình Tiền thẩm định của WHO.",
+   "background_en": "This document provides comprehensive guidance on the Active Pharmaceutical Ingredient Master File (APIMF) procedure to protect the valuable intellectual property and know-how of active pharmaceutical ingredient (API) manufacturers, while ensuring that the finished pharmaceutical product (FPP) applicant takes full responsibility for the product. The structure of the APIMF follows the ICH Common Technical Document (CTD) format and is divided into an open part and a restricted part. These guidelines are based on the approach described by the European Medicines Agency (EMA) and apply within the WHO Prequalification Programme.",
+   "details_vi": [
+    "Mục tiêu chính của thủ tục APIMF là bảo vệ thông tin mật và bí quyết công nghệ của nhà sản xuất API, trong khi vẫn cung cấp cho WHO và đơn vị nộp hồ sơ đầy đủ dữ liệu để đánh giá sự phù hợp của API trong FPP.",
+    "Hồ sơ APIMF được chia thành hai phần riêng biệt: Phần mở (Open Part - OP) chứa thông tin không bảo mật đối với đơn vị nộp hồ sơ FPP nhưng vẫn là tài liệu bảo mật đối với bên thứ ba, và Phần hạn chế (Restricted Part - RP) chứa thông tin bảo mật chi tiết về quy trình sản xuất và kiểm soát.",
+    "Phần mở (OP) bao gồm thông tin chung, nhà sản xuất, mô tả quy trình sản xuất tóm tắt, kiểm soát các bước trung gian có liên quan, đặc tính (cấu trúc, tạp chất), kiểm soát API (tiêu chuẩn, phương pháp phân tích, thẩm định, phân tích lô), chất chuẩn, hệ thống nút đóng gói và dữ liệu độ ổn định.",
+    "Phần hạn chế (RP) bao gồm mô tả chi tiết quy trình sản xuất (điều kiện vận hành phản ứng, thẩm định bước tới hạn), kiểm soát vật liệu, kiểm soát quá trình, phát triển quy trình sản xuất, thông tin chi tiết về tạp chất và biện minh tiêu chuẩn liên quan đến mô tả quá trình sản xuất.",
+    "Cấu trúc số phiên bản của OP và RP phải độc lập, duy nhất và tuân theo định dạng: Tên chủ sở hữu APIMF / Tên API / OP hoặc RP / số phiên bản / ngày tháng theo định dạng yyyy-mm-dd.",
+    "Thủ tục APIMF áp dụng khi không có chuyên luận trong Dược điển Quốc tế, Châu Âu, Mỹ hoặc Nhật Bản, hoặc khi áp dụng tiêu chuẩn nội bộ của nhà sản xuất; thủ tục này cũng có thể áp dụng khi có chuyên luận dược điển.",
+    "DMF của API đã được đánh giá bởi cơ quan quản lý dược phẩm thuộc các quốc gia tham gia ICH có thể được chấp nhận mà không cần đánh giá lại nếu nộp toàn bộ DMF cho WHO, có báo cáo đánh giá hoặc chứng minh API được sử dụng trong FPP đã được phê duyệt tại các nước ICH và chủ sở hữu DMF cam kết không thay đổi quy trình sản xuất.",
+    "Chủ sở hữu APIMF phải nộp hồ sơ APIMF cho WHO một lần duy nhất, đồng thời với thời điểm nộp hồ sơ sản phẩm đầu tiên tham chiếu đến APIMF đó, kèm theo thư ủy quyền (letter of access) và tóm tắt chất lượng cho OP và RP.",
+    "Đơn vị nộp hồ sơ tiền thẩm định phải đảm bảo có quyền tiếp cận thông tin sản xuất API hiện tại, bao gồm phiên bản OP mới nhất trong hồ sơ sản phẩm, và các tiêu chuẩn kiểm soát API phải thống nhất với APIMF.",
+    "Mọi thay đổi đối với APIMF phải được thông báo cho WHO và tất cả các đơn vị nộp hồ sơ có liên quan thông qua thủ tục thay đổi (variation), kèm theo thư che chở (covering letter) tóm tắt các thay đổi và so sánh nội dung cũ và mới."
+   ],
+   "details_en": [
+    "The main objective of the APIMF procedure is to protect confidential intellectual property and know-how of the API manufacturer while providing WHO and applicants with sufficient data to evaluate the suitability of the API in the FPP.",
+    "The APIMF scientific information is physically divided into two separate parts: the Open Part (OP) containing information considered non-confidential to the FPP applicant but still confidential to third parties, and the Restricted Part (RP) containing detailed confidential manufacturing and control information.",
+    "The Open Part (OP) covers general information, manufacturers, a brief description of the manufacturing process, control of critical steps, characterization (structure, impurities), API control (specifications, analytical procedures, validation, batch analysis), reference standards, container closure system, and stability data.",
+    "The Restricted Part (RP) covers the remaining information such as a detailed description of the manufacturing method (reaction operating conditions, validation data), control of materials, process validation, process development, impurity details, and justification of specifications related to the detailed manufacturing description.",
+    "Version numbers for the OP and RP must be unique and follow the structure: Name of APIMF holder / Name of API / OP or RP / version number / date in yyyy-mm-dd format.",
+    "The APIMF procedure applies when no monograph exists in The International, European, United States, or Japanese Pharmacopoeia, or when an in-house standard is declared, and can also be used when pharmacopoeial monographs exist.",
+    "An API Drug Master File (DMF) assessed by a drug regulatory authority in ICH-participating countries can be accepted without further evaluation if the complete DMF is submitted to WHO, an assessment report is available or proof of approval in an ICH country is provided, and the holder declares no manufacturing changes.",
+    "The APIMF holder must submit the APIMF to WHO independently only once, synchronized with the first FPP dossier referencing it, along with a letter of access and quality summaries for the RP and OP.",
+    "The FPP applicant is responsible for ensuring access to current API manufacture information, including including the latest OP version in the product dossier, and ensuring API specifications are consistent with the APIMF.",
+    "Any changes to the APIMF must be notified to WHO and relevant applicants via an appropriate variation procedure, accompanied by a covering letter summarizing the changes and comparing old and new contents."
+   ],
+   "affected_vi": "Các nhà sản xuất dược chất (API), các đơn vị nộp hồ sơ đăng ký tiền thẩm định sản phẩm dược phẩm hoàn chỉnh (FPP) chứa dược chất đa nguồn (generic), và Chương trình Tiền thẩm định của WHO.",
+   "affected_en": "Active pharmaceutical ingredient (API) manufacturers, applicants submitting dossiers for the prequalification of multisource (generic) finished pharmaceutical products (FPPs), and the WHO Prequalification Programme.",
+   "timeline": [],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất và đăng ký thuốc cần nắm vững cấu trúc tách biệt thành Phần mở (OP) và Phần hạn chế (RP) theo định dạng CTD khi phối hợp với nhà cung cấp API nước ngoài.",
+    "Khi sử dụng chiến lược APIMF, cần đảm bảo đồng bộ hóa thời điểm nộp hồ sơ sản phẩm FPP với việc nộp APIMF và thư ủy quyền (letter of access) tới cơ quan đánh giá.",
+    "Theo dõi chặt chẽ mọi thay đổi kỹ thuật từ phía nhà sản xuất API và kịp thời nộp hồ sơ báo cáo thay đổi (variation) đối với các nội dung ảnh hưởng đến phần mở hoặc tiêu chuẩn chất lượng của FPP.",
+    "Đảm bảo các tiêu chuẩn kiểm soát chất lượng API trong hồ sơ sản phẩm FPP phải nhất quán với các thông số kỹ thuật được quy định trong phần mở của APIMF hoặc giấy chứng nhận phù hợp (CEP)."
+   ],
+   "implications_en": [
+    "Pharmaceutical manufacturers and regulatory affairs professionals should master the split structure of Open Part (OP) and Restricted Part (RP) in CTD format when collaborating with foreign API suppliers.",
+    "When utilizing the APIMF procedure, ensure synchronization between the submission of the FPP product dossier and the submission of the APIMF and letter of access to the reviewing authority.",
+    "Closely monitor any technical changes from API manufacturers and timely submit variation applications for changes affecting the open part or the quality specifications of the FPP.",
+    "Ensure that API quality control specifications within the FPP product dossier are consistent with the specifications outlined in the APIMF open part or Certificate of Suitability (CEP)."
+   ],
+   "source_excerpt": "103 © World Health Organization WHO Technical Report Series, No. 948, 2008 Annex 4 Guidelines on active pharmaceutical ingredient master ﬁ le procedure1,26,2 1. Introduction 2. Scope 3. Content of the active pharmaceutical ingredient master ﬁ le (APIMF) 3.1 Open part of APIMF 3.2 Restricted part of APIMF 4. Use of the APIMF procedure 5. Steps of the APIMF procedure 6. Content of the product dossier when the APIMF procedure is used 7. Changes and updates to the APIMF Appendix 1 Template letter of access Appendix 2 Part of covering letter to be submitted by the APIMF holder to WHO 1 These guidelines are based on the approach described in the Consultation draft guideline on active substance master ﬁ le procedure. London, European Medicines Agency, 2005 (document CPMP/QWP/227/02 Rev 2). 2 The APIMF procedure guidelines do not apply to biological APIs. 104 1. Introduction The main objective of the Active Pharmaceutical Ingredient Master File (APIMF) procedure is to allow valuable conﬁ dential intellectual property or “know-how” of the manufacturer of the active pharmaceutical ingredient (API) to be protected, while at the same time allowing the applicant for prequaliﬁ cation or prequaliﬁ cation variation (from now on named in the text as the applicant) to take full responsibility for the ﬁ nished pharmaceutical product (FPP) and the quality and quality control of the API. The WHO Prequaliﬁ cation Programme thus has access to all the information necessary for an evaluation of the suitability of the use of the API in the FPP. The APIMF procedure is a possibility offered to applicants for WHO prequaliﬁ cation of medicinal products and the manufacturers of their APIs. Other means of submission of scientiﬁ c data on the API include: — a valid certiﬁ cate of suitability of pharmacopoeial monographs with which the API complies with all appendices, and adding information which is not covered by the certiﬁ cate; — by submitting scientiﬁ c information on the API to the extent available and organized according to the current guidance documents, available on the WHO Prequaliﬁ cation web site (http://www.who.int/prequal/). In this case, the API manufacturer should provide a signed declaration that the synthesis and subsequent puriﬁ cation is conducted in accordance with what is presented in the dossier. In addition, the WHO pharmaceutical starting materials certiﬁ cation scheme (SMACS) can be used to attest the relevant data as covered in the scheme. (WHO Expert Committee …"
+  }
  },
  {
   "id": "cc0888a09356",
@@ -24852,7 +25320,52 @@
    "Provides guidance on technical and general data requirements."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này là hướng dẫn kỹ thuật do WHO ban hành (TRS số 970, Annex 4 năm 2012) nhằm đưa ra các khuyến nghị chi tiết về thông tin chất lượng đối với dược chất (API) và thuốc thành phẩm đa nguồn gốc (generic FPP). Văn bản này áp dụng định dạng Tài liệu kỹ thuật chung (CTD - ICH M4Q) để chuẩn hóa cấu trúc hồ sơ nộp cho Chương trình Tiền chất lượng thuốc của WHO (WHO Prequalification of Medicines Programme).",
+   "background_en": "This document is a technical guideline issued by WHO (TRS No. 970, Annex 4, 2012) providing detailed recommendations on quality information for active pharmaceutical ingredients (APIs) and multisource (generic) finished pharmaceutical products (FPPs). The document adopts the International Conference on Harmonisation (ICH) Common Technical Document (CTD - M4Q) format to standardize dossier submissions for the WHO Prequalification of Medicines Programme.",
+   "details_vi": [
+    "Hướng dẫn áp dụng đầy đủ cấu trúc định dạng mô-đun của CTD-Q (ICH M4Q), trong đó văn bản gốc của ICH M4Q được giữ nguyên bằng chữ in đậm và các hướng dẫn cụ thể bổ sung của WHO được in thường để làm rõ kỳ vọng đánh giá.",
+    "Phạm vi áp dụng bao gồm hồ sơ sản phẩm (PD) cho các thuốc đa nguồn chứa dược chất (API) tổng hợp hoặc bán tổng hợp đã có trước đó, trong đó API phải được phê duyệt trước bởi cơ quan quản lý nghiêm ngặt (SRA) hoặc bởi WHO.",
+    "Đối với phần dược chất (3.2.S API), người nộp đơn có thể lựa chọn một trong bốn phương thức nộp thông tin: (1) Tài liệu xác nhận tiền chất lượng API, (2) Giấy chứng nhận Phù hợp với chuyên luận Dược điển Châu Âu (CEP), (3) Quy trình Hồ sơ tổng thể dược chất (APIMF), hoặc (4) Cung cấp đầy đủ chi tiết trong hồ sơ sản phẩm (PD).",
+    "Phần mô tả thông tin chung và tính chất lý hóa của API yêu cầu làm rõ danh pháp, cấu trúc, mô tả vật lý, độ tan qua dải pH sinh lý (1.2–6.8), thể tích liều/độ tan theo Hệ thống Phân loại Sinh dược học (BCS), hiện tượng đa hình (polymorphism) và phân bố kích thước hạt.",
+    "Quy trình sản xuất API (3.2.S.2) yêu cầu cung cấp sơ đồ khối, tường thuật tuần tự quy trình, kiểm soát các bước tới hạn, thông tin về vật liệu khởi đầu cho tổng hợp (starting materials for synthesis) và dữ liệu thẩm định quy trình.",
+    "Về tạp chất (3.2.S.3.2), hướng dẫn yêu cầu thảo luận về các tạp chất tiềm năng và thực tế phát sinh từ quá trình tổng hợp, sản xuất hoặc phân hủy, đồng thời áp dụng các nguyên tắc báo cáo, định danh và định lượng theo các hướng dẫn Q3A/Q3B/Q3C của ICH.",
+    "Đối với thuốc thành phẩm (3.2.P FPP), hướng dẫn chi tiết các yêu cầu từ thành phần, quy trình sản xuất, kiểm soát nguyên liệu tá dược, kiểm soát các bước tới hạn, đến tiêu chuẩn chất lượng thành phẩm và dữ liệu ổn định."
+   ],
+   "details_en": [
+    "The guidelines fully adopt the modular format of the Common Technical Document - Quality (M4Q) developed by ICH, presenting the original ICH M4Q text in bold and WHO's additional specific guidance in plain text to clarify assessment expectations.",
+    "The scope applies to product dossiers (PDs) for multisource pharmaceutical products containing existing synthetic or semi-synthetic APIs previously approved by a stringent regulatory authority (SRA) or by WHO.",
+    "For the active pharmaceutical ingredient (3.2.S API), applicants may choose one of four submission options: (1) Confirmation of API prequalification document, (2) Certificate of Suitability of the European Pharmacopoeia (CEP), (3) Active Pharmaceutical Ingredient Master File (APIMF) procedure, or (4) Full details in the PD.",
+    "General information and physicochemical properties of the API require clarification on nomenclature, structure, physical description, solubility over the physiological pH range (1.2–6.8), dose/solubility volume according to the Biopharmaceutics Classification System (BCS), polymorphism, and particle size distribution.",
+    "The API manufacturing process (3.2.S.2) requires a flow diagram, sequential narrative, controls of critical steps, information on starting materials for synthesis, and process validation data.",
+    "Regarding impurities (3.2.S.3.2), the guideline requires a discussion of potential and actual impurities arising from synthesis, manufacture, or degradation, applying reporting, identification, and qualification principles in line with ICH Q3A/Q3B/Q3C guidelines.",
+    "For the finished pharmaceutical product (3.2.P FPP), detailed requirements cover composition, manufacturing process, control of excipients, control of critical steps, finished product specifications, and stability data."
+   ],
+   "affected_vi": "Các nhà sản xuất dược chất (API), nhà sản xuất thuốc thành phẩm (FPP) và các công ty đăng ký thuốc nộp hồ sơ xin cấp phép hoặc tiền chất lượng sản phẩm qua Chương trình Tiền chất lượng thuốc của WHO.",
+   "affected_en": "Active pharmaceutical ingredient (API) manufacturers, finished pharmaceutical product (FPP) manufacturers, and pharmaceutical companies submitting dossiers for product registration or prequalification through the WHO Prequalification of Medicines Programme.",
+   "timeline": [
+    {
+     "date": "2012",
+     "event_vi": "WHO ban hành Báo cáo Kỹ thuật TRS số 970, Phụ lục 4 (Annex 4) bao gồm hướng dẫn này.",
+     "event_en": "WHO published Technical Report Series No. 970, Annex 4 containing these guidelines."
+    }
+   ],
+   "implications_vi": [
+    "Cần chuẩn bị hồ sơ chất lượng Module 3 theo đúng cấu trúc định dạng CTD (ICH M4Q) khi tham chiếu hoặc nộp hồ sơ theo tiêu chuẩn WHO.",
+    "Rà soát kỹ 4 lựa chọn nộp thông tin API (Xác nhận tiền chất lượng API, CEP, APIMF hoặc nộp đầy đủ trong PD) để chọn phương án tối ưu cho hồ sơ đăng ký.",
+    "Đảm bảo dữ liệu về độ tan theo pH, hiện tượng đa hình và phân bố kích thước hạt được nghiên cứu và trình bày đầy đủ đối với các API không phải loại tan tốt theo BCS.",
+    "Áp dụng chặt chẽ các ngưỡng báo cáo, định danh và định lượng tạp chất theo các hướng dẫn ICH Q3A/Q3B/Q3C tương ứng với liều dùng tối đa hàng ngày (MDD)."
+   ],
+   "implications_en": [
+    "Prepare Module 3 quality dossiers in strict accordance with the ICH CTD (M4Q) format structure when referencing or submitting dossiers under WHO standards.",
+    "Carefully evaluate the four API submission options (API prequalification confirmation, CEP, APIMF, or full details in PD) to select the optimal strategy for registration dossiers.",
+    "Ensure that data on pH-dependent solubility, polymorphism, and particle size distribution are thoroughly investigated and presented for APIs that are not BCS highly soluble.",
+    "Strictly apply impurity reporting, identification, and qualification thresholds following ICH Q3A/Q3B/Q3C guidelines corresponding to the maximum daily dose (MDD)."
+   ],
+   "source_excerpt": "121 Annex 4 Guidelines on submission of documentation for a multisource (generic) ﬁnished pharmaceutical product for the WHO Prequaliﬁcation of Medicines Programme: quality part 1. Introduction 122 1.1 Background 122 1.2 Objectives 122 1.3 Scope 123 1.4 General principles 123 1.5 Guidance on format 124 2. Glossary 125 3. Quality summaries 128 3.1 Module 2.3: Quality overall summary – product dossiers (QOS-PD) 128 3.2 Module 1.4.2: Quality information summary (QIS) 129 4. Module 3: Quality 129 4.1 Table of contents of Module 3 129 4.2 Body of data 129 3.2.S Drug substance (or active pharmaceutical ingredient (API)) 129 3.2.P Drug product (or ﬁnished pharmaceutical product (FPP)) 158 3.2.A Appendices 187 3.2.R Regional information 187 4.3 Literature references 189 References 189 Appendix 1 193 Recommendations for conducting and assessing comparative dissolution proﬁles 193 Appendix 2 195 Product quality review requirements for established multisource products 195 122 WHO Technical Report Series No. 970, 2012 WHO Expert Committee on Speciﬁcations for Pharmaceutical Preparations Forty-sixth report 1. Introduction 1.1 Background The Procedure for prequalification of pharmaceutical products (1) outlines the procedure and considerations for the process undertaken by WHO in providing United Nations agencies with advice on the acceptability, in principle, of pharmaceutical products for procurement by such agencies. It states: ‘‘This activity of WHO aims to facilitate access to priority essential medicines that meet WHO-recommended norms and standards of acceptable quality.’’ As mentioned in WHO Technical Report Series, No. 961 (1), in submitting an expression of interest (EOI) for product evaluation, the applicant should send a product dossier (PD) to the WHO focal point (together with the other data required), in the format specified in the WHO guidance documents on submitting product data and information. Through the International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use (ICH) process, considerable harmonization has been achieved on the organization for the Quality module of the registration documents with the issuance of the Common technical document (CTD) – quality (ICH M4Q) guideline (2). This format, recommended in the M4Q guideline for the quality information of registration applications, has become widely accepted by regulatory authorities both within and beyond the ICH regions. The current …"
+  }
  },
  {
   "id": "87686a4a6d3b",
@@ -24887,7 +25400,52 @@
    "Requests copies of marketing authorization and product information."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này là bản sửa đổi hướng dẫn của Tổ chức Y tế Thế giới (WHO) nhằm mở rộng phạm vi áp dụng, không chỉ dành riêng cho thuốc phát minh (innovator) mà còn bao gồm cả thuốc đa nguồn (generic/multisource) thành phẩm. Văn bản quy định rõ các thành phần hồ sơ và tài liệu cần nộp cho Chương trình Tiền chất lượng thuốc của WHO đối với các sản phẩm đã được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA).",
+   "background_en": "This document is a revision of the WHO guidelines extending the scope to include not only innovator finished pharmaceutical products (FPPs) but also multisource (generic) FPPs approved by Stringent Regulatory Authorities (SRAs). It specifies the documentation and dossier components required for submission to the WHO Prequalification of Medicines Programme.",
+   "details_vi": [
+    "Phạm vi áp dụng của hướng dẫn được mở rộng để bao gồm cả thuốc phát minh và thuốc đa nguồn (generic) thành phẩm được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA). Định nghĩa SRA bao gồm các thành viên ICH, quan sát viên ICH (EFTA/Swissmedic, Health Canada) hoặc các cơ quan liên kết thông qua thỏa thuận công nhận lẫn nhau (như Úc, Iceland, Liechtenstein, Na Uy).",
+    "Hồ sơ nộp bao gồm thư xin gia nhập (covering letter) xác nhận thông tin chính xác, sản phẩm giống hệt với sản phẩm đăng ký tại SRA và thực tế đang lưu hành tại quốc gia/vùng lãnh thổ của SRA tham chiếu.",
+    "Hồ sơ yêu cầu bản sao giấy phép lưu hành (Marketing Authorization) hoặc giấy tờ tương đương do SRA cấp, kèm theo bản sao giấy chứng nhận sản phẩm dược phẩm theo mẫu của WHO (WHO-type certificate) được điền đầy đủ.",
+    "Cần cung cấp thông tin sản phẩm đã được SRA phê duyệt bao gồm Tóm tắt đặc tính sản phẩm (SmPC), tờ hướng dẫn sử dụng (PIL), nhãn, và đường dẫn trang web của SRA chứa thông tin này, cùng với báo cáo đánh giá công khai (như EPAR Scientific Discussion) nếu có.",
+    "Yêu cầu danh sách nhà sản xuất thành phẩm và nhà sản xuất hoạt chất (API) đã được SRA phê duyệt bao gồm địa chỉ cơ sở sản xuất, cùng với danh mục các lô đã sản xuất cho thị trường SRA trong vòng 5 năm qua hoặc kể từ khi phê duyệt và bản đánh giá chất lượng sản phẩm gần nhất (Product Quality Review).",
+    "Hồ sơ phải bao gồm mẫu sản phẩm kèm bao bì thương mại để kiểm tra trực quan, kèm theo phiếu kiểm nghiệm (Certificate of Analysis), bản sao tiêu chuẩn chất lượng hiện hành của thành phẩm (kiểm xuất xưởng và hạn dùng) cùng phương pháp phân tích.",
+    "Yêu cầu nộp Bảng tóm tắt thông tin chất lượng (QIS-SRA) đã điền đầy đủ theo mẫu của Chương trình Tiền chất lượng WHO. Toàn bộ tài liệu phải bằng tiếng Anh hoặc có bản dịch tiếng Anh được chứng nhận và cung cấp dưới dạng điện tử.",
+    "Đối với các thay đổi sau tiền chất lượng (variations) hoặc gia hạn, nhà sản xuất phải nộp cho WHO bản sao quyết định phê duyệt thay đổi của SRA, kèm theo QIS-SRA sửa đổi, tài liệu sản phẩm và tiêu chuẩn chất lượng có đánh dấu thay đổi (track-change) bằng file Word.",
+    "WHO được thông báo ngay lập tức nếu sản phẩm bị thu hồi/ngừng lưu hành tại SRA hoặc có các vấn đề nghiêm trọng về an toàn, chất lượng. Các sản phẩm được phê duyệt tạm thời bởi US-FDA hoặc có ý kiến tích cực theo Điều 58 của Quy định EU số 726/2004 không nằm trong phạm vi của hướng dẫn này.",
+    "Điều kiện bảo quản ưu tiên đối với sản phẩm tiền chất lượng của WHO là 'không bảo quản trên 30 °C', dựa trên dữ liệu ổn định ở điều kiện dài hạn 30 °C/75% RH và cấp tốc 40 °C/75% RH."
+   ],
+   "details_en": [
+    "The scope of the guidelines is extended to apply to both innovator and multisource (generic) finished pharmaceutical products (FPPs) approved by Stringent Regulatory Authorities (SRAs). SRAs are defined as ICH members, ICH observers (EFTA/Swissmedic, Health Canada), or authorities associated through mutual recognition agreements (Australia, Iceland, Liechtenstein, Norway).",
+    "The submission must include a covering letter confirming that the submitted information is true, the FPP is identical in all respects to the SRA-registered product, and it is actually on the market of the reference SRA's country or region.",
+    "Applicants must submit a copy of the marketing authorization or equivalent issued by the reference SRA, along with a fully completed copy of the WHO-type certificate of a pharmaceutical product issued by the reference SRA.",
+    "Latest SRA-approved product information including SmPC, PIL, labelling, a web link to the SRA's approved product information, and public assessment reports such as the EPAR Scientific Discussion must be provided.",
+    "Lists of SRA-approved manufacturers of the FPP and active pharmaceutical ingredients (APIs) with physical addresses must be included, alongside a tabular listing of batches manufactured for the SRA market over the past five years and a copy of the most recent product quality review.",
+    "Physical product samples in market packaging for visual inspection with certificates of analysis, and copies of currently approved FPP specifications (release and shelf-life) with analytical procedures must be submitted.",
+    "A fully completed Quality Information Summary (QIS-SRA) template must be submitted. All documentation must be in English or accompanied by certified English translations and provided electronically.",
+    "For post-prequalification variations or renewals, WHO must receive copies of the SRA approval letters, revised QIS-SRA, updated product information and specifications with changes shown in track-change Word files immediately after SRA approval.",
+    "WHO must be informed immediately of any product discontinuation with the reference SRA or any critical safety/quality issues. Products with US-FDA tentative approval or positive opinions under Article 58 of EU Regulation (EC) No. 726/2004 are outside the scope.",
+    "The preferred storage condition for WHO-prequalified products is 'do not store above 30 °C', supported by stability data at long-term conditions of 30 °C/75% RH and accelerated conditions of 40 °C/75% RH."
+   ],
+   "affected_vi": "Các nhà sản xuất thuốc phát minh và thuốc đa nguồn (generic) thành phẩm có sản phẩm đã được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA) và có nhu cầu tham gia chương trình tiền chất lượng của WHO.",
+   "affected_en": "Manufacturers of innovator and multisource finished pharmaceutical products (FPPs) approved by Stringent Regulatory Authorities (SRAs) seeking WHO prequalification.",
+   "timeline": [],
+   "implications_vi": [
+    "Doanh nghiệp có thuốc được phê duyệt bởi các cơ quan quản lý nghiêm ngặt (SRA) có thể tận dụng hồ sơ đánh giá của SRA để nộp rút gọn vào chương trình tiền chất lượng của WHO theo bộ hồ sơ chuẩn hóa QIS-SRA.",
+    "Cần chú ý chuẩn bị đầy đủ các tài liệu pháp lý từ SRA như giấy chứng nhận sản phẩm dược phẩm (WHO-type certificate), báo cáo đánh giá công khai (EPAR) và bảng tóm tắt chất lượng QIS-SRA bằng tiếng Anh.",
+    "Các nhà sản xuất cần lưu ý duy trì điều kiện bảo quản sản phẩm theo khuyến cáo của WHO ('không bảo quản trên 30 °C') hoặc nộp bổ sung thay đổi nếu nhãn gốc của SRA khác điều kiện này.",
+    "Mọi thay đổi sau khi đạt tiền chất lượng (variations) phải được cập nhật đồng thời cho WHO ngay sau khi được SRA phê duyệt, sử dụng định dạng file Word có track-change."
+   ],
+   "implications_en": [
+    "Pharmaceutical companies holding products approved by SRAs can leverage SRA evaluation dossiers for streamlined WHO prequalification using the standardized QIS-SRA format.",
+    "Applicants must ensure complete regulatory documentation from the SRA is ready, including the WHO-type certificate, public assessment reports (EPAR), and the QIS-SRA template in English.",
+    "Manufacturers should pay close attention to aligning product storage conditions with WHO recommendations ('do not store above 30 °C') and submit variations to SRA if necessary.",
+    "All post-prequalification variations must be submitted to WHO immediately following SRA approval, utilizing track-changed Word documents for updated texts and specifications."
+   ],
+   "source_excerpt": "313 Annex 5 Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities Scope The revision of the WHO Guidelines on submission of documentation for prequalification of innovator finished pharmaceutical products approved by stringent regulatory authorities1 is extended to include not only innovator products, but also multisource products. The title is accordingly changed to Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities. These guidelines apply to both innovator2 and multisource (generic) finished pharmaceutical products (FPPs) approved by SRAs. Introduction The World Health Organization (WHO) recognizes the scientific evaluation of finished pharmaceutical products (FPPs) by SRAs,1 which apply similarly stringent standards for quality, safety and efficacy to those recommended by WHO. Where an applicant shares with WHO information on an FPP that has been approved by a stringent SRA (hereinafter called the reference SRA) and that is invited for prequalification, WHO will consider such FPPs for inclusion in the list of WHO-prequalified products, as and when information about such a product becomes available to WHO and when the applicant in question expresses interest in the product being prequalified by WHO. 1 S tringent regulatory authority (SRA): a regulatory authority which is: (a) a member of the International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use (ICH) (as specified on www.ich.org); or (b) an ICH observer, being the European Free Trade Association (EFTA), as represented by Swissmedic and Health Canada (as may be updated from time to time); or (c) a regulatory authority associated with an ICH member through a legally-binding, mutual recognition agreement including Australia, Iceland, Liechtenstein and Norway (as may be updated from time to time). 2 G enerally the innovator pharmaceutical product is that which was first authorized for marketing, on the basis of documentation of quality, safety and efficacy (WHO Technical Report Series, No. 937, 2006, Annex 7). 314 WHO Technical Report Series No. 986, 2014 WHO Expert Committee on Specifications for Pharmaceutical Preparations Forty-eighth report Guidelines on submission of documentation The following should be submitted: 1. A covering letter, which should include: – …"
+  }
  },
  {
   "id": "1da8e4797e38",
@@ -25009,7 +25567,52 @@
   "deadline": "",
   "relevant": true,
   "detailed": false,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản này được Tổ chức Y tế Thế giới (WHO) ban hành nhằm làm rõ định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA) trong bối cảnh cải tổ tại ICH (trước đây là Hội nghị Quốc tế về Hài hòa hóa, nay là Hội đồng Quốc tế về Hài hòa hóa). Sự thay đổi này nhằm áp dụng cho Hướng dẫn của WHO về nộp hồ sơ tiền thẩm định thuốc thành phẩm đã được các SRA phê chuẩn (Technical Report Series, Số 986, 2014, Phụ lục 5).",
+   "background_en": "This document was issued by the World Health Organization (WHO) to clarify the definition of a stringent regulatory authority (SRA) in light of reforms at the ICH (formerly the International Conference on Harmonisation, now the International Council for Harmonisation). This rephrased definition applies to the WHO Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities (Technical Report Series, No. 986, 2014, Annex 5).",
+   "details_vi": [
+    "Định nghĩa về Cơ quan Quản lý Nghiêm ngặt (SRA) đã được WHO diễn giải và viết lại dựa trên tư cách tham gia ICH trước thời điểm ngày 23/10/2015.",
+    "Nhóm thứ nhất bao gồm cơ quan là thành viên của ICH trước ngày 23/10/2015, cụ thể là: Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA), Ủy ban Châu Âu (European Commission), và Bộ Y tế, Lao động và Phúc lợi Nhật Bản cùng với Cơ quan Dược phẩm và Thiết bị Y tế Nhật Bản (PMDA).",
+    "Nhóm thứ hai bao gồm cơ quan là quan sát viên của ICH trước ngày 23/10/2015, cụ thể là: Hiệp hội Mậu dịch Tự do Châu Âu đại diện bởi Swissmedic và Bộ Y tế Canada (Health Canada).",
+    "Nhóm thứ ba bao gồm cơ quan quản lý liên kết với một thành viên ICH thông qua thỏa thuận công nhận lẫn nhau córàng buộc pháp lý trước ngày 23/10/2015, cụ thể là: Úc, Iceland, Liechtenstein và Na Uy."
+   ],
+   "details_en": [
+    "The definition of an SRA has been rephrased by WHO based on ICH membership status prior to October 23, 2015.",
+    "The first group includes regulatory authorities that were members of ICH prior to October 23, 2015, namely: the US Food and Drug Administration (FDA), the European Commission, and the Ministry of Health, Labour and Welfare of Japan along with the Pharmaceuticals and Medical Devices Agency (PMDA).",
+    "The second group includes regulatory authorities that were ICH observers prior to October 23, 2015, namely: the European Free Trade Association, as represented by Swissmedic, and Health Canada.",
+    "The third group includes regulatory authorities associated with an ICH member through a legally-binding mutual recognition agreement prior to October 23, 2015, namely: Australia, Iceland, Liechtenstein, and Norway."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm tham gia chương trình tiền thẩm định thuốc của WHO (prequalification of finished pharmaceutical products) và các cơ quan quản lý liên quan.",
+   "affected_en": "Pharmaceutical manufacturers participating in the WHO prequalification of finished pharmaceutical products program and relevant regulatory authorities.",
+   "timeline": [
+    {
+     "date": "2015-10-23",
+     "event_vi": "Mốc thời gian giới hạn để xác định tư cách thành viên, quan sát viên hoặc liên kết của các cơ quan quản lý theo định nghĩa SRA mới của WHO.",
+     "event_en": "Cut-off date for determining the membership, observer, or association status of regulatory authorities under WHO's revised SRA definition."
+    },
+    {
+     "date": "2016-09-19",
+     "event_vi": "Ngày phát hành tài liệu hướng dẫn làm rõ về SRA của WHO.",
+     "event_en": "Date of issuance of the WHO guidance document on the clarification of SRA."
+    },
+    {
+     "date": "2017-02-15",
+     "event_vi": "Ngày tài liệu làm rõ SRA được đưa vào hệ thống tài liệu của WHO (theo thông tin tệp).",
+     "event_en": "Date associated with the SRA clarification document in WHO's documentation system (per file info)."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp đăng ký thuốc theo đường tiền thẩm định của WHO cần rà soát xem các cơ quan quản lý phê duyệt thuốc gốc/SRA có nằm trong danh sách định nghĩa cụ thể của WHO hay không.",
+    "Theo dõi sát các cập nhật tiếp theo của WHO liên quan đến danh sách SRA và quy trình nộp hồ sơ dựa trên phê duyệt của SRA."
+   ],
+   "implications_en": [
+    "Pharmaceutical companies applying through WHO prequalification pathways should review whether the reference regulatory authorities/SRAs fall within WHO's explicitly defined list.",
+    "Closely monitor future WHO updates regarding the SRA list and submission procedures based on SRA approvals."
+   ],
+   "source_excerpt": " Medicines Guidance Document 19 September 2016 Clarification with Respect to a Stringent Regulatory Organization as Applicable to the Stringent Regulatory Authority (SRA) Guideline 1 Clarification with Respect to a Stringent Regulatory Organization as Applicable to the Stringent Regulatory Authority (SRA) Guideline Reform at ICH (formerly the International Conference on Harmonisation) and the International Council for Harmonisation prompted WHO prequalification to reconsider the definition of a stringent regulatory authority (SRA) as applicable to WHO’s Guidelines on submission of documentation for prequalification of finished pharmaceutical products approved by stringent regulatory authorities (“SRA guideline”) (Technical Report Series, No. 986, 2014, Annex 5). The definition of an SRA is rephrased as follows. A regulatory authority that is: a) a member of ICH prior to 23 October 2015, namely: the US Food and Drug Administration, the European Commission and the Ministry of Health, Labour and Welfare of Japan also represented by the Pharmaceuticals and Medical Devices Agency; or b) an ICH observer prior to 23 October 2015, namely: the European Free Trade Association, as represented by Swissmedic and Health Canada; or c) a regulatory authority associated with an ICH member through a legally-binding, mutual recognition agreement prior to 23 October 2015, namely: Australia, Iceland, Liechtenstein and Norway."
+  }
  },
  {
   "id": "32781c4952a2",
@@ -25044,7 +25647,44 @@
    "Provides documentation guidance for administrative and quality changes."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này là bản cập nhật và mở rộng toàn diện của WHO vào năm 2013 về các hướng dẫn báo cáo thay đổi đối với sản phẩm dược phẩm đã qua tiền thẩm định (prequalified product). Việc sửa đổi nhằm đồng bộ hóa với các nguyên tắc của hướng dẫn chất lượng thuốc đa nguồn (generic) mới, giúp các nhà sản xuất phân loại chính xác các thay đổi sau phê duyệt đối với dược chất (API) và thuốc thành phẩm (FPP).",
+   "background_en": "This document represents a complete update and expansion by WHO in 2013 of the guidelines on variations to a prequalified pharmaceutical product. The revision aims to align with the principles of the new multisource (generic) quality guidelines, helping manufacturers accurately classify post-approval changes for active pharmaceutical ingredients (APIs) and finished pharmaceutical products (FPPs).",
+   "details_vi": [
+    "Hướng dẫn phân loại các loại hình báo cáo thay đổi dựa trên cấu trúc của Common Technical Document (CTD), bao gồm các mức độ rủi ro khác nhau từ thấp đến cao.",
+    "Các hình thức báo cáo bao gồm: Thông báo (Notifications gồm Annual Notification - AN và Immediate Notification - IN), Thay đổi nhỏ (Minor variation - Vmin), Thay đổi lớn (Major variation - Vmaj), và Đơn đăng ký mới hoặc mở rộng (New and extension applications).",
+    "Đối với các thay đổi hành chính như thay đổi tên hoặc địa chỉ của nhà cung cấp FPP, nhà sản xuất API hoặc FPP, hình thức báo cáo thường là Thông báo ngay lập tức (IN) hoặc Thông báo hàng năm (AN) nếu thỏa mãn các điều kiện không đổi về vị trí và hoạt động.",
+    "Đối với các thay đổi liên quan đến Chứng nhận sự phù hợp (CEP) hoặc tài liệu xác nhận tiền thẩm định API (API-PQ), hướng dẫn quy định cụ thể các điều kiện và hồ sơ tài liệu cần nộp tùy thuộc vào nguồn nhà sản xuất cũ hay mới.",
+    "Các thay đổi về chất lượng dược chất (API) ở phần Sản xuất (Manufacture) như thay đổi hoặc bổ sung cơ sở sản xuất, quy trình sản xuất, thông số kiểm tra trong quá trình sản xuất, quy mô lô và tiêu chuẩn nguyên liệu được phân loại chi tiết từ AN, IN, Vmin đến Vmaj.",
+    "Các thay đổi đối với thông số kiểm tra, tiêu chí chấp nhận hoặc phương pháp phân tích của nhà sản xuất FPP đối với API cũng được quy định rõ ràng về hồ sơ tài liệu và phân loại mức độ báo cáo."
+   ],
+   "details_en": [
+    "The guidelines classify variation reporting types based on the Common Technical Document (CTD) structure, covering varying levels of risk from low to high.",
+    "Reporting categories include Notifications (Annual Notification - AN and Immediate Notification - IN), Minor variations (Vmin), Major variations (Vmaj), and New and extension applications.",
+    "For administrative changes such as changes in the name or address of the FPP supplier, API manufacturer, or FPP manufacturer, the reporting type is typically Immediate Notification (IN) or Annual Notification (AN) provided that the site location and manufacturing operations remain unchanged.",
+    "For changes related to Certificates of Suitability (CEP) or API prequalification confirmation documents (API-PQ), the guidelines specify conditions and required documentation depending on whether the manufacturer is existing or new.",
+    "Quality changes concerning the active pharmaceutical ingredient (API) under Manufacture, such as the replacement or addition of a manufacturing site, manufacturing process changes, in-process controls, batch size, and starting material specifications, are classified in detail ranging from AN, IN, Vmin to Vmaj.",
+    "Changes to test parameters, acceptance criteria, or analytical procedures applied to the API by the FPP manufacturer are clearly regulated regarding documentation and reporting categories."
+   ],
+   "affected_vi": "Các nhà sản xuất dược phẩm có sản phẩm nằm trong Chương trình Tiền thẩm định thuốc của WHO (WHO Prequalification of Medicines Programme), các nhà sản xuất dược chất (API), thuốc thành phẩm (FPP) và các đơn vị nộp hồ sơ đăng ký thuốc.",
+   "affected_en": "Pharmaceutical manufacturers with products listed under the WHO Prequalification of Medicines Programme, active pharmaceutical ingredient (API) manufacturers, finished pharmaceutical product (FPP) manufacturers, and regulatory submission applicants.",
+   "timeline": [],
+   "implications_vi": [
+    "Các doanh nghiệp sản xuất và đăng ký thuốc tại Việt Nam có sản phẩm tham gia tiền thẩm định WHO hoặc tham gia đấu thầu thuốc cần rà soát kỹ cấu trúc CTD và các điều kiện phân loại thay đổi để chọn đúng hình thức báo cáo (AN, IN, Vmin, Vmaj).",
+    "Cần lưu ý các yêu cầu về dữ liệu ổn định (stability data) và đánh giá, thẩm định phương pháp khi thực hiện các thay đổi về quy trình sản xuất hoặc quy mô lô của API.",
+    "Theo dõi sát các cập nhật trên trang web chính thức của WHO/PQP về thời gian thẩm định và các biểu mẫu mới (như QIS - Quality Information Summary) khi nộp hồ sơ thay đổi.",
+    "Cục Quản lý Dược (DAV) tại Việt Nam thường xuyên tham chiếu các hướng dẫn kỹ thuật và tiêu chuẩn của WHO trong việc xây dựng và áp dụng các quy định về quản lý thay đổi đối với thuốc lưu hành."
+   ],
+   "implications_en": [
+    "Vietnamese pharmaceutical and regulatory applicants with products under WHO prequalification or participating in public tenders should carefully review the CTD structure and variation classification conditions to select the correct reporting type (AN, IN, Vmin, Vmaj).",
+    "Attention must be paid to requirements regarding stability data and method validation/transfer when implementing changes to API manufacturing processes or batch sizes.",
+    "Closely monitor updates on the WHO/PQP official website regarding review timelines and updated templates (such as QIS - Quality Information Summary) when submitting variation applications.",
+    "The Drug Administration of Vietnam (DAV) frequently references WHO technical guidelines and standards when developing and applying regulatory frameworks for post-approval changes to marketed medicinal products."
+   ],
+   "source_excerpt": "93 Annex 3 WHO guidelines on variations to a prequaliﬁed product Introduction 96 1. Background 97 1.1 Objectives 97 1.2 Scope and application 98 2. Guidance for implementation 99 2.1 Reporting types 99 2.1.1 Notiﬁcations 100 2.1.2 Minor variation (Vmin) 101 2.1.3 Major variation (Vmaj) 101 2.1.4 New applications and extension applications 101 2.1.5 Labelling information 101 2.2 Conditions to be fulﬁlled 101 2.3 Documentation required 102 3. Glossary 102 4. Administrative changes 104 1. Change in the name and/or corporate address of the supplier of the FPP 104 2. Change in the name or address of a manufacturer of an API that is not a supplier of a prequaliﬁed API or that is not supported by a CEP 105 3. Change in the name and/or address of a manufacturer of the FPP 105 4. Deletion of a manufacturing site or manufacturer 105 5. Changes to a CEP or to a conﬁrmation of API-prequaliﬁcation document 106 5. Submission of a new or updated CEP for an API or starting material or intermediate used in the manufacturing process of the API 106 6. Submission of a new or updated conﬁrmation of API-prequaliﬁcation document 107 7. Submission of a new or updated transmissible spongiform encephalopathy (TSE) CEP for an excipient or API (addition or replacement) 108 6. Quality changes 108 3.2. S Drug substance (or API) 108 3.2. S.2 Manufacture 108 8. Replacement or addition of a new manufacturing site or manufacturer of an API 108 9. Change or addition of a manufacturing block or unit at a currently accepted site of API manufacture 112 10. Change in the manufacturing process of the API 112 11. Change in the in-process tests or limits applied during the manufacture of the API 114 94 WHO Technical Report Series No. 981, 2013 WHO Expert Committee on Speciﬁcations for Pharmaceutical Preparations Forty-seventh report 12. Change in batch size of the API or intermediate 116 13. Change to the speciﬁcations or analytical procedures applied to materials used in the manufacture of the API (e.g. raw materials, starting materials, reaction intermediates, solvents, reagents, catalysts) 117 3.2. S.4 Control of the API by the API manufacturer 118 14. Changes to the test parameters, acceptance criteria, or analytical procedures of the API manufacturer that do not require a change to the FPP manufacturer's API speciﬁcations 118 3.2. S.4 Control of the API by the FPP manufacturer 119 15. Change to the test parameters or acceptance criteria of the API speciﬁcations of the FPP manufacturer 119 …"
+  }
  },
  {
   "id": "3ec0cf247e60",
@@ -25079,7 +25719,46 @@
    "FPP manufacturers retain ultimate responsibility for API suitability."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản này đưa ra quy trình chính thức của Tổ chức Y tế Thế giới (WHO) nhằm đánh giá sự chấp nhận về nguyên tắc đối với các hoạt chất dược phẩm (API) dùng trong sản xuất dược phẩm. Do thị trường cung cấp API toàn cầu hóa rộng rãi và nguy cơ gia tăng các sản phẩm kém chất lượng hoặc bị nhiễm bẩn, quy trình này hỗ trợ các cơ quan Liên Hợp Quốc và cơ quan quản lý dược quốc gia (NMRAs) xác thực chất lượng, bảo vệ sức khỏe cộng đồng.",
+   "background_en": "This document outlines the official procedure of the World Health Organization (WHO) for assessing the acceptability, in principle, of active pharmaceutical ingredients (APIs) for use in pharmaceutical products. Due to the widespread globalization of the API market and the high risk of sourcing substandard or contaminated products, this procedure assists United Nations agencies and national medicines regulatory authorities (NMRAs) in validating quality and safeguarding public health.",
+   "details_vi": [
+    "Quy trình đánh giá chất lượng bao gồm việc xem xét tổng thể các hoạt động sản xuất và kiểm soát chất lượng của nhà sản xuất API, đánh giá dữ liệu hồ sơ API (danh pháp, quy trình sản xuất, kiểm soát nguyên liệu, tạp chất, độ ổn định) và kiểm tra thực tế cơ sở sản xuất tuân thủ WHO GMP.",
+    "WHO định kỳ công bố lời mời nộp hồ sơ bày tỏ sự quan tâm (EOI) đối với các API thiết yếu dùng trong điều trị HIV/AIDS, sốt rét, lao hoặc các chất bị quan ngại cao về chất lượng.",
+    "Hồ sơ API nộp cho WHO cần tuân thủ định dạng Tài liệu kỹ thuật chung (CTD) hoặc Hồ sơ chính của hoạt chất (APIMF), bao gồm thông tin chi tiết về đặc tính, quy trình sản xuất, tiêu chuẩn kiểm nghiệm và dữ liệu độ ổn định.",
+    "WHO tiến hành sàng lọc hành chính các hồ sơ nộp về; các hồ sơ không đầy đủ hoặc không nằm trong danh mục EOI sẽ bị từ chối hoặc trả về nếu không hoàn thiện đúng thời hạn.",
+    "Các chuyên gia do WHO chỉ định (thường từ các NMRA) sẽ tiến hành đánh giá hồ sơ và phối hợp kiểm tra tại chỗ các cơ sở sản xuất API và nguyên liệu trung gian cốt lõi để đảm bảo tuân thủ tiêu chuẩn GMP của WHO.",
+    "Nếu API và cơ sở sản xuất đáp ứng tiêu chuẩn, chúng sẽ được đưa vào danh sách các API tiền thẩm định của WHO công bố trên trang web, ghi rõ các thông tin định danh như INN, địa chỉ nhà sản xuất, tiêu chuẩn dược điển và điều kiện bảo quản.",
+    "Nhà sản xuất có trách nhiệm duy trì trạng thái tiền thẩm định bằng cách thông báo mọi thay đổi (variations) ảnh hưởng đến chất lượng, an toàn, hiệu quả cho WHO và tuân thủ việc tái đánh giá, tái kiểm tra định kỳ ít nhất 5 năm một lần.",
+    "WHO có quyền tạm đình chỉ hoặc xóa tên API khỏi danh sách tiền thẩm định nếu phát hiện các vấn đề nghiêm trọng về an toàn, chất lượng, phát hiện gian lận hoặc khi nhà sản xuất không tuân thủ các hành động khắc phục."
+   ],
+   "details_en": [
+    "The quality assessment procedure involves a general understanding of the manufacturer's production and quality control activities, assessment of the API dossier data (nomenclature, manufacturing process, material controls, impurities, stability), and on-site inspection of manufacturing facilities for compliance with WHO GMP.",
+    "WHO periodically publishes invitations for expressions of interest (EOI) targeting essential APIs for the treatment of HIV/AIDS, malaria, tuberculosis, or those identified as being of highest concern regarding quality.",
+    "Submitted API dossiers must follow the Common Technical Document (CTD) format or Active Pharmaceutical Ingredient Master File (APIMF) structure, containing detailed information on characteristics, manufacturing processes, analytical specifications, and stability data.",
+    "WHO performs an administrative screening of submitted dossiers; incomplete dossiers or those for APIs not listed in an EOI will not be accepted or will be returned if not completed within a specified timeframe.",
+    "WHO-appointed experts (preferably from NMRAs) conduct dossier assessments and coordinate on-site inspections of API and key intermediate manufacturing facilities to verify adherence to WHO GMP standards.",
+    "If an API and its manufacturing site meet WHO standards, they are included in the WHO list of prequalified APIs published on the website, detailing specifications such as the INN, manufacturer address, pharmacopoeial standards, and storage conditions.",
+    "Applicants are responsible for maintaining prequalification status by notifying WHO of any variations impacting quality, safety, or efficacy, and are subject to re-evaluation and reinspection at least once every five years.",
+    "WHO reserves the right to suspend or delist an API if serious safety or quality concerns arise, if fraud or omissions are uncovered, or if the manufacturer fails to implement required corrective actions."
+   ],
+   "affected_vi": "Các nhà sản xuất hoạt chất dược phẩm (API) toàn cầu, nhà sản xuất thành phẩm dược phẩm (FPP), các cơ quan quản lý dược quốc gia (NMRAs) và các cơ quan mua sắm của Liên Hợp Quốc.",
+   "affected_en": "Global active pharmaceutical ingredient (API) manufacturers, finished pharmaceutical product (FPP) manufacturers, national medicines regulatory authorities (NMRAs), and United Nations procurement agencies.",
+   "timeline": [],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất API và thuốc thành phẩm tại Việt Nam có định hướng cung ứng cho các chương trình quốc tế có thể tham khảo cấu trúc hồ sơ APIMF/CTD theo chuẩn tiền thẩm định của WHO.",
+    "Các cơ quan quản lý và nhà sản xuất cần lưu ý việc kiểm soát chặt chẽ các thay đổi (variations) trong quá trình sản xuất API để đảm bảo không ảnh hưởng đến tiêu chuẩn chất lượng đã được công nhận.",
+    "Cơ quan quản lý dược quốc gia có thể tham khảo danh sách API tiền thẩm định của WHO như một nguồn tham khảo tin cậy trong công tác đánh giá chất lượng nguồn nguyên liệu đầu vào cho sản xuất thuốc."
+   ],
+   "implications_en": [
+    "Vietnamese API and finished product manufacturers aiming to supply international programs can reference the WHO prequalification standards for APIMF/CTD dossier preparation.",
+    "Manufacturers must pay close attention to controlling variations in API manufacturing processes to ensure they do not impact established quality standards.",
+    "National regulatory authorities can utilize the WHO list of prequalified APIs as a reliable reference source when evaluating the quality of raw material sources for domestic drug manufacturing."
+   ],
+   "source_excerpt": "149 © World Health Organization WHO Technical Report Series, No. 953, 2009 Annex 4 Procedure for assessing the acceptability, in principle, of active pharmaceutical ingredients for use in pharmaceutical products 1. Introduction A signiﬁ cant part of the quality of a ﬁ nished pharmaceutical product (FPP) is dependent on the quality of the active pharmaceutical ingredients (APIs) used for its production. Under the World Health Organization (WHO) guidelines on good manufacturing practices (GMP), it is the manufacturer of the FPP who is responsible for the overall quality of the product, i.e. including the choice of the suppliers and manufacturers of the ingredients. However, in the context of globalization, APIs are sourced in a worldwide market and the risk of sourcing substandard or contaminated products is high. A proper system of qualiﬁ cation of suppliers can promote the constant sourcing of active ingredients of appropriate quality and thereby safeguard public health interests. Full evaluation of suppliers of APIs, however, is a cost-intensive and resource-demanding activity, which only a few national medicines regulatory authorities (NMRAs) can afford. As a result, API assessment is not often part of granting marketing authorizations to FPPs, a situation which can undermine the quality and safety of marketed pharmaceutical products. The need for quality assurance of APIs was noted in the resolutions of the 12th International Conference of Drug Regulatory Authorities in 2006. If adopted and implemented, this procedure would assist procurement agencies in validating the quality of the pharmaceutical products they are purchasing and facilitate product evaluation by NMRAs of WHO Member States as part of the marketing authorization procedures. The purpose of this procedure is to provide relevant United Nations agencies and relevant authorities of WHO Member States, such as NMRAs, with advice on the acceptability, in principle, of APIs which are found to meet WHO-recommended quality standards. Those APIs and their speciﬁ ed manufacturing sites which are found to meet the quality standards recommended by WHO are included in a list of APIs, as manufactured at the speciﬁ ed manufacturing sites, which have – at the time of their evaluation and inspection by WHO – been found to be acceptable, in TRS953.indd 149TRS953.indd 149 5.5.2009 10:43:255.5.2009 10:43:25 150 principle, for use in the production of pharmaceutical products. It remains the ultimate …"
+  }
  },
  {
   "id": "2580fb5f450f",
@@ -25268,7 +25947,42 @@
    "Based on Good Practices for Pharmaceutical Quality Control Laboratories (GPCL) and GMP standards."
   ],
   "deadline": "",
-  "relevant": true
+  "relevant": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu này là bản sửa đổi năm 2017 của WHO quy định thủ tục đánh giá tính chấp nhận của các phòng kiểm nghiệm chất lượng (QCL) để phục vụ cho các cơ quan Liên Hợp Quốc và các cơ quan mua sắm. Văn bản nhằm cập nhật quy trình gốc được xuất bản năm 2011, đảm bảo các phòng kiểm nghiệm đáp ứng các tiêu chuẩn chất lượng do WHO khuyến nghị.",
+   "background_en": "This document is the 2017 revised WHO procedure for assessing the acceptability of quality control laboratories (QCLs) for use by United Nations agencies and procurement agencies. It updates the original procedure published in 2011 to ensure laboratories meet WHO-recommended quality standards.",
+   "details_vi": [
+    "Việc tham gia quy trình tiền thẩm định (prequalification) là hoàn toàn tự nguyện đối với cả các phòng kiểm nghiệm chất lượng dược phẩm công lập và tư nhân cung cấp dịch vụ cho các cơ quan Liên Hợp Quốc.",
+    "Các tiêu chuẩn chất lượng được áp dụng bao gồm Thực hành tốt phòng kiểm nghiệm chất lượng dược phẩm (GPCL), thực hành tốt cho phòng vi sinh dược phẩm và các phần liên quan của Thực hành tốt sản xuất (GMP).",
+    "Quy trình đánh giá gồm các bước chính: công bố thư bày tỏ quan tâm (EOI), nộp hồ sơ thông tin phòng kiểm nghiệm (LIF), rà soát thông tin, đánh giá thực tế tại cơ sở (inspection), báo cáo kết quả và theo dõi định kỳ.",
+    "Phòng kiểm nghiệm cần nộp hồ sơ chi tiết bao gồm hệ thống quản lý chất lượng, nhân sự, cơ sở vật chất, thiết bị, thuốc thử, quy trình thẩm định phương pháp phân tích, và xử lý kết quả ngoài thông số kỹ thuật (OOS).",
+    "Cơ quan quản lý dược quốc gia (NMRA) có thẩm quyền giám sát phòng kiểm nghiệm được mời tham gia đoàn kiểm tra thực tế với tư cách quan sát viên.",
+    "Các phòng kiểm nghiệm đã đạt tiền thẩm định sẽ được đưa vào danh sách công khai trên trang web của WHO và phải chịu trách nhiệm báo cáo thường niên cũng như được tái đánh giá định kỳ tối đa 3 năm một lần."
+   ],
+   "details_en": [
+    "Participation in the prequalification procedure is entirely voluntary for both governmental and private pharmaceutical quality control laboratories providing services to UN agencies.",
+    "Applicable quality standards include Good practices for pharmaceutical quality control laboratories (GPCL), good practices for pharmaceutical microbiology laboratories, and relevant parts of Good Manufacturing Practices (GMP).",
+    "The assessment procedure includes steps such as publishing an invitation for Expressions of Interest (EOI), submitting laboratory information files (LIF), screening information, site inspections, reporting, and routine monitoring.",
+    "Laboratories must submit comprehensive information covering their quality management system, personnel, premises, equipment, reagents, analytical procedure validation, and handling of out-of-specification (OOS) results.",
+    "The National Medicines Regulatory Authority (NMRA) having regulatory oversight over the laboratory is invited to join site inspections as an observer.",
+    "Prequalified laboratories are listed on the WHO website, subject to annual reporting requirements, and re-inspected at least once every three years."
+   ],
+   "affected_vi": "Các phòng kiểm nghiệm chất lượng dược phẩm (công lập và tư nhân) muốn cung cấp dịch vụ kiểm nghiệm cho các cơ quan Liên Hợp Quốc, các cơ quan mua sắm và cơ quan quản lý quốc gia.",
+   "affected_en": "Pharmaceutical quality control laboratories (governmental and private) wishing to provide testing services to United Nations agencies, procurement agencies, and national authorities.",
+   "timeline": [],
+   "implications_vi": [
+    "Các phòng kiểm nghiệm chất lượng tại Việt Nam nếu muốn định hướng đạt chuẩn quốc tế hoặc cung cấp dịch vụ cho các tổ chức quốc tế cần áp dụng bộ tiêu chuẩn GPCL và chuẩn bị sẵn sàng hồ sơ theo cấu trúc LIF của WHO.",
+    "Việc tham gia mạng lưới kiểm nghiệm và chủ động đạt các chứng nhận quốc tế (như ISO/IEC 17025) là nền tảng quan trọng khi muốn tiếp cận quy trình tiền thẩm định này.",
+    "Cần lưu ý sự phối hợp giữa WHO và cơ quan quản lý dược quốc gia (như DAV tại Việt Nam) trong các hoạt động kiểm tra và thông báo kết quả."
+   ],
+   "implications_en": [
+    "Quality control laboratories in Vietnam aiming for international standards or providing services to international organizations should adopt GPCL standards and prepare documentation using WHO's Laboratory Information File (LIF) structure.",
+    "Participating in testing networks and obtaining international accreditations (such as ISO/IEC 17025) serve as a crucial foundation for approaching this prequalification process.",
+    "Laboratories should note the collaboration between WHO and national medicines regulatory authorities during inspections and outcome notifications."
+   ],
+   "source_excerpt": "91 Annex 3 Prequalification of quality control laboratories: procedure for assessing the acceptability, in principle, of quality control laboratories for use by United Nations agencies Introduction 92 1. Steps of the procedure 93 1.1 Publication of invitation for Expressions of Interest 93 1.2 Submission of EOIs and laboratory information 94 1.3 Screening of submitted laboratory information 95 1.4 Evaluation of the laboratory information 95 1.5 Site inspection 95 1.6 Report and outcome of inspection 96 1.7 Results of assessment 97 1.8 Monitoring of prequaliﬁed QCLs 98 1.9 Monitoring of complaints 99 1.10 Cost recovery 100 1.11 Conﬁdentiality undertaking 100 1.12 Conflict of interest 100 References 101 92 WHO Technical Report Series No. 1003, 2017 WHO Expert Committee on Specifications for Pharmaceutical Preparations Fifty-first report Introduction This document provides an update of the procedure originally published as Annex 12 in World Health Organization (WHO) Technical Report Series, No. 961, 2011. WHO provides United Nations (UN) agencies, their partners, procurement agencies serving national authorities and UN agencies and/ or national authorities of WHO Member States, on request, with advice on the acceptability, in principle, of quality control laboratories (QCLs) that are found to meet WHO-recommended quality standards for such laboratories. These standards are set out in Good practices for pharmaceutical quality control laboratories (GPCL) (1), and include, where applicable, good practices for pharmaceutical microbiology laboratories (2) and the relevant parts of good manufacturing practices (GMP) (3). This is done through a standardized quality assessment procedure. The purpose of the quality assessment procedure is to evaluate whether the QCLs to be used for the quality control of pharmaceutical products meet the requirements recommended by WHO for such laboratories. Participation in the prequaliﬁcation procedure is voluntary and any pharmaceutical QCL (governmental or private) providing quality control services for pharmaceutical products to UN agencies, their partners, procurement agencies serving national authorities and UN agencies and/or national authorities of WHO Member States is eligible. Accreditation, such as ISO (in terms of ISO/IEC17025), is encouraged and will also be considered in the prequaliﬁcation procedure. Laboratories are recommended to work towards obtaining accreditation. The quality assessment procedure established by …"
+  }
  },
  {
   "id": "ce3f6bce0053",
@@ -25314,7 +26028,46 @@
   "deadline": "",
   "relevant": true,
   "detailed": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản này cung cấp các ghi chú nền tảng chung về danh mục sản phẩm dược phẩm đối chiếu quốc tế, được xuất bản trong Báo cáo kỹ thuật của WHO số 1003, Phụ lục 5. Tài liệu được biên soạn nhằm hướng dẫn cách lựa chọn và sử dụng sản phẩm dược phẩm đối chiếu cho các thuốc generic đa nguồn dựa trên Danh mục thuốc thiết yếu (EML) của WHO. Đây là một phần trong nỗ lực chuẩn hóa các yêu cầu đăng ký và thiết lập tính có thể thay thế (interchangeability) của thuốc.",
+   "background_en": "This document provides general background notes on the list of international comparator pharmaceutical products, published in the WHO Technical Report Series No. 1003, Annex 5. It is designed to guide the selection and use of comparator pharmaceutical products for multisource generic medicines based on the WHO Model List of Essential Medicines (EML). This forms part of ongoing efforts to standardize registration requirements and establish interchangeability.",
+   "details_vi": [
+    "Danh mục sản phẩm đối chiếu quốc tế cung cấp thông tin dạng bảng về các sản phẩm dược phẩm dựa trên Danh mục thuốc thiết yếu (EML) của WHO, bao gồm tên sản phẩm đối chiếu cụ thể và thị trường có chất lượng, an toàn, hiệu quả được chứng minh tốt nhất.",
+    "Các sản phẩm đối chiếu do Đội ngũ Tiền thẩm định của WHO dành cho thuốc (PQTm) khuyến nghị cũng được tích hợp trong danh mục này, tập trung vào các thuốc ưu tiên như HIV/AIDS, sốt rét, lao và sức khỏe sinh sản.",
+    "Tiêu chí 1: Ưu tiên lựa chọn sản phẩm từ Cơ quan quản lý nghiêm ngặt (SRA) nếu cùng một sản phẩm được phân phối trên toàn cầu bởi cùng một chủ sở hữu giấy phép lưu hành (MAH).",
+    "Tiêu chí 2: Lựa chọn sản phẩm từ thị trường Hoa Kỳ (USA) và/hoặc Liên minh Châu Âu (EU) nếu sản phẩm không được phân phối toàn cầu bởi cùng một MAH nhưng có sẵn tại các thị trường này.",
+    "Tiêu chí 3 và 4: Trường hợp không có sẵn tại Mỹ hoặc phần lớn EU, sẽ chỉ định cụ thể sản phẩm, MAH và thị trường tương ứng, đồng thời ưu tiên các sản phẩm phân phối bởi MAH từ các quốc gia có SRA.",
+    "Tiêu chí 5: Sản phẩm đối chiếu tại các quốc gia khác sẽ được lựa chọn trong tình huống không tìm thấy sản phẩm đối chiếu tại các thị trường có SRA.",
+    "Tài liệu này đóng vai trò là một tài liệu sống (living document), được xuất bản và cập nhật thường xuyên trên trang web của WHO để thích ứng với phiên bản mới nhất của EML."
+   ],
+   "details_en": [
+    "The list of international comparator products provides tabulated information on pharmaceutical products based on the WHO Model List of Essential Medicines (EML), detailing specific comparator products and markets where quality, safety, and efficacy are best documented.",
+    "Comparator products recommended by the WHO Prequalification Team – Medicines (PQTm) are included in the list, focusing on priority medicines such as HIV/AIDS, malaria, tuberculosis, and reproductive health.",
+    "Criterion 1: Products from a stringent regulatory authority (SRA) are listed when the exact product is marketed worldwide by the same marketing authorization holder (MAH).",
+    "Criterion 2: Products from the United States and/or the European Union are listed if available, in cases where the product is not marketed worldwide by the exact same MAH.",
+    "Criteria 3 and 4: Specific products, MAHs, and markets are designated if the comparator is unavailable in the US or widely in the EU, with preference given to products marketed by MAHs from SRA countries.",
+    "Criterion 5: Comparator products marketed in other countries are selected only when a comparator is unavailable in markets with SRAs.",
+    "The document functions as a living document, published and regularly revised on the WHO website to adapt to the newest versions of the EML."
+   ],
+   "affected_vi": "Các tổ chức, nhà sản xuất dược phẩm thực hiện nghiên cứu tương đương sinh học (in vivo bioequivalence), nhà phát triển thuốc generic đa nguồn và các cơ quan quản lý dược phẩm quốc gia.",
+   "affected_en": "Pharmaceutical organizations and manufacturers performing in vivo bioequivalence studies, developers of multisource generic medicines, and national medicines regulatory authorities.",
+   "timeline": [],
+   "implications_vi": [
+    "Các nhà sản xuất thuốc generic tại Việt Nam cần tham khảo danh mục sản phẩm đối chiếu quốc tế của WHO khi thiết kế nghiên cứu tương đương sinh học cho các hồ sơ đăng ký thuốc.",
+    "Cần thường xuyên kiểm tra trang web chính thức của WHO để cập nhật các phiên bản mới nhất của tài liệu sống này và danh mục EML đi kèm.",
+    "Khi lựa chọn thuốc đối chiếu ngoại nhập cho thử nghiệm lâm sàng hoặc tương đương sinh học, doanh nghiệp cần ưu tiên tuân thủ các tiêu chí theo hệ thống SRA, thị trường Mỹ hoặc EU như hướng dẫn của WHO.",
+    "Cơ quan quản lý dược có thể tham khảo các tiêu chí lựa chọn sản phẩm đối chiếu này trong quá trình xây dựng hoặc rà soát các hướng dẫn kỹ thuật về tương đương sinh học và đăng ký thuốc generic tại Việt Nam."
+   ],
+   "implications_en": [
+    "Vietnamese generic drug manufacturers should consult WHO's international comparator product list when designing bioequivalence studies for drug registration dossiers.",
+    "Manufacturers must regularly check the official WHO website to stay updated on the latest versions of this living document and the associated EML.",
+    "When selecting imported comparator products for clinical trials or bioequivalence studies, companies should prioritize criteria aligned with SRA systems, the US, or EU markets as guided by WHO.",
+    "Regulatory authorities may reference these comparator selection criteria when drafting or reviewing technical guidelines on bioequivalence and generic drug registration in Vietnam."
+   ],
+   "source_excerpt": "179 Annex 5 General background notes on the list of international comparator pharmaceutical products 1. List of international comparator products The list of international comparator products provides tabulated information about pharmaceutical products on the World Health Organization (WHO) Model List of Essential Medicines (EML) (1), specific finished pharmaceutical products that can be selected as comparators (column headed “International comparator product”) and the markets where the product’s quality, safety and efficacy is considered as best documented (column headed “Market”). Comparator products recommended by the WHO Prequalification Team – Medicines (PQTm) are included in the list of international comparator products (column headed “PQ comparator product”). PQTm prequalifies pharmaceutical products included in the Expressions of Interest for priority medicines such as those used for HIV/AIDS, malaria and tuberculosis as well as for reproductive health. For more information regarding comparator products in the context of prequalification, please see the PQTm guidance documents (2). 1.1 Selection criteria for the international comparator product The international comparator products that are listed in the table are selected according to the following criteria. 1. A product from a stringent regulatory authority (SRA) is listed where the same product is marketed worldwide by the same marketing authorization holder (MAH). 2. Products from the United States of America (USA) and/or the European Union (EU) are listed (if available in those markets) where the same product is not marketed worldwide by the same MAH. 3. A specific product, the MAH and the respective market is listed where the comparator product is not available in the markets of the USA or widely in the EU. 4. In order to select a specific product, preference is given to products marketed by MAHs from countries with SRAs. 180 WHO Technical Report Series, No. 1003, 2017 WHO Expert Committee on Specifications for Pharmaceutical Preparations Fifty-first report 5. Comparator products marketed in other countries are selected in those cases where a comparator product is not available in markets with SRAs. The list of international comparator products is to be used in conjunction with the Multisource (generic) pharmaceutical products: guidelines on registration requirements to establish interchangeability and the Guidance on the selection of comparator pharmaceutical products for equivalence …"
+  }
  },
  {
   "id": "8939ade04a79",
@@ -25356,7 +26109,39 @@
   "deadline": "",
   "relevant": true,
   "detailed": false,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Văn bản hướng dẫn sửa đổi về thực hiện nghiên cứu tương đương sinh học in vivo được Tổ chức Y tế Thế giới (WHO) công bố nhằm cập nhật các tiêu chuẩn chuyên môn cho các đơn vị tiến hành thử nghiệm. Tài liệu này nằm trong chuỗi các hoạt động chuẩn hóa quy định kỹ thuật của WHO liên quan đến đánh giá tính có thể thay thế của thuốc generic đa nguồn. Văn bản được phát hành chính thức trong bộ tài liệu chuyên khảo của WHO.",
+   "background_en": "The revised guidance on conducting in vivo bioequivalence studies was published by the World Health Organization (WHO) to update technical standards for organizations performing trials. This document is part of WHO's ongoing efforts to standardize regulatory requirements regarding the interchangeability of multisource generic products. The guidance was officially issued in the WHO technical report series.",
+   "details_vi": [
+    "Tài liệu có tiêu đề 'Guidance for organizations performing in vivo bioequivalence studies (revision)', được ban hành vào năm 2016.",
+    "Hướng dẫn này được xuất bản chính thức trong WHO Technical Report Series, số 996, Phụ lục 9.",
+    "Nội dung văn bản tập trung vào việc định hướng các tiêu chuẩn và yêu cầu đối với các tổ chức thực hiện nghiên cứu tương đương sinh học in vivo."
+   ],
+   "details_en": [
+    "The document titled 'Guidance for organizations performing in vivo bioequivalence studies (revision)' was released in 2016.",
+    "This guidance was officially published in the WHO Technical Report Series, No. 996, Annex 9.",
+    "The content focuses on providing standards and requirements for organizations conducting in vivo bioequivalence studies."
+   ],
+   "affected_vi": "Các tổ chức, đơn vị thực hiện nghiên cứu tương đương sinh học in vivo và các nhà sản xuất thuốc generic nộp hồ sơ liên quan.",
+   "affected_en": "Organizations performing in vivo bioequivalence studies and generic drug manufacturers submitting related regulatory dossiers.",
+   "timeline": [
+    {
+     "date": "2016",
+     "event_vi": "Văn bản hướng dẫn sửa đổi được ban hành và xuất bản trong TRS số 996, Phụ lục 9.",
+     "event_en": "The revised guidance document was issued and published in TRS No. 996, Annex 9."
+    }
+   ],
+   "implications_vi": [
+    "Các đơn vị làm đăng ký thuốc và nghiên cứu cần rà soát lại tiêu chuẩn thực hiện thử nghiệm tương đương sinh học in vivo theo phiên bản sửa đổi năm 2016 của WHO.",
+    "Theo dõi sát các hướng dẫn kỹ thuật của WHO khi chuẩn bị hồ sơ liên quan đến tính tương đương và thuốc generic đa nguồn."
+   ],
+   "implications_en": [
+    "Regulatory affairs and research units should review their in vivo bioequivalence study standards against WHO's 2016 revision.",
+    "Closely monitor WHO technical guidelines when preparing dossiers related to therapeutic equivalence and multisource generic products."
+   ]
+  }
  },
  {
   "id": "e87e428d43d6",
@@ -25396,7 +26181,33 @@
   "deadline": "",
   "relevant": true,
   "detailed": false,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tài liệu 'Guidelines for registration of fixed-dose combination medicinal products' được WHO ban hành năm 2005 nhằm cung cấp hướng dẫn kỹ thuật cho việc đăng ký lưu hành các thuốc dạng phối hợp liều cố định (fixed-dose combination - FDC). Văn bản này được xuất bản trong Báo cáo Kỹ thuật WHO Technical Report Series số 929, Phụ lục 5. Đây là tài liệu tham khảo quan trọng cho các cơ quan quản lý dược và nhà sản xuất trong việc đánh giá chất lượng, an toàn và hiệu quả của thuốc FDC.",
+   "background_en": "The document 'Guidelines for registration of fixed-dose combination medicinal products' was issued by the WHO in 2005 to provide technical guidance for the registration of fixed-dose combination (FDC) medicines. This document was published in the WHO Technical Report Series No. 929, Annex 5. It serves as an important reference for regulatory authorities and manufacturers in evaluating the quality, safety, and efficacy of FDC products.",
+   "details_vi": [
+    "Văn bản đưa ra các nguyên tắc và yêu cầu chung đối với việc đăng ký lưu hành các sản phẩm thuốc phối hợp liều cố định (FDC).",
+    "Tài liệu tập trung vào các tiêu chuẩn đánh giá hồ sơ chất lượng, tiền lâm sàng và lâm sàng đối với thuốc FDC.",
+    "Dữ liệu hiện tại bao gồm văn bản này cùng với các tài liệu liên quan khác của WHO về tương đương sinh học, thuốc đối chứng và các yêu cầu trao đổi (interchangeability)."
+   ],
+   "details_en": [
+    "The document outlines general principles and requirements for the registration and marketing authorization of fixed-dose combination (FDC) medicinal products.",
+    "The guidelines focus on standards for evaluating quality, preclinical, and clinical documentation for FDC products.",
+    "The current data references this guideline alongside other related WHO publications concerning bioequivalence, comparator products, and interchangeability requirements."
+   ],
+   "affected_vi": "Các cơ quan quản lý dược phẩm quốc gia, nhà sản xuất dược phẩm và các đơn vị nộp hồ sơ đăng ký lưu hành thuốc phối hợp liều cố định (FDC).",
+   "affected_en": "National medicines regulatory authorities, pharmaceutical manufacturers, and applicants submitting marketing authorization dossiers for fixed-dose combination (FDC) products.",
+   "timeline": [],
+   "implications_vi": [
+    "Doanh nghiệp cần rà soát lại các yêu cầu kỹ thuật đối với hồ sơ thuốc phối hợp liều cố định (FDC) theo tiêu chuẩn tham chiếu của WHO.",
+    "Theo dõi các cập nhật mới nhất từ WHO về tương đương sinh học và thuốc đối chứng có liên quan đến các sản phẩm FDC."
+   ],
+   "implications_en": [
+    "Manufacturers should review technical requirements for FDC drug dossiers in alignment with WHO reference standards.",
+    "Monitor the latest WHO updates regarding bioequivalence and comparator products relevant to FDC formulations."
+   ]
+  }
  },
  {
   "id": "acf76d7dff43",
@@ -25521,7 +26332,48 @@
   "relevant": true,
   "detailed": true,
   "doc_url": "https://cdn.who.int/media/docs/default-source/medicines/relevant_who_documents_for_sars_cov_2_from_ecspp_indexc0cb422d-e52b-4b23-bf8e-c899028bc81a.pdf?sfvrsn=906e947a_3&download=true",
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Tổ chức Y tế Thế giới (WHO) ban hành tài liệu tổng hợp này nhằm hệ thống hóa các hướng dẫn quan trọng về đảm bảo chất lượng dược phẩm và quy định quản lý. Văn bản hỗ trợ cho việc nghiên cứu, phát triển, sản xuất, đánh giá, phân phối và kiểm tra chất lượng các thuốc điều trị COVID-19 trong bối cảnh đại dịch. Nội dung dựa trên các tiêu chuẩn kỹ thuật từ chuỗi Báo cáo Kỹ thuật của WHO (WHO TRS) và các công cụ quản lý hiện hành.",
+   "background_en": "The World Health Organization (WHO) issued this compilation document to systematize key guidance on pharmaceutical quality assurance and regulatory standards. It supports the development, production, evaluation, distribution, and quality control of medicines intended for COVID-19 treatment during the pandemic. The content draws upon technical standards from the WHO Technical Report Series (TRS) and existing regulatory tools.",
+   "details_vi": [
+    "Văn bản hệ thống hóa các hướng dẫn của WHO theo các giai đoạn vòng đời sản phẩm và công cụ quản lý dược phẩm, bao gồm phát triển, sản xuất, tiêu chuẩn quản lý, phân phối, công cụ quản lý, thủ tục phối hợp, tiền thẩm định và kiểm soát chất lượng.",
+    "Trong giai đoạn phát triển và sản xuất, tài liệu viện dẫn các hướng dẫn về quản lý rủi ro chất lượng (WHO TRS số 981), phát triển dược phẩm cho thuốc generic (WHO TRS số 970), Thực hành sản xuất tốt GMP cho sản phẩm dược phẩm và sản phẩm vô trùng (WHO TRS số 986 và 961), cùng các nguyên tắc chuyển giao công nghệ.",
+    "Đối với tiêu chuẩn quản lý, tài liệu đề cập đến thử nghiệm độ ổn định của nguyên liệu dược chất (API) và thành phẩm (WHO TRS số 1010), yêu cầu đăng ký để thiết lập tính có thể thay thế cho thuốc generic, bao gồm cả ví dụ cụ thể về miễn trừ thử nghiệm sinh tương đương (biowaiver) dựa trên Hệ thống Phân loại Sinh dược học (BCS) cho chloroquine.",
+    "Về phân phối và chuỗi cung ứng, văn bản nhấn mạnh các hướng dẫn về thủ tục nhập khẩu sản phẩm y tế (WHO TRS số 1019), thực hành tốt phân phối và bảo quản, cũng như hướng dẫn bảo quản và vận chuyển sản phẩm nhạy cảm với nhiệt độ và thời gian.",
+    "Đối với các công cụ quản lý trong khủng hoảng đại dịch, WHO chấp nhận việc sử dụng chữ ký điện tử cho các Giấy chứng nhận chất lượng sản phẩm dược phẩm lưu hành trong thương mại quốc tế (WHO Certification Scheme) và thúc đẩy việc đánh giá hồ sơ trên bàn giấy (desk assessment) thay vì thanh tra trực tiếp tại cơ sở.",
+    "Tài liệu cũng liệt kê danh sách các loại thuốc tiềm năng điều trị COVID-19 có tiêu chuẩn chuyên khảo được công bố trong Dược điển Quốc tế (The International Pharmacopoeia), bao gồm Chloroquine, Favipiravir, Hydroxychloroquine, Interferon beta-1a, Ivermectin, Lopinavir/ritonavir, Remdesivir, Ritonavir và Umifenovir."
+   ],
+   "details_en": [
+    "The document systematizes WHO guidance according to product life-cycle phases and regulatory tools, covering development, production, regulatory standards, distribution, regulatory tools, collaborative procedures, prequalification procedures, and quality control.",
+    "In the development and production phases, the text references guidelines on quality risk management (WHO TRS No. 981), pharmaceutical development of multisource generic products (WHO TRS No. 970), Good Manufacturing Practices (GMP) for pharmaceutical and sterile products (WHO TRS No. 986 and 961), and technology transfer principles.",
+    "Regarding regulatory standards, the document covers stability testing of active pharmaceutical ingredients (APIs) and finished products (WHO TRS No. 1010), registration requirements for interchangeability of generics, including specific examples of biowaivers based on the Biopharmaceutics Classification System (BCS) for chloroquine.",
+    "On distribution and supply chains, the text highlights guidelines on import procedures for medical products (WHO TRS No. 1019), good trade and distribution practices, and guidance on the storage and transport of time- and temperature-sensitive products.",
+    "Regarding regulatory tools during the pandemic crisis, WHO supports the use of electronic signatures for Certificates issued under the WHO Certification Scheme on the quality of pharmaceutical products moving in international commerce and promotes desk assessment of compliance in lieu of on-site inspections.",
+    "The document also lists potential COVID-19 medicines with monographs published in The International Pharmacopoeia, including Chloroquine, Favipiravir, Hydroxychloroquine, Interferon beta-1a, Ivermectin, Lopinavir/ritonavir, Remdesivir, Ritonavir, and Umifenovir."
+   ],
+   "affected_vi": "Các cơ quan quản lý dược quốc gia (NRA), các nhà sản xuất dược phẩm, nhà phân phối thuốc, các tổ chức thực hiện nghiên cứu sinh tương đương và kiểm nghiệm chất lượng phục vụ điều trị COVID-19.",
+   "affected_en": "National regulatory authorities (NRAs), pharmaceutical manufacturers, drug distributors, organizations conducting bioequivalence studies, and quality control laboratories involved in COVID-19 treatment products.",
+   "timeline": [
+    {
+     "date": "2020-04-09",
+     "event_vi": "WHO ban hành tài liệu hệ thống hóa các hướng dẫn liên quan đến thuốc điều trị COVID-19.",
+     "event_en": "WHO issued the compilation document of guidance relevant to COVID-19 treatment medicines."
+    }
+   ],
+   "implications_vi": [
+    "Doanh nghiệp sản xuất và đăng ký thuốc cần rà soát lại các tiêu chuẩn kỹ thuật về độ ổn định, sinh tương đương (biowaiver) và GMP theo các tài liệu TRS được WHO viện dẫn khi phát triển sản phẩm tương tự.",
+    "Các cơ quan quản lý và nhà sản xuất có thể tham khảo cơ chế linh hoạt của WHO như sử dụng chữ ký điện tử trên giấy chứng nhận và đánh giá hồ sơ thay thế thanh tra trong các tình huống khẩn cấp.",
+    "Cần đối chiếu danh mục thuốc tiềm năng điều trị COVID-19 với các chuyên khảo đã có trong Dược điển Quốc tế (Ph.Int.) để đảm bảo tuân thủ tiêu chuẩn chất lượng tham chiếu."
+   ],
+   "implications_en": [
+    "Pharmaceutical manufacturers and regulatory affairs professionals should review technical standards on stability, biowaivers, and GMP referenced in the WHO TRS documents when developing generic products.",
+    "Regulatory authorities and manufacturers may reference WHO's regulatory flexibilities, such as utilizing electronic signatures on certificates and performing desk assessments instead of on-site inspections during emergency contexts.",
+    "Applicants should cross-check potential COVID-19 treatment portfolios against existing monographs in The International Pharmacopoeia (Ph.Int.) to ensure compliance with reference quality standards."
+   ],
+   "source_excerpt": "Norms and Standards for Pharmaceuticals 9 April 2020 RELEVANT WHO GUIDANCE FOR SARS-COV 2 COVID-19 TREATMENT - MEDICINES This document is intended to highlight some of the most relevant World Health Organization (WHO) guidance in the area of pharmaceutical quality assurance and regulatory guidelines for medicines adopted by the WHO Expert Committee on Specifications for Pharmaceutical Preparations and published in WHO’s Technical Report Series (TRS)1, that may support the development, production, evaluation, distribution and quality control of medicines intended for COVID-19 treatment. This list is prepared following the different product/life-cycle phases and tools provided by WHO. 1. Development 2. Production 3. Regulatory standards 4. Distribution 5. Regulatory tools 6. Collaborative procedures for regulatory authorities 7. Prequalification procedures for medicines 8. Quality Control 1 https://www.who.int/medicines/publications/pharmprep/en/ https://www.who.int/medicines/areas/quality_safety/quality_assurance/en/ Norms and Standards for Pharmaceuticals 9 April 2020 WHO GUIDELINES/RECOMMENDATIONS SCOPE OF DOCUMENTS AND HIGHLIGHTS IDENTIFIED THAT MAY BE RELEVANT TO MEDICINES FOR COVID-19 TREATMENT Development https://www.who.int/medicines/areas/quality_safety/quality_assurance/development/en/ Quality needs to be built into the product. The aim of pharmaceutical development is therefore to design a quality product and its manufacturing process to consistently deliver the intended performance of the product. The information and knowledge gained from pharmaceutical development studies provide scientific understanding to support the establishment of specifications and manufacturing controls which will enable to ensure a pharmaceutical product’s quality throughout its life -cycle. WHO guidelines on quality risk management (WHO Technical Report Series, No. 981, Annex 2, 2013) The aim of these guidelines is to assist the development and implementation of effective quality risk management, covering activities such as research and development, sourcing of materials, manufacturing, packaging, testing, storage and distribution. Pharmaceutical development of multisource (generic) finished pharmaceutical products – points to consider (WHO Technical Report Series, No. 970, Annex 3, 2012) These guiding principles on transfer of technology are intended to serve as a framework which can be applied in a flexible manner rather than as strict rigid guidance. Focus has been …"
+  }
  },
  {
   "id": "b26fa16ad6c6",
@@ -25587,7 +26439,8 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "0d2598af0725",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1
  },
  {
   "id": "b31cdf2b9203",
@@ -25618,7 +26471,8 @@
   "deadline": "",
   "relevant": true,
   "cluster_id": "b31cdf2b9203",
-  "is_primary": true
+  "is_primary": true,
+  "deep_tried": 1
  },
  {
   "id": "99b2484e8fca",
@@ -26265,7 +27119,45 @@
   "relevant": true,
   "cluster_id": "0d61fe6f42b0",
   "is_primary": true,
-  "date_checked": true
+  "date_checked": true,
+  "deep_tried": 1,
+  "deep": {
+   "background_vi": "Trung tâm Thiết bị và Sức khỏe Xức quang (CDRH) thuộc US FDA đang thay đổi cách tiếp cận trong hoạt động thực thi quy định. Trọng tâm mới được công bố tại hội nghị nhằm giải quyết triệt để tình trạng không tuân thủ mang tính hệ thống thay vì chỉ tập trung vào các cơ sở riêng lẻ.",
+   "background_en": "The US FDA's Center for Devices and Radiological Health (CDRH) is shifting its enforcement approach. The new focus, announced at a conference, aims to comprehensively address systemic noncompliance rather than focusing solely on individual facilities.",
+   "details_vi": [
+    "Keisha Thomas, Phó Giám đốc Văn phòng Đánh giá Sản phẩm và Chất lượng (OPEQ) thuộc CDRH, cho biết FDA sẽ mở rộng hoạt động thực thi quy định vượt ra ngoài khuôn khổ từng cơ sở riêng lẻ.",
+    "Trọng tâm mới của cơ quan này là giải quyết tình trạng 'không tuân thủ có tính hệ thống' trong lĩnh vực quản lý thiết bị y tế.",
+    "Thông tin này được chia sẻ tại Hội nghị Thực thi năm 2026 do Viện Luật Thực phẩm và Dược phẩm (FDLI) tổ chức vào ngày 10 tháng 12 năm 2026."
+   ],
+   "details_en": [
+    "Keisha Thomas, associate director of the CDRH Office of Product Evaluation and Quality, stated that the FDA will broaden its enforcement actions beyond individual facilities.",
+    "The new focus of the agency is to address 'systemic noncompliance' within the realm of medical device regulation.",
+    "This information was shared at the 2026 Enforcement Conference hosted by the Food and Drug Law Institute (FDLI) on 10 December 2026."
+   ],
+   "affected_vi": "Các nhà sản xuất và cơ sở liên quan đến thiết bị y tế chịu sự quản lý của US FDA.",
+   "affected_en": "Medical device manufacturers and facilities subject to US FDA regulation.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "event_vi": "Phát biểu tại Hội nghị Thực thi năm 2026 của FDLI về việc FDA mở rộng phạm vi thực thi.",
+     "event_en": "Speech at the 2026 FDLI Enforcement Conference regarding the FDA broadening its enforcement scope."
+    },
+    {
+     "date": "2026-12-11",
+     "event_vi": "Thông tin được đăng tải trên RAPS Regulatory Focus.",
+     "event_en": "Information published on RAPS Regulatory Focus."
+    }
+   ],
+   "implications_vi": [
+    "Theo dõi sát sao các định hướng thực thi mới của FDA đối với việc tuân thủ hệ thống.",
+    "Rà soát hệ thống quản lý chất lượng để đảm bảo tính đồng bộ trên toàn mạng lưới cơ sở sản xuất."
+   ],
+   "implications_en": [
+    "Monitor closely the FDA's new enforcement directions regarding systemic compliance.",
+    "Review quality management systems to ensure consistency across the entire network of manufacturing facilities."
+   ],
+   "source_excerpt": "18 Dec 2026 This Week at FDA: FDA proposes clinical trial overhaul, names IND pilot participants, and more Welcome to another installment of This Week at FDA, your weekly source for updates – big and small – on FDA, drug and medical device regulation, and what we’re reading from around the web. This week, FDA proposed major changes to the regulatory framework for clinical trials, selected participants for an expedited early-stage clinical trial program, and approved a multi-cancer detection test for older adults. This Week at FDA"
+  }
  },
  {
   "id": "bb843e8f996c",
@@ -39959,40 +40851,6 @@
    ],
    "source_excerpt": "Download (10.2 MB) Overview This issue of WHO Drug Information presents Recommended International Nonproprietary Names (INN) List No. 96 for pharmaceutical substances. The names have been selected by the World Health Organization in accordance with the Procedure for the Selection of Recommended International Nonproprietary Names for Pharmaceutical Substances. Inclusion of a name in the list does not imply any recommendation by WHO concerning the use of the corresponding substance in medicine or pharmacy. The publication provides the recommended INN in Latin, English, French and Spanish and, for each substance, presents relevant identification and characterization information, including the chemical name or description, molecular formula and graphic formula, where applicable. By establishing internationally recognized nonproprietary names for pharmaceutical substances, the list forms part of WHO’s continuing INN documentation and provides the latest set of names selected through the established WHO procedure. WHO Team Health Systems, Access and Data (HSD), Medicines and Health Products, Policies and Standards (HPS) Editors World Health Organization Number of pages 242 Reference numbers ISBN: 9789240125285 Copyright"
   }
- },
- {
-  "id": "726c5ea57448",
-  "source_id": "eca-gmp-news",
-  "agency": "Tổng hợp",
-  "source_name": "ECA GMP News",
-  "first_seen": "2026-12-19T00:47:41+00:00",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFdWRUJfTEoxN0c5TldELUVLazM3d0w1N1c2bURETHNTaVNqVnRaaks2UkR4NjRfRFZHQXRLd2ZlM25FZVVBZ3R5UlBXUjJJTm1ad1BYbElWTktidk1tWGhmVVYtcnNkY2luMWJBcXpFTmNUZUF2TEx5VkhMTmpZZko1R01oNmRGci1MWUN4RlVoUTdOcUNTeHZMS2Vmc0xfeE14cFV3?oc=5",
-  "title": "FDA Inspection as GMP Evidence? Swissmedic Opens Up a New Option - ECA Academy - GMP-Compliance.org",
-  "published": "2026-09-23",
-  "excerpt": "Nguồn: https://www.gmp-compliance.org",
-  "date_checked": true,
-  "category": "GMP/Thanh tra",
-  "status": "Không áp dụng",
-  "importance": 2,
-  "guideline_codes": [],
-  "ai": true,
-  "cluster_id": "726c5ea57448",
-  "is_primary": true,
-  "title_vi": "Swissmedic chấp nhận kết quả thanh tra của US FDA làm bằng chứng tuân thủ GMP",
-  "title_en": "Swissmedic opens up new option to accept US FDA inspections as GMP evidence",
-  "summary_vi": "Cơ quan Quản lý Dược phẩm Thụy Sĩ (Swissmedic) triển khai cơ chế mới cho phép sử dụng kết quả thanh tra từ Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA) làm bằng chứng chứng minh tuân thủ GMP. Quy định này tạo thêm lựa chọn thủ tục thuận lợi cho các cơ sở sản xuất dược phẩm trong hồ sơ quản lý chất lượng.",
-  "summary_en": "Swiss therapeutic products agency Swissmedic has opened a new pathway allowing the recognition of US FDA inspection findings as acceptable evidence of GMP compliance. This offers an additional regulatory option for pharmaceutical manufacturers to demonstrate quality compliance.",
-  "key_points_vi": [
-   "Swissmedic công nhận kết quả thanh tra của US FDA làm bằng chứng GMP hợp lệ.",
-   "Tạo điều kiện thuận lợi và linh hoạt hơn cho các doanh nghiệp dược trong thủ tục thẩm định GMP."
-  ],
-  "key_points_en": [
-   "Swissmedic accepts US FDA inspection outcomes as valid GMP evidence.",
-   "Provides additional regulatory flexibility for pharmaceutical companies during GMP assessments."
-  ],
-  "deadline": "",
-  "relevant": true,
-  "deep_tried": 1
  },
  {
   "id": "52834b5bdcd9",

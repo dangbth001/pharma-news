@@ -1,0 +1,42 @@
+{
+ "background_vi": "Tài liệu kỹ thuật số TRS 948 Annex 4 của WHO quy định chi tiết về thủ tục Hồ sơ chính hoạt chất (Active Pharmaceutical Ingredient Master File - APIMF) trong khuôn khổ Chương trình Tiền thẩm định thuốc của WHO (WHO Prequalification). Văn bản này được xây dựng dựa trên hướng dẫn của Cơ quan Quản lý Dược phẩm Châu Âu (EMA) và đặt ra các tiêu chuẩn nhằm bảo vệ sở hữu trí tuệ của nhà sản xuất API trong khi vẫn đảm bảo đơn vị nộp hồ sơ thành phẩm thuốc (FPP) chịu trách nhiệm toàn diện về chất lượng thuốc.",
+ "background_en": "WHO Technical Report Series No. 948, Annex 4 details the Active Pharmaceutical Ingredient Master File (APIMF) procedure within the WHO Prequalification of Medicines Programme. This document is based on the European Medicines Agency (EMA) active substance master file guidelines and establishes standards to protect API manufacturers' intellectual property while ensuring finished pharmaceutical product (FPP) applicants assume full responsibility for product quality.",
+ "details_vi": [
+  "Hồ sơ APIMF được chia thành hai phần riêng biệt vật lý: Phần mở (Open Part - OP) chứa thông tin không bảo mật đối với người nộp hồ sơ FPP và Phần hạn chế (Restricted Part - RP) chứa các thông tin bảo mật về quy trình sản xuất chi tiết.",
+  "Cấu trúc số phiên bản của OP và RP phải tuân theo định dạng chuẩn bao gồm tên chủ sở hữu APIMF, tên hoạt chất, loại phần (OP hoặc RP), số phiên bản và ngày tháng theo định dạng yyyy-mm-dd.",
+  "Phần mở (OP) bao gồm thông tin chung, quy trình sản xuất tóm tắt bằng lưu đồ, kiểm soát các bước tới hạn, đặc tính hóa, kiểm tra hoạt chất, chất chuẩn và dữ liệu độ ổn định.",
+  "Phần hạn chế (RP) chứa mô tả chi tiết từng bước của phương pháp sản xuất, điều kiện vận hành phản ứng, dữ liệu thẩm định quy trình, kiểm soát vật liệu và các thông tin liên quan đến bí quyết kỹ thuật.",
+  "Chủ sở hữu APIMF chỉ nộp hồ sơ một lần cho WHO, độc lập với số lượng hồ sơ FPP tham chiếu, và việc nộp này phải được đồng bộ hóa với thời điểm nộp hồ sơ FPP đầu tiên.",
+  "Người nộp hồ sơ tiền thẩm định FPP phải nộp kèm 'Thư cho phép' (Letter of access) và đảm bảo các thông số kỹ thuật của API trong hồ sơ sản phẩm phải thống nhất với APIMF.",
+  "Mọi thay đổi đối với APIMF phải được thông báo trước cho WHO và tất cả các đơn vị nộp hồ sơ FPP liên quan thông qua thủ tục báo cáo thay đổi (variation) phù hợp với đầy đủ tài liệu so sánh cũ - mới."
+ ],
+ "details_en": [
+  "The APIMF is physically divided into two separate parts: the Open Part (OP) containing non-confidential information for the FPP applicant, and the Restricted Part (RP) containing confidential detailed manufacturing process information.",
+  "Version numbers for the OP and RP must follow a standard structure including the APIMF holder's name, active ingredient name, part type (OP or RP), version number, and date in yyyy-mm-dd format.",
+  "The Open Part (OP) covers general information, a brief manufacturing process flowchart, control of critical steps, characterization, API control, reference standards, and stability data.",
+  "The Restricted Part (RP) contains detailed descriptions of individual manufacturing steps, reaction operating conditions, process validation data, control of materials, and know-how information.",
+  "The APIMF holder submits the master file to WHO only once, independently of the number of referencing FPP dossiers, synchronized with the submission of the first referencing FPP dossier.",
+  "FPP prequalification applicants must submit a 'Letter of access' alongside their product dossier and ensure that their API specifications align with the APIMF.",
+  "Any modifications to the APIMF must be notified in advance to WHO and all referencing FPP applicants through appropriate variation procedures, supported by comprehensive old-versus-new comparison documentation."
+ ],
+ "affected_vi": "Các nhà sản xuất hoạt chất (API) muốn bảo vệ thông tin sở hữu trí tuệ và các nhà sản xuất thành phẩm thuốc (generic FPP) tham gia Chương trình Tiền thẩm định thuốc của WHO.",
+ "affected_en": "Active pharmaceutical ingredient (API) manufacturers wishing to protect intellectual property and finished generic pharmaceutical product (FPP) manufacturers participating in the WHO Prequalification Programme.",
+ "timeline": [
+  {
+   "date": "2008",
+   "event_vi": "WHO ban hành hướng dẫn về thủ tục Hồ sơ chính hoạt chất (APIMF) thuộc TRS số 948, Annex 4.",
+   "event_en": "WHO published the guidelines on the active pharmaceutical ingredient master file (APIMF) procedure under TRS No. 948, Annex 4."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp sản xuất dược phẩm Việt Nam khi xuất khẩu hoặc tham gia đấu thầu qua chương trình WHO PQ cần tuân thủ cấu trúc OP/RP khi sử dụng APIMF.",
+  "Cần thiết lập cơ chế phối hợp chặt chẽ giữa nhà sản xuất FPP tại Việt Nam và nhà sản xuất API nước ngoài để đảm bảo cập nhật kịp thời các thay đổi (variation) của APIMF.",
+  "Đảm bảo các thông số kỹ thuật của API trong hồ sơ đăng ký thuốc tại Cục Quản lý Dược (DAV) hoặc WHO phải đồng bộ và có phương pháp kiểm nghiệm được thẩm định đầy đủ."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical manufacturers exporting or bidding through WHO PQ programmes must strictly follow the OP/RP structure when utilizing APIMFs.",
+  "Establish robust communication channels between FPP manufacturers and foreign API suppliers to ensure timely updates and notifications of any APIMF variations.",
+  "Ensure that API specifications in drug dossiers submitted to DAV or WHO are consistent and supported by fully validated analytical methods."
+ ],
+ "source_excerpt": "103 © World Health Organization WHO Technical Report Series, No. 948, 2008 Annex 4 Guidelines on active pharmaceutical ingredient master ﬁ le procedure1,26,2 1. Introduction 2. Scope 3. Content of the active pharmaceutical ingredient master ﬁ le (APIMF) 3.1 Open part of APIMF 3.2 Restricted part of APIMF 4. Use of the APIMF procedure 5. Steps of the APIMF procedure 6. Content of the product dossier when the APIMF procedure is used 7. Changes and updates to the APIMF Appendix 1 Template letter of access Appendix 2 Part of covering letter to be submitted by the APIMF holder to WHO 1 These guidelines are based on the approach described in the Consultation draft guideline on active substance master ﬁ le procedure. London, European Medicines Agency, 2005 (document CPMP/QWP/227/02 Rev 2). 2 The APIMF procedure guidelines do not apply to biological APIs. 104 1. Introduction The main objective of the Active Pharmaceutical Ingredient Master File (APIMF) procedure is to allow valuable conﬁ dential intellectual property or “know-how” of the manufacturer of the active pharmaceutical ingredient (API) to be protected, while at the same time allowing the applicant for prequaliﬁ cation or prequaliﬁ cation variation (from now on named in the text as the applicant) to take full responsibility for the ﬁ nished pharmaceutical product (FPP) and the quality and quality control of the API. The WHO Prequaliﬁ cation Programme thus has access to all the information necessary for an evaluation of the suitability of the use of the API in the FPP. The APIMF procedure is a possibility offered to applicants for WHO prequaliﬁ cation of medicinal products and the manufacturers of their APIs. Other means of submission of scientiﬁ c data on the API include: — a valid certiﬁ cate of suitability of pharmacopoeial monographs with which the API complies with all appendices, and adding information which is not covered by the certiﬁ cate; — by submitting scientiﬁ c information on the API to the extent available and organized according to the current guidance documents, available on the WHO Prequaliﬁ cation web site (http://www.who.int/prequal/). In this case, the API manufacturer should provide a signed declaration that the synthesis and subsequent puriﬁ cation is conducted in accordance with what is presented in the dossier. In addition, the WHO pharmaceutical starting materials certiﬁ cation scheme (SMACS) can be used to attest the relevant data as covered in the scheme. (WHO Expert Committee …"
+}

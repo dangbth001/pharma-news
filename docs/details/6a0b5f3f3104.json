@@ -1,0 +1,63 @@
+{
+ "background_vi": "FDA công bố nội dung thuộc Kế hoạch Hành động Cạnh tranh Thuốc nhằm giải quyết tình trạng các công ty biệt dược gốc lợi dụng hoặc “lách” các quy định của FDA để kéo dài thời gian độc quyền. Sáng kiến này nhằm khôi phục sự cân bằng mà Quốc hội Hoa Kỳ hướng tới trong Đạo luật Sửa đổi Hatch-Waxman năm 1984 giữa đổi mới sáng tạo sản phẩm và khả năng tiếp cận thuốc generic.",
+ "background_en": "The FDA published components of its Drug Competition Action Plan aimed at addressing how brand-name drug companies exploit or 'game' FDA rules to prolong brand monopolies. This initiative seeks to restore the balance intended by Congress in the Hatch-Waxman Amendments of 1984 between product innovation and generic access.",
+ "details_vi": [
+  "Thành phần thứ ba của Kế hoạch Hành động Cạnh tranh Thuốc tập trung vào việc giảm thiểu các hành vi làm chậm trễ việc phê duyệt thuốc generic và làm gia tăng chi phí cho các nhà sản xuất generic.",
+  "FDA liệt kê các tài liệu hướng dẫn và Cẩm nang Chính sách và Thủ tục (MAPP) quan trọng liên quan trực tiếp đến kế hoạch này.",
+  "MAPP 5240.3 Rev 7 ban hành tháng 12/2026 quy định về việc Ưu tiên thẩm định hồ sơ ANDA gốc, hồ sơ sửa đổi và bổ sung (Prioritization of the Review of Original ANDAs, Amendments, and Supplements).",
+  "Tài liệu hướng dẫn dành cho ngành công nghiệp về 'Citizen Petitions và Đơn xin Tạm hoãn Hành động theo Mục 505(q) của Luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm' được ban hành tháng 9/2019 (với bản dự thảo sửa đổi công bố tháng 10/2018).",
+  "Cẩm nang MAPP tháng 2/2019 quy định về Trách nhiệm và Thủ tục trong việc 'Phát triển Chiến lược Đánh giá và Giảm thiểu Rủi ro (REMS) với Hệ thống Chia sẻ Đơn lẻ (SSS) hoặc REMS riêng biệt có Các yếu tố Đảm bảo Sử dụng An toàn (ETASU)'.",
+  "Các dự thảo hướng dẫn khác bao gồm việc phát triển Hệ thống REMS chia sẻ (tháng 6/2018), miễn trừ yêu cầu hệ thống REMS chia sẻ đơn lẻ (tháng 6/2018), và sử dụng Hồ sơ Dược chất (DMF) cho các hồ sơ nộp hệ thống REMS chia sẻ (tháng 11/2017), cùng với ghi nhận cuộc họp công khai tháng 7/2017."
+ ],
+ "details_en": [
+  "The third component of the Drug Competition Action Plan focuses on reducing practices that frustrate and delay generic drug approvals and make development potentially more costly for generic manufacturers.",
+  "The FDA listed key guidance documents and Manual of Policies and Procedures (MAPP) items related to this action plan.",
+  "MAPP 5240.3 Rev 7 issued in December 2026 outlines the Prioritization of the Review of Original ANDAs, Amendments, and Supplements.",
+  "The guidance for industry titled 'Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q) of the Federal Food, Drug, and Cosmetic Act' was issued in September 2019 (with a revised draft published in October 2018).",
+  "The February 2019 MAPP details responsibilities and procedures for the 'Development of a Single, Shared System (SSS) Risk Evaluation and Mitigation Strategy (REMS) or a Separate REMS with Elements to Assure Safe Use (ETASU)'.",
+  "Other related draft guidances include the Development of a Shared System REMS (June 2018), Waivers of the Single, Shared System REMS Requirement (June 2018), and Use of a Drug Master File for Shared System REMS Submissions (November 2017), alongside a public meeting held in July 2017."
+ ],
+ "affected_vi": "Các nhà sản xuất thuốc generic, các công ty biệt dược gốc nộp Citizen Petitions, và các đơn vị nộp hồ sơ ANDA hoặc liên quan đến hệ thống REMS.",
+ "affected_en": "Generic drug manufacturers, brand-name drug companies filing Citizen Petitions, and applicants submitting ANDAs or dealing with REMS requirements.",
+ "timeline": [
+  {
+   "date": "2026-12",
+   "event_vi": "Phát hành MAPP 5240.3 Rev 7 về ưu tiên thẩm định hồ sơ ANDA gốc và bổ sung",
+   "event_en": "Publication of MAPP 5240.3 Rev 7 on Prioritization of the Review of Original ANDAs, Amendments, and Supplements"
+  },
+  {
+   "date": "2019-09",
+   "event_vi": "Ban hành Hướng dẫn chính thức về Citizen Petitions theo Mục 505(q)",
+   "event_en": "Issuance of Final Guidance on Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q)"
+  },
+  {
+   "date": "2019-02",
+   "event_vi": "Ban hành MAPP về Phát triển Hệ thống REMS chia sẻ đơn lẻ hoặc riêng biệt",
+   "event_en": "Issuance of MAPP on Development of a Single, Shared System REMS or Separate REMS with ETASU"
+  },
+  {
+   "date": "2018-06",
+   "event_vi": "Công bố các dự thảo hướng dẫn về Hệ thống REMS chia sẻ và miễn trừ",
+   "event_en": "Publication of draft guidances on Shared System REMS and waivers"
+  },
+  {
+   "date": "2017-11",
+   "event_vi": "Công bố dự thảo hướng dẫn về sử dụng DMF cho các hồ sơ hệ thống REMS chia sẻ",
+   "event_en": "Publication of draft guidance on the Use of a Drug Master File for Shared System REMS Submissions"
+  },
+  {
+   "date": "2017-07",
+   "event_vi": "Tổ chức cuộc họp công khai về quản lý các sửa đổi Hatch-Waxman",
+   "event_en": "Public Meeting on Administering the Hatch-Waxman Amendments"
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát sao việc áp dụng MAPP 5240.3 Rev 7 trong các tiến trình ưu tiên thẩm định hồ sơ lưu hành thuốc generic tại FDA.",
+  "Lưu ý các quy định liên quan đến chiến lược đánh giá và giảm thiểu rủi ro (REMS) và hệ thống chia sẻ khi phát triển sản phẩm thuốc generic có yêu cầu ETASU tại thị trường Hoa Kỳ."
+ ],
+ "implications_en": [
+  "Monitor closely the application of MAPP 5240.3 Rev 7 regarding the prioritization of generic drug review processes at the FDA.",
+  "Take note of regulations concerning Risk Evaluation and Mitigation Strategies (REMS) and shared systems when developing generic drug products requiring ETASU for the U.S. market."
+ ],
+ "source_excerpt": "The third component of the Drug Competition Action Plan is aimed at reducing the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984. Such practices upset the careful balance that Congress sought between product innovation and access and can make the development and approval process unpredictable, and potentially more costly, for generic manufacturers. To view the guidances listed below, go to Guidances for Drugs and filter by category Drug Competition Action Plan Manual of Policies and Procedures (MAPP): MAPP 5240.3 Rev 7 Prioritization of the Review of Original ANDAs, Amendments, and Supplements (December 2026) Final Guidance for Industry “Citizen Petitions and Petitions for Stay of Action Subject to Section 505(q) of the Federal Food, Drug, and Cosmetic Act” (September 2019; Revised Draft published October 2018) Manual of Policies and Procedures (MAPP): Development of a Single, Shared System (SSS) Risk Evaluation and Mitigation Strategy (REMS) or a Separate REMS with Elements to Assure Safe Use (ETASU): Responsibilities and Procedures (February 2019) Draft Guidance for Industry: Development of a Shared System REMS (June 2018) Draft Guidance for Industry: Waivers of the Single, Shared System REMS Requirement (June 2018) Draft Guidance for Industry: Use of a Drug Master File for Shared System REMS Submissions (November 2017) Public Meeting: Administering the Hatch-Waxman Amendments: Ensuring a Balance Between Innovation and Access (July 2017)"
+}

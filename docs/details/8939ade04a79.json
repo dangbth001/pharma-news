@@ -1,0 +1,31 @@
+{
+ "background_vi": "Văn bản hướng dẫn sửa đổi về thực hiện nghiên cứu tương đương sinh học in vivo được Tổ chức Y tế Thế giới (WHO) công bố nhằm cập nhật các tiêu chuẩn chuyên môn cho các đơn vị tiến hành thử nghiệm. Tài liệu này nằm trong chuỗi các hoạt động chuẩn hóa quy định kỹ thuật của WHO liên quan đến đánh giá tính có thể thay thế của thuốc generic đa nguồn. Văn bản được phát hành chính thức trong bộ tài liệu chuyên khảo của WHO.",
+ "background_en": "The revised guidance on conducting in vivo bioequivalence studies was published by the World Health Organization (WHO) to update technical standards for organizations performing trials. This document is part of WHO's ongoing efforts to standardize regulatory requirements regarding the interchangeability of multisource generic products. The guidance was officially issued in the WHO technical report series.",
+ "details_vi": [
+  "Tài liệu có tiêu đề 'Guidance for organizations performing in vivo bioequivalence studies (revision)', được ban hành vào năm 2016.",
+  "Hướng dẫn này được xuất bản chính thức trong WHO Technical Report Series, số 996, Phụ lục 9.",
+  "Nội dung văn bản tập trung vào việc định hướng các tiêu chuẩn và yêu cầu đối với các tổ chức thực hiện nghiên cứu tương đương sinh học in vivo."
+ ],
+ "details_en": [
+  "The document titled 'Guidance for organizations performing in vivo bioequivalence studies (revision)' was released in 2016.",
+  "This guidance was officially published in the WHO Technical Report Series, No. 996, Annex 9.",
+  "The content focuses on providing standards and requirements for organizations conducting in vivo bioequivalence studies."
+ ],
+ "affected_vi": "Các tổ chức, đơn vị thực hiện nghiên cứu tương đương sinh học in vivo và các nhà sản xuất thuốc generic nộp hồ sơ liên quan.",
+ "affected_en": "Organizations performing in vivo bioequivalence studies and generic drug manufacturers submitting related regulatory dossiers.",
+ "timeline": [
+  {
+   "date": "2016",
+   "event_vi": "Văn bản hướng dẫn sửa đổi được ban hành và xuất bản trong TRS số 996, Phụ lục 9.",
+   "event_en": "The revised guidance document was issued and published in TRS No. 996, Annex 9."
+  }
+ ],
+ "implications_vi": [
+  "Các đơn vị làm đăng ký thuốc và nghiên cứu cần rà soát lại tiêu chuẩn thực hiện thử nghiệm tương đương sinh học in vivo theo phiên bản sửa đổi năm 2016 của WHO.",
+  "Theo dõi sát các hướng dẫn kỹ thuật của WHO khi chuẩn bị hồ sơ liên quan đến tính tương đương và thuốc generic đa nguồn."
+ ],
+ "implications_en": [
+  "Regulatory affairs and research units should review their in vivo bioequivalence study standards against WHO's 2016 revision.",
+  "Closely monitor WHO technical guidelines when preparing dossiers related to therapeutic equivalence and multisource generic products."
+ ]
+}

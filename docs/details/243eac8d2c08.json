@@ -1,0 +1,37 @@
+{
+ "background_vi": "Theo thông tin ghi nhận, các bên liên quan trong ngành dược đã đề nghị Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (US FDA) làm rõ các nội dung trong hướng dẫn sửa đổi về đánh giá suy gan. Đồng thời, dữ liệu kèm theo đề cập đến báo cáo từ Văn phòng Trách nhiệm Chính phủ Hoa Kỳ (GAO) về việc tăng cường sản xuất thuốc generic nội địa và quy định cho công nghệ sản xuất tiên tiến.",
+ "background_en": "According to the provided data, pharmaceutical stakeholders requested that the US FDA provide greater clarity on its revised hepatic impairment guidance. Additionally, accompanying records reflect a US Government Accountability Office (GAO) report focusing on boosting domestic generic pharmaceutical manufacturing and refining regulations for advanced manufacturing technology.",
+ "details_vi": [
+  "Các bên liên quan trong ngành dược yêu cầu US FDA bổ sung chi tiết và làm rõ hướng dẫn sửa đổi liên quan đến việc đánh giá tác động của suy gan (hepatic impairment - HI) đối với dược động học và dược lực học của thuốc.",
+  "Bên cạnh đó, báo cáo từ GAO nhấn mạnh sự cần thiết của việc cải thiện công tác dự báo nhu cầu tương lai nhằm thúc đẩy hoạt động sản xuất dược phẩm generic trong nước tại Hoa Kỳ.",
+  "GAO cũng khuyến nghị US FDA thiết lập các quy định rõ ràng hơn điều chỉnh công nghệ sản xuất tiên tiến (advanced manufacturing technology) và thực hiện các biện pháp giảm thiểu chi phí phát sinh khi áp dụng các phương pháp sản xuất tiên tiến này."
+ ],
+ "details_en": [
+  "Pharmaceutical industry stakeholders requested that the US FDA provide additional details and clarifications on the revised guidance evaluating the impact of hepatic impairment on drug pharmacokinetics and pharmacodynamics.",
+  "Additionally, a report by the US GAO highlighted the critical need for improved future demand forecasting to support and boost domestic generic drug manufacturing in the US.",
+  "The GAO report further recommended that the US FDA establish clearer regulatory pathways for advanced manufacturing technologies and suggested efforts to reduce costs associated with implementing these methods."
+ ],
+ "affected_vi": "Các đơn vị nghiên cứu phát triển thuốc thực hiện đánh giá suy gan theo hướng dẫn của FDA, các nhà sản xuất thuốc generic và các đơn vị áp dụng công nghệ sản xuất tiên tiến tại Hoa Kỳ.",
+ "affected_en": "Drug developers conducting hepatic impairment assessments under FDA guidance, generic pharmaceutical manufacturers, and entities implementing advanced manufacturing technologies in the US.",
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "event_vi": "Ghi nhận phản hồi của các bên liên quan yêu cầu FDA làm rõ hướng dẫn sửa đổi về suy gan.",
+   "event_en": "Recording of stakeholder requests for FDA to clarify the revised hepatic impairment guidance."
+  },
+  {
+   "date": "2026-12-18",
+   "event_vi": "GAO công bố báo cáo về nhu cầu hoàn thiện quy chế và dự báo sản xuất generic tại Hoa Kỳ.",
+   "event_en": "GAO releases a report highlighting regulatory and forecasting needs for US generic drug manufacturing."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi các văn bản hoàn thiện chính thức từ US FDA về thiết kế nghiên cứu dược động học/dược lực học trên đối tượng suy gan để chuẩn bị hồ sơ lâm sàng phù hợp.",
+  "Quan sát các động thái chính sách của US FDA liên quan đến công nghệ sản xuất tiên tiến và chi phí triển khai nếu doanh nghiệp có định hướng đầu tư nâng cấp dây chuyền phục vụ thị trường quốc tế."
+ ],
+ "implications_en": [
+  "Monitor final FDA guidance updates regarding pharmacokinetic/pharmacodynamic study designs in hepatic impairment populations to ensure alignment in clinical dossiers.",
+  "Track US FDA policy developments regarding advanced manufacturing technologies and implementation costs when considering facility upgrades for international market compliance."
+ ],
+ "source_excerpt": "18 Dec 2026 GAO: Generic drugmakers need clearer regulations, better forecasting to manufacture in the US The Government Accountability Office (GAO) released a new report on Friday highlighting the need for improved forecasting of future demand to boost domestic production of generic pharmaceuticals in the US. The report also recommends that the US Food and Drug Administration (FDA) establish clearer regulations governing advanced manufacturing technology and suggests that efforts be made to reduce the costs associated with implementing advanced manufacturing methods. Regulatory News"
+}

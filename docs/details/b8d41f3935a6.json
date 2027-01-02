@@ -1,0 +1,50 @@
+{
+ "background_vi": "Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe Anh Quốc (MHRA) cập nhật hướng dẫn chi tiết về quy trình xin tư vấn khoa học (Scientific Advice). Việc cập nhật nhằm tối ưu hóa quy trình tiếp nhận hồ sơ, yêu cầu doanh nghiệp nộp tài liệu tóm tắt và danh mục câu hỏi ngay từ thời điểm nộp đơn ban đầu.",
+ "background_en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has updated its guidance on the scientific advice process. The update aims to streamline the application handling process by requiring organizations to submit briefing documents and a list of questions at the exact point of initial request.",
+ "details_vi": [
+  "Từ tháng 9/2026, các tổ chức yêu cầu Tư vấn Khoa học bắt buộc phải cung cấp hồ sơ tóm tắt (briefing book) và danh mục câu hỏi ngay tại thời điểm nộp đơn.",
+  "Các điều chỉnh nhỏ đối với tài liệu tóm tắt được cho phép tối đa trước 30 ngày làm việc tính đến ngày họp, với điều kiện phải có sự chấp thuận của Trưởng nhóm.",
+  "Nếu có thay đổi đáng kể về câu hỏi hoặc phạm vi tư vấn, cuộc họp sẽ bị hoãn và được xử lý như một yêu cầu mới, dẫn đến kéo dài thời gian.",
+  "Phí tư vấn khoa học được xác định dựa trên số lượng lĩnh vực chuyên môn, số lượng câu hỏi, chủ đề và độ phức tạp; doanh nghiệp phải thanh toán ít nhất 15 ngày làm việc trước ngày họp.",
+  "Các doanh nghiệp vừa và nhỏ (SME) có trụ sở tại Vương quốc Anh đã được phê duyệt tư cách SME được miễn phí dịch vụ tư vấn khoa học."
+ ],
+ "details_en": [
+  "Starting from September 2026, organizations requesting Scientific Advice are required to provide their briefing book and list of questions at the point of request.",
+  "Minor adjustments to briefing documents are allowed up to 30 working days before the meeting, subject to approval from the Head of Team.",
+  "If there are significant changes to the questions or scope, the meeting will be rescheduled and treated as a new request, resulting in extended timeframes.",
+  "Scientific advice fees are determined based on the number of disciplines, number of questions, topics, and complexity, and must be paid at least 15 working days before the meeting date.",
+  "UK-based small and medium-sized enterprises (SMEs) with approved SME status are exempt from scientific advice fees."
+ ],
+ "affected_vi": "Các công ty dược phẩm, công ty công nghệ sinh học và các tổ chức tiến hành phát triển sản phẩm thuốc nộp hồ sơ xin tư vấn khoa học tại thị trường Anh Quốc.",
+ "affected_en": "Pharmaceutical companies, biotechnology firms, and organizations conducting product development who apply for scientific advice in the UK market.",
+ "timeline": [
+  {
+   "date": "2026-08-14",
+   "event_vi": "Cập nhật yêu cầu bắt buộc nộp tài liệu tóm tắt và câu hỏi tại thời điểm nộp đơn từ tháng 9/2026.",
+   "event_en": "Updated to inform organizations of the mandatory requirement to submit final briefing documents and questions at the point of requesting advice, effective September 2026."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "Cập nhật lịch tiếp nhận và xử lý yêu cầu tư vấn khoa học trong giai đoạn kỳ nghỉ lễ Giáng sinh và đầu năm mới.",
+   "event_en": "Updated information on scientific advice requests submitted during the Christmas and New Year holiday period."
+  },
+  {
+   "date": "2026-12-17",
+   "event_vi": "Trang hướng dẫn chính thức được cập nhật mốc thời gian mới nhất về kỳ nghỉ lễ.",
+   "event_en": "Guidance page officially updated regarding Christmas period request dates."
+  }
+ ],
+ "implications_vi": [
+  "Doanh nghiệp Việt Nam có định hướng phát triển sản phẩm hoặc nộp hồ sơ tại UK cần chuẩn bị sẵn sàng danh mục câu hỏi và hồ sơ briefing book hoàn chỉnh ngay từ bước nộp đơn ban đầu.",
+  "Cần lưu ý các mốc thời gian đóng cửa nghỉ lễ cuối năm của cơ quan quản lý MHRA khi lên kế hoạch nộp hồ sơ tư vấn khoa học.",
+  "Xem xét tận dụng chương trình tư vấn khoa học tích hợp giữa MHRA và NICE nếu sản phẩm hướng tới việc đánh giá công nghệ y tế tại Anh.",
+  "Các doanh nghiệp đạt chuẩn SME tại Anh có thể tra cứu chính sách miễn giảm phí tư vấn khoa học theo quy định."
+ ],
+ "implications_en": [
+  "Vietnamese pharmaceutical companies planning product development or submissions in the UK must prepare a complete list of questions and briefing books right at the initial submission step.",
+  "Due regard must be given to MHRA's year-end holiday closure timelines when planning scientific advice submissions.",
+  "Consider leveraging the Integrated Scientific Advice service between MHRA and NICE if the product targets health technology assessment in the UK.",
+  "UK-based SMEs can check eligibility for scientific advice fee waivers according to applicable regulations."
+ ],
+ "source_excerpt": "Guidance Medicines: get scientific advice from the MHRA A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved. From: Medicines and Healthcare products Regulatory Agency Published: 29 December 2014 Last updated: 17 December 2026 — See all updates Print this page Christmas period Please note that Scientific Advice requests submitted between 24 December 2026 and 4 January 2027 will be formally acknowledged on 5 January 2027. Following this date, you can expect to receive a response within two weeks. Improvements to the Scientific Advice form Improvements have been made to the Scientific Advice request form to help us better understand the type of advice organisations need from the point of request. As part of the changes, organisations requesting Scientific Advice will now be asked to provide their briefing book and questions at the point of request. Minor adjustments may be allowed up to 30 working days before the meeting. By capturing clearer information earlier, we can streamline the request process for organisations, helping ensure requests are directed appropriately and making the overall experience simpler and more efficient. Overview Scientific Advice is an advisory function from the MHRA to aid product development. You can ask the MHRA for scientific advice at any stage of your medicine’s development or regulatory lifecycle. You can ask for specific advice on a single development programme or product lifecycle, or broader advice not limited to a single development program or product lifecycle. Advice is requested through the online form (see the Ask for scientific advice). You can request written advice only, or a meeting followed by a written summary of advice (see the Types of meeting section for more information on written advice provided after meetings). If written advice is requested, the MHRA will decide if it is appropriate to do so or whether a meeting is required. You can ask for a meeting with the MHRA only through the link Request MHRA Scientific Advice , or a joint meeting with the MHRA and the National Institute for Health and Care Excellence (NICE) (see the Integrated Scientific Advice section). The advice provided by the MHRA will be based on the questions and documents you provide (see Supporting Documents Guidance). The advice cannot account for future changes in scientific knowledge or regulatory requirements. Scientific advice from the MHRA is not legally binding for …"
+}

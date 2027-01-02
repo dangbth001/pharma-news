@@ -1,0 +1,52 @@
+{
+ "background_vi": "Vào ngày 14 tháng 12 năm 2026, FDA công bố sáng kiến Khung chính sách phát triển thuốc hiếm (Rare Disease Framework), được xây dựng tiếp nối sau một hội nghị công khai tổ chức ngày 28 tháng 10 năm 2026 phối hợp với Quỹ Reagan-Udall và một white paper phát hành ngày 14 tháng 10 năm 2026. Sáng kiến này ra đời nhằm đổi mới cách tiếp cận của cơ quan trong việc phát triển và thẩm định thuốc hiếm, giải quyết các thách thức về dữ liệu hạn chế đối với bệnh ít người mắc.",
+ "background_en": "On December 14, 2026, the FDA announced the Rare Disease Framework Initiative, following a public meeting held on October 28, 2026, in partnership with the Reagan-Udall Foundation and a white paper released on October 14, 2026. This initiative aims to reimagine the agency's approach to rare disease development and review, addressing challenges regarding limited data in small patient populations.",
+ "details_vi": [
+  "Thông qua Sáng kiến Khung phát triển thuốc hiếm, FDA sẽ xây dựng một khuôn khổ định hướng phát triển và thẩm định thuốc hiếm mà ở đó các quyết định và tư vấn được điều chỉnh nhất quán dựa trên bằng chứng có thể thu được một cách hợp lý.",
+  "Cách tiếp cận này xem xét bản chất của bệnh, thời điểm khởi phát và tiến triển, quần thể mục tiêu, nhu cầu của bệnh nhân và đặc tính của sản phẩm nghiên cứu.",
+  "FDA dự định triển khai và truyền đạt các cải tiến này thông qua việc thay đổi các quy định, tài liệu hướng dẫn (guideline), quy trình nội bộ và nguồn lực nhằm tăng tính hiệu quả, nhất quán và dự đoán được.",
+  "Khung này đặt mục tiêu mang lại sự rõ ràng hơn cho nhà phát triển, bệnh nhân và nhà nghiên cứu; lồng ghép tiếng nói của bệnh nhân vào các mốc xác định trong quá trình phát triển.",
+  "Sáng kiến tận dụng chuyên môn bên ngoài để hỗ trợ cách tiếp cận tùy chỉnh trong quá trình thẩm định quản lý, đặc biệt đối với các tình trạng hiếm gặp có số lượng bệnh nhân rất nhỏ và hiểu biết hạn chế về lịch sử tự nhiên của bệnh.",
+  "FDA áp dụng các cách tiếp cận dựa trên rủi ro, đặc biệt là đối với việc thẩm định hóa học, sản xuất và kiểm soát (CMC) cũng như kiểm tra trước phê duyệt (pre-approval inspections), nhằm hỗ trợ bệnh nhân tiếp cận sớm hơn mà không thỏa hiệp các tiêu chuẩn khắt khe về chất lượng, an toàn và hiệu quả.",
+  "Khung chính sách cũng thúc đẩy việc ứng dụng khoa học tiên tiến, phương pháp thiết kế thử nghiệm lâm sàng mới và cách tiếp cận thống kê đổi mới trong phát triển liệu pháp điều trị bệnh hiếm."
+ ],
+ "details_en": [
+  "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable.",
+  "This approach considers the nature of the disease, onset and progression, target population, patient needs, and the characterizations of the product under investigation.",
+  "The FDA intends to implement and communicate these improvements potentially via changes to regulations, guidance documents, and internal processes and resources to increase efficiency, consistency, and predictability.",
+  "The framework aims to provide greater clarity for developers, patients, and researchers, and embeds the patient voice at defined milestones in the development process.",
+  "The initiative leverages external expertise to support a tailored approach in regulatory review, especially for rare conditions with very small patient populations and limited natural history understanding.",
+  "The FDA applies risk-based approaches, particularly to chemistry, manufacturing, and controls (CMC) review and pre-approval inspections, to support earlier patient access without compromising rigorous quality, safety, and effectiveness standards.",
+  "The framework also champions the use of cutting-edge science, novel clinical trial designs, and innovative statistical approaches in the development of rare disease therapies."
+ ],
+ "affected_vi": "Các doanh nghiệp dược phẩm, nhà nghiên cứu phát triển liệu pháp điều trị bệnh hiếm, bệnh nhân và các tổ chức vận động chính sách y tế.",
+ "affected_en": "Pharmaceutical developers, researchers developing rare disease therapies, patients, and disease advocacy organizations.",
+ "timeline": [
+  {
+   "date": "2026-10-14",
+   "event_vi": "FDA phát hành white paper về Khung phát triển thuốc hiếm mới.",
+   "event_en": "FDA released a white paper on A New Framework for Rare Disease Review."
+  },
+  {
+   "date": "2026-10-28",
+   "event_vi": "FDA phối hợp với Quỹ Reagan-Udall tổ chức hội nghị công khai lấy ý kiến về Sáng kiến Khung phát triển thuốc hiếm.",
+   "event_en": "FDA convened a hybrid public meeting in partnership with the Reagan-Udall Foundation related to the Rare Disease Framework Initiative."
+  },
+  {
+   "date": "2026-12-14",
+   "event_vi": "FDA công bố thông tin chi tiết về Khung chính sách phát triển thuốc hiếm.",
+   "event_en": "FDA published details regarding the Rare Disease Framework."
+  }
+ ],
+ "implications_vi": [
+  "Theo dõi sát sao các văn bản hướng dẫn (guideline) và tài liệu pháp quy mới mà FDA sẽ ban hành liên quan đến khung phát triển thuốc hiếm.",
+  "Lưu ý cách tiếp cận dựa trên rủi ro đối với CMC và kiểm tra trước phê duyệt khi thiết kế chiến lược phát triển thuốc hiếm định hướng thị trường Hoa Kỳ.",
+  "Cân nhắc tích hợp dữ liệu và tiếng nói của bệnh nhân vào các mốc quan trọng của hồ sơ phát triển thuốc hiếm."
+ ],
+ "implications_en": [
+  "Closely monitor upcoming FDA guidance documents and regulatory updates related to the rare disease development framework.",
+  "Note the risk-based approach to CMC and pre-approval inspections when designing rare disease development strategies targeting the US market.",
+  "Consider integrating patient data and perspectives into key milestones of rare disease drug development programs."
+ ],
+ "source_excerpt": "On October 28, 2026, the U.S. Food and Drug Administration, in partnership with the Reagan-Udall Foundation for the FDA, convened a hybrid public meeting to seek input related to the FDA’s Rare Disease Framework Initiative to reimagine the agency’s approach to rare disease development. Watch the full meeting video . Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable given the nature of the disease, its onset and progression, target population, patient needs, and the characterizations of the product under investigation, and clearly communicated throughout the development and review process. The FDA intends to implement and communicate these improvements as appropriate, including potentially via changes to regulations, guidance documents, and internal processes and resources, which in turn will increase efficiency and enhance consistency and predictability. The outcome of this Framework Initiative will be a rare disease drug development process that: Provides greater clarity, consistency, and predictability for drug developers, patients, disease advocates, and researchers regarding rare disease regulatory decision-making through tailored guidance and transparent communication based on the latest science. Embeds the patient voice both early and at clearly defined milestones in the development and review process for rare disease therapies such that both sponsors and reviewers can benefit from patient perspectives on disease burden, benefit-risk priorities, and meaningful measures of progress. Further leverages external expertise to support a tailored approach in regulatory review , especially for rare conditions with very small patient populations and limited understanding of natural history, as a structural feature to direct FDA reviewers in customizing their decision-making to each specific development program, product, and disease state. Builds shared resources, robust training, and institutional knowledge on rare disease drug development and review to ensure consistency in drug development and review. Applies risk-based approaches, particularly to chemistry, manufacturing, and controls review and pre-approval inspections , to support earlier patient access without compromising rigorous quality, safety, and effectiveness standards. Champions the use of cutting-edge science, novel methods …"
+}

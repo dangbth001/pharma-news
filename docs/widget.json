@@ -1,6 +1,16 @@
 {
- "updated_at": "2027-01-01T01:01:56+00:00",
+ "updated_at": "2027-01-02T00:59:26+00:00",
  "items": [
+  {
+   "id": "141e89dd39b0",
+   "agency": "DAV",
+   "category": "Tin khác",
+   "date": "2027-01-01",
+   "title": "Siết quản lý hoạt động kinh doanh thực phẩm, dược…",
+   "brief": "Tăng cường quản lý hoạt động kinh doanh dược phẩm và thực phẩm tại địa phương",
+   "summary": "Báo chí đưa tin về việc tăng cường công tác quản lý đối với hoạt động kinh doanh thực phẩm và dược phẩm tại tỉnh Lâm Đồng.",
+   "importance": 1
+  },
   {
    "id": "9dba081d2e0b",
    "agency": "DAV",
@@ -589,16 +599,6 @@
    "title": "FDA công bố tài liệu hội thảo về đánh giá an toàn…",
    "brief": "Trình bày các phương pháp giám sát và theo dõi an toàn sinh phẩm tại CBER.",
    "summary": "Văn phòng Thống kê Sinh học và Dịch tễ học (OBE) thuộc FDA CBER công bố tài liệu đào tạo về giám sát và đánh giá an toàn của sản phẩm sinh học trong toàn bộ vòng đời.",
-   "importance": 1
-  },
-  {
-   "id": "1094bab853e4",
-   "agency": "FDA",
-   "category": "Văn bản pháp quy/Thủ tục",
-   "date": "2026-12-18",
-   "title": "FDA phát hành tài liệu tổng quan về khung pháp lý…",
-   "brief": "",
-   "summary": "FDA đăng tải tài liệu hội thảo quốc tế giới thiệu tổng quan về khuôn khổ pháp lý của CBER, bao gồm lịch sử các đạo luật, quy trình ban hành quy chế và hướng dẫn (Good Guidance Practices).",
    "importance": 1
   }
  ]
